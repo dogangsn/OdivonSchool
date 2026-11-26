@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /panel
+Disallow: /yonetim
+Disallow: /ogretmen
+Disallow: /odeme
+Disallow: /canli/
+Disallow: /duello
+Disallow: /odev/
+Disallow: /eposta-dogrula
+Disallow: /defter-notlari/notlarim/
+
+Sitemap: https://school.odivon.com/sitemap.xml

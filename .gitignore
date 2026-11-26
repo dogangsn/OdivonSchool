@@ -55,3 +55,6 @@ public/version.json
 
 # Defter Notları verisi (scripts/build-defter.js üretir)
 public/defter/
+
+# SEO: sitemap her build’de üretilir (scripts/build-sitemap.js)
+public/sitemap.xml

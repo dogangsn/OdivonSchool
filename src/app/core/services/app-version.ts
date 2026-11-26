@@ -5,7 +5,8 @@ import { APP_VERSION, BUILD_ID } from '../../../environments/build-version';
 /** Tarayıcıda en son çalışan build kimliğinin tutulduğu anahtar. */
 export const APP_VERSION_STORAGE_KEY = 'odivon_app_version';
 /** Sürüm temizliğinde silinmeyen anahtarlar (misafir test kotası kötüye kullanılmasın diye). */
-const PRESERVED_KEYS = ['odivon_guest_tests_v1'];
+// Çerez tercihi (analytics.ts CONSENT_STORAGE_KEY) güncellemede tekrar sorulmasın.
+const PRESERVED_KEYS = ['odivon_guest_tests_v1', 'odivon_cookie_consent_v1'];
 const CHECK_INTERVAL_MS = 5 * 60 * 1000;
 
 export interface RemoteVersion {
@@ -139,7 +140,8 @@ function clearCookies() {
   if (parts.length > 2) domains.push(`.${parts.slice(-2).join('.')}`);
   for (const cookie of document.cookie.split(';')) {
     const name = cookie.split('=')[0].trim();
-    if (!name) continue;
+    // Google Analytics çerezleri (_ga, _ga_XXXX) kalsın: her sürümde yeni kullanıcı sayılmasın.
+    if (!name || name === '_ga' || name.startsWith('_ga_')) continue;
     for (const d of domains) {
       const domain = d ? `; domain=${d}` : '';
       document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${domain}`;

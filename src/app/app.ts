@@ -6,12 +6,13 @@ import { AuthService } from './core/services/auth';
 import { GuestQuotaService } from './core/services/guest-quota';
 import { NotificationBell } from './features/shared/notification-bell/notification-bell';
 import { UpdateModal } from './features/shared/update-modal/update-modal';
+import { ConsentBanner } from './features/shared/consent-banner/consent-banner';
 import { AppVersionService } from './core/services/app-version';
 import { isStudent, canPlayGames, roleLabel } from './models/user';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, NotificationBell, UpdateModal],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, NotificationBell, UpdateModal, ConsentBanner],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

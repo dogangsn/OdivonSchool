@@ -11,6 +11,7 @@ import { routes } from './app.routes';
 import { AppVersionService } from './core/services/app-version';
 import { environment } from '../environments/environment';
 import { PushService } from './core/services/push';
+import { SeoService } from './core/services/seo';
 
 registerLocaleData(localeTr);
 
@@ -28,5 +29,7 @@ export const appConfig: ApplicationConfig = {
     provideAppInitializer(() => inject(AppVersionService).init()),
     // Browser notifications: no-op unless configured, supported and opted in (non-blocking).
     provideAppInitializer(() => inject(PushService).init()),
+    // Sayfa başlığı/description/canonical + GA page_view her rota değişiminde.
+    provideAppInitializer(() => inject(SeoService).init()),
   ]
 };

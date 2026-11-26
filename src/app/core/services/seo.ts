@@ -1,0 +1,164 @@
+import { DOCUMENT } from '@angular/common';
+import { Injectable, inject } from '@angular/core';
+import { Meta, Title } from '@angular/platform-browser';
+import { NavigationEnd, Router } from '@angular/router';
+import { filter } from 'rxjs';
+import { AnalyticsService } from './analytics';
+import { NotebookService } from './notebook';
+import { LibraryService } from './library';
+
+export const SITE_URL = 'https://school.odivon.com';
+const SITE_NAME = 'OdivonSchool';
+const DEFAULT_TITLE = 'OdivonSchool — İlkokul, Ortaokul, Lise ve KPSS Test Platformu';
+const DEFAULT_DESCRIPTION =
+  'İlkokul, ortaokul, lise ve KPSS düzeyinde MEB müfredatına uygun testler, eğitici oyunlar, defter notları, sınıf araçları ve öğretmen paneli.';
+
+interface PageSeo {
+  title: string;
+  description?: string;
+}
+
+/** Static pages worth showing in search results (exact path → title/description). */
+const PAGES: Record<string, PageSeo> = {
+  '/': { title: DEFAULT_TITLE, description: DEFAULT_DESCRIPTION },
+  '/fiyatlandirma': {
+    title: 'Paketler ve Fiyatlar',
+    description: 'OdivonSchool öğrenci, veli ve öğretmen paketleri: ücretsiz deneme, aylık ve yıllık abonelik seçenekleri.',
+  },
+  '/kategoriler': {
+    title: 'Müfredat ve Testler',
+    description: 'İlkokul, ortaokul, lise ve KPSS için sınıf ve derse göre ayrılmış, MEB kazanımlarına uygun online testler.',
+  },
+  '/oyunlar': {
+    title: 'Eğitici Oyunlar',
+    description: 'Hız turu, eşleştirme, doğru-yanlış, saat, kesir, sayı doğrusu ve dikkat oyunlarıyla eğlenerek öğren.',
+  },
+  '/defter-notlari': {
+    title: 'Defter Notları',
+    description: 'Sınıf ve derse göre MEB temalarının özet defter notları, anahtar kavramlar ve kazanımlar.',
+  },
+  '/kutuphane': {
+    title: 'Akıllı Kütüphane — MEB Ders Kitapları',
+    description: 'MEB ders kitaplarını sınıf ve derse göre bul, tarayıcıda oku, kaldığın yerden devam et.',
+  },
+  '/araclar': {
+    title: 'Sınıf Araçları',
+    description: 'Öğretmenler için ücretsiz sınıf araçları: şans çarkı, geri sayım, grup oluşturucu, kelime avı, göz jimnastiği.',
+  },
+  '/araclar/sans-carki': { title: 'Şans Çarkı', description: 'Sınıfta rastgele öğrenci ya da soru seçmek için ücretsiz online şans çarkı.' },
+  '/araclar/geri-sayim': { title: 'Sınıf Geri Sayım Sayacı', description: 'Etkinlik ve sınav süresi için tam ekran ücretsiz geri sayım sayacı.' },
+  '/araclar/kac-ders-kaldi': { title: 'Kaç Ders Kaldı?', description: 'Dönem sonuna, tatile ya da karne gününe kaç ders ve gün kaldığını hesapla.' },
+  '/araclar/grup': { title: 'Grup Oluşturucu', description: 'Sınıf listesinden saniyeler içinde rastgele, dengeli gruplar oluştur.' },
+  '/araclar/kelime-avi': { title: 'Kelime Avı Oluşturucu', description: 'Kendi kelimelerinle yazdırılabilir kelime avı (bulmaca) hazırla.' },
+  '/araclar/goz-jimnastigi': { title: 'Göz Jimnastiği', description: 'Hızlı okuma ve odaklanma için ekranda göz jimnastiği egzersizleri.' },
+  '/okuma-kurdu': { title: 'Okuma Kurdu', description: 'Okunan kitapları kaydet, okuma alışkanlığı kazan, rozetler topla.' },
+  '/evraklar': { title: 'Öğretmen Evrakları', description: 'Yıllık planlar ve öğretmenlerin ihtiyaç duyduğu evraklar tek yerde.' },
+  '/okuma': { title: 'Sesli Okuma', description: 'Sınıf düzeyine uygun metinlerle sesli okuma, okuma hızı ve anlama çalışması.' },
+  '/okuma/gunun-okumasi': { title: 'Günün Okuması', description: 'Her gün yeni, kısa bir okuma metni ve anlama soruları.' },
+  '/giris': { title: 'Giriş Yap', description: 'OdivonSchool hesabına giriş yap.' },
+  '/kayit': { title: 'Ücretsiz Kayıt Ol', description: 'OdivonSchool’a ücretsiz kayıt ol: öğrenci, veli ve öğretmen hesapları.' },
+};
+
+/** Personal, per-session or admin pages: kept out of search results. */
+const NOINDEX_PREFIXES = [
+  '/panel', '/yonetim', '/ogretmen', '/test/', '/oyun/', '/canli/', '/duello', '/odev/',
+  '/odeme', '/tekrar', '/eposta-dogrula', '/defter-notlari/notlarim',
+];
+
+/**
+ * Per-route <title>, meta description, canonical, Open Graph and robots for
+ * the SPA, then the GA page_view (so GA sees the right title).
+ */
+@Injectable({ providedIn: 'root' })
+export class SeoService {
+  private doc = inject(DOCUMENT);
+  private title = inject(Title);
+  private meta = inject(Meta);
+  private router = inject(Router);
+  private analytics = inject(AnalyticsService);
+  private notebook = inject(NotebookService);
+  private library = inject(LibraryService);
+  private seq = 0;
+
+  init() {
+    this.router.events
+      .pipe(filter((e): e is NavigationEnd => e instanceof NavigationEnd))
+      .subscribe((e) => void this.update(e.urlAfterRedirects));
+  }
+
+  private async update(url: string) {
+    const run = ++this.seq;
+    const path = normalize(url);
+    const noindex = NOINDEX_PREFIXES.some(
+      (p) => path === p.replace(/\/$/, '') || path.startsWith(p.endsWith('/') ? p : p + '/'),
+    );
+    let page: PageSeo | null = PAGES[path] ?? null;
+    let notFound = false;
+
+    if (!page && !noindex) {
+      page = await this.dynamicPage(path);
+      if (run !== this.seq) return; // a newer navigation won
+      notFound = !page;
+    }
+
+    const title = notFound ? `Sayfa bulunamadı | ${SITE_NAME}` : !page ? DEFAULT_TITLE : page.title === DEFAULT_TITLE ? DEFAULT_TITLE : `${page.title} | ${SITE_NAME}`;
+    const description = page?.description ?? DEFAULT_DESCRIPTION;
+    const canonical = SITE_URL + (path === '/' ? '/' : path);
+
+    this.title.setTitle(title);
+    this.meta.updateTag({ name: 'description', content: description });
+    this.meta.updateTag({ name: 'robots', content: noindex || notFound ? 'noindex, nofollow' : 'index, follow' });
+    this.meta.updateTag({ property: 'og:title', content: title });
+    this.meta.updateTag({ property: 'og:description', content: description });
+    this.meta.updateTag({ property: 'og:url', content: canonical });
+    this.meta.updateTag({ name: 'twitter:title', content: title });
+    this.meta.updateTag({ name: 'twitter:description', content: description });
+    this.setCanonical(canonical);
+
+    this.analytics.pageView(title);
+  }
+
+  /** Defter notu / kütüphane kitabı pages take their title from the static JSON. */
+  private async dynamicPage(path: string): Promise<PageSeo | null> {
+    try {
+      let m = path.match(/^\/defter-notlari\/([^/]+)$/);
+      if (m) {
+        const slug = decodeURIComponent(m[1]);
+        const n = (await this.notebook.index()).find((x) => x.slug === slug);
+        if (!n) return null;
+        return {
+          title: `${n.title} — ${n.grade}. Sınıf ${n.subject} Defter Notu`,
+          description: clip(n.intro || `${n.grade}. sınıf ${n.subject} "${n.title}" teması özet defter notu.`),
+        };
+      }
+      m = path.match(/^\/kutuphane\/(\d+)$/);
+      if (m) {
+        const b = await this.library.book(Number(m[1]));
+        if (!b) return null;
+        return { title: b.title, description: `${b.title}: MEB ders kitabını OdivonSchool Akıllı Kütüphane’de oku.` };
+      }
+      m = path.match(/^\/okuma\/[^/]+$/);
+      if (m) return { title: 'Sesli Okuma Metni', description: PAGES['/okuma'].description };
+    } catch {}
+    return null;
+  }
+
+  private setCanonical(href: string) {
+    let link = this.doc.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!link) {
+      link = this.doc.createElement('link');
+      link.rel = 'canonical';
+      this.doc.head.appendChild(link);
+    }
+    link.href = href;
+  }
+}
+
+function normalize(url: string): string {
+  const p = url.split(/[?#]/)[0] || '/';
+  return p.length > 1 ? p.replace(/\/+$/, '') : '/';
+}
+
+function clip(s: string, max = 160): string {
+  return s.length <= max ? s : s.slice(0, max - 1).replace(/\s+\S*$/, '') + '…';
+}
