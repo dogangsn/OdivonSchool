@@ -1,12 +1,11 @@
 import { Routes } from '@angular/router';
 import { authGuard } from './core/guards/auth-guard';
-import { adminGuard } from './core/guards/admin-guard';
 import { teacherGuard } from './core/guards/teacher-guard';
 
 /**
- * Admin panel lives at /yonetim. Every route path ships in the JS bundle, so a
- * "secret" slug hides nothing; the Firestore rules are the security boundary
- * and adminGuard shows non-admins the 404 page.
+ * The owner console is a separate app (github.com/dogangsn/OdivonSchoolAdmin,
+ * environment.adminUrl) on the same Firebase project; Firestore rules are the
+ * security boundary for its admin-only reads and writes.
  */
 export const routes: Routes = [
   { path: '', loadComponent: () => import('./features/home/home').then(m => m.Home) },
@@ -257,43 +256,6 @@ export const routes: Routes = [
       {
         path: 'test/:categoryId/sonuc',
         loadComponent: () => import('./features/test-solve/result/result').then(m => m.Result),
-      },
-    ],
-  },
-
-  {
-    path: 'yonetim',
-    canActivate: [adminGuard],
-    children: [
-      { path: '', redirectTo: 'genel-bakis', pathMatch: 'full' },
-      {
-        path: 'genel-bakis',
-        loadComponent: () =>
-          import('./features/admin-panel/dashboard/dashboard').then(m => m.AdminDashboard),
-      },
-      {
-        path: 'aboneler',
-        loadComponent: () =>
-          import('./features/admin-panel/subscriber-list/subscriber-list').then(m => m.SubscriberList),
-      },
-      {
-        path: 'aboneler/:userId',
-        loadComponent: () =>
-          import('./features/admin-panel/subscriber-detail/subscriber-detail').then(
-            m => m.SubscriberDetail
-          ),
-      },
-      {
-        path: 'havuz',
-        loadComponent: () =>
-          import('./features/admin-panel/question-pool/question-pool').then((m) => m.QuestionPool),
-      },
-      {
-        path: 'sorular',
-        loadComponent: () =>
-          import('./features/admin-panel/question-review/question-review').then(
-            m => m.QuestionReview
-          ),
       },
     ],
   },

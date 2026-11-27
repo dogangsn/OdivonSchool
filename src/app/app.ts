@@ -1,3 +1,4 @@
+import { environment } from '../environments/environment';
 import { Component, computed, inject, signal } from '@angular/core';
 import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
@@ -26,8 +27,9 @@ export class App {
   showBell = computed(() => isStudent(this.appUser()));
   showGames = computed(() => canPlayGames(this.appUser()));
   readonly roleLabel = roleLabel;
+  readonly adminUrl = environment.adminUrl;
 
-  /** An admin can suspend an account from /yonetim; admins themselves are never locked out. */
+  /** An admin can suspend an account from the admin console; admins themselves are never locked out. */
   suspended = computed(() => {
     const u = this.appUser();
     return !!u?.suspended && u.role !== 'admin';

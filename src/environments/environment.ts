@@ -22,4 +22,6 @@ export const environment = {
    * After deploying functions: https://us-central1-odivonschool.cloudfunctions.net/kitapPdf
    */
   libraryProxyUrl: '',
+  /** Ayrı yönetim paneli (OdivonSchoolAdmin), yöneticilere üst menüde bağlantı olarak gösterilir. */
+  adminUrl: 'https://odivon-school-admin.web.app',
 };

@@ -4,7 +4,7 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { AuthService } from '../../core/services/auth';
 import { isTeacher } from '../../models/user';
 
-/** Shown for any address the app doesn't know (and for /yonetim to non-admins). */
+/** Shown for any address the app doesn't know. */
 @Component({
   selector: 'app-not-found',
   imports: [RouterLink],

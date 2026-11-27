@@ -61,7 +61,7 @@ const PAGES: Record<string, PageSeo> = {
 
 /** Personal, per-session or admin pages: kept out of search results. */
 const NOINDEX_PREFIXES = [
-  '/panel', '/yonetim', '/ogretmen', '/test/', '/oyun/', '/canli/', '/duello', '/odev/',
+  '/panel', '/ogretmen', '/test/', '/oyun/', '/canli/', '/duello', '/odev/',
   '/odeme', '/tekrar', '/eposta-dogrula', '/defter-notlari/notlarim',
 ];
 

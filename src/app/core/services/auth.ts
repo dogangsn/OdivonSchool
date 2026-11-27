@@ -82,7 +82,7 @@ export class AuthService {
   private lastSeenUid: string | null = null;
 
   /**
-   * "Aktif kullanıcı" metrics in /yonetim: once per tab, refresh lastSeenAt
+   * "Aktif kullanıcı" metrics in the admin console: once per tab, refresh lastSeenAt
    * when it is older than 6 hours.
    */
   private stampLastSeen(uid: string, u: AppUser | undefined) {

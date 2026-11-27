@@ -1,6 +1,6 @@
 /**
  * Shared Gemini prompt for generating curriculum-aligned questions.
- * Keep in sync with buildPrompt() in src/app/core/services/ai-generator.ts.
+ * Keep in sync with src/app/core/question-prompt.ts in the OdivonSchoolAdmin repo (Soru Onayı page).
  *
  * Rules come from the MEB "Çoktan Seçmeli Soru Yazım Kılavuzu"
  * (https://tymm.meb.gov.tr/upload/kilavuz/coktan-secmeli-soru-yazim-kilavuzu.pdf).
