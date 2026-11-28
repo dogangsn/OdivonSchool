@@ -58,7 +58,7 @@ export class BookReader implements OnDestroy {
 
   book = signal<LibraryBook | null>(null);
   status = signal<'loading' | 'ready' | 'blocked' | 'missing' | 'error'>('loading');
-  loadNote = signal('Kitap MEB sunucusundan açılıyor...');
+  loadNote = signal('Kitap açılıyor...');
   pageCount = signal(0);
   /** 1-based page the reader is on (left page of a spread counts as its pair). */
   page = signal(1);
@@ -77,6 +77,8 @@ export class BookReader implements OnDestroy {
   pageH = signal(594);
 
   private pdf: PDFDocumentProxy | null = null;
+  /** Set when the book is on our server as page images (no pdf.js needed). */
+  private pageUrl: ((page: number) => string) | null = null;
   private aspect = 0.707;
   private rendering = new Set<number>();
   private queue: number[] = [];
@@ -133,23 +135,52 @@ export class BookReader implements OnDestroy {
     this.book.set(book);
     document.title = `${book.title} | Akıllı Kütüphane`;
 
+    if (await this.loadPages(book)) return;
+    if (this.destroyed) return;
+
     const sources = this.library.pdfSources(book);
     for (const [i, url] of sources.entries()) {
-      if (i > 0) this.loadNote.set('MEB bağlantısı yanıt vermedi, yedek yoldan deneniyor...');
+      if (i > 0) this.loadNote.set('Bağlantı yanıt vermedi, yedek yoldan deneniyor...');
       if (await this.loadPdf({ url })) return;
       if (this.destroyed) return;
     }
     this.status.set('blocked');
   }
 
-  /** Reader picked a PDF they downloaded from MEB; it stays on their device. */
-  async openLocalFile(event: Event) {
-    const file = (event.target as HTMLInputElement).files?.[0];
-    if (!file) return;
-    this.status.set('loading');
-    this.loadNote.set('Seçtiğin PDF açılıyor...');
-    const data = new Uint8Array(await file.arrayBuffer());
-    if (!(await this.loadPdf({ data }))) this.status.set('error');
+  /** Our own copy: every page is a ready image, so pages open instantly. */
+  private async loadPages(book: LibraryBook): Promise<boolean> {
+    const pages = await this.library.pages(book.id);
+    if (!pages || this.destroyed) return false;
+    const first = await this.preload(pages.url(1));
+    if (!first || this.destroyed) return false;
+    this.resetPdf();
+    this.pageUrl = pages.url;
+    this.aspect = pages.info.width / pages.info.height;
+    this.pageCount.set(pages.info.pages);
+    this.images.set({ 1: pages.url(1) });
+    await this.restoreProgress();
+    this.status.set('ready');
+    setTimeout(() => {
+      if (window.innerWidth <= 640) this.shellRef()?.nativeElement.scrollIntoView({ block: 'start' });
+      this.observeSize();
+    });
+    return true;
+  }
+
+  /** Loads and decodes an image so a turning leaf never shows a blank face. */
+  private preload(url: string): Promise<boolean> {
+    return new Promise((resolve) => {
+      const img = new Image();
+      img.decoding = 'async';
+      img.onload = () => {
+        (img.decode?.() ?? Promise.resolve()).then(
+          () => resolve(true),
+          () => resolve(true),
+        );
+      };
+      img.onerror = () => resolve(false);
+      img.src = url;
+    });
   }
 
   private async loadPdf(src: { url?: string; data?: Uint8Array }): Promise<boolean> {
@@ -200,7 +231,7 @@ export class BookReader implements OnDestroy {
   }
 
   private resetPdf() {
-    for (const url of Object.values(this.images())) URL.revokeObjectURL(url);
+    for (const url of Object.values(this.images())) if (url.startsWith('blob:')) URL.revokeObjectURL(url);
     this.images.set({});
     this.queue = [];
     this.rendering.clear();
@@ -232,6 +263,10 @@ export class BookReader implements OnDestroy {
     this.pageH.set(Math.floor(w / this.aspect));
 
     // Render sharp enough for the zoom view; re-render only if pages grow a lot.
+    if (this.pageUrl) {
+      this.prefetch();
+      return;
+    }
     const want = Math.min(2000, Math.ceil(w * Math.min(window.devicePixelRatio || 1, 2) * 1.5));
     if (want > this.renderWidth * 1.25) {
       this.renderWidth = want;
@@ -268,7 +303,7 @@ export class BookReader implements OnDestroy {
       .sort((a, b) => Math.abs(b - p) - Math.abs(a - p))
       .slice(0, keys.length - 24)
       .forEach((k) => {
-        URL.revokeObjectURL(next[k]);
+        if (next[k].startsWith('blob:')) URL.revokeObjectURL(next[k]);
         delete next[k];
       });
     this.images.set(next);
@@ -278,7 +313,7 @@ export class BookReader implements OnDestroy {
     if (this.pumping) return;
     this.pumping = true;
     try {
-      while (this.queue.length && this.pdf && !this.destroyed) {
+      while (this.queue.length && (this.pdf || this.pageUrl) && !this.destroyed) {
         const num = this.queue.shift()!;
         if (this.images()[num] || this.rendering.has(num)) continue;
         this.rendering.add(num);
@@ -297,6 +332,11 @@ export class BookReader implements OnDestroy {
   }
 
   private async renderPage(num: number): Promise<string | null> {
+    const pageUrl = this.pageUrl;
+    if (pageUrl) {
+      const url = pageUrl(num);
+      return (await this.preload(url)) && pageUrl === this.pageUrl ? url : null;
+    }
     const pdf = this.pdf;
     if (!pdf) return null;
     const page = await pdf.getPage(num);

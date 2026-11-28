@@ -1,0 +1,24 @@
+{
+  "hosting": {
+    "site": "odivon-kitap",
+    "public": "kitap-site",
+    "ignore": ["**/.*", "**/*.tmp/**"],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          { "key": "Access-Control-Allow-Origin", "value": "*" },
+          { "key": "X-Robots-Tag", "value": "noindex" }
+        ]
+      },
+      {
+        "source": "**/*.webp",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, immutable" }]
+      },
+      {
+        "source": "**/*.json",
+        "headers": [{ "key": "Cache-Control", "value": "public, max-age=300" }]
+      }
+    ]
+  }
+}
