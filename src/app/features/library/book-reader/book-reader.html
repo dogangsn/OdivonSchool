@@ -6,7 +6,7 @@
         <span class="br-title-icon" [style.background]="cover(b.subject)">{{ icon(b.subject) }}</span>
         <div>
           <strong>{{ b.title }}</strong>
-          <small>{{ b.grade }}. Sınıf · {{ b.subject }}@if (pageCount()) { · {{ pageCount() }} sayfa }</small>
+          <small>{{ b.grade }}. Sınıf · {{ b.subject }}@if (pageCount()) { · {{ pageCount() }} sayfa } · Kaynak: MEB</small>
         </div>
       </div>
       <div class="br-tools">
@@ -19,7 +19,6 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
           </button>
         }
-        <a class="br-tool wide" [href]="b.pageUrl" target="_blank" rel="noopener" title="MEB sayfasında aç">MEB ↗</a>
       </div>
     }
   </header>
@@ -47,21 +46,11 @@
       @if (book(); as b) {
         <div class="br-message br-blocked">
           <span class="br-blocked-cover" [style.background]="cover(b.subject)">{{ icon(b.subject) }}</span>
-          <h2>Bu kitap MEB'in sitesinden doğrudan açılamadı</h2>
-          <p>MEB'in sunucusu kitabın başka bir siteden okunmasına şu an izin vermiyor. Kitabı MEB'in kendi sayfasında açabilir ya da PDF'i indirip burada sayfa çevirerek okuyabilirsin.</p>
+          <h2>Bu kitap kütüphanemize henüz eklenmedi</h2>
+          <p>Kitapları MEB'den alıp sayfa sayfa sistemimize yüklüyoruz. Bu kitap hazır olduğunda burada sayfa çevirerek okuyabileceksin.</p>
           <div class="br-blocked-actions">
-            @if (b.pdfUrl) {
-              <a class="btn primary" [href]="b.pdfUrl" target="_blank" rel="noopener">PDF'i MEB'de aç ↗</a>
-            }
-            @if (b.interactiveUrl) {
-              <a class="btn outline" [href]="b.interactiveUrl" target="_blank" rel="noopener">Etkileşimli kitap ↗</a>
-            }
-            <label class="btn outline br-file">
-              📂 İndirdiğim PDF'i aç
-              <input type="file" accept="application/pdf,.pdf" (change)="openLocalFile($event)" />
-            </label>
+            <a routerLink="/kutuphane" class="btn primary">Diğer kitaplara göz at</a>
           </div>
-          <small>Seçtiğin dosya yalnızca senin cihazında açılır, hiçbir yere yüklenmez.</small>
         </div>
       }
     }

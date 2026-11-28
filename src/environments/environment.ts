@@ -22,6 +22,12 @@ export const environment = {
    * After deploying functions: https://us-central1-odivonschool.cloudfunctions.net/kitapPdf
    */
   libraryProxyUrl: '',
+  /**
+   * Akıllı Kütüphane: MEB kitaplarının sayfa resimleri (WebP) bu sitede durur.
+   * .github/workflows/kutuphane.yml PDF'leri MEB'den alıp buraya yükler.
+   * Okuyucu kitabı önce buradan açar; yoksa MEB PDF'ine döner.
+   */
+  libraryPagesUrl: 'https://odivon-kitap.web.app',
   /** Ayrı yönetim paneli (OdivonSchoolAdmin), yöneticilere üst menüde bağlantı olarak gösterilir. */
   adminUrl: 'https://odivon-school-admin.web.app',
 };

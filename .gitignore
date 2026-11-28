@@ -58,3 +58,5 @@ public/defter/
 
 # SEO: sitemap her build’de üretilir (scripts/build-sitemap.js)
 public/sitemap.xml
+kitap-site/
+__pycache__/

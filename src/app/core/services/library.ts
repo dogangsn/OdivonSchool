@@ -37,17 +37,27 @@ export interface BookProgress {
   updatedAt: number;
 }
 
+/** One book in <libraryPagesUrl>/index.json: its pages as images on our server. */
+export interface BookPages {
+  pages: number;
+  width: number;
+  height: number;
+  ext: string;
+}
+
 const LOCAL_KEY = 'odivon.library.progress';
 
 /**
- * Akıllı Kütüphane. Books stay on MEB's servers (tymm.meb.gov.tr); we keep
- * only the catalog. Progress is saved per user in Firestore so "kaldığın
+ * Akıllı Kütüphane. MEB's PDFs are turned into page images on our own
+ * Hosting site (libraryPagesUrl) so the reader never sends students to MEB;
+ * MEB's PDF is only a fallback for books not mirrored yet. Progress is saved per user in Firestore so "kaldığın
  * sayfadan devam" works across devices, and in localStorage for guests.
  */
 @Injectable({ providedIn: 'root' })
 export class LibraryService {
   private firestore = inject(Firestore);
   private catalogPromise: Promise<LibraryBook[]> | null = null;
+  private pagesPromise: Promise<Record<string, BookPages>> | null = null;
 
   catalog(): Promise<LibraryBook[]> {
     this.catalogPromise ??= fetch('/kutuphane/kitaplar.json')
@@ -64,6 +74,24 @@ export class LibraryService {
 
   async book(id: number): Promise<LibraryBook | null> {
     return (await this.catalog()).find((b) => b.id === id) ?? null;
+  }
+
+  /**
+   * The book's pages on our own server (WebP images made from MEB's PDF by
+   * scripts/kutuphane-sayfalar.py), or null when this book is not there yet.
+   */
+  async pages(bookId: number): Promise<{ info: BookPages; url: (page: number) => string } | null> {
+    const base = environment.libraryPagesUrl;
+    if (!base) return null;
+    this.pagesPromise ??= fetch(`${base}/index.json`)
+      .then((res) => (res.ok ? (res.json() as Promise<Record<string, BookPages>>) : {}))
+      .catch(() => {
+        this.pagesPromise = null;
+        return {};
+      });
+    const info = (await this.pagesPromise)[String(bookId)];
+    if (!info?.pages) return null;
+    return { info, url: (page) => `${base}/${bookId}/${page}.${info.ext}` };
   }
 
   /**

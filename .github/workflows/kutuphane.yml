@@ -1,0 +1,70 @@
+name: Kütüphane kitaplarını sisteme al
+
+# MEB ders kitaplarının PDF'lerini indirir, sayfaları WebP resimlerine çevirir
+# ve ayrı Hosting sitesine (odivon-kitap.web.app) yükler. /kutuphane okuyucusu
+# kitabı oradan sayfa çevirerek gösterir; öğrenci MEB'e yönlendirilmez.
+# Katalog (public/kutuphane/kitaplar.json) değişince kendiliğinden çalışır.
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Yalnızca bu kitap id leri (virgülle). Boş = hepsi'
+        required: false
+        default: ''
+  push:
+    branches: [master]
+    paths:
+      - public/kutuphane/kitaplar.json
+      - scripts/kutuphane-sayfalar.py
+      - firebase.kitap.json
+      - .github/workflows/kutuphane.yml
+
+concurrency:
+  group: kutuphane-sayfalar
+  cancel-in-progress: false
+
+jobs:
+  sayfalar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      SITE: odivon-kitap
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Araçlar
+        run: sudo apt-get update -q && sudo apt-get install -y -q poppler-utils python3-pil
+      # Daha önce çevrilmiş kitaplar önbellekten gelir; yalnızca yeniler işlenir.
+      - uses: actions/cache/restore@v4
+        with:
+          path: kitap-site
+          key: kutuphane-sayfalar-v1-${{ github.run_id }}
+          restore-keys: kutuphane-sayfalar-v1-
+      - name: MEB'den indir ve sayfalara çevir
+        run: python3 scripts/kutuphane-sayfalar.py kitap-site --only "${{ github.event.inputs.only }}"
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: kitap-site
+          key: kutuphane-sayfalar-v1-${{ github.run_id }}
+      - name: Özet
+        run: |
+          echo "Kitap sayısı: $(ls -d kitap-site/*/ | wc -l)"
+          du -sh kitap-site
+      - name: Authenticate to Google Cloud
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/85105551551/locations/global/workloadIdentityPools/github-actions/providers/github
+          service_account: github-deploy@odivonschool.iam.gserviceaccount.com
+      - name: Hosting sitesini oluştur (ilk sefer)
+        run: |
+          if ! npx -y firebase-tools@13 hosting:sites:get "$SITE" --project odivonschool >/dev/null 2>&1; then
+            npx -y firebase-tools@13 hosting:sites:create "$SITE" --project odivonschool --non-interactive
+          fi
+      - name: Yayınla
+        run: npx -y firebase-tools@13 deploy --config firebase.kitap.json --only hosting --project odivonschool --non-interactive --force

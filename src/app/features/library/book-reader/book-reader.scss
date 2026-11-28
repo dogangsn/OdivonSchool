@@ -172,17 +172,6 @@
   gap: 10px;
 }
 
-.br-file {
-  position: relative;
-  cursor: pointer;
-
-  input {
-    position: absolute;
-    inset: 0;
-    opacity: 0;
-    cursor: pointer;
-  }
-}
 
 .br-spinner {
   width: 36px;
