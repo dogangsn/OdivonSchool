@@ -89,6 +89,66 @@ export const READING_QUESTIONS: Record<string, ComprehensionQuestion[]> = {
     { q: 'Işık yanınca ne oldu?', options: ['Herkes alkışladı', 'Sigorta attı', 'Limonlar çürüdü'], answer: 0 },
     { q: 'Metnin son cümlesine göre kim küçük bir bilim insanıdır?', options: ['Yalnızca öğretmenler', 'Deneyi kazananlar', 'Merak eden ve deneyen herkes'], answer: 2 },
   ],
+  'pazar-yeri': [
+    { q: 'Anne ile çocuk nereye gitti?', options: ['Pazara', 'Okula', 'Parka'], answer: 0 },
+    { q: 'Annem hangi meyveyi aldı?', options: ['Armut', 'Kırmızı elma', 'Muz'], answer: 1 },
+    { q: 'Çocuk ne taşıdı?', options: ['Çantayı', 'Topu', 'Sepeti'], answer: 2 },
+  ],
+  'benim-fidanim': [
+    { q: 'Fidanı kim verdi?', options: ['Dedem', 'Annem', 'Öğretmenim'], answer: 0 },
+    { q: 'Fidana her gün ne verildi?', options: ['Süt', 'Su', 'Toprak'], answer: 1 },
+    { q: 'Fidanın adı ne oldu?', options: ['Mavi', 'Minik', 'Yeşil'], answer: 2 },
+  ],
+  'kayip-eldiven': [
+    { q: 'Ali neyini kaybetti?', options: ['Kalemini', 'Eldivenini', 'Şapkasını'], answer: 1 },
+    { q: 'Eldiveni kim getirdi?', options: ['Annesi', 'Arkadaşı', 'Öğretmen'], answer: 2 },
+    { q: 'Eldiven bulununca Ali ne hissetti?', options: ['Çok sevindi', 'Kızdı', 'Ağladı'], answer: 0 },
+  ],
+  'ari-ile-kelebek': [
+    { q: 'Arı ile kelebek nerede karşılaştı?', options: ['Ormanda', 'Çiçek bahçesinde', 'Göl kenarında'], answer: 1 },
+    { q: 'Arı neden çok çalışıyordu?', options: ['Kış gelince bal yemek için', 'Oyun oynamak için', 'Yarışma için'], answer: 0 },
+    { q: 'Kelebek sonunda ne yapmaya karar verdi?', options: ['Uyumaya', 'Uçup gitmeye', 'Arıya yardım etmeye'], answer: 2 },
+  ],
+  'sinif-panomuz': [
+    { q: 'Panonun başlığını kim yazdı?', options: ['Ece', 'Mert', 'Öğretmen'], answer: 1 },
+    { q: 'Anlatıcı panoya ne yaptı?', options: ['Renkli kâğıttan çiçekler', 'Resimler', 'Başlık'], answer: 0 },
+    { q: 'Metne göre birlikte çalışınca işler nasıl olur?', options: ['Zor ve sıkıcı', 'Uzun ve yorucu', 'Kolay ve eğlenceli'], answer: 2 },
+  ],
+  'kar-tatili': [
+    { q: 'Okullar neden tatil oldu?', options: ['Kar yağdığı için', 'Bayram olduğu için', 'Yaz geldiği için'], answer: 0 },
+    { q: 'Kardeşler bahçede ne yaptı?', options: ['Kardan adam', 'Kardan kale', 'Kızak'], answer: 1 },
+    { q: 'Akşam ne içtiler?', options: ['Süt', 'Meyve suyu', 'Sıcak çorba'], answer: 2 },
+  ],
+  'kuslarin-yuvasi': [
+    { q: 'Serçeler yuvayı nereye yaptı?', options: ['Ağacın tepesine', 'Saksının arkasına', 'Çatıya'], answer: 1 },
+    { q: 'Anne neden balkonu kullanmamalarını istedi?', options: ['Kuşları korkutmamak için', 'Balkon kirli olduğu için', 'Hava soğuk olduğu için'], answer: 0 },
+    { q: 'Anlatıcı sonunda neyi öğrendi?', options: ['Kuşların hızlı uçtuğunu', 'Serçelerin şarkı söylediğini', 'Doğanın sabırlı olduğunu'], answer: 2 },
+  ],
+  'dedemin-radyosu': [
+    { q: 'Dedemin radyosu neyden yapılmış?', options: ['Plastikten', 'Ahşaptan', 'Camdan'], answer: 1 },
+    { q: 'Eskiden aile akşamları nerede toplanırmış?', options: ['Radyonun başında', 'Bahçede', 'Mutfakta'], answer: 0 },
+    { q: 'Anlatıcı dedesine ne gösterdi?', options: ['Eski bir türküyü', 'Ödevini', 'Tabletindeki fotoğraflarını'], answer: 2 },
+  ],
+  'su-damlasinin-yolculugu': [
+    { q: 'Damlayı ne ısıttı?', options: ['Güneş', 'Rüzgâr', 'Ateş'], answer: 0 },
+    { q: 'Damla buhar olunca ne oluşturdu?', options: ['Bir gölü', 'Bir bulutu', 'Bir dağı'], answer: 1 },
+    { q: 'Hava soğuyunca damla ne oldu?', options: ['Buz', 'Buhar', 'Yağmur'], answer: 2 },
+  ],
+  'cocuk-meclisi': [
+    { q: 'Zeynep ne önerdi?', options: ['Oyun turnuvası', 'Bir kitap kulübesi', 'Yeni bir kantin'], answer: 1 },
+    { q: 'Oylar nasıl kullanıldı?', options: ['Gizlice sandığa atılarak', 'El kaldırarak', 'Bağırarak'], answer: 0 },
+    { q: 'Seçimden sonra Emre ne yaptı?', options: ['Sınıftan çıktı', 'Küstü', 'Zeynep\'i ilk tebrik etti'], answer: 2 },
+  ],
+  'buyuk-annemin-kilimi': [
+    { q: 'Yıldız deseni neyi anlatıyormuş?', options: ['Gücü', 'Anneliği', 'Mutluluğu'], answer: 2 },
+    { q: 'Büyükanne desenleri kimden öğrenmiş?', options: ['Kendi annesinden', 'Öğretmeninden', 'Bir kitaptan'], answer: 0 },
+    { q: 'Metne göre kilim nedir?', options: ['Sadece bir halı', 'Nesilden nesile aktarılan bir hikâye', 'Bir oyuncak'], answer: 1 },
+  ],
+  'ruzgar-enerjisi': [
+    { q: 'Tepelerdeki beyaz pervaneler neydi?', options: ['Rüzgâr türbinleri', 'Uçaklar', 'Değirmenler'], answer: 0 },
+    { q: 'Rüzgâr neden tükenmezmiş?', options: ['Denizden geldiği için', 'Güneş havayı ısıttığı için oluştuğundan', 'Dağlarda yaşadığı için'], answer: 1 },
+    { q: 'Öğretmen sınıfa ne yapmayı önerdi?', options: ['Bir gezi', 'Bir resim sergisi', 'Küçük bir rüzgâr gülü'], answer: 2 },
+  ],
 };
 
 export function questionsFor(textId: string): ComprehensionQuestion[] {

@@ -1,5 +1,5 @@
 /**
- * Sesli Okuma Koçu: short original passages for 1-4. sınıf, four per grade.
+ * Sesli Okuma Koçu: short original passages for 1-4. sınıf, seven per grade (one for every day of the week).
  * Written for this app (not taken from textbooks). Grade 1 keeps sentences
  * very short with common syllable patterns; later grades grow longer.
  */
@@ -224,6 +224,90 @@ export const READING_TEXTS: ReadingText[] = [
       'Işık yanınca sınıftaki herkes alkışladı. Ziyaretçilere limonun içindeki asidin elektrik akımı oluşturmaya yardım ettiğini anlattık. ' +
       'Yan masadaki grup ise sirke ve karbonatla bir yanardağ yaptı. Köpükler taşınca küçük kardeşler kahkahalarla güldü. ' +
       'Günün sonunda hepimiz bir şey öğrendik: Merak eden ve deneyen herkes küçük bir bilim insanıdır.',
+  },
+  {
+    id: 'pazar-yeri',
+    grade: 1,
+    title: 'Pazar Yeri',
+    emoji: '🍅',
+    text: 'Annem ile pazara gittik. Pazarda elma, armut ve domates vardı. Annem kırmızı elma aldı. Ben de sepeti taşıdım.',
+  },
+  {
+    id: 'benim-fidanim',
+    grade: 1,
+    title: 'Benim Fidanım',
+    emoji: '🌱',
+    text: 'Dedem bana bir fidan verdi. Fidanı bahçeye diktik. Her gün su verdim. Fidan yavaş yavaş büyüdü. Ona Yeşil adını verdim.',
+  },
+  {
+    id: 'kayip-eldiven',
+    grade: 1,
+    title: 'Kayıp Eldiven',
+    emoji: '🧤',
+    text: 'Ali okulda eldivenini kaybetti. Sınıfa baktı. Bahçeye baktı. Eldiven yoktu. Sonra öğretmen eldiveni getirdi. Ali çok sevindi.',
+  },
+  {
+    id: 'ari-ile-kelebek',
+    grade: 2,
+    title: 'Arı ile Kelebek',
+    emoji: '🦋',
+    text: 'Bir sabah çiçek bahçesinde bir arı ile bir kelebek karşılaştı. Kelebek, "Ne kadar çok çalışıyorsun!" dedi. Arı gülümsedi: "Kış gelince bal yiyeceğiz. Şimdi çalışmazsam aç kalırız." Kelebek bunu duyunca düşündü. O gün arıya yardım etmeye karar verdi.',
+  },
+  {
+    id: 'sinif-panomuz',
+    grade: 2,
+    title: 'Sınıf Panomuz',
+    emoji: '📌',
+    text: 'Öğretmenimiz sınıf panosunu birlikte hazırlamamızı istedi. Ece resimler çizdi. Mert güzel yazısıyla başlık yazdı. Ben de renkli kâğıtlardan çiçekler kestim. Pano bitince herkes çok beğendi. Birlikte çalışınca işler hem kolay hem eğlenceli oluyor.',
+  },
+  {
+    id: 'kar-tatili',
+    grade: 2,
+    title: 'Kar Tatili',
+    emoji: '❄️',
+    text: 'Sabah uyandığımda her yer bembeyazdı. Gece boyunca kar yağmıştı. Okullar tatil olmuştu. Kardeşimle hemen kalın giysilerimizi giydik. Bahçede kardan bir kale yaptık. Annem pencereden bize el salladı. Akşam sıcak bir çorba içtik ve kartopu oyununu anlattık.',
+  },
+  {
+    id: 'kuslarin-yuvasi',
+    grade: 3,
+    title: 'Kuşların Yuvası',
+    emoji: '🐦',
+    text: 'Balkonumuzdaki saksının arkasına iki serçe yuva yapmaya başladı. Ağızlarında küçük dallar ve tüyler taşıyorlardı. Annem onları korkutmamak için balkonu bir süre kullanmamamızı söyledi. Birkaç hafta sonra yuvadan cıvıltılar gelmeye başladı. Yavru kuşlar ağızlarını kocaman açıp yiyecek bekliyordu. Anne ve baba serçe gün boyu böcek taşıdı. Bir sabah yavrular ilk kez uçmayı denedi. O gün doğanın ne kadar sabırlı olduğunu öğrendim.',
+  },
+  {
+    id: 'dedemin-radyosu',
+    grade: 3,
+    title: 'Dedemin Radyosu',
+    emoji: '📻',
+    text: 'Dedemin rafında eski, ahşap bir radyo duruyor. Dedem çocukken haberleri ve masalları bu radyodan dinlermiş. O zamanlar evlerde televizyon yokmuş. Bütün aile akşamları radyonun başında toplanırmış. Bir gün dedem radyoyu açtı ve bana eski bir türkü dinletti. Sesi biraz cızırtılıydı ama çok güzeldi. Ben de ona tabletimden fotoğraflarımı gösterdim. İkimiz de birbirimizin dünyasına şaşırdık ve çok güldük.',
+  },
+  {
+    id: 'su-damlasinin-yolculugu',
+    grade: 3,
+    title: 'Su Damlasının Yolculuğu',
+    emoji: '💧',
+    text: 'Minik bir su damlası denizde yaşıyordu. Güneş onu ısıtınca hafifledi ve buhar olup gökyüzüne yükseldi. Orada başka damlalarla birleşerek bir bulut oldu. Rüzgâr bulutu dağlara taşıdı. Hava soğuyunca damla yağmur olarak toprağa düştü. Bir derenin içinde kayalardan atlayarak yeniden denize doğru aktı. Denize ulaşınca eski arkadaşlarını buldu. Damla gülümsedi. Biliyordu ki güneş yine doğacak ve yolculuğu hiç bitmeyecekti.',
+  },
+  {
+    id: 'cocuk-meclisi',
+    grade: 4,
+    title: 'Çocuk Meclisi',
+    emoji: '🗳️',
+    text: 'Okulumuzda bu yıl ilk kez çocuk meclisi seçimi yapıldı. Her sınıf bir temsilci seçti. Bizim sınıfta üç aday vardı. Adaylar sınıfın önüne çıkıp neler yapmak istediklerini anlattı. Zeynep okul bahçesine bir kitap kulübesi kurmayı önerdi. Emre teneffüslerde oyun turnuvaları düzenlemek istiyordu. Üçüncü aday Can ise sınıfları daha temiz tutmak için bir nöbet çizelgesi hazırlamayı anlattı. Herkes adayları dikkatle dinledi ve sorular sordu. Oylar gizlice sandığa atıldı. Sayım bitince Zeynep seçildi. Emre, Zeynep\'i ilk tebrik eden kişi oldu. O gün demokrasinin sadece kazanmak değil, birbirimize saygı göstermek olduğunu anladık.',
+  },
+  {
+    id: 'buyuk-annemin-kilimi',
+    grade: 4,
+    title: 'Büyükannemin Kilimi',
+    emoji: '🧶',
+    text: 'Yaz tatilinde köye, büyükannemin yanına gittim. Evin ortasında büyük bir dokuma tezgâhı vardı. Büyükannem bana kilimdeki desenleri tek tek anlattı. Koç boynuzu deseni gücü, el-belinde deseni anneliği, yıldız deseni ise mutluluğu anlatıyormuş. Bu desenleri ona kendi annesi öğretmiş, annesine de büyükannesi. Kilimin renkleri de bitkilerden elde ediliyormuş. Kırmızı rengi kökboyadan, sarı rengi ise papatyadan çıkarıyorlarmış. Bana da bir sıra dokumayı gösterdi. İplikleri sıkıştırırken parmaklarım yoruldu ama çok heyecanlandım. Artık biliyorum: Bir kilim sadece yere serilen bir halı değil, nesilden nesile aktarılan bir hikâyedir.',
+  },
+  {
+    id: 'ruzgar-enerjisi',
+    grade: 4,
+    title: 'Rüzgâr Gülleri',
+    emoji: '🌬️',
+    text: 'Ailemle Çanakkale\'ye giderken tepelerde dev beyaz pervaneler gördük. Babam bunların rüzgâr türbini olduğunu söyledi. Rüzgâr pervaneleri döndürünce içlerindeki makineler elektrik üretiyormuş. Ben de "Rüzgâr bitmez mi?" diye sordum. Babam rüzgârın Güneş\'in havayı ısıtmasıyla oluştuğunu, bu yüzden tükenmeyeceğini anlattı. Ayrıca bu türbinler kömür ya da petrol yakmadığı için havayı kirletmiyormuş. Türbinlerin neden hep tepelere kurulduğunu da sordum. Babam yüksek yerlerde rüzgârın daha güçlü ve düzenli estiğini söyledi. Okula dönünce arkadaşlarıma yenilenebilir enerjiyi anlattım. Öğretmenimiz de sınıfça küçük bir rüzgâr gülü yapmamızı önerdi.',
   },
 ];
 

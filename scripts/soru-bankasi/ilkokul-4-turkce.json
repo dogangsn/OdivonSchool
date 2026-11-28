@@ -1,0 +1,980 @@
+{
+ "ilkokul-4-turkce-t1": [
+  {
+   "o": "T.D.4.2",
+   "d": 2,
+   "q": "Öğretmen \"Vefa\" başlıklı bir hikâye okumadan önce tahtaya, yaşlı bir adamı ziyaret eden çocukların resmini astı. Bu görsele göre hikâyenin konusu ne olabilir?",
+   "s": [
+    "İyiliği unutmayıp yaşlılara değer vermek",
+    "Bir futbol turnuvası",
+    "Bir hırsızlık olayı",
+    "Uzaya yolculuk"
+   ],
+   "a": 0,
+   "e": "Görsel ve başlık birlikte bize ipucu verir. Vefa, iyiliği ve dostluğu unutmamaktır; çocukların yaşlıyı ziyareti de buna uygundur."
+  },
+  {
+   "o": "T.D.4.3",
+   "d": 2,
+   "q": "Dinlenen metin: \"Kaan, kantinde fazladan para üstü verildiğini fark etti. Geri dönüp parayı kantinciye teslim etti. Kantinci ona teşekkür etti.\" Bu metnin ana fikri nedir?",
+   "s": [
+    "Dürüstlük, kimse görmese de doğruyu yapmaktır.",
+    "Kantinde alışveriş yapılır.",
+    "Para üstü sayılmalıdır.",
+    "Kantinciler naziktir."
+   ],
+   "a": 0,
+   "e": "Kaan kimse fark etmese de fazla parayı geri vermiştir. Metnin vermek istediği temel düşünce dürüstlüğün önemidir."
+  },
+  {
+   "o": "T.K.4.2",
+   "d": 2,
+   "q": "\"Sabır\" erdemini anlatacak olan Zehra, konuşmasını kendi yaşantısıyla desteklemek istiyor. Hangi cümle buna uygundur?",
+   "s": [
+    "\"Geçen yıl yapbozumu bitirmek için günlerce uğraştım ve sonunda tamamladım.\"",
+    "\"Sabır güzel bir sözcüktür.\"",
+    "\"Sabır ile ilgili bir kitap var.\"",
+    "\"Herkes sabırlıdır.\""
+   ],
+   "a": 0,
+   "e": "Konuşmada içerik oluştururken kendi yaşantılarımızdan örnek vermek anlattığımızı somutlaştırır."
+  },
+  {
+   "o": "T.K.4.3",
+   "d": 2,
+   "q": "Hangi cümle anlaşılır ve dil bilgisi kurallarına uygun bir konuşma cümlesidir?",
+   "s": [
+    "\"Yardımlaşma insanları birbirine yaklaştırır.\"",
+    "\"Yardımlaşma birbirine insanları yaklaştırır mı ki işte.\"",
+    "\"İnsanlar şey, yardım, yaklaşır.\"",
+    "\"Yaklaştırır yardımlaşma, insanları.\""
+   ],
+   "a": 0,
+   "e": "Konuşurken anlamı açık, sözcükleri doğru sırada ve gereksiz sözcük içermeyen cümleler kurarız."
+  },
+  {
+   "o": "T.O.4.1",
+   "d": 2,
+   "q": "\"Eyvah, kütüphane kitabını otobüste unuttum!\" cümlesi nasıl okunmalıdır?",
+   "s": [
+    "Telaş ve şaşkınlık bildiren bir tonla",
+    "Sevinçli bir tonla",
+    "Soru sorar gibi",
+    "Hiç duygu katmadan"
+   ],
+   "a": 0,
+   "e": "Ünlem işareti ve \"Eyvah\" sözcüğü telaş, şaşkınlık bildirir. Okurken noktalama işaretlerinin gösterdiği duyguya uygun tonlama yaparız."
+  },
+  {
+   "o": "T.Y.4.1",
+   "d": 2,
+   "q": "Bir arkadaşına teşekkür e-postası yazacak olan Arda, amacına uygun olarak hangi stratejiyi seçmelidir?",
+   "s": [
+    "Kısa, samimi ve teşekkür nedenini açıkça belirten bir yazı yazmak",
+    "Çok uzun ve konudan uzak bir yazı yazmak",
+    "Resmî bir dilekçe yazmak",
+    "Hiçbir şey yazmadan göndermek"
+   ],
+   "a": 0,
+   "e": "Yazının amacı ve gönderileceği ortam stratejimizi belirler. Bir teşekkür e-postası kısa, samimi ve açık olmalıdır."
+  },
+  {
+   "o": "T.Y.4.2",
+   "d": 2,
+   "q": "\"Ali sözünü tuttu, bu yüzden arkadaşları ona güvendi.\" cümlesinde hangi anlam ilişkisi vardır?",
+   "s": [
+    "Neden-sonuç",
+    "Karşılaştırma",
+    "Benzetme",
+    "Soru"
+   ],
+   "a": 0,
+   "e": "Sözünü tutmak neden, arkadaşlarının ona güvenmesi sonuçtur. \"Bu yüzden\" bağlacı neden-sonuç ilişkisi kurar."
+  },
+  {
+   "o": "T.Y.4.4",
+   "d": 2,
+   "q": "Hastanede yatan bir arkadaşına geçmiş olsun kartı yazacak olan Selin'in yazısı nasıl olmalıdır?",
+   "s": [
+    "Moral veren, sıcak ve kısa",
+    "Korkutan ve üzücü",
+    "Şakayla alay eden",
+    "Uzun bir ders anlatımı"
+   ],
+   "a": 0,
+   "e": "Yazarken okuyucunun duygularını ve yazının ortamını göz önünde bulundururuz. Hasta bir arkadaşa moral verici ve sıcak bir dil kullanırız."
+  },
+  {
+   "o": "T.Y.4.5",
+   "d": 2,
+   "q": "Yazısını okuyan Efe, \"herkez\" yazdığını fark etti. Efe ne yapmalıdır?",
+   "s": [
+    "Sözcüğü \"herkes\" olarak düzeltmelidir.",
+    "Hatayı olduğu gibi bırakmalıdır.",
+    "Bütün yazıyı silmelidir.",
+    "Sözcüğü \"herkeş\" yapmalıdır."
+   ],
+   "a": 0,
+   "e": "Yazılarımızdaki hataları bulup düzeltiriz. Doğru yazılış \"herkes\"tir. Bu dikkati sonraki yazılarımıza da taşırız."
+  }
+ ],
+ "ilkokul-4-turkce-t2": [
+  {
+   "o": "T.D.4.2",
+   "d": 2,
+   "q": "Bir belgeselde \"İnebolu'dan Ankara'ya cephane taşındı.\" denirken karlı yollarda kağnılar gösteriliyor. Bu görüntülerden ne anlıyoruz?",
+   "s": [
+    "Cephanenin çok zor koşullarda taşındığını",
+    "Yolculuğun yazın yapıldığını",
+    "Cephanenin uçakla taşındığını",
+    "Yolların asfalt olduğunu"
+   ],
+   "a": 0,
+   "e": "Dinlediğimiz/izlediğimiz metinde söz ve görüntüyü birlikte değerlendiririz. Karlı yollar ve kağnılar zor koşulları gösterir."
+  },
+  {
+   "o": "T.D.4.3",
+   "d": 2,
+   "q": "Dinlenen metin: \"Millî Mücadele yıllarında halk elindeki son ekmeği bile askerle paylaştı. Bu birlik zaferi getirdi.\" Metnin ana fikri nedir?",
+   "s": [
+    "Birlik ve dayanışma zaferi getirir.",
+    "Ekmek önemli bir besindir.",
+    "Askerler çok yemek yer.",
+    "Savaşlar kısa sürer."
+   ],
+   "a": 0,
+   "e": "Metin halkın paylaşımını ve bunun zafere katkısını anlatıyor. Ana fikir, birlik ve dayanışmanın zaferi getirdiğidir."
+  },
+  {
+   "o": "T.K.4.1",
+   "d": 2,
+   "q": "Sınıfta Atatürk'ün hayatını anlatan bir sunum yapan Duru, sunumun sonunda arkadaşlarına nasıl teşekkür etmelidir?",
+   "s": [
+    "\"Beni dinlediğiniz için teşekkür ederim, sorularınız varsa alabilirim.\"",
+    "\"Bitti, kalkabilirsiniz.\"",
+    "\"Sıkıldıysanız sizin sorununuz.\"",
+    "Hiçbir şey demeden yerine oturmalıdır."
+   ],
+   "a": 0,
+   "e": "Konuşmalarımızı nezaket kurallarına uygun bitiririz. Dinleyicilere teşekkür edip soru almak iletişimi sürdürür."
+  },
+  {
+   "o": "T.K.4.3",
+   "d": 2,
+   "q": "\"Atatürk 1881'de Selanik'te doğacak.\" cümlesindeki hata nedir?",
+   "s": [
+    "Geçmişte olan bir olay gelecek zamanla anlatılmıştır.",
+    "Şehir adı yanlıştır.",
+    "Cümle çok kısadır.",
+    "Cümlede özne yoktur."
+   ],
+   "a": 0,
+   "e": "Geçmişte olmuş olayları geçmiş zamanla anlatırız: \"Atatürk 1881'de Selanik'te doğdu.\" Zaman ifadesine dikkat etmek konuşma kuralıdır."
+  },
+  {
+   "o": "T.O.4.1",
+   "d": 2,
+   "q": "Millî Mücadele hakkında ödev hazırlayacak olan Kerem, amacına uygun olarak hangi kitabı seçmelidir?",
+   "s": [
+    "Kurtuluş Savaşı'nı çocuklar için anlatan bir tarih kitabı",
+    "Bir yemek kitabı",
+    "Bir bilmece kitabı",
+    "Bir uzay kitabı"
+   ],
+   "a": 0,
+   "e": "Okuma sürecini yönetirken okuma amacımıza uygun metin seçeriz. Ödev konusu Millî Mücadele olduğu için tarih kitabı uygundur."
+  },
+  {
+   "o": "T.Y.4.1",
+   "d": 2,
+   "q": "\"29 Ekim'de neler hissettim?\" konulu serbest yazma çalışmasında Elif nasıl yazmalıdır?",
+   "s": [
+    "Duygu ve düşüncelerini içinden geldiği gibi, akıcı biçimde",
+    "Sadece tarih ve rakamları sıralayarak",
+    "Başkasının yazısını kopyalayarak",
+    "Tek bir sözcük yazarak"
+   ],
+   "a": 0,
+   "e": "Serbest yazmada duygu ve düşüncelerimizi kendi cümlelerimizle, içimizden geldiği gibi yazarız."
+  },
+  {
+   "o": "T.Y.4.2",
+   "d": 3,
+   "q": "\"Cumhuriyet ilan edildi, ___ halk kendi yöneticilerini seçme hakkı kazandı.\" cümlesindeki boşluğa hangi bağlaç gelirse neden-sonuç ilişkisi kurulur?",
+   "s": [
+    "böylece",
+    "ama",
+    "ya da",
+    "fakat"
+   ],
+   "a": 0,
+   "e": "\"Böylece\" bir olayın sonucunu bildirir. Cumhuriyetin ilanı neden, seçme hakkının kazanılması sonuçtur."
+  },
+  {
+   "o": "T.Y.4.5",
+   "d": 2,
+   "q": "Yazısını gözden geçiren Ahmet \"atatürk\" sözcüğünü küçük harfle yazdığını gördü. Bu hatayı neden düzeltmelidir?",
+   "s": [
+    "Kişi adları büyük harfle başlar.",
+    "Sözcük çok uzundur.",
+    "Sözcükte ünlü harf yoktur.",
+    "Sözcük yabancıdır."
+   ],
+   "a": 0,
+   "e": "Özel adlar büyük harfle başlar: Atatürk. Yazımızı değerlendirirken bu tür hataları bulup düzeltiriz."
+  }
+ ],
+ "ilkokul-4-turkce-t3": [
+  {
+   "o": "T.D.4.2",
+   "d": 2,
+   "q": "Dinlenen metin: \"Kuraklık yüzünden göl her yıl biraz daha küçüldü. Kuşlar artık o göle gelmiyordu.\" Bu metinden hangi çıkarım yapılabilir?",
+   "s": [
+    "Kuşların göle gelmemesinin nedeni gölün küçülmesidir.",
+    "Kuşlar suyu sevmez.",
+    "Göl büyümüştür.",
+    "Kuraklık suyu artırır."
+   ],
+   "a": 0,
+   "e": "Dinlediğimiz bilgilerden çıkarım yaparız. Göl kuraklıkla küçüldükçe kuşlar yaşam alanını kaybetmiş ve göle gelmez olmuştur."
+  },
+  {
+   "o": "T.D.4.3",
+   "d": 3,
+   "q": "Birinci metin ormanların oksijen sağladığını, ikinci metin ormanların hayvanlara yuva olduğunu anlatıyor. İki metnin ortak noktası nedir?",
+   "s": [
+    "Ormanların canlılar için önemli olması",
+    "Ormanların yandığı",
+    "Hayvanların göç ettiği",
+    "Oksijenin zararlı olduğu"
+   ],
+   "a": 0,
+   "e": "Metinler arasındaki benzerlik ve farkları buluruz. İki metin de ormanların canlılar için önemini farklı yönlerden anlatıyor."
+  },
+  {
+   "o": "T.K.4.1",
+   "d": 2,
+   "q": "Çevre kirliliği hakkında konuşan Mira'nın konunun ciddiyetine uygun üslubu nasıl olmalıdır?",
+   "s": [
+    "Ciddi, bilgi veren ve çözüm öneren",
+    "Alaycı ve şakacı",
+    "Öfkeli ve suçlayıcı",
+    "İlgisiz ve sıkkın"
+   ],
+   "a": 0,
+   "e": "Konuşma üslubumuzu konunun özelliğine göre belirleriz. Çevre sorunları ciddi bir konudur; bilgi verici ve çözüm odaklı konuşuruz."
+  },
+  {
+   "o": "T.K.4.3",
+   "d": 2,
+   "q": "\"Ağaçları korumalıyız!\" cümlesinde hangi sözcük vurgulanırsa ağaçların önemi öne çıkar?",
+   "s": [
+    "Ağaçları",
+    "korumalıyız",
+    "Hiçbir sözcük vurgulanmamalı",
+    "Cümle fısıldanmalı"
+   ],
+   "a": 0,
+   "e": "Vurgulamak istediğimiz sözcüğü daha güçlü söyleriz. Ağaçların önemi öne çıkacaksa \"Ağaçları\" sözcüğü vurgulanır."
+  },
+  {
+   "o": "T.O.4.1",
+   "d": 2,
+   "q": "\"Deniz, kum, güneş ve dalgalar... Yaz geldi!\" cümlesindeki üç nokta (...) okurken bize ne anlatır?",
+   "s": [
+    "Kısa bir duraklama ve sözün devam edebileceğini",
+    "Cümlenin soru olduğunu",
+    "Hiç durmadan okumamız gerektiğini",
+    "Cümlenin yanlış yazıldığını"
+   ],
+   "a": 0,
+   "e": "Üç nokta, söylenmek istenen şeylerin devam ettiğini ya da sözün yarıda bırakıldığını gösterir. Okurken kısa bir duraklama yaparız."
+  },
+  {
+   "o": "T.O.4.5",
+   "d": 2,
+   "q": "Okurken \"rüzgâr\" sözcüğünü \"rüzgar\" diye okuduğunu fark eden Baran, düzeltmesini yaptı ve bir sonraki okumasında şapkalı harflere dikkat etti. Baran ne yapmıştır?",
+   "s": [
+    "Okumasını değerlendirip olumlu davranışı sonraki okumasına aktarmıştır.",
+    "Okumayı bırakmıştır.",
+    "Hatasını görmezden gelmiştir.",
+    "Kitabı değiştirmiştir."
+   ],
+   "a": 0,
+   "e": "Okuma sürecini değerlendirirken hatalarımızı fark eder, düzeltir ve öğrendiklerimizi sonraki okumalarımıza aktarırız."
+  },
+  {
+   "o": "T.Y.4.1",
+   "d": 2,
+   "q": "Okul gazetesi için \"Mahallemizdeki parkı nasıl güzelleştiririz?\" konulu yazı yazacak olan Ece önce ne yapmalıdır?",
+   "s": [
+    "Önerilerini not alıp bir yazı planı hazırlamak",
+    "Yazıyı hemen gazeteye vermek",
+    "Başka bir konu seçmek",
+    "Yazıyı arkadaşına yazdırmak"
+   ],
+   "a": 0,
+   "e": "Yazının amacına ve ortamına göre plan yaparız. Gazete yazısı için önce önerilerimizi not alır, giriş-gelişme-sonuç planı hazırlarız."
+  },
+  {
+   "o": "T.Y.4.2",
+   "d": 2,
+   "q": "Fidan dikmek için yazılan yönergede hangi sıra doğrudur?",
+   "s": [
+    "Çukur kaz - fidanı yerleştir - toprağı kapat - suya",
+    "Suya - çukur kaz - fidanı yerleştir",
+    "Toprağı kapat - fidanı yerleştir - çukur kaz",
+    "Fidanı yerleştir - çukur kaz - suya"
+   ],
+   "a": 0,
+   "e": "Yönerge yazarken adımları yapılış sırasına göre yazarız. Önce çukur kazılır, fidan yerleştirilir, toprakla kapatılır ve sulanır."
+  }
+ ],
+ "ilkokul-4-turkce-t4": [
+  {
+   "o": "T.D.4.3",
+   "d": 2,
+   "q": "Dinlenen metin: \"Kitaplar bizi hiç gitmediğimiz yerlere götürür, tanımadığımız insanlarla tanıştırır.\" Bu metnin ana fikri nedir?",
+   "s": [
+    "Kitaplar ufkumuzu genişletir.",
+    "Kitaplar ağırdır.",
+    "Kitaplarla seyahat edilmez.",
+    "Kütüphaneler büyüktür."
+   ],
+   "a": 0,
+   "e": "Metin, kitapların bize yeni yerler ve insanlar tanıttığını söylüyor. Ana fikir, kitapların ufkumuzu genişlettiğidir."
+  },
+  {
+   "o": "T.D.4.5",
+   "d": 3,
+   "q": "Bir videoda \"Günde 10 kitap okuyan herkes bir haftada dâhi olur.\" deniyor. Bu bilgiyi duyan Ege ne yapmalıdır?",
+   "s": [
+    "Bilginin doğruluğunu ve kaynağını sorgulamalıdır.",
+    "Hemen inanmalıdır.",
+    "Bilgiyi herkese yaymalıdır.",
+    "Kitap okumayı bırakmalıdır."
+   ],
+   "a": 0,
+   "e": "Dinleme ve izleme sürecini değerlendirirken bilginin doğruluğunu ve kaynağını sorgularız. Abartılı iddialar çoğu zaman doğru değildir."
+  },
+  {
+   "o": "T.K.4.1",
+   "d": 2,
+   "q": "Kütüphane görevlisinden kitap ödünç almak isteyen Sena nasıl konuşmalıdır?",
+   "s": [
+    "\"Merhaba, bu kitabı ödünç alabilir miyim, lütfen?\"",
+    "\"Ver şu kitabı!\"",
+    "\"Kitap lazım.\"",
+    "Hiç konuşmadan kitabı alıp çıkmalıdır."
+   ],
+   "a": 0,
+   "e": "Yüz yüze iletişimde nezaket kurallarına uyarız. Selam vermek ve \"lütfen\" demek kibar bir konuşmanın gereğidir."
+  },
+  {
+   "o": "T.K.4.3",
+   "d": 2,
+   "q": "Kitap okumanın önemini anlatırken hangi atasözünü kullanmak en uygundur?",
+   "s": [
+    "\"İlim ilim bilmektir, ilim kendin bilmektir.\"",
+    "\"Ayağını yorganına göre uzat.\"",
+    "\"Üzüm üzüme baka baka kararır.\"",
+    "\"Sakla samanı gelir zamanı.\""
+   ],
+   "a": 0,
+   "e": "Konuşmamızda konuya uygun atasözü seçeriz. Bu söz bilginin ve kendini tanımanın önemini anlatır; okumanın önemine uygundur."
+  },
+  {
+   "o": "T.K.4.5",
+   "d": 2,
+   "q": "Arkadaşı kitap tanıtımında \"Bu kitabı geçen yıl okuyacağım.\" dedi. Bu konuşmadaki hatayı fark eden Can arkadaşına nasıl bir düzeltme önermelidir?",
+   "s": [
+    "\"Geçen yıl okudum.\" demesini",
+    "\"Geçen yıl okuyorum.\" demesini",
+    "Hiçbir şey dememesini",
+    "\"Yarın okudum.\" demesini"
+   ],
+   "a": 0,
+   "e": "\"Geçen yıl\" geçmişi anlatır; fiil de geçmiş zamanda olmalıdır: \"Geçen yıl okudum.\" Başkalarının konuşmasındaki hataları kibarca düzeltebiliriz."
+  },
+  {
+   "o": "T.O.4.2",
+   "d": 2,
+   "q": "\"Kütüphanenin en üst rafında tozlu, eski bir kitap duruyordu. Mina kitabı açınca içinden sararmış bir harita düştü.\" Hikâyenin devamı için en uygun tahmin hangisidir?",
+   "s": [
+    "Mina haritadaki yeri bulmak için bir maceraya atılır.",
+    "Mina kitabı çöpe atar.",
+    "Kütüphane kapanır.",
+    "Mina uyur."
+   ],
+   "a": 0,
+   "e": "Okuduğumuz metindeki ipuçlarından yararlanarak olayların sonrasını tahmin ederiz. Eski bir harita bir macera başlangıcını düşündürür."
+  },
+  {
+   "o": "T.O.4.5",
+   "d": 2,
+   "q": "\"Ben en çok macera kitaplarını seviyorum çünkü heyecanlı olayları okumak hoşuma gidiyor.\" diyen Ali ne yapmaktadır?",
+   "s": [
+    "Okuma tercihini nedeniyle belirtmektedir.",
+    "Okumayı bırakmaktadır.",
+    "Kitabın sonunu söylemektedir.",
+    "Bir kitap yazmaktadır."
+   ],
+   "a": 0,
+   "e": "Okuma sürecini değerlendirirken hangi türü sevdiğimizi ve nedenini söyleyebiliriz."
+  },
+  {
+   "o": "T.Y.4.1",
+   "d": 2,
+   "q": "Okul kütüphanesine yeni kitaplar alınması için müdüre yazılacak bir dilekçe hangi ifadeyle bitirilmelidir?",
+   "s": [
+    "\"Gereğini bilgilerinize arz ederim.\"",
+    "\"Hadi görüşürüz!\"",
+    "\"Kitapları hemen alın!\"",
+    "\"Bye bye!\""
+   ],
+   "a": 0,
+   "e": "Dilekçe resmî bir yazıdır. Resmî yazışmalarda \"Gereğini bilgilerinize arz ederim.\" gibi uygun kalıp ifadeler kullanılır."
+  },
+  {
+   "o": "T.Y.4.2",
+   "d": 2,
+   "q": "Bir ödevde \"Ansiklopediden aldığım bilgiye göre...\" diye yazan Defne, yazısında ne yapmıştır?",
+   "s": [
+    "Kullandığı bilginin kaynağını belirtmiştir.",
+    "Bilgiyi uydurmuştur.",
+    "Konudan uzaklaşmıştır.",
+    "Yazısını bitirmiştir."
+   ],
+   "a": 0,
+   "e": "Yazılarımızda başka bir kaynaktan bilgi aldığımızda kaynağı belirtiriz. Bu, yazımızı güvenilir kılar ve başkasının emeğine saygıdır."
+  },
+  {
+   "o": "T.Y.4.3",
+   "d": 2,
+   "q": "Hangi cümlede deyim kullanılmıştır?",
+   "s": [
+    "\"Kitabı okurken zamanın nasıl geçtiğini anlamadım, kitaba dalıp gittim.\"",
+    "\"Kitabı masaya koydum.\"",
+    "\"Kütüphane saat beşte kapanır.\"",
+    "\"Kitabın kapağı mavidir.\""
+   ],
+   "a": 0,
+   "e": "Deyimler gerçek anlamından farklı anlam taşıyan kalıplaşmış söz gruplarıdır. \"Dalıp gitmek\" bir şeye kendini kaptırmak anlamında bir deyimdir."
+  }
+ ],
+ "ilkokul-4-turkce-t5": [
+  {
+   "o": "T.D.4.2",
+   "d": 2,
+   "q": "Öğretmen bir hikâye okumadan önce dağın zirvesine bayrak diken bir çocuk resmi gösterdi. Hikâyenin konusu için hangi tahmin uygundur?",
+   "s": [
+    "Zorluklara rağmen hedefe ulaşmak",
+    "Bir yemek yarışması",
+    "Denizde yüzmek",
+    "Bir doğum günü"
+   ],
+   "a": 0,
+   "e": "Dinleyeceğimiz metnin anlamını görsellerden yararlanarak oluştururuz. Zirveye bayrak dikmek hedefe ulaşmayı simgeler."
+  },
+  {
+   "o": "T.D.4.3",
+   "d": 3,
+   "q": "Birinci metin \"Hata yapmaktan korkma, hatalarından öğren.\" diyor. İkinci metin \"Başarısızlık, başarının ilk adımıdır.\" diyor. İki metnin iletisi için ne söylenebilir?",
+   "s": [
+    "İkisi de hatalardan ders alıp devam etmeyi öğütler.",
+    "İkisi de hata yapmamayı öğütler.",
+    "Biri başarıyı, öteki tembelliği öğütler.",
+    "İletileri birbirinin zıttıdır."
+   ],
+   "a": 0,
+   "e": "Metinlerin iletilerini karşılaştırırız. İki metin de hataların ve başarısızlığın öğrenmenin bir parçası olduğunu anlatıyor."
+  },
+  {
+   "o": "T.D.4.5",
+   "d": 3,
+   "q": "İnternetteki bir videoda \"Bu ilacı içen bir gecede İngilizce öğrenir.\" deniyor. Bu bilgi için hangisi doğrudur?",
+   "s": [
+    "Bilimsel olmayan, doğruluğu sorgulanması gereken bir iddiadır.",
+    "Kesinlikle doğrudur.",
+    "Herkes denemelidir.",
+    "Bilim insanları bunu kanıtlamıştır."
+   ],
+   "a": 0,
+   "e": "Dinlediğimiz ve izlediğimiz bilgilerin doğruluğunu sorgularız. Dil öğrenmek emek ve zaman ister; bu tür iddialar güvenilir değildir."
+  },
+  {
+   "o": "T.K.4.2",
+   "d": 2,
+   "q": "\"Azim\" sözcüğünü konuşmasında eş anlamlısıyla birlikte kullanmak isteyen Arda hangi sözcüğü seçmelidir?",
+   "s": [
+    "Kararlılık",
+    "Tembellik",
+    "Korku",
+    "Üzüntü"
+   ],
+   "a": 0,
+   "e": "Azim, bir işi yapmak için gösterilen kararlılık ve sebattır. Eş anlamlı sözcükler konuşmamızı zenginleştirir."
+  },
+  {
+   "o": "T.K.4.3",
+   "d": 2,
+   "q": "\"Her gün kitap okudum ___ kelime dağarcığım gelişti.\" cümlesine hangi bağlaç gelirse neden-sonuç ilişkisi kurulur?",
+   "s": [
+    "bu sayede",
+    "ama",
+    "ya da",
+    "oysa"
+   ],
+   "a": 0,
+   "e": "\"Bu sayede\" bir nedenin sonucunu bildirir. Her gün kitap okumak neden, kelime dağarcığının gelişmesi sonuçtur."
+  },
+  {
+   "o": "T.O.4.1",
+   "d": 2,
+   "q": "\"Annem dedi ki: 'Önce ödevini bitir, sonra oyna.'\" cümlesindeki tırnak işareti ne gösterir?",
+   "s": [
+    "Başkasının sözünün aynen aktarıldığını",
+    "Cümlenin soru olduğunu",
+    "Sözcüğün yanlış yazıldığını",
+    "Bir sayıyı"
+   ],
+   "a": 0,
+   "e": "Tırnak işareti başkasından aynen aktarılan sözleri gösterir. Okurken bu kısmı konuşan kişinin ağzından söyler gibi okuruz."
+  },
+  {
+   "o": "T.O.4.2",
+   "d": 2,
+   "q": "\"Defne yarışma için aylarca çalıştı. Yarışma günü sahneye çıktığında elleri titriyordu.\" Bu metne göre yarışmadan sonra ne olmuş olabilir?",
+   "s": [
+    "Çalışmasının karşılığını alıp başarılı olmuştur.",
+    "Defne yarışmaya hiç gitmemiştir.",
+    "Defne aylarca uyumuştur.",
+    "Yarışma bir yıl önce yapılmıştır."
+   ],
+   "a": 0,
+   "e": "Okuduklarımızdan olayların sonrasını tahmin ederiz. Aylarca çalışan Defne'nin heyecanına rağmen başarılı olması en uygun tahmindir."
+  },
+  {
+   "o": "T.Y.4.1",
+   "d": 2,
+   "q": "Uzaktaki kuzenine bir mesaj yazan Ece, yazışmayı nasıl başlatmalıdır?",
+   "s": [
+    "\"Sevgili kuzenim, nasılsın? Seni çok özledim.\"",
+    "\"Cevap ver hemen!\"",
+    "Hiç selam vermeden konuya girerek",
+    "\"Ne var ne yok, hadi bye.\""
+   ],
+   "a": 0,
+   "e": "Yazışmaları uygun bir hitap ve hal hatır sormayla başlatırız. Bu, yazışmayı nezaket kurallarına uygun yürütmektir."
+  },
+  {
+   "o": "T.Y.4.5",
+   "d": 2,
+   "q": "Yazısını okuyan Kaan aynı sözcüğü üst üste çok tekrar ettiğini fark etti. Yazısını nasıl geliştirebilir?",
+   "s": [
+    "Tekrar eden sözcüklerin yerine uygun eş anlamlılarını kullanabilir.",
+    "Yazısını olduğu gibi bırakabilir.",
+    "Bütün cümleleri silebilir.",
+    "Aynı sözcüğü daha çok kullanabilir."
+   ],
+   "a": 0,
+   "e": "Yazma sürecini değerlendirirken anlatım bozukluklarını fark eder ve düzeltiriz. Eş anlamlı sözcükler tekrarları önler."
+  }
+ ],
+ "ilkokul-4-turkce-t6": [
+  {
+   "o": "T.D.4.3",
+   "d": 2,
+   "q": "Dinlenen metin: \"Teknoloji hayatımızı kolaylaştırır ama bilinçli kullanılmazsa sağlığımıza zarar verebilir.\" Metnin ana fikri nedir?",
+   "s": [
+    "Teknoloji bilinçli kullanılmalıdır.",
+    "Teknoloji tamamen zararlıdır.",
+    "Teknolojiyi hiç kullanmamalıyız.",
+    "Teknoloji sadece büyükler içindir."
+   ],
+   "a": 0,
+   "e": "Metin teknolojinin hem faydalı hem zararlı yönlerini anlatıp bilinçli kullanımı vurguluyor. Ana fikir budur."
+  },
+  {
+   "o": "T.D.4.4",
+   "d": 2,
+   "q": "Bilim şenliğinde bir sunumu dinleyen Arda, çevredeki kalabalık ve gürültü yüzünden anlatılanları kaçırıyor. Arda ne yapabilir?",
+   "s": [
+    "Konuşmacıya daha yakın ve sessiz bir yere geçebilir.",
+    "Sesini yükseltip konuşmacıyla yarışabilir.",
+    "Kulaklarını kapatabilir.",
+    "Sunumu dinlemeden gidebilir."
+   ],
+   "a": 0,
+   "e": "Dinleme sürecini etkileyen ortam koşullarını fark eder ve düzenleriz. Daha yakın ve sessiz bir yere geçmek dinlemeyi kolaylaştırır."
+  },
+  {
+   "o": "T.K.4.1",
+   "d": 2,
+   "q": "Robot projesini jüriye tanıtacak olan Ada'nın konuşma üslubu nasıl olmalıdır?",
+   "s": [
+    "Açık, düzenli ve bilgi veren",
+    "Şakalarla dolu ve dağınık",
+    "Çok hızlı ve anlaşılmaz",
+    "Kızgın ve sert"
+   ],
+   "a": 0,
+   "e": "Konunun özelliğine uygun üslup seçeriz. Bir projeyi tanıtırken açık, düzenli ve bilgi veren bir üslup kullanırız."
+  },
+  {
+   "o": "T.K.4.2",
+   "d": 3,
+   "q": "\"Gelecekte hangi teknolojiler olacak?\" konusunda konuşacak olan Can, konuşmasını nasıl planlamalıdır?",
+   "s": [
+    "Bugünkü teknolojilerden örnek verip bunlardan gelecekle ilgili çıkarımlar yapmalıdır.",
+    "Plan yapmadan aklına geleni söylemelidir.",
+    "Sadece bir çizgi filmi anlatmalıdır.",
+    "Konuyla ilgisiz bir fıkra anlatmalıdır."
+   ],
+   "a": 0,
+   "e": "Konuşmalarımızda çıkarımlarımızı planlayarak sunarız. Bugünkü örneklerden geleceğe dair çıkarım yapmak konuşmayı mantıklı kılar."
+  },
+  {
+   "o": "T.K.4.4",
+   "d": 2,
+   "q": "Sınıfta projeksiyon makinesi çalışmadığı için sunumunu göremeyen arkadaşlarına sunum yapacak olan Mert ne yapabilir?",
+   "s": [
+    "Önemli bilgileri tahtaya yazarak ve örneklerle anlatarak konuşmasını sürdürebilir.",
+    "Sunumu iptal edip oturabilir.",
+    "Arkadaşlarına kızabilir.",
+    "Çok hızlı konuşarak bitirebilir."
+   ],
+   "a": 0,
+   "e": "Konuşmamızı etkileyen ortam koşullarını gözden geçirip uyum sağlarız. Teknik bir sorun olduğunda farklı yollarla anlatmaya devam edebiliriz."
+  },
+  {
+   "o": "T.K.4.5",
+   "d": 3,
+   "q": "Bir bilim metnini okuyan Ela, \"Yazar teknolojinin hem iyi hem kötü yönlerini anlatmış, bence dengeli bir bakış açısı var.\" diyor. Ela ne yapmaktadır?",
+   "s": [
+    "Metni yazarın bakış açısıyla değerlendirmektedir.",
+    "Metni ezberlemektedir.",
+    "Metnin başlığını değiştirmektedir.",
+    "Metni okumamaktadır."
+   ],
+   "a": 0,
+   "e": "Bir metni yazarın bakış açısını düşünerek değerlendirmek eleştirel okumanın parçasıdır."
+  },
+  {
+   "o": "T.O.4.2",
+   "d": 2,
+   "q": "\"Akıllı telefonlar çok faydalıdır; ancak uzun süre kullanıldığında göz yorgunluğu yapar.\" cümlesindeki \"ancak\" bağlacı ne anlatır?",
+   "s": [
+    "Önceki düşünceye karşıt bir durum eklendiğini",
+    "Bir nedeni",
+    "Bir örneği",
+    "Bir benzetmeyi"
+   ],
+   "a": 0,
+   "e": "\"Ancak\" karşıtlık bağlacıdır. Telefonların faydasının yanında olumsuz bir yön de olduğunu belirtir."
+  },
+  {
+   "o": "T.O.4.4",
+   "d": 2,
+   "q": "Tabletinde kitap okuyan Selin'in gözleri çabuk yoruluyor. Okuma koşullarını nasıl düzenleyebilir?",
+   "s": [
+    "Ekran parlaklığını ayarlayıp aralarda mola vererek",
+    "Karanlıkta ve ekrana çok yakın okuyarak",
+    "Yatarak ve tableti yüzüne yaklaştırarak",
+    "Hiç mola vermeden saatlerce okuyarak"
+   ],
+   "a": 0,
+   "e": "Okumayı etkileyen fiziksel koşulları düzenleriz. Uygun parlaklık, mesafe ve molalar göz yorgunluğunu azaltır."
+  },
+  {
+   "o": "T.O.4.5",
+   "d": 2,
+   "q": "Basılı kitap okurken önemli yerlerin altını çizen Burak, çevrim içi okumada bu alışkanlığını nasıl sürdürebilir?",
+   "s": [
+    "Dijital metinde vurgulama ve not alma araçlarını kullanarak",
+    "Ekranın üstüne kalemle çizerek",
+    "Çevrim içi okumayı bırakarak",
+    "Önemli yerleri hiç işaretlemeyerek"
+   ],
+   "a": 0,
+   "e": "Basılı okumada işe yarayan olumlu davranışları çevrim içi okumaya da aktarırız. Dijital vurgulama araçları bunun için kullanılabilir."
+  },
+  {
+   "o": "T.Y.4.1",
+   "d": 2,
+   "q": "Öğretmen \"10 dakika boyunca, durmadan, 'Bir robotum olsaydı...' diye başlayan bir yazı yazın.\" dedi. Bu hangi tür yazma çalışmasıdır?",
+   "s": [
+    "Serbest yazma",
+    "Dilekçe yazma",
+    "Tutanak yazma",
+    "Kopya yazma"
+   ],
+   "a": 0,
+   "e": "Serbest yazmada belli bir süre boyunca aklımıza gelenleri durmadan ve özgürce yazarız. Amaç düşünceleri akıcı biçimde kâğıda dökmektir."
+  },
+  {
+   "o": "T.Y.4.2",
+   "d": 2,
+   "q": "Bir oyuncak robotun pilini değiştirmek için yazılan yönergede hangi sıra doğrudur?",
+   "s": [
+    "Robotu kapat - pil kapağını aç - eski pili çıkar - yeni pili tak",
+    "Yeni pili tak - robotu kapat - kapağı aç",
+    "Eski pili çıkar - robotu kapat - yeni pili tak",
+    "Kapağı kapat - eski pili çıkar - robotu aç"
+   ],
+   "a": 0,
+   "e": "Yönergelerde adımları güvenli ve doğru sırayla yazarız. Önce cihaz kapatılır, sonra kapak açılır, eski pil çıkarılır, yenisi takılır."
+  },
+  {
+   "o": "T.Y.4.5",
+   "d": 3,
+   "q": "Bir bilim yazısını okuyan Deniz, \"Yazar konuyu örneklerle açıklamış ama kaynak belirtmemiş.\" diye not alıyor. Deniz metni nasıl değerlendirmiştir?",
+   "s": [
+    "Yazar gözüyle güçlü ve eksik yönlerini belirleyerek",
+    "Sadece başlığına bakarak",
+    "Hiç okumadan",
+    "Yalnızca resimlerini sayarak"
+   ],
+   "a": 0,
+   "e": "Bir metni yazar gözüyle değerlendirirken güçlü ve eksik yönlerini belirleriz. Bu, kendi yazılarımızı geliştirmemize de yardım eder."
+  }
+ ],
+ "ilkokul-4-turkce-t7": [
+  {
+   "o": "T.D.4.2",
+   "d": 2,
+   "q": "Dinlenen metinde çini, ebru, hat ve kilim sözcükleri geçiyor. Bu sözcükler hangi grupta sınıflandırılabilir?",
+   "s": [
+    "Geleneksel Türk sanatları",
+    "Teknolojik araçlar",
+    "Spor dalları",
+    "Meyveler"
+   ],
+   "a": 0,
+   "e": "Dinlediğimiz bilgileri sınıflandırırız. Çini, ebru, hat ve kilim geleneksel Türk sanatlarıdır."
+  },
+  {
+   "o": "T.D.4.3",
+   "d": 2,
+   "q": "Dinlenen metin: \"Dedem bana bayramlarda büyüklerin ziyaret edildiğini, küslerin barıştığını anlattı. Ben de bu güzel gelenekleri yaşatmaya karar verdim.\" Metnin ana duygusu nedir?",
+   "s": [
+    "Geleneklere bağlılık ve sevgi",
+    "Öfke",
+    "Korku",
+    "Kıskançlık"
+   ],
+   "a": 0,
+   "e": "Metinde bayram geleneklerinin güzelliği ve onları yaşatma isteği anlatılıyor. Ana duygu geleneklere bağlılık ve sevgidir."
+  },
+  {
+   "o": "T.K.4.1",
+   "d": 2,
+   "q": "Müze rehberine soru soracak olan Yusuf nasıl konuşmalıdır?",
+   "s": [
+    "\"Affedersiniz, bu vazonun hangi döneme ait olduğunu söyler misiniz?\"",
+    "\"Bu ne ya?\"",
+    "\"Hey, anlat şunu!\"",
+    "Rehberin sözünü keserek bağırmalıdır."
+   ],
+   "a": 0,
+   "e": "Yüz yüze iletişimde konuşmaya kibar bir hitapla başlar ve sorumuzu açıkça sorarız."
+  },
+  {
+   "o": "T.K.4.3",
+   "d": 2,
+   "q": "Bir masal anlatırken \"Evvel zaman içinde, kalbur saman içinde...\" diye başlayan anlatıcının hangisine dikkat etmesi gerekir?",
+   "s": [
+    "Masalın havasına uygun vurgu ve tonlama yapmaya",
+    "Çok hızlı ve tek düze anlatmaya",
+    "Fısıldayarak anlatmaya",
+    "Gülerek ve sözcükleri yutarak anlatmaya"
+   ],
+   "a": 0,
+   "e": "Konuşurken vurgu ve tonlamaya dikkat ederiz. Masal anlatırken ses tonumuzla dinleyicileri masalın dünyasına çekeriz."
+  },
+  {
+   "o": "T.O.4.1",
+   "d": 2,
+   "q": "\"Köyümüzde; halı dokunur, çömlek yapılır, bal üretilir.\" cümlesinde noktalı virgülden sonra ne yapılır?",
+   "s": [
+    "Kısa bir duraklamayla sıralanan işler okunur.",
+    "Okuma bitirilir.",
+    "Soru sorar gibi okunur.",
+    "Hiç durmadan okunur."
+   ],
+   "a": 0,
+   "e": "Noktalı virgül ve virgüllerde kısa duraklamalar yaparak sıralanan bilgileri ayrı ayrı vurgularız."
+  },
+  {
+   "o": "T.O.4.2",
+   "d": 2,
+   "q": "\"Ninem sandıktan el işlemeli bir yazma çıkardı. 'Bu, annemden kalma.' dedi.\" Bu metne göre yazma hakkında hangi görüş oluşturulabilir?",
+   "s": [
+    "Aile için manevi değeri olan, nesilden nesile aktarılan bir eşyadır.",
+    "Yeni alınmış bir eşyadır.",
+    "Önemsiz bir bezdir.",
+    "Marketten alınmıştır."
+   ],
+   "a": 0,
+   "e": "Okuduklarımızdan yola çıkarak görüş oluştururuz. Annesinden kalan yazma nesilden nesile aktarılan, manevi değeri olan bir eşyadır."
+  },
+  {
+   "o": "T.O.4.5",
+   "d": 2,
+   "q": "Destan okurken bilmediği sözcüklerin anlamlarını sözlükten bulan Ece, bunun okumasını kolaylaştırdığını fark etti. Ece bundan sonra ne yapmalıdır?",
+   "s": [
+    "Bu alışkanlığını sonraki okumalarında da sürdürmelidir.",
+    "Sözlük kullanmayı bırakmalıdır.",
+    "Destan okumamalıdır.",
+    "Bilmediği sözcükleri atlamalıdır."
+   ],
+   "a": 0,
+   "e": "Okuma sürecini değerlendirirken işe yarayan davranışlarımızı fark eder ve sonraki okumalarımıza aktarırız."
+  },
+  {
+   "o": "T.Y.4.1",
+   "d": 2,
+   "q": "\"Dedemden öğrendiğim bir gelenek\" konusunda yazacak olan Selim, okul panosuna asılacak yazısı için hangi stratejiyi seçmelidir?",
+   "s": [
+    "Kısa, ilgi çekici bir başlık ve anlaşılır paragraflar",
+    "Başlıksız ve çok uzun tek paragraf",
+    "Sadece sayılardan oluşan bir liste",
+    "Başka bir konudan bir yazı"
+   ],
+   "a": 0,
+   "e": "Yazma ortamına uygun strateji seçeriz. Panoya asılacak bir yazıda ilgi çekici bir başlık ve kısa, anlaşılır paragraflar okunmayı kolaylaştırır."
+  }
+ ],
+ "ilkokul-4-turkce-t8": [
+  {
+   "o": "T.D.4.1",
+   "d": 2,
+   "q": "Okul meclisi toplantısında bir öğrenci konuşurken Asya'nın aklına bir öneri geldi. Asya ne yapmalıdır?",
+   "s": [
+    "Konuşma bitince söz isteyip önerisini söylemelidir.",
+    "Hemen araya girip konuşmalıdır.",
+    "Önerisini hiç söylememelidir.",
+    "Yanındakiyle fısıldaşmalıdır."
+   ],
+   "a": 0,
+   "e": "Dinleme kurallarına uyarız; konuşanın sözünü kesmez, uygun zamanda söz alırız."
+  },
+  {
+   "o": "T.D.4.2",
+   "d": 2,
+   "q": "Dinlenen metin: \"Seçimde herkes oyunu gizlice kullanır, kimse kimseye baskı yapamaz.\" Bu bilgiden hangi sonuç çıkarılabilir?",
+   "s": [
+    "Seçmenler oylarını özgürce kullanır.",
+    "Oylar herkesin önünde verilir.",
+    "Seçimler zorunlu değildir.",
+    "Sadece büyükler oy verir."
+   ],
+   "a": 0,
+   "e": "Gizli oy, kimsenin kimin neye oy verdiğini bilmemesidir. Bu da seçmenlerin özgürce oy kullanmasını sağlar."
+  },
+  {
+   "o": "T.D.4.3",
+   "d": 2,
+   "q": "Dinlenen metin: \"Demokraside herkes düşüncesini söyleyebilir. Farklı düşüncelere saygı göstermek de demokrasinin gereğidir.\" Metnin konusu nedir?",
+   "s": [
+    "Demokrasi ve farklı düşüncelere saygı",
+    "Okul tatili",
+    "Spor yarışmaları",
+    "Sağlıklı beslenme"
+   ],
+   "a": 0,
+   "e": "Metin demokraside düşünce özgürlüğünü ve farklı görüşlere saygıyı anlatıyor."
+  },
+  {
+   "o": "T.K.4.1",
+   "d": 2,
+   "q": "Sınıf başkanlığı için konuşma yapan Emir, rakibi hakkında nasıl konuşmalıdır?",
+   "s": [
+    "Saygılı bir dille, kendi projelerini öne çıkararak",
+    "Rakibini kötüleyerek",
+    "Rakibiyle alay ederek",
+    "Rakibinin sözünü keserek"
+   ],
+   "a": 0,
+   "e": "Konuşmalarımızda nezaket kurallarına uyarız. Seçim konuşmasında rakibi kötülemek yerine kendi fikirlerimizi anlatırız."
+  },
+  {
+   "o": "T.K.4.2",
+   "d": 2,
+   "q": "\"Okulumuzda neler değişmeli?\" konulu konuşmasında Zeynep, görüşünü hangi cümleyle desteklerse içerik güçlenir?",
+   "s": [
+    "\"Örneğin, kütüphanemiz teneffüslerde de açık olursa daha çok kitap okuruz.\"",
+    "\"Bence her şey değişmeli.\"",
+    "\"Bilmiyorum.\"",
+    "\"Okulumuz büyük.\""
+   ],
+   "a": 0,
+   "e": "Görüşlerimizi örnekler ve gerekçelerle desteklersek konuşmamız daha güçlü ve inandırıcı olur."
+  },
+  {
+   "o": "T.K.4.5",
+   "d": 2,
+   "q": "Arkadaşı konuşmasında \"Biz demokrasiyi seviyoruz ve demokrasi demokrasidir ve demokrasi önemlidir.\" dedi. Bu konuşmadaki hata nedir?",
+   "s": [
+    "Aynı sözcüklerin gereksiz yere tekrarlanması",
+    "Cümlenin çok kısa olması",
+    "Soru cümlesi kullanılması",
+    "Yabancı sözcük kullanılması"
+   ],
+   "a": 0,
+   "e": "Konuşma sürecini değerlendirirken gereksiz tekrarları fark ederiz. Aynı sözcüğü üst üste tekrarlamak anlatımı zayıflatır."
+  },
+  {
+   "o": "T.O.4.1",
+   "d": 2,
+   "q": "Seçim kurallarını öğrenmek isteyen Mehmet hangi metni okumalıdır?",
+   "s": [
+    "Okul meclisi seçim yönergesini",
+    "Bir masal kitabını",
+    "Bir yemek tarifini",
+    "Bir şiir kitabını"
+   ],
+   "a": 0,
+   "e": "Okuma amacımıza uygun metni seçeriz. Seçim kurallarını öğrenmek için seçim yönergesi okunmalıdır."
+  },
+  {
+   "o": "T.Y.4.1",
+   "d": 2,
+   "q": "Okul meclisine bir öneri sunmak için yazı yazacak olan Kerem önce ne yapmalıdır?",
+   "s": [
+    "Önerisini ve gerekçelerini not alıp bir yazma planı hazırlamak",
+    "Yazıyı hiç düşünmeden yazmak",
+    "Başkasının yazısını imzalamak",
+    "Yazıyı yazmaktan vazgeçmek"
+   ],
+   "a": 0,
+   "e": "Yazılı anlatımı yönetmek için önce plan yaparız. Önerimizi ve gerekçelerimizi not almak yazımızı düzenli kılar."
+  },
+  {
+   "o": "T.Y.4.3",
+   "d": 2,
+   "q": "Hangi cümlede noktalama işaretleri doğru kullanılmıştır?",
+   "s": [
+    "Seçimde Ali, Ece ve Can aday oldu.",
+    "Seçimde Ali Ece, ve Can aday oldu.",
+    "Seçimde, Ali Ece ve Can aday oldu?",
+    "Seçimde Ali Ece ve Can, aday, oldu."
+   ],
+   "a": 0,
+   "e": "Sıralanan isimler virgülle ayrılır, son iki isim arasında \"ve\" kullanılır, bildirme cümlesinin sonuna nokta konur."
+  },
+  {
+   "o": "T.Y.4.5",
+   "d": 2,
+   "q": "Okul meclisine yazdığı öneri yazısını okuyan Lara, bazı cümlelerinin çok uzun ve karışık olduğunu fark etti. Lara yazısını nasıl geliştirebilir?",
+   "s": [
+    "Uzun cümleleri bölerek daha kısa ve açık cümleler kurabilir.",
+    "Cümleleri daha da uzatabilir.",
+    "Yazıyı hiç okumadan teslim edebilir.",
+    "Bütün noktalama işaretlerini silebilir."
+   ],
+   "a": 0,
+   "e": "Yazma sürecini değerlendirirken anlaşılmayı zorlaştıran yerleri bulup düzeltiriz. Kısa ve açık cümleler yazıyı anlaşılır kılar."
+  }
+ ]
+}

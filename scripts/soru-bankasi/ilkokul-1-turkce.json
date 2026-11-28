@@ -1,0 +1,772 @@
+{
+ "ilkokul-1-turkce-t1": [
+  {
+   "o": "T.D.1.3",
+   "d": 2,
+   "q": "Öğretmen bir hikâye okudu: \"Ela parkta yere düşen bir çocuk gördü. Hemen yanına koştu ve kalkmasına yardım etti.\" Bu hikâye en çok neyi anlatmaktadır?",
+   "s": [
+    "Yardımlaşmayı",
+    "Parkta koşmayı",
+    "Kaybolmayı",
+    "Oyun kurallarını"
+   ],
+   "a": 0,
+   "e": "Hikâyede Ela düşen çocuğa yardım ediyor. Bir metnin konusunu bulmak için \"Bu metin en çok ne anlatıyor?\" diye sorarız. Cevap yardımlaşmadır."
+  },
+  {
+   "o": "T.D.1.4",
+   "d": 2,
+   "q": "Can hikâye dinlerken sürekli arkadaşıyla konuştuğu için hikâyenin sonunu anlamadı. Can bir dahaki dinlemede ne yapmalıdır?",
+   "s": [
+    "Dinlerken yine arkadaşıyla konuşmalıdır.",
+    "Dinlerken pencereden dışarı bakmalıdır.",
+    "Konuşanı sessizce ve dikkatle dinlemelidir.",
+    "Hikâye bitmeden sınıftan çıkmalıdır."
+   ],
+   "a": 2,
+   "e": "Dinlediğimizi anlamak için konuşanı dikkatle dinleriz. Can yaptığı hatayı fark edip bir sonraki dinlemede sessiz ve dikkatli olmalıdır."
+  },
+  {
+   "o": "T.K.1.3",
+   "d": 1,
+   "q": "Sınıfta arkadaşlarına bir olay anlatan Ayşe'nin nasıl konuşması gerekir?",
+   "s": [
+    "Bağırarak ve çok hızlı",
+    "Fısıldayarak ve yere bakarak",
+    "Herkesin duyabileceği sesle ve anlaşılır biçimde",
+    "Ağzında sakız çiğneyerek"
+   ],
+   "a": 2,
+   "e": "Konuşurken herkesin duyabileceği bir sesle, acele etmeden ve sözcükleri doğru söyleyerek konuşuruz. Bağırmak ya da fısıldamak dinleyiciyi zorlar."
+  },
+  {
+   "o": "T.Y.1.1",
+   "d": 1,
+   "q": "\"ka\" ve \"lem\" hecelerini birleştirince hangi sözcük oluşur?",
+   "s": [
+    "kalem",
+    "lemka",
+    "kelam",
+    "kale"
+   ],
+   "a": 0,
+   "e": "Heceleri sırasıyla yan yana yazınca sözcük oluşur: ka + lem = kalem."
+  },
+  {
+   "o": "T.Y.1.2",
+   "d": 2,
+   "q": "Mert \"Annem bana yardım etti.\" cümlesinden sonra ne yazarsa olayı doğru sırayla anlatmış olur?",
+   "s": [
+    "Önce okula gittim.",
+    "Ben de ona teşekkür ettim.",
+    "Dün sabah uyandım.",
+    "Yarın parka gideceğim."
+   ],
+   "a": 1,
+   "e": "Olayları sırasıyla yazarız. Biri bize yardım ettikten sonra ona teşekkür ederiz. Bu yüzden \"Ben de ona teşekkür ettim.\" cümlesi sıraya uygundur."
+  }
+ ],
+ "ilkokul-1-turkce-t2": [
+  {
+   "o": "T.D.1.4",
+   "d": 2,
+   "q": "Atatürk ile ilgili bir video izleyen Zeynep, videonun sonunda bazı yerleri hatırlamadığını fark etti. Zeynep'in bir sonraki izlemede yapması gereken hangisidir?",
+   "s": [
+    "Videoyu hızlıca geçmek",
+    "İzlerken başka bir şeyle uğraşmak",
+    "Gözlerini kapatıp dinlemek",
+    "Dikkatini videoya vermek ve önemli yerleri aklında tutmak"
+   ],
+   "a": 3,
+   "e": "Dinleme ve izlemeyi değerlendirirken eksiklerimizi fark eder, bir sonrakinde düzeltiriz. Zeynep dikkatini vermeli ve önemli bilgileri aklında tutmalıdır."
+  },
+  {
+   "o": "T.K.1.3",
+   "d": 1,
+   "q": "Elif, Atatürk'ün çocukluğunu anlatırken arkadaşı da söz almak istiyor. Arkadaşının ne yapması gerekir?",
+   "s": [
+    "Elif'in sözünü kesmelidir.",
+    "Elif konuşmasını bitirince söz almalıdır.",
+    "Daha yüksek sesle konuşmalıdır.",
+    "Sınıftan çıkmalıdır."
+   ],
+   "a": 1,
+   "e": "Konuşma kurallarına göre başkasının sözünü kesmeyiz. Konuşan kişi sözünü bitirince söz alır, sonra konuşuruz."
+  },
+  {
+   "o": "T.O.1.1",
+   "d": 1,
+   "q": "\"A-ta-türk\" diye hecelere ayrılmış sözcüğü doğru okuyan kim?",
+   "s": [
+    "Atatürk",
+    "Türkata",
+    "Atrük",
+    "Tatürk"
+   ],
+   "a": 0,
+   "e": "Heceleri soldan sağa sırasıyla birleştirerek okuruz: A + ta + türk = Atatürk."
+  },
+  {
+   "o": "T.Y.1.1",
+   "d": 2,
+   "q": "\"Atatürk çocukları çok severdi.\" cümlesini defterine yazan Can, sözcükler arasına ne koymalıdır?",
+   "s": [
+    "Nokta",
+    "Virgül",
+    "Boşluk",
+    "Çizgi"
+   ],
+   "a": 2,
+   "e": "Yazarken sözcükleri birbirine bitiştirmeyiz, aralarında boşluk bırakırız. Böylece cümle kolay okunur."
+  },
+  {
+   "o": "T.Y.1.2",
+   "d": 2,
+   "q": "Ali, 29 Ekim'de okulda yapılan kutlamayı anlatan iki cümle yazacak. Hangi cümle bu konuya UYGUN DEĞİLDİR?",
+   "s": [
+    "Okulu bayraklarla süsledik.",
+    "Hep birlikte İstiklâl Marşı'nı okuduk.",
+    "Sınıfımızda şiirler okundu.",
+    "Akşam yemeğinde makarna yedim."
+   ],
+   "a": 3,
+   "e": "Yazdığımız cümleler konuyla ilgili olmalıdır. Akşam yemeğinde makarna yemek 29 Ekim kutlamasıyla ilgili değildir."
+  }
+ ],
+ "ilkokul-1-turkce-t3": [
+  {
+   "o": "T.D.1.4",
+   "d": 2,
+   "q": "Sokak hayvanlarıyla ilgili bir konuşmayı dinledikten sonra Kerem kendine şu soruyu soruyor: \"Ben bu konuşmada ne öğrendim?\" Kerem ne yapmaktadır?",
+   "s": [
+    "Dinlediğini değerlendirmektedir.",
+    "Konuşmayı yarıda kesmektedir.",
+    "Hiç dinlememektedir.",
+    "Şarkı söylemektedir."
+   ],
+   "a": 0,
+   "e": "Dinledikten sonra \"Ne öğrendim, nereyi anlamadım?\" diye düşünmek dinlemeyi değerlendirmektir. Bu, sonraki dinlemelerimizi daha iyi yapmamızı sağlar."
+  },
+  {
+   "o": "T.K.1.2",
+   "d": 2,
+   "q": "Sınıfta \"Evcil hayvanım\" konusunda konuşacak olan Selin hangi cümleyle konuşmasına başlarsa konuya uygun olur?",
+   "s": [
+    "Dün parkta salıncağa bindim.",
+    "Benim Pamuk adında beyaz bir kedim var.",
+    "En sevdiğim renk mavidir.",
+    "Kardeşim çok uyur."
+   ],
+   "a": 1,
+   "e": "Konuşmamız seçtiğimiz konuyla ilgili olmalıdır. \"Evcil hayvanım\" konusunda kedisini tanıtan cümle konuya uygundur."
+  },
+  {
+   "o": "T.O.1.1",
+   "d": 1,
+   "q": "Okumaya başlamadan önce Efe metnin başlığına ve resimlerine bakıyor. Efe bunu neden yapmaktadır?",
+   "s": [
+    "Metni okumak istemediği için",
+    "Metnin ne anlattığını tahmin etmek için",
+    "Sayfa sayısını öğrenmek için",
+    "Kitabı kapatmak için"
+   ],
+   "a": 1,
+   "e": "Okumadan önce başlık ve resimlere bakmak metnin konusunu tahmin etmemize yardım eder. Bu, okuduğumuzu daha iyi anlamamızı sağlar."
+  },
+  {
+   "o": "T.Y.1.1",
+   "d": 2,
+   "q": "Hangi sözcük doğru yazılmıştır?",
+   "s": [
+    "ağaç",
+    "aağç",
+    "ağç",
+    "aaç"
+   ],
+   "a": 0,
+   "e": "Sözcükteki harfleri sırasıyla ve eksiksiz yazarız: a-ğ-a-ç. Doğru yazılış \"ağaç\"tır."
+  },
+  {
+   "o": "T.Y.1.2",
+   "d": 2,
+   "q": "Bir resimde bahçede çiçek sulayan bir çocuk var. Bu resim için yazılabilecek en uygun cümle hangisidir?",
+   "s": [
+    "Çocuk denizde yüzüyor.",
+    "Çocuk okulda ders çalışıyor.",
+    "Çocuk bahçedeki çiçekleri suluyor.",
+    "Çocuk uyuyor."
+   ],
+   "a": 2,
+   "e": "Bir görselle ilgili yazarken resimde gördüklerimizi anlatırız. Resimde çocuk çiçek suladığı için en uygun cümle budur."
+  }
+ ],
+ "ilkokul-1-turkce-t4": [
+  {
+   "o": "T.D.1.4",
+   "d": 2,
+   "q": "Bir masalı dinleyen Ece, dikkatli dinlediği için masalı arkadaşına sırasıyla anlatabildi. Ece bu güzel davranışı ne yapmalıdır?",
+   "s": [
+    "Bir daha hiç masal dinlememelidir.",
+    "Bundan sonraki dinlemelerinde de sürdürmelidir.",
+    "Sadece evde dinlerken yapmalıdır.",
+    "Hemen unutmalıdır."
+   ],
+   "a": 1,
+   "e": "Dinlerken işimize yarayan güzel davranışları sonraki dinlemelere de taşırız. Ece dikkatli dinlemeyi sürdürmelidir."
+  },
+  {
+   "o": "T.K.1.2",
+   "d": 2,
+   "q": "Ali okuduğu masalı arkadaşlarına kendi cümleleriyle anlatacak. Ali'nin ilk olarak neyi anlatması gerekir?",
+   "s": [
+    "Masalın sonunu",
+    "Masalda kimlerin olduğunu ve olayın nasıl başladığını",
+    "Kitabın kaç lira olduğunu",
+    "Kitabın rengini"
+   ],
+   "a": 1,
+   "e": "Bir masalı anlatırken olayları sırasıyla anlatırız. Önce kahramanları ve olayın nasıl başladığını söyleriz, sonra gelişme ve sonu anlatırız."
+  },
+  {
+   "o": "T.O.1.1",
+   "d": 1,
+   "q": "Kitap okurken nasıl oturmalıyız?",
+   "s": [
+    "Yatarak ve kitabı yüzümüze yaklaştırarak",
+    "Dik oturup kitabı gözümüzden biraz uzakta tutarak",
+    "Karanlık bir odada",
+    "Koşarken"
+   ],
+   "a": 1,
+   "e": "Okurken dik oturur, kitabı gözümüzden uygun uzaklıkta tutarız. Aydınlık bir yerde okumak gözlerimizi korur."
+  },
+  {
+   "o": "T.Y.1.1",
+   "d": 2,
+   "q": "\"ki-tap\" hecelerinden oluşan sözcüğü doğru yazan kimdir?",
+   "s": [
+    "Zeynep: kitab",
+    "Kerem: kıtap",
+    "Ayşe: kitap",
+    "Can: kiatp"
+   ],
+   "a": 2,
+   "e": "Heceleri birleştirerek yazarız: ki + tap = kitap. \"Kitab\" ve \"kıtap\" yanlış yazımlardır."
+  },
+  {
+   "o": "T.O.1.1",
+   "d": 2,
+   "q": "\"Ka-pı a-çık.\" cümlesini akıcı okuyan öğrenci nasıl okur?",
+   "s": [
+    "Kapı açık.",
+    "Kap ıaçık.",
+    "Ka pı a çık.",
+    "Açık kapı."
+   ],
+   "a": 0,
+   "e": "Akıcı okumada heceleri birleştirip sözcükleri bir bütün olarak okuruz: \"Kapı açık.\""
+  }
+ ],
+ "ilkokul-1-turkce-t5": [
+  {
+   "o": "T.D.1.3",
+   "d": 2,
+   "q": "Öğretmen okudu: \"Ada her gün piyano çalıştı. Sonunda okul şenliğinde güzel bir şarkı çaldı.\" Bu metnin konusu nedir?",
+   "s": [
+    "Ada'nın çalışarak piyanoda başarılı olması",
+    "Ada'nın okula geç kalması",
+    "Okulun bahçesi",
+    "Ada'nın kardeşi"
+   ],
+   "a": 0,
+   "e": "Metin, Ada'nın her gün çalışıp sonunda başarılı olmasını anlatıyor. Konuyu bulmak için \"Metin en çok ne anlatıyor?\" sorusunu sorarız."
+  },
+  {
+   "o": "T.K.1.2",
+   "d": 1,
+   "q": "\"En sevdiğim yeteneğim\" konusunda konuşan Efe hangi cümleyi söylerse konuya uygun konuşmuş olur?",
+   "s": [
+    "Bugün hava çok sıcak.",
+    "Ben çok güzel top sektirebilirim.",
+    "Annem markete gitti.",
+    "Okulumuz büyük."
+   ],
+   "a": 1,
+   "e": "Konuşmamız konuyla ilgili olmalıdır. Efe kendi yeteneğini anlatan cümleyi söylemelidir."
+  },
+  {
+   "o": "T.K.1.3",
+   "d": 2,
+   "q": "Ayşe arkadaşlarına resim yeteneğini anlatırken çok hızlı konuştuğu için kimse anlamadı. Ayşe ne yapmalıdır?",
+   "s": [
+    "Daha da hızlı konuşmalıdır.",
+    "Konuşmayı bırakmalıdır.",
+    "Konuşma hızını ayarlayıp anlaşılır konuşmalıdır.",
+    "Sadece eliyle işaret etmelidir."
+   ],
+   "a": 2,
+   "e": "Konuşurken hızımızı dinleyenlerin anlayabileceği şekilde ayarlarız. Çok hızlı konuşursak söylediklerimiz anlaşılmaz."
+  },
+  {
+   "o": "T.O.1.1",
+   "d": 1,
+   "q": "Sesli okurken hangisine dikkat etmeliyiz?",
+   "s": [
+    "Sözcükleri atlayarak okumaya",
+    "Çok kısık sesle okumaya",
+    "Satırları karıştırmaya",
+    "Sözcükleri doğru ve duyulur sesle okumaya"
+   ],
+   "a": 3,
+   "e": "Sesli okurken sözcükleri atlamadan, doğru ve dinleyenlerin duyacağı bir sesle okuruz."
+  },
+  {
+   "o": "T.Y.1.1",
+   "d": 2,
+   "q": "Kerem tahtadaki \"Ben resim yaparım.\" cümlesine bakarak defterine yazacak. Hangisi doğru yazılmıştır?",
+   "s": [
+    "ben resim yaparım",
+    "Ben resim yaparım.",
+    "Ben resimyaparım.",
+    "Ben resim yaparım"
+   ],
+   "a": 1,
+   "e": "Cümleye büyük harfle başlar, sözcükler arasında boşluk bırakır, cümlenin sonuna nokta koyarız."
+  },
+  {
+   "o": "T.Y.1.3",
+   "d": 2,
+   "q": "Elif \"Sınıfımızda 12 öğrenci var.\" cümlesini yazdı. Hangisi bu cümledeki sayının yazıyla yazılışıdır?",
+   "s": [
+    "yirmi bir",
+    "on iki",
+    "iki on",
+    "bir iki"
+   ],
+   "a": 1,
+   "e": "12 sayısı 1 onluk ve 2 birlikten oluşur ve \"on iki\" diye yazılır. \"Yirmi bir\" 21 sayısıdır."
+  }
+ ],
+ "ilkokul-1-turkce-t6": [
+  {
+   "o": "T.D.1.2",
+   "d": 2,
+   "q": "Öğretmen anlattı: \"Kâşif Ali bahçede küçük bir delik buldu. Delikten sırayla karıncalar çıkıyordu.\" Ali'nin bulduğu delik ne olabilir?",
+   "s": [
+    "Bir kuş yuvası",
+    "Bir karınca yuvası",
+    "Bir balık gölü",
+    "Bir arı kovanı"
+   ],
+   "a": 1,
+   "e": "Dinlediğimiz ipuçlarından çıkarım yaparız. Delikten karıncalar çıktığına göre burası bir karınca yuvası olmalıdır."
+  },
+  {
+   "o": "T.D.1.3",
+   "d": 2,
+   "q": "\"Zeynep büyüteçle yaprağı inceledi. Yaprağın üstünde ince çizgiler gördü.\" Bu metinde Zeynep hangi aracı kullanmıştır?",
+   "s": [
+    "Dürbün",
+    "Cetvel",
+    "Büyüteç",
+    "Makas"
+   ],
+   "a": 2,
+   "e": "Metinde \"Zeynep büyüteçle yaprağı inceledi.\" deniyor. Büyüteç küçük şeyleri büyük gösteren bir araçtır."
+  },
+  {
+   "o": "T.K.1.1",
+   "d": 1,
+   "q": "Arkadaşlarına doğa gezisini anlatan Can'ın dinleyicilere nasıl bakması gerekir?",
+   "s": [
+    "Yere bakmalıdır.",
+    "Arkasını dönmelidir.",
+    "Gözlerini kapatmalıdır.",
+    "Dinleyicilerle göz teması kurmalıdır."
+   ],
+   "a": 3,
+   "e": "Konuşurken dinleyenlere bakmak, yani göz teması kurmak onların bizi daha dikkatli dinlemesini sağlar."
+  },
+  {
+   "o": "T.K.1.2",
+   "d": 2,
+   "q": "Ece bahçede bulduğu taşı arkadaşlarına tanıtacak. Hangisi taşı tanıtan bir cümle OLAMAZ?",
+   "s": [
+    "Taş gri renkli ve pürüzlüdür.",
+    "Taşın üstünde beyaz çizgiler var.",
+    "Taş avucuma sığacak kadar küçüktür.",
+    "Taş benim en sevdiğim yemektir."
+   ],
+   "a": 3,
+   "e": "Bir şeyi tanıtırken rengini, şeklini, büyüklüğünü anlatırız. \"Taş benim en sevdiğim yemektir\" cümlesi taşı tanıtmaz ve anlamlı değildir."
+  },
+  {
+   "o": "T.O.1.1",
+   "d": 1,
+   "q": "Okurken bilmediği bir sözcükle karşılaşan Mert ne yapmalıdır?",
+   "s": [
+    "Sözcüğü atlayıp hiç düşünmemelidir.",
+    "Okumayı bırakmalıdır.",
+    "Sözcüğün anlamını öğretmenine sormalı ya da sözlüğe bakmalıdır.",
+    "Kitabı yırtmalıdır."
+   ],
+   "a": 2,
+   "e": "Bilmediğimiz sözcüklerin anlamını öğretmenimize sorar ya da sözlükten öğreniriz. Böylece okuduğumuzu daha iyi anlarız."
+  },
+  {
+   "o": "T.Y.1.1",
+   "d": 2,
+   "q": "\"kelebek\" sözcüğü kaç heceden oluşur?",
+   "s": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 1,
+   "e": "Sözcüğü hecelerine ayırırız: ke-le-bek. Kelebek 3 heceden oluşur."
+  },
+  {
+   "o": "T.Y.1.2",
+   "d": 2,
+   "q": "Ali doğa günlüğüne olayları sırasıyla yazacak. Hangi sıralama doğrudur? 1) Tohumu toprağa ektim. 2) Filiz çıktı. 3) Her gün suladım.",
+   "s": [
+    "1 - 3 - 2",
+    "2 - 1 - 3",
+    "3 - 2 - 1",
+    "2 - 3 - 1"
+   ],
+   "a": 0,
+   "e": "Önce tohum ekilir, sonra her gün sulanır, en sonunda filiz çıkar. Doğru sıra 1 - 3 - 2'dir."
+  }
+ ],
+ "ilkokul-1-turkce-t7": [
+  {
+   "o": "T.D.1.1",
+   "d": 1,
+   "q": "Dedesi eski bayramları anlatırken Selin'in nasıl dinlemesi gerekir?",
+   "s": [
+    "Dedesinin yüzüne bakarak ve sözünü kesmeden",
+    "Telefonla oynayarak",
+    "Başka bir odaya giderek",
+    "Sürekli soru sorarak sözünü keserek"
+   ],
+   "a": 0,
+   "e": "Dinleme kurallarına göre konuşan kişiye bakar, sözünü kesmeden dinleriz. Sorularımızı konuşma bitince sorarız."
+  },
+  {
+   "o": "T.D.1.2",
+   "d": 2,
+   "q": "Ninesi anlattı: \"Eskiden su almak için çeşmeye giderdik. Evlerde musluk yoktu.\" Buna göre eskiden insanlar suyu nereden alırdı?",
+   "s": [
+    "Marketten",
+    "Evdeki musluktan",
+    "Çeşmeden",
+    "Sudan çıkan buluttan"
+   ],
+   "a": 2,
+   "e": "Ninesi \"Su almak için çeşmeye giderdik.\" diyor. Dinlediğimiz metinden bu bilgiyi çıkarırız."
+  },
+  {
+   "o": "T.D.1.3",
+   "d": 2,
+   "q": "\"Dedem bana topaç yapmayı öğretti. Birlikte ipini sardık ve çevirdik.\" Bu metnin konusu nedir?",
+   "s": [
+    "Dedenin topaç yapmayı öğretmesi",
+    "Okul gezisi",
+    "Bir bisiklet yarışı",
+    "Bahçede çiçek ekmek"
+   ],
+   "a": 0,
+   "e": "Metin, dedenin torununa topaç yapmayı öğretmesini anlatıyor. Bu, metnin konusudur."
+  },
+  {
+   "o": "T.D.1.4",
+   "d": 2,
+   "q": "Ahmet hikâye dinlerken sıkıldığını ve dikkatinin dağıldığını fark etti. Bir dahaki sefere ne yaparsa daha iyi dinler?",
+   "s": [
+    "Dinlemeden önce çok yorulursa",
+    "Gürültülü bir yerde dinlerse",
+    "Dinlerken önemli yerleri aklında tutmaya çalışırsa",
+    "Dinlerken çizgi film izlerse"
+   ],
+   "a": 2,
+   "e": "Dinlemeyi değerlendirirken eksiğimizi fark eder ve düzeltiriz. Önemli yerleri aklında tutmaya çalışmak dikkatini toplamasına yardım eder."
+  },
+  {
+   "o": "T.K.1.1",
+   "d": 1,
+   "q": "Sınıfa eski bir oyuncağı tanıtacak olan Kerem konuşmaya başlamadan önce ne yapmalıdır?",
+   "s": [
+    "Hiç hazırlanmadan rastgele konuşmalıdır.",
+    "Ne anlatacağını önceden düşünmelidir.",
+    "Arkadaşlarına sırtını dönmelidir.",
+    "Konuşmayı başkasına bırakmalıdır."
+   ],
+   "a": 1,
+   "e": "Konuşmadan önce ne anlatacağımızı düşünür, sıraya koyarız. Böylece konuşmamız düzenli ve anlaşılır olur."
+  },
+  {
+   "o": "T.K.1.2",
+   "d": 2,
+   "q": "\"Eskiden çocuklar hangi oyunları oynardı?\" sorusuna Elif hangi cevabı verirse konuya uygun konuşmuş olur?",
+   "s": [
+    "Ben dün çikolata yedim.",
+    "Eskiden çocuklar mendil kapmaca ve seksek oynardı.",
+    "Okulumuz yeni boyandı.",
+    "Kardeşim bebek."
+   ],
+   "a": 1,
+   "e": "Soru eski çocuk oyunlarıyla ilgilidir. Mendil kapmaca ve seksek geleneksel çocuk oyunlarımızdır."
+  },
+  {
+   "o": "T.K.1.4",
+   "d": 2,
+   "q": "Konuşmasını bitiren Ece kendine \"Sesim herkese duyuldu mu, konuyu anlatabildim mi?\" diye soruyor. Ece ne yapmaktadır?",
+   "s": [
+    "Konuşmasını değerlendirmektedir.",
+    "Yeni bir oyun kurmaktadır.",
+    "Hikâye okumaktadır.",
+    "Resim yapmaktadır."
+   ],
+   "a": 0,
+   "e": "Konuşmamızın iyi ve eksik yanlarını düşünmek konuşmayı değerlendirmektir. Böylece sonraki konuşmalarımızı daha iyi yaparız."
+  },
+  {
+   "o": "T.O.1.1",
+   "d": 1,
+   "q": "Hangi sözcük \"çeş-me\" diye hecelere ayrılır?",
+   "s": [
+    "çekme",
+    "çeşme",
+    "çeşit",
+    "meşe"
+   ],
+   "a": 1,
+   "e": "Heceleri birleştiririz: çeş + me = çeşme."
+  },
+  {
+   "o": "T.O.1.4",
+   "d": 2,
+   "q": "Can, sınıfta gürültü olduğu için okuduğu metni anlayamadı. Okumasını kolaylaştırmak için ne yapabilir?",
+   "s": [
+    "Daha sessiz bir yerde okuyabilir.",
+    "Metni ters tutabilir.",
+    "Okumayı tamamen bırakabilir.",
+    "Gözlerini kapatabilir."
+   ],
+   "a": 0,
+   "e": "Gürültü okumayı zorlaştıran bir durumdur. Sessiz ve aydınlık bir yerde okumak anlamayı kolaylaştırır."
+  },
+  {
+   "o": "T.O.1.5",
+   "d": 2,
+   "q": "Okumayı bitiren Zeynep, \"Metinde neyi anladım, nerede zorlandım?\" diye düşünüyor. Zeynep bunu neden yapmaktadır?",
+   "s": [
+    "Okumasını değerlendirip daha iyi okumak için",
+    "Kitabı arkadaşına satmak için",
+    "Okumayı unutmak için",
+    "Uyumak için"
+   ],
+   "a": 0,
+   "e": "Okuduktan sonra nerede zorlandığımızı düşünmek okumayı değerlendirmektir. Bu sayede zorlandığımız yerlere tekrar bakar, daha iyi okuruz."
+  },
+  {
+   "o": "T.Y.1.2",
+   "d": 2,
+   "q": "Ali, \"Dedemin bahçesi\" konulu yazısına bir cümle ekleyecek. Hangi cümle konuya UYGUN DEĞİLDİR?",
+   "s": [
+    "Dedemin bahçesinde elma ağaçları var.",
+    "Bahçede tavuklar dolaşıyor.",
+    "Dedem her sabah bahçeyi sular.",
+    "Yarın sinemaya gideceğim."
+   ],
+   "a": 3,
+   "e": "Yazımızdaki cümleler konuyla ilgili olmalıdır. Sinemaya gitmek dedenin bahçesiyle ilgili değildir."
+  },
+  {
+   "o": "T.Y.1.4",
+   "d": 2,
+   "q": "Yazısını bitiren Mert, yazısını okuyup büyük harf ve noktaları kontrol ediyor. Mert ne yapmaktadır?",
+   "s": [
+    "Yazısını değerlendirip hatalarını düzeltmektedir.",
+    "Yazısını silmektedir.",
+    "Yeni bir resim çizmektedir.",
+    "Kitap okumaktadır."
+   ],
+   "a": 0,
+   "e": "Yazdıktan sonra yazımızı okuyup büyük harf, nokta ve boşlukları kontrol ederiz. Buna yazıyı değerlendirmek denir."
+  },
+  {
+   "o": "T.Y.1.1",
+   "d": 1,
+   "q": "\"de\" ve \"de\" hecelerini birleştirince hangi sözcük oluşur?",
+   "s": [
+    "dede",
+    "dade",
+    "ede",
+    "dedde"
+   ],
+   "a": 0,
+   "e": "Heceleri sırasıyla yan yana yazarız: de + de = dede."
+  }
+ ],
+ "ilkokul-1-turkce-t8": [
+  {
+   "o": "T.D.1.2",
+   "d": 2,
+   "q": "Öğretmen okudu: \"Ece sabah kalkınca yatağını topladı, dişlerini fırçaladı.\" Ece nasıl bir çocuktur?",
+   "s": [
+    "Sorumluluklarını yerine getiren",
+    "Tembel",
+    "Dağınık",
+    "Kaba"
+   ],
+   "a": 0,
+   "e": "Ece yatağını topluyor ve dişlerini fırçalıyor. Bu davranışlar onun sorumluluk sahibi olduğunu gösterir."
+  },
+  {
+   "o": "T.D.1.3",
+   "d": 2,
+   "q": "\"Can her akşam balığının yemini verdi. Balığı sağlıklı ve mutlu oldu.\" Bu metinde ne anlatılmaktadır?",
+   "s": [
+    "Can'ın balığına bakma sorumluluğu",
+    "Can'ın denize gitmesi",
+    "Balık tutmak",
+    "Akvaryum almak"
+   ],
+   "a": 0,
+   "e": "Metin, Can'ın balığının bakımını her gün düzenli yapmasını anlatıyor. Konusu evcil hayvana karşı sorumluluktur."
+  },
+  {
+   "o": "T.D.1.4",
+   "d": 2,
+   "q": "Ali dinlediği hikâyede kahramanların adlarını unuttuğunu fark etti. Bir dahaki dinlemede ne yapmalıdır?",
+   "s": [
+    "Kahramanların adlarına daha çok dikkat etmelidir.",
+    "Hikâye dinlemeyi bırakmalıdır.",
+    "Dinlerken başka şey düşünmelidir.",
+    "Kulaklarını kapatmalıdır."
+   ],
+   "a": 0,
+   "e": "Dinlemeyi değerlendirip eksiğimizi buluruz ve sonraki dinlemede ona dikkat ederiz."
+  },
+  {
+   "o": "T.K.1.1",
+   "d": 2,
+   "q": "Sınıf başkanı Elif, arkadaşlarına sınıf kurallarını anlatıyor. Elif nasıl konuşursa konuşmasını iyi yönetmiş olur?",
+   "s": [
+    "Kuralları karışık ve hızlı anlatırsa",
+    "Kuralları tek tek, sırayla ve anlaşılır anlatırsa",
+    "Arkadaşlarına bakmadan anlatırsa",
+    "Kuralları hiç söylemezse"
+   ],
+   "a": 1,
+   "e": "Konuşmamızı düzenli ve sıralı yaparsak dinleyenler kolay anlar. Elif kuralları tek tek ve anlaşılır anlatmalıdır."
+  },
+  {
+   "o": "T.K.1.2",
+   "d": 1,
+   "q": "\"Evde hangi görevleri yapıyorsun?\" sorusuna en uygun cevap hangisidir?",
+   "s": [
+    "En sevdiğim renk yeşil.",
+    "Okulumuz çok büyük.",
+    "Sofrayı kurmaya yardım ediyorum.",
+    "Dün yağmur yağdı."
+   ],
+   "a": 2,
+   "e": "Soruda evde yapılan görevler soruluyor. \"Sofrayı kurmaya yardım ediyorum.\" bu soruya uygun cevaptır."
+  },
+  {
+   "o": "T.K.1.4",
+   "d": 2,
+   "q": "Konuşmasından sonra arkadaşları Kerem'e, \"Sesin çok kısıktı, duyamadık.\" dedi. Kerem bir sonraki konuşmasında ne yapmalıdır?",
+   "s": [
+    "Daha da kısık konuşmalıdır.",
+    "Hiç konuşmamalıdır.",
+    "Herkesin duyacağı bir sesle konuşmalıdır.",
+    "Sadece arkadaşına fısıldamalıdır."
+   ],
+   "a": 2,
+   "e": "Konuşmamızı değerlendirirken başkalarının görüşlerinden de yararlanırız. Kerem sesini herkesin duyacağı şekilde ayarlamalıdır."
+  },
+  {
+   "o": "T.O.1.1",
+   "d": 1,
+   "q": "Okuma saatinde Selin nasıl davranmalıdır?",
+   "s": [
+    "Sessizce ve dikkatle kitabını okumalıdır.",
+    "Arkadaşlarıyla oyun oynamalıdır.",
+    "Sınıfta koşmalıdır.",
+    "Kitabın sayfalarını karalamalıdır."
+   ],
+   "a": 0,
+   "e": "Okuma kurallarına göre okurken sessiz olur ve dikkatimizi kitaba veririz. Kitaplarımızı da özenle kullanırız."
+  },
+  {
+   "o": "T.O.1.3",
+   "d": 2,
+   "q": "\"Ege çiçekleri her gün suladı. Çiçekler büyüdü ve açtı.\" Metindeki olay neden olmuştur?",
+   "s": [
+    "Ege çiçekleri her gün suladığı için",
+    "Ege çiçekleri kopardığı için",
+    "Hiç yağmur yağmadığı için",
+    "Çiçekler karanlıkta kaldığı için"
+   ],
+   "a": 0,
+   "e": "Çiçeklerin büyüyüp açmasının nedeni Ege'nin onları her gün sulamasıdır. Metindeki neden-sonuç ilişkisini bulduk."
+  },
+  {
+   "o": "T.O.1.4",
+   "d": 2,
+   "q": "Mert okurken satırları karıştırıyor. Bu sorunu çözmek için ne yapabilir?",
+   "s": [
+    "Kitabı daha hızlı çevirmeli",
+    "Parmağını ya da bir cetveli satırın altına koyarak okumalı",
+    "Gözlerini kısarak okumalı",
+    "Sadece resimlere bakmalı"
+   ],
+   "a": 1,
+   "e": "Satırları karıştırıyorsak parmağımızı ya da bir cetveli satırın altına koyarak okuyabiliriz. Bu, okumamızı kolaylaştırır."
+  },
+  {
+   "o": "T.O.1.5",
+   "d": 2,
+   "q": "Metni okuyan Ayşe, soruları cevaplarken zorlandığını fark etti. Ayşe ne yapmalıdır?",
+   "s": [
+    "Soruları boş bırakmalıdır.",
+    "Metni tekrar dikkatle okumalıdır.",
+    "Rastgele cevap yazmalıdır.",
+    "Arkadaşının cevaplarına bakmalıdır."
+   ],
+   "a": 1,
+   "e": "Okumamızı değerlendirdiğimizde anlamadığımız yerleri fark ederiz. Metni tekrar okumak anlamamıza yardımcı olur."
+  },
+  {
+   "o": "T.Y.1.1",
+   "d": 2,
+   "q": "Hangi cümle doğru yazılmıştır?",
+   "s": [
+    "Ben odamı topladım.",
+    "ben odamı topladım.",
+    "Ben odamıtopladım.",
+    "Ben odamı topladım"
+   ],
+   "a": 0,
+   "e": "Cümleye büyük harfle başlarız, sözcükleri ayrı yazarız ve cümlenin sonuna nokta koyarız."
+  },
+  {
+   "o": "T.Y.1.4",
+   "d": 2,
+   "q": "Zeynep yazısını okurken \"kalm\" yazdığını fark etti. Zeynep ne yapmalıdır?",
+   "s": [
+    "Hatayı bırakmalıdır.",
+    "Sözcüğü düzeltip \"kalem\" yazmalıdır.",
+    "Bütün sayfayı silmelidir.",
+    "Yazmayı bırakmalıdır."
+   ],
+   "a": 1,
+   "e": "Yazımızı kontrol edip hatalarımızı düzeltiriz. \"kalm\" sözcüğünde eksik harf vardır, doğrusu \"kalem\"dir."
+  }
+ ]
+}

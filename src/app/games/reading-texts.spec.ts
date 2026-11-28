@@ -7,9 +7,9 @@ describe('reading-texts', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it('covers grades 1-4 with four texts each', () => {
-    for (const g of [1, 2, 3, 4]) expect(readingTextsForGrade(g).length).toBe(4);
-    expect(READING_TEXTS.length).toBe(16);
+  it('covers grades 1-4 with seven texts each', () => {
+    for (const g of [1, 2, 3, 4]) expect(readingTextsForGrade(g).length).toBe(7);
+    expect(READING_TEXTS.length).toBe(28);
   });
 
   it('keeps each passage within its grade word range', () => {

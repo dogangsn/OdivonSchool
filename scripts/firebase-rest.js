@@ -153,6 +153,8 @@ module.exports = {
   PROJECT_ID,
   GEMINI_MODEL,
   readFirebaseToken,
+  firestoreRequest,
+  firestoreValue,
   setDoc,
   countQuestions,
   callGemini,
