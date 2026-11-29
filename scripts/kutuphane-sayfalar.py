@@ -179,7 +179,7 @@ def main() -> int:
         if d.is_dir() and mf.exists():
             m = json.loads(mf.read_text())
             index[str(m['id'])] = {'pages': m['pages'], 'width': m['width'], 'height': m['height'], 'ext': m['ext']}
-    (out / 'index.json').write_text(json.dumps(index))
+    (out / 'index.json').write_text(json.dumps(index, sort_keys=True))
     print(f'Hazır: {len(index)} kitap. Bu çalıştırmada hata: {failed or "yok"}')
     # Hiç kitap hazırlanamadıysa (MEB erişilemedi vb.) iş başarısız sayılsın.
     return 1 if not index else 0

@@ -7,6 +7,10 @@ name: Kütüphane kitaplarını sisteme al
 on:
   workflow_dispatch:
     inputs:
+      sadece_temizle:
+        description: 'Yalnızca eski sürümleri sil, kitap işleme'
+        type: boolean
+        default: false
       only:
         description: 'Yalnızca bu kitap id leri (virgülle). Boş = hepsi'
         required: false
@@ -55,9 +59,20 @@ jobs:
           if ! npx -y firebase-tools@13 hosting:sites:get "$SITE" --project odivonschool >/dev/null 2>&1; then
             npx -y firebase-tools@13 hosting:sites:create "$SITE" --project odivonschool --non-interactive
           fi
-      # Kitaplar 6'şar 6'şar işlenir ve her grubun ardından site yayınlanır;
+      # Her yayın ~2 GB'lık yeni bir sürüm oluşturur; eskileri tutulursa Spark
+      # planının 10 GB Hosting kotası dolar ve ana site de yayınlanamaz.
+      # Bu sitede yalnızca son sürüm tutulur (eskiler otomatik silinir).
+      - uses: google-github-actions/setup-gcloud@v2
+      - name: Kitap sitesinde yalnızca son sürümü tut
+        run: |
+          TOKEN=$(gcloud auth print-access-token)
+          curl -sf -X PATCH -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+            "https://firebasehosting.googleapis.com/v1beta1/sites/$SITE/config?updateMask=maxVersions" \
+            -d '{"maxVersions": 1}'
+      # Kitaplar 10'ar 10'ar işlenir ve her grubun ardından site yayınlanır;
       # böylece öğrenciler tüm kitapların bitmesini beklemez.
       - name: MEB'den indir, sayfalara çevir ve yayınla
+        if: ${{ github.event.inputs.sadece_temizle != 'true' }}
         run: |
           ONLY="${{ github.event.inputs.only }}"
           if [ -z "$ONLY" ]; then
@@ -67,12 +82,18 @@ jobs:
           deployed=0
           for ((i=0; i<${#IDS[@]}; i+=10)); do
             BATCH=$(IFS=','; echo "${IDS[*]:i:10}")
+            before=$(cat kitap-site/index.json 2>/dev/null || echo '{}')
             python3 scripts/kutuphane-sayfalar.py kitap-site --only "$BATCH" || true
-            if [ -s kitap-site/index.json ] && [ "$(cat kitap-site/index.json)" != "{}" ]; then
+            # Yalnızca bu grupta yeni kitap eklendiyse yayınla.
+            if [ -s kitap-site/index.json ] && [ "$(cat kitap-site/index.json)" != "$before" ]; then
               npx -y firebase-tools@13 deploy --config firebase.kitap.json --only hosting --project odivonschool --non-interactive --force \
                 && deployed=1
             fi
           done
+          if [ "$deployed" = 0 ] && [ -s kitap-site/index.json ]; then
+            echo "Yeni kitap yok; site zaten güncel."
+            deployed=1
+          fi
           echo "Kitap sayısı: $(ls -d kitap-site/*/ 2>/dev/null | wc -l)"; du -sh kitap-site || true
           [ "$deployed" = 1 ]
       - uses: actions/cache/save@v4
