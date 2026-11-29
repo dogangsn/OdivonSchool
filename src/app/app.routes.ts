@@ -169,6 +169,12 @@ export const routes: Routes = [
       import('./features/teacher/question-bank/question-list/question-list').then(m => m.QuestionList),
   },
   {
+    path: 'ogretmen/sorular/uret',
+    canActivate: [teacherGuard],
+    loadComponent: () =>
+      import('./features/teacher/question-bank/ai-generator/ai-generator').then(m => m.AiQuestionGenerator),
+  },
+  {
     // ':id' is 'yeni' for a new question; one route so "kaydet ve yeni" keeps the konu.
     path: 'ogretmen/sorular/:id',
     canActivate: [teacherGuard],

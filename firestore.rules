@@ -70,6 +70,12 @@ service cloud.firestore {
       allow delete: if isSignedIn() && resource.data.studentUid == request.auth.uid;
     }
 
+    // Yapay zekâ günlük kullanım sayacı: yalnızca Cloud Functions yazar.
+    match /aiUsage/{uid} {
+      allow read: if isOwner(uid);
+      allow write: if false;
+    }
+
     match /users/{userId} {
       allow read: if isOwner(userId) || isAdmin() || isParentOf(userId);
       // People pick student or teacher for themselves ('user' = legacy

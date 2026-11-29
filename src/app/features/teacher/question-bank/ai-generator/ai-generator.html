@@ -1,0 +1,141 @@
+<div class="container ai-gen">
+  <a routerLink="/ogretmen/sorular" class="t-crumb">← Soru bankam</a>
+  <header class="head">
+    <h1>🤖 Yapay zekâ ile soru üret</h1>
+    <p>Konu ve kazanım seçin ya da kendi metninizi yapıştırın. Taslakları inceleyip düzenleyin, beğendiklerinizi soru bankanıza ekleyin; oradan tek tıkla sınav ya da ödev yapabilirsiniz.</p>
+  </header>
+
+  <div class="layout">
+    <section class="card form">
+      <label class="lbl">Sınıf</label>
+      <div class="chips">
+        @for (g of grades; track g) {
+          <button type="button" class="chip" [class.on]="grade() === g" (click)="chooseGrade(g)">{{ g }}</button>
+        }
+      </div>
+
+      @if (subjects().length) {
+        <label class="lbl">Ders</label>
+        <div class="chips">
+          @for (s of subjects(); track s) {
+            <button type="button" class="chip" [class.on]="subject() === s" (click)="chooseSubject(s)">{{ s }}</button>
+          }
+        </div>
+      }
+
+      @if (subject()) {
+        <label class="lbl" for="aiTopic">Konu</label>
+        <select id="aiTopic" [ngModel]="categoryId()" (ngModelChange)="chooseTopic($event)">
+          <option value="">Konu seçin</option>
+          @for (t of topics(); track t.id) {
+            <option [value]="t.id">{{ t.topic }}</option>
+          }
+        </select>
+      }
+
+      @if (outcomes().length) {
+        <label class="lbl">Kazanım (isteğe bağlı)</label>
+        <div class="outcomes">
+          <button type="button" class="outcome" [class.on]="outcomeCode() === null" (click)="outcomeCode.set(null)">Konunun tamamı</button>
+          @for (o of outcomes(); track o.code) {
+            <button type="button" class="outcome" [class.on]="outcomeCode() === o.code" (click)="outcomeCode.set(o.code)">
+              <b>{{ o.code }}</b> {{ o.text }}
+            </button>
+          }
+        </div>
+      }
+
+      <div class="row">
+        <div>
+          <label class="lbl">Soru sayısı</label>
+          <div class="chips">
+            @for (c of counts; track c) {
+              <button type="button" class="chip" [class.on]="count() === c" (click)="count.set(c)">{{ c }}</button>
+            }
+          </div>
+        </div>
+        <div>
+          <label class="lbl">Zorluk</label>
+          <div class="chips">
+            <button type="button" class="chip" [class.on]="difficulty() === null" (click)="difficulty.set(null)">Karışık</button>
+            <button type="button" class="chip" [class.on]="difficulty() === 2" (click)="difficulty.set(2)">Kolay</button>
+            <button type="button" class="chip" [class.on]="difficulty() === 3" (click)="difficulty.set(3)">Orta</button>
+            <button type="button" class="chip" [class.on]="difficulty() === 4" (click)="difficulty.set(4)">Zor</button>
+          </div>
+        </div>
+        <div>
+          <label class="lbl">Soru tipi</label>
+          <div class="chips">
+            <button type="button" class="chip" [class.on]="style() === 'standard'" (click)="style.set('standard')">Klasik</button>
+            <button type="button" class="chip" [class.on]="style() === 'yeni-nesil'" (click)="style.set('yeni-nesil')">Yeni nesil</button>
+          </div>
+        </div>
+      </div>
+
+      <label class="check">
+        <input type="checkbox" [checked]="useSource()" (change)="useSource.set(!useSource())" />
+        Kendi metnimden soru üret (okuma parçası, ders notu…)
+      </label>
+      @if (useSource()) {
+        <textarea
+          rows="7"
+          maxlength="6000"
+          placeholder="Metni buraya yapıştırın (en fazla 6000 karakter)"
+          [ngModel]="sourceText()"
+          (ngModelChange)="sourceText.set($event)"
+        ></textarea>
+        <small class="muted">{{ sourceText().length }}/6000</small>
+      }
+
+      <button type="button" class="btn primary lg gen" [disabled]="busy() || !categoryId()" (click)="generate()">
+        {{ busy() ? 'Sorular yazılıyor… (20-40 sn)' : '✨ Soruları üret' }}
+      </button>
+      @if (usage(); as u) { <small class="muted">Bugün {{ u.used }}/{{ u.limit }} soru hakkı kullanıldı.</small> }
+      @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+    </section>
+
+    <section class="results">
+      @if (savedCount()) {
+        <div class="t-alert success">
+          ✓ {{ savedCount() }} soru bankanıza eklendi.
+          <a routerLink="/ogretmen/sorular">Soru bankam</a> ·
+          <button type="button" class="linkish" (click)="goExam()">Bu sorularla sınav oluştur →</button>
+        </div>
+      }
+      @if (!drafts().length && !busy()) {
+        <div class="card empty">
+          <div class="big">📝</div>
+          <p>Üretilen sorular burada görünecek. Her soruyu düzenleyebilir, doğru şıkkı değiştirebilirsiniz.</p>
+          <small>Yapay zekâ hata yapabilir: soruları öğrencilere vermeden önce mutlaka kontrol edin.</small>
+        </div>
+      }
+      @for (d of drafts(); track $index; let i = $index) {
+        <article class="card draft" [class.off]="!d.selected">
+          <div class="draft-head">
+            <label class="check"><input type="checkbox" [checked]="d.selected" (change)="toggle(i)" /> Soru {{ i + 1 }}</label>
+            <span class="diff">Zorluk {{ d.difficulty }}/5</span>
+          </div>
+          <textarea rows="3" [ngModel]="d.prompt" (ngModelChange)="edit(i, 'prompt', $event)" aria-label="Soru metni"></textarea>
+          <div class="opts">
+            @for (o of d.options; track $index; let k = $index) {
+              <div class="opt" [class.correct]="d.correctIndex === k">
+                <button type="button" class="letter" [title]="'Doğru cevap ' + letters[k]" (click)="setCorrect(i, k)">{{ letters[k] }}</button>
+                <input type="text" [ngModel]="o" (ngModelChange)="editOption(i, k, $event)" [attr.aria-label]="letters[k] + ' seçeneği'" />
+              </div>
+            }
+          </div>
+          <label class="lbl small">Açıklama</label>
+          <textarea rows="2" [ngModel]="d.explanation" (ngModelChange)="edit(i, 'explanation', $event)" aria-label="Açıklama"></textarea>
+        </article>
+      }
+      @if (drafts().length) {
+        <div class="save-bar">
+          <span>{{ selectedCount() }} soru seçili</span>
+          <button type="button" class="btn primary" [disabled]="saving() || !selectedCount()" (click)="saveSelected()">
+            {{ saving() ? 'Kaydediliyor…' : 'Seçilenleri soru bankama ekle' }}
+          </button>
+        </div>
+      }
+    </section>
+  </div>
+</div>

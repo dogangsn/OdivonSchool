@@ -8,3 +8,4 @@ export { dailyDigest } from './digest';
 export { teacherWeeklyEmail } from './teacherWeekly';
 export { kitapPdf } from './bookProxy';
 export { paytrStart, paytrCallback } from './paytr';
+export { teacherAiQuestions } from './aiTools';
