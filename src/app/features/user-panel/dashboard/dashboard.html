@@ -175,6 +175,16 @@
         </div>
       </div>
     }
+    @if (isStudent() && (appUser()?.grade ?? 0) >= 5) {
+      <div class="action-card card card-hover">
+        <div class="action-icon bg-indigo"><span style="font-size: 22px">🧪</span></div>
+        <div class="action-info">
+          <h3>Simülasyonlar</h3>
+          <p>Açılar, üçgenler, Ay'ın evreleri, elektrik devresi, yoğunluk: dokunarak keşfet.</p>
+          <a routerLink="/simulasyonlar" class="action-link"><span>Keşfet →</span></a>
+        </div>
+      </div>
+    }
     <div class="action-card card card-hover">
       <div class="action-icon bg-indigo">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
