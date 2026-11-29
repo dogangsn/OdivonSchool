@@ -9,7 +9,7 @@ import {
   viewChild,
 } from '@angular/core';
 import { NgTemplateOutlet } from '@angular/common';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 import { AuthService } from '../../../core/services/auth';
@@ -49,6 +49,7 @@ const DOUBLE_MIN_WIDTH = 860;
 })
 export class BookReader implements OnDestroy {
   private route = inject(ActivatedRoute);
+  private router = inject(Router);
   private library = inject(LibraryService);
   private auth = inject(AuthService);
   private appUser = toSignal(this.auth.appUser$, { initialValue: null });
@@ -144,7 +145,8 @@ export class BookReader implements OnDestroy {
       if (await this.loadPdf({ url })) return;
       if (this.destroyed) return;
     }
-    this.status.set('blocked');
+    // Not on our shelf yet: go back to the library instead of an empty page.
+    this.router.navigate(['/kutuphane'], { replaceUrl: true });
   }
 
   /** Our own copy: every page is a ready image, so pages open instantly. */
