@@ -11,10 +11,11 @@ import { Firestore, doc, updateDoc } from '@angular/fire/firestore';
 import { LEVEL_GRADES } from '../../../models/test-category';
 import { isStudent, roleLabel } from '../../../models/user';
 import { PLANS, effectivePlan, effectiveStatus } from '../../../models/subscription';
+import { ParentLinkCard } from '../parent-link/parent-link';
 
 @Component({
   selector: 'app-profile',
-  imports: [FormsModule, RouterLink, DatePipe],
+  imports: [FormsModule, RouterLink, DatePipe, ParentLinkCard],
   templateUrl: './profile.html',
   styleUrl: './profile.scss',
 })

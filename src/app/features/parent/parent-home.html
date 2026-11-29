@@ -1,0 +1,142 @@
+<div class="container parent-page">
+  @if (user() && !isParent()) {
+    <div class="card info-card">
+      <h1>Veli Paneli</h1>
+      <p>Bu sayfa veli hesapları içindir. Velinizi bağlamak için <a routerLink="/panel/profil">Profil</a> sayfanızdaki <strong>Veli bağlantısı</strong> bölümünden kod oluşturun.</p>
+    </div>
+  } @else {
+    <header class="ph-hero">
+      <div>
+        <span class="ph-badge">👨‍👩‍👧 Veli Paneli</span>
+        <h1>Merhaba {{ user()?.displayName }}</h1>
+        <p>Çocuğunuzun son 7 günü: ne kadar çalıştı, nerede zorlanıyor, bugün neye ihtiyacı var.</p>
+      </div>
+    </header>
+
+    <section class="card link-card">
+      <h2>Çocuk hesabı bağla</h2>
+      <p>Çocuğunuz kendi hesabında <strong>Profil → Veli bağlantısı</strong> bölümünden 6 haneli bir kod oluşturur. Kodu buraya yazın (24 saat geçerli).</p>
+      <form class="link-form" (submit)="$event.preventDefault(); link()">
+        <input
+          type="text"
+          name="code"
+          maxlength="8"
+          autocomplete="off"
+          placeholder="Örn. K7M3TP"
+          [value]="code"
+          (input)="code = $any($event.target).value"
+          aria-label="Bağlantı kodu"
+        />
+        <button type="submit" class="btn primary" [disabled]="linking()">{{ linking() ? 'Bağlanıyor…' : 'Bağla' }}</button>
+      </form>
+      @if (linkError()) { <div class="t-alert danger">{{ linkError() }}</div> }
+      @if (linkOk()) { <div class="t-alert success">✓ {{ linkOk() }}</div> }
+    </section>
+
+    @if (!children().length) {
+      <div class="card empty">
+        <div class="empty-icon">🔗</div>
+        <p>Henüz bağlı çocuk hesabı yok.</p>
+      </div>
+    }
+
+    @for (c of children(); track c.link.childUid) {
+      <section class="card child-card">
+        <div class="child-head">
+          <div class="avatar">{{ c.link.name.charAt(0) }}</div>
+          <div>
+            <h2>{{ c.link.name }}</h2>
+            <small>{{ c.link.grade ? c.link.grade + '. sınıf' : 'Öğrenci' }} · {{ c.premium ? 'Pro üye' : 'Ücretsiz paket' }}</small>
+          </div>
+          <button type="button" class="btn ghost sm unlink" (click)="unlink(c)">Bağlantıyı kaldır</button>
+        </div>
+
+        @if (c.loading) {
+          <p class="muted">Yükleniyor…</p>
+        } @else if (c.error) {
+          <div class="t-alert danger">{{ c.error }}</div>
+        } @else if (c.week; as w) {
+          <div class="kpis">
+            <div class="kpi"><strong>{{ c.streak }}</strong><span>🔥 gün seri</span></div>
+            <div class="kpi"><strong>{{ w.tests }}</strong><span>test (7 gün)</span></div>
+            <div class="kpi">
+              <strong>{{ w.pct === null ? '–' : '%' + w.pct }}</strong>
+              <span>
+                başarı
+                @if (w.trend !== null) {
+                  <em [class.up]="w.trend > 0" [class.down]="w.trend < 0">{{ w.trend > 0 ? '▲' : w.trend < 0 ? '▼' : '•' }} {{ w.trend > 0 ? '+' : '' }}{{ w.trend }}</em>
+                }
+              </span>
+            </div>
+            <div class="kpi"><strong>{{ w.games }}</strong><span>oyun</span></div>
+            <div class="kpi"><strong>{{ c.level }}</strong><span>seviye</span></div>
+          </div>
+
+          <div class="week">
+            @for (on of w.activeDays; track $index) {
+              <div class="day" [class.on]="on">
+                <span class="dot"></span>
+                <small>{{ dayLabels()[$index] }}</small>
+              </div>
+            }
+          </div>
+
+          @if (c.tips.length) {
+            <ul class="tips">
+              @for (t of c.tips; track t) { <li>💡 {{ t }}</li> }
+            </ul>
+          }
+
+          <div class="grid2">
+            <div>
+              <h3>Derslere göre (7 gün)</h3>
+              @if (!w.subjects.length) { <p class="muted">Bu hafta test çözülmedi.</p> }
+              @for (s of w.subjects; track s.subject) {
+                <div class="bar-row">
+                  <span class="bar-label">{{ s.subject }} <small>({{ s.tests }} test)</small></span>
+                  <div class="bar"><div class="fill" [style.width.%]="s.pct" [class.low]="s.pct < 50"></div></div>
+                  <b>%{{ s.pct }}</b>
+                </div>
+              }
+            </div>
+            <div>
+              <h3>Zorlandığı kazanımlar</h3>
+              @if (c.premium) {
+                @if (!c.weak.length) { <p class="muted">Şu an zayıf kazanım görünmüyor. 🎉</p> }
+                @for (k of c.weak; track k.code) {
+                  <div class="weak">
+                    <b>%{{ k.pct }}</b>
+                    <div>
+                      <span>{{ k.text }}</span>
+                      <small>{{ k.topic }} · {{ k.code }}</small>
+                    </div>
+                  </div>
+                }
+              } @else {
+                <div class="locked">
+                  <p>🔒 {{ c.weak.length ? c.weak.length + ' kazanımda zorlanıyor.' : 'Kazanım bazında analiz' }} Ayrıntılar Pro pakette.</p>
+                  <a routerLink="/fiyatlandirma" class="btn primary sm">Pro'yu incele</a>
+                  <small>Paketi çocuğunuzun hesabıyla giriş yaparak alabilirsiniz.</small>
+                </div>
+              }
+              @if (c.due) { <p class="due">🧠 Akıllı tekrarda <b>{{ c.due }}</b> soru bekliyor.</p> }
+            </div>
+          </div>
+
+          @if (lastTests(c).length) {
+            <h3>Son testler</h3>
+            <ul class="tests">
+              @for (t of lastTests(c); track t.id) {
+                <li>
+                  <span>{{ dateLabel(t.startedAt) }}</span>
+                  <span class="t-subject">{{ t.subject }}</span>
+                  <b [class.low]="t.successRate < 50">{{ t.correctCount }}/{{ t.totalCount }}</b>
+                </li>
+              }
+            </ul>
+          }
+        }
+      </section>
+    }
+  }
+</div>

@@ -43,13 +43,34 @@ service cloud.firestore {
         after.get('classIds', []) is list && after.get('classIds', []).size() <= 30;
     }
 
+    // Veli: a parent linked to this student through a one-time code
+    // (users/{student}/parents/{parent}). Read-only access to progress.
+    function isParentOf(userId) {
+      return isSignedIn() &&
+        exists(/databases/$(database)/documents/users/$(userId)/parents/$(request.auth.uid));
+    }
+
+    // Student-made 6-character code a parent redeems within 24 hours.
+    match /parentInvites/{code} {
+      allow get: if isSignedIn();
+      allow create: if isSignedIn() &&
+        request.resource.data.keys().hasOnly(['studentUid', 'studentName', 'grade', 'createdAt', 'expiresAt']) &&
+        request.resource.data.studentUid == request.auth.uid &&
+        request.resource.data.studentName is string && request.resource.data.studentName.size() <= 80 &&
+        request.resource.data.createdAt is int &&
+        request.resource.data.expiresAt is int &&
+        request.resource.data.expiresAt <= request.time.toMillis() + 25 * 60 * 60 * 1000 &&
+        code.size() == 6;
+      allow delete: if isSignedIn() && resource.data.studentUid == request.auth.uid;
+    }
+
     match /users/{userId} {
-      allow read: if isOwner(userId) || isAdmin();
+      allow read: if isOwner(userId) || isAdmin() || isParentOf(userId);
       // People pick student or teacher for themselves ('user' = legacy
       // student). Admin role, teacher verification and every subscription
       // field are only written by admins or trusted backends (Admin SDK).
       allow create: if isOwner(userId) &&
-        request.resource.data.role in ['student', 'teacher', 'user'] &&
+        request.resource.data.role in ['student', 'teacher', 'parent', 'user'] &&
         request.resource.data.subscriptionStatus == 'none' &&
         !('subscriptionId' in request.resource.data) &&
         !('subscriptionExpiresAt' in request.resource.data) &&
@@ -71,10 +92,36 @@ service cloud.firestore {
           request.resource.data.get('notifyEmail', true) is bool);
       allow delete: if isAdmin();
 
+      // Parents linked to this student. The parent creates the link with a
+      // valid, unexpired code; the student (or parent) can remove it.
+      match /parents/{parentUid} {
+        allow read: if isOwner(userId) || isOwner(parentUid) || isAdmin();
+        allow create: if isOwner(parentUid) && parentUid != userId &&
+          get(/databases/$(database)/documents/users/$(parentUid)).data.role == 'parent' &&
+          request.resource.data.keys().hasOnly(['parentUid', 'parentName', 'code', 'createdAt']) &&
+          request.resource.data.parentUid == parentUid &&
+          request.resource.data.parentName is string && request.resource.data.parentName.size() <= 80 &&
+          request.resource.data.code is string &&
+          get(/databases/$(database)/documents/parentInvites/$(request.resource.data.code)).data.studentUid == userId &&
+          get(/databases/$(database)/documents/parentInvites/$(request.resource.data.code)).data.expiresAt > request.time.toMillis();
+        allow delete: if isOwner(userId) || isOwner(parentUid);
+      }
+
+      // A parent's own list of linked children (names for the parent panel).
+      match /children/{childUid} {
+        allow read, delete: if isOwner(userId);
+        allow create: if isOwner(userId) &&
+          existsAfter(/databases/$(database)/documents/users/$(childUid)/parents/$(userId)) &&
+          request.resource.data.keys().hasOnly(['childUid', 'name', 'grade', 'linkedAt']) &&
+          request.resource.data.childUid == childUid &&
+          request.resource.data.name is string && request.resource.data.name.size() <= 80;
+      }
+
       // Akıllı tekrar: one card per question the student got wrong, and
       // their kazanım totals. Only the student reads and writes them.
       match /reviewCards/{questionId} {
-        allow read, delete: if isOwner(userId);
+        allow read: if isOwner(userId) || isParentOf(userId);
+        allow delete: if isOwner(userId);
         allow create, update: if isOwner(userId) &&
           request.resource.data.keys().hasOnly(['questionId', 'categoryId', 'subject', 'outcomeCode',
                                                 'box', 'dueAt', 'wrongCount', 'updatedAt']) &&
@@ -89,7 +136,7 @@ service cloud.firestore {
       }
 
       match /learning/{docId} {
-        allow read: if isOwner(userId);
+        allow read: if isOwner(userId) || isParentOf(userId);
         allow create, update: if isOwner(userId) && docId == 'outcomes' &&
           request.resource.data.keys().hasOnly(['outcomes', 'updatedAt']) &&
           request.resource.data.outcomes is map && request.resource.data.outcomes.size() <= 1500 &&
@@ -220,7 +267,8 @@ service cloud.firestore {
     }
 
     match /testAttempts/{attemptId} {
-      allow read: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
+      allow read: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid) ||
+        isParentOf(resource.data.userId);
       allow create: if isSignedIn() &&
         request.resource.data.userId == request.auth.uid &&
         isValidAttempt(request.resource.data);
@@ -229,7 +277,8 @@ service cloud.firestore {
 
     // One document per finished game (Hız Turu, Bilgi Yarışması, Eşleştir).
     match /gameResults/{resultId} {
-      allow read: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid);
+      allow read: if isAdmin() || (isSignedIn() && resource.data.userId == request.auth.uid) ||
+        isParentOf(resource.data.userId);
       allow create: if isSignedIn() &&
         request.resource.data.userId == request.auth.uid &&
         request.resource.data.gameType in ['speed', 'quiz', 'match', 'truefalse', 'sort', 'clock', 'numberline', 'fraction', 'reading', 'attention'] &&
