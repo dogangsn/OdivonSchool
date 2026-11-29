@@ -252,3 +252,6 @@
 
 <app-update-modal />
 <app-consent-banner />
+@if (appUser()) {
+  <app-install-banner />
+}

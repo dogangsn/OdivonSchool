@@ -8,12 +8,13 @@ import { GuestQuotaService } from './core/services/guest-quota';
 import { NotificationBell } from './features/shared/notification-bell/notification-bell';
 import { UpdateModal } from './features/shared/update-modal/update-modal';
 import { ConsentBanner } from './features/shared/consent-banner/consent-banner';
+import { InstallBanner } from './features/shared/install-banner/install-banner';
 import { AppVersionService } from './core/services/app-version';
 import { isStudent, canPlayGames, roleLabel } from './models/user';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, NotificationBell, UpdateModal, ConsentBanner],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, NotificationBell, UpdateModal, ConsentBanner, InstallBanner],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })
