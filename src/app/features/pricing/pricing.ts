@@ -15,6 +15,8 @@ interface PricingPlan {
   monthlyPrice: number;
   yearlyPrice: number;
   features: string[];
+  /** Pakete dahil, henüz yayında olmayan özellikler ("Yakında" rozetiyle). */
+  soon?: string[];
   ctaText: string;
   ctaClass: string;
 }
@@ -66,11 +68,11 @@ export class Pricing {
       monthlyPrice: 0,
       yearlyPrice: 0,
       features: [
-        '5 Ücretsiz Test Hakkı',
-        'Tüm Kademelere Erişim (İlkokul, Ortaokul, Lise, KPSS)',
-        'Temel Soru Çözüm Açıklamaları',
-        'Anlık Test Başarı Karnesi',
-        'Mobil ve Masaüstü Uyumlu',
+        'Misafir olarak 5 deneme testi',
+        'Üye olunca günde 3 konu testi',
+        'Günde 10 akıllı tekrar sorusu',
+        'Eğitici oyunlar, sesli okuma ve kütüphane',
+        'Öğretmenin verdiği ödev ve sınavlar her zaman ücretsiz',
       ],
       ctaText: 'Hemen Ücretsiz Başla',
       ctaClass: 'outline',
@@ -84,13 +86,13 @@ export class Pricing {
       monthlyPrice: 99,
       yearlyPrice: 790,
       features: [
-        'Sınırsız Test Çözme (Tüm Dersler & Konular)',
-        'Yapay Zekâ Destekli Adım Adım Soru Çözümleri',
-        'Detaylı Zayıf Konu & Başarı Analitiği',
-        'Haftalık Yeni Nesil MEB / ÖSYM Soruları',
-        'Tüm Test Geçmişini Kalıcı Kaydetme',
-        'Reklamsız & Kesintisiz Çalışma',
+        'Sınırsız konu testi (tüm dersler ve konular)',
+        'Sınırsız akıllı tekrar ve kazanım haritası',
+        'Detaylı zayıf konu ve başarı analizi',
+        'Tüm test geçmişini kalıcı kaydetme',
+        'Reklamsız çalışma',
       ],
+      soon: ['Veli paneli ve haftalık rapor', 'Günlük hedef ve seri koruma'],
       ctaText: 'Pro ile Başarıya Ulaş',
       ctaClass: 'primary',
     },
@@ -102,13 +104,12 @@ export class Pricing {
       desc: 'LGS, YKS veya KPSS sınavlarında yüksek derece ve hedefine kesin ulaşmak isteyenler için.',
       monthlyPrice: 199,
       yearlyPrice: 1490,
-      features: [
-        'Pro Paketteki Tüm Özellikler',
-        'Türkiye Geneli Canlı Deneme Sınavları & Sıralama',
-        'Akıllı Soru Tekrarı (Yanlış yaptığın sorulardan özel testler)',
-        'Kişiselleştirilmiş Eksik Kapatma Çalışma Programı',
-        'Veli & Öğretmen PDF Performans Raporları',
-        'Öncelikli 7/24 Öğrenci Destek Hattı',
+      features: ['Pro paketteki tüm özellikler', 'Öncelikli destek'],
+      soon: [
+        'LGS / YKS deneme sınavları, net hesabı ve sıralama',
+        'Yapay zekâ öğretmen: adım adım ipucu ve çözüm',
+        'Kişisel eksik kapatma çalışma programı',
+        'Fotoğrafını çek, soruyu çözsün',
       ],
       ctaText: 'VIP Avantajla Başla',
       ctaClass: 'accent',
@@ -118,7 +119,7 @@ export class Pricing {
   faqs = [
     {
       q: 'Ücretsiz deneme için kredi kartı gerekiyor mu?',
-      a: 'Hayır, kesinlikle gerekmez. Kayıt olmadan doğrudan 5 test çözebilir veya ücretsiz hesap açarak platformu deneyebilirsiniz.',
+      a: 'Hayır, gerekmez. Kayıt olmadan 5 deneme testi çözebilir, ücretsiz hesapla her gün 3 konu testi ve 10 akıllı tekrar sorusu kullanabilirsiniz.',
       isOpen: signal(false),
     },
     {

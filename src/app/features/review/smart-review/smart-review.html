@@ -49,9 +49,17 @@
           <p>Yanlış yaptığın sorular burada birikir. Doğru bildikçe daha seyrek, yanlış yaptıkça daha sık karşına çıkar.</p>
         </div>
         <div class="sr-today">
-          @if (due().length) {
+          @if (due().length && reviewLeft() === 0) {
+            <strong class="sr-due">{{ due().length }}</strong>
+            <span>soru bekliyor, bugünkü ücretsiz {{ freeReviewCards }} tekrarını yaptın.</span>
+            <a routerLink="/fiyatlandirma" class="btn primary lg">Pro ile hepsini tekrar et</a>
+            <small>Yarın yeni {{ freeReviewCards }} soru açılır.</small>
+          } @else if (due().length) {
             <strong class="sr-due">{{ due().length }}</strong>
             <span>soru bugün tekrar bekliyor</span>
+            @if (reviewLeft() !== null && reviewLeft()! < due().length) {
+              <small>Ücretsiz pakette bugün {{ reviewLeft() }} tanesini tekrar edebilirsin.</small>
+            }
             <button type="button" class="btn primary lg" [disabled]="mode() === 'loading'" (click)="startReview()">
               {{ mode() === 'loading' ? 'Hazırlanıyor…' : '▶ Günün tekrarını başlat' }}
             </button>

@@ -8,13 +8,15 @@ import { GuestQuotaService } from '../../../core/services/guest-quota';
 import { ClassroomService } from '../../../core/services/classroom';
 import { categoryEntry } from '../../../core/tracking';
 import { LearningService, answeredPool } from '../../../core/services/learning';
-import { take } from 'rxjs';
+import { filter, firstValueFrom, take, timeout } from 'rxjs';
+import { FREE_DAILY_TESTS, isUnlimited, startOfToday } from '../../../core/entitlements';
+import { UpgradeWall } from '../../shared/upgrade-wall/upgrade-wall';
 
 const QUESTIONS_PER_TEST = 10;
 
 @Component({
   selector: 'app-solve',
-  imports: [RouterLink],
+  imports: [RouterLink, UpgradeWall],
   providers: [TestSessionService], // fresh session state per attempt
   templateUrl: './solve.html',
   styleUrl: './solve.scss',
@@ -39,16 +41,35 @@ export class Solve implements OnInit {
   lastAnswerCorrect = signal<boolean | null>(null);
   isLoading = signal(true);
   isQuotaBlocked = signal(false);
+  /** Signed-in free student who used today's tests. */
+  isDailyLimit = signal(false);
+  readonly freeDailyTests = FREE_DAILY_TESTS;
   private questionStartedAt = Date.now();
 
   ngOnInit() {
     // Wait for Firebase to restore the session before applying the guest quota;
     // appUser() is still null at this point even for signed-in users.
-    this.auth.authState$.pipe(take(1)).subscribe((fbUser) => {
+    this.auth.authState$.pipe(take(1)).subscribe(async (fbUser) => {
       if (!fbUser && !this.guestQuota.canSolve()) {
         this.isQuotaBlocked.set(true);
         this.isLoading.set(false);
         return;
+      }
+      if (fbUser) {
+        try {
+          const user = await firstValueFrom(this.auth.appUser$.pipe(filter((u) => !!u), take(1), timeout(6000)));
+          if (!isUnlimited(user)) {
+            const used = await this.firestoreSvc.attemptsCountSince(fbUser.uid, startOfToday());
+            if (used >= FREE_DAILY_TESTS) {
+              this.isDailyLimit.set(true);
+              this.isLoading.set(false);
+              return;
+            }
+          }
+        } catch (err) {
+          // Counting failed (offline, missing index): let the student study.
+          console.warn('[Solve] daily limit check failed:', err);
+        }
       }
 
       this.firestoreSvc.questionsForCategory(this.categoryId, QUESTIONS_PER_TEST).subscribe((qs) => {

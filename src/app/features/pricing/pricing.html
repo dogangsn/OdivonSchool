@@ -94,6 +94,12 @@
                 <span>{{ feat }}</span>
               </li>
             }
+            @for (feat of plan.soon ?? []; track feat) {
+              <li class="soon">
+                <span class="soon-badge">Yakında</span>
+                <span>{{ feat }}</span>
+              </li>
+            }
           </ul>
         </div>
       </div>

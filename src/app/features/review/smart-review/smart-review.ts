@@ -20,8 +20,31 @@ import { GameMistake, GameReward } from '../../../games/game-models';
 import { quizStars } from '../../../games/scoring';
 import { sfx } from '../../../games/sound';
 import { shuffled } from '../../../games/math-generator';
+import { FREE_DAILY_REVIEW_CARDS, isUnlimited, startOfToday } from '../../../core/entitlements';
 
 const PRACTICE_SIZE = 5;
+const REVIEW_USED_KEY = 'odivon_review_used_v1';
+
+/** Cards a free student already reviewed today (per device; Pro has no limit). */
+function reviewUsedToday(uid: string): number {
+  try {
+    const raw = JSON.parse(localStorage.getItem(REVIEW_USED_KEY) ?? '{}');
+    return raw.uid === uid && raw.day === startOfToday() ? Number(raw.n) || 0 : 0;
+  } catch {
+    return 0;
+  }
+}
+
+function addReviewUsed(uid: string, n: number) {
+  try {
+    localStorage.setItem(
+      REVIEW_USED_KEY,
+      JSON.stringify({ uid, day: startOfToday(), n: reviewUsedToday(uid) + n })
+    );
+  } catch {
+    /* storage blocked: nothing to remember */
+  }
+}
 
 interface OutcomeCell {
   code: string;
@@ -85,6 +108,17 @@ export class SmartReview {
   });
   weak = computed(() => weakestOutcomes(this.stats()));
 
+  readonly freeReviewCards = FREE_DAILY_REVIEW_CARDS;
+  unlimited = computed(() => isUnlimited(this.user()));
+  private usedTick = signal(0);
+  /** Cards the student may still review today (null = no limit). */
+  reviewLeft = computed(() => {
+    this.usedTick();
+    const u = this.user();
+    if (!u || this.unlimited()) return null;
+    return Math.max(0, FREE_DAILY_REVIEW_CARDS - reviewUsedToday(u.uid));
+  });
+
   /** Kazanım haritası: every outcome of the student's sınıf, coloured by mastery. */
   map = computed<SubjectMap[]>(() => {
     const byKey = new Map(this.stats().map((s) => [outcomeKey(s.code), s]));
@@ -136,8 +170,16 @@ export class SmartReview {
   private startedAt = 0;
 
   async startReview() {
-    const ids = this.due().map((c) => c.questionId);
+    const left = this.reviewLeft();
+    let ids = this.due().map((c) => c.questionId);
+    if (left !== null) ids = ids.slice(0, left);
+    if (!ids.length) return;
+    const user = this.user();
     await this.start('Günün Tekrarı', () => this.learning.questions(ids));
+    if (user && left !== null && this.mode() === 'play') {
+      addReviewUsed(user.uid, this.questions().length);
+      this.usedTick.update((n) => n + 1);
+    }
   }
 
   async practiceOutcome(code: string, categoryId: string) {

@@ -87,6 +87,18 @@ export class FirestoreService {
     return addDoc(ref, attempt);
   }
 
+  /** Tests the user started since `since` (ms) — used for the free daily limit. */
+  async attemptsCountSince(userId: string, since: number): Promise<number> {
+    const q = query(
+      collection(this.firestore, 'testAttempts'),
+      where('userId', '==', userId),
+      where('startedAt', '>=', since),
+      orderBy('startedAt', 'desc')
+    );
+    const snap = await getCountFromServer(q);
+    return snap.data().count;
+  }
+
   attemptsForUser(userId: string): Observable<TestAttempt[]> {
     const ref = collection(this.firestore, 'testAttempts');
     const q = query(ref, where('userId', '==', userId), orderBy('startedAt', 'desc'));
