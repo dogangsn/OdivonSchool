@@ -278,9 +278,19 @@
 }
 
 /* Role picker (öğrenci / öğretmen) */
+.parent-hint {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--primary-light);
+  color: var(--text-primary, #0f172a);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
 .role-picker {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
   gap: 12px;
   margin-bottom: 20px;
 

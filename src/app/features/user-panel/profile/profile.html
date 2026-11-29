@@ -184,6 +184,10 @@
         </div>
 
         <!-- Notification Settings Card -->
+        @if (isStudentUser()) {
+          <app-parent-link />
+        }
+
         <div class="card form-card notify-card">
           <h2 class="card-title">Bildirim Ayarları</h2>
           <p class="card-desc">

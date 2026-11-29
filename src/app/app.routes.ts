@@ -133,6 +133,11 @@ export const routes: Routes = [
   },
 
   {
+    path: 'veli',
+    canActivate: [authGuard],
+    loadComponent: () => import('./features/parent/parent-home').then(m => m.ParentHome),
+  },
+  {
     path: 'ogretmen',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/home/teacher-home').then(m => m.TeacherHome),

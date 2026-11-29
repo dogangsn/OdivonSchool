@@ -59,6 +59,11 @@
           <strong>Ben öğretmenim</strong>
           <small>Sınıfını kur, öğrencilerini takip et</small>
         </button>
+        <button type="button" class="role-card" [class.selected]="role() === 'parent'" (click)="selectRole('parent')">
+          <span class="role-emoji">👨‍👩‍👧</span>
+          <strong>Ben veliyim</strong>
+          <small>Çocuğunun gelişimini takip et</small>
+        </button>
       </div>
 
       <!-- Step 2: sınıf (student) or school info (teacher) -->
@@ -79,6 +84,8 @@
             </div>
           }
         </div>
+      } @else if (role() === 'parent') {
+        <p class="parent-hint">Kayıttan sonra çocuğunun hesabındaki <strong>Profil → Veli bağlantısı</strong> bölümünden alacağın 6 haneli kodla hesabını bağlayabilirsin.</p>
       } @else {
         <div class="teacher-fields">
           <div class="form-group">
@@ -106,7 +113,7 @@
               name="displayName"
               [(ngModel)]="displayName"
               required
-              [placeholder]="role() === 'teacher' ? 'Ayşe Öğretmen' : 'Ahmet Yılmaz'"
+              [placeholder]="role() === 'teacher' ? 'Ayşe Öğretmen' : role() === 'parent' ? 'Fatma Yılmaz' : 'Ahmet Yılmaz'"
             />
           </div>
         </div>

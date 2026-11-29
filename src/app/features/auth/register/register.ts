@@ -44,7 +44,7 @@ export class Register {
   }
 
   /** Students must pick a sınıf; teachers don't. */
-  profileComplete = computed(() => this.role() === 'teacher' || this.grade() !== null);
+  profileComplete = computed(() => this.role() !== 'student' || this.grade() !== null);
 
   selectRole(role: SignupRole) {
     this.role.set(role);
@@ -64,6 +64,9 @@ export class Register {
         school: this.school,
         branch: this.branch,
       };
+    }
+    if (this.role() === 'parent') {
+      return { role: 'parent', gradeLevel: 'ilkokul', grade: null };
     }
     const grade = this.grade() ?? 0;
     return {

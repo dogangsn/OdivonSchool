@@ -2,10 +2,10 @@ import { EducationLevel } from './test-category';
 import type { BillingPeriod, PlanId, SubscriptionSource } from './subscription';
 
 /** 'user' is the legacy student role (accounts created before roles existed). */
-export type UserRole = 'student' | 'teacher' | 'admin' | 'user';
+export type UserRole = 'student' | 'teacher' | 'parent' | 'admin' | 'user';
 
 /** Roles a person may pick for themselves at sign-up. */
-export type SignupRole = 'student' | 'teacher';
+export type SignupRole = 'student' | 'teacher' | 'parent';
 
 export interface AppUser {
   uid: string;
@@ -84,12 +84,18 @@ export function isTeacher(user: Pick<AppUser, 'role'> | null | undefined): boole
   return !!user && user.role === 'teacher';
 }
 
+export function isParent(user: Pick<AppUser, 'role'> | null | undefined): boolean {
+  return !!user && user.role === 'parent';
+}
+
 export function roleLabel(role: UserRole | undefined): string {
   switch (role) {
     case 'admin':
       return 'Yönetici';
     case 'teacher':
       return 'Öğretmen';
+    case 'parent':
+      return 'Veli';
     default:
       return 'Öğrenci';
   }

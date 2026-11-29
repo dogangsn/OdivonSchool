@@ -2,6 +2,7 @@ import { ApplicationConfig, LOCALE_ID, inject, provideAppInitializer, provideBro
 import { registerLocaleData } from '@angular/common';
 import localeTr from '@angular/common/locales/tr';
 import { provideRouter } from '@angular/router';
+import { InstallService } from './core/services/install';
 import { initializeApp, provideFirebaseApp } from '@angular/fire/app';
 import { getAuth, provideAuth } from '@angular/fire/auth';
 import { getFirestore, provideFirestore } from '@angular/fire/firestore';
@@ -31,5 +32,7 @@ export const appConfig: ApplicationConfig = {
     provideAppInitializer(() => inject(PushService).init()),
     // Sayfa başlığı/description/canonical + GA page_view her rota değişiminde.
     provideAppInitializer(() => inject(SeoService).init()),
+    // PWA: service worker + "ana ekrana ekle" (non-blocking).
+    provideAppInitializer(() => inject(InstallService).init()),
   ]
 };

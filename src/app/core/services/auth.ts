@@ -113,7 +113,7 @@ export class AuthService {
       }
     }
 
-    const fallbackName = profile.role === 'teacher' ? 'Öğretmen' : 'Öğrenci';
+    const fallbackName = profile.role === 'teacher' ? 'Öğretmen' : profile.role === 'parent' ? 'Veli' : 'Öğrenci';
     const newUser = newUserDoc(cred.user.uid, cleanEmail, cleanName || fallbackName, profile);
     await setDoc(doc(this.firestore, `users/${cred.user.uid}`), newUser);
     try {
@@ -184,6 +184,7 @@ export class AuthService {
       )
     );
     if (user?.role === 'teacher') return '/ogretmen';
+    if (user?.role === 'parent') return '/veli';
     return '/panel';
   }
 
