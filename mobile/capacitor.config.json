@@ -1,0 +1,14 @@
+{
+  "appId": "com.odivon.school",
+  "appName": "OdivonSchool",
+  "webDir": "www",
+  "server": {
+    "url": "https://school.odivon.com",
+    "cleartext": false,
+    "allowNavigation": ["school.odivon.com", "*.firebaseapp.com", "*.googleapis.com", "www.paytr.com"]
+  },
+  "appendUserAgent": "OdivonApp",
+  "backgroundColor": "#4f46e5",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "automatic", "limitsNavigationsToAppBoundDomains": false }
+}

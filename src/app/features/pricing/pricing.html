@@ -69,6 +69,9 @@
         </div>
 
         <div class="plan-cta">
+          @if (native) {
+            <p class="native-note">Paket işlemleri bu uygulamada yapılamaz. Hesabındaki paket burada da geçerlidir.</p>
+          } @else {
           <button
             type="button"
             class="btn lg plan-btn"
@@ -81,6 +84,7 @@
               <path d="m12 5 7 7-7 7"/>
             </svg>
           </button>
+          }
         </div>
 
         <div class="plan-features">

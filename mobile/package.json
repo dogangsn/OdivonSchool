@@ -1,0 +1,19 @@
+{
+  "name": "odivonschool-mobile",
+  "private": true,
+  "version": "1.0.0",
+  "description": "OdivonSchool App Store / Google Play kabuğu (Capacitor). Canlı siteyi açar; web'e yapılan her güncelleme uygulamaya anında gelir.",
+  "scripts": {
+    "sync": "cap sync",
+    "android": "cap open android",
+    "ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3",
+    "@capacitor/ios": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  }
+}
