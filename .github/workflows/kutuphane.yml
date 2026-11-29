@@ -65,8 +65,8 @@ jobs:
           fi
           IFS=',' read -ra IDS <<< "$ONLY"
           deployed=0
-          for ((i=0; i<${#IDS[@]}; i+=6)); do
-            BATCH=$(IFS=','; echo "${IDS[*]:i:6}")
+          for ((i=0; i<${#IDS[@]}; i+=10)); do
+            BATCH=$(IFS=','; echo "${IDS[*]:i:10}")
             python3 scripts/kutuphane-sayfalar.py kitap-site --only "$BATCH" || true
             if [ -s kitap-site/index.json ] && [ "$(cat kitap-site/index.json)" != "{}" ]; then
               npx -y firebase-tools@13 deploy --config firebase.kitap.json --only hosting --project odivonschool --non-interactive --force \

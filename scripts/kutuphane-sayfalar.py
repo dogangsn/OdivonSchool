@@ -19,6 +19,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -28,7 +29,13 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / 'public' / 'kutuphane' / 'kitaplar.json'
-ALLOWED_HOSTS = {'tymm.meb.gov.tr', 'meb.ai', 'ogmmateryal.eba.gov.tr'}
+# meb.ai kısa bağlantıları kitabı cdn.eba.gov.tr'den verir.
+ALLOWED_SUFFIXES = ('.meb.gov.tr', '.eba.gov.tr')
+ALLOWED_HOSTS = {'meb.ai'}
+
+
+def host_ok(host: str | None) -> bool:
+    return bool(host) and (host in ALLOWED_HOSTS or host.endswith(ALLOWED_SUFFIXES))
 # Sayfa genişliği (piksel). Ekranda ve yakınlaştırmada net, sayfa başına ~100-200 KB.
 WIDTH = 1400
 QUALITY = 74
@@ -36,13 +43,27 @@ UA = 'Mozilla/5.0 (X11; Linux x86_64) OdivonSchool-Kutuphane/1.0'
 
 
 def download(url: str, dest: Path) -> None:
+    # MEB sunucuları ara sıra 500 / SSL kopması veriyor: birkaç kez dene.
+    for attempt in range(4):
+        try:
+            return download_once(url, dest)
+        except ValueError:
+            raise
+        except Exception as err:
+            if attempt == 3:
+                raise
+            print(f'  indirme hatası ({err}), {5 * (attempt + 1)} sn sonra yeniden deneniyor', flush=True)
+            time.sleep(5 * (attempt + 1))
+
+
+def download_once(url: str, dest: Path) -> None:
     host = urllib.parse.urlparse(url).hostname
-    if host not in ALLOWED_HOSTS:
+    if not host_ok(host):
         raise ValueError(f'izin verilmeyen adres: {url}')
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': 'application/pdf,*/*'})
     with urllib.request.urlopen(req, timeout=180) as res, open(dest, 'wb') as out:
         final = urllib.parse.urlparse(res.geturl()).hostname
-        if final not in ALLOWED_HOSTS:
+        if not host_ok(final):
             raise ValueError(f'MEB bağlantısı başka bir adrese yönlendirdi: {res.geturl()}')
         shutil.copyfileobj(res, out, 1 << 20)
     with open(dest, 'rb') as f:
