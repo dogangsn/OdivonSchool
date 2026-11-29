@@ -1,0 +1,34 @@
+.lesson { max-width: 720px; padding-top: 18px; padding-bottom: 110px; }
+.top { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.close { font-size: 20px; text-decoration: none; color: var(--text-secondary, #64748b); }
+.bar { flex: 1; height: 12px; border-radius: 8px; background: var(--border, #e2e8f0); overflow: hidden; }
+.fill { height: 100%; background: linear-gradient(90deg, #22c55e, #16a34a); transition: width 0.3s; }
+.card { padding: 24px; }
+.center { text-align: center; }
+.step { min-height: 320px; animation: rise 0.25s ease; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+.tag { display: inline-block; font-size: 0.8rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--primary-light); color: var(--primary); }
+h1 { margin: 10px 0; font-size: 1.8rem; }
+h2 { margin: 12px 0; font-size: 1.25rem; line-height: 1.45; }
+.lead { font-size: 1.08rem; line-height: 1.7; }
+.muted { color: var(--text-secondary, #64748b); }
+.points, .remember { padding-left: 20px; line-height: 1.7; }
+.remember li { margin-bottom: 6px; font-weight: 600; }
+.opts { display: grid; gap: 10px; margin-top: 12px; }
+.opt {
+  display: flex; gap: 10px; align-items: center; text-align: left; padding: 12px 14px; border-radius: 14px;
+  border: 2px solid var(--border, #e2e8f0); border-bottom-width: 4px; background: var(--bg, #fff); color: inherit; font: inherit; cursor: pointer;
+}
+.opt:disabled { cursor: default; }
+.opt .l { width: 28px; height: 28px; border-radius: 8px; display: grid; place-items: center; background: var(--bg-alt, #f1f5f9); font-weight: 800; flex-shrink: 0; }
+.opt.right { border-color: #22c55e; background: #f0fdf4; }
+.opt.wrong { border-color: #ef4444; background: #fef2f2; }
+.feedback { margin-top: 12px; padding: 10px 14px; border-radius: 12px; background: #fff7ed; color: #9a3412; }
+.feedback.ok { background: #f0fdf4; color: #166534; }
+.solution { padding: 12px 14px; border-radius: 12px; background: var(--primary-light); }
+.next-bar { position: fixed; left: 0; right: 0; bottom: 0; padding: 14px 16px; background: var(--surface, #fff); border-top: 1px solid var(--border, #e2e8f0); display: flex; justify-content: center; z-index: 20; }
+.next-bar .btn { width: min(680px, 100%); }
+.done-card { text-align: center; }
+.trophy { font-size: 64px; }
+.xp { font-weight: 800; color: #16a34a; }
+.actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 12px; }

@@ -1,0 +1,99 @@
+<div class="container lesson">
+  <div class="top">
+    <a [routerLink]="['/defter-notlari', slug]" class="close" aria-label="Dersten çık">✕</a>
+    <div class="bar"><div class="fill" [style.width.%]="pct()"></div></div>
+  </div>
+
+  @if (loading()) {
+    <div class="card center">Ders hazırlanıyor…</div>
+  } @else if (!steps().length) {
+    <div class="card center">
+      <p>Bu konu için mini ders henüz hazır değil.</p>
+      <a routerLink="/defter-notlari" class="btn primary">Defter Notları</a>
+    </div>
+  } @else if (step(); as s) {
+    <section class="card step" [class.done-card]="s.kind === 'done'">
+      @switch (s.kind) {
+        @case ('intro') {
+          <span class="tag">{{ note()?.grade }}. sınıf · {{ note()?.subject }}</span>
+          <h1>{{ s.title }}</h1>
+          <p class="lead">{{ s.text }}</p>
+          <p class="muted">Kısa kartları oku, soruları cevapla. Yaklaşık 5-8 dakika.</p>
+        }
+        @case ('read') {
+          <span class="tag">📖 Oku</span>
+          <h2>{{ s.title }}</h2>
+          <p class="lead">{{ s.text }}</p>
+          @if (s.points.length) {
+            <ul class="points">
+              @for (p of s.points; track p) { <li>{{ p }}</li> }
+            </ul>
+          }
+        }
+        @case ('check') {
+          <span class="tag">✋ Hızlı kontrol</span>
+          <h2>{{ s.prompt }}</h2>
+          <div class="opts">
+            @for (o of s.options; track o; let i = $index) {
+              <button type="button" class="opt" [class.right]="picked() !== null && isRight(i)" [class.wrong]="picked() === i && !isRight(i)" [disabled]="picked() !== null" (click)="choose(i)">
+                <span class="l">{{ letters[i] }}</span>{{ o }}
+              </button>
+            }
+          </div>
+          @if (picked() !== null) {
+            <p class="feedback" [class.ok]="isRight(picked()!)">{{ isRight(picked()!) ? '🎉 Doğru!' : '💡 ' + s.why }}</p>
+          }
+        }
+        @case ('example') {
+          <span class="tag">🧩 Örnek</span>
+          <h2>{{ s.question }}</h2>
+          @if (revealed()) {
+            <p class="lead solution">{{ s.solution }}</p>
+          } @else {
+            <p class="muted">Önce kendin düşün, sonra çözüme bak.</p>
+            <button type="button" class="btn outline" (click)="revealed.set(true)">Çözümü göster</button>
+          }
+        }
+        @case ('remember') {
+          <span class="tag">⭐ Akılda kalsın</span>
+          <ul class="remember">
+            @for (r of s.items; track r) { <li>{{ r }}</li> }
+          </ul>
+        }
+        @case ('quiz') {
+          <span class="tag">📝 Son kontrol</span>
+          <h2 class="qprompt">{{ s.q.prompt }}</h2>
+          <div class="opts">
+            @for (o of s.q.options; track o.id; let i = $index) {
+              <button type="button" class="opt" [class.right]="picked() !== null && isRight(i)" [class.wrong]="picked() === i && !isRight(i)" [disabled]="picked() !== null" (click)="choose(i)">
+                <span class="l">{{ letters[i] }}</span>{{ o.text }}
+              </button>
+            }
+          </div>
+          @if (picked() !== null && !isRight(picked()!) && s.q.explanation) {
+            <p class="feedback">💡 {{ s.q.explanation }}</p>
+          }
+        }
+        @case ('done') {
+          <div class="trophy">🏅</div>
+          <h1>Ders tamam!</h1>
+          <p class="lead">Kontroller: {{ checksRight() }} doğru · Son test: {{ quizRight() }}/{{ quizTotal() }}</p>
+          @if (saved(); as sv) { <p class="xp">+{{ sv.xp }} XP · günlük hedefine sayıldı</p> }
+          <div class="actions">
+            @if (note()?.categoryId) {
+              <a class="btn primary" [routerLink]="['/test', note()!.categoryId]">📝 Bu konudan 10 soruluk test</a>
+            }
+            <button type="button" class="btn outline" (click)="restart()">↺ Dersi tekrarla</button>
+            <a class="btn outline" [routerLink]="['/defter-notlari', slug]">Konu notuna dön</a>
+          </div>
+        }
+      }
+    </section>
+
+    @if (s.kind !== 'done') {
+      <div class="next-bar">
+        <button type="button" class="btn primary lg" [disabled]="!canNext()" (click)="next()">Devam →</button>
+      </div>
+    }
+  }
+</div>

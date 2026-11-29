@@ -116,6 +116,9 @@
     </article>
 
     <section class="nn-cta no-print">
+      @if (n.note) {
+        <a class="btn primary" [routerLink]="['/ders', n.slug]">▶ Mini ders olarak çalış</a>
+      }
       @if (n.categoryId) {
         <a class="btn primary" [routerLink]="['/test', n.categoryId]">📝 Bu konudan test çöz</a>
       }

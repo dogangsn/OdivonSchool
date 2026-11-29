@@ -87,6 +87,10 @@ export const routes: Routes = [
     loadComponent: () => import('./features/notebook/my-note/my-note').then(m => m.MyNotePage),
   },
   {
+    path: 'ders/:slug',
+    loadComponent: () => import('./features/lesson/mini-lesson-page').then(m => m.MiniLessonPage),
+  },
+  {
     path: 'defter-notlari/:slug',
     loadComponent: () => import('./features/notebook/notebook-note/notebook-note').then(m => m.NotebookNote),
   },

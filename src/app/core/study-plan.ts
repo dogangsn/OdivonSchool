@@ -121,7 +121,7 @@ export function buildStudyPlan(input: PlanInput, week: string): StudyPlan {
       if (c) {
         const slug = input.noteSlugs.get(c.id);
         if (slug && !input.attempted.has(c.id)) {
-          tasks.push({ id: `${key}-note-${c.id}`, type: 'note', title: `Konu notu: ${c.topic}`, detail: `${c.subject} · önce kısa notu oku`, link: `/defter-notlari/${slug}`, minutes: 10 });
+          tasks.push({ id: `${key}-note-${c.id}`, type: 'note', title: `Mini ders: ${c.topic}`, detail: `${c.subject} · adım adım kısa ders`, link: `/ders/${slug}`, minutes: 10 });
         }
         tasks.push({
           id: `${key}-new-${c.id}`,
