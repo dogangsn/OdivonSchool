@@ -3,6 +3,7 @@ import { RouterLink } from '@angular/router';
 import { DatePipe } from '@angular/common';
 import { StudentClasses } from '../student-classes/student-classes';
 import { DailyProgress } from '../../shared/daily-progress/daily-progress';
+import { StudyPlanPage } from '../../study-plan/study-plan-page';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { switchMap, of } from 'rxjs';
 import { AuthService } from '../../../core/services/auth';
@@ -15,7 +16,7 @@ import { dueCards } from '../../../core/learning';
 
 @Component({
   selector: 'app-dashboard',
-  imports: [RouterLink, DatePipe, StudentClasses, DailyProgress],
+  imports: [RouterLink, DatePipe, StudentClasses, DailyProgress, StudyPlanPage],
   templateUrl: './dashboard.html',
   styleUrl: './dashboard.scss',
 })

@@ -193,6 +193,16 @@ service cloud.firestore {
         allow delete: if isOwner(userId);
       }
 
+      // Kişisel çalışma programı (7 days of tasks + ticked task ids).
+      match /plan/{docId} {
+        allow read: if isOwner(userId) || isParentOf(userId);
+        allow delete: if isOwner(userId);
+        allow create, update: if isOwner(userId) && docId == 'current' &&
+          request.resource.data.keys().hasOnly(['week', 'createdAt', 'days', 'done']) &&
+          request.resource.data.days is list && request.resource.data.days.size() <= 14 &&
+          request.resource.data.done is list && request.resource.data.done.size() <= 200;
+      }
+
       // Akıllı Kütüphane: the page each MEB book was left open on.
       match /library/{bookId} {
         allow read, delete: if isOwner(userId);

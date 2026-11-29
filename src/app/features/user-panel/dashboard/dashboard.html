@@ -48,6 +48,9 @@
 
   @if (isStudent()) {
     <app-daily-progress [user]="appUser()" [editable]="true" />
+    @if (appUser()?.grade) {
+      <app-study-plan [compact]="true" />
+    }
   }
 
   <!-- Games progress (ilkokul only) -->

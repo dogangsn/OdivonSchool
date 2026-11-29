@@ -1,0 +1,69 @@
+@if (compact()) {
+  @if (todayPlan(); as d) {
+    <section class="card today-card">
+      <div class="tc-head">
+        <h3>📅 Bugünkü programın</h3>
+        <span class="muted">{{ todayDone() }}/{{ d.tasks.length }} · ~{{ minutes(d) }} dk</span>
+      </div>
+      <ul class="tasks">
+        @for (t of d.tasks; track t.id) {
+          <li [class.done]="isDone(d, t)">
+            <button type="button" class="tick" [attr.aria-label]="isDone(d, t) ? 'Yapılmadı olarak işaretle' : 'Yapıldı olarak işaretle'" (click)="toggle(t)">{{ isDone(d, t) ? '✓' : '' }}</button>
+            <a [routerLink]="t.link">{{ icons[t.type] }} {{ t.title }}</a>
+          </li>
+        }
+      </ul>
+      <a routerLink="/program" class="all">Haftalık programın →</a>
+    </section>
+  }
+} @else {
+  <div class="container plan-page">
+    <header class="ph">
+      <span class="badge">📅 Kişisel Çalışma Programı</span>
+      <h1>Bu haftanın planı</h1>
+      <p>Zorlandığın kazanımlara, tekrar bekleyen sorularına ve henüz çalışmadığın konulara göre senin için hazırlandı. Testi çözdüğünde görev kendiliğinden işaretlenir.</p>
+    </header>
+
+    @if (loading()) {
+      <div class="card center">Program hazırlanıyor…</div>
+    } @else if (error()) {
+      <div class="t-alert danger">{{ error() }}</div>
+    } @else if (!plan()) {
+      <div class="card center">
+        <p>Program için önce sınıfını seçmelisin.</p>
+        <a routerLink="/panel/profil" class="btn primary">Profil</a>
+      </div>
+    } @else {
+      @for (d of days(); track d.date; let i = $index) {
+        <section class="card day" [class.today]="d.date === today" [class.locked]="i > 0 && !vip()">
+          <div class="day-head">
+            <h2>{{ dayLabel(d.date) }}</h2>
+            <span class="muted">~{{ minutes(d) }} dk</span>
+          </div>
+          @if (i > 0 && !vip()) {
+            <p class="lock-note">🔒 Haftanın tamamı VIP'te. Bugünkü görevlerin her zaman açık.</p>
+          } @else {
+            <ul class="tasks big">
+              @for (t of d.tasks; track t.id) {
+                <li [class.done]="isDone(d, t)">
+                  <button type="button" class="tick" (click)="toggle(t)" [attr.aria-label]="'İşaretle: ' + t.title">{{ isDone(d, t) ? '✓' : '' }}</button>
+                  <div class="t-body">
+                    <a [routerLink]="t.link">{{ icons[t.type] }} {{ t.title }}</a>
+                    <small>{{ t.detail }} · {{ t.minutes }} dk</small>
+                  </div>
+                </li>
+              }
+            </ul>
+          }
+        </section>
+      }
+      <div class="foot">
+        @if (vip()) {
+          <button type="button" class="btn outline" [disabled]="busy()" (click)="regenerate()">{{ busy() ? 'Hazırlanıyor…' : '↺ Programı yeniden oluştur' }}</button>
+        } @else {
+          <a routerLink="/fiyatlandirma" class="btn primary">VIP ile haftanın tamamını gör</a>
+        }
+      </div>
+    }
+  </div>
+}
