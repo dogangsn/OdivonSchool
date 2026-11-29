@@ -252,6 +252,9 @@
 
 <app-update-modal />
 <app-consent-banner />
-@if (appUser()) {
+@if (appUser(); as u) {
   <app-install-banner />
+  @if (aiEnabled && u.role !== 'parent') {
+    <app-odi-chat />
+  }
 }

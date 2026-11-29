@@ -36,3 +36,4 @@ select, textarea, input[type='text'] {
 .opt.correct input { border-color: #22c55e; }
 .save-bar { position: sticky; bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; border-radius: 14px; background: var(--surface, #fff); border: 1px solid var(--border, #e2e8f0); box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12); }
 .linkish { background: none; border: 0; color: var(--primary); font-weight: 700; cursor: pointer; padding: 0; }
+.soon { margin-bottom: 14px; }

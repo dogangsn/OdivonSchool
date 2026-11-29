@@ -16,6 +16,12 @@ export const environment = {
    */
   vapidKey: '',
   /**
+   * Yapay zekâ özellikleri (Odi, fotoğrafla çözüm, öğretmene soru üretme).
+   * Cloud Functions (Blaze + GEMINI_API_KEY secret) deploy edilince true yapın.
+   * false iken Odi düğmeleri gizlenir, sayfalar "yakında" der.
+   */
+  aiEnabled: false,
+  /**
    * Akıllı Kütüphane: optional URL of the kitapPdf function
    * (functions/src/bookProxy.ts), used when MEB's server does not let the
    * browser read a PDF cross-site. Empty = only MEB's own links are tried.

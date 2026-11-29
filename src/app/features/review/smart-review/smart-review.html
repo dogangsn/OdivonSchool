@@ -23,6 +23,7 @@
               <div class="sr-feedback bad">
                 <p>💪 Doğru cevap: <b>{{ correctText(q) }}</b></p>
                 @if (q.explanation) { <p class="sr-explain">💡 {{ q.explanation }}</p> }
+                @if (odiEnabled) { <button type="button" class="btn outline sm" (click)="askOdi()">🦉 Odi'ye sor</button> }
                 <p class="sr-small">Bu soruyu yarın tekrar soracağım.</p>
               </div>
             }

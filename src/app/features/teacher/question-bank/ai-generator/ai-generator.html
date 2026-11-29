@@ -5,6 +5,9 @@
     <p>Konu ve kazanım seçin ya da kendi metninizi yapıştırın. Taslakları inceleyip düzenleyin, beğendiklerinizi soru bankanıza ekleyin; oradan tek tıkla sınav ya da ödev yapabilirsiniz.</p>
   </header>
 
+  @if (!aiEnabled) {
+    <div class="t-alert warning soon">🚧 Bu özellik çok yakında açılıyor. Şimdilik ayarlarınızı seçip deneyebilirsiniz; sunucu etkinleşince sorular üretilecek.</div>
+  }
   <div class="layout">
     <section class="card form">
       <label class="lbl">Sınıf</label>

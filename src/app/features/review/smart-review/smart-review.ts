@@ -21,6 +21,7 @@ import { quizStars } from '../../../games/scoring';
 import { sfx } from '../../../games/sound';
 import { shuffled } from '../../../games/math-generator';
 import { FREE_DAILY_REVIEW_CARDS, isUnlimited, startOfToday } from '../../../core/entitlements';
+import { OdiService } from '../../../core/services/odi';
 
 const PRACTICE_SIZE = 5;
 const REVIEW_USED_KEY = 'odivon_review_used_v1';
@@ -74,6 +75,8 @@ export class SmartReview {
   private firestoreSvc = inject(FirestoreService);
   private learning = inject(LearningService);
   private progress = inject(GameProgressService);
+  private odi = inject(OdiService);
+  readonly odiEnabled = this.odi.enabled;
 
   readonly masteryLabels = MASTERY_LABELS;
   readonly legend: OutcomeMastery[] = ['mastered', 'learning', 'weak', 'none'];
@@ -275,6 +278,23 @@ export class SmartReview {
     } catch (err) {
       console.error('[SmartReview] saving result failed:', err);
     }
+  }
+
+  askOdi() {
+    const q = this.current();
+    if (!q) return;
+    const ids = q.options.map((o) => o.id);
+    const picked = this.picked();
+    this.odi.open({
+      subject: q.subject,
+      question: {
+        prompt: q.prompt,
+        options: q.options.map((o) => o.text),
+        correctIndex: ids.indexOf(q.correctOptionId),
+        explanation: q.explanation ?? null,
+      },
+      pickedIndex: picked ? ids.indexOf(picked) : null,
+    });
   }
 
   backHome() {

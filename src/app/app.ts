@@ -9,12 +9,13 @@ import { NotificationBell } from './features/shared/notification-bell/notificati
 import { UpdateModal } from './features/shared/update-modal/update-modal';
 import { ConsentBanner } from './features/shared/consent-banner/consent-banner';
 import { InstallBanner } from './features/shared/install-banner/install-banner';
+import { OdiChat } from './features/shared/odi-chat/odi-chat';
 import { AppVersionService } from './core/services/app-version';
 import { isStudent, canPlayGames, roleLabel } from './models/user';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, NotificationBell, UpdateModal, ConsentBanner, InstallBanner],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, NotificationBell, UpdateModal, ConsentBanner, InstallBanner, OdiChat],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })
@@ -29,6 +30,7 @@ export class App {
   showGames = computed(() => canPlayGames(this.appUser()));
   readonly roleLabel = roleLabel;
   readonly adminUrl = environment.adminUrl;
+  readonly aiEnabled = environment.aiEnabled;
 
   /** An admin can suspend an account from the admin console; admins themselves are never locked out. */
   suspended = computed(() => {

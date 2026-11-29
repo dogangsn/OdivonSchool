@@ -4,6 +4,12 @@ import * as admin from 'firebase-admin';
 import { callGemini, geminiApiKey } from './aiProvider';
 import {
   AiFeature,
+  OdiContext,
+  OdiTurn,
+  buildOdiPrompt,
+  buildPhotoPrompt,
+  cleanOdiReply,
+  parsePhotoSolution,
   MAX_TEACHER_COUNT,
   buildTeacherPrompt,
   extractJson,
@@ -96,4 +102,80 @@ export const teacherAiQuestions = onCall(OPTS, async (request) => {
   }
   if (!questions.length) throw new HttpsError('unavailable', 'Yapay zekâ şu an soru üretemedi. Biraz sonra tekrar deneyin.');
   return { questions, used: quota.used, limit: quota.limit };
+});
+
+function str(v: unknown, max: number): string {
+  return typeof v === 'string' ? v.slice(0, max) : '';
+}
+
+/** Client context → bounded OdiContext (never trust sizes from the browser). */
+function odiContext(raw: any, user: Record<string, any> | undefined): OdiContext {
+  const q = raw?.question;
+  const options = Array.isArray(q?.options) ? q.options.slice(0, 4).map((o: unknown) => str(o, 300)) : [];
+  const ci = Number(q?.correctIndex);
+  const pi = Number(raw?.pickedIndex);
+  return {
+    grade: typeof user?.grade === 'number' ? user.grade : null,
+    subject: str(raw?.subject, 60) || undefined,
+    topic: str(raw?.topic, 120) || undefined,
+    question:
+      q && str(q.prompt, 1500) && options.length >= 2
+        ? {
+            prompt: str(q.prompt, 1500),
+            options,
+            correctIndex: Number.isInteger(ci) && ci >= 0 && ci < options.length ? ci : null,
+            explanation: str(q.explanation, 1000) || null,
+          }
+        : null,
+    pickedIndex: Number.isInteger(pi) && pi >= 0 && pi < 4 ? pi : null,
+    notes: str(raw?.notes, 2500) || null,
+  };
+}
+
+/** "Odi": Sokratik yapay zekâ öğretmen. Konuşmalar saklanmaz. */
+export const askOdi = onCall(OPTS, async (request) => {
+  if (!request.auth) throw new HttpsError('unauthenticated', 'Giriş yapmanız gerekiyor.');
+  const uid = request.auth.uid;
+  const user = await caller(uid);
+  if (user?.role === 'parent') throw new HttpsError('permission-denied', 'Odi öğrenciler ve öğretmenler içindir.');
+  const message = str(request.data?.message, 1000).trim();
+  if (!message) throw new HttpsError('invalid-argument', 'Bir soru yaz.');
+  const history: OdiTurn[] = (Array.isArray(request.data?.history) ? request.data.history : [])
+    .slice(-12)
+    .map((t: any) => ({ role: t?.role === 'odi' ? 'odi' : 'student', text: str(t?.text, 800) }))
+    .filter((t: OdiTurn) => t.text);
+
+  const quota = await consumeQuota(uid, user, 'odi');
+  const prompt = buildOdiPrompt(odiContext(request.data?.context, user), history, message);
+  try {
+    const reply = cleanOdiReply(await callGemini([{ text: prompt }], { temperature: 0.6, maxTokens: 700 }));
+    return { reply, used: quota.used, limit: quota.limit };
+  } catch (err) {
+    logger.warn('askOdi failed', { err: String(err) });
+    throw new HttpsError('unavailable', 'Odi şu an cevap veremiyor. Biraz sonra tekrar dene.');
+  }
+});
+
+const PHOTO_TYPES = ['image/jpeg', 'image/png', 'image/webp'];
+const MAX_PHOTO_BASE64 = 1_400_000; // ~1 MB image after client-side resize
+
+/** Fotoğrafını çek, soruyu çözsün: ipucu + adım adım çözüm. Fotoğraf saklanmaz. */
+export const solvePhoto = onCall(OPTS, async (request) => {
+  if (!request.auth) throw new HttpsError('unauthenticated', 'Giriş yapmanız gerekiyor.');
+  const uid = request.auth.uid;
+  const user = await caller(uid);
+  const mimeType = str(request.data?.mimeType, 40);
+  const data = str(request.data?.image, MAX_PHOTO_BASE64 + 1);
+  if (!PHOTO_TYPES.includes(mimeType) || !data || data.length > MAX_PHOTO_BASE64 || !/^[A-Za-z0-9+/=]+$/.test(data.slice(0, 200))) {
+    throw new HttpsError('invalid-argument', 'Fotoğraf okunamadı. Daha küçük bir JPG/PNG dene.');
+  }
+  const quota = await consumeQuota(uid, user, 'photo');
+  const prompt = buildPhotoPrompt(typeof user?.grade === 'number' ? user.grade : null, request.data?.hintOnly === true);
+  try {
+    const raw = await callGemini([{ inlineData: { mimeType, data } }, { text: prompt }], { json: true, temperature: 0.2, maxTokens: 2500 });
+    return { solution: parsePhotoSolution(extractJson(raw)), used: quota.used, limit: quota.limit };
+  } catch (err) {
+    logger.warn('solvePhoto failed', { err: String(err) });
+    throw new HttpsError('unavailable', 'Soru şu an çözülemedi. Biraz sonra tekrar dene.');
+  }
 });

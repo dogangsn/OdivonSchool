@@ -9,6 +9,7 @@ import { ClassroomService } from '../../../core/services/classroom';
 import { categoryEntry } from '../../../core/tracking';
 import { LearningService, answeredPool } from '../../../core/services/learning';
 import { GameProgressService } from '../../../core/services/game-progress';
+import { OdiService } from '../../../core/services/odi';
 import { filter, firstValueFrom, take, timeout } from 'rxjs';
 import { FREE_DAILY_TESTS, isUnlimited, startOfToday } from '../../../core/entitlements';
 import { UpgradeWall } from '../../shared/upgrade-wall/upgrade-wall';
@@ -30,6 +31,8 @@ export class Solve implements OnInit {
   private classroom = inject(ClassroomService);
   private learning = inject(LearningService);
   private progress = inject(GameProgressService);
+  private odi = inject(OdiService);
+  readonly odiEnabled = this.odi.enabled;
   guestQuota = inject(GuestQuotaService);
   session = inject(TestSessionService);
 
@@ -107,6 +110,26 @@ export class Solve implements OnInit {
     const timeSpent = Math.round((Date.now() - this.questionStartedAt) / 1000);
     this.session.answerCurrent(null, timeSpent);
     this.goToNext();
+  }
+
+  /** Opens Odi with this question, the student's pick and the explanation. */
+  askOdi() {
+    const q = this.session.currentQuestion();
+    if (!q) return;
+    const cat = this.category();
+    const ids = q.options.map((o) => o.id);
+    const picked = this.selectedOptionId();
+    this.odi.open({
+      subject: cat?.subject ?? q.subject,
+      topic: cat?.topic,
+      question: {
+        prompt: q.prompt,
+        options: q.options.map((o) => o.text),
+        correctIndex: ids.indexOf(q.correctOptionId),
+        explanation: q.explanation ?? null,
+      },
+      pickedIndex: picked ? ids.indexOf(picked) : null,
+    });
   }
 
   toggleExplanation() {

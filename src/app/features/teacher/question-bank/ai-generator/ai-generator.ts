@@ -9,6 +9,7 @@ import { TestCategory, levelForGrade } from '../../../../models/test-category';
 import { OPTION_LETTERS } from '../../../../models/teacher-question';
 import { categoriesForGrade, subjectsOf } from '../../../../core/question-criteria';
 import { aiErrorMessage } from '../../../../core/ai-errors';
+import { environment } from '../../../../../environments/environment';
 
 interface AiQuestion {
   prompt: string;
@@ -38,6 +39,7 @@ export class AiQuestionGenerator {
   readonly grades = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
   readonly letters = OPTION_LETTERS;
   readonly counts = [3, 5, 10];
+  readonly aiEnabled = environment.aiEnabled;
 
   private allCategories = toSignal(this.firestoreSvc.allCategories(), { initialValue: [] as TestCategory[] });
   grade = signal(4);

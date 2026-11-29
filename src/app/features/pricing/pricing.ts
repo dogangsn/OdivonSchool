@@ -96,7 +96,7 @@ export class Pricing {
         'Tüm test geçmişini kalıcı kaydetme',
         'Reklamsız çalışma',
       ],
-      soon: ['Haftalık veli rapor e-postası'],
+      soon: ['Haftalık veli rapor e-postası', 'Odi yapay zekâ öğretmen: günde 60 soru', 'Fotoğrafını çek, soruyu çözsün: günde 30 soru'],
       ctaText: 'Pro ile Başarıya Ulaş',
       ctaClass: 'primary',
     },
@@ -111,9 +111,7 @@ export class Pricing {
       features: ['Pro paketteki tüm özellikler', 'Öncelikli destek'],
       soon: [
         'LGS / YKS deneme sınavları, net hesabı ve sıralama',
-        'Yapay zekâ öğretmen: adım adım ipucu ve çözüm',
         'Kişisel eksik kapatma çalışma programı',
-        'Fotoğrafını çek, soruyu çözsün',
       ],
       ctaText: 'VIP Avantajla Başla',
       ctaClass: 'accent',
