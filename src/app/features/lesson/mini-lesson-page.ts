@@ -1,3 +1,4 @@
+import { SpeakButton } from '../shared/a11y/speak-button';
 import { Component, computed, inject, signal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -17,7 +18,7 @@ type Step = LessonStep | QuizStep | { kind: 'done' };
 /** /ders/:slug — Defter Notu'ndan adım adım mini ders. */
 @Component({
   selector: 'app-mini-lesson',
-  imports: [RouterLink],
+  imports: [RouterLink, SpeakButton],
   templateUrl: './mini-lesson-page.html',
   styleUrl: './mini-lesson-page.scss',
 })

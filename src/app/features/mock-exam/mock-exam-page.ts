@@ -1,3 +1,4 @@
+import { SpeakButton } from '../shared/a11y/speak-button';
 import { Component, OnDestroy, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -23,7 +24,7 @@ function publicName(name: string): string {
 /** /deneme — haftalık deneme sınavı, net ve sıralama. */
 @Component({
   selector: 'app-mock-exam-page',
-  imports: [RouterLink],
+  imports: [RouterLink, SpeakButton],
   templateUrl: './mock-exam-page.html',
   styleUrl: './mock-exam-page.scss',
 })

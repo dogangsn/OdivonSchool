@@ -87,7 +87,7 @@
         }
       </div>
 
-      <h2 class="question-prompt">{{ q.prompt }}</h2>
+      <h2 class="question-prompt">{{ q.prompt }} <app-speak [text]="q.prompt" [options]="q.options" /></h2>
 
       <!-- Seçenekler Listesi -->
       <div class="options-list">

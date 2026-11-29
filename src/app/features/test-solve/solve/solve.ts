@@ -1,3 +1,4 @@
+import { SpeakButton } from '../../shared/a11y/speak-button';
 import { Component, inject, signal, OnInit } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -18,7 +19,7 @@ const QUESTIONS_PER_TEST = 10;
 
 @Component({
   selector: 'app-solve',
-  imports: [RouterLink, UpgradeWall],
+  imports: [RouterLink, UpgradeWall, SpeakButton],
   providers: [TestSessionService], // fresh session state per attempt
   templateUrl: './solve.html',
   styleUrl: './solve.scss',

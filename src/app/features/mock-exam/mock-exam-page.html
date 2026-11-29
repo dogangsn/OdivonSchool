@@ -58,7 +58,7 @@
               <span>{{ section()?.subject }} · Soru {{ qIndex() + 1 }}/{{ section()?.questionIds?.length }}</span>
               <span class="muted">{{ answeredCount() }}/{{ totalQuestions() }} cevaplandı</span>
             </div>
-            <p class="prompt">{{ q.prompt }}</p>
+            <p class="prompt">{{ q.prompt }} <app-speak [text]="q.prompt" [options]="q.options" /></p>
             <div class="opts">
               @for (o of q.options; track o.id; let k = $index) {
                 <button type="button" class="opt" [class.on]="answers()[q.id] === o.id" (click)="pick(o.id)">

@@ -505,3 +505,45 @@ canvas {
     background: var(--text-subtle);
   }
 }
+
+// ---------------------------------------------------------------- Erişilebilirlik (core/services/a11y.ts)
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -60px;
+  z-index: 1000;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: #fff;
+  font-weight: 700;
+  &:focus { top: 8px; }
+}
+
+html.a11y-read-font {
+  --font-body: 'Lexend', 'Plus Jakarta Sans', sans-serif;
+  --font-heading: 'Lexend', 'Outfit', sans-serif;
+  body { letter-spacing: 0.02em; word-spacing: 0.12em; line-height: 1.8; }
+}
+html.a11y-size-1 { font-size: 18px; }
+html.a11y-size-2 { font-size: 20px; }
+html.a11y-spacing body { letter-spacing: 0.05em; word-spacing: 0.2em; line-height: 1.9; }
+html.a11y-spacing p, html.a11y-spacing li { max-width: 70ch; }
+html.a11y-contrast {
+  --text-main: #000;
+  --text-muted: #1e293b;
+  --text-subtle: #334155;
+  a { text-decoration: underline; }
+  :focus-visible { outline: 3px solid #f59e0b !important; outline-offset: 2px; }
+}
+html.a11y-reduce-motion *,
+html.a11y-reduce-motion *::before,
+html.a11y-reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

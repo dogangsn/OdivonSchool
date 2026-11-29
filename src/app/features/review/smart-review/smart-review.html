@@ -8,7 +8,7 @@
             <span class="sr-count">Soru {{ index() + 1 }} / {{ questions().length }}</span>
           </div>
           <div class="sr-bar"><div class="sr-fill" [style.width.%]="((index() + (picked() ? 1 : 0)) / questions().length) * 100"></div></div>
-          <h2 class="sr-prompt">{{ q.prompt }}</h2>
+          <h2 class="sr-prompt">{{ q.prompt }} <app-speak [text]="q.prompt" [options]="q.options" /></h2>
           <div class="sr-options">
             @for (o of q.options; track o.id) {
               <button type="button" class="sr-opt" [class]="'sr-opt ' + optionClass(o.id)" [disabled]="!!picked()" (click)="choose(o.id)">
