@@ -137,6 +137,11 @@ export const routes: Routes = [
   },
 
   {
+    path: 'soru-coz',
+    canActivate: [authGuard],
+    loadComponent: () => import('./features/photo-solve/photo-solve').then(m => m.PhotoSolve),
+  },
+  {
     path: 'program',
     canActivate: [authGuard],
     loadComponent: () => import('./features/study-plan/study-plan-page').then(m => m.StudyPlanPage),

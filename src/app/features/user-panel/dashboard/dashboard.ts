@@ -13,6 +13,7 @@ import { SIGNUP_GRADES, levelForGrade } from '../../../models/test-category';
 import { levelForXp, levelProgress } from '../../../games/scoring';
 import { LearningService } from '../../../core/services/learning';
 import { dueCards } from '../../../core/learning';
+import { environment } from '../../../../environments/environment';
 
 @Component({
   selector: 'app-dashboard',
@@ -26,6 +27,7 @@ export class Dashboard {
   private learning = inject(LearningService);
 
   appUser = toSignal(this.auth.appUser$, { initialValue: null });
+  readonly aiEnabled = environment.aiEnabled;
 
   attempts = toSignal(
     this.auth.appUser$.pipe(

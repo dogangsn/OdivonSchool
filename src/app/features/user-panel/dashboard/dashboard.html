@@ -154,6 +154,16 @@
 
   <!-- Quick Access Action Cards -->
   <section class="quick-cards-grid">
+    @if (aiEnabled && isStudent()) {
+      <div class="action-card card card-hover">
+        <div class="action-icon bg-indigo"><span style="font-size: 22px">📸</span></div>
+        <div class="action-info">
+          <h3>Fotoğrafla Soru Çöz</h3>
+          <p>Takıldığın sorunun fotoğrafını çek: önce ipucu, istersen adım adım çözüm.</p>
+          <a routerLink="/soru-coz" class="action-link"><span>Soru çöz →</span></a>
+        </div>
+      </div>
+    }
     @if (isStudent() && appUser()?.grade) {
       <div class="action-card card card-hover">
         <div class="action-icon bg-indigo"><span style="font-size: 22px">🏆</span></div>

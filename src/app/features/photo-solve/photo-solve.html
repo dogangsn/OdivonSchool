@@ -1,0 +1,53 @@
+<div class="container ps">
+  <header>
+    <span class="badge">📸 Soru Çöz</span>
+    <h1>Fotoğrafını çek, birlikte çözelim</h1>
+    <p>Takıldığın sorunun fotoğrafını yükle. Önce bir ipucu veririz; istersen adım adım çözümü açarsın. Fotoğrafın saklanmaz.</p>
+  </header>
+
+  @if (!aiEnabled) {
+    <div class="t-alert warning">🚧 Bu özellik çok yakında açılıyor.</div>
+  }
+
+  <section class="card upload">
+    @if (preview(); as p) {
+      <img [src]="p" alt="Yüklenen soru fotoğrafı" />
+      <div class="row">
+        <button type="button" class="btn primary lg" [disabled]="busy() || !aiEnabled" (click)="solve()">{{ busy() ? 'Okunuyor… (10-30 sn)' : '✨ İpucu ver' }}</button>
+        <button type="button" class="btn outline" [disabled]="busy()" (click)="reset()">Başka fotoğraf</button>
+      </div>
+    } @else {
+      <label class="drop">
+        <input type="file" accept="image/*" capture="environment" (change)="onFile($event)" />
+        <span class="cam">📷</span>
+        <strong>Fotoğraf çek ya da seç</strong>
+        <small>Tek soru olsun, kâğıt düz ve aydınlık dursun.</small>
+      </label>
+    }
+    @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+  </section>
+
+  @if (solution(); as s) {
+    @if (s.readable) {
+      <section class="card sol">
+        @if (s.subject || s.topic) { <span class="tag">{{ s.subject }}{{ s.topic ? ' · ' + s.topic : '' }}</span> }
+        @if (s.question) { <p class="q">{{ s.question }}</p> }
+        @if (s.hint) { <p class="hint">💡 {{ s.hint }}</p> }
+        @if (showSteps()) {
+          <ol class="steps">
+            @for (st of s.steps; track $index) { <li>{{ st }}</li> }
+          </ol>
+          @if (s.answer) { <p class="answer">✅ {{ s.answer }}</p> }
+        } @else {
+          <p class="muted">Önce ipucuyla kendin dene. Takılırsan çözümü aç.</p>
+          <button type="button" class="btn outline" (click)="showSteps.set(true)">Adım adım çözümü göster</button>
+        }
+        <div class="row">
+          <button type="button" class="btn secondary" (click)="askOdi()">🦉 Odi ile konuş</button>
+        </div>
+        <small class="muted">Yapay zekâ hata yapabilir; sonucu kontrol et.</small>
+      </section>
+    }
+  }
+  @if (usage(); as u) { <p class="muted center">Bugün {{ u.used }}/{{ u.limit }} fotoğraf hakkı kullanıldı. @if (u.limit <= 2) { <a routerLink="/fiyatlandirma">Pro ile günde 30</a> }</p> }
+</div>
