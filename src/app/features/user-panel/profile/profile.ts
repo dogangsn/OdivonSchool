@@ -12,10 +12,11 @@ import { LEVEL_GRADES } from '../../../models/test-category';
 import { isStudent, roleLabel } from '../../../models/user';
 import { PLANS, effectivePlan, effectiveStatus } from '../../../models/subscription';
 import { ParentLinkCard } from '../parent-link/parent-link';
+import { AvatarPicker } from '../avatar-picker/avatar-picker';
 
 @Component({
   selector: 'app-profile',
-  imports: [FormsModule, RouterLink, DatePipe, ParentLinkCard],
+  imports: [FormsModule, RouterLink, DatePipe, ParentLinkCard, AvatarPicker],
   templateUrl: './profile.html',
   styleUrl: './profile.scss',
 })

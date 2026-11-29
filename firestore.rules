@@ -134,7 +134,13 @@ service cloud.firestore {
             .hasOnly(['displayName', 'gradeLevel', 'grade', 'school', 'branch',
                       'lastNotifSeenAt', 'xp', 'streakDays', 'lastPlayedDate', 'badges',
                       'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt',
-                      'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes']) &&
+                      'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar']) &&
+          (!('avatar' in request.resource.data) ||
+            (request.resource.data.avatar is map &&
+             request.resource.data.avatar.keys().hasOnly(['a', 'bg', 'f']) &&
+             request.resource.data.avatar.a is string && request.resource.data.avatar.a.size() <= 20 &&
+             request.resource.data.avatar.bg is string && request.resource.data.avatar.bg.size() <= 20 &&
+             request.resource.data.avatar.f is string && request.resource.data.avatar.f.size() <= 20)) &&
           isValidProgress(request.resource.data, resource.data) &&
           request.resource.data.get('lastSeenAt', 0) is int &&
           request.resource.data.get('notifyPush', true) is bool &&

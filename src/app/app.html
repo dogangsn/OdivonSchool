@@ -123,9 +123,13 @@
             <app-notification-bell />
           }
           <a routerLink="/panel/profil" class="user-chip" title="Profil Ayarlarım">
-            <div class="user-avatar">
-              {{ (user.displayName || user.email || 'U').charAt(0).toUpperCase() }}
-            </div>
+            @if (user.role === 'student' || user.role === 'user') {
+              <app-avatar [user]="user" [size]="36" />
+            } @else {
+              <div class="user-avatar">
+                {{ (user.displayName || user.email || 'U').charAt(0).toUpperCase() }}
+              </div>
+            }
             <div class="user-info-text">
               <span class="user-name">{{ user.displayName || 'Öğrenci' }}</span>
               <span class="user-role">{{ roleLabel(user.role) }}</span>

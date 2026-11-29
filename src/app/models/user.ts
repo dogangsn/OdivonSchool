@@ -48,6 +48,8 @@ export interface AppUser {
   dailyGoal?: number;
   goalDay?: string; // YYYY-MM-DD (local)
   goalDone?: number;
+  /** Avatar seçimi (core/avatar.ts). */
+  avatar?: { a: string; bg: string; f: string };
   /** Seri koruma hakları (0-3). */
   streakFreezes?: number;
 

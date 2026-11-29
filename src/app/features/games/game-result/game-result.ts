@@ -1,6 +1,8 @@
 import { Component, computed, input, output } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { GameOutcome, GameReward } from '../../../games/game-models';
+import { levelForXp } from '../../../games/scoring';
+import { unlocksAt } from '../../../core/avatar';
 
 /** End-of-game screen shared by every game: stars, XP, badges and "learn from mistakes". */
 @Component({
@@ -13,6 +15,15 @@ export class GameResult {
   outcome = input.required<GameOutcome>();
   /** null while the result is being saved. */
   reward = input<GameReward | null>(null);
+  /** Avatar items opened by a level-up in this game. */
+  newUnlocks = computed(() => {
+    const r = this.reward();
+    if (!r?.saved) return [];
+    const before = levelForXp(Math.max(0, r.xpTotal - r.xpGained));
+    const out: string[] = [];
+    for (let l = before + 1; l <= r.level; l++) out.push(...unlocksAt(l));
+    return out;
+  });
   backLink = input('/oyunlar');
   replay = output<void>();
 
