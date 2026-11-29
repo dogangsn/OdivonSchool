@@ -5,7 +5,7 @@
       <h2>5 Ücretsiz Test Kotanız Doldu!</h2>
       <p class="blocked-desc">
         OdivonSchool'da ücretsiz misafir deneme hakkınız olan 5 testi tamamladınız.
-        Sınırsız soru çözmek, yapay zekâ destekli detaylı açıklamaları görmek ve tüm başarı geçmişinizi profilinizde saklamak için ücretsiz üye olun.
+        Ücretsiz üye olunca her gün 3 konu testi ve 10 akıllı tekrar sorusu kullanabilir, başarı geçmişinizi profilinizde saklayabilirsiniz.
       </p>
 
       <div class="blocked-actions">
@@ -20,6 +20,11 @@
         <a routerLink="/fiyatlandirma" class="btn secondary lg">Paketleri İncele</a>
       </div>
     </div>
+  } @else if (isDailyLimit()) {
+    <app-upgrade-wall
+      title="Bugünkü ücretsiz testlerin bitti"
+      [message]="'Ücretsiz pakette günde ' + freeDailyTests + ' konu testi çözebilirsin. Yarın yeni hakların açılır. Öğretmeninin verdiği ödev ve sınavlar her zaman ücretsiz.'"
+    />
   } @else if (isLoading()) {
     <div class="loading-state card">
       <div class="loading-spinner"></div>
