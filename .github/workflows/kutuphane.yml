@@ -45,17 +45,6 @@ jobs:
           path: kitap-site
           key: kutuphane-sayfalar-v1-${{ github.run_id }}
           restore-keys: kutuphane-sayfalar-v1-
-      - name: MEB'den indir ve sayfalara çevir
-        run: python3 scripts/kutuphane-sayfalar.py kitap-site --only "${{ github.event.inputs.only }}"
-      - uses: actions/cache/save@v4
-        if: always()
-        with:
-          path: kitap-site
-          key: kutuphane-sayfalar-v1-${{ github.run_id }}
-      - name: Özet
-        run: |
-          echo "Kitap sayısı: $(ls -d kitap-site/*/ | wc -l)"
-          du -sh kitap-site
       - name: Authenticate to Google Cloud
         uses: google-github-actions/auth@v2
         with:
@@ -66,5 +55,28 @@ jobs:
           if ! npx -y firebase-tools@13 hosting:sites:get "$SITE" --project odivonschool >/dev/null 2>&1; then
             npx -y firebase-tools@13 hosting:sites:create "$SITE" --project odivonschool --non-interactive
           fi
-      - name: Yayınla
-        run: npx -y firebase-tools@13 deploy --config firebase.kitap.json --only hosting --project odivonschool --non-interactive --force
+      # Kitaplar 6'şar 6'şar işlenir ve her grubun ardından site yayınlanır;
+      # böylece öğrenciler tüm kitapların bitmesini beklemez.
+      - name: MEB'den indir, sayfalara çevir ve yayınla
+        run: |
+          ONLY="${{ github.event.inputs.only }}"
+          if [ -z "$ONLY" ]; then
+            ONLY=$(python3 -c "import json;print(','.join(str(b['id']) for b in json.load(open('public/kutuphane/kitaplar.json')) if b.get('pdfUrl')))")
+          fi
+          IFS=',' read -ra IDS <<< "$ONLY"
+          deployed=0
+          for ((i=0; i<${#IDS[@]}; i+=6)); do
+            BATCH=$(IFS=','; echo "${IDS[*]:i:6}")
+            python3 scripts/kutuphane-sayfalar.py kitap-site --only "$BATCH" || true
+            if [ -s kitap-site/index.json ] && [ "$(cat kitap-site/index.json)" != "{}" ]; then
+              npx -y firebase-tools@13 deploy --config firebase.kitap.json --only hosting --project odivonschool --non-interactive --force \
+                && deployed=1
+            fi
+          done
+          echo "Kitap sayısı: $(ls -d kitap-site/*/ 2>/dev/null | wc -l)"; du -sh kitap-site || true
+          [ "$deployed" = 1 ]
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: kitap-site
+          key: kutuphane-sayfalar-v1-${{ github.run_id }}
