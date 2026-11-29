@@ -133,6 +133,11 @@ export const routes: Routes = [
   },
 
   {
+    path: 'deneme',
+    canActivate: [authGuard],
+    loadComponent: () => import('./features/mock-exam/mock-exam-page').then(m => m.MockExamPage),
+  },
+  {
     path: 'veli',
     canActivate: [authGuard],
     loadComponent: () => import('./features/parent/parent-home').then(m => m.ParentHome),

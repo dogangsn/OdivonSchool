@@ -73,6 +73,7 @@ export class Pricing {
         'Günde 10 akıllı tekrar sorusu',
         'Eğitici oyunlar, sesli okuma ve kütüphane',
         'Veli Paneli: haftalık özet',
+        'Haftalık deneme sınavı, net ve sıralama numarası',
         'Günlük hedef, seri ve 1 seri koruma hakkı',
         'Öğretmenin verdiği ödev ve sınavlar her zaman ücretsiz',
       ],
@@ -108,9 +109,8 @@ export class Pricing {
       desc: 'LGS, YKS veya KPSS sınavlarında yüksek derece ve hedefine kesin ulaşmak isteyenler için.',
       monthlyPrice: 199,
       yearlyPrice: 1490,
-      features: ['Pro paketteki tüm özellikler', 'Öncelikli destek'],
+      features: ['Pro paketteki tüm özellikler', 'Haftalık denemede ilk 20 listesi ve ders ders analiz', 'Öncelikli destek'],
       soon: [
-        'LGS / YKS deneme sınavları, net hesabı ve sıralama',
         'Kişisel eksik kapatma çalışma programı',
       ],
       ctaText: 'VIP Avantajla Başla',

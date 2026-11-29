@@ -151,6 +151,16 @@
 
   <!-- Quick Access Action Cards -->
   <section class="quick-cards-grid">
+    @if (isStudent() && appUser()?.grade) {
+      <div class="action-card card card-hover">
+        <div class="action-icon bg-indigo"><span style="font-size: 22px">🏆</span></div>
+        <div class="action-info">
+          <h3>Haftalık Deneme</h3>
+          <p>Bu hafta sınıfındaki herkesle aynı deneme: netini ve Odivon geneli sıralamanı gör.</p>
+          <a routerLink="/deneme" class="action-link"><span>Denemeye git →</span></a>
+        </div>
+      </div>
+    }
     <div class="action-card card card-hover">
       <div class="action-icon bg-indigo">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">

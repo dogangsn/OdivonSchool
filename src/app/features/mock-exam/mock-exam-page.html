@@ -1,0 +1,159 @@
+<div class="container mock">
+  @switch (mode()) {
+    @case ('loading') {
+      <div class="card center"><div class="spinner"></div><p>Deneme hazırlanıyor…</p></div>
+    }
+    @case ('none') {
+      <div class="card center">
+        <div class="big">📝</div>
+        <p>{{ error() }}</p>
+        <a routerLink="/panel/kategoriler" class="btn primary">Konu testlerine git</a>
+      </div>
+    }
+    @case ('intro') {
+      @if (exam(); as ex) {
+        <section class="card intro">
+          <span class="badge">🏆 Haftalık Deneme · {{ ex.week }}</span>
+          <h1>{{ ex.title }}</h1>
+          <p>Bu hafta {{ ex.grade }}. sınıftaki herkes aynı soruları çözüyor. Netini hesaplayıp Odivon geneli sıralamanı gösteriyoruz.</p>
+          <div class="facts">
+            <div><strong>{{ totalQuestions() }}</strong><span>soru</span></div>
+            <div><strong>{{ ex.durationMin }}</strong><span>dakika</span></div>
+            <div><strong>{{ ex.sections.length }}</strong><span>ders</span></div>
+          </div>
+          <ul class="sections">
+            @for (s of ex.sections; track s.subject) {
+              <li><span>{{ s.subject }}</span><b>{{ s.questionIds.length }} soru</b></li>
+            }
+          </ul>
+          <p class="muted">⚠️ {{ penaltyText() }} Deneme bir kez çözülür; süre bitince otomatik teslim edilir. Son gün: {{ weekEnds }} öncesi.</p>
+          <button type="button" class="btn primary lg" (click)="start()">▶ Denemeye başla</button>
+        </section>
+      }
+      @if (history().length) {
+        <section class="card">
+          <h2>Geçmiş denemelerim</h2>
+          <ul class="hist">
+            @for (h of history(); track h.examId) {
+              <li><span>{{ h.week }}</span><span>{{ h.correct }}D {{ h.wrong }}Y {{ h.empty }}B</span><b>{{ h.net }} net</b></li>
+            }
+          </ul>
+        </section>
+      }
+    }
+    @case ('play') {
+      @if (exam(); as ex) {
+        <div class="play-top">
+          <div class="tabs" role="tablist">
+            @for (s of ex.sections; track s.subject; let si = $index) {
+              <button type="button" role="tab" [class.on]="si === sectionIndex()" (click)="go(si, 0)">{{ s.subject }}</button>
+            }
+          </div>
+          <div class="clock" [class.low]="remainingSec() < 300">⏱ {{ clock() }}</div>
+        </div>
+
+        @if (current(); as q) {
+          <section class="card question">
+            <div class="qhead">
+              <span>{{ section()?.subject }} · Soru {{ qIndex() + 1 }}/{{ section()?.questionIds?.length }}</span>
+              <span class="muted">{{ answeredCount() }}/{{ totalQuestions() }} cevaplandı</span>
+            </div>
+            <p class="prompt">{{ q.prompt }}</p>
+            <div class="opts">
+              @for (o of q.options; track o.id; let k = $index) {
+                <button type="button" class="opt" [class.on]="answers()[q.id] === o.id" (click)="pick(o.id)">
+                  <span class="l">{{ letters[k] }}</span><span>{{ o.text }}</span>
+                </button>
+              }
+            </div>
+            <div class="nav">
+              <button type="button" class="btn outline" (click)="prev()" [disabled]="sectionIndex() === 0 && qIndex() === 0">← Önceki</button>
+              @if (isLast()) {
+                <button type="button" class="btn primary" (click)="finish()">Denemeyi bitir</button>
+              } @else {
+                <button type="button" class="btn primary" (click)="next()">Sonraki →</button>
+              }
+            </div>
+          </section>
+        } @else {
+          <div class="card center"><p>Bu soru artık havuzda yok; sonrakine geç.</p><button class="btn primary" (click)="next()">Sonraki →</button></div>
+        }
+
+        <section class="card grid-card">
+          @for (s of ex.sections; track s.subject; let si = $index) {
+            <div class="grid-row">
+              <small>{{ s.subject }}</small>
+              <div class="cells">
+                @for (id of s.questionIds; track id; let qi = $index) {
+                  <button type="button" class="cell" [class.done]="!!answers()[id]" [class.cur]="si === sectionIndex() && qi === qIndex()" (click)="go(si, qi)">{{ qi + 1 }}</button>
+                }
+              </div>
+            </div>
+          }
+          <button type="button" class="btn outline finish" (click)="finish()">Denemeyi bitir</button>
+        </section>
+      }
+    }
+    @case ('saving') {
+      <div class="card center"><div class="spinner"></div><p>Netin hesaplanıyor…</p></div>
+    }
+    @case ('result') {
+      @if (result(); as r) {
+        <section class="card result">
+          <span class="badge">🏆 {{ exam()?.title }} · {{ r.week }}</span>
+          <div class="net"><strong>{{ r.net }}</strong><span>net</span></div>
+          <p class="dyb">{{ r.correct }} doğru · {{ r.wrong }} yanlış · {{ r.empty }} boş</p>
+          @if (rank(); as rk) {
+            <p class="rank">Odivon geneli sıralaman: <b>{{ rk.rank }}.</b> / {{ rk.of }} öğrenci</p>
+          }
+          @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+          <table class="sec-table">
+            <thead><tr><th>Ders</th><th>D</th><th>Y</th><th>B</th><th>Net</th></tr></thead>
+            <tbody>
+              @for (s of r.sections; track s.subject) {
+                <tr><td>{{ s.subject }}</td><td>{{ s.correct }}</td><td>{{ s.wrong }}</td><td>{{ s.empty }}</td><td><b>{{ s.net }}</b></td></tr>
+              }
+            </tbody>
+          </table>
+          <p class="muted">Yanlışların akıllı tekrara eklendi. Yeni deneme {{ weekEnds }} açılır.</p>
+          <div class="actions">
+            @if (playedNow()) {
+              <button type="button" class="btn outline" (click)="openReview()">Yanlış ve boşlarımı gör</button>
+            }
+            <a routerLink="/tekrar" class="btn primary">🧠 Yanlışlarımı tekrar et</a>
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>🏅 Bu haftanın ilk 20'si</h2>
+          @if (vip()) {
+            <ol class="board">
+              @for (b of board(); track b.uid; let i = $index) {
+                <li [class.me]="b.uid === r.uid"><span class="pos">{{ i + 1 }}</span><span class="nm">{{ b.name }}</span><b>{{ b.net }}</b></li>
+              }
+            </ol>
+          } @else {
+            <div class="locked">
+              <p>🔒 Sıralama listesi ve ders ders karşılaştırma VIP pakette.</p>
+              <a routerLink="/fiyatlandirma" class="btn primary sm">VIP'i incele</a>
+            </div>
+          }
+        </section>
+
+        @if (reviewOpen()) {
+          <section class="card">
+            <h2>Yanlış ve boş bıraktıkların ({{ mistakes().length }})</h2>
+            @for (m of mistakes(); track m.q.id) {
+              <article class="mistake">
+                <small>{{ m.subject }}</small>
+                <p>{{ m.q.prompt }}</p>
+                <p class="ans">Senin cevabın: <span class="bad">{{ optionText(m.q, m.given) }}</span> · Doğru: <span class="good">{{ optionText(m.q, m.q.correctOptionId) }}</span></p>
+                @if (m.q.explanation) { <p class="exp">💡 {{ m.q.explanation }}</p> }
+              </article>
+            }
+          </section>
+        }
+      }
+    }
+  }
+</div>

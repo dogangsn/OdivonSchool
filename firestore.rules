@@ -70,6 +70,42 @@ service cloud.firestore {
       allow delete: if isSignedIn() && resource.data.studentUid == request.auth.uid;
     }
 
+    // Haftalık deneme: one shared exam per grade and ISO week, built by the
+    // first student (question ids only, no answers). Never changed afterwards.
+    match /mockExams/{examId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() &&
+        request.resource.data.keys().hasOnly(['grade', 'week', 'title', 'durationMin', 'sections', 'createdAt', 'createdBy']) &&
+        request.resource.data.createdBy == request.auth.uid &&
+        request.resource.data.grade is int && request.resource.data.grade >= 1 && request.resource.data.grade <= 12 &&
+        request.resource.data.week is string &&
+        examId == 'g' + string(request.resource.data.grade) + '_' + request.resource.data.week &&
+        request.resource.data.title is string && request.resource.data.title.size() <= 80 &&
+        request.resource.data.durationMin is int && request.resource.data.durationMin <= 240 &&
+        request.resource.data.sections is list && request.resource.data.sections.size() <= 6;
+      allow update, delete: if isAdmin();
+    }
+
+    // Deneme sonuçları: one per student and exam, written once. Everyone signed
+    // in can read them (name + net only) for the leaderboard.
+    match /mockResults/{resultId} {
+      allow read: if isSignedIn();
+      allow create: if isSignedIn() &&
+        resultId == request.resource.data.examId + '_' + request.auth.uid &&
+        request.resource.data.uid == request.auth.uid &&
+        request.resource.data.keys().hasOnly(['examId', 'uid', 'name', 'grade', 'week', 'net', 'correct', 'wrong',
+                                              'empty', 'total', 'sections', 'durationSec', 'createdAt']) &&
+        exists(/databases/$(database)/documents/mockExams/$(request.resource.data.examId)) &&
+        request.resource.data.name is string && request.resource.data.name.size() <= 40 &&
+        request.resource.data.total is int && request.resource.data.total > 0 && request.resource.data.total <= 100 &&
+        request.resource.data.correct is int && request.resource.data.wrong is int && request.resource.data.empty is int &&
+        request.resource.data.correct >= 0 && request.resource.data.wrong >= 0 && request.resource.data.empty >= 0 &&
+        request.resource.data.correct + request.resource.data.wrong + request.resource.data.empty == request.resource.data.total &&
+        request.resource.data.net is number && request.resource.data.net <= request.resource.data.correct &&
+        request.resource.data.sections is list && request.resource.data.sections.size() <= 6;
+      allow update, delete: if isAdmin();
+    }
+
     // Yapay zekâ günlük kullanım sayacı: yalnızca Cloud Functions yazar.
     match /aiUsage/{uid} {
       allow read: if isOwner(uid);
