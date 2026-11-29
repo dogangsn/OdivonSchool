@@ -222,6 +222,16 @@ service cloud.firestore {
           request.resource.data.updatedAt is int;
       }
 
+      // Akıllı Kütüphane: sticky notes the reader put on book pages.
+      match /bookNotes/{bookId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId) &&
+          request.resource.data.keys().hasOnly(['bookId', 'notes', 'updatedAt']) &&
+          request.resource.data.bookId is int && string(request.resource.data.bookId) == bookId &&
+          request.resource.data.notes is list && request.resource.data.notes.size() <= 300 &&
+          request.resource.data.updatedAt is int;
+      }
+
       // Defter Notları > Notlarım: notes the student or teacher writes
       // themselves. Private to the owner.
       match /notes/{noteId} {

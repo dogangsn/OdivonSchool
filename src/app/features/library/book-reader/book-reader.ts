@@ -13,7 +13,7 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 import { AuthService } from '../../../core/services/auth';
-import { LibraryBook, LibraryService } from '../../../core/services/library';
+import { BookNote, LibraryBook, LibraryService } from '../../../core/services/library';
 import { coverStyle } from '../library-list/library-list';
 import { SUBJECT_ICONS } from '../../notebook/notebook-list/notebook-list';
 import { DrawLayer, DrawTool } from '../draw-layer/draw-layer';
@@ -33,7 +33,8 @@ interface FlipState {
 }
 
 const PDFJS = '/pdfjs/';
-const FLIP_MS = 650;
+const FLIP_MS = 850;
+const NOTE_MAX = 300;
 const DOUBLE_MIN_WIDTH = 860;
 
 /**
@@ -74,6 +75,12 @@ export class BookReader implements OnDestroy {
   drawColor = signal('#e11d48');
   clearTick = signal(0);
   readonly penColors = ['#e11d48', '#2563eb', '#16a34a', '#0f172a'];
+  /** Not modu: a tap on a page sticks a note there. */
+  noteMode = signal(false);
+  notes = signal<BookNote[]>([]);
+  editingId = signal<string | null>(null);
+  notesListOpen = signal(false);
+  sortedNotes = computed(() => [...this.notes()].sort((a, b) => a.page - b.page || a.y - b.y));
   pageW = signal(420);
   pageH = signal(594);
 
@@ -87,7 +94,10 @@ export class BookReader implements OnDestroy {
   private saveTimer: ReturnType<typeof setTimeout> | null = null;
   private resizeObs: ResizeObserver | null = null;
   private destroyed = false;
-  private pointerX: number | null = null;
+  private drag: { x: number; t: number; dir: FlipDir | null; anims: Animation[] | null; starting: boolean } | null = null;
+  private suppressClick = false;
+  private flipTarget = 1;
+  private notesTimer: ReturnType<typeof setTimeout> | null = null;
   private renderWidth = 0;
 
   readonly icon = (s: string) => SUBJECT_ICONS[s] ?? '📘';
@@ -134,6 +144,7 @@ export class BookReader implements OnDestroy {
       return;
     }
     this.book.set(book);
+    this.library.notes(this.appUser()?.uid ?? null, book.id).then((n) => this.notes.set(n));
     document.title = `${book.title} | Akıllı Kütüphane`;
 
     if (await this.loadPages(book)) return;
@@ -369,8 +380,21 @@ export class BookReader implements OnDestroy {
   }
 
   private async flip(dir: FlipDir) {
-    if (this.flipping() || this.status() !== 'ready') return;
-    if (dir === 'next' ? !this.canNext() : !this.canPrev()) return;
+    const anims = await this.beginFlip(dir);
+    if (!anims) return;
+    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) anims.forEach((a) => a.finish());
+    await this.endFlip(anims, true);
+  }
+
+  /**
+   * Mounts the turning leaf and returns its (paused) animations: the page
+   * itself plus the light and shadow that make it read as paper. A click plays
+   * them; a drag scrubs them under the finger.
+   */
+  private async beginFlip(dir: FlipDir): Promise<Animation[] | null> {
+    if (this.flipping() || this.status() !== 'ready') return null;
+    if (dir === 'next' ? !this.canNext() : !this.canPrev()) return null;
     const n = this.pageCount();
     const [l, r] = this.spread();
     const page = (x: number) => (x >= 1 && x <= n ? x : null);
@@ -399,29 +423,62 @@ export class BookReader implements OnDestroy {
     this.queue.unshift(...[state.front, state.back, state.under].filter((x): x is number => !!x && !this.images()[x]));
     this.pump();
 
-    const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) {
-      this.goTo(target);
-      return;
-    }
-
+    this.editingId.set(null);
+    this.flipTarget = target;
     this.flipping.set(state);
     await new Promise((res) => setTimeout(res)); // let the leaf mount
     const leaf = this.leafRef()?.nativeElement;
-    const single = !this.double();
-    const frames: Keyframe[] =
-      dir === 'next'
-        ? [{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(-180deg)' }]
-        : single
-          ? [{ transform: 'rotateY(-180deg)' }, { transform: 'rotateY(0deg)' }]
-          : [{ transform: 'rotateY(0deg)' }, { transform: 'rotateY(180deg)' }];
-    try {
-      await leaf?.animate(frames, { duration: FLIP_MS, easing: 'cubic-bezier(0.45, 0.05, 0.3, 1)', fill: 'forwards' })
-        .finished;
-    } catch {
-      // Animation cancelled (navigated away); just jump.
+    if (!leaf || this.destroyed) {
+      this.flipping.set(null);
+      return null;
     }
-    this.goTo(target);
+    const anims = this.paperAnimations(leaf, dir);
+    anims.forEach((a) => a.pause());
+    return anims;
+  }
+
+  private paperAnimations(leaf: HTMLElement, dir: FlipDir): Animation[] {
+    const single = !this.double();
+    const [from, to] = dir === 'next' ? [0, -180] : single ? [-180, 0] : [0, 180];
+    const rot = (t: number) => from + (to - from) * t;
+    // The sheet lifts off the page and bends a little, like real paper.
+    const bend = dir === 'next' ? 1 : -1;
+    const opts: KeyframeAnimationOptions = {
+      duration: FLIP_MS,
+      easing: 'cubic-bezier(0.4, 0.1, 0.3, 1)',
+      fill: 'both',
+    };
+    const anims = [
+      leaf.animate(
+        [
+          { transform: `rotateY(${rot(0)}deg)`, offset: 0 },
+          { transform: `translateZ(10px) rotateY(${rot(0.3)}deg) skewY(${-3 * bend}deg) scaleX(0.97)`, offset: 0.3 },
+          { transform: `translateZ(16px) rotateY(${rot(0.62)}deg) skewY(${2 * bend}deg) scaleX(0.97)`, offset: 0.62 },
+          { transform: `rotateY(${rot(1)}deg)`, offset: 1 },
+        ],
+        opts,
+      ),
+    ];
+    const frontFirst = !(single && dir === 'prev');
+    const darken = [{ opacity: 0 }, { opacity: 0.5, offset: 0.5 }, { opacity: 0.5 }];
+    const lighten = [{ opacity: 0.5 }, { opacity: 0.5, offset: 0.5 }, { opacity: 0 }];
+    const front = leaf.querySelector<HTMLElement>('.br-face.front .br-shade');
+    const back = leaf.querySelector<HTMLElement>('.br-face.back .br-shade');
+    if (front) anims.push(front.animate(frontFirst ? darken : lighten, opts));
+    if (back) anims.push(back.animate(frontFirst ? lighten : darken, opts));
+    const cast = leaf.parentElement?.querySelector<HTMLElement>('.br-cast');
+    if (cast) anims.push(cast.animate([{ opacity: 0 }, { opacity: 1, offset: 0.45 }, { opacity: 0 }], opts));
+    return anims;
+  }
+
+  private async endFlip(anims: Animation[], complete: boolean) {
+    anims.forEach((a) => (complete ? a.play() : a.reverse()));
+    try {
+      await Promise.all(anims.map((a) => a.finished));
+    } catch {
+      // Cancelled (navigated away); just settle.
+    }
+    if (complete) this.goTo(this.flipTarget);
     this.flipping.set(null);
   }
 
@@ -445,6 +502,96 @@ export class BookReader implements OnDestroy {
   /** Click on the right half turns forward, on the left half back. */
   toggleDraw() {
     this.drawMode.update((v) => !v);
+    if (this.drawMode()) this.noteMode.set(false);
+  }
+
+  // ---- Notes on pages ----
+
+  toggleNoteMode() {
+    this.noteMode.update((v) => !v);
+    if (this.noteMode()) {
+      this.drawMode.set(false);
+      this.zoom.set(false);
+    } else {
+      this.editingId.set(null);
+      this.notesListOpen.set(false);
+    }
+  }
+
+  notesFor(num: number | null): BookNote[] {
+    return num ? this.notes().filter((n) => n.page === num) : [];
+  }
+
+  private addNoteAt(event: MouseEvent) {
+    const face = (event.target as HTMLElement).closest<HTMLElement>('.br-page-face[data-page]');
+    if (!face) return;
+    if (this.notes().length >= NOTE_MAX) return;
+    const rect = face.getBoundingClientRect();
+    const clamp = (v: number, max: number) => Math.min(Math.max(v, 0.02), max);
+    const note: BookNote = {
+      id: Math.random().toString(36).slice(2, 10),
+      page: Number(face.dataset['page']),
+      x: clamp((event.clientX - rect.left) / rect.width, 0.7),
+      y: clamp((event.clientY - rect.top) / rect.height, 0.85),
+      text: '',
+      updatedAt: Date.now(),
+    };
+    this.notes.update((list) => [...list, note]);
+    this.editingId.set(note.id);
+    this.focusNote();
+  }
+
+  openNote(id: string) {
+    this.editingId.set(id);
+    this.focusNote();
+  }
+
+  private focusNote() {
+    setTimeout(() => document.querySelector<HTMLTextAreaElement>('.br-note.open textarea')?.focus());
+  }
+
+  closeNote() {
+    const id = this.editingId();
+    this.editingId.set(null);
+    // An empty note that was never written in is just removed.
+    if (id && !this.notes().find((n) => n.id === id)?.text.trim()) this.deleteNote(id);
+  }
+
+  setNoteText(id: string, event: Event) {
+    const text = (event.target as HTMLTextAreaElement).value.slice(0, 500);
+    this.notes.update((list) => list.map((n) => (n.id === id ? { ...n, text, updatedAt: Date.now() } : n)));
+    this.scheduleNotesSave();
+  }
+
+  deleteNote(id: string) {
+    this.notes.update((list) => list.filter((n) => n.id !== id));
+    if (this.editingId() === id) this.editingId.set(null);
+    this.scheduleNotesSave();
+  }
+
+  jumpToNote(note: BookNote) {
+    this.notesListOpen.set(false);
+    this.goTo(note.page);
+  }
+
+  private scheduleNotesSave(delay = 800) {
+    const book = this.book();
+    if (!book) return;
+    if (this.notesTimer) clearTimeout(this.notesTimer);
+    this.notesTimer = setTimeout(() => {
+      this.notesTimer = null;
+      this.library.saveNotes(this.appUser()?.uid ?? null, book.id, this.notes());
+    }, delay);
+  }
+
+  // ---- Go to a page number ----
+
+  goToInput(event: Event, input: HTMLInputElement) {
+    event.preventDefault();
+    const num = Number(input.value);
+    if (num >= 1) this.goTo(num);
+    input.value = String(this.page());
+    input.blur();
   }
 
   pickPen(color: string) {
@@ -457,6 +604,15 @@ export class BookReader implements OnDestroy {
   }
 
   onStageClick(event: MouseEvent) {
+    if (this.suppressClick) {
+      this.suppressClick = false;
+      return;
+    }
+    if (this.noteMode()) {
+      if (this.editingId()) this.closeNote();
+      else this.addNoteAt(event);
+      return;
+    }
     if (this.zoom() || this.drawMode()) return;
     const stage = this.stageRef()?.nativeElement;
     if (!stage) return;
@@ -465,17 +621,59 @@ export class BookReader implements OnDestroy {
     else this.prev();
   }
 
+  /** Dragging a page turns it under the finger, like paper. */
   onPointerDown(event: PointerEvent) {
-    this.pointerX = event.clientX;
+    if (this.zoom() || this.drawMode() || this.noteMode() || this.flipping()) return;
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    this.drag = { x: event.clientX, t: performance.now(), dir: null, anims: null, starting: false };
+  }
+
+  async onPointerMove(event: PointerEvent) {
+    const d = this.drag;
+    if (!d) return;
+    const dx = event.clientX - d.x;
+    if (!d.dir) {
+      if (Math.abs(dx) < 12 || d.starting) return;
+      d.dir = dx < 0 ? 'next' : 'prev';
+      d.starting = true;
+      try {
+        (event.currentTarget as HTMLElement | null)?.setPointerCapture?.(event.pointerId);
+      } catch {
+        // Pointer already gone.
+      }
+      d.anims = await this.beginFlip(d.dir);
+      d.starting = false;
+      if (!d.anims) {
+        if (this.drag === d) this.drag = null;
+        return;
+      }
+      if (this.drag !== d) {
+        // Finger lifted while the leaf was mounting: finish the turn.
+        this.endFlip(d.anims, true);
+        return;
+      }
+    }
+    if (!d.anims) return;
+    const progress = this.dragProgress(d, event.clientX);
+    d.anims.forEach((a) => (a.currentTime = progress * FLIP_MS));
   }
 
   onPointerUp(event: PointerEvent) {
-    if (this.pointerX === null || this.zoom() || this.drawMode()) return;
-    const dx = event.clientX - this.pointerX;
-    this.pointerX = null;
-    if (Math.abs(dx) < 50) return;
-    if (dx < 0) this.next();
-    else this.prev();
+    const d = this.drag;
+    this.drag = null;
+    if (!d || !d.dir) return;
+    this.suppressClick = true;
+    setTimeout(() => (this.suppressClick = false), 400);
+    if (!d.anims) return; // still mounting; onPointerMove finishes it
+    const progress = this.dragProgress(d, event.clientX);
+    const fast = Math.abs(event.clientX - d.x) / Math.max(1, performance.now() - d.t) > 0.5;
+    this.endFlip(d.anims, progress > 0.3 || fast);
+  }
+
+  private dragProgress(d: { x: number; dir: FlipDir | null }, clientX: number): number {
+    const dx = (clientX - d.x) * (d.dir === 'next' ? -1 : 1);
+    const span = this.pageW() * (this.double() ? 1.6 : 1);
+    return Math.min(0.98, Math.max(0, dx / span));
   }
 
   @HostListener('document:keydown', ['$event'])
@@ -534,6 +732,11 @@ export class BookReader implements OnDestroy {
           updatedAt: Date.now(),
         });
       }
+    }
+    if (this.notesTimer) {
+      clearTimeout(this.notesTimer);
+      const book = this.book();
+      if (book) this.library.saveNotes(this.appUser()?.uid ?? null, book.id, this.notes());
     }
     this.resizeObs?.disconnect();
     this.resetPdf();

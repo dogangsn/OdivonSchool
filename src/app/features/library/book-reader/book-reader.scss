@@ -396,29 +396,254 @@
   &.blank {
     background: linear-gradient(90deg, #f1f5f9, #fff 30%);
   }
+}
 
-  // light sweep across the page as it turns
-  &::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    z-index: 2;
-    pointer-events: none;
-    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 40%, rgba(255, 255, 255, 0.35) 50%, rgba(15, 23, 42, 0.12) 100%);
-    animation: br-sheen 650ms ease-in-out forwards;
+/* Paper light and shadow while a page turns (animated from book-reader.ts). */
+.br-shade {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0;
+  // darker toward the spine, like a curving sheet
+  background: linear-gradient(270deg, rgba(15, 23, 42, 0.05) 0%, rgba(15, 23, 42, 0.25) 70%, rgba(15, 23, 42, 0.55) 100%);
+
+  &.to-left {
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.05) 0%, rgba(15, 23, 42, 0.25) 70%, rgba(15, 23, 42, 0.55) 100%);
   }
 }
 
-@keyframes br-sheen {
-  from {
-    opacity: 0;
+.br-cast {
+  position: absolute;
+  top: 0;
+  height: var(--h);
+  width: var(--w);
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0;
+
+  &.on-right,
+  &.single {
+    left: var(--w);
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.08) 45%, transparent 80%);
   }
-  50% {
-    opacity: 1;
+
+  &.single {
+    left: 0;
   }
-  to {
-    opacity: 0;
+
+  &.on-left {
+    left: 0;
+    background: linear-gradient(270deg, rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.08) 45%, transparent 80%);
   }
+}
+
+/* ---- Notes stuck on pages ---- */
+.br-stage.noting {
+  cursor: copy;
+}
+
+.br-note {
+  position: absolute;
+  z-index: 4;
+  max-width: 28%;
+  min-width: 70px;
+  padding: 6px 8px 8px;
+  background: #fde68a;
+  color: #422006;
+  border-radius: 2px 2px 10px 2px;
+  box-shadow: 0 6px 14px -6px rgba(66, 32, 6, 0.55);
+  font-size: clamp(0.62rem, 1.1vw, 0.8rem);
+  line-height: 1.3;
+  cursor: pointer;
+  transform: rotate(-1.5deg);
+  transition: transform 0.15s ease;
+
+  &::before {
+    // tape
+    content: '';
+    position: absolute;
+    top: -6px;
+    left: 50%;
+    width: 34px;
+    height: 12px;
+    transform: translateX(-50%) rotate(2deg);
+    background: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  }
+
+  &:hover {
+    transform: rotate(0deg) scale(1.03);
+  }
+
+  &.open {
+    z-index: 6;
+    max-width: 60%;
+    width: 220px;
+    transform: none;
+    cursor: default;
+  }
+
+  textarea {
+    width: 100%;
+    min-height: 90px;
+    border: 0;
+    resize: vertical;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 0.85rem;
+    outline: none;
+  }
+}
+
+.br-note-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.br-note-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+
+  button {
+    border: 0;
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-weight: 800;
+    font-size: 0.75rem;
+    cursor: pointer;
+    background: rgba(66, 32, 6, 0.1);
+    color: inherit;
+
+    &.ok {
+      background: #422006;
+      color: #fde68a;
+    }
+  }
+}
+
+.br-tool {
+  position: relative;
+}
+
+.br-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 9px;
+  background: #f59e0b;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 800;
+  line-height: 18px;
+  text-align: center;
+}
+
+.br-notebar {
+  position: relative;
+}
+
+.br-notebar-hint {
+  font-size: 0.8rem;
+  font-weight: 700;
+  margin-right: auto;
+}
+
+.br-notelist {
+  position: absolute;
+  top: 100%;
+  right: 12px;
+  z-index: 20;
+  width: min(360px, calc(100vw - 24px));
+  max-height: 50vh;
+  overflow: auto;
+  margin: 6px 0 0;
+  padding: 6px;
+  list-style: none;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px -12px rgba(15, 23, 42, 0.45);
+
+  button {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    width: 100%;
+    padding: 8px 10px;
+    border: 0;
+    border-radius: 10px;
+    background: transparent;
+    text-align: left;
+    color: var(--text);
+    cursor: pointer;
+
+    &:hover {
+      background: #fef3c7;
+    }
+
+    b {
+      font-size: 0.75rem;
+      color: #b45309;
+    }
+
+    span {
+      font-size: 0.85rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+  }
+}
+
+/* ---- Go to page ---- */
+.br-goto {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+
+  input {
+    width: 62px;
+    padding: 6px 8px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 0.85rem;
+    text-align: center;
+    background: #fff;
+    color: var(--text);
+    -moz-appearance: textfield;
+
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+  }
+
+  .br-page {
+    min-width: 0;
+  }
+}
+
+.br-goto-btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-weight: 800;
+  font-size: 0.8rem;
+  background: var(--primary, #4f46e5);
+  color: #fff;
+  cursor: pointer;
 }
 
 /* ---- Bottom controls ---- */
@@ -503,11 +728,6 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .br-face::before {
-    animation: none;
-  }
-}
 
 /* Kalem modu toolbar */
 .br-drawbar {

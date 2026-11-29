@@ -45,6 +45,23 @@ export interface BookPages {
   ext: string;
 }
 
+/** A sticky note the reader put on a page (x/y are 0..1 of the page). */
+export interface BookNote {
+  id: string;
+  page: number;
+  x: number;
+  y: number;
+  text: string;
+  updatedAt: number;
+}
+
+interface StoredNotes {
+  bookId: number;
+  notes: BookNote[];
+  updatedAt: number;
+}
+
+const NOTES_KEY = 'odivon.library.notes';
 const LOCAL_KEY = 'odivon.library.progress';
 
 /**
@@ -170,6 +187,50 @@ export class LibraryService {
       await setDoc(doc(this.firestore, `users/${uid}/library/${progress.bookId}`), progress);
     } catch (err) {
       console.warn('[Library] progress not saved:', err);
+    }
+  }
+
+  // ---- Notes on pages (users/{uid}/bookNotes/{bookId}, localStorage for guests) ----
+
+  async notes(uid: string | null, bookId: number): Promise<BookNote[]> {
+    const local = this.localNotes()[bookId] ?? null;
+    if (!uid) return local?.notes ?? [];
+    try {
+      const snap = await getDoc(doc(this.firestore, `users/${uid}/bookNotes/${bookId}`));
+      const remote = snap.exists() ? (snap.data() as StoredNotes) : null;
+      const best = !remote || (local && local.updatedAt > remote.updatedAt) ? local : remote;
+      return best?.notes ?? [];
+    } catch {
+      return local?.notes ?? [];
+    }
+  }
+
+  async saveNotes(uid: string | null, bookId: number, notes: BookNote[]): Promise<void> {
+    const stored: StoredNotes = {
+      bookId,
+      notes: notes.filter((n) => n.text.trim()).slice(0, 300),
+      updatedAt: Date.now(),
+    };
+    const all = this.localNotes();
+    all[bookId] = stored;
+    try {
+      localStorage.setItem(NOTES_KEY, JSON.stringify(all));
+    } catch {
+      // Private mode or full storage.
+    }
+    if (!uid) return;
+    try {
+      await setDoc(doc(this.firestore, `users/${uid}/bookNotes/${bookId}`), stored);
+    } catch (err) {
+      console.warn('[Library] notes not saved:', err);
+    }
+  }
+
+  private localNotes(): Record<number, StoredNotes> {
+    try {
+      return JSON.parse(localStorage.getItem(NOTES_KEY) || '{}');
+    } catch {
+      return {};
     }
   }
 
