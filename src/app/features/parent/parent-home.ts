@@ -11,6 +11,7 @@ import { hasPremium } from '../../models/subscription';
 import { WeekSummary, parentTips, weakestOutcomes, weekSummary } from '../../core/parent-summary';
 import { dueCards, outcomeKey } from '../../core/learning';
 import { levelForXp } from '../../games/scoring';
+import { ChildSchool } from './child-school/child-school';
 
 const DAY_LABELS = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
 
@@ -31,7 +32,7 @@ interface ChildView {
 /** /veli — veli paneli: bağlı çocukların haftalık özeti. */
 @Component({
   selector: 'app-parent-home',
-  imports: [RouterLink],
+  imports: [RouterLink, ChildSchool],
   templateUrl: './parent-home.html',
   styleUrl: './parent-home.scss',
 })

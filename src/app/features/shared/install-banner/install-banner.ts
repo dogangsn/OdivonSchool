@@ -1,3 +1,4 @@
+import { isNativeShell } from '../../../core/native-shell';
 import { Component, computed, inject, signal } from '@angular/core';
 import { InstallService } from '../../../core/services/install';
 
@@ -43,8 +44,10 @@ import { InstallService } from '../../../core/services/install';
 export class InstallBanner {
   install = inject(InstallService);
   iosHelp = signal(false);
+  readonly native = isNativeShell();
   show = computed(
     () =>
+      !this.native &&
       !this.install.installed() &&
       !this.install.dismissed() &&
       (this.install.canPrompt() || this.install.isIos())

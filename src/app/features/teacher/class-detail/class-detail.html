@@ -55,10 +55,13 @@
       <button type="button" [class.active]="tab() === 'mesajlar'" (click)="tab.set('mesajlar')">
         ✉️ Mesajlar <span class="count">{{ messages().length }}</span>
       </button>
+      <button type="button" [class.active]="tab() === 'veli'" (click)="tab.set('veli')">⭐ Davranış & Veli</button>
     </div>
 
     @if (tab() === 'takip') {
       <app-class-tracking [classroom]="c" [members]="members()" [assignments]="assignments()" />
+    } @else if (tab() === 'veli') {
+      <app-class-family [classroom]="c" [members]="members()" />
     } @else if (tab() === 'odevler') {
       <div class="hw-list">
         @for (a of assignments(); track a.id) {

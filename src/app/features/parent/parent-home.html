@@ -123,6 +123,8 @@
             </div>
           </div>
 
+          <app-child-school [childUid]="c.link.childUid" [childName]="c.link.name" [classIds]="c.data?.user?.classIds ?? []" />
+
           @if (lastTests(c).length) {
             <h3>Son testler</h3>
             <ul class="tests">

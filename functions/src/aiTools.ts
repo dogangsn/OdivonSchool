@@ -28,8 +28,13 @@ import {
 const OPTS = { secrets: [geminiApiKey], maxInstances: 10, timeoutSeconds: 120, memory: '512MiB' as const };
 
 async function caller(uid: string) {
-  const snap = await admin.firestore().doc(`users/${uid}`).get();
-  return snap.data();
+  const [snap, seat] = await Promise.all([
+    admin.firestore().doc(`users/${uid}`).get(),
+    admin.firestore().doc(`schoolSeats/${uid}`).get(),
+  ]);
+  const user = snap.data();
+  // Okul lisansı counts like a personal Pro subscription.
+  return user && seat.exists ? { ...user, schoolLicense: seat.data() } : user;
 }
 
 /** Counts one use; throws resource-exhausted when today's limit is used up. */

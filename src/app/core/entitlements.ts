@@ -18,7 +18,7 @@ export const FREE_DAILY_REVIEW_CARDS = 10;
 type EntitlementUser = Pick<
   AppUser,
   'role' | 'subscriptionStatus' | 'subscriptionExpiresAt' | 'subscriptionPlan' | 'subscriptionPeriod'
->;
+> & { schoolLicense?: AppUser['schoolLicense'] };
 
 export function planOf(u: EntitlementUser | null | undefined, now = Date.now()): PlanId {
   return effectivePlan(u, now);

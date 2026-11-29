@@ -1,0 +1,289 @@
+<div class="container school-page">
+  <header class="sp-hero no-print">
+    <span class="sp-badge">🏫 Okul Lisansı</span>
+    <h1>{{ school()?.name || 'Okulunuz için OdivonSchool' }}</h1>
+    <p>Okuldaki tüm öğrencilere Pro: sınırsız test ve tekrar, kazanım analizleri, veli paneli. Öğrencileri e-Okul Excel listesinden tek seferde yükleyin, kurum adına fatura alın.</p>
+  </header>
+
+  @if (notice()) { <div class="t-alert success no-print">✓ {{ notice() }}</div> }
+  @if (error()) { <div class="t-alert danger no-print">{{ error() }}</div> }
+
+  @if (user(); as u) {
+    @if (!school()) {
+      <div class="grid2 no-print">
+        <section class="card">
+          <h2>Okul lisansı başvurusu</h2>
+          <p class="muted">Okul yöneticisi (müdür, müdür yardımcısı ya da sorumlu öğretmen) olarak başvurun. Onaydan sonra öğrenci sayısı ve süre tanımlanır, proforma fatura bu sayfada çıkar.</p>
+          <form class="form" (submit)="$event.preventDefault(); apply()">
+            <label>Okul adı <input name="n" [(ngModel)]="form.name" maxlength="120" required /></label>
+            <div class="row2">
+              <label>İl <input name="c" [(ngModel)]="form.city" maxlength="40" required /></label>
+              <label>İlçe <input name="d" [(ngModel)]="form.district" maxlength="60" /></label>
+            </div>
+            <label>Tahmini öğrenci sayısı <input name="sc" type="number" min="1" max="20000" [(ngModel)]="form.studentCount" /></label>
+            <div class="row2">
+              <label>Yetkili adı <input name="cn" [(ngModel)]="form.contactName" maxlength="80" required /></label>
+              <label>Telefon <input name="cp" type="tel" [(ngModel)]="form.contactPhone" maxlength="30" required /></label>
+            </div>
+            <fieldset>
+              <legend>Fatura bilgileri (sonra da girebilirsiniz)</legend>
+              <label>Unvan <input name="bt" [(ngModel)]="form.billing.title" maxlength="200" placeholder="ör. Atatürk İlkokulu Müdürlüğü / Okul Aile Birliği" /></label>
+              <div class="row2">
+                <label>Vergi dairesi <input name="bo" [(ngModel)]="form.billing.taxOffice" maxlength="80" /></label>
+                <label>VKN / TCKN <input name="bn" [(ngModel)]="form.billing.taxNo" maxlength="11" inputmode="numeric" /></label>
+              </div>
+              <label>Adres <textarea name="ba" [(ngModel)]="form.billing.address" maxlength="400" rows="2"></textarea></label>
+              <label>Fatura e-postası <input name="be" type="email" [(ngModel)]="form.billing.email" maxlength="120" /></label>
+            </fieldset>
+            <button type="submit" class="btn primary" [disabled]="busy()">{{ busy() ? 'Gönderiliyor…' : 'Başvuruyu gönder' }}</button>
+          </form>
+        </section>
+        <section class="card">
+          <h2>Okulunuz zaten kayıtlı mı?</h2>
+          <p class="muted">Okul yöneticinizden 8 haneli öğretmen kodunu alın. Katıldıktan sonra kendi sınıflarınızdaki öğrencilere okul lisansını tanımlayabilirsiniz.</p>
+          <form class="join" (submit)="$event.preventDefault(); join()">
+            <input name="jc" [(ngModel)]="joinCode" maxlength="10" placeholder="ör. K7M3TP2A" autocomplete="off" aria-label="Okul kodu" />
+            <button type="submit" class="btn primary" [disabled]="busy()">Katıl</button>
+          </form>
+        </section>
+      </div>
+    } @else {
+      @let s = school()!;
+      <section class="card status no-print">
+        <div class="st-row">
+          <span class="pill" [class.ok]="active()" [class.wait]="s.status === 'pending'">{{ active() ? 'Aktif' : statusLabel[s.status] }}</span>
+          @if (active()) {
+            <span><b>{{ seats().length }}</b> / {{ s.seats }} öğrenci lisanslı</span>
+            <span class="muted">Bitiş: {{ s.expiresAt | date: 'd MMMM y' }} ({{ daysLeft() }} gün)</span>
+          } @else if (s.status === 'pending') {
+            <span class="muted">Başvurunuz inceleniyor. Onaylanınca öğrenci sayısı ve süre burada görünür.</span>
+          } @else if (s.status === 'active') {
+            <span class="muted">Lisans süresi doldu. Öğrenciler ücretsiz pakete döndü; yenilemek için bizimle iletişime geçin.</span>
+          }
+        </div>
+        @if (active()) { <div class="bar"><div class="fill" [style.width.%]="seatPct()"></div></div> }
+      </section>
+
+      <div class="t-tabs no-print">
+        <button type="button" [class.active]="tab() === 'genel'" (click)="tab.set('genel')">Genel</button>
+        <button type="button" [class.active]="tab() === 'siniflar'" (click)="tab.set('siniflar')">Sınıflar ve lisans</button>
+        <button type="button" [class.active]="tab() === 'yukle'" (click)="tab.set('yukle')">📥 Toplu öğrenci yükleme</button>
+        @if (isAdmin()) { <button type="button" [class.active]="tab() === 'fatura'" (click)="tab.set('fatura')">🧾 Fatura</button> }
+      </div>
+
+      @if (tab() === 'genel') {
+        <div class="grid2 no-print">
+          <section class="card">
+            <h2>Öğretmenler <small class="muted">({{ staff().length + s.adminUids.length }})</small></h2>
+            @if (isAdmin()) {
+              <p class="muted">Okulunuzdaki öğretmenler bu kodla katılır (Okul sayfası → "Okul koduyla katıl").</p>
+              @if (teacherCode(); as code) {
+                <div class="code">{{ code }}</div>
+              } @else {
+                <button type="button" class="btn primary sm" [disabled]="busy()" (click)="makeCode()">Öğretmen kodu oluştur</button>
+              }
+            }
+            <ul class="list">
+              <li><span>👑 Okul yöneticisi{{ s.adminUids.length > 1 ? 'leri' : '' }}</span><small class="muted">{{ s.contactName }}</small></li>
+              @for (t of staff(); track t.uid) {
+                <li>
+                  <span>{{ t.name }} <small class="muted">{{ t.email }}</small></span>
+                  @if (isAdmin()) { <button type="button" class="btn ghost sm" (click)="removeStaff(t)">Çıkar</button> }
+                </li>
+              }
+            </ul>
+            @if (!isAdmin()) { <button type="button" class="btn ghost sm" (click)="leave()">Okuldan ayrıl</button> }
+          </section>
+          <section class="card">
+            <h2>Okul bilgileri</h2>
+            @if (editing()) {
+              <form class="form" (submit)="$event.preventDefault(); saveProfile()">
+                <label>Okul adı <input name="n" [(ngModel)]="form.name" maxlength="120" /></label>
+                <div class="row2">
+                  <label>İl <input name="c" [(ngModel)]="form.city" maxlength="40" /></label>
+                  <label>İlçe <input name="d" [(ngModel)]="form.district" maxlength="60" /></label>
+                </div>
+                <label>Öğrenci sayısı <input name="sc" type="number" [(ngModel)]="form.studentCount" /></label>
+                <div class="row2">
+                  <label>Yetkili <input name="cn" [(ngModel)]="form.contactName" maxlength="80" /></label>
+                  <label>Telefon <input name="cp" [(ngModel)]="form.contactPhone" maxlength="30" /></label>
+                </div>
+                <fieldset>
+                  <legend>Fatura bilgileri</legend>
+                  <label>Unvan <input name="bt" [(ngModel)]="form.billing.title" maxlength="200" /></label>
+                  <div class="row2">
+                    <label>Vergi dairesi <input name="bo" [(ngModel)]="form.billing.taxOffice" maxlength="80" /></label>
+                    <label>VKN / TCKN <input name="bn" [(ngModel)]="form.billing.taxNo" maxlength="11" /></label>
+                  </div>
+                  <label>Adres <textarea name="ba" [(ngModel)]="form.billing.address" rows="2" maxlength="400"></textarea></label>
+                  <label>Fatura e-postası <input name="be" [(ngModel)]="form.billing.email" maxlength="120" /></label>
+                </fieldset>
+                <div class="actions">
+                  <button type="submit" class="btn primary" [disabled]="busy()">Kaydet</button>
+                  <button type="button" class="btn ghost" (click)="editing.set(false)">Vazgeç</button>
+                </div>
+              </form>
+            } @else {
+              <dl class="kv">
+                <dt>Okul</dt><dd>{{ s.name }}</dd>
+                <dt>İl / ilçe</dt><dd>{{ s.city }} / {{ s.district || '—' }}</dd>
+                <dt>Yetkili</dt><dd>{{ s.contactName }} · {{ s.contactPhone }}</dd>
+                <dt>Fatura unvanı</dt><dd>{{ s.billing.title || '—' }}</dd>
+              </dl>
+              @if (isAdmin()) { <button type="button" class="btn outline sm" (click)="startEdit()">Düzenle</button> }
+            }
+          </section>
+        </div>
+      }
+
+      @if (tab() === 'siniflar') {
+        <section class="card no-print">
+          <h2>Sınıflarıma lisans tanımla</h2>
+          @if (!active()) {
+            <p class="muted">Lisans aktif olunca sınıflarınızdaki öğrencilere tek tıkla Pro tanımlayabilirsiniz.</p>
+          } @else {
+            <p class="muted">Boş koltuk: <b>{{ freeSeats() }}</b>. Her öğretmen kendi sınıflarındaki öğrencileri lisanslar.</p>
+          }
+          @if (!myClasses().length) {
+            <p class="muted">Henüz sınıfınız yok. <a routerLink="/ogretmen">Sınıf oluşturun</a> ya da "Toplu öğrenci yükleme" ile Excel'den getirin.</p>
+          }
+          <ul class="list">
+            @for (c of myClasses(); track c.id) {
+              <li>
+                <a [routerLink]="['/ogretmen/sinif', c.id]">{{ c.name }}</a>
+                <button type="button" class="btn sm primary" [disabled]="busy() || !active() || !freeSeats()" (click)="seatClass(c)">Lisans tanımla</button>
+              </li>
+            }
+          </ul>
+          @if (isAdmin() && seats().length) {
+            <h3>Lisanslı öğrenciler ({{ seats().length }})</h3>
+            <p class="muted">Ayrılan bir öğrencinin koltuğunu boşaltabilirsiniz.</p>
+            <ul class="list compact">
+              @for (x of seats().slice(0, 300); track x.uid) {
+                <li><span class="muted">{{ x.uid.slice(0, 8) }}… · {{ x.createdAt | date: 'd MMM' }}</span><button type="button" class="btn ghost sm" (click)="removeSeat(x.uid)">Koltuğu boşalt</button></li>
+              }
+            </ul>
+          }
+        </section>
+      }
+
+      @if (tab() === 'yukle') {
+        <section class="card no-print">
+          <h2>Toplu öğrenci yükleme</h2>
+          <ol class="steps">
+            <li>e-Okul → Öğrenci İşlemleri → Sınıf Listesi'ni <b>Excel (.xlsx)</b> olarak indirin (ya da kendi listenizi hazırlayın).</li>
+            <li>Sütunlar: <b>Adı</b>, <b>Soyadı</b> (veya <b>Adı Soyadı</b>), <b>Sınıfı/Şubesi</b>, isteğe bağlı <b>Öğrenci No</b>. Başlıktan önceki satırlar sorun değil.</li>
+            <li>Dosyayı seçin, önizlemeyi kontrol edin, "Hesapları oluştur"a basın. Her sınıf sizin adınıza açılır, öğrencilere kullanıcı adı ve şifre üretilir{{ active() ? ' ve okul lisansı tanımlanır' : '' }}.</li>
+          </ol>
+          <label class="file">
+            <input type="file" accept=".xlsx,.csv,.txt" (change)="onFile($event)" [disabled]="busy()" />
+            <span>{{ fileName() || 'Excel / CSV dosyası seçin' }}</span>
+          </label>
+
+          @if (roster(); as r) {
+            @if (needsFallback()) {
+              <label class="fb">Dosyada sınıf sütunu yok. Tüm öğrenciler hangi sınıfa?
+                <input [(ngModel)]="fallbackClass" placeholder="ör. 3-A" maxlength="20" (change)="reparse()" />
+              </label>
+            }
+            <p><b>{{ r.students.length }}</b> öğrenci, <b>{{ r.classes.length }}</b> sınıf bulundu{{ r.skipped ? ' (' + r.skipped + ' satır atlandı)' : '' }}.</p>
+            <div class="table-responsive">
+              <table class="modern-table">
+                <thead><tr><th>Sınıf</th><th>Öğrenci</th><th>İlk isimler</th></tr></thead>
+                <tbody>
+                  @for (c of r.classes; track c.className) {
+                    <tr>
+                      <td><b>{{ c.className || '—' }}</b></td>
+                      <td>{{ c.students.length }}</td>
+                      <td class="muted">{{ preview(c) }}{{ c.students.length > 4 ? '…' : '' }}</td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+            @if (active() && r.students.length > freeSeats()) {
+              <div class="t-alert warning">Boş koltuk {{ freeSeats() }}; fazlası için hesap açılır ama lisans tanımlanmaz.</div>
+            }
+            <button type="button" class="btn primary" [disabled]="busy() || !r.students.length" (click)="upload()">
+              {{ busy() ? 'Oluşturuluyor…' : r.students.length + ' hesabı oluştur' }}
+            </button>
+          }
+
+          @if (progress(); as p) {
+            <div class="prog">
+              <div class="bar"><div class="fill" [style.width.%]="p.total ? (p.done / p.total) * 100 : 0"></div></div>
+              <small>{{ p.label }} · {{ p.done }}/{{ p.total }}</small>
+              <small class="muted">Sayfayı kapatmayın. 40 öğrenci yaklaşık 1 dakika sürer.</small>
+            </div>
+          }
+
+          @if (results().length) {
+            <h3>Sonuç</h3>
+            <ul class="list">
+              @for (x of results(); track x.classId) {
+                <li>
+                  <span><b>{{ x.className }}</b>: {{ x.created }} hesap{{ x.failed ? ', ' + x.failed + ' hata' : '' }}{{ x.seated ? ', ' + x.seated + ' lisans' : '' }}</span>
+                  <a class="btn sm outline" [routerLink]="['/ogretmen/sinif', x.classId, 'kartlar']" target="_blank">🖨️ Giriş kartları</a>
+                </li>
+              }
+            </ul>
+          }
+        </section>
+      }
+
+      @if (tab() === 'fatura' && isAdmin()) {
+        <section class="card no-print">
+          <h2>Faturalar</h2>
+          @if (!invoices().length) { <p class="muted">Henüz kesilmiş fatura yok. Ödeme sonrası e-Arşiv/e-Fatura burada listelenir.</p> }
+          <ul class="list">
+            @for (i of invoices(); track i.id) {
+              <li>
+                <span><b>{{ i.number }}</b> · {{ i.issuedAt | date: 'd MMM y' }} · {{ i.seats }} öğrenci · {{ i.total | number: '1.2-2' }} ₺</span>
+                <span>
+                  <span class="pill" [class.ok]="i.status === 'paid'">{{ i.status === 'paid' ? 'Ödendi' : i.status === 'issued' ? 'Kesildi' : 'Taslak' }}</span>
+                  @if (i.pdfUrl) { <a class="btn sm outline" [href]="i.pdfUrl" target="_blank" rel="noopener">PDF</a> }
+                </span>
+              </li>
+            }
+          </ul>
+          <h3>Proforma fatura</h3>
+          @if (!s.unitPrice) {
+            <p class="muted">Öğrenci başı fiyat lisans onayında belirlenir; sonra proforma buradan yazdırılır.</p>
+          } @else {
+            <p class="muted">Satın alma onayı için yazdırın ya da PDF olarak kaydedin.</p>
+            <button type="button" class="btn primary" (click)="printProforma()">🖨️ Proforma yazdır</button>
+          }
+        </section>
+      }
+
+      @if (isAdmin() && s.unitPrice) {
+        @let p = proforma();
+        <section class="proforma print-only">
+          <h1>PROFORMA FATURA</h1>
+          <p>Tarih: {{ today | date: 'd MMMM y' }}</p>
+          <div class="pf-grid">
+            <div>
+              <h3>Satıcı</h3>
+              <p>OdivonSchool<br />odivonschool.com</p>
+            </div>
+            <div>
+              <h3>Alıcı</h3>
+              <p>{{ s.billing.title || s.name }}<br />{{ s.billing.address }}<br />V.D.: {{ s.billing.taxOffice }} · VKN/TCKN: {{ s.billing.taxNo }}</p>
+            </div>
+          </div>
+          <table>
+            <thead><tr><th>Açıklama</th><th>Miktar</th><th>Birim fiyat</th><th>Tutar</th></tr></thead>
+            <tbody>
+              <tr><td>OdivonSchool Okul Lisansı (Pro), 12 ay</td><td>{{ p.seats }} öğrenci</td><td>{{ p.unit | number: '1.2-2' }} ₺</td><td>{{ p.net | number: '1.2-2' }} ₺</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td colspan="3">KDV (%20)</td><td>{{ p.vat | number: '1.2-2' }} ₺</td></tr>
+              <tr><td colspan="3"><b>Genel toplam</b></td><td><b>{{ p.total | number: '1.2-2' }} ₺</b></td></tr>
+            </tfoot>
+          </table>
+          <p class="small">Bu belge bilgi amaçlıdır, mali değeri yoktur. Resmî fatura ödeme sonrası e-Arşiv/e-Fatura olarak düzenlenir.</p>
+        </section>
+      }
+    }
+  }
+</div>

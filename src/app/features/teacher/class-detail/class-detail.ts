@@ -17,6 +17,8 @@ import {
 import { TestCategory, levelForGrade } from '../../../models/test-category';
 import { SPEED_PRESETS } from '../../../games/math-generator';
 import { ClassTrackingComponent } from '../class-tracking/class-tracking';
+import { ClassFamily } from '../class-family/class-family';
+import { FamilyService } from '../../../core/services/family';
 import { LiveService } from '../../../core/services/live';
 import { poolToLive, quizItemToLive } from '../../../core/live-scoring';
 import { LiveQuestion } from '../../../models/live';
@@ -28,7 +30,7 @@ import { ClassMessageService, MESSAGE_MAX_LENGTH } from '../../../core/services/
 import { DUEL_MAX_INVITED, DUEL_SECONDS_PER_QUESTION, duelPath } from '../../../core/duel';
 import { AUDIENCE_ALL, ClassMessage, Duel } from '../../../models/duel';
 
-type Tab = 'takip' | 'odevler' | 'ogrenciler' | 'mesajlar';
+type Tab = 'takip' | 'odevler' | 'ogrenciler' | 'mesajlar' | 'veli';
 
 interface KindChoice {
   kind: AssignmentKind;
@@ -39,7 +41,7 @@ interface KindChoice {
 /** /ogretmen/sinif/:classId — join code, tracking, students, assignments and results. */
 @Component({
   selector: 'app-class-detail',
-  imports: [FormsModule, RouterLink, DatePipe, ClassTrackingComponent],
+  imports: [FormsModule, RouterLink, DatePipe, ClassTrackingComponent, ClassFamily],
   templateUrl: './class-detail.html',
   styleUrl: './class-detail.scss',
 })
@@ -54,6 +56,7 @@ export class ClassDetail {
   private duelSvc = inject(DuelService);
   private duelQuestions = inject(DuelQuestionService);
   private messageSvc = inject(ClassMessageService);
+  private familySvc = inject(FamilyService);
 
   readonly classId = this.route.snapshot.paramMap.get('classId') ?? '';
   readonly kindLabels = KIND_LABELS;
@@ -93,7 +96,7 @@ export class ClassDetail {
   );
 
   tab = signal<Tab>(
-    (['takip', 'odevler', 'ogrenciler', 'mesajlar'] as Tab[]).find(
+    (['takip', 'odevler', 'ogrenciler', 'mesajlar', 'veli'] as Tab[]).find(
       (t) => t === this.route.snapshot.queryParamMap.get('sekme')
     ) ?? 'takip'
   );
@@ -163,6 +166,11 @@ export class ClassDetail {
   failedResults = computed(() => (this.accountResults() ?? []).filter((r) => r.error));
 
   constructor() {
+    // Keep the parent-readable class card (name, teacher) in step.
+    effect(() => {
+      const c = this.classroom();
+      if (c) untracked(() => this.familySvc.ensureClassInfo(c));
+    });
     effect(() => {
       const list = this.assignments();
       untracked(() => void this.loadCounts(list));

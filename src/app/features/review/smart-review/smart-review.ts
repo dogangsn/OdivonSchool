@@ -1,3 +1,4 @@
+import { SpeakButton } from '../../shared/a11y/speak-button';
 import { Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { toObservable, toSignal } from '@angular/core/rxjs-interop';
@@ -66,7 +67,7 @@ type Mode = 'home' | 'loading' | 'play' | 'done';
 /** /tekrar — today's review, practice for weak kazanımlar and the kazanım haritası. */
 @Component({
   selector: 'app-smart-review',
-  imports: [RouterLink],
+  imports: [RouterLink, SpeakButton],
   templateUrl: './smart-review.html',
   styleUrl: './smart-review.scss',
 })

@@ -43,6 +43,8 @@ test('quota tiers and limits', () => {
   assert.equal(tierOf({ role: 'teacher' }, now), 'teacher');
   assert.equal(tierOf({ role: 'student', subscriptionStatus: 'active', subscriptionPlan: 'vip', subscriptionExpiresAt: now + 1 }, now), 'premium');
   assert.equal(tierOf({ role: 'student', subscriptionStatus: 'active', subscriptionExpiresAt: now - 1 }, now), 'free');
+  assert.equal(tierOf({ role: 'student', subscriptionStatus: 'none', schoolLicense: { expiresAt: now + 1 } }, now), 'premium');
+  assert.equal(tierOf({ role: 'student', subscriptionStatus: 'none', schoolLicense: { expiresAt: now - 1 } }, now), 'free');
   assert.equal(limitFor('teacherQuestions', 'free'), 0);
   assert.ok(limitFor('odi', 'free') > 0);
 });

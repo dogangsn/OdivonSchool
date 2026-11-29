@@ -125,7 +125,7 @@ service cloud.firestore {
         !('teacherVerified' in request.resource.data) &&
         !request.resource.data.keys().hasAny(['subscriptionPlan', 'subscriptionPeriod',
                                               'subscriptionStartedAt', 'subscriptionSource',
-                                              'suspended', 'suspendedReason']) &&
+                                              'suspended', 'suspendedReason', 'schoolId']) &&
         request.resource.data.get('xp', 0) == 0 &&
         request.resource.data.get('badges', []).size() == 0;
       allow update: if isAdmin() ||
@@ -134,7 +134,11 @@ service cloud.firestore {
             .hasOnly(['displayName', 'gradeLevel', 'grade', 'school', 'branch',
                       'lastNotifSeenAt', 'xp', 'streakDays', 'lastPlayedDate', 'badges',
                       'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt',
-                      'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar']) &&
+                      'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar', 'schoolId']) &&
+          (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['schoolId']) ||
+            request.resource.data.get('schoolId', '') == '' ||
+            existsAfter(/databases/$(database)/documents/schools/$(request.resource.data.schoolId)/staff/$(userId)) ||
+            userId in getAfter(/databases/$(database)/documents/schools/$(request.resource.data.schoolId)).data.adminUids) &&
           (!('avatar' in request.resource.data) ||
             (request.resource.data.avatar is map &&
              request.resource.data.avatar.keys().hasOnly(['a', 'bg', 'f']) &&
@@ -392,6 +396,23 @@ service cloud.firestore {
         exists(/databases/$(database)/documents/classes/$(classId)/members/$(request.auth.uid));
     }
 
+    // Teacher of the class, or a linked parent of a student in it.
+    function canFamily(classId, studentUid) {
+      return isClassTeacher(classId) ||
+        (isParentOf(studentUid) &&
+         exists(/databases/$(database)/documents/classes/$(classId)/members/$(studentUid)));
+    }
+
+    function isValidFamilyThread(t, studentUid) {
+      return t.keys().hasOnly(['studentUid', 'studentName', 'lastAt', 'lastText', 'lastFrom',
+                               'teacherSeenAt', 'parentSeenAt']) &&
+        t.studentUid == studentUid &&
+        t.studentName is string && t.studentName.size() <= 80 &&
+        t.lastAt is int && t.lastText is string && t.lastText.size() <= 120 &&
+        t.lastFrom in ['teacher', 'parent'] &&
+        t.teacherSeenAt is int && t.parentSeenAt is int;
+    }
+
     function isValidClass(c) {
       return c.name is string && c.name.size() > 0 && c.name.size() <= 60 &&
         c.grade is int && c.grade >= 0 && c.grade <= 12 &&
@@ -475,6 +496,109 @@ service cloud.firestore {
         next.xp is int && next.xp >= 0 &&
         (((prev == null || prev.week != next.week) && next.xp <= 600) ||
          (prev != null && prev.week == next.week && next.xp >= prev.xp && next.xp - prev.xp <= 600));
+    }
+
+    // ------------------------------------------------------------ Okul lisansı
+    function schoolData(schoolId) {
+      return get(/databases/$(database)/documents/schools/$(schoolId)).data;
+    }
+
+    function isSchoolAdmin(schoolId) {
+      return isSignedIn() && request.auth.uid in schoolData(schoolId).adminUids;
+    }
+
+    function isSchoolStaff(schoolId) {
+      return isSignedIn() &&
+        (exists(/databases/$(database)/documents/schools/$(schoolId)/staff/$(request.auth.uid)) ||
+         isSchoolAdmin(schoolId));
+    }
+
+    function isValidSchoolProfile(s) {
+      return s.name is string && s.name.size() > 1 && s.name.size() <= 120 &&
+        s.city is string && s.city.size() <= 40 &&
+        s.district is string && s.district.size() <= 60 &&
+        s.studentCount is int && s.studentCount >= 0 && s.studentCount <= 20000 &&
+        s.contactName is string && s.contactName.size() <= 80 &&
+        s.contactPhone is string && s.contactPhone.size() <= 30 &&
+        s.billing is map &&
+        s.billing.keys().hasOnly(['title', 'taxOffice', 'taxNo', 'address', 'email']) &&
+        s.billing.title is string && s.billing.title.size() <= 200 &&
+        s.billing.taxOffice is string && s.billing.taxOffice.size() <= 80 &&
+        s.billing.taxNo is string && s.billing.taxNo.size() <= 11 &&
+        s.billing.address is string && s.billing.address.size() <= 400 &&
+        s.billing.email is string && s.billing.email.size() <= 120 &&
+        s.updatedAt is int;
+    }
+
+    match /schools/{schoolId} {
+      allow read: if isAdmin() || isSchoolStaff(schoolId);
+      // A teacher applies; the platform admin activates (status, seats, expiresAt, unitPrice).
+      allow create: if isTeacherOrAdmin() &&
+        request.resource.data.keys().hasOnly(['name', 'city', 'district', 'studentCount', 'contactName',
+                                              'contactPhone', 'billing', 'adminUids', 'status', 'seats',
+                                              'expiresAt', 'unitPrice', 'createdAt', 'updatedAt']) &&
+        request.resource.data.adminUids == [request.auth.uid] &&
+        request.resource.data.status == 'pending' &&
+        request.resource.data.seats == 0 && request.resource.data.expiresAt == 0 &&
+        request.resource.data.unitPrice == 0 && request.resource.data.createdAt is int &&
+        isValidSchoolProfile(request.resource.data);
+      allow update: if isAdmin() ||
+        (isSchoolAdmin(schoolId) &&
+         request.resource.data.diff(resource.data).affectedKeys()
+           .hasOnly(['name', 'city', 'district', 'studentCount', 'contactName', 'contactPhone',
+                     'billing', 'updatedAt']) &&
+         isValidSchoolProfile(request.resource.data));
+      allow delete: if isAdmin();
+
+      match /staff/{staffUid} {
+        allow read: if isSchoolStaff(schoolId) || isAdmin();
+        allow create: if isOwner(staffUid) && isTeacherOrAdmin() &&
+          request.resource.data.keys().hasOnly(['uid', 'name', 'email', 'role', 'code', 'joinedAt']) &&
+          request.resource.data.uid == staffUid && request.resource.data.role == 'teacher' &&
+          request.resource.data.name is string && request.resource.data.name.size() <= 80 &&
+          request.resource.data.email is string && request.resource.data.email.size() <= 120 &&
+          request.resource.data.joinedAt is int &&
+          get(/databases/$(database)/documents/schoolCodes/$(request.resource.data.code)).data.schoolId == schoolId;
+        allow update: if false;
+        allow delete: if isOwner(staffUid) || isSchoolAdmin(schoolId) || isAdmin();
+      }
+
+      match /invoices/{invoiceId} {
+        allow read: if isSchoolAdmin(schoolId) || isAdmin();
+        allow write: if isAdmin();
+      }
+    }
+
+    // Join code a school admin hands to the school's teachers.
+    match /schoolCodes/{code} {
+      allow get: if isSignedIn();
+      allow list: if isAdmin();
+      allow create: if code.size() == 8 && isSchoolAdmin(request.resource.data.schoolId) &&
+        request.resource.data.keys().hasOnly(['schoolId', 'createdBy', 'createdAt']) &&
+        request.resource.data.createdBy == request.auth.uid && request.resource.data.createdAt is int;
+      allow update: if false;
+      allow delete: if isAdmin() || isSchoolAdmin(resource.data.schoolId);
+    }
+
+    // One licensed student. A school teacher seats members of their own
+    // classes while the school's license is active; the student reads it (Pro).
+    match /schoolSeats/{studentUid} {
+      allow read: if isOwner(studentUid) || isAdmin() || isParentOf(studentUid) ||
+        (isSignedIn() && isSchoolStaff(resource.data.schoolId));
+      allow create, update: if isSignedIn() &&
+        request.resource.data.keys().hasOnly(['schoolId', 'schoolName', 'classId', 'expiresAt', 'grantedBy', 'createdAt']) &&
+        request.resource.data.grantedBy == request.auth.uid &&
+        isSchoolStaff(request.resource.data.schoolId) &&
+        schoolData(request.resource.data.schoolId).status == 'active' &&
+        schoolData(request.resource.data.schoolId).expiresAt > request.time.toMillis() &&
+        request.resource.data.expiresAt == schoolData(request.resource.data.schoolId).expiresAt &&
+        request.resource.data.schoolName == schoolData(request.resource.data.schoolId).name &&
+        request.resource.data.createdAt is int &&
+        get(/databases/$(database)/documents/classes/$(request.resource.data.classId)).data.teacherId == request.auth.uid &&
+        exists(/databases/$(database)/documents/classes/$(request.resource.data.classId)/members/$(studentUid)) &&
+        (resource == null || resource.data.schoolId == request.resource.data.schoolId ||
+         resource.data.expiresAt < request.time.toMillis());
+      allow delete: if isAdmin() || (isSignedIn() && isSchoolStaff(resource.data.schoolId));
     }
 
     match /classes/{classId} {
@@ -673,6 +797,65 @@ service cloud.firestore {
             request.time < duelDoc(classId, duelId).startedAt +
               duration.value(duelDoc(classId, duelId).timeLimitSec + 30, 's');
           allow delete: if isClassTeacher(classId);
+        }
+      }
+
+      // Class name for parents (the class doc itself holds the join code).
+      match /public/{docId} {
+        allow read: if isSignedIn();
+        allow create, update: if docId == 'info' &&
+          (isClassTeacher(classId) || isClassMember(classId)) &&
+          request.resource.data.keys().hasOnly(['name', 'teacherName', 'grade']) &&
+          request.resource.data.name == get(/databases/$(database)/documents/classes/$(classId)).data.name &&
+          request.resource.data.teacherName == get(/databases/$(database)/documents/classes/$(classId)).data.get('teacherName', '') &&
+          request.resource.data.grade == get(/databases/$(database)/documents/classes/$(classId)).data.grade;
+        allow delete: if isClassTeacher(classId);
+      }
+
+      // Davranış puanı: teacher gives, the student and their parents read.
+      match /behavior/{eventId} {
+        allow read: if isClassTeacher(classId) || isAdmin() ||
+          (isSignedIn() && resource.data.studentUid == request.auth.uid) ||
+          isParentOf(resource.data.studentUid);
+        allow create: if isClassTeacher(classId) &&
+          request.resource.data.keys().hasOnly(['classId', 'studentUid', 'studentName', 'skillId', 'label',
+                                                'emoji', 'points', 'note', 'teacherId', 'createdAt']) &&
+          request.resource.data.classId == classId &&
+          request.resource.data.teacherId == request.auth.uid &&
+          request.resource.data.studentUid is string &&
+          request.resource.data.studentName is string && request.resource.data.studentName.size() <= 80 &&
+          request.resource.data.skillId is string && request.resource.data.skillId.size() <= 30 &&
+          request.resource.data.label is string && request.resource.data.label.size() <= 40 &&
+          request.resource.data.emoji is string && request.resource.data.emoji.size() <= 8 &&
+          request.resource.data.points is int && request.resource.data.points >= -3 &&
+          request.resource.data.points <= 3 && request.resource.data.points != 0 &&
+          request.resource.data.note is string && request.resource.data.note.size() <= 200 &&
+          request.resource.data.createdAt is int;
+        allow update: if false;
+        allow delete: if isClassTeacher(classId);
+      }
+
+      // Öğretmen ↔ veli: one thread per student.
+      match /families/{studentUid} {
+        allow read: if canFamily(classId, studentUid) || isAdmin();
+        allow create, update: if canFamily(classId, studentUid) &&
+          isValidFamilyThread(request.resource.data, studentUid);
+        allow delete: if isClassTeacher(classId);
+
+        match /messages/{messageId} {
+          allow read: if canFamily(classId, studentUid) || isAdmin();
+          allow create: if request.resource.data.keys().hasOnly(['from', 'senderUid', 'senderName', 'text', 'createdAt']) &&
+            request.resource.data.senderUid == request.auth.uid &&
+            ((request.resource.data.from == 'teacher' && isClassTeacher(classId)) ||
+             (request.resource.data.from == 'parent' && isParentOf(studentUid) &&
+              exists(/databases/$(database)/documents/classes/$(classId)/members/$(studentUid)))) &&
+            request.resource.data.senderName is string && request.resource.data.senderName.size() <= 80 &&
+            request.resource.data.text is string && request.resource.data.text.size() > 0 &&
+            request.resource.data.text.size() <= 1000 &&
+            request.resource.data.createdAt is int;
+          allow update: if false;
+          allow delete: if isClassTeacher(classId) ||
+            (isSignedIn() && resource.data.senderUid == request.auth.uid);
         }
       }
 

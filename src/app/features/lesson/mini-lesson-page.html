@@ -32,7 +32,7 @@
         }
         @case ('check') {
           <span class="tag">✋ Hızlı kontrol</span>
-          <h2>{{ s.prompt }}</h2>
+          <h2>{{ s.prompt }} <app-speak [text]="s.prompt" /></h2>
           <div class="opts">
             @for (o of s.options; track o; let i = $index) {
               <button type="button" class="opt" [class.right]="picked() !== null && isRight(i)" [class.wrong]="picked() === i && !isRight(i)" [disabled]="picked() !== null" (click)="choose(i)">
@@ -62,7 +62,7 @@
         }
         @case ('quiz') {
           <span class="tag">📝 Son kontrol</span>
-          <h2 class="qprompt">{{ s.q.prompt }}</h2>
+          <h2 class="qprompt">{{ s.q.prompt }} <app-speak [text]="s.q.prompt" [options]="s.q.options" /></h2>
           <div class="opts">
             @for (o of s.q.options; track o.id; let i = $index) {
               <button type="button" class="opt" [class.right]="picked() !== null && isRight(i)" [class.wrong]="picked() === i && !isRight(i)" [disabled]="picked() !== null" (click)="choose(i)">

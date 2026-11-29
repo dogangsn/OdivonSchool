@@ -162,6 +162,19 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/home/teacher-home').then(m => m.TeacherHome),
   },
   {
+    path: 'simulasyonlar',
+    loadComponent: () => import('./features/simulations/sim-list').then(m => m.SimList),
+  },
+  {
+    path: 'simulasyon/:slug',
+    loadComponent: () => import('./features/simulations/sim-page').then(m => m.SimPage),
+  },
+  {
+    path: 'okul',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/school/school-page').then(m => m.SchoolPage),
+  },
+  {
     path: 'ogretmen/sinif/:classId',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/class-detail/class-detail').then(m => m.ClassDetail),

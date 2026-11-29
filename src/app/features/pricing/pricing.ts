@@ -1,3 +1,4 @@
+import { isNativeShell } from '../../core/native-shell';
 import { Component, effect, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
@@ -41,6 +42,8 @@ export class Pricing {
   // Checkout modal: our form only asks for a phone number (PayTR requires
   // one); card details are typed into PayTR's own iframe.
   selectedPlanForCheckout = signal<PricingPlan | null>(null);
+  /** Inside the store app: no web checkout (store billing rules). */
+  readonly native = isNativeShell();
   checkoutStep = signal<'form' | 'processing' | 'paytr' | 'success'>('form');
   phone = signal('');
   checkoutError = signal<string | null>(null);

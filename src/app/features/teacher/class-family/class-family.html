@@ -1,0 +1,90 @@
+<section class="cf">
+  <div class="cf-intro">
+    <p>
+      Öğrencilere olumlu ya da geliştirilecek davranış puanı verin. Öğrenci kendi puanlarını, bağlı velisi de
+      <b>Veli Paneli</b>'nde haftalık özeti görür. Velilerle her öğrenci için ayrı bir mesajlaşma da buradan yapılır.
+    </p>
+  </div>
+
+  @if (notice()) { <div class="t-alert success">✓ {{ notice() }}</div> }
+  @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+
+  @if (!members().length) {
+    <div class="card empty">Sınıfta henüz öğrenci yok.</div>
+  } @else {
+    <div class="give card">
+      <div class="give-head">
+        <h3>⭐ Puan ver <small>({{ selected().size }} seçili)</small></h3>
+        <button type="button" class="btn sm outline" (click)="selectAll()">{{ selected().size === members().length ? 'Seçimi kaldır' : 'Tümünü seç' }}</button>
+      </div>
+      <div class="skills">
+        @for (s of positive; track s.id) {
+          <button type="button" class="skill plus" [disabled]="busy() || !selected().size" (click)="give(s)">
+            <span>{{ s.emoji }}</span>{{ s.label }} <b>+1</b>
+          </button>
+        }
+      </div>
+      <div class="skills">
+        @for (s of negative; track s.id) {
+          <button type="button" class="skill minus" [disabled]="busy() || !selected().size" (click)="give(s)">
+            <span>{{ s.emoji }}</span>{{ s.label }} <b>−1</b>
+          </button>
+        }
+      </div>
+      <input type="text" class="note" [(ngModel)]="note" maxlength="200" placeholder="İsteğe bağlı not (veli de görür)" />
+    </div>
+
+    <div class="students">
+      @for (m of sortedMembers(); track m.uid) {
+        <div class="st card" [class.sel]="isSel(m.uid)">
+          <label class="st-head">
+            <input type="checkbox" [checked]="isSel(m.uid)" (change)="toggle(m.uid)" />
+            <span class="name">{{ m.displayName }}</span>
+            <span class="pts" [class.neg]="(weekTotals()[m.uid]?.net ?? 0) < 0" title="Bu hafta">
+              {{ (weekTotals()[m.uid]?.net ?? 0) > 0 ? '+' : '' }}{{ weekTotals()[m.uid]?.net ?? 0 }}
+            </span>
+          </label>
+          <small class="muted">Bu hafta +{{ weekTotals()[m.uid]?.plus ?? 0 }} / −{{ weekTotals()[m.uid]?.minus ?? 0 }} · Toplam {{ allTotals()[m.uid]?.net ?? 0 }}</small>
+          <div class="recent">
+            @for (e of recentFor(m.uid); track e.id) {
+              <span class="chip" [class.minus]="e.points < 0" [title]="e.note || e.label">
+                {{ e.emoji }} {{ e.points > 0 ? '+' : '' }}{{ e.points }}
+                <button type="button" class="x" (click)="undo(e)" aria-label="Geri al">×</button>
+              </span>
+            }
+          </div>
+          <button type="button" class="btn sm ghost chat-btn" (click)="openChat(m)">
+            💬 Veliye yaz
+            @if (unread(m.uid)) { <span class="dot" aria-label="Okunmamış"></span> }
+          </button>
+        </div>
+      }
+    </div>
+  }
+
+  @if (chatWith(); as m) {
+    <div class="chat-backdrop" (click)="chatWith.set(null)"></div>
+    <aside class="chat card" role="dialog" [attr.aria-label]="m.displayName + ' velisi ile mesajlar'">
+      <header>
+        <div>
+          <h3>{{ m.displayName }} · Veli</h3>
+          <small class="muted">Veli bağlı değilse mesaj, veli çocuğunun hesabını bağladığında görünür.</small>
+        </div>
+        <button type="button" class="btn ghost sm" (click)="chatWith.set(null)" aria-label="Kapat">✕</button>
+      </header>
+      <div class="msgs">
+        @if (!chatMessages().length) { <p class="muted">Henüz mesaj yok.</p> }
+        @for (x of chatMessages(); track x.id) {
+          <div class="msg" [class.mine]="x.from === 'teacher'">
+            <p>{{ x.text }}</p>
+            <small>{{ x.senderName }} · {{ x.createdAt | date: 'd MMM HH:mm' }}</small>
+          </div>
+        }
+      </div>
+      <form class="compose" (submit)="$event.preventDefault(); send()">
+        <textarea name="draft" [(ngModel)]="draft" [maxlength]="messageMax" rows="2" placeholder="Veliye mesaj…"></textarea>
+        <button type="submit" class="btn primary" [disabled]="sending() || !draft.trim()">Gönder</button>
+      </form>
+    </aside>
+  }
+</section>

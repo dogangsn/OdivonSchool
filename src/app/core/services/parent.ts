@@ -120,7 +120,7 @@ export class ParentService {
         return fallback;
       }
     };
-    const [user, attempts, games, outcomes, cards] = await Promise.all([
+    const [userDoc, attempts, games, outcomes, cards, seat] = await Promise.all([
       safe(
         getDoc(doc(this.firestore, `users/${childUid}`)).then((s) =>
           s.exists() ? ({ ...(s.data() as AppUser), uid: childUid }) : null
@@ -163,7 +163,14 @@ export class ParentService {
         ),
         [] as ReviewCard[]
       ),
+      safe(
+        getDoc(doc(this.firestore, `schoolSeats/${childUid}`)).then((s) =>
+          s.exists() ? (s.data() as { schoolId: string; schoolName: string; expiresAt: number }) : null
+        ),
+        null
+      ),
     ]);
+    const user = userDoc && seat ? { ...userDoc, schoolLicense: { schoolId: seat.schoolId, schoolName: seat.schoolName, expiresAt: seat.expiresAt } } : userDoc;
     return { user, attempts, games, outcomes, cards };
   }
 }

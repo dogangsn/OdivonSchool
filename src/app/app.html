@@ -1,5 +1,6 @@
 <div class="app-layout">
   <!-- Top Navigation Header -->
+  <a class="skip-link" href="#main">İçeriğe geç</a>
   <header class="app-header">
     <div class="nav-container">
       <a routerLink="/" class="brand-logo">
@@ -119,6 +120,7 @@
         </nav>
 
         <div class="user-actions">
+          <app-a11y-menu />
           @if (showBell()) {
             <app-notification-bell />
           }
@@ -202,6 +204,7 @@
 
         <!-- Anonymous Actions -->
         <div class="guest-actions">
+          <app-a11y-menu />
           <a routerLink="/kategoriler" class="guest-quota-badge" title="Ücretsiz deneme test hakkı">
             <span class="quota-dot"></span>
             <span>Deneme: <strong>{{ guestQuota.remainingCount() }}/5 Hak</strong></span>
@@ -218,7 +221,7 @@
     <div class="menu-backdrop" (click)="closeMenu()"></div>
   }
 
-  <main class="main-body">
+  <main class="main-body" id="main" tabindex="-1">
     @if (suspended()) {
       <section class="suspended-screen container">
         <div class="card">
@@ -251,6 +254,7 @@
         <a routerLink="/kategoriler">Müfredat &amp; Testler</a>
         <a routerLink="/defter-notlari">Defter Notları</a>
         <a routerLink="/araclar">Sınıf Araçları</a>
+        <a routerLink="/simulasyonlar">Simülasyonlar</a>
         <a routerLink="/evraklar">Evraklar</a>
         <a routerLink="/fiyatlandirma">Paketler &amp; Fiyatlar</a>
         <a routerLink="/giris">Giriş Yap</a>

@@ -10,13 +10,14 @@ import { UpdateModal } from './features/shared/update-modal/update-modal';
 import { ConsentBanner } from './features/shared/consent-banner/consent-banner';
 import { InstallBanner } from './features/shared/install-banner/install-banner';
 import { OdiChat } from './features/shared/odi-chat/odi-chat';
+import { A11yMenu } from './features/shared/a11y/a11y-panel';
 import { Avatar } from './features/shared/avatar/avatar';
 import { AppVersionService } from './core/services/app-version';
 import { isStudent, canPlayGames, roleLabel } from './models/user';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, NotificationBell, UpdateModal, ConsentBanner, InstallBanner, OdiChat, Avatar],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, NotificationBell, UpdateModal, ConsentBanner, InstallBanner, OdiChat, Avatar, A11yMenu],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

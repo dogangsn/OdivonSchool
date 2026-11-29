@@ -142,7 +142,7 @@ export function tierOf(user: Record<string, any> | undefined, now: number): AiTi
   if (user.role === 'teacher' || user.role === 'admin') return 'teacher';
   const status = user.subscriptionStatus;
   const active = (status === 'active' || status === 'trial') && !(user.subscriptionExpiresAt && user.subscriptionExpiresAt < now);
-  if (!active) return 'free';
+  if (!active) return user.schoolLicense && user.schoolLicense.expiresAt > now ? 'premium' : 'free';
   return user.subscriptionPlan === 'free' ? 'free' : 'premium';
 }
 

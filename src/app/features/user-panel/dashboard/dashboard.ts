@@ -2,6 +2,7 @@ import { Component, inject, computed, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { DatePipe } from '@angular/common';
 import { StudentClasses } from '../student-classes/student-classes';
+import { MyBehavior } from '../my-behavior/my-behavior';
 import { DailyProgress } from '../../shared/daily-progress/daily-progress';
 import { StudyPlanPage } from '../../study-plan/study-plan-page';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -17,7 +18,7 @@ import { environment } from '../../../../environments/environment';
 
 @Component({
   selector: 'app-dashboard',
-  imports: [RouterLink, DatePipe, StudentClasses, DailyProgress, StudyPlanPage],
+  imports: [RouterLink, DatePipe, StudentClasses, MyBehavior, DailyProgress, StudyPlanPage],
   templateUrl: './dashboard.html',
   styleUrl: './dashboard.scss',
 })
