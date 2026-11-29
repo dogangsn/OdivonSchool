@@ -52,6 +52,21 @@ export class StudentAccountService {
     return this.lastBatch.get(classId) ?? [];
   }
 
+  /** Opens any number of accounts in batches of MAX_ACCOUNTS_PER_BATCH (okul toplu yükleme). */
+  async createMany(
+    classroom: Classroom,
+    names: string[],
+    onProgress?: (done: number, total: number) => void
+  ): Promise<AccountResult[]> {
+    const all: AccountResult[] = [];
+    for (let i = 0; i < names.length; i += MAX_ACCOUNTS_PER_BATCH) {
+      const chunk = names.slice(i, i + MAX_ACCOUNTS_PER_BATCH);
+      all.push(...(await this.createAccounts(classroom, chunk, (d) => onProgress?.(i + d, names.length))));
+    }
+    this.lastBatch.set(classroom.id, all);
+    return all;
+  }
+
   accounts(classId: string): Observable<StudentAccount[]> {
     return (
       collectionData(

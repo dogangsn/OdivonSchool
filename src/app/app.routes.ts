@@ -162,6 +162,11 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/home/teacher-home').then(m => m.TeacherHome),
   },
   {
+    path: 'okul',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/school/school-page').then(m => m.SchoolPage),
+  },
+  {
     path: 'ogretmen/sinif/:classId',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/class-detail/class-detail').then(m => m.ClassDetail),

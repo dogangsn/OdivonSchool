@@ -11,7 +11,8 @@ import {
   User,
 } from '@angular/fire/auth';
 import { Firestore, doc, docData, setDoc, getDoc, updateDoc } from '@angular/fire/firestore';
-import { Observable, switchMap, of, firstValueFrom, filter, take, tap } from 'rxjs';
+import { Observable, switchMap, of, firstValueFrom, filter, take, tap, combineLatest, map, catchError, distinctUntilChanged } from 'rxjs';
+import type { SchoolSeat } from '../../models/school';
 import { AppUser, SignupProfile } from '../../models/user';
 import { isStudentAccountEmail } from '../student-accounts';
 
@@ -74,7 +75,15 @@ export class AuthService {
     switchMap((fbUser) => {
       if (!fbUser) return of(null);
       const ref = doc(this.firestore, `users/${fbUser.uid}`);
-      return (docData(ref) as Observable<AppUser>).pipe(tap((u) => this.stampLastSeen(fbUser.uid, u)));
+      const seat$ = (docData(doc(this.firestore, `schoolSeats/${fbUser.uid}`)) as Observable<SchoolSeat | undefined>).pipe(
+        catchError(() => of(undefined))
+      );
+      return combineLatest([(docData(ref) as Observable<AppUser>).pipe(tap((u) => this.stampLastSeen(fbUser.uid, u))), seat$]).pipe(
+        map(([u, seat]) =>
+          u && seat ? { ...u, schoolLicense: { schoolId: seat.schoolId, schoolName: seat.schoolName, expiresAt: seat.expiresAt } } : u
+        ),
+        distinctUntilChanged((a, b) => a === b || (!!a && !!b && JSON.stringify(a) === JSON.stringify(b)))
+      );
     })
   );
 

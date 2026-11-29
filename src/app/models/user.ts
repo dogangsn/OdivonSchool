@@ -24,6 +24,11 @@ export interface AppUser {
   subscriptionStartedAt?: number;
   subscriptionSource?: SubscriptionSource;
 
+  /** Okul lisansı: the school this teacher works at (see models/school.ts). */
+  schoolId?: string;
+  /** Not stored on the user doc: merged in by AuthService from schoolSeats/{uid}. */
+  schoolLicense?: { schoolId: string; schoolName: string; expiresAt: number } | null;
+
   /** Admin-suspended account: the app shows a notice instead of the panel. */
   suspended?: boolean;
   suspendedReason?: string;

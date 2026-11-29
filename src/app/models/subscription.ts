@@ -41,7 +41,7 @@ export const DAY_MS = 24 * 60 * 60 * 1000;
 type SubFields = Pick<
   AppUser,
   'subscriptionStatus' | 'subscriptionExpiresAt' | 'subscriptionPlan' | 'subscriptionPeriod'
->;
+> & { schoolLicense?: AppUser['schoolLicense'] };
 
 /**
  * The status that is actually true right now: an active or trial
@@ -56,12 +56,24 @@ export function effectiveStatus(u: SubFields | null | undefined, now = Date.now(
   return status;
 }
 
-/** Plan the user can use right now ('free' unless active or in trial). */
-export function effectivePlan(u: SubFields | null | undefined, now = Date.now()): PlanId {
+/** The plan the user pays for themselves ('free' unless active or in trial). */
+export function personalPlan(u: SubFields | null | undefined, now = Date.now()): PlanId {
   const s = effectiveStatus(u, now);
   if (s !== 'active' && s !== 'trial') return 'free';
   // Accounts made "active" before plans existed were Pro.
   return u?.subscriptionPlan && u.subscriptionPlan !== 'free' ? u.subscriptionPlan : 'pro';
+}
+
+/** Whether a valid okul lisansı covers this student right now. */
+export function hasSchoolLicense(u: SubFields | null | undefined, now = Date.now()): boolean {
+  return !!u?.schoolLicense && u.schoolLicense.expiresAt > now;
+}
+
+/** Plan the user can use right now: their own, or Pro through an okul lisansı. */
+export function effectivePlan(u: SubFields | null | undefined, now = Date.now()): PlanId {
+  const own = personalPlan(u, now);
+  if (own === 'free' && hasSchoolLicense(u, now)) return 'pro';
+  return own;
 }
 
 export function hasPremium(u: SubFields | null | undefined, now = Date.now()): boolean {
@@ -71,7 +83,7 @@ export function hasPremium(u: SubFields | null | undefined, now = Date.now()): b
 /** Monthly recurring revenue this user brings (TL); trials bring nothing. */
 export function monthlyRevenue(u: SubFields | null | undefined, now = Date.now()): number {
   if (effectiveStatus(u, now) !== 'active') return 0;
-  const plan = PLANS[effectivePlan(u, now)];
+  const plan = PLANS[personalPlan(u, now)];
   return u?.subscriptionPeriod === 'yearly' ? plan.yearlyPrice / 12 : plan.monthlyPrice;
 }
 
