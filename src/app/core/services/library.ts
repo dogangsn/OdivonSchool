@@ -72,6 +72,16 @@ export class LibraryService {
     return this.catalogPromise;
   }
 
+  /**
+   * Books whose pages are already on our server. Until the page index loads
+   * (or if it cannot), the whole catalog is returned so the shelf is never empty.
+   */
+  async readyCatalog(): Promise<LibraryBook[]> {
+    const [books, ready] = await Promise.all([this.catalog(), this.pageIndex()]);
+    const ids = new Set(Object.keys(ready));
+    return ids.size ? books.filter((b) => ids.has(String(b.id))) : books;
+  }
+
   async book(id: number): Promise<LibraryBook | null> {
     return (await this.catalog()).find((b) => b.id === id) ?? null;
   }
@@ -83,15 +93,21 @@ export class LibraryService {
   async pages(bookId: number): Promise<{ info: BookPages; url: (page: number) => string } | null> {
     const base = environment.libraryPagesUrl;
     if (!base) return null;
-    this.pagesPromise ??= fetch(`${base}/index.json`)
+    const info = (await this.pageIndex())[String(bookId)];
+    if (!info?.pages) return null;
+    return { info, url: (page) => `${base}/${bookId}/${page}.${info.ext}` };
+  }
+
+  private pageIndex(): Promise<Record<string, BookPages>> {
+    const base = environment.libraryPagesUrl;
+    if (!base) return Promise.resolve({});
+    this.pagesPromise ??= fetch(`${base}/index.json`, { cache: 'no-cache' })
       .then((res) => (res.ok ? (res.json() as Promise<Record<string, BookPages>>) : {}))
       .catch(() => {
         this.pagesPromise = null;
         return {};
       });
-    const info = (await this.pagesPromise)[String(bookId)];
-    if (!info?.pages) return null;
-    return { info, url: (page) => `${base}/${bookId}/${page}.${info.ext}` };
+    return this.pagesPromise;
   }
 
   /**

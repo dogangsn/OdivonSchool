@@ -107,7 +107,12 @@ export class LibraryList {
     this.loading.set(true);
     this.error.set(false);
     try {
-      this.books.set(await this.library.catalog());
+      const books = await this.library.readyCatalog();
+      this.books.set(books);
+      // Open on a level that has books ready on our shelf.
+      if (!this.picked && books.length && !books.some((b) => b.level === this.level())) {
+        this.level.set(books[0].level);
+      }
     } catch {
       this.error.set(true);
     } finally {
@@ -117,7 +122,7 @@ export class LibraryList {
 
   private async loadRecent(uid: string | null) {
     try {
-      const [catalog, recent] = await Promise.all([this.library.catalog(), this.library.recent(uid)]);
+      const [catalog, recent] = await Promise.all([this.library.readyCatalog(), this.library.recent(uid)]);
       this.recent.set(
         recent
           .map((p) => ({ ...p, book: catalog.find((b) => b.id === p.bookId)! }))
