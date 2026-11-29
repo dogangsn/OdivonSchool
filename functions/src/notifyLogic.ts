@@ -46,6 +46,10 @@ export interface UserLite {
   notifyPush?: boolean;
   notifyEmail?: boolean;
   createdByTeacher?: string;
+  // Günlük hedef / seri (src/app/core/daily-goal.ts)
+  streakDays?: number;
+  lastPlayedDate?: string;
+  streakFreezes?: number;
 }
 
 export interface ClassLite {
@@ -368,8 +372,31 @@ export function formatStudentDigest(items: StudentDigestItems): PushMessage | nu
   return { title, body: lines.join('\n'), link };
 }
 
+/**
+ * "Serin bitmek üzere": the student studied yesterday (or a freeze covers the
+ * gap) but not yet today. Day keys are Istanbul calendar days, like the app's
+ * local days for Turkish users.
+ */
+export function streakReminder(user: UserLite, now: number): string | null {
+  const streak = user.streakDays ?? 0;
+  if (!streak || !user.lastPlayedDate) return null;
+  const today = istanbulDayKey(now);
+  if (user.lastPlayedDate === today) return null;
+  const dayNum = (k: string) => {
+    const [y, m, d] = k.split('-').map(Number);
+    return Math.round(Date.UTC(y, m - 1, d) / DAY);
+  };
+  const gap = dayNum(today) - dayNum(user.lastPlayedDate);
+  if (gap < 1 || gap - 1 > (user.streakFreezes ?? 0)) return null;
+  return `🔥 ${streak} günlük serin bugün bitmesin: 1 test ya da günün tekrarı yeter.`;
+}
+
 export function buildStudentDigest(input: StudentDigestInput): PushMessage | null {
-  return formatStudentDigest(selectStudentDigest(input));
+  const msg = formatStudentDigest(selectStudentDigest(input));
+  const streak = streakReminder(input.user, input.now);
+  if (!streak) return msg;
+  if (!msg) return { title: 'Serin bitmek üzere 🔥', body: streak, link: '/tekrar' };
+  return { ...msg, body: `${msg.body}\n${streak}` };
 }
 
 // ---------------------------------------------------------------------------

@@ -56,6 +56,8 @@ export interface GameReward {
   submitted?: boolean;
   /** Teacher preview: nothing was saved on purpose. */
   preview?: boolean;
+  /** Günlük hedef / seri koruma result (see core/daily-goal.ts). */
+  daily?: import('../core/daily-goal').DailyResult;
 }
 
 export interface BadgeDef {

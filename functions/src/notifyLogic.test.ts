@@ -354,3 +354,17 @@ test('weekly class report and e-mail', () => {
   assert.ok(mail.html.includes('3-A &lt;Sabah&gt;'));
   assert.ok(!mail.html.includes('<Sabah>'));
 });
+
+// --- streak reminder ---------------------------------------------------------
+
+test('student digest reminds about a streak that is about to break', () => {
+  const user = { uid: 'u1', role: 'student', classIds: ['c1'], streakDays: 5, lastPlayedDate: '2026-10-13' };
+  const msg = buildStudentDigest(digestInput({ user }))!;
+  assert.equal(msg.title, 'Serin bitmek üzere 🔥');
+  assert.match(msg.body, /5 günlük serin/);
+  // Already studied today, or the streak broke two days ago without a freeze: nothing.
+  assert.equal(buildStudentDigest(digestInput({ user: { ...user, lastPlayedDate: '2026-10-14' } })), null);
+  assert.equal(buildStudentDigest(digestInput({ user: { ...user, lastPlayedDate: '2026-10-12' } })), null);
+  // A freeze still covers yesterday's gap.
+  assert.ok(buildStudentDigest(digestInput({ user: { ...user, lastPlayedDate: '2026-10-12', streakFreezes: 1 } })));
+});

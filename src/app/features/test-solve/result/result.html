@@ -56,6 +56,10 @@
         </div>
       </div>
 
+      @if (appUser(); as u) {
+        <div class="daily-wrap"><app-daily-progress [user]="u" /></div>
+      }
+
       <!-- Guest Prompt -->
       @if (!appUser()) {
         <div class="guest-result-prompt">

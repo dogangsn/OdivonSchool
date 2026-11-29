@@ -45,6 +45,15 @@
         <span class="xp-streak">🔥 {{ r.streakDays }} gün</span>
       </div>
       <div class="xp-bar"><div class="xp-fill" [style.width.%]="r.levelProgress"></div></div>
+      @if (r.daily?.goalReachedNow) {
+        <p class="submit-note ok">🎯 Günlük hedefini tamamladın!</p>
+      }
+      @if (r.daily?.freezesUsed) {
+        <p class="submit-note ok">🧊 Seri koruma kullanıldı, serin devam ediyor.</p>
+      }
+      @if (r.daily?.freezeEarned) {
+        <p class="submit-note ok">🧊 7 günlük seri! 1 seri koruma hakkı kazandın.</p>
+      }
       @if (r.submitted === true) {
         <p class="submit-note ok">✅ Ödevin öğretmenine gönderildi.</p>
       } @else if (r.submitted === false) {

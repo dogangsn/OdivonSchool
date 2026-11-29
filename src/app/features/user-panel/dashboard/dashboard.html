@@ -46,6 +46,10 @@
     </section>
   }
 
+  @if (isStudent()) {
+    <app-daily-progress [user]="appUser()" [editable]="true" />
+  }
+
   <!-- Games progress (ilkokul only) -->
   @if (showGames()) {
   <section class="games-strip">

@@ -8,6 +8,7 @@ import { GuestQuotaService } from '../../../core/services/guest-quota';
 import { ClassroomService } from '../../../core/services/classroom';
 import { categoryEntry } from '../../../core/tracking';
 import { LearningService, answeredPool } from '../../../core/services/learning';
+import { GameProgressService } from '../../../core/services/game-progress';
 import { filter, firstValueFrom, take, timeout } from 'rxjs';
 import { FREE_DAILY_TESTS, isUnlimited, startOfToday } from '../../../core/entitlements';
 import { UpgradeWall } from '../../shared/upgrade-wall/upgrade-wall';
@@ -28,6 +29,7 @@ export class Solve implements OnInit {
   private auth = inject(AuthService);
   private classroom = inject(ClassroomService);
   private learning = inject(LearningService);
+  private progress = inject(GameProgressService);
   guestQuota = inject(GuestQuotaService);
   session = inject(TestSessionService);
 
@@ -134,10 +136,11 @@ export class Solve implements OnInit {
 
     if (user) {
       const attempt = await this.session.finish(user.uid, this.categoryId, level, subject);
+      const study = await this.progress.recordStudy(user, attempt.totalCount, attempt.correctCount);
       await this.classroom.recordProgress(
         user,
         categoryEntry(this.categoryId, cat?.topic ?? subject, cat?.subject ?? '', attempt.correctCount, attempt.totalCount),
-        user.streakDays ?? 0
+        study?.daily.update.streakDays ?? user.streakDays ?? 0
       );
       // Akıllı tekrar: wrong answers become review cards (skipped ones too).
       const byId = new Map(this.session.questions().map((q) => [q.id, q]));

@@ -5,10 +5,11 @@ import { switchMap, of, map } from 'rxjs';
 import { AuthService } from '../../../core/services/auth';
 import { FirestoreService } from '../../../core/services/firestore';
 import { GuestQuotaService } from '../../../core/services/guest-quota';
+import { DailyProgress } from '../../shared/daily-progress/daily-progress';
 
 @Component({
   selector: 'app-result',
-  imports: [RouterLink],
+  imports: [RouterLink, DailyProgress],
   templateUrl: './result.html',
   styleUrl: './result.scss',
 })

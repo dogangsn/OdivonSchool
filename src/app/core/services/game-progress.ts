@@ -9,11 +9,22 @@ import { entryFromOutcome } from '../tracking';
 import {
   levelForXp,
   levelProgress,
-  localDay,
   newBadges,
-  nextStreak,
   xpForOutcome,
 } from '../../games/scoring';
+import { AppUser } from '../../models/user';
+import { DailyResult, FREE_MAX_FREEZES, PREMIUM_MAX_FREEZES, applyStudy } from '../daily-goal';
+import { isUnlimited } from '../entitlements';
+
+/** Freeze cap for this user's plan. */
+export function maxFreezesFor(user: AppUser | null | undefined): number {
+  return isUnlimited(user) ? PREMIUM_MAX_FREEZES : FREE_MAX_FREEZES;
+}
+
+/** XP for a finished konu testi: 3 per correct answer (bounded by the rules' per-write cap). */
+export function xpForTest(correct: number): number {
+  return Math.max(2, Math.min(150, correct * 3));
+}
 
 const MAX_SAVED_MISTAKES = 20;
 
@@ -40,7 +51,8 @@ export class GameProgressService {
 
     const prevXp = user?.xp ?? 0;
     const xpTotal = prevXp + xpGained;
-    const streakDays = nextStreak(user?.lastPlayedDate, user?.streakDays ?? 0, now);
+    const daily = applyStudy(user ?? {}, outcome.total, now, maxFreezesFor(user));
+    const streakDays = daily.update.streakDays;
     const owned = user?.badges ?? [];
     const earned = newBadges({ outcome, xpTotal, streakDays }, owned);
 
@@ -52,6 +64,7 @@ export class GameProgressService {
       streakDays,
       newBadges: earned,
       saved: false,
+      daily,
     };
     if (preview) return { ...reward, preview: true };
     if (!user) return reward;
@@ -73,8 +86,7 @@ export class GameProgressService {
       await addDoc(collection(this.firestore, 'gameResults'), result);
       await updateDoc(doc(this.firestore, `users/${user.uid}`), {
         xp: xpTotal,
-        streakDays,
-        lastPlayedDate: localDay(now),
+        ...daily.update,
         badges: [...owned, ...earned.map((b) => b.id)],
       });
       reward.saved = true;
@@ -95,5 +107,22 @@ export class GameProgressService {
       }
     }
     return reward;
+  }
+
+  /**
+   * A finished konu testi (not a game): XP, streak and the daily goal on the
+   * user document. Returns null for guests or when saving fails.
+   */
+  async recordStudy(user: AppUser, answered: number, correct: number): Promise<{ daily: DailyResult; xpGained: number } | null> {
+    const daily = applyStudy(user, answered, new Date(), maxFreezesFor(user));
+    const xpGained = xpForTest(correct);
+    try {
+      await updateDoc(doc(this.firestore, `users/${user.uid}`), { xp: (user.xp ?? 0) + xpGained, ...daily.update });
+      void this.classroom.recordLeague(user, xpGained).catch(() => undefined);
+      return { daily, xpGained };
+    } catch (err) {
+      console.error('[GameProgress] saving study failed:', err);
+      return null;
+    }
   }
 }

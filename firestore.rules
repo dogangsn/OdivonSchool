@@ -40,7 +40,13 @@ service cloud.firestore {
         after.get('streakDays', 0) is int &&
         after.get('streakDays', 0) >= 0 && after.get('streakDays', 0) <= 3660 &&
         after.get('badges', []) is list && after.get('badges', []).size() <= 60 &&
-        after.get('classIds', []) is list && after.get('classIds', []).size() <= 30;
+        after.get('classIds', []) is list && after.get('classIds', []).size() <= 30 &&
+        after.get('streakFreezes', 0) is int &&
+        after.get('streakFreezes', 0) >= 0 && after.get('streakFreezes', 0) <= 3 &&
+        after.get('goalDone', 0) is int &&
+        after.get('goalDone', 0) >= 0 && after.get('goalDone', 0) <= 1000 &&
+        after.get('dailyGoal', 10) in [5, 10, 20, 30] &&
+        after.get('goalDay', '') is string && after.get('goalDay', '').size() <= 10;
     }
 
     // Veli: a parent linked to this student through a one-time code
@@ -85,7 +91,8 @@ service cloud.firestore {
           request.resource.data.diff(resource.data).affectedKeys()
             .hasOnly(['displayName', 'gradeLevel', 'grade', 'school', 'branch',
                       'lastNotifSeenAt', 'xp', 'streakDays', 'lastPlayedDate', 'badges',
-                      'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt']) &&
+                      'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt',
+                      'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes']) &&
           isValidProgress(request.resource.data, resource.data) &&
           request.resource.data.get('lastSeenAt', 0) is int &&
           request.resource.data.get('notifyPush', true) is bool &&

@@ -44,6 +44,12 @@ export interface AppUser {
   streakDays?: number;
   lastPlayedDate?: string; // YYYY-MM-DD (local)
   badges?: string[];
+  /** Günlük hedef (soru) ve bugünkü ilerleme; see core/daily-goal.ts. */
+  dailyGoal?: number;
+  goalDay?: string; // YYYY-MM-DD (local)
+  goalDone?: number;
+  /** Seri koruma hakları (0-3). */
+  streakFreezes?: number;
 
   // Öğretmen sınıfları the student joined (membership docs are the source of truth)
   classIds?: string[];
