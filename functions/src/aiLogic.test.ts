@@ -2,6 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   buildOdiPrompt,
+  buildPageSummaryPrompt,
+  cleanPageSummary,
   buildTeacherPrompt,
   cleanOdiReply,
   extractJson,
@@ -66,4 +68,21 @@ test('photo solution parsing', () => {
   const s = parsePhotoSolution({ readable: true, steps: ['a', 'b'], answer: '12' });
   assert.equal(s.readable, true);
   assert.equal(parsePhotoSolution({ readable: true, steps: [] }).readable, false);
+});
+
+test('page summary prompt uses page text when given, image otherwise', () => {
+  const withText = buildPageSummaryPrompt({ grade: 6, subject: 'Fen Bilimleri', title: 'Fen Bilimleri 6', page: 12, pageText: 'Hücre canlının en küçük yapı birimidir.' });
+  assert.match(withText, /6\. sınıf/);
+  assert.match(withText, /12\. sayfa/);
+  assert.match(withText, /Hücre canlının en küçük/);
+  const withImage = buildPageSummaryPrompt({ grade: null, subject: '', title: '', page: 3 });
+  assert.match(withImage, /görsel/);
+  assert.doesNotMatch(withImage, /<<<SAYFA/);
+});
+
+test('cleans page summaries and detects empty pages', () => {
+  assert.equal(cleanPageSummary('OZET_YOK'), null);
+  assert.equal(cleanPageSummary('  '), null);
+  const t = cleanPageSummary('```\n## Hücre\n* **Hücre** en küçük birimdir.\n\n\n- Zarı vardır.\n! Hücre canlıdır.\n```');
+  assert.equal(t, '# Hücre\n- Hücre en küçük birimdir.\n\n- Zarı vardır.\n! Hücre canlıdır.');
 });

@@ -9,6 +9,7 @@ export function aiErrorMessage(err: unknown): string {
       return e?.message || 'Bu özellik paketinde yok.';
     case 'unauthenticated':
       return 'Önce giriş yapmalısın.';
+    case 'failed-precondition':
     case 'invalid-argument':
       return e?.message || 'Eksik bilgi var.';
     case 'not-found':

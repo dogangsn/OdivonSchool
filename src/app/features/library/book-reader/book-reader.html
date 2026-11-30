@@ -11,6 +11,7 @@
       </div>
       <div class="br-tools">
         @if (status() === 'ready') {
+          <button type="button" class="br-tool br-tool-summary" (click)="toggleSummary()" [class.on]="summaryOpen()" [attr.aria-pressed]="summaryOpen()" title="Sayfa özeti: yapay zekâ ile özet çıkar, düzenle">✨<span class="br-tool-label">Özet</span>@if (summarizedPages().length) {<span class="br-badge">{{ summarizedPages().length }}</span>}</button>
           <button type="button" class="br-tool" (click)="toggleNoteMode()" [class.on]="noteMode()" [attr.aria-pressed]="noteMode()" title="Not: sayfaya not ekle">📝@if (notes().length) {<span class="br-badge">{{ notes().length }}</span>}</button>
           <button type="button" class="br-tool" (click)="toggleDraw()" [class.on]="drawMode()" [attr.aria-pressed]="drawMode()" title="Kalem: sayfanın üstüne çiz">✏️</button>
           <button type="button" class="br-tool" (click)="toggleZoom()" [class.on]="zoom()" [attr.aria-pressed]="zoom()" title="Yakınlaştır">
@@ -101,7 +102,7 @@
 
       <div #stage class="br-stage" [class.zoom]="zoom()" (click)="onStageClick($event)"
         (pointerdown)="onPointerDown($event)" (pointermove)="onPointerMove($event)"
-        (pointerup)="onPointerUp($event)" (pointercancel)="onPointerUp($event)" [class.noting]="noteMode()">
+        (pointerup)="onPointerUp($event)" (pointercancel)="onPointerUp($event)" [class.noting]="noteMode()" [class.with-summary]="summaryOpen()">
         <div class="br-book" [class.double]="double()" [class.zoom]="zoom()"
           [style.--pw.px]="pageW()" [style.--ph.px]="pageH()">
           <app-draw-layer [active]="drawMode()" [tool]="drawTool()" [color]="drawColor()" [pageKey]="pageLabel()" [clearSignal]="clearTick()" />
@@ -155,6 +156,81 @@
           }
         </div>
       </div>
+
+      @if (summaryOpen()) {
+        <aside class="br-summary" (click)="$event.stopPropagation()" (pointerdown)="$event.stopPropagation()" aria-label="Sayfa özeti">
+          <div class="br-sum-head">
+            <strong>✨ Sayfa Özeti</strong>
+            <div class="br-sum-pages" role="tablist">
+              @for (p of visiblePages(); track p) {
+                <button type="button" role="tab" [class.on]="summaryPage() === p" [attr.aria-selected]="summaryPage() === p" (click)="pickSummaryPage(p)">
+                  {{ p }}. sayfa@if (hasSummary(p)) {<i aria-label="özet var">•</i>}
+                </button>
+              }
+            </div>
+            <button type="button" class="br-sum-x" (click)="toggleSummary()" aria-label="Özeti kapat">✕</button>
+          </div>
+
+          <div class="br-sum-ai">
+            @if (!aiEnabled) {
+              <p class="br-sum-hint">🚧 Yapay zekâ ile özet çok yakında açılıyor. Şimdilik özetini aşağıya kendin yazabilirsin.</p>
+            } @else if (!signedIn()) {
+              <p class="br-sum-hint">Yapay zekâ ile özet çıkarmak için <a routerLink="/giris">giriş yap</a>. Özetini kendin de yazabilirsin.</p>
+            } @else {
+              <button type="button" class="btn primary br-sum-go" [disabled]="summaryBusy()" (click)="generateSummary()">
+                @if (summaryBusy()) {
+                  <span class="br-spinner small"></span> Sayfa okunuyor… (10-30 sn)
+                } @else {
+                  ✨ {{ currentSummary()?.text ? 'Yeniden özetle' : 'Yapay zekâ ile özetle' }}
+                }
+              </button>
+              @if (summaryUsage(); as u) {
+                <small class="br-sum-usage">Bugün {{ u.limit - u.used }}/{{ u.limit }} hakkın kaldı</small>
+              }
+            }
+            @if (summaryError(); as e) {
+              <p class="br-sum-error" role="alert">{{ e }}</p>
+            }
+            @if (summaryInfo(); as i) {
+              <p class="br-sum-hint">{{ i }}</p>
+            }
+          </div>
+
+          @if (currentSummary()?.ai && currentSummary()?.text) {
+            <p class="br-sum-badge">✨ Yapay zekâ taslağı. Kitaptaki sayfayla karşılaştır, istediğin gibi düzenle.</p>
+          }
+          <textarea class="br-sum-text" [value]="currentSummary()?.text ?? ''" (input)="setSummaryText($event)" [attr.maxlength]="summaryMax"
+            [attr.aria-label]="summaryPage() + '. sayfanın özeti'"
+            placeholder="Bu sayfanın özetini yaz ya da yapay zekâya çıkart.&#10;&#10;# Başlık&#10;- Önemli bir bilgi&#10;! Akılda Kalsın"></textarea>
+
+          <div class="br-sum-foot">
+            <span class="br-sum-state">
+              @switch (summarySave()) {
+                @case ('saving') { Kaydediliyor… }
+                @case ('saved') { ✓ Kaydedildi{{ signedIn() ? '' : ' (bu cihazda)' }} }
+                @case ('error') { ⚠️ Kaydedilemedi, bu cihazda tutuluyor }
+              }
+            </span>
+            @if (summaryUndo(); as u) {
+              <button type="button" class="br-sum-btn" (click)="undoSummary()">↶ Geri al</button>
+            }
+            @if (currentSummary()?.text) {
+              <button type="button" class="br-sum-btn danger" (click)="deleteSummary()">Sil</button>
+            }
+          </div>
+
+          @if (summarizedPages().length) {
+            <div class="br-sum-list">
+              <small>Özetlenen sayfalar</small>
+              <div>
+                @for (p of summarizedPages(); track p) {
+                  <button type="button" [class.on]="p === summaryPage()" (click)="goTo(p); pickSummaryPage(p)">{{ p }}</button>
+                }
+              </div>
+            </div>
+          }
+        </aside>
+      }
 
       <footer class="br-controls" (click)="$event.stopPropagation()">
         <button type="button" class="br-nav" (click)="prev()" [disabled]="!canPrev()" aria-label="Önceki sayfa">‹</button>

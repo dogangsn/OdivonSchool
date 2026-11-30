@@ -4,6 +4,7 @@ import {
   HostListener,
   OnDestroy,
   computed,
+  effect,
   inject,
   signal,
   viewChild,
@@ -13,7 +14,9 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 import { AuthService } from '../../../core/services/auth';
-import { BookNote, LibraryBook, LibraryService } from '../../../core/services/library';
+import { BookNote, LibraryBook, LibraryService, PageSummary, SUMMARY_MAX } from '../../../core/services/library';
+import { aiErrorMessage } from '../../../core/ai-errors';
+import { environment } from '../../../../environments/environment';
 import { coverStyle } from '../library-list/library-list';
 import { SUBJECT_ICONS } from '../../notebook/notebook-list/notebook-list';
 import { DrawLayer, DrawTool } from '../draw-layer/draw-layer';
@@ -81,6 +84,29 @@ export class BookReader implements OnDestroy {
   editingId = signal<string | null>(null);
   notesListOpen = signal(false);
   sortedNotes = computed(() => [...this.notes()].sort((a, b) => a.page - b.page || a.y - b.y));
+  /** Özet editörü: one summary per page, drafted by AI and editable. */
+  readonly aiEnabled = environment.aiEnabled;
+  readonly summaryMax = SUMMARY_MAX;
+  summaryOpen = signal(false);
+  summaries = signal<Record<string, PageSummary>>({});
+  summaryPage = signal(1);
+  summaryBusy = signal(false);
+  summaryError = signal<string | null>(null);
+  summaryInfo = signal<string | null>(null);
+  summaryUsage = signal<{ used: number; limit: number } | null>(null);
+  summarySave = signal<'idle' | 'saving' | 'saved' | 'error'>('idle');
+  /** Text before the last AI draft replaced it ("Geri al"). */
+  summaryUndo = signal<{ page: number; summary: PageSummary | null } | null>(null);
+  signedIn = computed(() => !!this.appUser()?.uid);
+  visiblePages = computed(() => this.spread().filter((p): p is number => !!p));
+  currentSummary = computed<PageSummary | null>(() => this.summaries()[String(this.summaryPage())] ?? null);
+  hasSummary = (page: number) => !!this.summaries()[String(page)]?.text.trim();
+  summarizedPages = computed(() =>
+    Object.keys(this.summaries())
+      .map(Number)
+      .filter((p) => this.summaries()[String(p)]?.text.trim())
+      .sort((a, b) => a - b),
+  );
   pageW = signal(420);
   pageH = signal(594);
 
@@ -99,6 +125,7 @@ export class BookReader implements OnDestroy {
   private flipTarget = 1;
   private notesTimer: ReturnType<typeof setTimeout> | null = null;
   private renderWidth = 0;
+  private summaryTimer: ReturnType<typeof setTimeout> | null = null;
 
   readonly icon = (s: string) => SUBJECT_ICONS[s] ?? '📘';
   readonly cover = coverStyle;
@@ -127,6 +154,16 @@ export class BookReader implements OnDestroy {
   constructor() {
     const id = Number(this.route.snapshot.paramMap.get('bookId'));
     this.open(id);
+    // The editor follows the reader: when the page turns, it shows a visible page.
+    effect(() => {
+      const visible = this.visiblePages();
+      const current = this.summaryPage();
+      if (visible.length && !visible.includes(current)) {
+        this.summaryPage.set(visible[0]);
+        this.summaryError.set(null);
+        this.summaryInfo.set(null);
+      }
+    });
   }
 
   // ---- Loading ----
@@ -145,6 +182,7 @@ export class BookReader implements OnDestroy {
     }
     this.book.set(book);
     this.library.notes(this.appUser()?.uid ?? null, book.id).then((n) => this.notes.set(n));
+    this.library.summaries(this.appUser()?.uid ?? null, book.id).then((s) => this.summaries.set(s));
     document.title = `${book.title} | Akıllı Kütüphane`;
 
     if (await this.loadPages(book)) return;
@@ -584,6 +622,117 @@ export class BookReader implements OnDestroy {
     }, delay);
   }
 
+  // ---- Page summary editor ----
+
+  toggleSummary() {
+    this.summaryOpen.update((v) => !v);
+    if (this.summaryOpen()) {
+      const visible = this.visiblePages();
+      if (!visible.includes(this.summaryPage())) this.summaryPage.set(visible[0] ?? this.page());
+      this.zoom.set(false);
+    }
+  }
+
+  pickSummaryPage(page: number) {
+    this.summaryPage.set(page);
+    this.summaryError.set(null);
+    this.summaryInfo.set(null);
+  }
+
+  setSummaryText(event: Event) {
+    const text = (event.target as HTMLTextAreaElement).value.slice(0, SUMMARY_MAX);
+    const key = String(this.summaryPage());
+    const prev = this.summaries()[key];
+    this.summaries.update((all) => ({ ...all, [key]: { text, ai: prev?.ai ?? false, updatedAt: Date.now() } }));
+    this.summaryUndo.set(null);
+    this.scheduleSummarySave();
+  }
+
+  deleteSummary() {
+    const page = this.summaryPage();
+    const key = String(page);
+    const prev = this.summaries()[key] ?? null;
+    if (!prev) return;
+    this.summaryUndo.set({ page, summary: prev });
+    this.summaries.update((all) => {
+      const next = { ...all };
+      delete next[key];
+      return next;
+    });
+    this.scheduleSummarySave(0);
+  }
+
+  undoSummary() {
+    const undo = this.summaryUndo();
+    if (!undo) return;
+    const key = String(undo.page);
+    this.summaries.update((all) => {
+      const next = { ...all };
+      if (undo.summary) next[key] = { ...undo.summary, updatedAt: Date.now() };
+      else delete next[key];
+      return next;
+    });
+    this.summaryUndo.set(null);
+    this.summaryPage.set(undo.page);
+    this.scheduleSummarySave(0);
+  }
+
+  async generateSummary() {
+    const book = this.book();
+    const page = this.summaryPage();
+    if (!book || this.summaryBusy() || !this.aiEnabled || !this.signedIn()) return;
+    this.summaryBusy.set(true);
+    this.summaryError.set(null);
+    this.summaryInfo.set(null);
+    try {
+      const text = this.pageUrl ? null : await this.pageText(page);
+      const res = await this.library.aiSummary(book, page, text);
+      this.summaryUsage.set({ used: res.used, limit: res.limit });
+      if (!res.summary) {
+        this.summaryInfo.set('Bu sayfada özetlenecek bir içerik bulunamadı.');
+        return;
+      }
+      const key = String(page);
+      this.summaryUndo.set({ page, summary: this.summaries()[key] ?? null });
+      this.summaries.update((all) => ({ ...all, [key]: { text: res.summary!.slice(0, SUMMARY_MAX), ai: true, updatedAt: Date.now() } }));
+      this.scheduleSummarySave(0);
+    } catch (err) {
+      this.summaryError.set(aiErrorMessage(err));
+    } finally {
+      this.summaryBusy.set(false);
+    }
+  }
+
+  /** Text layer of a PDF page (only for books we read straight from the PDF). */
+  private async pageText(num: number): Promise<string | null> {
+    const pdf = this.pdf;
+    if (!pdf) return null;
+    try {
+      const page = await pdf.getPage(num);
+      const content = await page.getTextContent();
+      const text = content.items
+        .map((it) => ('str' in it ? it.str + (it.hasEOL ? '\n' : ' ') : ''))
+        .join('')
+        .replace(/[ \t]+/g, ' ')
+        .trim();
+      return text || null;
+    } catch {
+      return null;
+    }
+  }
+
+  private scheduleSummarySave(delay = 800) {
+    const book = this.book();
+    if (!book) return;
+    if (this.summaryTimer) clearTimeout(this.summaryTimer);
+    this.summarySave.set('saving');
+    this.summaryTimer = setTimeout(async () => {
+      this.summaryTimer = null;
+      const ok = await this.library.saveSummaries(this.appUser()?.uid ?? null, book.id, this.summaries());
+      if (!this.summaryTimer) this.summarySave.set(ok ? 'saved' : 'error');
+    }, delay);
+  }
+
   // ---- Go to a page number ----
 
   goToInput(event: Event, input: HTMLInputElement) {
@@ -737,6 +886,11 @@ export class BookReader implements OnDestroy {
       clearTimeout(this.notesTimer);
       const book = this.book();
       if (book) this.library.saveNotes(this.appUser()?.uid ?? null, book.id, this.notes());
+    }
+    if (this.summaryTimer) {
+      clearTimeout(this.summaryTimer);
+      const book = this.book();
+      if (book) this.library.saveSummaries(this.appUser()?.uid ?? null, book.id, this.summaries());
     }
     this.resizeObs?.disconnect();
     this.resetPdf();

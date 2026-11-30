@@ -34,6 +34,7 @@ export const AI_LIMITS = {
   teacherQuestions: { teacher: 60 },
   odi: { free: 5, premium: 60, teacher: 60 },
   photo: { free: 2, premium: 30, teacher: 30 },
+  pageSummary: { free: 3, premium: 40, teacher: 40 },
 } as const;
 
 const DIFF_LABEL: Record<number, string> = { 1: 'çok kolay', 2: 'kolay', 3: 'orta', 4: 'zor', 5: 'çok zor' };
@@ -242,4 +243,53 @@ export function parsePhotoSolution(raw: unknown): PhotoSolution {
     answer: clip(r.answer ?? '', 400),
     topic: clip(r.topic ?? '', 120),
   };
+}
+
+// ---------------------------------------------------------------- book page summary
+
+export const MAX_PAGE_TEXT = 8000;
+
+export interface PageSummaryInput {
+  grade: number | null;
+  subject: string;
+  title: string;
+  page: number;
+  /** Text taken from the PDF; when empty the page image is sent instead. */
+  pageText?: string | null;
+}
+
+/** Ders kitabı sayfası → öğrencinin anlayacağı kısa özet (düz metin, not biçiminde). */
+export function buildPageSummaryPrompt(input: PageSummaryInput): string {
+  const who = input.grade ? `${input.grade}. sınıf öğrencisi` : 'bir öğrenci';
+  const book = [input.title && `"${clip(input.title, 120)}"`, input.subject && clip(input.subject, 60)].filter(Boolean).join(', ');
+  const source = input.pageText?.trim()
+    ? `Sayfanın metni:\n<<<SAYFA\n${clip(input.pageText, MAX_PAGE_TEXT)}\nSAYFA>>>`
+    : 'Sayfa ekteki görseldir; görseldeki yazıları, başlıkları, tabloları ve şekilleri oku.';
+  return `
+Sen MEB ders kitaplarını öğrencilere sade bir dille anlatan bir öğretmensin.
+Aşağıdaki ders kitabı sayfasını (${book ? `${book}, ` : ''}${input.page}. sayfa) ${who} için Türkçe özetle.
+${source}
+
+Kurallar:
+- YALNIZCA sayfada yazanlara dayan; sayfada olmayan bilgi ekleme, uydurma.
+- İlk satır "# " ile başlayan kısa bir başlık olsun (sayfanın konusu).
+- Ardından 3-6 madde: her satır "- " ile başlasın, kısa ve anlaşılır cümleler.
+- Önemli bir tanım ya da kural varsa en sona tek satır "! " ile başlayan "Akılda Kalsın" cümlesi yaz.
+- Sayfada etkinlik/soru varsa ne istendiğini bir maddede söyle, cevabını verme.
+- Sayfa boşsa, kapak/içindekiler gibi özetlenecek içerik yoksa ya da okunamıyorsa yalnızca "OZET_YOK" yaz.
+- Markdown kalın/italik, emoji, tablo kullanma. Toplam 120 kelimeyi geçme.
+`.trim();
+}
+
+/** Model reply → note text ("# " heading, "- " list, "! " Akılda Kalsın); null when nothing to summarise. */
+export function cleanPageSummary(raw: string): string | null {
+  let t = String(raw ?? '').trim();
+  t = t.replace(/^```[a-z]*\s*/i, '').replace(/```$/, '').trim();
+  if (!t || /OZET_YOK/.test(t)) return null;
+  const lines = t
+    .split(/\r?\n/)
+    .map((l) => l.replace(/\*\*(.+?)\*\*/g, '$1').replace(/^\s*[*•]\s+/, '- ').replace(/^#{2,}\s*/, '# ').trimEnd())
+    .filter((l, i, all) => l.trim() || (i > 0 && all[i - 1].trim()));
+  const text = clip(lines.join('\n'), 2000);
+  return text || null;
 }

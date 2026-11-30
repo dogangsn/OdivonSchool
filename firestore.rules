@@ -227,6 +227,16 @@ service cloud.firestore {
       }
 
       // Akıllı Kütüphane: sticky notes the reader put on book pages.
+      // Kitap sayfası özetleri (yapay zekâyla ya da elle): pages = { "<sayfa>": { text, ai, updatedAt } }.
+      match /bookSummaries/{bookId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId) &&
+          request.resource.data.keys().hasOnly(['bookId', 'pages', 'updatedAt']) &&
+          request.resource.data.bookId is int && string(request.resource.data.bookId) == bookId &&
+          request.resource.data.pages is map && request.resource.data.pages.size() <= 1000 &&
+          request.resource.data.updatedAt is int;
+      }
+
       match /bookNotes/{bookId} {
         allow read, delete: if isOwner(userId);
         allow create, update: if isOwner(userId) &&

@@ -144,3 +144,18 @@ Canlıya alma (proje sahibi):
 
 Başarılı/başarısız dönüş sayfası: `/odeme/sonuc?durum=basarili|basarisiz`
 (özel alan adı varsa `APP_URL` ortam değişkenini ver).
+
+## Kütüphane: sayfa özeti (`summarizeBookPage`)
+
+Kitap okuyucusundaki **✨ Özet** paneli, açık sayfanın özetini Gemini ile
+çıkarır. Sayfa görseli sunucuda `https://odivon-kitap.web.app/<kitap>/<sayfa>`
+adresinden alınır (kitap yalnızca PDF olarak açılabiliyorsa tarayıcı pdf.js ile
+sayfa metnini gönderir). Anahtar yalnızca sunucudadır. Günlük hak
+`aiLogic.ts` → `AI_LIMITS.pageSummary` (ücretsiz 3, Pro 40, öğretmen 40).
+Özetler `users/{uid}/bookSummaries/{kitapId}` içinde (girişsizse cihazda) tutulur;
+yapay zekâ kapalıyken öğrenci özetini elle yazabilir.
+
+Açmak için: Blaze planı + `firebase functions:secrets:set GEMINI_API_KEY`,
+`firebase deploy --only functions:summarizeBookPage,firestore:rules`
+(veya `DEPLOY_FUNCTIONS=true` ile CI), sonra iki environment dosyasında
+`aiEnabled: true`.

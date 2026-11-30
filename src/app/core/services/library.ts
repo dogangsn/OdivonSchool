@@ -10,6 +10,7 @@ import {
   query,
   setDoc,
 } from '@angular/fire/firestore';
+import { Functions, httpsCallable } from '@angular/fire/functions';
 import { EducationLevel } from '../../models/test-category';
 import { environment } from '../../../environments/environment';
 
@@ -55,6 +56,20 @@ export interface BookNote {
   updatedAt: number;
 }
 
+/** A summary of one page, written by the student or drafted by AI and edited. */
+export interface PageSummary {
+  text: string;
+  /** True while the text is the AI draft or an edit of it. */
+  ai: boolean;
+  updatedAt: number;
+}
+
+interface StoredSummaries {
+  bookId: number;
+  pages: Record<string, PageSummary>;
+  updatedAt: number;
+}
+
 interface StoredNotes {
   bookId: number;
   notes: BookNote[];
@@ -62,6 +77,8 @@ interface StoredNotes {
 }
 
 const NOTES_KEY = 'odivon.library.notes';
+const SUMMARIES_KEY = 'odivon.library.summaries';
+export const SUMMARY_MAX = 2000;
 const LOCAL_KEY = 'odivon.library.progress';
 
 /**
@@ -73,6 +90,7 @@ const LOCAL_KEY = 'odivon.library.progress';
 @Injectable({ providedIn: 'root' })
 export class LibraryService {
   private firestore = inject(Firestore);
+  private functions = inject(Functions);
   private catalogPromise: Promise<LibraryBook[]> | null = null;
   private pagesPromise: Promise<Record<string, BookPages>> | null = null;
 
@@ -223,6 +241,77 @@ export class LibraryService {
       await setDoc(doc(this.firestore, `users/${uid}/bookNotes/${bookId}`), stored);
     } catch (err) {
       console.warn('[Library] notes not saved:', err);
+    }
+  }
+
+  // ---- Page summaries (users/{uid}/bookSummaries/{bookId}, localStorage for guests) ----
+
+  async summaries(uid: string | null, bookId: number): Promise<Record<string, PageSummary>> {
+    const local = this.localSummaries()[bookId] ?? null;
+    if (!uid) return local?.pages ?? {};
+    try {
+      const snap = await getDoc(doc(this.firestore, `users/${uid}/bookSummaries/${bookId}`));
+      const remote = snap.exists() ? (snap.data() as StoredSummaries) : null;
+      const best = !remote || (local && local.updatedAt > remote.updatedAt) ? local : remote;
+      return best?.pages ?? {};
+    } catch {
+      return local?.pages ?? {};
+    }
+  }
+
+  async saveSummaries(uid: string | null, bookId: number, pages: Record<string, PageSummary>): Promise<boolean> {
+    const clean: Record<string, PageSummary> = {};
+    for (const [page, s] of Object.entries(pages)) {
+      const text = s.text.trim().slice(0, SUMMARY_MAX);
+      if (text) clean[page] = { text, ai: !!s.ai, updatedAt: s.updatedAt };
+    }
+    const stored: StoredSummaries = { bookId, pages: clean, updatedAt: Date.now() };
+    const all = this.localSummaries();
+    all[bookId] = stored;
+    try {
+      localStorage.setItem(SUMMARIES_KEY, JSON.stringify(all));
+    } catch {
+      // Private mode or full storage.
+    }
+    if (!uid) return true;
+    try {
+      await setDoc(doc(this.firestore, `users/${uid}/bookSummaries/${bookId}`), stored);
+      return true;
+    } catch (err) {
+      console.warn('[Library] summaries not saved:', err);
+      return false;
+    }
+  }
+
+  /**
+   * AI summary of one page (functions/src/aiTools.ts summarizeBookPage).
+   * `text` is only sent for PDF-only books; otherwise the server reads the
+   * page image from our kitap site. Returns null for pages with nothing to summarise.
+   */
+  async aiSummary(
+    book: LibraryBook,
+    page: number,
+    text: string | null,
+  ): Promise<{ summary: string | null; used: number; limit: number }> {
+    const call = httpsCallable<unknown, { summary: string | null; used: number; limit: number }>(this.functions, 'summarizeBookPage', {
+      timeout: 90_000,
+    });
+    const res = await call({
+      bookId: book.id,
+      page,
+      grade: book.grade,
+      subject: book.subject,
+      title: book.title,
+      ...(text ? { text: text.slice(0, 20000) } : {}),
+    });
+    return res.data;
+  }
+
+  private localSummaries(): Record<number, StoredSummaries> {
+    try {
+      return JSON.parse(localStorage.getItem(SUMMARIES_KEY) || '{}');
+    } catch {
+      return {};
     }
   }
 

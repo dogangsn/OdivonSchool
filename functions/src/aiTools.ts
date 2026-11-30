@@ -7,8 +7,10 @@ import {
   OdiContext,
   OdiTurn,
   buildOdiPrompt,
+  buildPageSummaryPrompt,
   buildPhotoPrompt,
   cleanOdiReply,
+  cleanPageSummary,
   parsePhotoSolution,
   MAX_TEACHER_COUNT,
   buildTeacherPrompt,
@@ -182,5 +184,76 @@ export const solvePhoto = onCall(OPTS, async (request) => {
   } catch (err) {
     logger.warn('solvePhoto failed', { err: String(err) });
     throw new HttpsError('unavailable', 'Soru şu an çözülemedi. Biraz sonra tekrar dene.');
+  }
+});
+
+/** Our own copy of the MEB books as page images (see scripts/kutuphane-sayfalar.py). */
+const LIBRARY_PAGES_URL = 'https://odivon-kitap.web.app';
+const PAGE_IMAGE_TYPES: Record<string, string> = { webp: 'image/webp', jpg: 'image/jpeg', jpeg: 'image/jpeg', png: 'image/png' };
+let pageIndex: { at: number; data: Record<string, { pages: number; ext: string }> } | null = null;
+
+async function libraryPageIndex(): Promise<Record<string, { pages: number; ext: string }>> {
+  if (pageIndex && Date.now() - pageIndex.at < 10 * 60 * 1000) return pageIndex.data;
+  const res = await fetch(`${LIBRARY_PAGES_URL}/index.json`);
+  if (!res.ok) throw new Error(`index.json ${res.status}`);
+  pageIndex = { at: Date.now(), data: (await res.json()) as Record<string, { pages: number; ext: string }> };
+  return pageIndex.data;
+}
+
+/** The page image from our kitap site, as base64 for Gemini (null when this book/page is not there). */
+async function libraryPageImage(bookId: number, page: number): Promise<{ mimeType: string; data: string } | null> {
+  const info = (await libraryPageIndex())[String(bookId)];
+  if (!info?.pages || page > info.pages) return null;
+  const mimeType = PAGE_IMAGE_TYPES[String(info.ext).toLowerCase()];
+  if (!mimeType) return null;
+  const res = await fetch(`${LIBRARY_PAGES_URL}/${bookId}/${page}.${info.ext}`);
+  if (!res.ok) return null;
+  const buf = Buffer.from(await res.arrayBuffer());
+  if (!buf.length || buf.length > 6_000_000) return null;
+  return { mimeType, data: buf.toString('base64') };
+}
+
+/**
+ * Kütüphane: ders kitabının bir sayfasını yapay zekâyla özetler.
+ * Sayfa görseli sunucuda kendi kitap sitemizden alınır; kitap yalnızca PDF
+ * olarak açılabiliyorsa istemci pdf.js ile çıkardığı metni gönderir.
+ * Özet kaydedilmez; öğrenci düzenleyip kendi özetlerine kaydeder.
+ */
+export const summarizeBookPage = onCall(OPTS, async (request) => {
+  if (!request.auth) throw new HttpsError('unauthenticated', 'Giriş yapmanız gerekiyor.');
+  const uid = request.auth.uid;
+  const bookId = Number(request.data?.bookId);
+  const page = Number(request.data?.page);
+  if (!Number.isInteger(bookId) || bookId <= 0 || !Number.isInteger(page) || page < 1 || page > 2000) {
+    throw new HttpsError('invalid-argument', 'Sayfa bulunamadı.');
+  }
+  const pageText = str(request.data?.text, 20000).replace(/\s+/g, ' ').trim();
+  const user = await caller(uid);
+
+  let image: { mimeType: string; data: string } | null = null;
+  if (pageText.length < 40) {
+    try {
+      image = await libraryPageImage(bookId, page);
+    } catch (err) {
+      logger.warn('summarizeBookPage: page image failed', { bookId, page, err: String(err) });
+    }
+    if (!image) throw new HttpsError('failed-precondition', 'Bu sayfa okunamadı. Başka bir sayfada dene.');
+  }
+
+  const quota = await consumeQuota(uid, user, 'pageSummary');
+  const prompt = buildPageSummaryPrompt({
+    grade: Number(request.data?.grade) || (typeof user?.grade === 'number' ? user.grade : null),
+    subject: str(request.data?.subject, 60),
+    title: str(request.data?.title, 120),
+    page,
+    pageText: image ? null : pageText,
+  });
+  try {
+    const parts = image ? [{ inlineData: image }, { text: prompt }] : [{ text: prompt }];
+    const summary = cleanPageSummary(await callGemini(parts, { temperature: 0.3, maxTokens: 900 }));
+    return { summary, used: quota.used, limit: quota.limit };
+  } catch (err) {
+    logger.warn('summarizeBookPage failed', { bookId, page, err: String(err) });
+    throw new HttpsError('unavailable', 'Özet şu an çıkarılamadı. Biraz sonra tekrar dene.');
   }
 });
