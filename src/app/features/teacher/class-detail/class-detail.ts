@@ -18,6 +18,7 @@ import { TestCategory, levelForGrade } from '../../../models/test-category';
 import { SPEED_PRESETS } from '../../../games/math-generator';
 import { ClassTrackingComponent } from '../class-tracking/class-tracking';
 import { ClassFamily } from '../class-family/class-family';
+import { isForStudent } from '../../../core/remedial';
 import { ClassGrades } from '../class-grades/class-grades';
 import { FamilyService } from '../../../core/services/family';
 import { LiveService } from '../../../core/services/live';
@@ -118,7 +119,8 @@ export class ClassDetail {
   );
   notSubmitted = computed(() => {
     const done = new Set(this.submissions().map((s) => s.uid));
-    return this.members().filter((m) => !done.has(m.uid));
+    const a = this.assignments().find((x) => x.id === this.expandedId());
+    return this.members().filter((m) => !done.has(m.uid) && (!a || isForStudent(a, m.uid)));
   });
 
   // --- Assign drawer ---

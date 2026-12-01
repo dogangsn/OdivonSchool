@@ -1,5 +1,6 @@
 import type { Assignment, ClassMember, Submission } from '../models/classroom';
 import { csvCell } from './tracking';
+import { isForStudent } from './remedial';
 
 /** classes/{classId}/grades/{id}: a column the teacher fills in by hand (kağıt yazılı, performans, proje). */
 export type ManualKind = 'yazili' | 'performans' | 'proje' | 'diger';
@@ -71,6 +72,7 @@ export function buildGradebook(input: {
   for (const [aid, list] of Object.entries(input.submissions)) subBy.set(aid, new Map(list.map((s) => [s.uid, s])));
   const manualBy = new Map(input.manual.map((m) => [m.id, m]));
   const dueOf = new Map(input.assignments.map((a) => [a.id, a.dueAt]));
+  const forStudent = new Map(input.assignments.map((a) => [a.id, (uid: string) => isForStudent(a, uid)]));
 
   const rows: GradeRow[] = [...input.members]
     .sort((a, b) => (a.displayName || '').localeCompare(b.displayName || '', 'tr'))
@@ -85,6 +87,10 @@ export function buildGradebook(input: {
         } else {
           const aid = c.key.slice(2);
           v = submissionPct(subBy.get(aid)?.get(m.uid));
+          if (v === null && !forStudent.get(aid)!(m.uid)) {
+            cells[c.key] = null;
+            continue;
+          }
           const due = dueOf.get(aid);
           if (v === null && input.missingAsZero && due && due < now) {
             cells[c.key] = null;

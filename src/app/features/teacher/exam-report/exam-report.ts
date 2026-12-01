@@ -7,6 +7,9 @@ import { ClassroomService } from '../../../core/services/classroom';
 import { QuestionBankService } from '../../../core/services/question-bank';
 import { ExamAnswerSheet, ExamKey, OPTION_LETTERS } from '../../../models/teacher-question';
 import { ExamScore, scoreExam } from '../../../core/question-criteria';
+import { FormsModule } from '@angular/forms';
+import { REMEDIAL_MAX_ITEMS, WeakArea, pickRemedialItems, weakAreas } from '../../../core/remedial';
+import { Question } from '../../../models/question';
 
 interface StudentResult {
   sheet: ExamAnswerSheet;
@@ -32,7 +35,7 @@ interface OutcomeStatRow {
 /** /ogretmen/sinif/:classId/sinav/:assignmentId — results per student, question and kazanım. */
 @Component({
   selector: 'app-exam-report',
-  imports: [RouterLink, DatePipe],
+  imports: [RouterLink, DatePipe, FormsModule],
   templateUrl: './exam-report.html',
   styleUrl: './exam-report.scss',
 })
@@ -129,6 +132,75 @@ export class ExamReport {
       .map(([code, r]) => ({ code, questions: r.questions, pct: r.total ? Math.round((r.correct / r.total) * 100) : 0 }))
       .sort((a, b) => a.pct - b.pct);
   });
+
+  // --- Telafi ödevi: weak kazanımlar → a practice test for the students who struggled ---
+  readonly remedialMax = REMEDIAL_MAX_ITEMS;
+  weak = computed<WeakArea[]>(() =>
+    weakAreas(this.questions(), this.results().map((r) => ({ uid: r.sheet.uid, marks: r.score.marks })))
+  );
+  private picked = signal<Set<string> | null>(null); // null = every weak area
+  chosen = computed(() => this.picked() ?? new Set(this.weak().map((w) => w.key)));
+  onlyStrugglers = signal(true);
+  remTitle = '';
+  remDue = new Date(Date.now() + 7 * 86400000).toISOString().slice(0, 10);
+  remBusy = signal(false);
+  remError = signal<string | null>(null);
+  remDone = signal<string | null>(null);
+
+  chosenAreas = computed(() => this.weak().filter((w) => this.chosen().has(w.key)));
+  audience = computed(() => {
+    const ids = new Set(this.chosenAreas().flatMap((w) => w.strugglers));
+    return this.members().filter((m) => ids.has(m.uid));
+  });
+  nameOf = computed(() => new Map(this.members().map((m) => [m.uid, m.displayName || 'Öğrenci'])));
+
+  toggleArea(key: string) {
+    const next = new Set(this.chosen());
+    if (next.has(key)) next.delete(key);
+    else next.add(key);
+    this.picked.set(next);
+  }
+
+  async createRemedial() {
+    const exam = this.assignment();
+    const areas = this.chosenAreas().filter((a) => a.categoryId);
+    if (!exam || !areas.length || this.remBusy()) return;
+    const audience = this.onlyStrugglers() ? this.audience().map((m) => m.uid) : [];
+    if (this.onlyStrugglers() && !audience.length) {
+      this.remError.set('Seçili kazanımlarda zorlanan öğrenci yok. "Tüm sınıf" seçeneğini kullanabilirsiniz.');
+      return;
+    }
+    this.remBusy.set(true);
+    this.remError.set(null);
+    try {
+      const cats = [...new Set(areas.map((a) => a.categoryId!))];
+      const pools = await Promise.all(cats.map((c) => this.bank.approvedForCategory(c).catch(() => [] as Question[])));
+      const poolByCategory = Object.fromEntries(cats.map((c, i) => [c, pools[i]]));
+      const used = this.questions().map((q) => q.poolId).filter((x): x is string => !!x);
+      const quizItems = pickRemedialItems(areas, poolByCategory, used);
+      if (quizItems.length < 3) {
+        this.remError.set('Soru havuzunda bu konular için yeterli soru yok (en az 3 gerekli). Soru bankanızdan yeni bir sınav verebilirsiniz.');
+        return;
+      }
+      const title = (this.remTitle.trim() || `Telafi: ${exam.title}`).slice(0, 120);
+      await this.classroomSvc.createAssignment(this.classId, {
+        kind: 'custom-quiz',
+        title,
+        subject: areas[0].subject,
+        dueAt: this.remDue ? new Date(`${this.remDue}T23:59:00`).getTime() : null,
+        quizItems,
+        audience: audience.length ? audience : undefined,
+        remedialOf: exam.id,
+      });
+      this.remDone.set(
+        `"${title}" verildi: ${quizItems.length} soru, ${audience.length ? audience.length + ' öğrenci' : 'tüm sınıf'}.`
+      );
+    } catch (err: any) {
+      this.remError.set(`Telafi ödevi verilemedi: ${err?.message ?? err}`);
+    } finally {
+      this.remBusy.set(false);
+    }
+  }
 
   tone(pct: number | null): string {
     if (pct === null) return '';

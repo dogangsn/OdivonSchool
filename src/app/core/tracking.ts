@@ -1,3 +1,4 @@
+import { isForStudent } from './remedial';
 import { GameOutcome } from '../games/game-models';
 import {
   Assignment,
@@ -191,6 +192,7 @@ export function buildTracking(input: TrackingInput): ClassTracking {
     let overdue = 0;
     let pending = 0;
     for (const a of assignments) {
+      if (!isForStudent(a, m.uid)) continue;
       if (doneBy.get(a.id)?.has(m.uid)) done++;
       else if (a.dueAt && a.dueAt < now) overdue++;
       else pending++;
@@ -256,7 +258,7 @@ export function buildTracking(input: TrackingInput): ClassTracking {
 
   const totalAnswered = rows.reduce((n, r) => n + r.answered, 0);
   const totalCorrect = [...progressByUid.values()].reduce((n, p) => n + (p.correct ?? 0), 0);
-  const slots = members.length * assignments.length;
+  const slots = assignments.reduce((n, a) => n + members.filter((m) => isForStudent(a, m.uid)).length, 0);
   const doneSlots = rows.reduce((n, r) => n + r.done, 0);
 
   return {

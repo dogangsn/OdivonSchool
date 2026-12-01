@@ -1,3 +1,4 @@
+import { isForStudent } from '../../../../core/remedial';
 import { Component, computed, inject, signal } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { ActivatedRoute, RouterLink } from '@angular/router';
@@ -90,7 +91,7 @@ export class ParentReport {
         .slice(0, 12);
       const strong = topics.filter((x) => x.pct >= 75 && x.total >= 5).slice(0, 3);
       const practice = [...topics].filter((x) => x.pct < 60 && x.total >= 5).sort((a, b) => a.pct - b.pct).slice(0, 3);
-      const homework = this.assignments().map((a) => {
+      const homework = this.assignments().filter((a) => isForStudent(a, row.uid)).map((a) => {
         const sub = (this.submissions()[a.id] ?? []).find((s) => s.uid === row.uid) ?? null;
         const status = sub ? 'done' : a.dueAt && a.dueAt < this.today ? 'overdue' : 'pending';
         return { assignment: a, submission: sub, status };

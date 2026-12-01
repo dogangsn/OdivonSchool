@@ -203,3 +203,23 @@
     display: none !important;
   }
 }
+
+.rem { padding: 16px; display: flex; flex-direction: column; gap: 10px; margin-top: 14px; }
+.rem h3 { margin: 0; font-size: 1.05rem; }
+.rem .hint { margin: 0; }
+.rem-areas { display: flex; flex-direction: column; gap: 6px; }
+.rem-area { display: flex; align-items: center; gap: 10px; padding: 6px 8px; border-radius: 8px; cursor: pointer; }
+.rem-area:hover { background: var(--bg-alt); }
+.rem-area.off { opacity: 0.5; cursor: not-allowed; }
+.rem-area .code { flex: 1; font-weight: 600; }
+.rem-area b.good { color: var(--success-text); }
+.rem-area b.mid { color: var(--warning-text); }
+.rem-area b.low { color: var(--danger-text); }
+.rem-area small { color: var(--text-muted); min-width: 120px; text-align: right; }
+.rem-who { display: flex; flex-wrap: wrap; gap: 16px; }
+.rem-who label { display: inline-flex; gap: 6px; align-items: center; cursor: pointer; }
+.rem-names { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.rem-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.rem-form > input { flex: 1 1 240px; }
+.rem-form input { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: inherit; font: inherit; }
+.rem-form label { display: inline-flex; gap: 6px; align-items: center; }
