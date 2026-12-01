@@ -274,7 +274,7 @@ export function buildTracking(input: TrackingInput): ClassTracking {
   };
 }
 
-function csvCell(value: string | number | null): string {
+export function csvCell(value: string | number | null): string {
   let text = value === null ? '' : String(value);
   // Names are typed by students: keep spreadsheet apps from running them as formulas.
   if (/^[=+\-@]/.test(text)) text = `'${text}`;

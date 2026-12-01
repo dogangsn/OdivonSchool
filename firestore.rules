@@ -810,6 +810,19 @@ service cloud.firestore {
         }
       }
 
+      // Not defteri: columns the teacher fills in by hand (kağıt yazılı, performans, proje).
+      match /grades/{columnId} {
+        allow read, delete: if isClassTeacher(classId) || isAdmin();
+        allow create, update: if isClassTeacher(classId) &&
+          request.resource.data.keys().hasOnly(['id', 'title', 'kind', 'scores', 'createdAt']) &&
+          request.resource.data.id == columnId &&
+          request.resource.data.title is string && request.resource.data.title.size() > 0 &&
+          request.resource.data.title.size() <= 60 &&
+          request.resource.data.kind in ['yazili', 'performans', 'proje', 'diger'] &&
+          request.resource.data.scores is map && request.resource.data.scores.size() <= 200 &&
+          request.resource.data.createdAt is int;
+      }
+
       // Class name for parents (the class doc itself holds the join code).
       match /public/{docId} {
         allow read: if isSignedIn();

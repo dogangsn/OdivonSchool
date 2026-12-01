@@ -18,6 +18,7 @@ import { TestCategory, levelForGrade } from '../../../models/test-category';
 import { SPEED_PRESETS } from '../../../games/math-generator';
 import { ClassTrackingComponent } from '../class-tracking/class-tracking';
 import { ClassFamily } from '../class-family/class-family';
+import { ClassGrades } from '../class-grades/class-grades';
 import { FamilyService } from '../../../core/services/family';
 import { LiveService } from '../../../core/services/live';
 import { poolToLive, quizItemToLive } from '../../../core/live-scoring';
@@ -30,7 +31,7 @@ import { ClassMessageService, MESSAGE_MAX_LENGTH } from '../../../core/services/
 import { DUEL_MAX_INVITED, DUEL_SECONDS_PER_QUESTION, duelPath } from '../../../core/duel';
 import { AUDIENCE_ALL, ClassMessage, Duel } from '../../../models/duel';
 
-type Tab = 'takip' | 'odevler' | 'ogrenciler' | 'mesajlar' | 'veli';
+type Tab = 'takip' | 'notlar' | 'odevler' | 'ogrenciler' | 'mesajlar' | 'veli';
 
 interface KindChoice {
   kind: AssignmentKind;
@@ -41,7 +42,7 @@ interface KindChoice {
 /** /ogretmen/sinif/:classId — join code, tracking, students, assignments and results. */
 @Component({
   selector: 'app-class-detail',
-  imports: [FormsModule, RouterLink, DatePipe, ClassTrackingComponent, ClassFamily],
+  imports: [FormsModule, RouterLink, DatePipe, ClassTrackingComponent, ClassFamily, ClassGrades],
   templateUrl: './class-detail.html',
   styleUrl: './class-detail.scss',
 })
@@ -96,7 +97,7 @@ export class ClassDetail {
   );
 
   tab = signal<Tab>(
-    (['takip', 'odevler', 'ogrenciler', 'mesajlar', 'veli'] as Tab[]).find(
+    (['takip', 'notlar', 'odevler', 'ogrenciler', 'mesajlar', 'veli'] as Tab[]).find(
       (t) => t === this.route.snapshot.queryParamMap.get('sekme')
     ) ?? 'takip'
   );
