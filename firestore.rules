@@ -858,6 +858,27 @@ service cloud.firestore {
       }
 
       // Not defteri: columns the teacher fills in by hand (kağıt yazılı, performans, proje).
+      // Yoklama (one doc per day) and the seating plan: teacher only.
+      match /attendance/{dateId} {
+        allow read, delete: if isClassTeacher(classId) || isAdmin();
+        allow create, update: if isClassTeacher(classId) &&
+          dateId.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$') &&
+          request.resource.data.keys().hasOnly(['date', 'marks', 'updatedAt']) &&
+          request.resource.data.date == dateId &&
+          request.resource.data.marks is map && request.resource.data.marks.size() <= 200 &&
+          request.resource.data.updatedAt is int;
+      }
+
+      match /seating/{docId} {
+        allow read, delete: if isClassTeacher(classId) || isAdmin();
+        allow create, update: if isClassTeacher(classId) && docId == 'plan' &&
+          request.resource.data.keys().hasOnly(['rows', 'cols', 'seats', 'updatedAt']) &&
+          request.resource.data.rows is int && request.resource.data.rows >= 1 && request.resource.data.rows <= 10 &&
+          request.resource.data.cols is int && request.resource.data.cols >= 1 && request.resource.data.cols <= 10 &&
+          request.resource.data.seats is map && request.resource.data.seats.size() <= 100 &&
+          request.resource.data.updatedAt is int;
+      }
+
       match /grades/{columnId} {
         allow read, delete: if isClassTeacher(classId) || isAdmin();
         allow create, update: if isClassTeacher(classId) &&

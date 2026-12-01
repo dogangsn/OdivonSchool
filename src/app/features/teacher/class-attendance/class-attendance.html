@@ -1,0 +1,107 @@
+<div class="ca">
+  <div class="t-chip-row no-print">
+    <button type="button" [class.selected]="view() === 'yoklama'" (click)="view.set('yoklama')">🗓️ Yoklama</button>
+    <button type="button" [class.selected]="view() === 'oturma'" (click)="view.set('oturma')">🪑 Oturma planı</button>
+    <button type="button" [class.selected]="view() === 'ozet'" (click)="view.set('ozet')">📈 Devamsızlık özeti</button>
+  </div>
+  @if (error()) { <p class="t-alert danger">{{ error() }}</p> }
+  @if (notice()) { <p class="t-alert success">✓ {{ notice() }}</p> }
+
+  @if (!members().length) {
+    <p class="card t-empty">Sınıfta henüz öğrenci yok.</p>
+  } @else if (view() === 'yoklama') {
+    <section class="card ca-head">
+      <label>Tarih <input type="date" [ngModel]="date()" (ngModelChange)="pickDate($event)" /></label>
+      <span class="ca-counts">
+        ✓ {{ counts().var }} · ✕ {{ counts().yok }} · Geç {{ counts().gec }} · İzinli {{ counts().izinli }} ·
+        <span class="muted">{{ members().length - counts().var - counts().yok - counts().gec - counts().izinli }} işaretsiz</span>
+      </span>
+      <span class="spacer"></span>
+      <button type="button" class="btn sm outline" (click)="allPresent()">Kalanlar "Var"</button>
+      <button type="button" class="btn sm primary" (click)="saveDay()" [disabled]="busy() || !dirty()">
+        {{ dirty() ? '💾 Yoklamayı kaydet' : savedDay() ? '✓ Kayıtlı' : '💾 Yoklamayı kaydet' }}
+      </button>
+    </section>
+    <div class="ca-list">
+      @for (m of sorted(); track m.uid; let i = $index) {
+        <div class="card ca-row" [class]="'m-' + (draft()[m.uid] || 'none')">
+          <span class="n">{{ i + 1 }}</span>
+          <span class="name">{{ m.displayName }}</span>
+          <div class="ca-marks">
+            @for (k of marks; track k.mark) {
+              <button type="button" [class.on]="draft()[m.uid] === k.mark" [class]="'k-' + k.mark" (click)="set(m.uid, k.mark)" [attr.aria-label]="m.displayName + ' ' + k.label">
+                {{ k.label }}
+              </button>
+            }
+          </div>
+        </div>
+      }
+    </div>
+    @if (absentNames()) { <p class="muted">Bugün gelmeyenler: {{ absentNames() }}</p> }
+  } @else if (view() === 'oturma') {
+    <section class="card ca-head no-print">
+      <label>Sıra <select [ngModel]="rows()" (ngModelChange)="setSize(+$event, cols())">@for (n of seatMax; track n) { <option [ngValue]="n">{{ n }}</option> }</select></label>
+      <label>Sütun <select [ngModel]="cols()" (ngModelChange)="setSize(rows(), +$event)">@for (n of seatMax; track n) { <option [ngValue]="n">{{ n }}</option> }</select></label>
+      <button type="button" class="btn sm outline" (click)="arrange('abc')">🔤 Alfabetik</button>
+      <button type="button" class="btn sm outline" (click)="arrange('random')">🎲 Karıştır</button>
+      <button type="button" class="btn sm outline" (click)="arrange('clear')">Temizle</button>
+      <span class="spacer"></span>
+      <button type="button" class="btn sm outline" (click)="print()">🖨️ Yazdır</button>
+      <button type="button" class="btn sm primary" (click)="saveSeating()" [disabled]="busy() || !seatDirty()">💾 Planı kaydet</button>
+    </section>
+    @if (capacityShort()) { <p class="t-alert warning no-print">Sıra sayısı tüm öğrencilere yetmiyor; sıra ya da sütun ekleyin.</p> }
+    <p class="muted no-print">
+      Bir öğrenciye sonra bir sıraya dokunarak yerleştirin; iki sırayı yer değiştirmek için sırayla ikisine dokunun.
+      @if (picked()?.startsWith('s:')) { <button type="button" class="btn sm outline" (click)="unseat()">Sıradan kaldır</button> }
+    </p>
+    <div class="ca-seat-wrap">
+      <div class="board">Tahta</div>
+      <div class="ca-grid" [style.grid-template-columns]="'repeat(' + cols() + ', minmax(84px, 1fr))'">
+        @for (row of grid(); track $index) {
+          @for (k of row; track k) {
+            <button
+              type="button"
+              class="seat"
+              [class.filled]="!!seats()[k]"
+              [class.picked]="picked() === 's:' + k"
+              [class.absent]="seats()[k] && draft()[seats()[k]] === 'yok'"
+              (click)="clickSeat(k)"
+            >
+              {{ seats()[k] ? nameOf().get(seats()[k]) : '' }}
+            </button>
+          }
+        }
+      </div>
+    </div>
+    @if (unseated().length) {
+      <div class="card ca-unseated no-print">
+        <small>Yerleşmemiş öğrenciler ({{ unseated().length }})</small>
+        <div class="chips">
+          @for (m of unseated(); track m.uid) {
+            <button type="button" class="chip" [class.on]="picked() === m.uid" (click)="pickStudent(m.uid)">{{ m.displayName }}</button>
+          }
+        </div>
+      </div>
+    }
+  } @else {
+    <section class="card ca-head no-print">
+      <span>{{ days().length }} gün yoklama alındı.</span>
+      <span class="spacer"></span>
+      <button type="button" class="btn sm outline" (click)="downloadCsv()" [disabled]="!days().length">⬇️ Excel (CSV)</button>
+      <button type="button" class="btn sm outline" (click)="print()">🖨️ Yazdır</button>
+    </section>
+    <div class="card table-wrap">
+      <table class="modern-table">
+        <thead><tr><th>Öğrenci</th><th>Gün</th><th>Devamsız</th><th>Geç</th><th>İzinli</th><th>Devam</th></tr></thead>
+        <tbody>
+          @for (r of summary(); track r.uid) {
+            <tr [class.warn]="r.yok >= 5">
+              <td>{{ r.name }}</td><td>{{ r.days }}</td><td><b>{{ r.yok }}</b></td><td>{{ r.gec }}</td><td>{{ r.izinli }}</td>
+              <td>{{ r.rate === null ? '–' : '%' + r.rate }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  }
+</div>
