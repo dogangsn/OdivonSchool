@@ -224,6 +224,11 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/exam-report/exam-report').then(m => m.ExamReport),
   },
   {
+    path: 'ogretmen/yazili',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/print/paper-exam/paper-exam').then(m => m.PaperExam),
+  },
+  {
     path: 'ogretmen/sinif/:classId/kartlar',
     canActivate: [teacherGuard],
     loadComponent: () =>

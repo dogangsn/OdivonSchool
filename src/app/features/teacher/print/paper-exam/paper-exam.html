@@ -1,0 +1,75 @@
+<div class="container t-page">
+  <div class="print-toolbar">
+    <div>
+      <a routerLink="/ogretmen/sinav/yeni" class="t-crumb">← Sınav oluşturucuya dön</a>
+      <h1>Yazılı sınav kağıdı</h1>
+      <p class="t-sub">Bilgileri doldurun, "Yazdır / PDF" ile basın. B grubunda sorular ve şıklar karışık sıradadır, puanlar aynıdır.</p>
+    </div>
+    <div class="pt-actions">
+      <button type="button" class="btn primary" (click)="print()" [disabled]="!draft()?.items?.length">🖨️ Yazdır / PDF</button>
+    </div>
+  </div>
+
+  @if (!draft()?.items?.length) {
+    <div class="card pe-empty">
+      <p>Önce sınav oluşturucuda soruları seçin, sonra "Kağıt olarak yazdır"a basın.</p>
+      <a routerLink="/ogretmen/sinav/yeni" class="btn primary">Sınav oluşturucuya git</a>
+    </div>
+  } @else {
+    <section class="card pe-form no-print">
+      <label>Okul adı <input [ngModel]="school()" (ngModelChange)="school.set($event)" placeholder="ör. Atatürk Ortaokulu" /></label>
+      <label>Başlık <input [ngModel]="term()" (ngModelChange)="term.set($event)" /></label>
+      <label>Ders <input [ngModel]="subject()" (ngModelChange)="subject.set($event)" placeholder="ör. Matematik" /></label>
+      <label>Sınıf <input [ngModel]="className()" (ngModelChange)="className.set($event)" placeholder="ör. 6/A" /></label>
+      <label>Süre (dk) <input type="number" min="10" max="180" [ngModel]="minutes()" (ngModelChange)="minutes.set(+$event)" /></label>
+      <div class="pe-opts">
+        <label class="chk"><input type="radio" name="g" [checked]="groups() === 'AB'" (change)="groups.set('AB')" /> A ve B grubu</label>
+        <label class="chk"><input type="radio" name="g" [checked]="groups() === 'A'" (change)="groups.set('A')" /> Tek grup</label>
+        <label class="chk"><input type="checkbox" [checked]="withKey()" (change)="withKey.set($any($event.target).checked)" /> Cevap anahtarı sayfası</label>
+        <label class="chk"><input type="checkbox" [checked]="twoCol()" (change)="twoCol.set($any($event.target).checked)" /> İki sütun</label>
+        <label class="chk"><input type="checkbox" [checked]="showTopic()" (change)="showTopic.set($any($event.target).checked)" /> Konuyu yaz</label>
+      </div>
+    </section>
+
+    @for (s of sheets(); track s.group) {
+      <article class="print-sheet paper">
+        <header class="pp-head">
+          <div class="pp-title">
+            <b>{{ schoolName() || '................................ Okulu' }}</b>
+            <span>{{ term() }}</span>
+            <span>{{ subject() || '............' }} Dersi · {{ className() || '......' }}</span>
+          </div>
+          @if (groups() === 'AB') { <div class="pp-group">{{ s.group }}<small>GRUBU</small></div> }
+        </header>
+        <div class="pp-student">
+          <span>Adı Soyadı: ..............................................</span>
+          <span>No: ..........</span>
+          <span>Puan: ..........</span>
+        </div>
+        <p class="pp-info">Süre {{ minutes() }} dakikadır. Her sorunun puanı yanında yazılıdır. Doğru cevabı işaretleyiniz.</p>
+        <ol class="pp-questions" [class.two]="twoCol()">
+          @for (q of s.questions; track $index) {
+            <li>
+              <div class="pp-q"><span class="pp-n">{{ $index + 1 }}.</span> <span class="pp-prompt">{{ q.prompt }}</span> <span class="pp-pts">({{ q.points }} p)</span></div>
+              @if (showTopic() && q.topic) { <div class="pp-topic">{{ q.topic }}</div> }
+              <ul class="pp-opts">
+                @for (o of q.options; track $index) { <li><b>{{ letters[$index] }})</b> {{ o }}</li> }
+              </ul>
+            </li>
+          }
+        </ol>
+        <footer class="pp-foot">Başarılar dilerim. {{ user()?.displayName }}</footer>
+      </article>
+    }
+
+    @if (withKey()) {
+      <article class="print-sheet paper">
+        <h2 class="pp-keytitle">Cevap anahtarı · {{ subject() }} {{ className() }}</h2>
+        @for (k of keys(); track k.group) {
+          <h3>{{ groups() === 'AB' ? k.group + ' grubu' : 'Cevaplar' }}</h3>
+          <div class="pp-key">@for (x of k.key; track $index) { <span>{{ x }}</span> }</div>
+        }
+      </article>
+    }
+  }
+</div>
