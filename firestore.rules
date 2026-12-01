@@ -1082,6 +1082,27 @@ service cloud.firestore {
       allow delete: if isSignedIn() && resource.data.ownerId == request.auth.uid;
     }
 
+    // Öğretmenler arası paylaşılan kütüphane: every teacher reads, the owner writes;
+    // anyone copying bumps `copies` by exactly one.
+    match /sharedContent/{sharedId} {
+      allow read: if isSignedIn() && isTeacherOrAdmin();
+      allow create, update: if isSignedIn() && isTeacherOrAdmin() &&
+        request.resource.data.ownerId == request.auth.uid &&
+        (resource == null || resource.data.ownerId == request.auth.uid) &&
+        request.resource.data.id == sharedId &&
+        sharedId == request.resource.data.kind + '_' + request.resource.data.sourceId &&
+        request.resource.data.kind in ['quiz', 'match', 'deck'] &&
+        request.resource.data.title is string && request.resource.data.title.size() > 0 &&
+        request.resource.data.title.size() <= 120 &&
+        request.resource.data.description is string && request.resource.data.description.size() <= 500 &&
+        request.resource.data.ownerName is string && request.resource.data.ownerName.size() <= 80 &&
+        request.resource.data.copies is int;
+      allow update: if isSignedIn() && isTeacherOrAdmin() &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['copies']) &&
+        request.resource.data.copies == resource.data.copies + 1;
+      allow delete: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());
+    }
+
     // Etkileşimli ders sunumları: only the owner reads or writes the deck.
     match /presentations/{deckId} {
       allow read, delete: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());

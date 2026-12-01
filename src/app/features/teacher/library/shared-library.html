@@ -1,0 +1,90 @@
+<div class="t-page container wide animate-fade-in sl">
+  <div class="t-page-head">
+    <div>
+      <a routerLink="/ogretmen" class="t-crumb">← Öğretmen paneli</a>
+      <h1>📚 Öğretmen kütüphanesi</h1>
+      <p class="t-sub">Diğer öğretmenlerin paylaştığı testler, eşleştirme setleri ve ders sunumları. Beğendiğinizi kopyalayın, kendinize göre düzenleyip sınıfınıza verin.</p>
+    </div>
+    <div class="t-head-actions">
+      <a class="btn outline" routerLink="/ogretmen/icerik">Paylaşmak için içeriklerim →</a>
+    </div>
+  </div>
+
+  <section class="card sl-filters">
+    <input class="grow" [ngModel]="f().text" (ngModelChange)="patch({ text: $event })" placeholder="Ara: konu, başlık, öğretmen…" aria-label="Ara" />
+    <select [ngModel]="f().subject" (ngModelChange)="patch({ subject: $event })" aria-label="Ders">
+      <option value="">Tüm dersler</option>
+      @for (s of subjects; track s) { <option [value]="s">{{ s }}</option> }
+    </select>
+    <select [ngModel]="f().grade" (ngModelChange)="patch({ grade: +$event })" aria-label="Sınıf">
+      <option [ngValue]="0">Tüm sınıflar</option>
+      @for (g of grades; track g) { <option [ngValue]="g">{{ g }}. sınıf</option> }
+    </select>
+    <select [ngModel]="f().kind" (ngModelChange)="patch({ kind: $event })" aria-label="Tür">
+      <option value="">Tüm türler</option>
+      @for (k of kinds; track k) { <option [value]="k">{{ kindLabel[k] }}</option> }
+    </select>
+    <select [ngModel]="f().sort" (ngModelChange)="patch({ sort: $event })" aria-label="Sırala">
+      <option value="yeni">En yeni</option>
+      <option value="populer">En çok kopyalanan</option>
+    </select>
+    <label class="mine"><input type="checkbox" [checked]="onlyMine()" (change)="onlyMine.set(!onlyMine())" /> Paylaştıklarım</label>
+  </section>
+  @if (error()) { <p class="t-alert danger">{{ error() }}</p> }
+
+  @if (all() === null) {
+    <p class="card t-empty">Yükleniyor…</p>
+  } @else {
+    <div class="sl-grid">
+      @for (c of list(); track c.id) {
+        <button type="button" class="card sl-card" (click)="open.set(c)">
+          <span class="t-pill indigo">{{ kindLabel[c.kind] }}</span>
+          <strong>{{ c.title }}</strong>
+          <small>{{ c.subject }} · {{ c.grade }}. sınıf · {{ c.itemCount }} {{ c.kind === 'deck' ? 'slayt' : c.kind === 'match' ? 'kart' : 'soru' }}</small>
+          @if (c.description) { <p>{{ c.description }}</p> }
+          <span class="by">👩‍🏫 {{ c.ownerName }}{{ c.school ? ' · ' + c.school : '' }} · {{ c.copies }} kopya</span>
+        </button>
+      } @empty {
+        <div class="card t-empty">
+          <p>{{ (all() ?? []).length ? 'Aramanıza uyan içerik yok.' : 'Kütüphane henüz boş. İlk paylaşan siz olun!' }}</p>
+        </div>
+      }
+    </div>
+  }
+</div>
+
+@if (open(); as c) {
+  <div class="t-drawer-backdrop" (click)="open.set(null)"></div>
+  <aside class="t-drawer" role="dialog" [attr.aria-label]="c.title">
+    <div class="t-drawer-head">
+      <div>
+        <h2>{{ c.title }}</h2>
+        <small>{{ kindLabel[c.kind] }} · {{ c.subject }} · {{ c.grade }}. sınıf · {{ c.ownerName }} · {{ c.updatedAt | date: 'd MMM y' }}</small>
+      </div>
+      <button type="button" class="t-close" (click)="open.set(null)">✕</button>
+    </div>
+    <div class="t-drawer-body sl-preview">
+      @if (c.description) { <p>{{ c.description }}</p> }
+      @if (c.kind === 'quiz') {
+        @for (q of c.quizItems ?? []; track $index; let i = $index) {
+          <div class="pv-q">
+            <b>{{ i + 1 }}. {{ q.prompt }}</b>
+            <ul>@for (o of q.options; track $index; let k = $index) { <li [class.ok]="k === q.correctIndex">{{ letters[k] }}) {{ o }}</li> }</ul>
+          </div>
+        }
+      } @else if (c.kind === 'match') {
+        <ul class="pv-pairs">@for (p of c.pairs ?? []; track $index) { <li><span>{{ p.a }}</span> ↔ <span>{{ p.b }}</span></li> }</ul>
+      } @else {
+        @for (s of c.slides ?? []; track $index; let i = $index) {
+          <div class="pv-q"><b>{{ i + 1 }}. {{ s.title || '(başlıksız)' }}</b> <small>{{ s.type === 'text' ? 'Anlatım' : s.type === 'quiz' ? 'Soru' : s.type === 'poll' ? 'Anket' : 'Açık cevap' }}</small></div>
+        }
+      }
+    </div>
+    <div class="t-drawer-foot">
+      @if (c.ownerId === user()?.uid) {
+        <button type="button" class="btn danger outline" (click)="unshare(c)">Kütüphaneden kaldır</button>
+      }
+      <button type="button" class="btn primary" (click)="copy(c)" [disabled]="busy()">{{ busy() ? 'Kopyalanıyor…' : '📥 Kendime kopyala' }}</button>
+    </div>
+  </aside>
+}

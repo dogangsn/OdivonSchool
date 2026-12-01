@@ -8,8 +8,10 @@
     <div class="t-head-actions">
       <a class="btn primary" routerLink="/ogretmen/icerik/yeni" [queryParams]="{ tur: 'quiz' }">+ Yeni test</a>
       <a class="btn outline" routerLink="/ogretmen/icerik/yeni" [queryParams]="{ tur: 'match' }">+ Eşleştirme seti</a>
+      <a class="btn outline" routerLink="/ogretmen/kutuphane">📚 Öğretmen kütüphanesi</a>
     </div>
   </div>
+  @if (notice()) { <p class="t-alert success">{{ notice() }}</p> }
 
   @if (content() === undefined) {
     <p class="t-sub">Yükleniyor…</p>
@@ -28,6 +30,7 @@
           <small class="updated">Güncellendi: {{ c.updatedAt | date: 'd MMM y' }}</small>
           <div class="cc-actions">
             <a class="btn sm" [routerLink]="['/ogretmen/icerik', c.id]">Düzenle</a>
+            <button type="button" class="btn sm outline" (click)="share(c)">{{ isShared(c) ? '🌐 Paylaşıldı · güncelle' : '🌐 Paylaş' }}</button>
             <button type="button" class="btn sm outline" (click)="remove(c)">Sil</button>
           </div>
         </div>

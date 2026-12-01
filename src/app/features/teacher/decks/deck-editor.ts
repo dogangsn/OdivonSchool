@@ -6,6 +6,7 @@ import { firstValueFrom, filter, of, switchMap } from 'rxjs';
 import { AuthService } from '../../../core/services/auth';
 import { ClassroomService } from '../../../core/services/classroom';
 import { PresentationService } from '../../../core/services/presentation';
+import { SharedLibraryService } from '../../../core/services/shared-library';
 import { SUBJECTS } from '../../../models/classroom';
 import { Presentation, Slide, SlideType } from '../../../models/presentation';
 import { DECK_MAX_SLIDES, SLIDE_TYPES, blankSlide, safeImageUrl, validateDeck } from '../../../core/presentation';
@@ -23,6 +24,7 @@ export class DeckEditor implements OnInit {
   private auth = inject(AuthService);
   private svc = inject(PresentationService);
   private classroomSvc = inject(ClassroomService);
+  private library = inject(SharedLibraryService);
 
   readonly types = SLIDE_TYPES;
   readonly typeOf = Object.fromEntries(SLIDE_TYPES.map((t) => [t.type, t]));
@@ -163,6 +165,20 @@ export class DeckEditor implements OnInit {
     }
     const id = await this.save();
     if (id) this.router.navigate(['/ogretmen/sunum', id, 'sun'], { queryParams: { sinif: this.presentClass } });
+  }
+
+  shareNote = signal<string | null>(null);
+
+  async share(d: Presentation) {
+    const desc = prompt(`"${d.title}" öğretmen kütüphanesinde paylaşılsın mı? Diğer öğretmenler kopyalayabilir.\n\nKısa bir açıklama (isteğe bağlı):`, '');
+    if (desc === null) return;
+    const u = await firstValueFrom(this.auth.appUser$.pipe(filter((x) => !!x)));
+    try {
+      await this.library.share(u!, { kind: 'deck', deck: d }, desc);
+      this.shareNote.set(`"${d.title}" kütüphanede paylaşıldı.`);
+    } catch (err: any) {
+      this.shareNote.set(`Paylaşılamadı: ${err?.message ?? err}`);
+    }
   }
 
   async remove(d: Presentation) {
