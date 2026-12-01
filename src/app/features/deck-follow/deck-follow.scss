@@ -1,0 +1,18 @@
+.df { max-width: 760px; padding-top: 16px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 12px; }
+.df-back { color: var(--text-muted); text-decoration: none; }
+.df-top { margin: 0; color: #dc2626; font-weight: 700; font-size: 0.9rem; }
+.df-card { padding: 20px; display: flex; flex-direction: column; gap: 14px; }
+.df-card.center { align-items: center; text-align: center; }
+.df-card h1 { margin: 0; font-size: 1.6rem; }
+.df-card .body { margin: 0; font-size: 1.1rem; line-height: 1.5; white-space: pre-wrap; }
+.df-card img { max-width: 100%; max-height: 320px; object-fit: contain; border-radius: 12px; }
+.emo { font-size: 2.6rem; }
+.opts { display: flex; flex-direction: column; gap: 10px; }
+.opt { display: flex; gap: 12px; align-items: center; padding: 16px; border-radius: 14px; border: 2px solid var(--border); background: var(--surface, #fff); color: inherit; font: inherit; font-size: 1.1rem; text-align: left; cursor: pointer; }
+.opt b { color: var(--primary); }
+.opt.picked { border-color: var(--primary); background: var(--primary-light); }
+.opt.correct { border-color: #22c55e; background: rgba(34, 197, 94, 0.14); }
+.opt:disabled { cursor: default; }
+textarea { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid var(--border); background: transparent; color: inherit; font: inherit; }
+blockquote { margin: 0; padding: 10px 12px; border-left: 3px solid var(--primary); background: var(--bg-alt); border-radius: 6px; }
+.muted { color: var(--text-muted); margin: 0; }

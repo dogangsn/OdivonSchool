@@ -728,6 +728,40 @@ service cloud.firestore {
 
       // Live competition. The teacher's app is the referee: it keeps the
       // answers in `private`, opens questions and writes every score.
+      // A deck on the board right now; students follow the current slide.
+      match /decks/{sessionId} {
+        allow read: if isClassTeacher(classId) || isClassMember(classId) || isAdmin();
+        allow create: if isClassTeacher(classId) &&
+          request.resource.data.teacherId == request.auth.uid &&
+          request.resource.data.classId == classId &&
+          request.resource.data.id == sessionId &&
+          request.resource.data.status == 'live';
+        allow update: if isClassTeacher(classId) &&
+          request.resource.data.teacherId == resource.data.teacherId &&
+          request.resource.data.status in ['live', 'ended'];
+        allow delete: if isClassTeacher(classId);
+
+        // One answer per student per slide, only on the slide on the board.
+        match /responses/{responseId} {
+          allow read: if isClassTeacher(classId) || (isSignedIn() && responseId.split('_')[1] == request.auth.uid);
+          allow create: if isClassMember(classId) &&
+            request.resource.data.keys().hasOnly(['uid', 'name', 'slide', 'choice', 'text', 'at']) &&
+            request.resource.data.uid == request.auth.uid &&
+            responseId == string(request.resource.data.slide) + '_' + request.auth.uid &&
+            request.resource.data.name is string && request.resource.data.name.size() <= 80 &&
+            request.resource.data.slide is int &&
+            (request.resource.data.choice == null || request.resource.data.choice is int) &&
+            (request.resource.data.text == null ||
+              (request.resource.data.text is string && request.resource.data.text.size() <= 200)) &&
+            request.resource.data.at is int &&
+            get(/databases/$(database)/documents/classes/$(classId)/decks/$(sessionId)).data.status == 'live' &&
+            get(/databases/$(database)/documents/classes/$(classId)/decks/$(sessionId)).data.locked == false &&
+            get(/databases/$(database)/documents/classes/$(classId)/decks/$(sessionId)).data.slideIndex == request.resource.data.slide;
+          allow update: if false;
+          allow delete: if isClassTeacher(classId);
+        }
+      }
+
       match /live/{sessionId} {
         allow read: if isClassTeacher(classId) || isClassMember(classId) || isAdmin();
         allow create: if isClassTeacher(classId) &&
@@ -1025,6 +1059,18 @@ service cloud.firestore {
       allow update: if isSignedIn() && resource.data.ownerId == request.auth.uid &&
         isValidTeacherQuestion(request.resource.data);
       allow delete: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+    }
+
+    // Etkileşimli ders sunumları: only the owner reads or writes the deck.
+    match /presentations/{deckId} {
+      allow read, delete: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());
+      allow create, update: if isSignedIn() && isTeacherOrAdmin() &&
+        request.resource.data.ownerId == request.auth.uid &&
+        (resource == null || resource.data.ownerId == request.auth.uid) &&
+        request.resource.data.id == deckId &&
+        request.resource.data.title is string && request.resource.data.title.size() > 0 &&
+        request.resource.data.title.size() <= 120 &&
+        request.resource.data.slides is list && request.resource.data.slides.size() <= 40;
     }
 
     match /teacherContent/{contentId} {

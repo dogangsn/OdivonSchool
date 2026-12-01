@@ -224,6 +224,21 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/exam-report/exam-report').then(m => m.ExamReport),
   },
   {
+    path: 'ogretmen/sunumlar',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/decks/deck-editor').then(m => m.DeckEditor),
+  },
+  {
+    path: 'ogretmen/sunum/:id',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/decks/deck-editor').then(m => m.DeckEditor),
+  },
+  {
+    path: 'ogretmen/sunum/:id/sun',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/decks/deck-present').then(m => m.DeckPresent),
+  },
+  {
     path: 'ogretmen/odev/yeni',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/assignment-builder/assignment-builder').then(m => m.AssignmentBuilder),
@@ -254,6 +269,11 @@ export const routes: Routes = [
     path: 'ogretmen/canli/:classId/:sessionId',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/live/live-host/live-host').then(m => m.LiveHost),
+  },
+  {
+    path: 'sunum/:classId/:sessionId',
+    canActivate: [authGuard],
+    loadComponent: () => import('./features/deck-follow/deck-follow').then(m => m.DeckFollow),
   },
   {
     path: 'canli/:classId/:sessionId',

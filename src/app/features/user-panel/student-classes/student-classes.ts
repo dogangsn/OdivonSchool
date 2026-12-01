@@ -1,3 +1,5 @@
+import { PresentationService } from '../../../core/services/presentation';
+import { DeckSession } from '../../../models/presentation';
 import { Component, computed, inject, signal } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { FormsModule } from '@angular/forms';
@@ -30,6 +32,7 @@ export class StudentClasses {
   private auth = inject(AuthService);
   private classroom = inject(ClassroomService);
   private live = inject(LiveService);
+  private decks = inject(PresentationService);
   private duels = inject(DuelService);
   private notifications = inject(NotificationService);
 
@@ -54,6 +57,22 @@ export class StudentClasses {
           : combineLatest(
               classes.map((c) =>
                 this.live.activeSessions(c.id).pipe(map((list) => list.map((session) => ({ classroom: c, session }))))
+              )
+            ).pipe(map((groups) => groups.flat()))
+      )
+    ),
+    { initialValue: [] }
+  );
+
+  /** Lesson decks on the board right now in my classes. */
+  decksNow = toSignal(
+    toObservable(this.classes).pipe(
+      switchMap((classes: Classroom[]) =>
+        classes.length === 0
+          ? of([] as { classroom: Classroom; session: DeckSession }[])
+          : combineLatest(
+              classes.map((c) =>
+                this.decks.activeSessions(c.id).pipe(map((list) => list.map((session) => ({ classroom: c, session }))))
               )
             ).pipe(map((groups) => groups.flat()))
       )

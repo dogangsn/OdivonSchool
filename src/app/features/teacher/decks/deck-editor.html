@@ -1,0 +1,132 @@
+@if (listMode) {
+  <div class="t-page container animate-fade-in dk">
+    <div class="t-page-head">
+      <div>
+        <a routerLink="/ogretmen" class="t-crumb">← Öğretmen paneli</a>
+        <h1>🖥️ Ders sunumlarım</h1>
+        <p class="t-sub">
+          Slaytlarınızı tahtaya yansıtın; araya soru, anket ve açık cevap slaytları koyun. Öğrenciler kendi cihazından cevaplar,
+          sonuçları anında tahtada görürsünüz.
+        </p>
+      </div>
+      <div class="t-head-actions">
+        <a class="btn primary" routerLink="/ogretmen/sunum/yeni">+ Yeni sunum</a>
+      </div>
+    </div>
+    <div class="dk-grid">
+      @for (d of decks(); track d.id) {
+        <div class="card dk-card">
+          <a [routerLink]="['/ogretmen/sunum', d.id]" class="dk-card-main">
+            <strong>{{ d.title }}</strong>
+            <small>{{ d.subject }} · {{ d.grade }}. sınıf · {{ d.slides.length }} slayt</small>
+          </a>
+          <button type="button" class="btn sm outline" (click)="remove(d)" aria-label="Sil">🗑️</button>
+        </div>
+      } @empty {
+        <div class="card t-empty">
+          <p>Henüz sunumunuz yok.</p>
+          <a class="btn primary" routerLink="/ogretmen/sunum/yeni">İlk sunumu hazırla</a>
+        </div>
+      }
+    </div>
+  </div>
+} @else {
+  <div class="t-page container wide animate-fade-in dk">
+    <div class="t-page-head">
+      <div>
+        <a routerLink="/ogretmen/sunumlar" class="t-crumb">← Sunumlarım</a>
+        <h1>{{ id ? 'Sunumu düzenle' : 'Yeni sunum' }}</h1>
+      </div>
+      <div class="t-head-actions dk-present">
+        <select name="pc" [(ngModel)]="presentClass" aria-label="Sunulacak sınıf">
+          <option value="">Sınıf seçin</option>
+          @for (c of activeClasses(); track c.id) { <option [value]="c.id">{{ c.name }}</option> }
+        </select>
+        <button type="button" class="btn outline" (click)="present()" [disabled]="saving()">▶️ Sınıfta sun</button>
+        <button type="button" class="btn primary" (click)="save()" [disabled]="saving()">{{ saving() ? 'Kaydediliyor…' : '💾 Kaydet' }}</button>
+      </div>
+    </div>
+
+    @if (errors().length) {
+      <div class="t-alert danger"><ul class="err-list">@for (e of errors(); track $index) { <li>{{ e }}</li> }</ul></div>
+    } @else if (savedAt()) {
+      <div class="t-alert success">✓ Kaydedildi.</div>
+    }
+
+    @if (loading()) {
+      <p class="card t-empty">Yükleniyor…</p>
+    } @else {
+      <section class="card dk-meta">
+        <input name="t" [(ngModel)]="title" maxlength="120" placeholder="Sunum adı, örn. Kesirlerle tanışalım" class="grow" />
+        <select name="s" [(ngModel)]="subject">@for (s of subjects; track s) { <option [value]="s">{{ s }}</option> }</select>
+        <select name="g" [(ngModel)]="grade">@for (g of grades; track g) { <option [ngValue]="g">{{ g }}. sınıf</option> }</select>
+      </section>
+
+      <div class="dk-layout">
+        <aside class="card dk-slides">
+          @for (s of slides(); track $index; let i = $index) {
+            <button type="button" class="dk-thumb" [class.active]="current() === i" (click)="current.set(i)">
+              <span class="n">{{ i + 1 }}</span>
+              <span class="ic">{{ typeOf[s.type].icon }}</span>
+              <span class="tt">{{ s.title || typeOf[s.type].label }}</span>
+            </button>
+          }
+          <div class="dk-add">
+            <small>Slayt ekle ({{ slides().length }}/{{ maxSlides }})</small>
+            @for (t of types; track t.type) {
+              <button type="button" class="btn sm outline" (click)="addSlide(t.type)" [title]="t.hint">{{ t.icon }} {{ t.label }}</button>
+            }
+          </div>
+        </aside>
+
+        @if (slide(); as s) {
+          <section class="card dk-edit">
+            <div class="dk-edit-head">
+              <div class="t-chip-row">
+                @for (t of types; track t.type) {
+                  <button type="button" [class.selected]="s.type === t.type" (click)="setType(t.type)">{{ t.icon }} {{ t.label }}</button>
+                }
+              </div>
+              <span class="spacer"></span>
+              <button type="button" class="btn sm outline" (click)="move(-1)" [disabled]="current() === 0">↑</button>
+              <button type="button" class="btn sm outline" (click)="move(1)" [disabled]="current() === slides().length - 1">↓</button>
+              <button type="button" class="btn sm outline" (click)="duplicate()" title="Çoğalt">⧉</button>
+              <button type="button" class="btn sm outline" (click)="removeSlide()" [disabled]="slides().length <= 1" title="Sil">🗑️</button>
+            </div>
+            <label>Başlık / soru
+              <input name="st" [ngModel]="s.title" (ngModelChange)="patch({ title: $event })" maxlength="120"
+                [placeholder]="s.type === 'text' ? 'Örn. Kesir nedir?' : 'Örn. Pizzanın yarısı kaç dilimdir?'" />
+            </label>
+            <label>{{ s.type === 'text' ? 'Metin' : 'Açıklama (isteğe bağlı)' }}
+              <textarea name="sb" rows="5" [ngModel]="s.body" (ngModelChange)="patch({ body: $event })" maxlength="1500"></textarea>
+            </label>
+            <label>Görsel bağlantısı (isteğe bağlı, https://…)
+              <input name="si" [ngModel]="s.imageUrl" (ngModelChange)="patch({ imageUrl: $event })" placeholder="https://…" />
+            </label>
+            @if (s.imageUrl && imageOk(s.imageUrl)) { <img class="dk-img-prev" [src]="s.imageUrl" alt="" /> }
+
+            @if (s.type === 'quiz' || s.type === 'poll') {
+              <div class="dk-opts">
+                <small>{{ s.type === 'quiz' ? 'Seçenekler: doğru olanı işaretleyin' : 'Seçenekler' }}</small>
+                @for (o of s.options; track $index; let i = $index) {
+                  <div class="dk-opt">
+                    @if (s.type === 'quiz') {
+                      <input type="radio" name="correct" [checked]="s.correctIndex === i" (change)="patch({ correctIndex: i })" [attr.aria-label]="letters[i] + ' doğru'" />
+                    }
+                    <b>{{ letters[i] }}</b>
+                    <input [name]="'o' + i" [ngModel]="o" (ngModelChange)="setOption(i, $event)" maxlength="120" />
+                    <button type="button" class="btn sm outline" (click)="removeOption(i)" [disabled]="s.options.length <= 2">✕</button>
+                  </div>
+                }
+                @if (s.options.length < 6) { <button type="button" class="btn sm outline" (click)="addOption()">+ Seçenek</button> }
+              </div>
+            }
+            @if (s.type === 'open') {
+              <p class="t-sub">Öğrenciler en fazla 200 karakterlik bir cevap yazar; cevaplar tahtada duvar olarak görünür.</p>
+            }
+          </section>
+        }
+      </div>
+    }
+  </div>
+}

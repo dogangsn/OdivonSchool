@@ -25,6 +25,17 @@
     </a>
   }
 
+  @for (d of decksNow(); track d.session.id) {
+    <a class="live-banner" [routerLink]="['/sunum', d.classroom.id, d.session.id]">
+      <span class="live-pulse">🖥️</span>
+      <span class="live-text">
+        <strong>Canlı ders başladı!</strong>
+        <small>{{ d.classroom.name }} · {{ d.session.title }}</small>
+      </span>
+      <span class="live-join">Katıl →</span>
+    </a>
+  }
+
   @for (o of openDuels(); track o.duel.id) {
     <a class="live-banner duel-banner" [routerLink]="['/duello', o.classroom.id, o.duel.id]">
       <span class="live-pulse">⚔️</span>

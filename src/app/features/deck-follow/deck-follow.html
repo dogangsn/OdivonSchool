@@ -1,0 +1,51 @@
+<div class="df container animate-fade-in">
+  <a routerLink="/panel" class="df-back">← Panele dön</a>
+  @if (session() === undefined) {
+    <p class="card df-card">Bağlanıyor…</p>
+  } @else if (!session()) {
+    <div class="card df-card center"><div class="emo">🔒</div><p>Bu sunuma ulaşılamıyor.</p></div>
+  } @else if (session()!.status === 'ended') {
+    <div class="card df-card center"><div class="emo">👋</div><h1>Sunum bitti</h1><p>Katıldığın için teşekkürler!</p></div>
+  } @else {
+    @if (session(); as s) {
+      <p class="df-top">● Canlı ders · {{ s.title }} · {{ s.slideIndex + 1 }}/{{ s.slideCount }}</p>
+      <section class="card df-card">
+        @if (s.slide.title) { <h1>{{ s.slide.title }}</h1> }
+        @if (s.slide.body) { <p class="body">{{ s.slide.body }}</p> }
+        @if (s.slide.imageUrl) { <img [src]="s.slide.imageUrl" alt="" /> }
+
+        @if (s.slide.type === 'quiz' || s.slide.type === 'poll') {
+          <div class="opts">
+            @for (o of s.slide.options; track $index; let i = $index) {
+              <button
+                type="button"
+                class="opt"
+                [class.picked]="mine()?.choice === i"
+                [class.correct]="s.revealIndex === i"
+                [disabled]="!canAnswer() || busy()"
+                (click)="choose(i)"
+              >
+                <b>{{ letters[i] }}</b> {{ o }}
+              </button>
+            }
+          </div>
+        }
+        @if (s.slide.type === 'open') {
+          @if (mine(); as m) {
+            <blockquote>{{ m.text }}</blockquote>
+          } @else {
+            <textarea rows="3" [maxlength]="openMax" name="t" [(ngModel)]="text" [disabled]="!canAnswer()" placeholder="Cevabını yaz…"></textarea>
+            <button type="button" class="btn primary" (click)="sendText()" [disabled]="!canAnswer() || busy() || !text.trim()">Gönder</button>
+          }
+        }
+
+        @if (result() === 'right') { <p class="t-alert success">🎉 Doğru!</p> }
+        @else if (result() === 'wrong') { <p class="t-alert danger">Bu sefer olmadı. Doğru cevap {{ letters[s.revealIndex!] }}.</p> }
+        @else if (mine()) { <p class="t-alert success">✓ Cevabın gönderildi. Tahtaya bak!</p> }
+        @else if (s.locked && s.slide.type !== 'text') { <p class="t-alert warning">Öğretmen cevapları kapattı.</p> }
+        @if (error()) { <p class="t-alert danger">{{ error() }}</p> }
+        @if (s.slide.type === 'text') { <p class="muted">Öğretmenini dinle; sıradaki slayt kendiliğinden gelecek.</p> }
+      </section>
+    }
+  }
+</div>
