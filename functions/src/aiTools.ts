@@ -19,6 +19,12 @@ import {
   parseAiQuestions,
   quotaDay,
   tierOf,
+  ASSISTANT_TASKS,
+  AssistantTask,
+  buildAssistantPrompt,
+  cleanAssistantText,
+  parseDeckDraft,
+  parseWrittenDraft,
 } from './aiLogic';
 
 /**
@@ -255,5 +261,41 @@ export const summarizeBookPage = onCall(OPTS, async (request) => {
   } catch (err) {
     logger.warn('summarizeBookPage failed', { bookId, page, err: String(err) });
     throw new HttpsError('unavailable', 'Özet şu an çıkarılamadı. Biraz sonra tekrar dene.');
+  }
+});
+
+/** Öğretmen asistanı: ders planı, yazılı soruları, sunum taslağı, veli mesajı, rubrik, etkinlik, serbest soru. Kaydetmez. */
+export const teacherAssistant = onCall(OPTS, async (request) => {
+  if (!request.auth) throw new HttpsError('unauthenticated', 'Giriş yapmanız gerekiyor.');
+  const uid = request.auth.uid;
+  const user = await caller(uid);
+  if (user?.role !== 'teacher' && user?.role !== 'admin') throw new HttpsError('permission-denied', 'Asistan öğretmenler içindir.');
+  const d = request.data ?? {};
+  const task = (ASSISTANT_TASKS as string[]).includes(d.task) ? (d.task as AssistantTask) : 'chat';
+  const grade = Number.isInteger(d.grade) && d.grade >= 1 && d.grade <= 12 ? d.grade : null;
+  const input = {
+    task,
+    grade,
+    subject: str(d.subject, 60),
+    topic: str(d.topic, 200),
+    details: str(d.details, 2000),
+    minutes: Number(d.minutes) || null,
+    count: Number(d.count) || null,
+  };
+  if (task === 'chat' && !input.details.trim()) throw new HttpsError('invalid-argument', 'Bir soru yazın.');
+  const quota = await consumeQuota(uid, user, 'teacherAssistant');
+  const prompt = buildAssistantPrompt(input);
+  try {
+    if (task === 'written' || task === 'deck') {
+      const raw = await callGemini([{ text: prompt }], { temperature: 0.6, maxTokens: 3000, json: true });
+      const json = extractJson(raw);
+      const out = task === 'written' ? { written: parseWrittenDraft(json) } : { deck: parseDeckDraft(json) };
+      return { task, ...out, used: quota.used, limit: quota.limit };
+    }
+    const text = cleanAssistantText(await callGemini([{ text: prompt }], { temperature: 0.7, maxTokens: 2000 }));
+    return { task, text, used: quota.used, limit: quota.limit };
+  } catch (err) {
+    logger.warn('teacherAssistant failed', { task, err: String(err) });
+    throw new HttpsError('unavailable', 'Asistan şu an cevap veremiyor. Biraz sonra tekrar deneyin.');
   }
 });

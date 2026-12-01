@@ -239,6 +239,11 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/decks/deck-present').then(m => m.DeckPresent),
   },
   {
+    path: 'ogretmen/asistan',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/assistant/teacher-assistant').then(m => m.TeacherAssistant),
+  },
+  {
     path: 'ogretmen/kutuphane',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/library/shared-library').then(m => m.SharedLibrary),

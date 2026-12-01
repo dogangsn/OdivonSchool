@@ -1,0 +1,20 @@
+.as { display: flex; flex-direction: column; gap: 14px; max-width: 980px; }
+.as-tasks { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.as-task { padding: 12px; display: flex; flex-direction: column; gap: 2px; align-items: flex-start; text-align: left; cursor: pointer; border: 2px solid transparent; color: inherit; font: inherit; }
+.as-task.on { border-color: var(--primary); background: var(--primary-light); }
+.as-task .ic { font-size: 1.4rem; }
+.as-task small { color: var(--text-muted); font-size: 0.78rem; }
+.as-form { padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+.as-form .row { display: flex; flex-wrap: wrap; gap: 10px; }
+.as-form label { display: flex; flex-direction: column; gap: 4px; font-weight: 600; font-size: 0.9rem; }
+.as-form .grow { flex: 1 1 240px; }
+.as input, .as select, .as textarea { padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: inherit; font: inherit; font-weight: 400; }
+.as input[type='number'] { width: 90px; }
+.actions { display: flex; align-items: center; gap: 10px; }
+.spacer { flex: 1; }
+.muted { color: var(--text-muted); }
+.as-out { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+.out-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.out-head h3 { margin: 0; flex: 1; font-size: 1.05rem; }
+.out-text { margin: 0; white-space: pre-wrap; font: inherit; line-height: 1.55; }
+.out-list { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }

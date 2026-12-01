@@ -12,6 +12,9 @@ import {
   parsePhotoSolution,
   quotaDay,
   tierOf,
+  buildAssistantPrompt,
+  parseWrittenDraft,
+  parseDeckDraft,
 } from './aiLogic';
 
 test('teacher prompt carries grade, topic, outcome and source text', () => {
@@ -85,4 +88,34 @@ test('cleans page summaries and detects empty pages', () => {
   assert.equal(cleanPageSummary('  '), null);
   const t = cleanPageSummary('```\n## Hücre\n* **Hücre** en küçük birimdir.\n\n\n- Zarı vardır.\n! Hücre canlıdır.\n```');
   assert.equal(t, '# Hücre\n- Hücre en küçük birimdir.\n\n- Zarı vardır.\n! Hücre canlıdır.');
+});
+
+test('assistant prompts carry the task and context', () => {
+  const plan = buildAssistantPrompt({ task: 'plan', grade: 5, subject: 'Fen Bilimleri', topic: 'Kuvvet', details: 'deney olsun', minutes: 40 });
+  assert.match(plan, /40 dakikalık/);
+  assert.match(plan, /5\. sınıf/);
+  assert.match(plan, /deney olsun/);
+  const w = buildAssistantPrompt({ task: 'written', grade: 7, subject: 'Türkçe', topic: 'Fiilimsi', details: '', count: 50 });
+  assert.match(w, /10 adet/);
+  assert.match(buildAssistantPrompt({ task: 'parent', grade: 3, subject: '', topic: '', details: 'ödev yapmıyor' }), /Sayın Veli/);
+});
+
+test('written draft points always add up to 100', () => {
+  const d = parseWrittenDraft([{ prompt: 'Fiilimsi nedir, açıklayınız.', points: 30 }, { prompt: 'Örnek veriniz.', points: 30 }, { prompt: 'x' }]);
+  assert.equal(d.length, 2);
+  assert.equal(d[0].points + d[1].points, 100);
+  assert.deepEqual(parseWrittenDraft('bozuk'), []);
+});
+
+test('deck draft keeps valid slides and fixes broken quiz slides', () => {
+  const d = parseDeckDraft({ title: 'Kuvvet', slides: [
+    { type: 'text', title: 'Kuvvet nedir?', body: 'İtme ya da çekme.' },
+    { type: 'quiz', title: 'Birimi?', options: ['Newton', 'Metre'], correctIndex: 5 },
+    { type: 'poll', title: 'Tek seçenek', options: ['a'] },
+    { type: 'weird', title: '' },
+  ] });
+  assert.equal(d.title, 'Kuvvet');
+  assert.equal(d.slides.length, 3);
+  assert.equal(d.slides[1].correctIndex, 0);
+  assert.equal(d.slides[2].type, 'text');
 });

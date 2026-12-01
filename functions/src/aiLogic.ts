@@ -35,6 +35,7 @@ export const AI_LIMITS = {
   odi: { free: 5, premium: 60, teacher: 60 },
   photo: { free: 2, premium: 30, teacher: 30 },
   pageSummary: { free: 3, premium: 40, teacher: 40 },
+  teacherAssistant: { teacher: 40 },
 } as const;
 
 const DIFF_LABEL: Record<number, string> = { 1: 'çok kolay', 2: 'kolay', 3: 'orta', 4: 'zor', 5: 'çok zor' };
@@ -292,4 +293,119 @@ export function cleanPageSummary(raw: string): string | null {
     .filter((l, i, all) => l.trim() || (i > 0 && all[i - 1].trim()));
   const text = clip(lines.join('\n'), 2000);
   return text || null;
+}
+
+// ---------------------------------------------------------------- teacher assistant
+
+export type AssistantTask = 'plan' | 'written' | 'deck' | 'parent' | 'rubric' | 'activity' | 'chat';
+export const ASSISTANT_TASKS: AssistantTask[] = ['plan', 'written', 'deck', 'parent', 'rubric', 'activity', 'chat'];
+
+export interface AssistantInput {
+  task: AssistantTask;
+  grade: number | null;
+  subject: string;
+  topic: string;
+  /** Free text: extra wishes, the parent situation, or the chat question. */
+  details: string;
+  minutes?: number | null;
+  count?: number | null;
+}
+
+const ASSISTANT_ROLE = `Sen Türkiye'de çalışan deneyimli, Türkiye Yüzyılı Maarif Modeli'ni (MEB) bilen bir öğretmen asistanısın. Türkçe, açık ve uygulanabilir yaz. Öğrenci adı ya da kişisel bilgi uydurma.`;
+
+export function buildAssistantPrompt(i: AssistantInput): string {
+  const who = `${i.grade ? `${i.grade}. sınıf` : 'Sınıf belirtilmedi'}${i.subject ? `, ${clip(i.subject, 60)} dersi` : ''}${i.topic ? `, konu: "${clip(i.topic, 200)}"` : ''}.`;
+  const extra = i.details?.trim() ? `\nÖğretmenin notu:\n${clip(i.details, 2000)}` : '';
+  const n = Math.max(1, Math.min(10, Math.round(i.count ?? 5)));
+  switch (i.task) {
+    case 'plan':
+      return `${ASSISTANT_ROLE}
+${who} ${Math.max(10, Math.min(240, Math.round(i.minutes ?? 40)))} dakikalık bir ders planı hazırla.
+Başlıklar: Kazanım/amaç, Gerekli materyal, Giriş (dikkat çekme), Geliştirme (adım adım, süreleriyle), Ölçme-değerlendirme (2-3 kısa soru), Kapanış ve ödev. Madde işaretleri kullan, en fazla 450 kelime.${extra}`;
+    case 'written':
+      return `${ASSISTANT_ROLE}
+${who} ${n} adet açık uçlu yazılı sınav sorusu yaz. Puanların toplamı 100 olsun. Her soru tek başına anlaşılır olsun, cevap anahtarı kısa olsun.${extra}
+Sadece şu JSON'u döndür:
+[{"prompt":"soru metni","points":20,"answer":"beklenen cevabın kısa özeti"}]`;
+    case 'deck':
+      return `${ASSISTANT_ROLE}
+${who} sınıfta yansıtılacak etkileşimli bir ders sunumu hazırla: 6-10 slayt. Anlatım slaytlarının arasına 2-3 çoktan seçmeli soru, 1 anket ve 1 açık cevap slaytı koy. Metinler kısa olsun (slayt başına en fazla 60 kelime).${extra}
+Sadece şu JSON'u döndür:
+{"title":"sunum adı","slides":[{"type":"text","title":"…","body":"…"},{"type":"quiz","title":"soru","options":["…","…","…","…"],"correctIndex":0},{"type":"poll","title":"…","options":["…","…"]},{"type":"open","title":"…"}]}`;
+    case 'parent':
+      return `${ASSISTANT_ROLE}
+Bir veliye gönderilecek kısa, saygılı ve yapıcı bir mesaj taslağı yaz. ${who}
+Önce olumlu bir gözlem, sonra durum, sonra evde yapılabilecek 1-2 somut öneri, en sonda iş birliği daveti. "Sayın Veli" diye başla, en fazla 140 kelime. Öğrencinin adı yerine [Öğrenci adı] yaz.${extra}`;
+    case 'rubric':
+      return `${ASSISTANT_ROLE}
+${who} bir performans görevi / proje için dereceli puanlama anahtarı (rubrik) hazırla. 4-5 ölçüt, her ölçüt için 4 düzey (Çok iyi / İyi / Geliştirilmeli / Yetersiz) ve puanları; toplam 100. Önce görevin kısa tanımını yaz, sonra rubriği madde madde ver.${extra}`;
+    case 'activity':
+      return `${ASSISTANT_ROLE}
+${who} sınıf içinde yapılabilecek ${Math.min(n, 5)} etkinlik fikri öner. Her biri için: ad, süre, malzeme, nasıl oynanır (3-4 adım), hangi beceriyi geliştirir. Az malzemeli ve kalabalık sınıfa uygun olsun.${extra}`;
+    default:
+      return `${ASSISTANT_ROLE}
+${who}
+Öğretmenin sorusu:
+${clip(i.details || 'Bu konuyu öğrencilere nasıl anlatabilirim?', 2000)}
+Kısa ve uygulanabilir cevap ver (en fazla 300 kelime).`;
+  }
+}
+
+export interface WrittenDraft {
+  prompt: string;
+  points: number;
+  answer: string;
+}
+
+/** Model JSON → up to 10 open questions whose points add up to 100. */
+export function parseWrittenDraft(raw: unknown): WrittenDraft[] {
+  const list = (Array.isArray(raw) ? raw : []).slice(0, 10);
+  const items = list
+    .map((r: any) => ({ prompt: clip(String(r?.prompt ?? ''), 1000), points: Math.round(Number(r?.points) || 0), answer: clip(String(r?.answer ?? ''), 600) }))
+    .filter((q) => q.prompt.length >= 5);
+  if (!items.length) return [];
+  const sum = items.reduce((a, q) => a + Math.max(0, q.points), 0);
+  if (sum !== 100) {
+    const base = Math.floor(100 / items.length);
+    items.forEach((q, i) => (q.points = base + (i < 100 - base * items.length ? 1 : 0)));
+  }
+  return items;
+}
+
+export interface DeckDraftSlide {
+  type: 'text' | 'quiz' | 'poll' | 'open';
+  title: string;
+  body: string;
+  imageUrl: string;
+  options: string[];
+  correctIndex: number;
+}
+
+export function parseDeckDraft(raw: unknown): { title: string; slides: DeckDraftSlide[] } {
+  const r = (raw ?? {}) as Record<string, any>;
+  const slides: DeckDraftSlide[] = (Array.isArray(r.slides) ? r.slides : [])
+    .slice(0, 20)
+    .map((s: any): DeckDraftSlide | null => {
+      const type = ['text', 'quiz', 'poll', 'open'].includes(s?.type) ? s.type : 'text';
+      const options = Array.isArray(s?.options) ? s.options.map((o: any) => clip(String(o ?? ''), 120)).filter(Boolean).slice(0, 6) : [];
+      const title = clip(String(s?.title ?? ''), 120);
+      const body = clip(String(s?.body ?? ''), 1500);
+      if (!title && !body) return null;
+      if ((type === 'quiz' || type === 'poll') && options.length < 2) return { type: 'text', title, body, imageUrl: '', options: [], correctIndex: -1 };
+      const ci = Number.isInteger(s?.correctIndex) && s.correctIndex >= 0 && s.correctIndex < options.length ? s.correctIndex : 0;
+      return {
+        type,
+        title,
+        body,
+        imageUrl: '',
+        options: type === 'quiz' || type === 'poll' ? options : [],
+        correctIndex: type === 'quiz' ? ci : -1,
+      };
+    })
+    .filter((s: DeckDraftSlide | null): s is DeckDraftSlide => !!s);
+  return { title: clip(String(r.title ?? ''), 120) || 'Yeni sunum', slides };
+}
+
+export function cleanAssistantText(raw: string): string {
+  return clip(String(raw ?? '').replace(/^```[a-z]*\n?|```$/g, '').trim(), 6000);
 }

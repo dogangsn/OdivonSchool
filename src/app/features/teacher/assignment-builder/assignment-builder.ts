@@ -5,6 +5,7 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { of, switchMap } from 'rxjs';
 import { AuthService } from '../../../core/services/auth';
 import { ClassroomService } from '../../../core/services/classroom';
+import { WRITTEN_DRAFT_KEY } from '../../../core/services/teacher-assistant';
 import { QuizItem, SUBJECTS, WrittenPrompt } from '../../../models/classroom';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
 import { VIDEO_MAX_QUESTIONS, cleanQuizItem, embedUrl, parseYouTube, validateVideoQuiz } from '../../../core/video';
@@ -71,6 +72,22 @@ export class AssignmentBuilder {
     this.items.update((l) => l.filter((_, j) => j !== i));
   }
   saving = signal(false);
+
+  constructor() {
+    if (this.route.snapshot.queryParamMap.get('taslak')) {
+      try {
+        const d = JSON.parse(sessionStorage.getItem(WRITTEN_DRAFT_KEY) || 'null');
+        if (d?.prompts?.length) {
+          this.prompts.set(d.prompts.slice(0, WRITTEN_MAX_PROMPTS));
+          this.title = d.title || '';
+          if (d.subject) this.subject = d.subject;
+        }
+        sessionStorage.removeItem(WRITTEN_DRAFT_KEY);
+      } catch {
+        /* ignore */
+      }
+    }
+  }
 
   update(i: number, patch: Partial<WrittenPrompt>) {
     this.prompts.update((list) => list.map((p, j) => (j === i ? { ...p, ...patch } : p)));

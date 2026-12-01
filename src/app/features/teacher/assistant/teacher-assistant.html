@@ -1,0 +1,92 @@
+<div class="t-page container animate-fade-in as">
+  <div class="t-page-head">
+    <div>
+      <a routerLink="/ogretmen" class="t-crumb">← Öğretmen paneli</a>
+      <h1>🤖 Öğretmen asistanı</h1>
+      <p class="t-sub">Ders planı, yazılı soruları, ders sunumu, veli mesajı, rubrik ve etkinlik fikirleri için yapay zekâ desteği. Çıktıyı mutlaka kontrol edip kendinize göre düzenleyin.</p>
+    </div>
+  </div>
+  @if (!enabled) {
+    <div class="t-alert warning">🚧 Asistan çok yakında açılıyor. Formu şimdiden doldurabilirsiniz; sunucu etkinleşince cevap üretilecek.</div>
+  }
+
+  <div class="as-tasks">
+    @for (t of tasks; track t.task) {
+      <button type="button" class="card as-task" [class.on]="task() === t.task" (click)="task.set(t.task); reply.set(null); error.set(null)">
+        <span class="ic">{{ t.icon }}</span>
+        <strong>{{ t.label }}</strong>
+        <small>{{ t.hint }}</small>
+      </button>
+    }
+  </div>
+
+  <section class="card as-form">
+    <div class="row">
+      <label>Sınıf
+        <select name="g" [(ngModel)]="grade">@for (g of grades; track g) { <option [ngValue]="g">{{ g }}. sınıf</option> }</select>
+      </label>
+      <label>Ders
+        <select name="s" [(ngModel)]="subject">@for (s of subjects; track s) { <option [value]="s">{{ s }}</option> }</select>
+      </label>
+      @if (needsTopic()) {
+        <label class="grow">Konu / kazanım
+          <input name="t" [(ngModel)]="topic" maxlength="200" placeholder="Örn. Kesirlerde toplama" />
+        </label>
+      }
+      @if (task() === 'plan') {
+        <label>Süre (dk) <input type="number" name="m" min="10" max="240" [(ngModel)]="minutes" /></label>
+      }
+      @if (task() === 'written' || task() === 'activity') {
+        <label>Adet <input type="number" name="c" min="1" max="10" [(ngModel)]="count" /></label>
+      }
+    </div>
+    <label>{{ info().detailsLabel }}
+      <textarea name="d" rows="3" maxlength="2000" [(ngModel)]="details" [placeholder]="info().placeholder"></textarea>
+    </label>
+    <div class="actions">
+      @if (reply(); as r) { <small class="muted">Bugün {{ r.used }}/{{ r.limit }} kullanım</small> }
+      <span class="spacer"></span>
+      <button type="button" class="btn primary" (click)="run()" [disabled]="busy()">{{ busy() ? 'Hazırlanıyor…' : '✨ Hazırla' }}</button>
+    </div>
+    @if (error()) { <p class="t-alert danger">{{ error() }}</p> }
+  </section>
+
+  @if (reply(); as r) {
+    <section class="card as-out">
+      @if (r.text) {
+        <div class="out-head">
+          <h3>{{ info().icon }} {{ info().label }}</h3>
+          <button type="button" class="btn sm outline" (click)="copy(r.text)">{{ copied() ? '✓ Kopyalandı' : '📋 Kopyala' }}</button>
+        </div>
+        <pre class="out-text">{{ r.text }}</pre>
+      }
+      @if (r.written) {
+        <div class="out-head">
+          <h3>✍️ Yazılı soruları</h3>
+          <button type="button" class="btn sm outline" (click)="copy(writtenText(r))">{{ copied() ? '✓ Kopyalandı' : '📋 Kopyala' }}</button>
+          <button type="button" class="btn sm primary" (click)="useWritten(r)" [disabled]="!r.written.length">Yazılı ödev olarak ver →</button>
+        </div>
+        <ol class="out-list">
+          @for (q of r.written; track $index) {
+            <li><b>{{ q.prompt }}</b> <small>({{ q.points }} puan)</small><br /><span class="muted">Cevap: {{ q.answer }}</span></li>
+          }
+        </ol>
+      }
+      @if (r.deck) {
+        <div class="out-head">
+          <h3>🖥️ {{ r.deck.title }}</h3>
+          <button type="button" class="btn sm primary" (click)="saveDeck(r)" [disabled]="busy() || !r.deck.slides.length">Sunumlarıma kaydet ve düzenle →</button>
+        </div>
+        <ol class="out-list">
+          @for (s of r.deck.slides; track $index) {
+            <li>
+              <b>{{ s.title }}</b>
+              <small> · {{ s.type === 'text' ? 'Anlatım' : s.type === 'quiz' ? 'Soru' : s.type === 'poll' ? 'Anket' : 'Açık cevap' }}</small>
+              @if (s.body) { <br /><span class="muted">{{ s.body }}</span> }
+            </li>
+          }
+        </ol>
+      }
+    </section>
+  }
+</div>
