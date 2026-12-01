@@ -8,12 +8,13 @@ import { SpeedRound } from '../../games/speed-round/speed-round';
 import { Quiz } from '../../games/quiz/quiz';
 import { MemoryMatch } from '../../games/memory-match/memory-match';
 import { ExamPlay } from '../exam-play/exam-play';
+import { WrittenPlay } from '../written-play/written-play';
 import { assignmentMatchSet, quizItemsToQuestions } from '../../../games/teacher-games';
 
 /** /odev/:classId/:assignmentId — plays an assignment with the matching game. */
 @Component({
   selector: 'app-assignment-play',
-  imports: [RouterLink, SpeedRound, Quiz, MemoryMatch, ExamPlay],
+  imports: [RouterLink, SpeedRound, Quiz, MemoryMatch, ExamPlay, WrittenPlay],
   templateUrl: './assignment-play.html',
 })
 export class AssignmentPlay {

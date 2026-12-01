@@ -1,0 +1,84 @@
+<div class="t-page container animate-fade-in ab">
+  <div class="t-page-head">
+    <div>
+      @if (classId) {
+        <a [routerLink]="['/ogretmen/sinif', classId]" [queryParams]="{ sekme: 'odevler' }" class="t-crumb">← Sınıfa dön</a>
+      } @else {
+        <a routerLink="/ogretmen" class="t-crumb">← Öğretmen paneli</a>
+      }
+      <h1>✍️ Yazılı cevaplı ödev</h1>
+      <p class="t-sub">
+        Açık uçlu sorular yazın. Öğrenciler cevaplarını yazar; siz her soruya puan verip kısa bir not bırakırsınız. Puan not
+        defterine kendiliğinden geçer.
+      </p>
+    </div>
+  </div>
+
+  @if (errors().length) {
+    <div class="t-alert danger">
+      <ul class="err-list">
+        @for (e of errors(); track $index) { <li>{{ e }}</li> }
+      </ul>
+    </div>
+  }
+
+  <section class="card ab-meta">
+    <div class="form-group">
+      <label for="ab-class">Sınıf</label>
+      <select id="ab-class" name="cls" [(ngModel)]="classId">
+        <option value="" disabled>Sınıf seçin</option>
+        @for (c of activeClasses(); track c.id) { <option [value]="c.id">{{ c.name }}</option> }
+      </select>
+    </div>
+    <div class="form-group grow">
+      <label for="ab-title">Başlık</label>
+      <input id="ab-title" name="title" [(ngModel)]="title" maxlength="120" placeholder="Örn. Hikâyenin ana fikri" />
+    </div>
+    <div class="form-group">
+      <label for="ab-subject">Ders</label>
+      <select id="ab-subject" name="subject" [(ngModel)]="subject">
+        @for (s of subjects; track s) { <option [value]="s">{{ s }}</option> }
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="ab-due">Son gün</label>
+      <input id="ab-due" type="date" name="due" [(ngModel)]="dueDate" />
+    </div>
+  </section>
+
+  <div class="ab-list">
+    @for (p of prompts(); track $index; let i = $index) {
+      <section class="card ab-q">
+        <div class="ab-q-head">
+          <b>{{ i + 1 }}. soru</b>
+          <label class="pts">
+            Puan
+            <input type="number" min="1" max="100" [ngModel]="p.points" (ngModelChange)="update(i, { points: +$event })" [name]="'pts' + i" />
+          </label>
+          <span class="spacer"></span>
+          <button type="button" class="btn sm outline" (click)="move(i, -1)" [disabled]="i === 0" aria-label="Yukarı">↑</button>
+          <button type="button" class="btn sm outline" (click)="move(i, 1)" [disabled]="i === prompts().length - 1" aria-label="Aşağı">↓</button>
+          @if (prompts().length > 1) {
+            <button type="button" class="btn sm outline" (click)="remove(i)" aria-label="Sil">🗑️</button>
+          }
+        </div>
+        <textarea
+          rows="3"
+          maxlength="1000"
+          [name]="'q' + i"
+          [ngModel]="p.prompt"
+          (ngModelChange)="update(i, { prompt: $event })"
+          placeholder="Örn. Okuduğun hikâyede kahramanın yaşadığı sorunu ve nasıl çözdüğünü kendi cümlelerinle anlat."
+        ></textarea>
+      </section>
+    }
+  </div>
+
+  <div class="ab-foot">
+    <button type="button" class="btn outline" (click)="add()" [disabled]="prompts().length >= maxPrompts">➕ Soru ekle</button>
+    <button type="button" class="btn outline" (click)="spread()">⚖️ Puanları eşit dağıt</button>
+    <span class="total" [class.over]="total() > maxTotal">Toplam: {{ total() }} / {{ maxTotal }}</span>
+    <span class="spacer"></span>
+    <button type="button" class="btn primary" (click)="save()" [disabled]="saving()">{{ saving() ? 'Kaydediliyor…' : 'Ödevi ver' }}</button>
+  </div>
+</div>

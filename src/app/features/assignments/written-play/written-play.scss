@@ -1,0 +1,22 @@
+.wp { max-width: 820px; display: flex; flex-direction: column; gap: 14px; padding-top: 16px; padding-bottom: 40px; }
+.wp-back { color: var(--text-muted); text-decoration: none; }
+.wp-head { padding: 16px; display: flex; gap: 14px; align-items: center; }
+.wp-head h1 { margin: 0; font-size: 1.4rem; }
+.wp-head p { margin: 2px 0 0; }
+.wp-emoji { font-size: 2.2rem; }
+.muted { color: var(--text-muted); }
+.wp-note { padding: 16px; }
+.wp-list { display: flex; flex-direction: column; gap: 12px; }
+.wp-q { padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+.wp-q .q { margin: 0; font-size: 1.02rem; }
+.wp-q .q small { color: var(--text-muted); margin-left: 6px; white-space: nowrap; }
+.wp-q textarea { width: 100%; resize: vertical; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border); background: transparent; color: inherit; font: inherit; line-height: 1.5; }
+.count { align-self: flex-end; font-size: 0.75rem; }
+blockquote { margin: 0; padding: 10px 12px; border-left: 3px solid var(--primary); background: var(--bg-alt); border-radius: 6px; white-space: pre-wrap; }
+.wp-grade { padding: 16px; display: flex; gap: 16px; align-items: center; }
+.wp-grade h2 { margin: 0; font-size: 1.1rem; }
+.score { display: flex; align-items: baseline; gap: 4px; padding: 10px 16px; border-radius: 14px; background: var(--success-light); color: var(--success-text); }
+.score b { font-size: 2rem; }
+.fb { margin: 6px 0 0; white-space: pre-wrap; }
+.wp-foot { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: flex-end; }
+.wp-foot .muted { flex: 1; font-size: 0.85rem; }

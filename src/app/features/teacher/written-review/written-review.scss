@@ -1,0 +1,17 @@
+.wr { display: flex; flex-direction: column; gap: 14px; max-width: 960px; }
+.wr-list { display: flex; flex-direction: column; gap: 10px; }
+.wr-item { padding: 0; overflow: hidden; }
+.wr-row { width: 100%; display: flex; align-items: center; gap: 10px; padding: 12px 16px; background: transparent; border: 0; color: inherit; cursor: pointer; text-align: left; font: inherit; }
+.wr-row strong { flex: 1; }
+.wr-row small { color: var(--text-muted); }
+.wr-body { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 14px; }
+.wr-q .q { margin: 0 0 6px; }
+.wr-q .q small { color: var(--text-muted); }
+blockquote { margin: 0 0 8px; padding: 10px 12px; border-left: 3px solid var(--primary); background: var(--bg-alt); border-radius: 6px; white-space: pre-wrap; }
+.mark { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.mark input { width: 72px; }
+.wr input, .wr textarea { padding: 7px 10px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: inherit; font: inherit; }
+.fb { display: flex; flex-direction: column; gap: 4px; font-weight: 600; }
+.fb textarea { font-weight: 400; resize: vertical; }
+.wr-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.spacer { flex: 1; }

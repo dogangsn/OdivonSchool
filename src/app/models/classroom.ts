@@ -51,7 +51,27 @@ export interface TeacherContent {
   updatedAt: number;
 }
 
-export type AssignmentKind = 'custom-quiz' | 'custom-match' | 'pool-quiz' | 'speed' | 'exam';
+export type AssignmentKind = 'custom-quiz' | 'custom-match' | 'pool-quiz' | 'speed' | 'exam' | 'written';
+
+/** kind 'written': one open-ended question and its points. */
+export interface WrittenPrompt {
+  prompt: string;
+  points: number;
+}
+
+/** classes/{c}/assignments/{a}/written/{uid}: a student's written answers and the teacher's marks. */
+export interface WrittenAnswer {
+  uid: string;
+  displayName: string;
+  answers: string[];
+  /** submitted = waiting for the teacher; graded = marked; returned = sent back for a fix. */
+  status: 'submitted' | 'graded' | 'returned';
+  submittedAt: number;
+  updatedAt: number;
+  scores?: number[];
+  feedback?: string;
+  gradedAt?: number;
+}
 
 /**
  * classes/{classId}/assignments/{id}. Custom content is copied into the
@@ -82,6 +102,8 @@ export interface Assignment {
   shuffle?: boolean;
   /** Only these students see it (telafi ödevi); missing/empty = whole class. */
   audience?: string[];
+  /** kind 'written': open-ended questions, marked by the teacher. */
+  writtenPrompts?: WrittenPrompt[];
   /** Telafi ödevi: the exam it was made from. */
   remedialOf?: string;
 }
@@ -115,6 +137,7 @@ export const KIND_LABELS: Record<AssignmentKind, string> = {
   'pool-quiz': 'Bilgi Yarışması',
   speed: 'Hız Turu',
   exam: 'Sınav',
+  written: 'Yazılı cevap',
 };
 
 export const SUBJECTS = [

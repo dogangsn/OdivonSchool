@@ -1,0 +1,85 @@
+<div class="wp container animate-fade-in">
+  <a routerLink="/panel" class="wp-back">← Panele dön</a>
+  <section class="card wp-head">
+    <div class="wp-emoji">✍️</div>
+    <div>
+      <h1>{{ assignment().title }}</h1>
+      <p class="muted">
+        {{ assignment().subject }} · {{ prompts().length }} soru · {{ total() }} puan
+        @if (assignment().dueAt) { · Son gün: {{ assignment().dueAt | date: 'd MMM' }} }
+      </p>
+    </div>
+  </section>
+
+  @if (mine() === undefined) {
+    <p class="card wp-note">Yükleniyor…</p>
+  } @else {
+    @if (mine(); as m) {
+      @switch (m.status) {
+        @case ('submitted') {
+          <div class="t-alert success">
+            ✓ Cevapların öğretmenine gönderildi ({{ m.updatedAt | date: 'd MMM HH:mm' }}). Puanlayınca burada göreceksin.
+          </div>
+        }
+        @case ('returned') {
+          <div class="t-alert warning">
+            ↩️ Öğretmenin cevabını düzeltmen için geri gönderdi.
+            @if (m.feedback) { <p class="fb"><b>Öğretmen notu:</b> {{ m.feedback }}</p> }
+          </div>
+        }
+        @case ('graded') {
+          <section class="card wp-grade">
+            <div class="score"><b>{{ earned() }}</b><span>/ {{ total() }}</span></div>
+            <div>
+              <h2>Ödevin puanlandı 🎉</h2>
+              @if (m.feedback) { <p class="fb"><b>Öğretmen notu:</b> {{ m.feedback }}</p> }
+            </div>
+          </section>
+        }
+      }
+    }
+
+    <div class="wp-list">
+      @for (p of prompts(); track $index; let i = $index) {
+        <section class="card wp-q">
+          <p class="q">
+            <b>{{ i + 1 }}.</b> {{ p.prompt }}
+            <small>
+              @if (mine()?.status === 'graded') {
+                {{ mine()?.scores?.[i] ?? 0 }} / {{ p.points }} puan
+              } @else {
+                {{ p.points }} puan
+              }
+            </small>
+          </p>
+          @if (editable()) {
+            <textarea
+              rows="5"
+              [maxlength]="maxLen"
+              [name]="'a' + i"
+              [ngModel]="drafts()[i]"
+              (ngModelChange)="setDraft(i, $event)"
+              placeholder="Cevabını buraya yaz…"
+              [attr.aria-label]="(i + 1) + '. sorunun cevabı'"
+            ></textarea>
+            <small class="muted count">{{ drafts()[i]?.length || 0 }} / {{ maxLen }}</small>
+          } @else {
+            <blockquote>{{ mine()?.answers?.[i] || '— boş —' }}</blockquote>
+          }
+        </section>
+      }
+    </div>
+
+    @if (error()) { <p class="t-alert danger">{{ error() }}</p> }
+    <div class="wp-foot">
+      @if (editable()) {
+        <span class="muted">{{ filled() }}/{{ prompts().length }} soru cevaplandı · taslağın bu cihazda saklanır</span>
+        <button type="button" class="btn primary" (click)="send()" [disabled]="busy()">
+          {{ busy() ? 'Gönderiliyor…' : '📨 Öğretmenime gönder' }}
+        </button>
+      } @else if (mine()?.status === 'submitted') {
+        <button type="button" class="btn outline" (click)="editing.set(true)">✏️ Cevabımı düzenle</button>
+      }
+    </div>
+  }
+</div>

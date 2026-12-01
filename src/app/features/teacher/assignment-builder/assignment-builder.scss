@@ -1,0 +1,18 @@
+.ab { display: flex; flex-direction: column; gap: 14px; max-width: 900px; }
+.ab-meta { padding: 16px; display: flex; flex-wrap: wrap; gap: 12px; }
+.ab-meta .form-group { display: flex; flex-direction: column; gap: 4px; margin: 0; }
+.ab-meta .grow { flex: 1 1 260px; }
+.ab select, .ab input, .ab textarea {
+  padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface, transparent); color: inherit; font: inherit;
+}
+.ab-list { display: flex; flex-direction: column; gap: 10px; }
+.ab-q { padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+.ab-q-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ab-q textarea { width: 100%; resize: vertical; }
+.pts { display: inline-flex; align-items: center; gap: 6px; font-size: 0.88rem; }
+.pts input { width: 72px; }
+.spacer { flex: 1; }
+.ab-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.total { font-weight: 700; }
+.total.over { color: var(--danger-text); }
+.err-list { margin: 0; padding-left: 18px; }

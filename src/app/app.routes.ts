@@ -224,6 +224,16 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/exam-report/exam-report').then(m => m.ExamReport),
   },
   {
+    path: 'ogretmen/odev/yeni',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/assignment-builder/assignment-builder').then(m => m.AssignmentBuilder),
+  },
+  {
+    path: 'ogretmen/sinif/:classId/yazili/:assignmentId',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/written-review/written-review').then(m => m.WrittenReview),
+  },
+  {
     path: 'ogretmen/yazili',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/print/paper-exam/paper-exam').then(m => m.PaperExam),

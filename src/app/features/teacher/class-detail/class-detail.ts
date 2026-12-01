@@ -73,6 +73,7 @@ export class ClassDetail {
     { kind: 'pool-quiz', title: '🏆 Havuzdan konu', hint: 'MEB konusundan 10 soru' },
     { kind: 'speed', title: '⚡ Hız Turu', hint: 'Matematik, otomatik soru' },
     { kind: 'exam', title: '📝 Sınav', hint: 'Soru bankam + havuzdan, tek seferlik' },
+    { kind: 'written', title: '✍️ Yazılı cevap', hint: 'Açık uçlu sorular, siz puanlarsınız' },
   ];
 
   classroom = toSignal(
@@ -245,6 +246,10 @@ export class ClassDetail {
       this.router.navigate(['/ogretmen/sinav/yeni'], { queryParams: { sinif: this.classId } });
       return;
     }
+    if (kind === 'written') {
+      this.router.navigate(['/ogretmen/odev/yeni'], { queryParams: { sinif: this.classId, tur: 'yazili' } });
+      return;
+    }
     this.kind.set(kind);
     this.selectedRef.set(null);
     this.title = '';
@@ -293,6 +298,7 @@ export class ClassDetail {
         data = { ...base, subject: 'Matematik', presetId: ref };
         break;
       case 'exam':
+      case 'written':
         return; // built on its own page
     }
 

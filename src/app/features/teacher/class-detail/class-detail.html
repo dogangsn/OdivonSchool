@@ -147,6 +147,9 @@
                 }
 
                 <div class="hw-actions">
+                  @if (a.kind === 'written') {
+                    <a class="btn sm primary" [routerLink]="['/ogretmen/sinif', classId, 'yazili', a.id]">✍️ Cevapları puanla</a>
+                  }
                   @if (a.kind === 'exam') {
                     <a class="btn sm primary" [routerLink]="['/ogretmen/sinif', classId, 'sinav', a.id]">📊 Sınav raporu</a>
                   }

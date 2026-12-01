@@ -430,14 +430,27 @@ service cloud.firestore {
     }
 
     function isValidSubmission(s) {
-      return s.uid == request.auth.uid &&
-        s.score is int && s.score >= 0 && s.score <= 100000 &&
+      return s.uid == request.auth.uid && isValidSubmissionShape(s);
+    }
+
+    function isValidSubmissionShape(s) {
+      return s.score is int && s.score >= 0 && s.score <= 100000 &&
         s.bestScore is int && s.bestScore >= s.score && s.bestScore <= 100000 &&
         s.correct is int && s.total is int && s.correct >= 0 &&
         s.correct <= s.total && s.total <= 500 &&
         s.stars is int && s.stars >= 0 && s.stars <= 3 &&
         s.bestStars is int && s.bestStars >= 0 && s.bestStars <= 3 &&
         s.attempts is int && s.attempts >= 1 && s.attempts <= 1000;
+    }
+
+    function isValidWritten(w, classId, studentId, assignmentId) {
+      return w.keys().hasOnly(['uid', 'displayName', 'answers', 'status', 'submittedAt', 'updatedAt', 'scores', 'feedback', 'gradedAt']) &&
+        w.uid == studentId &&
+        w.displayName is string && w.displayName.size() <= 80 &&
+        w.status == 'submitted' &&
+        w.answers is list && w.answers.size() >= 1 && w.answers.size() <= 10 &&
+        w.submittedAt is int && w.updatedAt is int &&
+        get(/databases/$(database)/documents/classes/$(classId)/assignments/$(assignmentId)).data.kind == 'written';
     }
 
     function isValidClassProgress(p) {
@@ -944,6 +957,30 @@ service cloud.firestore {
           allow read: if request.auth.uid == studentId || isClassTeacher(classId) || isAdmin();
           allow create, update: if request.auth.uid == studentId && isClassMember(classId) &&
             isValidSubmission(request.resource.data);
+          // Yazılı cevap: the teacher's mark becomes the student's submission.
+          allow create, update: if isClassTeacher(classId) &&
+            request.resource.data.uid == studentId &&
+            isValidSubmissionShape(request.resource.data) &&
+            get(/databases/$(database)/documents/classes/$(classId)/assignments/$(assignmentId)).data.kind == 'written';
+          allow delete: if isClassTeacher(classId);
+        }
+
+        // Yazılı cevap: the student writes, the teacher marks or sends it back.
+        match /written/{studentId} {
+          allow read: if request.auth.uid == studentId || isClassTeacher(classId) || isAdmin();
+          allow create: if request.auth.uid == studentId && isClassMember(classId) &&
+            request.resource.data.keys().hasOnly(['uid', 'displayName', 'answers', 'status', 'submittedAt', 'updatedAt']) &&
+            isValidWritten(request.resource.data, classId, studentId, assignmentId);
+          allow update: if request.auth.uid == studentId && isClassMember(classId) &&
+            resource.data.status != 'graded' &&
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly(['answers', 'status', 'updatedAt', 'displayName']) &&
+            isValidWritten(request.resource.data, classId, studentId, assignmentId);
+          allow update: if isClassTeacher(classId) &&
+            request.resource.data.diff(resource.data).affectedKeys().hasOnly(['scores', 'feedback', 'gradedAt', 'status']) &&
+            request.resource.data.status in ['graded', 'returned'] &&
+            (!('scores' in request.resource.data) || (request.resource.data.scores is list && request.resource.data.scores.size() <= 10)) &&
+            (!('feedback' in request.resource.data) || (request.resource.data.feedback is string && request.resource.data.feedback.size() <= 1000)) &&
+            (!('gradedAt' in request.resource.data) || request.resource.data.gradedAt is int);
           allow delete: if isClassTeacher(classId);
         }
       }

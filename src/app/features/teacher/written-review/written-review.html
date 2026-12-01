@@ -1,0 +1,83 @@
+<div class="t-page container animate-fade-in wr">
+  <div class="t-page-head">
+    <div>
+      <a [routerLink]="['/ogretmen/sinif', classId]" [queryParams]="{ sekme: 'odevler' }" class="t-crumb">← {{ classroom()?.name || 'Sınıf' }}</a>
+      <h1>✍️ {{ assignment()?.title || 'Yazılı cevaplar' }}</h1>
+      <p class="t-sub">
+        {{ prompts().length }} soru · {{ total() }} puan · {{ answers().length }}/{{ members().length }} öğrenci gönderdi ·
+        <b>{{ waiting() }} puanlanmayı bekliyor</b>
+      </p>
+    </div>
+  </div>
+
+  @if (assignment() === null) {
+    <div class="t-alert danger">Bu ödev bulunamadı.</div>
+  } @else {
+    <div class="t-tabs">
+      <button type="button" [class.active]="filter() === 'bekleyen'" (click)="filter.set('bekleyen')">
+        Bekleyenler <span class="count">{{ waiting() }}</span>
+      </button>
+      <button type="button" [class.active]="filter() === 'hepsi'" (click)="filter.set('hepsi')">
+        Hepsi <span class="count">{{ answers().length }}</span>
+      </button>
+    </div>
+
+    <div class="wr-list">
+      @for (a of sorted(); track a.uid) {
+        <section class="card wr-item" [class.open]="openUid() === a.uid">
+          <button type="button" class="wr-row" (click)="open(a)">
+            <strong>{{ a.displayName }}</strong>
+            @switch (a.status) {
+              @case ('submitted') { <span class="t-pill amber">Bekliyor</span> }
+              @case ('returned') { <span class="t-pill red">Düzeltmede</span> }
+              @case ('graded') { <span class="t-pill green">{{ (a.scores ?? []).reduce(sum, 0) }} / {{ total() }}</span> }
+            }
+            <small>{{ a.updatedAt | date: 'd MMM HH:mm' }}</small>
+            <span class="chev">{{ openUid() === a.uid ? '▲' : '▼' }}</span>
+          </button>
+          @if (openUid() === a.uid) {
+            <div class="wr-body">
+              @for (p of prompts(); track $index; let i = $index) {
+                <div class="wr-q">
+                  <p class="q"><b>{{ i + 1 }}.</b> {{ p.prompt }} <small>({{ p.points }} puan)</small></p>
+                  <blockquote>{{ a.answers[i] || '— boş bırakılmış —' }}</blockquote>
+                  <div class="mark">
+                    <input
+                      type="number"
+                      min="0"
+                      [max]="p.points"
+                      [ngModel]="draftScores()[i]"
+                      (ngModelChange)="setScore(i, +$event)"
+                      [name]="'s' + i"
+                      [attr.aria-label]="(i + 1) + '. soru puanı'"
+                    />
+                    <span>/ {{ p.points }}</span>
+                    <button type="button" class="btn sm outline" (click)="full(i)">Tam puan</button>
+                    <button type="button" class="btn sm outline" (click)="setScore(i, 0)">0</button>
+                  </div>
+                </div>
+              }
+              <label class="fb">
+                Öğrenciye not
+                <textarea rows="3" [maxlength]="feedbackMax" name="fb" [(ngModel)]="draftFeedback" placeholder="Örn. Çok güzel anlatmışsın; ikinci soruda örnek vermeyi unutma."></textarea>
+              </label>
+              @if (error()) { <p class="t-alert danger">{{ error() }}</p> }
+              <div class="wr-actions">
+                <b>Toplam: {{ draftSum() }} / {{ total() }}</b>
+                <span class="spacer"></span>
+                <button type="button" class="btn outline" (click)="sendBack(a)" [disabled]="busy()">↩️ Düzeltmeye gönder</button>
+                <button type="button" class="btn primary" (click)="grade(a)" [disabled]="busy()">✓ Puanı kaydet</button>
+              </div>
+            </div>
+          }
+        </section>
+      } @empty {
+        <p class="card t-empty">{{ filter() === 'bekleyen' ? 'Puanlanmayı bekleyen cevap yok. 🎉' : 'Henüz cevap gelmedi.' }}</p>
+      }
+    </div>
+
+    @if (notStarted().length) {
+      <p class="t-sub">Henüz göndermeyenler: {{ notStartedNames() }}</p>
+    }
+  }
+</div>
