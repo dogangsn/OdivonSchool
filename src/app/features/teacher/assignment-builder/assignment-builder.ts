@@ -5,10 +5,12 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { of, switchMap } from 'rxjs';
 import { AuthService } from '../../../core/services/auth';
 import { ClassroomService } from '../../../core/services/classroom';
-import { SUBJECTS, WrittenPrompt } from '../../../models/classroom';
+import { QuizItem, SUBJECTS, WrittenPrompt } from '../../../models/classroom';
+import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
+import { VIDEO_MAX_QUESTIONS, cleanQuizItem, embedUrl, parseYouTube, validateVideoQuiz } from '../../../core/video';
 import { WRITTEN_MAX_PROMPTS, WRITTEN_MAX_TOTAL, evenPoints, totalPoints, validatePrompts } from '../../../core/written';
 
-type Tur = 'yazili';
+type Tur = 'yazili' | 'video';
 
 /** /ogretmen/odev/yeni?sinif=<classId>&tur=yazili — açık uçlu (yazılı cevaplı) ödev. */
 @Component({
@@ -22,11 +24,14 @@ export class AssignmentBuilder {
   private router = inject(Router);
   private auth = inject(AuthService);
   private classroomSvc = inject(ClassroomService);
+  private sanitizer = inject(DomSanitizer);
 
   readonly subjects = SUBJECTS;
   readonly maxPrompts = WRITTEN_MAX_PROMPTS;
   readonly maxTotal = WRITTEN_MAX_TOTAL;
-  readonly tur: Tur = 'yazili';
+  readonly tur: Tur = this.route.snapshot.queryParamMap.get('tur') === 'video' ? 'video' : 'yazili';
+  readonly letters = ['A', 'B', 'C', 'D'];
+  readonly maxVideoQ = VIDEO_MAX_QUESTIONS;
 
   classes = toSignal(this.auth.appUser$.pipe(switchMap((u) => (u ? this.classroomSvc.myClasses(u.uid) : of([])))), {
     initialValue: [],
@@ -40,6 +45,31 @@ export class AssignmentBuilder {
   prompts = signal<WrittenPrompt[]>([{ prompt: '', points: 100 }]);
   total = computed(() => totalPoints(this.prompts()));
   errors = signal<string[]>([]);
+
+  // --- video ---
+  videoUrl = signal('');
+  video = computed(() => parseYouTube(this.videoUrl()));
+  /** Only a URL built from a validated 11-char id reaches the iframe. */
+  embed = computed<SafeResourceUrl | null>(() => {
+    const v = this.video();
+    const url = v ? embedUrl(v) : '';
+    return url ? this.sanitizer.bypassSecurityTrustResourceUrl(url) : null;
+  });
+  items = signal<QuizItem[]>([{ prompt: '', options: ['', '', '', ''], correctIndex: 0, explanation: '' }]);
+
+  patchItem(i: number, p: Partial<QuizItem>) {
+    this.items.update((l) => l.map((q, j) => (j === i ? { ...q, ...p } : q)));
+  }
+  setOpt(i: number, k: number, v: string) {
+    this.patchItem(i, { options: this.items()[i].options.map((o, j) => (j === k ? v : o)) });
+  }
+  addItem() {
+    if (this.items().length < VIDEO_MAX_QUESTIONS)
+      this.items.update((l) => [...l, { prompt: '', options: ['', '', '', ''], correctIndex: 0, explanation: '' }]);
+  }
+  removeItem(i: number) {
+    this.items.update((l) => l.filter((_, j) => j !== i));
+  }
   saving = signal(false);
 
   update(i: number, patch: Partial<WrittenPrompt>) {
@@ -65,12 +95,39 @@ export class AssignmentBuilder {
     this.prompts.set(list);
   }
 
+  async saveVideo() {
+    const items = this.items();
+    const errs = validateVideoQuiz(this.video(), items);
+    if (!this.classId) errs.unshift('Bir sınıf seçin.');
+    if (!this.title.trim()) errs.unshift('Ödeve bir başlık verin.');
+    this.errors.set(errs);
+    if (errs.length) return;
+    this.saving.set(true);
+    try {
+      const v = this.video()!;
+      await this.classroomSvc.createAssignment(this.classId, {
+        kind: 'video',
+        title: this.title.trim().slice(0, 120),
+        subject: this.subject,
+        dueAt: this.dueDate ? new Date(`${this.dueDate}T23:59:00`).getTime() : null,
+        video: { id: v.id, start: v.start },
+        quizItems: items.map(cleanQuizItem),
+      });
+      this.router.navigate(['/ogretmen/sinif', this.classId], { queryParams: { sekme: 'odevler' } });
+    } catch (err: any) {
+      this.errors.set([`Ödev kaydedilemedi: ${err?.message ?? err}`]);
+    } finally {
+      this.saving.set(false);
+    }
+  }
+
   spread() {
     const pts = evenPoints(this.prompts().length);
     this.prompts.update((list) => list.map((p, i) => ({ ...p, points: pts[i] })));
   }
 
   async save() {
+    if (this.tur === 'video') return this.saveVideo();
     const prompts = this.prompts().map((p) => ({ prompt: p.prompt.trim(), points: Math.round(Number(p.points)) }));
     const errs = validatePrompts(prompts);
     if (!this.classId) errs.unshift('Bir sınıf seçin.');

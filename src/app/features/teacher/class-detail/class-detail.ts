@@ -74,6 +74,7 @@ export class ClassDetail {
     { kind: 'speed', title: '⚡ Hız Turu', hint: 'Matematik, otomatik soru' },
     { kind: 'exam', title: '📝 Sınav', hint: 'Soru bankam + havuzdan, tek seferlik' },
     { kind: 'written', title: '✍️ Yazılı cevap', hint: 'Açık uçlu sorular, siz puanlarsınız' },
+    { kind: 'video', title: '🎬 Video ödevi', hint: 'YouTube videosu + sorular' },
   ];
 
   classroom = toSignal(
@@ -246,8 +247,8 @@ export class ClassDetail {
       this.router.navigate(['/ogretmen/sinav/yeni'], { queryParams: { sinif: this.classId } });
       return;
     }
-    if (kind === 'written') {
-      this.router.navigate(['/ogretmen/odev/yeni'], { queryParams: { sinif: this.classId, tur: 'yazili' } });
+    if (kind === 'written' || kind === 'video') {
+      this.router.navigate(['/ogretmen/odev/yeni'], { queryParams: { sinif: this.classId, tur: kind === 'video' ? 'video' : 'yazili' } });
       return;
     }
     this.kind.set(kind);
@@ -299,6 +300,7 @@ export class ClassDetail {
         break;
       case 'exam':
       case 'written':
+      case 'video':
         return; // built on its own page
     }
 

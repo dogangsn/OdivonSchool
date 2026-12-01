@@ -51,7 +51,7 @@ export interface TeacherContent {
   updatedAt: number;
 }
 
-export type AssignmentKind = 'custom-quiz' | 'custom-match' | 'pool-quiz' | 'speed' | 'exam' | 'written';
+export type AssignmentKind = 'custom-quiz' | 'custom-match' | 'pool-quiz' | 'speed' | 'exam' | 'written' | 'video';
 
 /** kind 'written': one open-ended question and its points. */
 export interface WrittenPrompt {
@@ -102,6 +102,8 @@ export interface Assignment {
   shuffle?: boolean;
   /** Only these students see it (telafi ödevi); missing/empty = whole class. */
   audience?: string[];
+  /** kind 'video': a YouTube video watched before the quizItems. */
+  video?: { id: string; start: number };
   /** kind 'written': open-ended questions, marked by the teacher. */
   writtenPrompts?: WrittenPrompt[];
   /** Telafi ödevi: the exam it was made from. */
@@ -138,6 +140,7 @@ export const KIND_LABELS: Record<AssignmentKind, string> = {
   speed: 'Hız Turu',
   exam: 'Sınav',
   written: 'Yazılı cevap',
+  video: 'Video ödevi',
 };
 
 export const SUBJECTS = [

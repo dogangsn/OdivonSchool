@@ -1,0 +1,19 @@
+@if (phase() === 'watch') {
+  <div class="vp container animate-fade-in">
+    <a routerLink="/panel" class="vp-back">← Panele dön</a>
+    <h1>🎬 {{ assignment().title }}</h1>
+    <p class="muted">Videoyu dikkatle izle. Bitince {{ assignment().quizItems?.length ?? 0 }} soru seni bekliyor.</p>
+    @if (embed(); as e) {
+      <div class="vp-frame">
+        <iframe [src]="e" [title]="assignment().title" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+      </div>
+    } @else {
+      <p class="t-alert danger">Video açılamadı. Öğretmenine haber ver.</p>
+    }
+    <div class="vp-foot">
+      <button type="button" class="btn primary lg" (click)="phase.set('quiz')">İzledim, sorulara geç →</button>
+    </div>
+  </div>
+} @else {
+  <app-quiz [customQuestions]="questions()" [customTitle]="assignment().title" [customSubject]="assignment().subject" [assignment]="ref()" backLink="/panel" />
+}
