@@ -7,6 +7,7 @@
     </div>
     <div class="pt-actions">
       <button type="button" class="btn primary" (click)="print()" [disabled]="!draft()?.items?.length">🖨️ Yazdır / PDF</button>
+      <a class="btn outline" routerLink="/ogretmen/optik" [class.disabled]="!draft()?.items?.length">📷 Optik form</a>
     </div>
   </div>
 

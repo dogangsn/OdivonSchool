@@ -1,0 +1,172 @@
+<div class="t-page container animate-fade-in om no-print">
+  <div class="t-page-head">
+    <div>
+      <a routerLink="/ogretmen" class="t-crumb">← Öğretmen paneli</a>
+      <h1>📷 Optik form</h1>
+      <p class="t-sub">Optik formu yazdırın, öğrenciler kurşun kalemle işaretlesin. Sonra formların fotoğrafını çekin; puanlar okunur ve not defterine geçer.</p>
+    </div>
+  </div>
+
+  <div class="t-tabs">
+    <button type="button" [class.active]="step() === 'hazirla'" (click)="step.set('hazirla')">1. Hazırla ve yazdır</button>
+    <button type="button" [class.active]="step() === 'oku'" (click)="step.set('oku')">2. Fotoğrafla oku <span class="count">{{ scans().length }}</span></button>
+  </div>
+  @if (error()) { <p class="t-alert danger">{{ error() }}</p> }
+  @if (notice()) { <p class="t-alert success">✓ {{ notice() }}</p> }
+
+  @if (step() === 'hazirla') {
+    <section class="card om-setup">
+      <label>Sınıf
+        <select [ngModel]="setup().classId" (ngModelChange)="patch({ classId: $event })">
+          <option value="">Sınıf seçin</option>
+          @for (c of activeClasses(); track c.id) { <option [value]="c.id">{{ c.name }}</option> }
+        </select>
+      </label>
+      <label class="grow">Sınav adı
+        <input [ngModel]="setup().title" (ngModelChange)="patch({ title: $event })" maxlength="60" />
+      </label>
+      <label>Soru sayısı
+        <input type="number" min="1" [max]="maxQ" [ngModel]="setup().questions" (ngModelChange)="patch({ questions: +$event })" />
+      </label>
+      <label>Şık
+        <select [ngModel]="setup().options" (ngModelChange)="patch({ options: +$event })">
+          <option [ngValue]="4">4 (A-D)</option>
+          <option [ngValue]="5">5 (A-E)</option>
+        </select>
+      </label>
+    </section>
+
+    <section class="card om-key">
+      <div class="om-key-head">
+        <h3>Cevap anahtarı</h3>
+        @if (hasPaper()) { <button type="button" class="btn sm outline" (click)="fromPaper()">📝 Son hazırladığım yazılıdan al</button> }
+      </div>
+      <label>A grubu <input [ngModel]="setup().keyA" (ngModelChange)="patch({ keyA: $event })" placeholder="Örn. ABDCA BCDDA … ya da 1-A 2-B …" /></label>
+      <label>B grubu (isteğe bağlı) <input [ngModel]="setup().keyB" (ngModelChange)="patch({ keyB: $event })" placeholder="Boş bırakırsanız herkes A grubu sayılır" /></label>
+      <p class="muted small">Okunan: A = {{ keyA().length }} harf @if (keyB().length) { · B = {{ keyB().length }} harf }</p>
+      @for (p of keyProblems(); track $index) { <p class="t-alert warning">{{ p }}</p> }
+    </section>
+
+    <section class="card om-print">
+      <div class="t-chip-row">
+        <button type="button" [class.selected]="printMode() === 'adli'" (click)="printMode.set('adli')" [disabled]="!roster().length">
+          👤 Her öğrenciye adlı form ({{ roster().length }} sayfa)
+        </button>
+        <button type="button" [class.selected]="printMode() === 'bos'" (click)="printMode.set('bos')">📄 Boş form (çoğaltmak için)</button>
+      </div>
+      <p class="muted small">
+        Adlı formlarda öğrencinin sıra numarası önceden işaretlidir, karışıklık olmaz. Boş formda öğrenci sıra numarasını kendisi
+        işaretler (not defterindeki sıra).
+      </p>
+      <button type="button" class="btn primary" (click)="print()">🖨️ Formları yazdır</button>
+      @if (printMode() === 'bos' && roster().length) {
+        <details>
+          <summary>Sıra numaraları</summary>
+          <ol class="roster">@for (m of roster(); track m.uid) { <li>{{ m.displayName }}</li> }</ol>
+        </details>
+      }
+    </section>
+  } @else {
+    <section class="card om-scan">
+      <label class="btn primary file">
+        📷 Fotoğraf çek / seç
+        <input type="file" accept="image/*" capture="environment" multiple (change)="onFiles($event)" />
+      </label>
+      <p class="muted small">
+        Formu düz bir zemine koyup tam karşıdan, dört köşedeki siyah kareler görünecek şekilde çekin. Birden fazla fotoğraf
+        seçebilirsiniz.
+      </p>
+      @if (reading()) { <p>Okunuyor…</p> }
+      @if (ready().length) {
+        <div class="om-sum">
+          <b>{{ ready().length }} form hazır · ortalama {{ average() }}</b>
+          <button type="button" class="btn primary" (click)="exportToGradebook()" [disabled]="reading()">📒 Not defterine aktar</button>
+        </div>
+      }
+    </section>
+
+    @for (s of scans(); track s.id) {
+      <section class="card om-res" [class.bad]="!s.read.ok">
+        <img [src]="s.preview" alt="" />
+        <div class="om-res-main">
+          @if (!s.read.ok) {
+            <p class="t-alert danger">{{ s.file }}: {{ s.read.error }}</p>
+            <button type="button" class="btn sm outline" (click)="removeScan(s.id)">Kaldır</button>
+          } @else {
+            <div class="om-res-head">
+              <select [ngModel]="s.uid" (ngModelChange)="setScan(s.id, { uid: $event })" [class.warn]="!s.uid || duplicates().has(s.uid)">
+                <option value="">Öğrenci seçin{{ s.read.studentNo ? ' (okunan no ' + s.read.studentNo + ')' : '' }}</option>
+                @for (m of roster(); track m.uid; let i = $index) { <option [value]="m.uid">{{ i + 1 }}. {{ m.displayName }}</option> }
+              </select>
+              <select [ngModel]="s.group" (ngModelChange)="setScan(s.id, { group: $event })">
+                <option value="A">A grubu</option>
+                <option value="B">B grubu</option>
+              </select>
+              @if (score(s); as sc) {
+                <span class="pts"><b>{{ sc.points }}</b> puan · {{ sc.correct }}D {{ sc.wrong }}Y {{ sc.blank }}B</span>
+              }
+              <button type="button" class="btn sm outline" (click)="removeScan(s.id)" aria-label="Kaldır">🗑️</button>
+            </div>
+            @if (duplicates().has(s.uid)) { <p class="t-alert warning">Bu öğrenci için başka bir form da var.</p> }
+            <div class="om-answers">
+              @for (a of s.read.answers; track $index; let q = $index) {
+                <label class="ans" [class.ok]="a === keyFor(s)[q]" [class.no]="a !== null && a !== keyFor(s)[q]" [class.multi]="a === -1">
+                  <span>{{ q + 1 }}</span>
+                  <select [ngModel]="a" (ngModelChange)="setAnswer(s.id, q, $event)">
+                    <option [ngValue]="null">–</option>
+                    <option [ngValue]="-1">Çift</option>
+                    @for (l of letters.slice(0, setup().options); track l; let k = $index) { <option [ngValue]="k">{{ l }}</option> }
+                  </select>
+                </label>
+              }
+            </div>
+          }
+        </div>
+      </section>
+    }
+  }
+</div>
+
+<!-- Printed forms -->
+<div class="om-sheets">
+  @for (sh of sheets(); track $index) {
+    <svg class="om-sheet" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg">
+      <rect x="0" y="0" width="210" height="297" fill="#fff" />
+      <rect x="8" y="8" [attr.width]="M" [attr.height]="M" fill="#000" />
+      <rect [attr.x]="210 - 8 - M" y="8" [attr.width]="M" [attr.height]="M" fill="#000" />
+      <rect x="8" [attr.y]="297 - 8 - M" [attr.width]="M" [attr.height]="M" fill="#000" />
+      <rect [attr.x]="210 - 8 - M" [attr.y]="297 - 8 - M" [attr.width]="M" [attr.height]="M" fill="#000" />
+      <text x="105" y="16" text-anchor="middle" font-size="5" font-weight="700" fill="#111">OPTİK CEVAP FORMU</text>
+      <text x="105" y="23" text-anchor="middle" font-size="3.6" fill="#333">{{ setup().title }}{{ className() ? ' · ' + className() : '' }}</text>
+      <text x="22" y="36" font-size="3.6" fill="#111">Adı Soyadı:</text>
+      <line x1="44" y1="37" x2="186" y2="37" stroke="#999" stroke-width="0.3" />
+      @if (sh.name) { <text x="46" y="35.6" font-size="4.2" font-weight="700" fill="#111">{{ sh.name }}</text> }
+      <text x="22" y="46" font-size="2.8" fill="#555">Yuvarlakları kurşun kalemle tam doldurun. Sıra no = not defterindeki sıranız.</text>
+
+      <text x="28" y="58" text-anchor="middle" font-size="3.2" font-weight="700" fill="#111">SIRA NO</text>
+      @for (col of layout().studentNo; track $index; let ci = $index) {
+        @for (p of col; track $index; let d = $index) {
+          <circle [attr.cx]="p.x" [attr.cy]="p.y" [attr.r]="R" fill="none" stroke="#9ca3af" stroke-width="0.3" />
+          <text [attr.x]="p.x" [attr.y]="p.y + 1" text-anchor="middle" font-size="2.6" fill="#c4c4c4">{{ d }}</text>
+          @if (sh.no !== null && (ci === 0 ? (sh.no - (sh.no % 10)) / 10 : sh.no % 10) === d) {
+            <circle [attr.cx]="p.x" [attr.cy]="p.y" [attr.r]="R * 0.9" fill="#111" />
+          }
+        }
+      }
+      <text x="28" y="144" text-anchor="middle" font-size="3.2" font-weight="700" fill="#111">GRUP</text>
+      @for (p of layout().group; track $index; let gi = $index) {
+        <circle [attr.cx]="p.x" [attr.cy]="p.y" [attr.r]="R" fill="none" stroke="#9ca3af" stroke-width="0.3" />
+        <text [attr.x]="p.x" [attr.y]="p.y + 1" text-anchor="middle" font-size="2.6" fill="#c4c4c4">{{ gi === 0 ? 'A' : 'B' }}</text>
+      }
+
+      @for (row of layout().answers; track $index; let q = $index) {
+        <text [attr.x]="layout().labels[q].x + 4" [attr.y]="layout().labels[q].y + 1.2" text-anchor="end" font-size="3.2" font-weight="700" fill="#111">{{ q + 1 }}</text>
+        @for (p of row; track $index; let k = $index) {
+          <circle [attr.cx]="p.x" [attr.cy]="p.y" [attr.r]="R" fill="none" stroke="#9ca3af" stroke-width="0.3" />
+          <text [attr.x]="p.x" [attr.y]="p.y + 1" text-anchor="middle" font-size="2.6" fill="#c4c4c4">{{ letters[k] }}</text>
+        }
+      }
+      <text x="105" y="282" text-anchor="middle" font-size="2.6" fill="#777">OdivonSchool · school.odivon.com</text>
+    </svg>
+  }
+</div>

@@ -29,7 +29,7 @@ export class PaperExam {
   withKey = signal(true);
   showTopic = signal(false);
   twoCol = signal(true);
-  readonly seed = String(Date.now());
+  readonly seed = this.store.draft()?.seed ?? 'odivon';
 
   constructor() {
     const d = this.draft();
