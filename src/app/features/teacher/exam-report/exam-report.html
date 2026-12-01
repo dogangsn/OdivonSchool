@@ -122,9 +122,53 @@
             </div>
           }
         </div>
-        <p class="hint">En düşük başarılı kazanımlar üstte. Bu kazanımları tekrar etmek için havuzdan aynı konuda ödev verebilirsiniz.</p>
+        <p class="hint">En düşük başarılı kazanımlar üstte.</p>
       } @else {
-        <p class="t-sub">Bu sınavdaki sorular bir kazanıma bağlı değil.</p>
+        <p class="t-sub">Bu sınavdaki sorular bir kazanıma bağlı değil; telafi konu bazında hazırlanır.</p>
+      }
+      @if (weak().length) {
+        <section class="card rem no-print">
+          <h3>🎯 Telafi ödevi ver</h3>
+          <p class="hint">
+            Seçtiğiniz kazanımlardan havuzdaki onaylı sorularla (sınavdakiler hariç) en fazla {{ remedialMax }} soruluk bir test
+            hazırlanır. İsterseniz yalnız o kazanımda %50'nin altında kalan öğrencilere gider.
+          </p>
+          <div class="rem-areas">
+            @for (w of weak(); track w.key) {
+              <label class="rem-area" [class.off]="!w.categoryId">
+                <input type="checkbox" [checked]="chosen().has(w.key)" [disabled]="!w.categoryId" (change)="toggleArea(w.key)" />
+                <span class="code">{{ w.label }}</span>
+                <b [class]="tone(w.pct)">%{{ w.pct }}</b>
+                <small>{{ w.strugglers.length }} öğrenci zorlandı</small>
+              </label>
+            }
+          </div>
+          <div class="rem-who">
+            <label><input type="radio" name="who" [checked]="onlyStrugglers()" (change)="onlyStrugglers.set(true)" /> Yalnız zorlananlar ({{ audience().length }})</label>
+            <label><input type="radio" name="who" [checked]="!onlyStrugglers()" (change)="onlyStrugglers.set(false)" /> Tüm sınıf</label>
+          </div>
+          @if (onlyStrugglers() && audience().length) {
+            <p class="rem-names">
+              @for (m of audience(); track m.uid) { <span class="t-pill amber">{{ m.displayName }}</span> }
+            </p>
+          }
+          <div class="rem-form">
+            <input name="rt" [(ngModel)]="remTitle" maxlength="120" [placeholder]="'Telafi: ' + (assignment()?.title || '')" />
+            <label>Son gün <input type="date" name="rd" [(ngModel)]="remDue" /></label>
+            <button type="button" class="btn" (click)="createRemedial()" [disabled]="remBusy() || !chosenAreas().length">
+              {{ remBusy() ? 'Hazırlanıyor…' : 'Telafi ödevini ver' }}
+            </button>
+          </div>
+          @if (remError()) { <p class="t-alert danger">{{ remError() }}</p> }
+          @if (remDone()) {
+            <p class="t-alert success">
+              ✓ {{ remDone() }}
+              <a [routerLink]="['/ogretmen/sinif', classId]" [queryParams]="{ sekme: 'odevler' }">Ödevlere git →</a>
+            </p>
+          }
+        </section>
+      } @else if (results().length) {
+        <p class="hint">Tüm kazanımlarda sınıf %70'in üzerinde; telafiye gerek görünmüyor. 👏</p>
       }
     }
   }

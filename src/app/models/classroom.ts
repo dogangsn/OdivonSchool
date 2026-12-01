@@ -80,6 +80,10 @@ export interface Assignment {
   showAnswers?: boolean;
   /** Each student sees the questions in their own order. */
   shuffle?: boolean;
+  /** Only these students see it (telafi ödevi); missing/empty = whole class. */
+  audience?: string[];
+  /** Telafi ödevi: the exam it was made from. */
+  remedialOf?: string;
 }
 
 /** classes/{classId}/assignments/{aid}/submissions/{uid}: latest + best try. */

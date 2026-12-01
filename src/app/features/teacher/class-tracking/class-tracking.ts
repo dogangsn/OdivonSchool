@@ -1,3 +1,4 @@
+import { isForStudent } from '../../../core/remedial';
 import { Component, computed, inject, input, signal } from '@angular/core';
 import { DatePipe } from '@angular/common';
 import { toObservable, toSignal } from '@angular/core/rxjs-interop';
@@ -121,7 +122,7 @@ export class ClassTrackingComponent {
     const row = this.selected();
     if (!row) return [];
     const now = Date.now();
-    return this.assignments().map((a) => {
+    return this.assignments().filter((a) => isForStudent(a, row.uid)).map((a) => {
       const sub = (this.submissions()[a.id] ?? []).find((s) => s.uid === row.uid) ?? null;
       const status: 'done' | 'overdue' | 'pending' = sub ? 'done' : a.dueAt && a.dueAt < now ? 'overdue' : 'pending';
       return { assignment: a, submission: sub, status };

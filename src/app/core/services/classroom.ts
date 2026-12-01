@@ -1,3 +1,4 @@
+import { isForStudent } from '../remedial';
 import { Injectable, inject } from '@angular/core';
 import {
   Firestore,
@@ -275,6 +276,7 @@ export class ClassroomService {
           classes.map((c) =>
             this.assignments(c.id).pipe(
               catchError(() => of([] as Assignment[])),
+              map((list) => list.filter((a) => isForStudent(a, user.uid))),
               switchMap((list) =>
                 list.length === 0
                   ? of([] as StudentAssignment[])

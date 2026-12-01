@@ -177,6 +177,7 @@
         } @empty {
           <p class="hint">Soldan soru ekleyin.</p>
         }
+        <button type="button" class="btn outline eb-save" [disabled]="!items().length" (click)="printPaper()">🖨️ Kağıt olarak yazdır (A/B grubu)</button>
         <button type="button" class="btn primary eb-save" [disabled]="saving()" (click)="save()">
           {{ saving() ? 'Gönderiliyor…' : (classIds().size > 1 ? 'Sınavı ' + classIds().size + ' sınıfa gönder' : 'Sınavı gönder') }}
         </button>

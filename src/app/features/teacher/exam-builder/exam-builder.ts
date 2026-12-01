@@ -21,6 +21,7 @@ import {
   TeacherQuestion,
 } from '../../../models/teacher-question';
 import { categoriesForGrade, subjectsOf } from '../../../core/question-criteria';
+import { PaperExamStore } from '../../../core/services/paper-exam';
 
 type Source = 'bank' | 'pool';
 
@@ -38,6 +39,7 @@ export class ExamBuilder implements OnInit {
   private classroomSvc = inject(ClassroomService);
   private firestoreSvc = inject(FirestoreService);
   private bank = inject(QuestionBankService);
+  private paper = inject(PaperExamStore);
 
   readonly letters = OPTION_LETTERS;
   readonly durations = EXAM_DURATIONS;
@@ -194,6 +196,18 @@ export class ExamBuilder implements OnInit {
       [copy[i], copy[j]] = [copy[j], copy[i]];
       return copy;
     });
+  }
+
+  /** Yazılı kağıdı: same questions, printed (nothing is saved). */
+  printPaper() {
+    if (!this.items().length) return;
+    this.paper.set({
+      title: this.title.trim(),
+      subject: this.mainSubject(),
+      grade: this.grade(),
+      items: this.items().map((i) => ({ prompt: i.question.prompt, options: i.question.options, correct: i.correct, topic: i.question.topic })),
+    });
+    this.router.navigateByUrl('/ogretmen/yazili');
   }
 
   // --- save ---

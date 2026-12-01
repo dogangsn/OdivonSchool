@@ -46,6 +46,7 @@
 
     <div class="t-tabs">
       <button type="button" [class.active]="tab() === 'takip'" (click)="tab.set('takip')">📊 Takip</button>
+      <button type="button" [class.active]="tab() === 'notlar'" (click)="tab.set('notlar')">📒 Not defteri</button>
       <button type="button" [class.active]="tab() === 'odevler'" (click)="tab.set('odevler')">
         Ödevler <span class="count">{{ assignments().length }}</span>
       </button>
@@ -60,6 +61,8 @@
 
     @if (tab() === 'takip') {
       <app-class-tracking [classroom]="c" [members]="members()" [assignments]="assignments()" />
+    } @else if (tab() === 'notlar') {
+      <app-class-grades [classroom]="c" [members]="members()" [assignments]="assignments()" />
     } @else if (tab() === 'veli') {
       <app-class-family [classroom]="c" [members]="members()" />
     } @else if (tab() === 'odevler') {
@@ -71,13 +74,14 @@
                 <strong>{{ a.title }}</strong>
                 <span class="hw-meta">
                   <span class="t-pill indigo">{{ kindLabels[a.kind] }}</span>
+                  @if (a.audience?.length) { <span class="t-pill amber">🎯 Telafi · {{ a.audience!.length }} öğrenci</span> }
                   @if (a.subject) { <span>{{ a.subject }}</span> }
                   <span>· Verildi: {{ a.createdAt | date: 'd MMM' }}</span>
                   @if (a.dueAt) { <span>· Son gün: {{ a.dueAt | date: 'd MMM' }}</span> }
                 </span>
               </div>
               <div class="hw-progress">
-                <span class="hw-count">{{ counts()[a.id] ?? 0 }}/{{ members().length }}</span>
+                <span class="hw-count">{{ counts()[a.id] ?? 0 }}/{{ a.audience?.length || members().length }}</span>
                 <span class="hw-count-label">teslim</span>
               </div>
               <span class="hw-chevron">{{ expandedId() === a.id ? '▲' : '▼' }}</span>

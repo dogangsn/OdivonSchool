@@ -1,0 +1,104 @@
+<div class="cg">
+  <section class="card cg-head">
+    <div>
+      <h3>📒 Not defteri</h3>
+      <p class="muted">
+        Ödev ve sınavların puanı (doğru yüzdesi) kendiliğinden gelir. Kağıt yazılı, performans ve proje notlarını sütun ekleyip
+        elle girin. Excel'e tamamını, e-Okul'a girmek için tek sütunu indirebilirsiniz.
+      </p>
+    </div>
+    <div class="cg-actions">
+      <button type="button" class="btn sm" (click)="adding.set(!adding())">➕ Not sütunu ekle</button>
+      <button type="button" class="btn sm outline" (click)="downloadAll()" [disabled]="!book().rows.length">⬇️ Excel (CSV)</button>
+      <button type="button" class="btn sm outline" (click)="print()" [disabled]="!book().rows.length">🖨️ Yazdır</button>
+    </div>
+    <div class="cg-opts">
+      <label><input type="checkbox" [checked]="showAuto()" (change)="showAuto.set(!showAuto())" /> Ödev ve sınavları göster</label>
+      <label>
+        <input type="checkbox" [checked]="missingAsZero()" (change)="missingAsZero.set(!missingAsZero())" />
+        Süresi geçen yapılmamış ödevi ortalamaya 0 say
+      </label>
+    </div>
+    @if (adding()) {
+      <form class="add" (ngSubmit)="addColumn()">
+        <input name="t" [(ngModel)]="newTitle" maxlength="60" placeholder="Örn. 1. Dönem 1. Yazılı" required />
+        <select name="k" [(ngModel)]="newKind">
+          @for (k of kinds; track k[0]) {
+            <option [value]="k[0]">{{ k[1] }}</option>
+          }
+        </select>
+        <button type="submit" class="btn sm" [disabled]="busy() || !newTitle.trim()">Ekle</button>
+      </form>
+    }
+    @if (error()) {
+      <p class="err">{{ error() }}</p>
+    }
+  </section>
+
+  @if (!members().length) {
+    <p class="card empty muted">Sınıfta henüz öğrenci yok.</p>
+  } @else if (!book().columns.length) {
+    <p class="card empty muted">Henüz not yok. Ödev verin ya da "Not sütunu ekle" ile ilk yazılıyı girin.</p>
+  } @else {
+    <div class="card table-wrap">
+      <table class="gb">
+        <thead>
+          <tr>
+            <th class="sticky">Öğrenci</th>
+            @for (col of book().columns; track col.key) {
+              <th [class.manual]="col.manual">
+                <span class="kind k-{{ col.kind }}">{{ kindLabel[col.kind] }}</span>
+                <span class="ct" [title]="col.title">{{ col.title }}</span>
+                <span class="col-tools no-print">
+                  <button type="button" title="e-Okul için indir" (click)="downloadColumn(col)">⬇️</button>
+                  @if (col.manual) {
+                    <button type="button" title="Adını değiştir" (click)="rename(col)">✏️</button>
+                    <button type="button" title="Sil" (click)="remove(col)">🗑️</button>
+                  }
+                </span>
+              </th>
+            }
+            <th class="avg">Ortalama</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of book().rows; track row.uid; let r = $index) {
+            <tr>
+              <td class="sticky name">{{ r + 1 }}. {{ row.name }}</td>
+              @for (col of book().columns; track col.key; let c = $index) {
+                @if (col.manual) {
+                  <td class="cell-in" [class]="cellClass(row.cells[col.key])" [class.saved]="savedKey() === col.key + '|' + row.uid">
+                    <input
+                      inputmode="numeric"
+                      [attr.data-cell]="c + '-' + r"
+                      [value]="row.cells[col.key] ?? ''"
+                      [attr.aria-label]="row.name + ' ' + col.title"
+                      (change)="setScore(col, row.uid, $any($event.target).value, $any($event.target))"
+                      (keydown.enter)="nextCell($event, c, r)"
+                    />
+                  </td>
+                } @else {
+                  <td [class]="cellClass(row.cells[col.key])">{{ row.cells[col.key] ?? '–' }}</td>
+                }
+              }
+              <td class="avg" [class]="cellClass(row.average)"><b>{{ row.average ?? '–' }}</b></td>
+            </tr>
+          }
+        </tbody>
+        <tfoot>
+          <tr>
+            <td class="sticky">Sınıf ortalaması</td>
+            @for (col of book().columns; track col.key) {
+              <td>{{ book().columnAverages[col.key] ?? '–' }}</td>
+            }
+            <td></td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+    <p class="muted small no-print">
+      İpucu: Notu yazıp Enter'a basınca alttaki öğrenciye geçer. e-Okul dosyası öğrenci adına göre sıralıdır; e-Okul'daki
+      listeyle aynı sırada girebilirsiniz.
+    </p>
+  }
+</div>
