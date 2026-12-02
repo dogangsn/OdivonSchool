@@ -899,6 +899,17 @@ service cloud.firestore {
           request.resource.data.createdAt is int;
       }
 
+      // Karne görüşü drafts, one doc per term. Teacher only.
+      match /reportComments/{termId} {
+        allow read, delete: if isClassTeacher(classId) || isAdmin();
+        allow create, update: if isClassTeacher(classId) &&
+          termId.matches('^[0-9]{4}-[0-9]{4}-[12]$') &&
+          request.resource.data.keys().hasOnly(['term', 'comments', 'updatedAt']) &&
+          request.resource.data.term == termId &&
+          request.resource.data.comments is map && request.resource.data.comments.size() <= 200 &&
+          request.resource.data.updatedAt is int;
+      }
+
       match /grades/{columnId} {
         allow read, delete: if isClassTeacher(classId) || isAdmin();
         allow create, update: if isClassTeacher(classId) &&

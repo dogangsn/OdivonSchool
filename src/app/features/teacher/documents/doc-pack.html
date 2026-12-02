@@ -1,0 +1,76 @@
+<div class="dp container wide animate-fade-in">
+  <div class="t-page-head">
+    <div>
+      <a routerLink="/ogretmen">← Öğretmen paneli</a>
+      <h1>🗂️ Evrak paketi</h1>
+      <p class="t-sub">Tutanakları ve planları hazır şablondan doldurun, Word olarak indirin ya da yazdırın. Sınıf seçerseniz sınıf adı, öğrenci sayısı, başarı ve devamsızlık özeti kendiliğinden gelir. Taslaklar yalnızca bu tarayıcıda saklanır.</p>
+    </div>
+  </div>
+
+  <div class="dp-main">
+    <aside class="card dp-list">
+      @for (t of templates; track t.id) {
+        <button type="button" class="dp-item" [class.on]="tpl().id === t.id" (click)="choose(t)">
+          <span>{{ t.emoji }}</span>
+          <div><b>{{ t.title }}</b><small>{{ t.description }}</small></div>
+        </button>
+      }
+      <a class="dp-item link" routerLink="/evraklar"><span>📅</span><div><b>Yıllık plan</b><small>Müfredattan haftalara dağıtılmış ünitelendirilmiş yıllık plan.</small></div></a>
+      @if (classes().length) {
+        <a class="dp-item link" [routerLink]="['/ogretmen/sinif', classes()[0].id, 'karne-gorusu']"><span>📝</span><div><b>Karne görüşü</b><small>Her öğrenci için not, devam ve davranışa göre öğretmen görüşü taslağı.</small></div></a>
+      }
+    </aside>
+
+    <section class="card dp-form">
+      <div class="dp-profile">
+        <label>Sınıf (isteğe bağlı)
+          <select [ngModel]="classId()" (ngModelChange)="pickClass($event)">
+            <option value="">— Sınıf seçmeden —</option>
+            @for (c of classes(); track c.id) { <option [value]="c.id">{{ c.name }}</option> }
+          </select>
+        </label>
+        <label>Okul adı <input [ngModel]="school()" (ngModelChange)="school.set($event)" (change)="profileChanged()" placeholder="Atatürk Ortaokulu" /></label>
+        <label>Branş <input [ngModel]="subject()" (ngModelChange)="subject.set($event)" (change)="profileChanged()" placeholder="Matematik" /></label>
+        <button type="button" class="btn sm outline" (click)="reset()" [disabled]="loadingClass()">{{ loadingClass() ? 'Sınıf yükleniyor…' : '↺ Şablonla yeniden doldur' }}</button>
+      </div>
+      @if (tpl().private) { <p class="t-alert">🔒 Bu evrak öğrenciye ait hassas bilgi içerir; hiçbir yere gönderilmez, yalnızca bu cihazda tutulur.</p> }
+
+      <div class="dp-fields">
+        @for (f of tpl().fields; track f.key) {
+          <div class="dp-field" [class.half]="f.half">
+            <label [attr.for]="'f-' + f.key">{{ f.label }}</label>
+            @switch (f.kind) {
+              @case ('textarea') { <textarea [id]="'f-' + f.key" rows="4" [ngModel]="str(f)" (ngModelChange)="set(f, $event)" [placeholder]="f.hint || ''"></textarea> }
+              @case ('lines') { <textarea [id]="'f-' + f.key" rows="4" [ngModel]="str(f)" (ngModelChange)="set(f, $event)" [placeholder]="f.hint || ''"></textarea> }
+              @case ('table') {
+                <div class="dp-table">
+                  @for (row of table(f); track $index; let r = $index) {
+                    <div class="dp-row" [style.grid-template-columns]="'repeat(' + f.columns!.length + ', minmax(0, 1fr)) 28px'">
+                      @for (col of f.columns!; track $index; let c = $index) {
+                        <textarea rows="2" [ngModel]="row[c]" (ngModelChange)="setCell(f, r, c, $event)" [placeholder]="col"></textarea>
+                      }
+                      <button type="button" class="x" (click)="removeRow(f, r)" aria-label="Satırı sil">✕</button>
+                    </div>
+                  }
+                  <button type="button" class="btn sm ghost" (click)="addRow(f)">+ Satır</button>
+                </div>
+              }
+              @default { <input [id]="'f-' + f.key" [type]="f.kind" [ngModel]="str(f)" (ngModelChange)="set(f, $event)" [placeholder]="f.hint || ''" /> }
+            }
+          </div>
+        }
+      </div>
+      <div class="dp-actions">
+        <small class="muted">{{ saved() ? '✓ Taslak kaydedildi' : '' }}</small>
+        <span class="spacer"></span>
+        <button type="button" class="btn outline" (click)="print(frame)">🖨️ Yazdır</button>
+        <button type="button" class="btn primary" (click)="download()">⬇️ Word (.doc) indir</button>
+      </div>
+    </section>
+
+    <section class="card dp-preview">
+      <strong>Önizleme</strong>
+      <iframe #frame [srcdoc]="preview()" title="Evrak önizleme"></iframe>
+    </section>
+  </div>
+</div>

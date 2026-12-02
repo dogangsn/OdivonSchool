@@ -293,6 +293,16 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/print/paper-exam/paper-exam').then(m => m.PaperExam),
   },
   {
+    path: 'ogretmen/sinif/:classId/karne-gorusu',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/report-comments/report-comments').then(m => m.ReportCommentsPage),
+  },
+  {
+    path: 'ogretmen/evrak-paketi',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/documents/doc-pack').then(m => m.DocPack),
+  },
+  {
     path: 'ogretmen/sinif/:classId/kart-tara',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/answer-cards/card-scan').then(m => m.CardScan),

@@ -1,0 +1,48 @@
+<div class="rc container animate-fade-in">
+  <div class="t-page-head no-print">
+    <div>
+      <a [routerLink]="['/ogretmen/sinif', classId]">← {{ cls()?.name || 'Sınıf' }}</a>
+      <h1>📝 Karne görüşü</h1>
+      <p class="t-sub">Her öğrenci için not ortalaması, devamsızlık ve davranış puanlarından bir taslak yazılır; siz düzenleyip kaydedersiniz. e-Okul'a girerken kopyala düğmesini ya da Excel dosyasını kullanın.</p>
+    </div>
+  </div>
+
+  <section class="card rc-bar no-print">
+    <label>Dönem
+      <select [ngModel]="term()" (ngModelChange)="setTerm($event)">
+        @for (t of terms; track t) { <option [value]="t">{{ termLabel(t) }}</option> }
+      </select>
+    </label>
+    <span class="muted">{{ filled() }} / {{ rows().length }} öğrenciye görüş yazıldı</span>
+    <span class="spacer"></span>
+    <button type="button" class="btn sm outline" (click)="fillEmpty()" [disabled]="!rows().length">✨ Boş olanlara taslak yaz</button>
+    <button type="button" class="btn sm outline" (click)="downloadCsv()" [disabled]="!rows().length">⬇️ Excel (CSV)</button>
+    <button type="button" class="btn sm outline" (click)="print()" [disabled]="!rows().length">🖨️ Yazdır</button>
+    <button type="button" class="btn sm primary" (click)="save()" [disabled]="busy() || !dirty()">{{ dirty() ? '💾 Kaydet' : '✓ Kayıtlı' }}</button>
+  </section>
+  @if (notice()) { <p class="t-alert success no-print">{{ notice() }}</p> }
+
+  <h2 class="print-only">{{ cls()?.name }} · {{ termLabel(term()) }} · Öğretmen görüşleri</h2>
+  @if (!rows().length) {
+    <p class="card t-empty">Sınıfta öğrenci yok.</p>
+  }
+  <div class="rc-list">
+    @for (r of rows(); track r.uid; let i = $index) {
+      <section class="card rc-item">
+        <div class="rc-head">
+          <b>{{ i + 1 }}. {{ r.name }}</b>
+          <span class="rc-facts no-print">
+            <span title="Not ortalaması">📊 {{ r.average ?? '–' }}</span>
+            <span title="Devamsızlık (gün)">🗓️ {{ r.absences }}</span>
+            <span title="Davranış puanı">⭐ +{{ r.plus }} / −{{ r.minus }}</span>
+          </span>
+          <span class="spacer"></span>
+          <button type="button" class="btn sm ghost no-print" (click)="fillOne(r)">✨ Taslak</button>
+          <button type="button" class="btn sm ghost no-print" (click)="copy(r)" [disabled]="!drafts()[r.uid]">{{ copied() === r.uid ? '✓ Kopyalandı' : '📋 Kopyala' }}</button>
+        </div>
+        <textarea rows="3" [maxlength]="max" [ngModel]="text(r.uid)" (ngModelChange)="edit(r.uid, $event)" placeholder="Öğretmen görüşü…"></textarea>
+        <small class="muted no-print">{{ (text(r.uid)).length }} / {{ max }}</small>
+      </section>
+    }
+  </div>
+</div>
