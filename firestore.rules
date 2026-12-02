@@ -899,6 +899,35 @@ service cloud.firestore {
           request.resource.data.createdAt is int;
       }
 
+      // Sınıf takvimi. Any signed-in user who knows the class id can read it
+      // (students and their parents, like public/info); only the teacher writes.
+      match /events/{eventId} {
+        allow read: if isSignedIn();
+        allow create, update: if isClassTeacher(classId) &&
+          request.resource.data.keys().hasOnly(['id', 'title', 'date', 'time', 'kind', 'note', 'createdAt']) &&
+          request.resource.data.id == eventId &&
+          request.resource.data.title is string && request.resource.data.title.size() > 0 &&
+          request.resource.data.title.size() <= 100 &&
+          request.resource.data.date is string && request.resource.data.date.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$') &&
+          request.resource.data.time is string && request.resource.data.time.matches('^([0-9]{2}:[0-9]{2})?$') &&
+          request.resource.data.kind in ['sinav', 'etkinlik', 'toplanti', 'gezi', 'tatil', 'diger'] &&
+          request.resource.data.note is string && request.resource.data.note.size() <= 500 &&
+          request.resource.data.createdAt is int;
+        allow delete: if isClassTeacher(classId);
+      }
+
+      // Log of bulk announcements (the texts themselves go to each family thread).
+      match /announcements/{annId} {
+        allow read, delete: if isClassTeacher(classId) || isAdmin();
+        allow create: if isClassTeacher(classId) &&
+          request.resource.data.keys().hasOnly(['id', 'text', 'toParents', 'toStudents', 'count', 'createdAt']) &&
+          request.resource.data.id == annId &&
+          request.resource.data.text is string && request.resource.data.text.size() > 0 &&
+          request.resource.data.text.size() <= 1000 &&
+          request.resource.data.toParents is bool && request.resource.data.toStudents is bool &&
+          request.resource.data.count is int && request.resource.data.createdAt is int;
+      }
+
       // Karne görüşü drafts, one doc per term. Teacher only.
       match /reportComments/{termId} {
         allow read, delete: if isClassTeacher(classId) || isAdmin();

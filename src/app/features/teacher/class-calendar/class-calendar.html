@@ -1,0 +1,87 @@
+<div class="cc">
+  @if (error()) { <p class="t-alert danger">{{ error() }}</p> }
+  @if (notice()) { <p class="t-alert success">✓ {{ notice() }}</p> }
+
+  <div class="cc-main">
+    <section class="card cc-cal">
+      <div class="cc-head">
+        <button type="button" class="btn sm ghost" (click)="shift(-1)" aria-label="Önceki ay">‹</button>
+        <strong>{{ months[ym().m] }} {{ ym().y }}</strong>
+        <button type="button" class="btn sm ghost" (click)="shift(1)" aria-label="Sonraki ay">›</button>
+        <button type="button" class="btn sm ghost" (click)="goToday()">Bugün</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn sm outline" (click)="downloadIcs()" title="Telefon takvimine ekle">📲 .ics</button>
+        <button type="button" class="btn sm primary" (click)="newOn(today)">+ Etkinlik</button>
+      </div>
+      <div class="cc-grid">
+        @for (w of weekdays; track w) { <span class="cc-wd">{{ w }}</span> }
+        @for (week of weeks(); track $index) {
+          @for (d of week; track d.date) {
+            <div class="cc-day" [class.out]="!d.inMonth" [class.today]="d.date === today" (click)="newOn(d.date)">
+              <span class="cc-n">{{ d.day }}</span>
+              @for (i of dayItems(d.date); track i.id) {
+                <button type="button" class="cc-ev k-{{ i.kind }}" (click)="$event.stopPropagation(); edit(i)" [title]="i.title">
+                  {{ emoji[i.kind] }} {{ i.time ? i.time + ' ' : '' }}{{ i.title }}
+                </button>
+              }
+            </div>
+          }
+        }
+      </div>
+    </section>
+
+    <aside class="cc-side">
+      @if (editing() !== null) {
+        <section class="card cc-form">
+          <strong>{{ editing() ? 'Etkinliği düzenle' : 'Yeni etkinlik' }}</strong>
+          <input [(ngModel)]="fTitle" maxlength="100" placeholder="Örn. Matematik 1. yazılı" />
+          <div class="cc-row">
+            <input type="date" [(ngModel)]="fDate" />
+            <input type="time" [(ngModel)]="fTime" />
+          </div>
+          <div class="cc-kinds">
+            @for (k of kinds; track k.id) {
+              <button type="button" class="chip" [class.active]="fKind === k.id" (click)="fKind = k.id">{{ k.emoji }} {{ k.label }}</button>
+            }
+          </div>
+          <textarea rows="2" [(ngModel)]="fNote" maxlength="500" placeholder="Not (konular, getirilecekler…)"></textarea>
+          <label class="small"><input type="checkbox" [(ngModel)]="fNotify" /> Velilere ve sınıfa duyur</label>
+          <div class="cc-row">
+            @if (editing()) { <button type="button" class="btn sm ghost danger" (click)="removeEvent()">Sil</button> }
+            <span class="spacer"></span>
+            <button type="button" class="btn sm ghost" (click)="editing.set(null)">Vazgeç</button>
+            <button type="button" class="btn sm primary" (click)="saveEvent()" [disabled]="busy()">Kaydet</button>
+          </div>
+        </section>
+      }
+
+      <section class="card cc-up">
+        <strong>Yaklaşanlar</strong>
+        @for (i of next(); track i.id) {
+          <button type="button" class="cc-up-item" (click)="edit(i)">
+            <span class="d">{{ dayLabel(i.date) }}</span>
+            <span>{{ emoji[i.kind] }} {{ i.time ? i.time + ' · ' : '' }}{{ i.title }}</span>
+          </button>
+        } @empty {
+          <p class="muted small">Önümüzdeki 45 günde etkinlik yok. Bir güne tıklayarak ekleyin.</p>
+        }
+      </section>
+
+      <section class="card cc-ann">
+        <strong>📢 Toplu duyuru</strong>
+        <textarea rows="4" [(ngModel)]="aText" [maxlength]="announceMax" placeholder="Örn. Cuma günü okulumuzda bilim şenliği var; öğrencilerimiz okul formasıyla gelsin."></textarea>
+        <label class="small"><input type="checkbox" [(ngModel)]="aParents" /> Tüm velilere ({{ members().length }} öğrenci)</label>
+        <label class="small"><input type="checkbox" [(ngModel)]="aStudents" /> Öğrencilerin sınıf panosuna</label>
+        <button type="button" class="btn sm primary" (click)="sendAnnouncement()" [disabled]="busy() || !aText.trim()">Gönder</button>
+        <small class="muted">Veliler duyuruyu Veli Paneli'ndeki öğretmen mesajlarında görür.</small>
+        @if (log().length) {
+          <ul class="cc-log">
+            @for (l of log().slice(0, 5); track l.id) {
+              <li><small>{{ dayLabel(localDayOf(l.createdAt)) }}{{ l.toParents ? ' · ' + l.count + ' veli' : '' }}{{ l.toStudents ? ' · sınıf' : '' }}</small> {{ l.text }}</li>
+            }
+          </ul>
+        }
+      </section>
+    </aside>
+  </div>
+</div>

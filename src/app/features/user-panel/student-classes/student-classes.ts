@@ -16,6 +16,8 @@ import { DuelService } from '../../../core/services/duel';
 import { NotificationService } from '../../../core/services/notifications';
 import { Duel } from '../../../models/duel';
 import { canPlayGames } from '../../../models/user';
+import { CalendarService } from '../../../core/services/calendar';
+import { ClassEvent, KIND_EMOJI, localDay } from '../../../core/calendar';
 
 const DUEL_FRESH_MS = 24 * 60 * 60 * 1000;
 
@@ -35,6 +37,8 @@ export class StudentClasses {
   private decks = inject(PresentationService);
   private duels = inject(DuelService);
   private notifications = inject(NotificationService);
+  private calendar = inject(CalendarService);
+  readonly calEmoji = KIND_EMOJI;
 
   readonly kindLabels = KIND_LABELS;
   readonly now = Date.now();
@@ -43,6 +47,24 @@ export class StudentClasses {
     this.auth.appUser$.pipe(switchMap((u) => (u ? this.classroom.studentClasses(u) : of([])))),
     { initialValue: [] }
   );
+  /** Class calendar events in the next two weeks, across all my classes. */
+  upcomingEvents = toSignal(
+    toObservable(computed(() => this.classes().map((c) => c.id).slice(0, 10).join(','))).pipe(
+      switchMap((ids) =>
+        ids
+          ? combineLatest(
+              ids.split(',').map((id) =>
+                this.calendar.events(id).pipe(map((ev) => ev.map((e) => ({ ...e, className: this.classes().find((c) => c.id === id)?.name ?? '' }))))
+              )
+            ).pipe(map((groups) => groups.flat().filter((e) => e.date >= localDay(new Date()) && e.date <= localDay(new Date(Date.now() + 14 * 864e5))).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time))))
+          : of([] as (ClassEvent & { className: string })[])
+      )
+    ),
+    { initialValue: [] as (ClassEvent & { className: string })[] }
+  );
+  calDay(date: string) {
+    return new Date(date + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', weekday: 'short' });
+  }
   assignments = toSignal(
     this.auth.appUser$.pipe(switchMap((u) => (u ? this.classroom.studentAssignments(u) : of([])))),
     { initialValue: [] as StudentAssignment[] }

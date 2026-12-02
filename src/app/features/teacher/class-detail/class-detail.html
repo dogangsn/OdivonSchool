@@ -50,6 +50,7 @@
       <button type="button" [class.active]="tab() === 'takip'" (click)="tab.set('takip')">📊 Takip</button>
       <button type="button" [class.active]="tab() === 'notlar'" (click)="tab.set('notlar')">📒 Not defteri</button>
       <button type="button" [class.active]="tab() === 'yoklama'" (click)="tab.set('yoklama')">🗓️ Yoklama</button>
+      <button type="button" [class.active]="tab() === 'takvim'" (click)="tab.set('takvim')">📅 Takvim & Duyuru</button>
       <button type="button" [class.active]="tab() === 'odevler'" (click)="tab.set('odevler')">
         Ödevler <span class="count">{{ assignments().length }}</span>
       </button>
@@ -66,6 +67,8 @@
       <app-class-tracking [classroom]="c" [members]="members()" [assignments]="assignments()" />
     } @else if (tab() === 'yoklama') {
       <app-class-attendance [classroom]="c" [members]="members()" />
+    } @else if (tab() === 'takvim') {
+      <app-class-calendar [classroom]="c" [members]="members()" [assignments]="assignments()" />
     } @else if (tab() === 'notlar') {
       <app-class-grades [classroom]="c" [members]="members()" [assignments]="assignments()" />
     } @else if (tab() === 'veli') {

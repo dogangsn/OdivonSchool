@@ -7,12 +7,15 @@ import { AuthService } from '../../../core/services/auth';
 import { FamilyService } from '../../../core/services/family';
 import { FAMILY_MESSAGE_MAX, behaviorTotals, isUnread, startOfWeek, topSkills } from '../../../core/behavior';
 import { BehaviorEvent, ClassInfo, FamilyMessage, FamilyThread } from '../../../models/family';
+import { CalendarService } from '../../../core/services/calendar';
+import { CalItem, KIND_EMOJI, calItems, localDay, upcoming } from '../../../core/calendar';
 
 interface ClassView {
   id: string;
   info: ClassInfo | null;
   events: BehaviorEvent[];
   thread: FamilyThread | null;
+  upcoming: CalItem[];
 }
 
 /** Veli paneli → çocuğun okul kartı: davranış puanları ve öğretmenle mesajlaşma. */
@@ -34,6 +37,14 @@ interface ClassView {
               @if (unread(v)) { <span class="dot" aria-label="Yeni mesaj"></span> }
             </button>
           </div>
+          @if (v.upcoming.length) {
+            <div class="up">
+              <b>📅 Yaklaşanlar</b>
+              @for (i of v.upcoming.slice(0, 5); track i.id) {
+                <span class="up-i">{{ emoji[i.kind] }} <small>{{ dayLabel(i.date) }}{{ i.time ? ' ' + i.time : '' }}</small> {{ i.title }}</span>
+              }
+            </div>
+          }
           @let w = week(v);
           <div class="b-row">
             <span class="b-kpi plus">+{{ w.plus }}</span>
@@ -72,6 +83,8 @@ interface ClassView {
     }
   `,
   styles: `
+    .up { display: flex; flex-direction: column; gap: 2px; margin-top: 8px; padding: 8px 10px; border-radius: 8px; background: var(--primary-light, #eef2ff); font-size: 0.88rem; }
+    .up small { color: var(--text-muted, #64748b); }
     .school { border: 1px solid var(--border, #e2e8f0); border-radius: 12px; padding: 12px; margin-bottom: 10px; }
     .s-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
     .b-row { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
@@ -96,6 +109,8 @@ interface ClassView {
 export class ChildSchool {
   private auth = inject(AuthService);
   private family = inject(FamilyService);
+  private calendar = inject(CalendarService);
+  readonly emoji = KIND_EMOJI;
 
   childUid = input.required<string>();
   childName = input('');
@@ -111,8 +126,8 @@ export class ChildSchool {
         ids.length
           ? combineLatest(
               ids.slice(0, 10).map((id) =>
-                combineLatest([this.family.classInfo(id), this.family.studentBehavior(id, uid), this.family.thread(id, uid)]).pipe(
-                  map(([info, events, thread]): ClassView => ({ id, info, events, thread }))
+                combineLatest([this.family.classInfo(id), this.family.studentBehavior(id, uid), this.family.thread(id, uid), this.calendar.events(id)]).pipe(
+                  map(([info, events, thread, cal]): ClassView => ({ id, info, events, thread, upcoming: upcoming(calItems(cal, [], id), localDay(new Date()), 30) }))
                 )
               )
             )
@@ -121,6 +136,10 @@ export class ChildSchool {
     ),
     { initialValue: [] as ClassView[] }
   );
+
+  dayLabel(date: string) {
+    return new Date(date + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'short', weekday: 'short' });
+  }
 
   openChat = signal<string | null>(null);
   messages = toSignal(

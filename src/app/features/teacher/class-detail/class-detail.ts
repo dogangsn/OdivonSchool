@@ -21,6 +21,7 @@ import { ClassFamily } from '../class-family/class-family';
 import { isForStudent } from '../../../core/remedial';
 import { ClassGrades } from '../class-grades/class-grades';
 import { ClassAttendance } from '../class-attendance/class-attendance';
+import { ClassCalendar } from '../class-calendar/class-calendar';
 import { FamilyService } from '../../../core/services/family';
 import { LiveService } from '../../../core/services/live';
 import { poolToLive, quizItemToLive } from '../../../core/live-scoring';
@@ -33,7 +34,7 @@ import { ClassMessageService, MESSAGE_MAX_LENGTH } from '../../../core/services/
 import { DUEL_MAX_INVITED, DUEL_SECONDS_PER_QUESTION, duelPath } from '../../../core/duel';
 import { AUDIENCE_ALL, ClassMessage, Duel } from '../../../models/duel';
 
-type Tab = 'takip' | 'notlar' | 'yoklama' | 'odevler' | 'ogrenciler' | 'mesajlar' | 'veli';
+type Tab = 'takip' | 'notlar' | 'yoklama' | 'takvim' | 'odevler' | 'ogrenciler' | 'mesajlar' | 'veli';
 
 interface KindChoice {
   kind: AssignmentKind;
@@ -44,7 +45,7 @@ interface KindChoice {
 /** /ogretmen/sinif/:classId — join code, tracking, students, assignments and results. */
 @Component({
   selector: 'app-class-detail',
-  imports: [FormsModule, RouterLink, DatePipe, ClassTrackingComponent, ClassFamily, ClassGrades, ClassAttendance],
+  imports: [FormsModule, RouterLink, DatePipe, ClassTrackingComponent, ClassFamily, ClassGrades, ClassAttendance, ClassCalendar],
   templateUrl: './class-detail.html',
   styleUrl: './class-detail.scss',
 })
@@ -101,7 +102,7 @@ export class ClassDetail {
   );
 
   tab = signal<Tab>(
-    (['takip', 'notlar', 'yoklama', 'odevler', 'ogrenciler', 'mesajlar', 'veli'] as Tab[]).find(
+    (['takip', 'notlar', 'yoklama', 'takvim', 'odevler', 'ogrenciler', 'mesajlar', 'veli'] as Tab[]).find(
       (t) => t === this.route.snapshot.queryParamMap.get('sekme')
     ) ?? 'takip'
   );

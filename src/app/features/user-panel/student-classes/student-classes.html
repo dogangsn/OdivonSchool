@@ -14,6 +14,15 @@
     </div>
   </div>
 
+  @if (upcomingEvents().length) {
+    <div class="sc-cal">
+      <b>📅 Yaklaşanlar</b>
+      @for (e of upcomingEvents().slice(0, 5); track e.id) {
+        <span>{{ calEmoji[e.kind] }} <small>{{ calDay(e.date) }}{{ e.time ? ' ' + e.time : '' }}</small> {{ e.title }} <small>· {{ e.className }}</small></span>
+      }
+    </div>
+  }
+
   @for (l of liveNow(); track l.session.id) {
     <a class="live-banner" [routerLink]="['/canli', l.classroom.id, l.session.id]">
       <span class="live-pulse">⚡</span>
