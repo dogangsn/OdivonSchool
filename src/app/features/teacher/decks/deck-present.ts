@@ -1,3 +1,4 @@
+import { SketchView } from '../../sketch/sketch-view';
 import { Component, ElementRef, HostListener, OnDestroy, OnInit, computed, inject, signal, viewChild } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { toObservable, toSignal } from '@angular/core/rxjs-interop';
@@ -11,7 +12,7 @@ import { SLIDE_TYPES, tallySlide } from '../../../core/presentation';
 /** /ogretmen/sunum/:id/sun?sinif=<classId> — the board view; students follow on their devices. */
 @Component({
   selector: 'app-deck-present',
-  imports: [RouterLink],
+  imports: [RouterLink, SketchView],
   templateUrl: './deck-present.html',
   styleUrl: './deck-present.scss',
 })
@@ -53,6 +54,9 @@ export class DeckPresent implements OnInit, OnDestroy {
 
   index = computed(() => this.session()?.slideIndex ?? 0);
   slide = computed(() => this.deck()?.slides[this.index()] ?? null);
+  showNames = signal(false);
+  zoom = signal<{ uid: string; name: string; drawing: string } | null>(null);
+
   tally = computed(() => {
     const s = this.slide();
     return s ? tallySlide(s, this.responses(), this.index()) : null;

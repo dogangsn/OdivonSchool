@@ -1,3 +1,6 @@
+import { SketchPad } from '../sketch/sketch-pad';
+import { SketchView } from '../sketch/sketch-view';
+import { SKETCH_MAX } from '../../core/sketch';
 import { Component, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, RouterLink } from '@angular/router';
@@ -11,7 +14,7 @@ import { OPEN_ANSWER_MAX } from '../../core/presentation';
 /** /sunum/:classId/:sessionId — the student's screen during a lesson deck. */
 @Component({
   selector: 'app-deck-follow',
-  imports: [RouterLink, FormsModule],
+  imports: [RouterLink, FormsModule, SketchPad, SketchView],
   templateUrl: './deck-follow.html',
   styleUrl: './deck-follow.scss',
 })
@@ -55,6 +58,18 @@ export class DeckFollow {
     await this.send(i, null);
   }
 
+  drawing = '';
+
+  async sendDrawing() {
+    if (!this.drawing) return;
+    if (this.drawing.length > SKETCH_MAX) {
+      this.error.set('Çizim çok ayrıntılı; birkaç çizgiyi geri alıp tekrar gönder.');
+      return;
+    }
+    await this.send(null, null, this.drawing);
+    this.drawing = '';
+  }
+
   async sendText() {
     const t = this.text.trim();
     if (!t) return;
@@ -62,13 +77,13 @@ export class DeckFollow {
     this.text = '';
   }
 
-  private async send(choice: number | null, text: string | null) {
+  private async send(choice: number | null, text: string | null, drawing: string | null = null) {
     const u = this.user();
     if (!u || !this.canAnswer() || this.busy()) return;
     this.busy.set(true);
     this.error.set(null);
     try {
-      await this.svc.answer(this.classId, this.sessionId, this.index(), u, choice, text);
+      await this.svc.answer(this.classId, this.sessionId, this.index(), u, choice, text, drawing);
     } catch {
       this.error.set('Cevap gönderilemedi. Öğretmen cevapları kapatmış olabilir.');
     } finally {

@@ -31,7 +31,29 @@
       @if (interactive() && showResults() && tally(); as t) {
         <aside class="dp-results">
           <h2>{{ t.answered }}/{{ members().length }} cevap</h2>
-          @if (s.type === 'open') {
+          @if (s.type === 'draw') {
+            <label class="dp-names"><input type="checkbox" [checked]="showNames()" (change)="showNames.set(!showNames())" /> İsimleri göster</label>
+            <div class="dp-gallery">
+              @for (d of t.drawings; track d.uid) {
+                <button type="button" class="dp-sk" (click)="zoom.set(d)">
+                  <app-sketch-view [data]="d.drawing" [background]="s.imageUrl" />
+                  @if (showNames()) { <small>{{ d.name }}</small> }
+                </button>
+              } @empty { <p class="muted">Çizimler burada belirecek…</p> }
+            </div>
+            @if (zoom(); as z) {
+              <div class="dp-zoom" (click)="zoom.set(null)">
+                <div class="dp-zoom-in" (click)="$event.stopPropagation()">
+                  <app-sketch-view [data]="z.drawing" [background]="s.imageUrl" />
+                  <div class="dp-zoom-bar">
+                    @if (showNames()) { <b>{{ z.name }}</b> }
+                    <span class="spacer"></span>
+                    <button type="button" class="btn sm outline" (click)="zoom.set(null)">Kapat</button>
+                  </div>
+                </div>
+              </div>
+            }
+          } @else if (s.type === 'open') {
             <div class="dp-wall">
               @for (x of t.texts; track $index) {
                 <div class="note"><p>{{ x.text }}</p><small>{{ x.name }}</small></div>

@@ -745,7 +745,9 @@ service cloud.firestore {
         match /responses/{responseId} {
           allow read: if isClassTeacher(classId) || (isSignedIn() && responseId.split('_')[1] == request.auth.uid);
           allow create: if isClassMember(classId) &&
-            request.resource.data.keys().hasOnly(['uid', 'name', 'slide', 'choice', 'text', 'at']) &&
+            request.resource.data.keys().hasOnly(['uid', 'name', 'slide', 'choice', 'text', 'drawing', 'at']) &&
+            (!('drawing' in request.resource.data) || request.resource.data.drawing == null ||
+              (request.resource.data.drawing is string && request.resource.data.drawing.size() <= 60000)) &&
             request.resource.data.uid == request.auth.uid &&
             responseId == string(request.resource.data.slide) + '_' + request.auth.uid &&
             request.resource.data.name is string && request.resource.data.name.size() <= 80 &&

@@ -1,5 +1,5 @@
 /** Etkileşimli ders sunumu (Nearpod tarzı): öğretmen slaytları yansıtır, öğrenciler kendi ekranında cevaplar. */
-export type SlideType = 'text' | 'quiz' | 'poll' | 'open';
+export type SlideType = 'text' | 'quiz' | 'poll' | 'open' | 'draw';
 
 export interface Slide {
   type: SlideType;
@@ -60,5 +60,7 @@ export interface DeckResponse {
   slide: number;
   choice: number | null;
   text: string | null;
+  /** 'draw' slides: the drawing as a vector string (core/sketch.ts). */
+  drawing?: string | null;
   at: number;
 }

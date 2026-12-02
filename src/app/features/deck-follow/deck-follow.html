@@ -12,7 +12,7 @@
       <section class="card df-card">
         @if (s.slide.title) { <h1>{{ s.slide.title }}</h1> }
         @if (s.slide.body) { <p class="body">{{ s.slide.body }}</p> }
-        @if (s.slide.imageUrl) { <img [src]="s.slide.imageUrl" alt="" /> }
+        @if (s.slide.imageUrl && s.slide.type !== 'draw') { <img [src]="s.slide.imageUrl" alt="" /> }
 
         @if (s.slide.type === 'quiz' || s.slide.type === 'poll') {
           <div class="opts">
@@ -36,6 +36,15 @@
           } @else {
             <textarea rows="3" [maxlength]="openMax" name="t" [(ngModel)]="text" [disabled]="!canAnswer()" placeholder="Cevabını yaz…"></textarea>
             <button type="button" class="btn primary" (click)="sendText()" [disabled]="!canAnswer() || busy() || !text.trim()">Gönder</button>
+          }
+        }
+
+        @if (s.slide.type === 'draw') {
+          @if (mine(); as m) {
+            <app-sketch-view class="df-sketch" [data]="m.drawing ?? ''" [background]="s.slide.imageUrl" />
+          } @else {
+            <app-sketch-pad [background]="s.slide.imageUrl" [disabled]="!canAnswer()" (changed)="drawing = $event" />
+            <button type="button" class="btn primary" (click)="sendDrawing()" [disabled]="!canAnswer() || busy() || !drawing">Çizimi gönder</button>
           }
         }
 

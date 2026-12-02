@@ -8,6 +8,7 @@ export const SLIDE_TYPES: { type: SlideType; icon: string; label: string; hint: 
   { type: 'quiz', icon: '✅', label: 'Soru', hint: 'Doğru cevabı olan çoktan seçmeli' },
   { type: 'poll', icon: '📊', label: 'Anket', hint: 'Doğrusu yok, sınıfın görüşü' },
   { type: 'open', icon: '💬', label: 'Açık cevap', hint: 'Kısa yazılı cevaplar duvarı' },
+  { type: 'draw', icon: '🎨', label: 'Çizim', hint: 'Öğrenciler kendi ekranında çizer, çizimler tahtada galeri olur' },
 ];
 
 export function blankSlide(type: SlideType): Slide {
@@ -69,17 +70,20 @@ export interface SlideTally {
   answered: number;
   counts: number[];
   texts: { name: string; text: string }[];
+  drawings: { uid: string; name: string; drawing: string }[];
 }
 
 export function tallySlide(slide: PublicSlide | Slide, responses: DeckResponse[], index: number): SlideTally {
   const mine = responses.filter((r) => r.slide === index);
   const counts = slide.options.map(() => 0);
   const texts: { name: string; text: string }[] = [];
+  const drawings: { uid: string; name: string; drawing: string }[] = [];
   for (const r of mine) {
+    if (r.drawing) drawings.push({ uid: r.uid, name: r.name, drawing: r.drawing });
     if (r.choice !== null && r.choice >= 0 && r.choice < counts.length) counts[r.choice]++;
     if (r.text) texts.push({ name: r.name, text: r.text });
   }
-  return { answered: mine.length, counts, texts };
+  return { answered: mine.length, counts, texts, drawings };
 }
 
 export const responseId = (slide: number, uid: string) => `${slide}_${uid}`;

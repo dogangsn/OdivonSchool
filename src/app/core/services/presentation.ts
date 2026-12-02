@@ -1,3 +1,4 @@
+import { SKETCH_MAX } from '../sketch';
 import { Injectable, inject } from '@angular/core';
 import {
   Firestore,
@@ -135,7 +136,7 @@ export class PresentationService {
     );
   }
 
-  async answer(classId: string, sessionId: string, slide: number, user: { uid: string; displayName: string }, choice: number | null, text: string | null) {
+  async answer(classId: string, sessionId: string, slide: number, user: { uid: string; displayName: string }, choice: number | null, text: string | null, drawing: string | null = null) {
     const r: DeckResponse = {
       uid: user.uid,
       name: (user.displayName || 'Öğrenci').slice(0, 80),
@@ -144,6 +145,7 @@ export class PresentationService {
       text: text ? text.trim().slice(0, OPEN_ANSWER_MAX) : null,
       at: Date.now(),
     };
+    if (drawing) r.drawing = drawing.slice(0, SKETCH_MAX);
     await setDoc(doc(this.fs, `${this.base(classId, sessionId)}/responses/${responseId(slide, user.uid)}`), r);
   }
 }

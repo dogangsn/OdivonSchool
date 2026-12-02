@@ -30,3 +30,12 @@
 .dp-controls { display: flex; align-items: center; gap: 10px; padding: 12px 20px; border-top: 1px solid var(--border); flex-wrap: wrap; }
 .dp-controls .hint { flex: 1; color: var(--text-muted); font-size: 0.85rem; }
 @media (max-width: 900px) { .dp-stage.with-results { grid-template-columns: 1fr; } }
+
+.dp-names { display: flex; gap: 6px; align-items: center; font-size: 0.85rem; }
+.dp-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; max-height: 70vh; overflow: auto; }
+.dp-sk { display: flex; flex-direction: column; gap: 4px; padding: 4px; border: 1px solid var(--border); border-radius: 10px; background: #fff; cursor: zoom-in; font: inherit; color: #111; }
+.dp-sk small { font-size: 0.75rem; }
+.dp-zoom { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.75); z-index: 100; display: flex; align-items: center; justify-content: center; padding: 20px; }
+.dp-zoom-in { width: min(92vw, 125vh); background: #fff; border-radius: 14px; padding: 10px; display: flex; flex-direction: column; gap: 8px; color: #111; }
+.dp-zoom-bar { display: flex; align-items: center; gap: 8px; }
+.spacer { flex: 1; }
