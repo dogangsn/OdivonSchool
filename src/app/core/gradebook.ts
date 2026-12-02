@@ -10,6 +10,9 @@ export interface ManualColumn {
   kind: ManualKind;
   scores: Record<string, number>; // uid → 0-100
   createdAt: number;
+  /** Optional dereceli puanlama anahtarı; the score is then computed from rubricMarks. */
+  rubric?: import('./rubric').Rubric;
+  rubricMarks?: Record<string, number[]>; // uid → level index per criterion
 }
 
 export const MANUAL_KIND_LABEL: Record<ManualKind, string> = {

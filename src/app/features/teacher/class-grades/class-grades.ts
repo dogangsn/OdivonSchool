@@ -2,6 +2,10 @@ import { Component, computed, inject, input, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { toObservable, toSignal } from '@angular/core/rxjs-interop';
 import { of, switchMap } from 'rxjs';
+import { Router, RouterLink } from '@angular/router';
+import { AuthService } from '../../../core/services/auth';
+import { RubricService } from '../../../core/services/rubric';
+import { PRINT_RUBRIC_KEY, RUBRIC_PRESETS, Rubric, RubricPrint, SavedRubric, cleanRubric, rubricScore } from '../../../core/rubric';
 import { ClassroomService } from '../../../core/services/classroom';
 import { GradebookService } from '../../../core/services/gradebook';
 import {
@@ -19,13 +23,16 @@ import { Assignment, ClassMember, Classroom, Submission } from '../../../models/
 /** Öğretmen → sınıf detayı → "Not defteri": ödev/sınav yüzdeleri + elle not sütunları, Excel ve e-Okul dışa aktarma. */
 @Component({
   selector: 'app-class-grades',
-  imports: [FormsModule],
+  imports: [FormsModule, RouterLink],
   templateUrl: './class-grades.html',
   styleUrl: './class-grades.scss',
 })
 export class ClassGrades {
   private classroomSvc = inject(ClassroomService);
   private grades = inject(GradebookService);
+  private router = inject(Router);
+  private rubricSvc = inject(RubricService);
+  private auth = inject(AuthService);
 
   classroom = input.required<Classroom>();
   members = input<ClassMember[]>([]);
@@ -58,6 +65,105 @@ export class ClassGrades {
   adding = signal(false);
   newTitle = '';
   newKind: ManualKind = 'yazili';
+  /** '' = elle not, 'm:<id>' = one of my rubrics, 'p:<n>' = a preset */
+  newRubric = '';
+  readonly presets = RUBRIC_PRESETS;
+  myRubrics = toSignal(this.auth.appUser$.pipe(switchMap((u) => (u ? this.rubricSvc.mine(u.uid) : of([])))), {
+    initialValue: [] as SavedRubric[],
+  });
+
+  // Rubric grading drawer
+  rubricCol = signal<ManualColumn | null>(null);
+  rubricIdx = signal(0);
+  rubricMarks = signal<number[]>([]);
+  rubricStudent = computed<{ uid: string; name: string } | null>(() => this.book().rows[this.rubricIdx()] ?? null);
+  rubricNow = computed(() => {
+    const c = this.rubricCol();
+    return c?.rubric ? rubricScore(c.rubric, this.rubricMarks()) : null;
+  });
+
+  private pickedRubric(): Rubric | null {
+    const v = this.newRubric;
+    if (v.startsWith('m:')) {
+      const r = this.myRubrics().find((x) => x.id === v.slice(2));
+      return r ? cleanRubric(r) : null;
+    }
+    if (v.startsWith('p:')) return cleanRubric(RUBRIC_PRESETS[+v.slice(2)]);
+    return null;
+  }
+
+  manualOf(col: GradeColumn): ManualColumn | undefined {
+    return this.manual().find((m) => `m:${m.id}` === col.key);
+  }
+
+  openRubric(col: GradeColumn, rowIdx: number) {
+    const m = this.manualOf(col);
+    if (!m?.rubric) return;
+    this.rubricCol.set(m);
+    this.goStudent(rowIdx);
+  }
+
+  goStudent(i: number) {
+    const rows = this.book().rows;
+    if (i < 0 || i >= rows.length) return;
+    this.rubricIdx.set(i);
+    const m = this.rubricCol();
+    const fresh = m ? this.manual().find((x) => x.id === m.id) : null;
+    if (fresh) this.rubricCol.set(fresh);
+    this.rubricMarks.set([...(fresh?.rubricMarks?.[rows[i].uid] ?? [])]);
+  }
+
+  mark(ci: number, li: number) {
+    this.rubricMarks.update((m) => {
+      const out = [...m];
+      while (out.length <= ci) out.push(-1);
+      out[ci] = out[ci] === li ? -1 : li;
+      return out;
+    });
+  }
+
+  async saveRubric(next = false) {
+    const col = this.rubricCol();
+    const st = this.rubricStudent();
+    if (!col?.rubric || !st) return;
+    const fresh = this.manual().find((x) => x.id === col.id) ?? col;
+    const marks = { ...(fresh.rubricMarks ?? {}) };
+    const scores = { ...fresh.scores };
+    const sc = rubricScore(col.rubric, this.rubricMarks());
+    if (sc.pct === null) {
+      delete marks[st.uid];
+      delete scores[st.uid];
+    } else {
+      marks[st.uid] = col.rubric.criteria.map((_, i) => this.rubricMarks()[i] ?? -1);
+      scores[st.uid] = sc.pct;
+    }
+    this.busy.set(true);
+    try {
+      await this.grades.saveRubricMarks(this.classroom().id, col.id, marks, scores);
+      this.rubricCol.set({ ...fresh, rubricMarks: marks, scores });
+      if (next) {
+        if (this.rubricIdx() < this.book().rows.length - 1) this.goStudent(this.rubricIdx() + 1);
+        else this.rubricCol.set(null);
+      }
+    } catch {
+      this.error.set('Ölçek puanı kaydedilemedi. Bağlantınızı kontrol edin.');
+    } finally {
+      this.busy.set(false);
+    }
+  }
+
+  printRubric(col: GradeColumn) {
+    const m = this.manualOf(col);
+    if (!m?.rubric) return;
+    const data: RubricPrint = {
+      rubric: m.rubric,
+      className: this.classroom().name,
+      columnTitle: m.title,
+      students: this.book().rows.map((r) => ({ name: r.name, marks: m.rubricMarks?.[r.uid] ?? [] })),
+    };
+    sessionStorage.setItem(PRINT_RUBRIC_KEY, JSON.stringify(data));
+    this.router.navigate(['/ogretmen/olcek-yazdir']);
+  }
   busy = signal(false);
   savedKey = signal<string | null>(null);
   error = signal<string | null>(null);
@@ -73,8 +179,9 @@ export class ClassGrades {
     this.busy.set(true);
     this.error.set(null);
     try {
-      await this.grades.addColumn(this.classroom().id, t, this.newKind);
+      await this.grades.addColumn(this.classroom().id, t, this.newKind, this.pickedRubric());
       this.newTitle = '';
+      this.newRubric = '';
       this.adding.set(false);
     } catch {
       this.error.set('Sütun eklenemedi. Bağlantınızı kontrol edin.');

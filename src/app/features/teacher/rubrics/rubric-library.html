@@ -1,0 +1,89 @@
+<div class="rl container animate-fade-in">
+  <div class="t-page-head">
+    <div>
+      <a routerLink="/ogretmen">← Öğretmen paneli</a>
+      <h1>📐 Dereceli puanlama anahtarları</h1>
+      <p class="t-sub">Performans görevi, proje ve sunum için ölçütleri ve düzeyleri belirleyin. Not defterinde sütun eklerken ölçeği seçin, her öğrenciyi tıklayarak puanlayın; not 100 üzerinden kendiliğinden hesaplanır.</p>
+    </div>
+  </div>
+
+  <div class="rl-main">
+    <aside class="card rl-side">
+      <button type="button" class="btn sm primary" (click)="newBlank()">➕ Boş ölçek</button>
+      <strong>Ölçeklerim</strong>
+      @for (r of mine(); track r.id) {
+        <div class="rl-item" [class.on]="editingId() === r.id">
+          <button type="button" class="rl-open" (click)="open(r, r.id)">{{ r.title }} <small>{{ r.criteria.length }} ölçüt</small></button>
+          <button type="button" class="rl-del" (click)="remove(r)" aria-label="Sil">🗑️</button>
+        </div>
+      } @empty {
+        <p class="muted small">Henüz kayıtlı ölçeğiniz yok. Bir hazır şablondan başlayabilirsiniz.</p>
+      }
+      <strong>Hazır şablonlar</strong>
+      @for (p of presets; track p.title) {
+        <button type="button" class="rl-open preset" (click)="fromPreset(p)">{{ p.title }} <small>{{ p.criteria.length }} ölçüt</small></button>
+      }
+    </aside>
+
+    @if (draft(); as d) {
+      <section class="card rl-edit">
+        <input class="rl-title" [ngModel]="d.title" (ngModelChange)="setTitle($event)" maxlength="100" placeholder="Ölçeğin adı, örn. 7. sınıf Fen proje ölçeği" />
+        <div class="rl-opts">
+          <label class="small"><input type="checkbox" [checked]="showCells()" (change)="showCells.set(!showCells())" /> Her düzey için açıklama yaz</label>
+          <span class="muted small">En yüksek toplam: {{ max() }} puan → 100</span>
+        </div>
+        <div class="rl-grid-wrap">
+          <table class="rl-grid">
+            <thead>
+              <tr>
+                <th>Ölçüt</th>
+                @for (l of d.levels; track $index; let i = $index) {
+                  <th>
+                    <input class="lv-label" [ngModel]="l.label" (ngModelChange)="setLevel(i, 'label', $event)" maxlength="30" />
+                    <span class="lv-pts"><input type="number" min="0" max="100" [ngModel]="l.points" (ngModelChange)="setLevel(i, 'points', $event)" /> puan</span>
+                    @if (d.levels.length > 2) { <button type="button" class="x" (click)="removeLevel(i)" aria-label="Düzeyi sil">✕</button> }
+                  </th>
+                }
+                <th class="tools">
+                  @if (d.levels.length < maxLevels) { <button type="button" class="btn sm ghost" (click)="addLevel()">+ Düzey</button> }
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (c of d.criteria; track $index; let i = $index) {
+                <tr>
+                  <td><textarea class="cr-name" rows="2" [ngModel]="c.name" (ngModelChange)="setCriterion(i, $event)" maxlength="120" [placeholder]="i + 1 + '. ölçüt'"></textarea></td>
+                  @for (l of d.levels; track $index; let k = $index) {
+                    <td>
+                      @if (showCells()) {
+                        <textarea rows="2" [ngModel]="c.cells?.[k] ?? ''" (ngModelChange)="setCell(i, k, $event)" maxlength="200" placeholder="(isteğe bağlı)"></textarea>
+                      } @else {
+                        <span class="muted small">{{ l.points }}</span>
+                      }
+                    </td>
+                  }
+                  <td class="tools">
+                    <button type="button" class="x" (click)="moveCriterion(i, -1)" aria-label="Yukarı">↑</button>
+                    <button type="button" class="x" (click)="moveCriterion(i, 1)" aria-label="Aşağı">↓</button>
+                    <button type="button" class="x" (click)="removeCriterion(i)" aria-label="Sil">✕</button>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+        <button type="button" class="btn sm outline" (click)="addCriterion()" [disabled]="d.criteria.length >= maxCriteria">+ Ölçüt ekle</button>
+        @for (e of errors(); track e) { <p class="t-alert danger">{{ e }}</p> }
+        @if (notice()) { <p class="t-alert success">✓ {{ notice() }}</p> }
+        <div class="rl-actions">
+          <button type="button" class="btn outline" (click)="printBlank()">🖨️ Boş ölçeği yazdır</button>
+          <button type="button" class="btn primary" (click)="save()" [disabled]="busy()">{{ editingId() ? '💾 Kaydet' : '💾 Ölçeklerime kaydet' }}</button>
+        </div>
+      </section>
+    } @else {
+      <section class="card rl-empty">
+        <p>Soldan bir hazır şablon seçin ya da boş bir ölçekle başlayın.</p>
+      </section>
+    }
+  </div>
+</div>

@@ -1,0 +1,31 @@
+.rl { padding-bottom: 40px; display: flex; flex-direction: column; gap: 14px; }
+.rl-main { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 14px; align-items: start; }
+@media (max-width: 860px) { .rl-main { grid-template-columns: 1fr; } }
+.rl-side { padding: 12px; display: flex; flex-direction: column; gap: 6px; }
+.rl-side strong { margin-top: 8px; }
+.rl-item { display: flex; gap: 4px; }
+.rl-item.on .rl-open { border-color: var(--primary); background: var(--primary-light); }
+.rl-open { flex: 1; text-align: left; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: inherit; font: inherit; font-size: 0.9rem; cursor: pointer; }
+.rl-open small { display: block; color: var(--text-muted); font-size: 0.75rem; }
+.rl-open.preset { border-style: dashed; }
+.rl-del { border: none; background: transparent; cursor: pointer; }
+.rl-edit { padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.rl-edit input, .rl-edit textarea { padding: 6px 8px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: inherit; font: inherit; }
+.rl-title { font-size: 1.1rem; font-weight: 700; }
+.rl-opts { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+.rl-grid-wrap { overflow-x: auto; }
+.rl-grid { border-collapse: collapse; width: 100%; min-width: 620px; }
+.rl-grid th, .rl-grid td { border: 1px solid var(--border); padding: 6px; vertical-align: top; text-align: center; }
+.rl-grid thead th { background: var(--primary-light); position: relative; }
+.rl-grid td:first-child { width: 32%; }
+.rl-grid textarea { width: 100%; resize: vertical; font-size: 0.85rem; }
+.lv-label { width: 100%; font-weight: 700; text-align: center; }
+.lv-pts { display: inline-flex; gap: 4px; align-items: center; font-size: 0.8rem; margin-top: 4px; }
+.lv-pts input { width: 56px; }
+.tools { white-space: nowrap; width: 1%; }
+.x { border: none; background: transparent; color: var(--text-muted); cursor: pointer; font-size: 0.9rem; }
+th .x { position: absolute; top: 2px; right: 2px; }
+.rl-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.rl-empty { padding: 40px; text-align: center; color: var(--text-muted); }
+.muted { color: var(--text-muted); margin: 0; }
+.small { font-size: 0.85rem; }

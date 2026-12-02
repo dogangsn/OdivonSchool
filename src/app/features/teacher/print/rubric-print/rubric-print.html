@@ -1,0 +1,58 @@
+@if (!data) {
+  <div class="container rp-none"><p>Yazdırılacak ölçek bulunamadı. Not defterinden ya da ölçek sayfasından yeniden açın.</p></div>
+} @else {
+  <div class="rp-bar no-print">
+    <label>Okul <input [(ngModel)]="school" placeholder="Okul adı" /></label>
+    <label>Öğretmen <input [(ngModel)]="teacher" placeholder="Ad Soyad" /></label>
+    @if (!data.students.length) { <label>Kopya <input type="number" min="1" max="60" [(ngModel)]="copies" /></label> }
+    <button type="button" class="btn primary" (click)="print()">🖨️ Yazdır</button>
+  </div>
+  @let d = data;
+  @for (p of (d.students.length ? pages() : blankPages()); track $index) {
+    @let s = d.students.length ? $any(p) : null;
+    <section class="rp-page">
+      <header>
+        @if (school) { <div class="school">{{ school }}</div> }
+        <h1>{{ d.rubric.title }}</h1>
+        <div class="meta">
+          <span>Öğrenci: <b>{{ s?.name || '……………………………………' }}</b></span>
+          <span>Sınıf: <b>{{ d.className || '…………' }}</b></span>
+          @if (d.columnTitle) { <span>Not: <b>{{ d.columnTitle }}</b></span> }
+          <span>Tarih: ……/……/20……</span>
+        </div>
+      </header>
+      <table>
+        <thead>
+          <tr>
+            <th class="cr">Ölçütler</th>
+            @for (l of d.rubric.levels; track $index) { <th>{{ l.label }}<br /><small>({{ l.points }})</small></th> }
+          </tr>
+        </thead>
+        <tbody>
+          @for (c of d.rubric.criteria; track $index; let i = $index) {
+            <tr>
+              <td class="cr">{{ i + 1 }}. {{ c.name }}</td>
+              @for (l of d.rubric.levels; track $index; let k = $index) {
+                <td [class.hit]="s && s.marks[i] === k">
+                  @if (s && s.marks[i] === k) { <span class="tick">✔</span> }
+                  @if (c.cells?.[k]) { <small>{{ c.cells![k] }}</small> }
+                </td>
+              }
+            </tr>
+          }
+        </tbody>
+      </table>
+      <div class="total">
+        @if (s && s.score.pct !== null) {
+          Toplam: <b>{{ s.score.raw }} / {{ s.score.max }}</b> · Not: <b>{{ s.score.pct }}</b>
+        } @else {
+          Toplam: ……… / {{ d.rubric.criteria.length * d.rubric.levels[0].points }} · Not (100 üzerinden): ………
+        }
+      </div>
+      <div class="sign">
+        <div>Öğretmen<br />{{ teacher || '' }}<br /><span>İmza</span></div>
+        <div>Veli<br /><br /><span>İmza</span></div>
+      </div>
+    </section>
+  }
+}

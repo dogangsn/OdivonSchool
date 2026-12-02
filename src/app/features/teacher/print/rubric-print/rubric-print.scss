@@ -1,0 +1,26 @@
+.rp-none { padding: 40px 0; }
+.rp-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; padding: 16px; max-width: 190mm; margin: 0 auto; }
+.rp-bar label { display: flex; flex-direction: column; gap: 4px; font-size: 0.85rem; font-weight: 600; }
+.rp-bar input { padding: 6px 8px; border-radius: 8px; border: 1px solid var(--border); font: inherit; }
+.rp-bar input[type='number'] { width: 70px; }
+.rp-page { width: 190mm; margin: 0 auto 16px; background: #fff; color: #111; padding: 10mm; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.12); font-size: 11pt; break-after: page; }
+.rp-page:last-child { break-after: auto; }
+header { text-align: center; margin-bottom: 6mm; }
+.school { font-weight: 700; text-transform: uppercase; font-size: 10pt; }
+h1 { font-size: 14pt; margin: 2mm 0; }
+.meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4mm; font-size: 10pt; text-align: left; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #333; padding: 2.5mm; vertical-align: middle; text-align: center; font-size: 10pt; }
+th { background: #f1f5f9; }
+th small { font-weight: 400; }
+td.cr, th.cr { text-align: left; width: 38%; }
+td small { display: block; font-size: 8.5pt; color: #444; }
+td.hit { background: #e2e8f0; }
+.tick { font-size: 14pt; font-weight: 700; }
+.total { margin-top: 5mm; text-align: right; font-size: 11pt; }
+.sign { display: flex; justify-content: space-between; margin-top: 14mm; text-align: center; font-size: 10pt; }
+.sign span { display: block; margin-top: 10mm; border-top: 1px solid #333; width: 45mm; padding-top: 1mm; }
+@media print {
+  .no-print { display: none !important; }
+  .rp-page { box-shadow: none; margin: 0; width: auto; padding: 0; }
+}

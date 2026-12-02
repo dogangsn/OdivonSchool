@@ -902,8 +902,13 @@ service cloud.firestore {
       match /grades/{columnId} {
         allow read, delete: if isClassTeacher(classId) || isAdmin();
         allow create, update: if isClassTeacher(classId) &&
-          request.resource.data.keys().hasOnly(['id', 'title', 'kind', 'scores', 'createdAt']) &&
+          request.resource.data.keys().hasOnly(['id', 'title', 'kind', 'scores', 'createdAt', 'rubric', 'rubricMarks']) &&
           request.resource.data.id == columnId &&
+          (!('rubric' in request.resource.data) || (request.resource.data.rubric is map &&
+            request.resource.data.rubric.criteria is list && request.resource.data.rubric.criteria.size() <= 12 &&
+            request.resource.data.rubric.levels is list && request.resource.data.rubric.levels.size() <= 5)) &&
+          (!('rubricMarks' in request.resource.data) ||
+            (request.resource.data.rubricMarks is map && request.resource.data.rubricMarks.size() <= 200)) &&
           request.resource.data.title is string && request.resource.data.title.size() > 0 &&
           request.resource.data.title.size() <= 60 &&
           request.resource.data.kind in ['yazili', 'performans', 'proje', 'diger'] &&
@@ -1124,6 +1129,21 @@ service cloud.firestore {
     }
 
     // Etkileşimli ders sunumları: only the owner reads or writes the deck.
+    // Dereceli puanlama anahtarları (rubrik): the teacher's own library.
+    match /teacherRubrics/{rubricId} {
+      allow read, delete: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+      allow create, update: if isSignedIn() && isTeacherOrAdmin() &&
+        request.resource.data.ownerId == request.auth.uid &&
+        (resource == null || resource.data.ownerId == request.auth.uid) &&
+        request.resource.data.keys().hasOnly(['id', 'ownerId', 'title', 'criteria', 'levels', 'updatedAt']) &&
+        request.resource.data.id == rubricId &&
+        request.resource.data.title is string && request.resource.data.title.size() > 0 &&
+        request.resource.data.title.size() <= 100 &&
+        request.resource.data.criteria is list && request.resource.data.criteria.size() <= 12 &&
+        request.resource.data.levels is list && request.resource.data.levels.size() <= 5 &&
+        request.resource.data.updatedAt is int;
+    }
+
     // Ders programı: the teacher's own bell times, weekly grid and plan notes.
     match /teacherTimetable/{uid} {
       allow read, delete: if isOwner(uid);

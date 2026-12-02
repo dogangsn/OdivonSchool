@@ -41,3 +41,21 @@ td.cell-in.saved input { border-color: #22c55e; box-shadow: 0 0 0 2px rgba(34, 1
   td.cell-in input { border: 0; width: auto; }
   .gb .sticky { position: static; }
 }
+.cell-rb button { width: 100%; min-width: 48px; padding: 4px; border: 1px dashed var(--border); border-radius: 6px; background: transparent; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
+.cell-rb button:hover { border-color: var(--primary); }
+.rb-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.35); z-index: 90; }
+.rb-drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(560px, 100vw); z-index: 91; border-radius: 0; padding: 14px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; }
+.rb-head { display: flex; align-items: center; gap: 8px; }
+.rb-head small { display: block; }
+.spacer { flex: 1; }
+.rb-grid { display: flex; flex-direction: column; gap: 10px; }
+.rb-row { display: flex; flex-direction: column; gap: 6px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+.rb-cr { font-weight: 600; }
+.rb-lv { display: flex; flex-wrap: wrap; gap: 6px; }
+.rb-lv button { flex: 1; min-width: 90px; padding: 8px 6px; border-radius: 8px; border: 1px solid var(--border); background: transparent; color: inherit; font: inherit; font-size: 0.85rem; cursor: pointer; }
+.rb-lv button small { color: var(--text-muted); }
+.rb-lv button.on { border-color: var(--primary); background: var(--primary); color: #fff; }
+.rb-lv button.on small { color: #fff; }
+.rb-foot { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; position: sticky; bottom: -14px; background: var(--surface, #fff); padding: 10px 0; }
+.rb-pct { font-size: 1.4rem; }
+.small { font-size: 0.85rem; }

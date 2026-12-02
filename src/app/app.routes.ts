@@ -259,6 +259,16 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/timetable/teacher-timetable').then(m => m.TeacherTimetable),
   },
   {
+    path: 'ogretmen/rubrikler',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/rubrics/rubric-library').then(m => m.RubricLibrary),
+  },
+  {
+    path: 'ogretmen/olcek-yazdir',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/print/rubric-print/rubric-print').then(m => m.RubricPrint),
+  },
+  {
     path: 'ogretmen/optik',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/omr/omr-page').then(m => m.OmrPage),

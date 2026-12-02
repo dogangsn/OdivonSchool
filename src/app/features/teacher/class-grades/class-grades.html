@@ -1,4 +1,41 @@
 <div class="cg">
+  @if (rubricCol(); as rc) {
+    <div class="rb-backdrop no-print" (click)="rubricCol.set(null)"></div>
+    <aside class="card rb-drawer no-print" role="dialog" aria-label="Ölçekle puanla">
+      <div class="rb-head">
+        <button type="button" class="btn sm ghost" (click)="goStudent(rubricIdx() - 1)" [disabled]="rubricIdx() === 0">‹</button>
+        <div>
+          <strong>{{ rubricStudent()?.name }}</strong>
+          <small class="muted">{{ rc.title }} · {{ rubricIdx() + 1 }}/{{ book().rows.length }}</small>
+        </div>
+        <button type="button" class="btn sm ghost" (click)="goStudent(rubricIdx() + 1)" [disabled]="rubricIdx() >= book().rows.length - 1">›</button>
+        <span class="spacer"></span>
+        <button type="button" class="btn sm ghost" (click)="rubricCol.set(null)" aria-label="Kapat">✕</button>
+      </div>
+      <div class="rb-grid">
+        @for (c of rc.rubric!.criteria; track $index; let i = $index) {
+          <div class="rb-row">
+            <span class="rb-cr">{{ i + 1 }}. {{ c.name }}</span>
+            <div class="rb-lv">
+              @for (l of rc.rubric!.levels; track $index; let k = $index) {
+                <button type="button" [class.on]="rubricMarks()[i] === k" (click)="mark(i, k)" [title]="c.cells?.[k] || ''">
+                  {{ l.label }} <small>{{ l.points }}</small>
+                </button>
+              }
+            </div>
+          </div>
+        }
+      </div>
+      <div class="rb-foot">
+        @if (rubricNow(); as n) {
+          <span>Toplam <b>{{ n.raw }}/{{ n.max }}</b> → Not <b class="rb-pct">{{ n.pct ?? '–' }}</b>@if (!n.done && n.pct !== null) { <small class="muted"> (eksik ölçüt var)</small> }</span>
+        }
+        <span class="spacer"></span>
+        <button type="button" class="btn sm outline" (click)="saveRubric()" [disabled]="busy()">Kaydet</button>
+        <button type="button" class="btn sm primary" (click)="saveRubric(true)" [disabled]="busy()">Kaydet, sonraki →</button>
+      </div>
+    </aside>
+  }
   <section class="card cg-head">
     <div>
       <h3>📒 Not defteri</h3>
@@ -27,7 +64,19 @@
             <option [value]="k[0]">{{ k[1] }}</option>
           }
         </select>
+        <select name="r" [(ngModel)]="newRubric" title="Dereceli puanlama anahtarı">
+          <option value="">Elle not (ölçeksiz)</option>
+          @if (myRubrics().length) {
+            <optgroup label="Ölçeklerim">
+              @for (r of myRubrics(); track r.id) { <option [value]="'m:' + r.id">📐 {{ r.title }}</option> }
+            </optgroup>
+          }
+          <optgroup label="Hazır ölçekler">
+            @for (p of presets; track p.title; let i = $index) { <option [value]="'p:' + i">📐 {{ p.title }}</option> }
+          </optgroup>
+        </select>
         <button type="submit" class="btn sm" [disabled]="busy() || !newTitle.trim()">Ekle</button>
+        <a class="small" routerLink="/ogretmen/rubrikler">Ölçekleri düzenle →</a>
       </form>
     }
     @if (error()) {
@@ -51,6 +100,9 @@
                 <span class="ct" [title]="col.title">{{ col.title }}</span>
                 <span class="col-tools no-print">
                   <button type="button" title="e-Okul için indir" (click)="downloadColumn(col)">⬇️</button>
+                  @if (col.manual && manualOf(col)?.rubric) {
+                    <button type="button" title="Ölçekleri yazdır" (click)="printRubric(col)">🖨️</button>
+                  }
                   @if (col.manual) {
                     <button type="button" title="Adını değiştir" (click)="rename(col)">✏️</button>
                     <button type="button" title="Sil" (click)="remove(col)">🗑️</button>
@@ -66,7 +118,13 @@
             <tr>
               <td class="sticky name">{{ r + 1 }}. {{ row.name }}</td>
               @for (col of book().columns; track col.key; let c = $index) {
-                @if (col.manual) {
+                @if (col.manual && manualOf(col)?.rubric) {
+                  <td class="cell-rb" [class]="cellClass(row.cells[col.key])">
+                    <button type="button" (click)="openRubric(col, r)" [attr.aria-label]="row.name + ' ' + col.title + ' ölçekle puanla'">
+                      {{ row.cells[col.key] ?? '📐' }}
+                    </button>
+                  </td>
+                } @else if (col.manual) {
                   <td class="cell-in" [class]="cellClass(row.cells[col.key])" [class.saved]="savedKey() === col.key + '|' + row.uid">
                     <input
                       inputmode="numeric"
