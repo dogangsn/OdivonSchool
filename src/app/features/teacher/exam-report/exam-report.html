@@ -12,6 +12,7 @@
       }
     </div>
     <div class="t-head-actions no-print">
+      <button type="button" class="btn outline" (click)="openAnalysis()" [disabled]="!results().length">📊 Sınav analizi (MEB)</button>
       <button type="button" class="btn outline" (click)="print()">🖨️ Yazdır</button>
     </div>
   </div>

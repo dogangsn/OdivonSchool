@@ -1,0 +1,100 @@
+<div class="ea container">
+  <div class="ea-tools no-print">
+    <a routerLink="/ogretmen" class="t-crumb">← Öğretmen paneli</a>
+    <div class="row">
+      <input [(ngModel)]="school" placeholder="Okul adı" />
+      <input [(ngModel)]="principal" placeholder="Okul müdürü adı" />
+      <button type="button" class="btn outline" (click)="fillNotes()">✨ Değerlendirme önerisi yaz</button>
+      <button type="button" class="btn primary" (click)="print()" [disabled]="!r()">🖨️ Yazdır / PDF</button>
+    </div>
+    <label class="notes">Değerlendirme ve alınacak önlemler
+      <textarea rows="3" [(ngModel)]="notes"></textarea>
+    </label>
+  </div>
+
+  @if (!r()) {
+    <p class="card t-empty">
+      Analiz için veri yok. Optik form sayfasında formları okuttuktan sonra ya da bir çevrim içi sınavın raporundan "Sınav analizi" düğmesine basın.
+    </p>
+  } @else if (r(); as r) {
+    @if (input(); as inp) {
+      <article class="paper">
+        <header>
+          <h1>{{ school || '……………… Okulu' }}</h1>
+          <h2>{{ year }} Eğitim-Öğretim Yılı · {{ inp.subject }} Dersi Sınav Analizi</h2>
+          <p>{{ inp.title }} · {{ inp.className }} · {{ inp.questions.length }} soru · {{ r.n }} öğrenci · {{ date }}</p>
+        </header>
+
+        <section class="sum">
+          <div><b>{{ r.mean }}</b><span>Ortalama</span></div>
+          <div><b>{{ r.median }}</b><span>Ortanca</span></div>
+          <div><b>{{ r.sd }}</b><span>Std. sapma</span></div>
+          <div><b>{{ r.min }} / {{ r.max }}</b><span>En düşük / yüksek</span></div>
+          <div><b>%{{ r.successRate }}</b><span>Başarı (≥50)</span></div>
+          <div><b>{{ r.kr20 ?? '–' }}</b><span>Güvenirlik (KR-20)</span></div>
+        </section>
+
+        <h3>Puan dağılımı</h3>
+        <div class="bands">
+          @for (b of r.bands; track $index; let i = $index) {
+            <div class="band"><span class="bar" [style.height.%]="(b / maxBand()) * 100"></span><b>{{ b }}</b><small>{{ bandLabels[i] }}</small></div>
+          }
+        </div>
+
+        <h3>Soru (madde) analizi</h3>
+        <table>
+          <thead>
+            <tr>
+              <th>Soru</th><th>Kazanım</th>
+              @for (l of letters.slice(0, inp.options); track l) { <th>{{ l }}</th> }
+              <th>Boş / çift</th><th>Güçlük (p)</th><th>Ayırt edicilik (D)</th><th>Yorum</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (q of r.questions; track q.label; let i = $index) {
+              <tr [class.bad]="q.quality === 'çıkarılmalı'">
+                <td>{{ q.label }}</td><td>{{ q.outcome || '–' }}</td>
+                @for (c of q.counts; track $index; let k = $index) { <td [class.key]="inp.key[i] === k">{{ c }}</td> }
+                <td>{{ q.blank + q.multi }}</td>
+                <td>{{ q.p }} <small>({{ q.difficulty }})</small></td>
+                <td>{{ q.d }}</td>
+                <td>{{ q.quality }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+        <p class="legend">Kalın hücre doğru cevaptır. Ayırt edicilik üst ve alt %27'lik gruplara göre hesaplanmıştır: 0,40 ve üzeri çok iyi; 0,30-0,39 iyi; 0,20-0,29 düzeltilmeli; 0,20 altı çıkarılmalı.</p>
+
+        @if (r.outcomes.length) {
+          <h3>Kazanım başarısı</h3>
+          <table>
+            <thead><tr><th>Kazanım</th><th>Sorular</th><th>Başarı</th></tr></thead>
+            <tbody>
+              @for (o of r.outcomes; track o.outcome) {
+                <tr [class.bad]="o.pct < 50"><td>{{ o.outcome }}</td><td>{{ o.questions.join(', ') }}</td><td>%{{ o.pct }}</td></tr>
+              }
+            </tbody>
+          </table>
+        }
+
+        <h3>Öğrenci sonuçları</h3>
+        <table class="students">
+          <thead><tr><th>#</th><th>Adı Soyadı</th><th>D</th><th>Y</th><th>B</th><th>Puan</th><th>Not</th></tr></thead>
+          <tbody>
+            @for (s of r.students; track $index; let i = $index) {
+              <tr><td>{{ i + 1 }}</td><td>{{ s.name }}</td><td>{{ s.correct }}</td><td>{{ s.wrong }}</td><td>{{ s.blank }}</td><td><b>{{ s.score }}</b></td><td>{{ s.band }}</td></tr>
+            }
+          </tbody>
+        </table>
+
+        <h3>Değerlendirme ve alınacak önlemler</h3>
+        <p class="notes-out">{{ notes || '……………………………………………………………………………………………………' }}</p>
+
+        <footer>
+          <div><span>{{ user()?.displayName }}</span><small>Ders Öğretmeni</small></div>
+          <div><span>{{ principal || '…………………' }}</span><small>Okul Müdürü</small></div>
+        </footer>
+      </article>
+    }
+  }
+</div>

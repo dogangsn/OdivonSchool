@@ -1,6 +1,7 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { DatePipe } from '@angular/common';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
+import { ANALYSIS_KEY, AnalysisInput } from '../../../core/item-analysis';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { catchError, map, of } from 'rxjs';
 import { ClassroomService } from '../../../core/services/classroom';
@@ -43,6 +44,7 @@ export class ExamReport {
   private route = inject(ActivatedRoute);
   private classroomSvc = inject(ClassroomService);
   private bank = inject(QuestionBankService);
+  private router = inject(Router);
 
   readonly classId = this.route.snapshot.paramMap.get('classId') ?? '';
   readonly assignmentId = this.route.snapshot.paramMap.get('assignmentId') ?? '';
@@ -216,5 +218,27 @@ export class ExamReport {
 
   print() {
     window.print();
+  }
+
+  openAnalysis() {
+    const key = this.key();
+    const a = this.assignment();
+    if (!key || !a) return;
+    const qs = this.questions();
+    const input: AnalysisInput = {
+      title: a.title,
+      className: this.classroom()?.name ?? '',
+      subject: a.subject,
+      options: Math.max(2, ...qs.map((q) => q.options.length)),
+      questions: qs.map((q, i) => ({ label: String(i + 1), outcome: q.outcomeCode ?? q.topic ?? null, points: 1 })),
+      key: key.correct,
+      sheets: this.results().map((r) => ({ name: r.sheet.displayName, answers: r.sheet.answers.map((x) => (x >= 0 ? x : null)) })),
+    };
+    try {
+      sessionStorage.setItem(ANALYSIS_KEY, JSON.stringify(input));
+    } catch {
+      /* ignore */
+    }
+    this.router.navigate(['/ogretmen/sinav-analizi']);
   }
 }

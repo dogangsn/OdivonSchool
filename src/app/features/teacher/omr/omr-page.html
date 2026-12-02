@@ -81,6 +81,7 @@
         <div class="om-sum">
           <b>{{ ready().length }} form hazır · ortalama {{ average() }}</b>
           <button type="button" class="btn primary" (click)="exportToGradebook()" [disabled]="reading()">📒 Not defterine aktar</button>
+          <button type="button" class="btn outline" (click)="openAnalysis()">📊 Sınav analizi</button>
         </div>
       }
     </section>

@@ -23,6 +23,7 @@ import {
   toGray,
 } from '../../../core/omr';
 import { ClassMember } from '../../../models/classroom';
+import { ANALYSIS_KEY, AnalysisInput } from '../../../core/item-analysis';
 
 interface Scan {
   id: number;
@@ -230,6 +231,60 @@ export class OmrPage {
     const r = this.ready();
     return r.length ? Math.round(r.reduce((a, s) => a + this.score(s).points, 0) / r.length) : null;
   });
+
+  openAnalysis() {
+    const list = this.ready();
+    if (!list.length) return;
+    const n = this.layout().questions;
+    const draft = this.paper.draft();
+    const topics = draft?.items?.map((i) => i.topic ?? null) ?? [];
+    const keyA = this.keyA();
+    // Group B: map each answer back to A's question and option order using the printed paper exam.
+    let mapB: ((answers: (number | null)[]) => (number | null)[]) | null = null;
+    if (draft?.items?.length && this.keyB().length) {
+      const seed = draft.seed ?? 'odivon';
+      const a = buildGroup(draft.items, 'A', seed);
+      const b = buildGroup(draft.items, 'B', seed);
+      const qIndex = b.map((q) => a.findIndex((x) => x.prompt === q.prompt));
+      const optMap = b.map((q, j) => q.options.map((o) => a[qIndex[j]]?.options.indexOf(o) ?? -1));
+      mapB = (answers) => {
+        const out: (number | null)[] = Array.from({ length: n }, () => null);
+        answers.forEach((ans, j) => {
+          const i = qIndex[j];
+          if (i < 0 || i >= n) return;
+          out[i] = ans === null || ans < 0 ? ans : (optMap[j][ans] ?? -1);
+        });
+        return out;
+      };
+    }
+    const sheets = list.map((s) => {
+      let answers = s.read.answers.slice(0, n);
+      if (s.group === 'B' && this.keyB().length) {
+        if (mapB) answers = mapB(answers);
+        else {
+          // No question order to map with: keep right/wrong only (wrong shows under "Boş/çift").
+          const kb = this.keyB();
+          answers = answers.map((x, i) => (x === null ? null : x === kb[i] ? keyA[i] : -1));
+        }
+      }
+      return { name: this.nameOf(s.uid), answers };
+    });
+    const input: AnalysisInput = {
+      title: this.setup().title,
+      className: this.className(),
+      subject: draft?.subject || '',
+      options: this.setup().options,
+      questions: Array.from({ length: n }, (_, i) => ({ label: String(i + 1), outcome: topics[i] ?? null, points: 1 })),
+      key: keyA,
+      sheets,
+    };
+    try {
+      sessionStorage.setItem(ANALYSIS_KEY, JSON.stringify(input));
+    } catch {
+      /* ignore */
+    }
+    this.router.navigate(['/ogretmen/sinav-analizi']);
+  }
 
   async exportToGradebook() {
     const classId = this.setup().classId;

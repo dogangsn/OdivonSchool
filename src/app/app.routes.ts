@@ -239,6 +239,11 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/decks/deck-present').then(m => m.DeckPresent),
   },
   {
+    path: 'ogretmen/sinav-analizi',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/print/exam-analysis/exam-analysis').then(m => m.ExamAnalysis),
+  },
+  {
     path: 'ogretmen/asistan',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/assistant/teacher-assistant').then(m => m.TeacherAssistant),
