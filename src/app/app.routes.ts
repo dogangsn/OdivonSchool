@@ -254,6 +254,11 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/library/shared-library').then(m => m.SharedLibrary),
   },
   {
+    path: 'ogretmen/ders-programi',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/timetable/teacher-timetable').then(m => m.TeacherTimetable),
+  },
+  {
     path: 'ogretmen/optik',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/omr/omr-page').then(m => m.OmrPage),

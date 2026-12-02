@@ -1104,6 +1104,17 @@ service cloud.firestore {
     }
 
     // Etkileşimli ders sunumları: only the owner reads or writes the deck.
+    // Ders programı: the teacher's own bell times, weekly grid and plan notes.
+    match /teacherTimetable/{uid} {
+      allow read, delete: if isOwner(uid);
+      allow create, update: if isOwner(uid) && isTeacherOrAdmin() &&
+        request.resource.data.keys().hasOnly(['bells', 'week', 'plans', 'updatedAt']) &&
+        request.resource.data.bells is list && request.resource.data.bells.size() <= 12 &&
+        request.resource.data.week is map && request.resource.data.week.size() <= 7 &&
+        request.resource.data.plans is map && request.resource.data.plans.size() <= 400 &&
+        request.resource.data.updatedAt is int;
+    }
+
     match /presentations/{deckId} {
       allow read, delete: if isSignedIn() && (resource.data.ownerId == request.auth.uid || isAdmin());
       allow create, update: if isSignedIn() && isTeacherOrAdmin() &&

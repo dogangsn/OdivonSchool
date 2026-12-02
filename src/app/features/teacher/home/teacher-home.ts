@@ -1,4 +1,4 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, DestroyRef, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -6,6 +6,8 @@ import { of, switchMap } from 'rxjs';
 import { AuthService } from '../../../core/services/auth';
 import { ClassroomService } from '../../../core/services/classroom';
 import { Classroom } from '../../../models/classroom';
+import { TimetableService } from '../../../core/services/timetable';
+import { nowInfo } from '../../../core/timetable';
 
 /** /ogretmen — the teacher's classes and a quick "new class" drawer. */
 @Component({
@@ -26,11 +28,29 @@ export class TeacherHome {
     this.auth.appUser$.pipe(switchMap((u) => (u ? this.classroom.myClasses(u.uid) : of([]))))
   );
 
+  private tts = inject(TimetableService);
+  private timetable = toSignal(
+    this.auth.appUser$.pipe(switchMap((u) => (u ? this.tts.get(u.uid) : of(null))))
+  );
+  private tick = signal(Date.now());
+  /** "Şu an / sıradaki ders" card; hidden until the teacher fills a timetable. */
+  now = computed(() => {
+    this.tick();
+    const t = this.timetable();
+    if (!t || !Object.keys(t.week).length) return null;
+    return nowInfo(t, new Date());
+  });
+
   drawerOpen = signal(false);
   newName = '';
   newGrade = signal(3);
   saving = signal(false);
   error = signal<string | null>(null);
+
+  constructor() {
+    const id = setInterval(() => this.tick.set(Date.now()), 30000);
+    inject(DestroyRef).onDestroy(() => clearInterval(id));
+  }
 
   openDrawer() {
     this.newName = '';

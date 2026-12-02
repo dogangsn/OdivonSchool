@@ -7,6 +7,7 @@
     </div>
     <div class="t-hero-actions">
       <button type="button" class="btn-play small" (click)="openDrawer()">+ Yeni sınıf</button>
+      <a routerLink="/ogretmen/ders-programi" class="t-hero-link">📅 Ders programım</a>
       <a routerLink="/ogretmen/sorular" class="t-hero-link">🗂️ Soru bankam</a>
       <a routerLink="/ogretmen/sinav/yeni" class="t-hero-link">📝 Sınav / yazılı oluştur</a>
       <a routerLink="/ogretmen/icerik" class="t-hero-link">✍️ İçeriklerim</a>
@@ -17,6 +18,27 @@
       <a routerLink="/okul" class="t-hero-link">🏫 Okulum</a>
     </div>
   </section>
+
+  @if (now(); as n) {
+    <a class="card th-now" routerLink="/ogretmen/ders-programi" [class.live]="n.state === 'ders'">
+      @switch (n.state) {
+        @case ('ders') {
+          <span>⏱️ Şu an <b>{{ n.slot! + 1 }}. ders</b>: {{ n.lesson ? n.lesson.label + (n.lesson.subject ? ' · ' + n.lesson.subject : '') : 'boş' }}</span>
+          <span class="th-left"><b>{{ n.minutesLeft }}</b> dk kaldı{{ n.next?.lesson ? ' · sonra ' + n.next!.lesson!.label : '' }}</span>
+        }
+        @case ('teneffus') {
+          <span>☕ Teneffüs · sıradaki: <b>{{ n.next?.lesson ? n.next!.lesson!.label : 'boş ders' }}</b></span>
+          <span class="th-left"><b>{{ n.minutesLeft }}</b> dk sonra zil</span>
+        }
+        @case ('once') {
+          <span>🌅 İlk ders: <b>{{ n.next?.lesson ? n.next!.lesson!.label : 'boş' }}</b></span>
+          <span class="th-left"><b>{{ n.minutesLeft }}</b> dk sonra</span>
+        }
+        @case ('bitti') { <span>🌙 Bugünkü dersleriniz bitti. Yarının planına göz atın →</span> }
+        @case ('tatil') { <span>☀️ Bugün dersiniz yok. Ders programım →</span> }
+      }
+    </a>
+  }
 
   <div class="t-page-head">
     <div>

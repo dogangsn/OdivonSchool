@@ -155,3 +155,7 @@
     align-self: flex-start;
   }
 }
+
+.th-now { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 12px 16px; margin-bottom: 16px; text-decoration: none; color: inherit; border-left: 5px solid #94a3b8; }
+.th-now.live { border-left-color: #22c55e; }
+.th-left b { font-size: 1.2rem; }

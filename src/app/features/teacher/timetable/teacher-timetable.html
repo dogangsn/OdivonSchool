@@ -1,0 +1,170 @@
+<div class="tt container animate-fade-in">
+  <div class="t-page-head no-print">
+    <div>
+      <a routerLink="/ogretmen" class="t-back">← Öğretmen paneli</a>
+      <h1>📅 Ders programım</h1>
+      <p class="t-sub">Zil saatlerinizi ve haftalık derslerinizi girin; panel şu an hangi derste olduğunuzu ve kalan süreyi göstersin, her ders için plan notu tutun.</p>
+    </div>
+    <div class="tt-actions">
+      <button type="button" class="btn sm outline" (click)="print()">🖨️ Yazdır</button>
+      <button type="button" class="btn sm primary" (click)="save()" [disabled]="busy() || !dirty()">
+        {{ dirty() ? '💾 Kaydet' : '✓ Kayıtlı' }}
+      </button>
+    </div>
+  </div>
+
+  @if (error()) { <p class="t-alert danger no-print">{{ error() }}</p> }
+  @if (notice()) { <p class="t-alert success no-print">✓ {{ notice() }}</p> }
+
+  @if (!t()) {
+    <p class="t-sub">Yükleniyor…</p>
+  } @else {
+    @if (now(); as n) {
+      <section class="card tt-now no-print" [class]="'s-' + n.state">
+        @switch (n.state) {
+          @case ('ders') {
+            <div>
+              <span class="tt-now-tag">Şu an · {{ n.slot! + 1 }}. ders</span>
+              <strong>{{ n.lesson ? n.lesson.label + (n.lesson.subject ? ' · ' + n.lesson.subject : '') : 'Boş ders' }}</strong>
+            </div>
+            <div class="tt-left"><b>{{ n.minutesLeft }}</b> dk kaldı</div>
+          }
+          @case ('teneffus') {
+            <div>
+              <span class="tt-now-tag">Teneffüs</span>
+              <strong>Sıradaki: {{ n.next?.lesson ? n.next!.lesson!.label + ' (' + (n.next!.slot + 1) + '. ders)' : 'boş ders' }}</strong>
+            </div>
+            <div class="tt-left"><b>{{ n.minutesLeft }}</b> dk sonra zil</div>
+          }
+          @case ('once') {
+            <div>
+              <span class="tt-now-tag">Günaydın</span>
+              <strong>İlk ders: {{ n.next?.lesson ? n.next!.lesson!.label : 'boş' }}</strong>
+            </div>
+            <div class="tt-left"><b>{{ n.minutesLeft }}</b> dk sonra</div>
+          }
+          @case ('bitti') { <div><span class="tt-now-tag">Bugünlük dersler bitti</span><strong>İyi dinlenmeler 🌙</strong></div> }
+          @case ('tatil') { <div><span class="tt-now-tag">Hafta sonu</span><strong>Bugün dersiniz yok ☀️</strong></div> }
+        }
+      </section>
+    }
+
+    <div class="t-chip-row no-print">
+      <button type="button" [class.selected]="view() === 'hafta'" (click)="view.set('hafta')">🗓️ Haftalık program</button>
+      <button type="button" [class.selected]="view() === 'zil'" (click)="view.set('zil')">🔔 Zil saatleri</button>
+      <button type="button" [class.selected]="view() === 'plan'" (click)="view.set('plan')">📝 Günlük plan</button>
+    </div>
+
+    @if (view() === 'hafta') {
+      <h2 class="print-only">Haftalık ders programı · {{ user()?.displayName }}</h2>
+      <div class="card tt-grid-wrap">
+        <table class="tt-grid">
+          <thead>
+            <tr>
+              <th>Saat</th>
+              @for (d of days(); track d) { <th>{{ dayNames[d - 1] }}</th> }
+            </tr>
+          </thead>
+          <tbody>
+            @for (s of slots(); track s) {
+              <tr>
+                <th class="tt-time"><b>{{ s + 1 }}.</b> {{ t()!.bells[s].start }}–{{ t()!.bells[s].end }}</th>
+                @for (d of days(); track d) {
+                  <td>
+                    <button type="button" class="tt-cell" [class.filled]="lessonAt(d, s)" [class.now]="isNow(d, s)"
+                      [class.picked]="cell()?.day === d && cell()?.slot === s" (click)="openCell(d, s)">
+                      @if (lessonAt(d, s); as l) {
+                        <b>{{ l.label }}</b>
+                        @if (l.subject) { <small>{{ l.subject }}</small> }
+                      } @else {
+                        <span class="plus no-print">+</span>
+                      }
+                    </button>
+                  </td>
+                }
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+      <label class="tt-sat no-print"><input type="checkbox" [ngModel]="saturday()" (ngModelChange)="saturday.set($event)" /> Cumartesi göster</label>
+
+      @if (cell(); as c) {
+        <section class="card tt-editor no-print">
+          <strong>{{ dayNames[c.day - 1] }} · {{ c.slot + 1 }}. ders ({{ t()!.bells[c.slot].start }})</strong>
+          <label>Sınıf
+            <select [ngModel]="edClass" (ngModelChange)="pickClass($event)">
+              <option value="">— Diğer / listede yok —</option>
+              @for (k of classes(); track k.id) { <option [value]="k.id">{{ k.name }}</option> }
+            </select>
+          </label>
+          <label>Görünen ad <input class="ed-label" [(ngModel)]="edLabel" maxlength="40" placeholder="7-A" /></label>
+          <label>Ders <input class="ed-subject" [(ngModel)]="edSubject" maxlength="40" placeholder="Matematik" /></label>
+          <div class="tt-ed-btns">
+            <button type="button" class="btn sm primary" (click)="saveCell()">Tamam</button>
+            <button type="button" class="btn sm outline" (click)="fillRow()">Her gün bu saate koy</button>
+            <button type="button" class="btn sm outline danger" (click)="clearCell()">Boşalt</button>
+            <button type="button" class="btn sm ghost" (click)="cell.set(null)">Vazgeç</button>
+          </div>
+        </section>
+      }
+
+      @if (counts().length) {
+        <section class="card tt-sum">
+          <strong>Haftada {{ total() }} ders saati</strong>
+          @for (c of counts(); track c.label) { <span class="t-pill">{{ c.label }}: {{ c.count }}</span> }
+        </section>
+      }
+    } @else if (view() === 'zil') {
+      <section class="card tt-gen">
+        <strong>Hızlı oluştur</strong>
+        <label>Ders sayısı <input type="number" min="1" [max]="maxSlots" [(ngModel)]="genCount" /></label>
+        <label>İlk ders <input type="time" [(ngModel)]="genStart" /></label>
+        <label>Ders (dk) <input type="number" min="20" max="90" [(ngModel)]="genLesson" /></label>
+        <label>Teneffüs (dk) <input type="number" min="0" max="60" [(ngModel)]="genRest" /></label>
+        <label>Öğle arası kaçıncı dersten sonra <input type="number" min="0" [max]="maxSlots" [(ngModel)]="genLunchAfter" /></label>
+        <label>Öğle arası (dk) <input type="number" min="0" max="120" [(ngModel)]="genLunch" /></label>
+        <button type="button" class="btn sm primary" (click)="generateBells()">Zil saatlerini oluştur</button>
+      </section>
+      <section class="card tt-bells">
+        @for (b of t()!.bells; track $index; let i = $index) {
+          <div class="tt-bell">
+            <span>{{ i + 1 }}. ders</span>
+            <input type="time" [ngModel]="b.start" (ngModelChange)="setBell(i, 'start', $event)" />
+            <span>–</span>
+            <input type="time" [ngModel]="b.end" (ngModelChange)="setBell(i, 'end', $event)" />
+          </div>
+        }
+        <div class="tt-ed-btns">
+          <button type="button" class="btn sm outline" (click)="addBell()" [disabled]="t()!.bells.length >= maxSlots">+ Ders ekle</button>
+          <button type="button" class="btn sm outline" (click)="removeBell()" [disabled]="t()!.bells.length <= 1">− Son dersi sil</button>
+        </div>
+        @for (e of bellErrors(); track e) { <p class="t-alert danger">{{ e }}</p> }
+      </section>
+    } @else {
+      <section class="card tt-plan-head no-print">
+        <button type="button" class="btn sm ghost" (click)="shiftDate(-1)">‹</button>
+        <input type="date" [ngModel]="planDate()" (ngModelChange)="planDate.set($event)" />
+        <button type="button" class="btn sm ghost" (click)="shiftDate(1)">›</button>
+        <strong>{{ dayNames[planDay() - 1] }}</strong>
+      </section>
+      <h2 class="print-only">Günlük plan · {{ planDate() }} {{ dayNames[planDay() - 1] }}</h2>
+      @if (!planRows().length) {
+        <p class="card t-empty">Bu gün için programınızda ders yok. Önce "Haftalık program" sekmesinden derslerinizi girin.</p>
+      }
+      @for (r of planRows(); track r.slot) {
+        <section class="card tt-plan">
+          <div class="tt-plan-top">
+            <b>{{ r.slot + 1 }}. ders · {{ r.bell.start }}–{{ r.bell.end }}</b>
+            <span>{{ r.lesson!.label }}{{ r.lesson!.subject ? ' · ' + r.lesson!.subject : '' }}</span>
+            @if (r.lesson!.classId) {
+              <a class="no-print" [routerLink]="['/ogretmen/sinif', r.lesson!.classId]">Sınıfa git →</a>
+            }
+          </div>
+          <textarea rows="3" maxlength="1000" placeholder="Konu, kazanım, etkinlik, ödev, hatırlatma…"
+            [ngModel]="r.note" (ngModelChange)="setNote(r.slot, $event)"></textarea>
+        </section>
+      }
+    }
+  }
+</div>
