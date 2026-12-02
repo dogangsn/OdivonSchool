@@ -1,15 +1,17 @@
 import { Component, inject } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { AnalyticsService } from '../../../core/services/analytics';
 
 /** KVKK: analitik çerezler yalnızca ziyaretçi "Kabul et" derse açılır. */
 @Component({
   selector: 'app-consent-banner',
+  imports: [RouterLink],
   template: `
     @if (analytics.consent() === null) {
       <div class="cb" role="region" aria-label="Çerez tercihi">
         <p>
           Siteyi geliştirmek için Google Analytics ile anonim kullanım istatistikleri toplamak
-          istiyoruz. Bu çerezler yalnızca izin verirsen kullanılır; reklam çerezi kullanmıyoruz.
+          istiyoruz. Bu çerezler yalnızca izin verirsen kullanılır; reklam çerezi kullanmıyoruz. <a routerLink="/cerez-politikasi">Çerez Politikası</a>
         </p>
         <div class="cb-actions">
           <button type="button" class="btn outline" (click)="analytics.setConsent('denied')">Reddet</button>

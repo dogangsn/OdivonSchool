@@ -1,0 +1,242 @@
+<div class="container legal">
+  <nav class="tabs" aria-label="Yasal metinler">
+    @for (d of docs; track d.doc) {
+      <a [routerLink]="d.path" routerLinkActive="on">{{ d.title }}</a>
+    }
+  </nav>
+
+  <article>
+    <header>
+      <h1>{{ title() }}</h1>
+      <p class="meta">Son güncelleme: {{ updated }} · <button type="button" class="link" (click)="print()">Yazdır</button></p>
+    </header>
+
+    @switch (doc()) {
+      @case ('kvkk') {
+        <p>
+          Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) md. 10 ve Aydınlatma Yükümlülüğünün
+          Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ uyarınca, OdivonSchool’u
+          (school.odivon.com ve mobil uygulamaları) kullanan öğrenci, veli ve öğretmenleri bilgilendirmek için hazırlanmıştır.
+        </p>
+
+        <h2>1. Veri sorumlusu</h2>
+        <dl class="id">
+          <dt>Unvan</dt><dd>{{ controller }}</dd>
+          <dt>Adres</dt><dd>{{ address }}</dd>
+          <dt>E-posta</dt><dd>{{ email }}</dd>
+          @if (kep) { <dt>KEP</dt><dd>{{ kep }}</dd> }
+        </dl>
+        <p>
+          Öğretmenin veya okulun OdivonSchool’a girdiği sınıf yönetimi verilerinde (yoklama, not, davranış puanı,
+          karne görüşü gibi) veri sorumlusu ilgili okul veya öğretmendir; OdivonSchool bu verileri onların talimatıyla
+          işleyen <strong>veri işleyendir</strong>.
+        </p>
+
+        <h2>2. İşlenen veriler, amaçlar ve hukuki sebepler</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Veri kategorisi</th><th>Örnekler</th><th>Amaç</th><th>Hukuki sebep</th></tr></thead>
+            <tbody>
+              @for (c of categories; track c.cat) {
+                <tr><td><strong>{{ c.cat }}</strong></td><td>{{ c.items }}</td><td>{{ c.purpose }}</td><td>{{ c.basis }}</td></tr>
+              }
+            </tbody>
+          </table>
+        </div>
+        <p>
+          OdivonSchool özel nitelikli kişisel veri (sağlık, din, biyometrik vb.) istemez. Lütfen mesaj, not veya
+          yapay zekâya gönderilen metinlere bu tür bilgileri yazmayın.
+        </p>
+
+        <h2>3. Toplama yöntemi</h2>
+        <p>
+          Veriler; kayıt ve profil formlarından, uygulama içindeki kullanımınızdan (test çözme, oyun, ödev), öğretmenin
+          sınıf işlemlerinden, velinin bağlantı kodundan ve çerezlerden elektronik ortamda, otomatik veya kısmen otomatik
+          yollarla toplanır.
+        </p>
+
+        <h2>4. Kimlere aktarılır</h2>
+        <ul>
+          <li><strong>Öğretmen:</strong> öğrencinin katıldığı sınıfın öğretmeni, o sınıftaki ödev, sınav ve ilerleme verilerini görür.</li>
+          <li><strong>Veli:</strong> öğrencinin bağlantı koduyla eklediği veli, çocuğunun ilerlemesini görür. Öğrenci bağlantıyı kaldırabilir.</li>
+          <li><strong>Okul yöneticisi:</strong> okul lisansı olan okullarda, okul paneli okulun öğretmen ve öğrenci özetlerini görür.</li>
+          <li><strong>Hizmet sağlayıcılar:</strong> aşağıdaki tabloda.</li>
+          <li><strong>Yetkili kurumlar:</strong> kanunen yetkili kamu kurum ve kuruluşlarına, talep hâlinde ve kanunun izin verdiği ölçüde.</li>
+        </ul>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Hizmet sağlayıcı</th><th>Ne için</th><th>Konum</th></tr></thead>
+            <tbody>
+              @for (p of processors; track p.name) {
+                <tr><td>{{ p.name }}</td><td>{{ p.what }}</td><td>{{ p.where }}</td></tr>
+              }
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Yurt dışında bulunan hizmet sağlayıcılara aktarım, KVKK md. 9’da öngörülen uygun güvenceler (standart sözleşme)
+          sağlanarak ya da bu mümkün değilse arızi aktarım için açık rızanıza dayanılarak yapılır.
+        </p>
+
+        <h2>5. Saklama süresi</h2>
+        <ul>
+          <li>Hesap verileri, hesap açık kaldığı sürece saklanır. Hesap silinince en geç 30 gün içinde silinir veya anonim hâle getirilir.</li>
+          <li>Ödeme ve fatura kayıtları, vergi mevzuatı gereği 10 yıl saklanır.</li>
+          <li>Ders yılı biten sınıfların ödev ve ilerleme verileri, öğretmen sınıfı silene kadar saklanır.</li>
+          <li>Analitik veriler Google Analytics’te en fazla 14 ay tutulur.</li>
+        </ul>
+
+        <h2>6. 18 yaş altındaki kullanıcılar</h2>
+        <p>
+          OdivonSchool’un öğrencilerinin çoğu 18 yaşından küçüktür. Öğrenci hesabı velinin bilgisi ve onayıyla açılmalıdır;
+          öğretmenin açtığı öğrenci hesaplarında okul, velileri bilgilendirmekle sorumludur. Çocuklar adına KVKK md. 11
+          kapsamındaki haklar veli veya vasi tarafından kullanılır. Öğrenci hesaplarında reklam gösterilmez ve veriler
+          reklam amacıyla kullanılmaz veya satılmaz.
+        </p>
+
+        <h2>7. Haklarınız (KVKK md. 11)</h2>
+        <p>Veri sorumlusuna başvurarak şu haklarınızı kullanabilirsiniz:</p>
+        <ul>
+          <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme,</li>
+          <li>İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,</li>
+          <li>Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,</li>
+          <li>Eksik veya yanlış işlenmişse düzeltilmesini isteme,</li>
+          <li>KVKK md. 7 şartları çerçevesinde silinmesini veya yok edilmesini isteme,</li>
+          <li>Düzeltme ve silme işlemlerinin aktarıldığı üçüncü kişilere bildirilmesini isteme,</li>
+          <li>Münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonuç çıkmasına itiraz etme,</li>
+          <li>Kanuna aykırı işleme sebebiyle zarara uğramanız hâlinde zararın giderilmesini talep etme.</li>
+        </ul>
+
+        <h2>8. Başvuru</h2>
+        <p>
+          Başvurunuzu Türkçe olarak, kimliğinizi doğrulayacak bilgilerle <strong>{{ email }}</strong> adresine
+          (hesabınızda kayıtlı e-posta adresinden), @if (kep) { {{ kep }} KEP adresine, } ya da yazılı olarak
+          <strong>{{ address }}</strong> adresine iletebilirsiniz. Başvurular en geç 30 gün içinde ücretsiz
+          sonuçlandırılır. Yanıttan memnun kalmazsanız Kişisel Verileri Koruma Kurulu’na şikâyette bulunabilirsiniz.
+        </p>
+      }
+
+      @case ('gizlilik') {
+        <p>
+          Bu politika, OdivonSchool web sitesi ve mobil uygulamalarında (Android ve iOS) hangi bilgileri neden topladığımızı,
+          nasıl koruduğumuzu ve sizin nelere karar verebildiğinizi özetler. Ayrıntılı yasal bilgi için
+          <a routerLink="/kvkk">KVKK Aydınlatma Metni</a>’ne bakın.
+        </p>
+
+        <h2>Kısaca</h2>
+        <ul class="short">
+          <li>✅ Yalnızca hizmeti çalıştırmak için gereken bilgiyi toplarız.</li>
+          <li>✅ Verilerinizi satmayız, reklam için kullanmayız, öğrencilere reklam göstermeyiz.</li>
+          <li>✅ Kart bilgisi bize ulaşmaz; ödemeyi PayTR alır.</li>
+          <li>✅ Analitik çerezler yalnızca izin verirseniz açılır.</li>
+          <li>✅ Hesabınızı ve verilerinizi silebilirsiniz (<a routerLink="/hesap-silme">nasıl?</a>).</li>
+        </ul>
+
+        <h2>Topladığımız bilgiler</h2>
+        <ul>
+          <li><strong>Hesap:</strong> ad soyad, e-posta (öğretmenin açtığı öğrenci hesaplarında yalnızca kullanıcı adı), rol, sınıf, okul ve branş.</li>
+          <li><strong>Öğrenme verisi:</strong> çözdüğünüz sorular, cevaplarınız, puanlar, seri, rozetler, okuma kayıtları, notlarınız.</li>
+          <li><strong>Sınıf verisi:</strong> öğretmeninizin girdiği ödev, not, yoklama ve davranış kayıtları.</li>
+          <li><strong>Cihaz:</strong> uygulama sürümü, tarayıcı türü, bildirim izni verdiyseniz bildirim jetonu.</li>
+        </ul>
+
+        <h2>Cihaz izinleri</h2>
+        <ul>
+          <li><strong>Kamera:</strong> yalnızca öğretmen optik form veya cevap kartı taradığında ve öğrenci soru fotoğrafı gönderdiğinde, sizin başlatmanızla açılır. Optik form ve kart taraması cihazınızda yapılır; görüntü saklanmaz.</li>
+          <li><strong>Mikrofon:</strong> sesli okuma koçu ve sınıf ses ölçeri için, yalnızca siz başlattığınızda. Ses ölçer sesi kaydetmez. Sesli okumada konuşma, tarayıcınızın ses tanıma servisiyle yazıya çevrilir; ses kaydını biz saklamayız.</li>
+          <li><strong>Bildirimler:</strong> isteğe bağlıdır, profilden kapatılabilir.</li>
+        </ul>
+
+        <h2>Yapay zekâ özellikleri</h2>
+        <p>
+          Odi, fotoğrafla soru çözümü ve öğretmen asistanı açık olduğunda, gönderdiğiniz soru metni veya fotoğrafı cevap
+          üretmek için Google Gemini API’ye iletilir. Bu içeriğe adınız veya e-postanız eklenmez. Fotoğrafa yüz veya kişisel
+          bilgi koymamaya özen gösterin.
+        </p>
+
+        <h2>Güvenlik</h2>
+        <p>
+          Veriler Google Firebase altyapısında şifreli bağlantı (HTTPS) üzerinden aktarılır ve saklanır. Her kayda kimin
+          erişebileceği sunucu tarafı güvenlik kurallarıyla sınırlanır: öğrenci kendi verisini, öğretmen yalnızca kendi
+          sınıfını, veli yalnızca bağlı çocuğunu görür. Öğretmenin açtığı öğrenci hesaplarının şifreleri hiçbir yerde saklanmaz.
+        </p>
+
+        <h2>Çocukların gizliliği</h2>
+        <p>
+          OdivonSchool okul çağındaki çocuklar için tasarlanmıştır. Öğrenci hesapları veli bilgisi ve onayıyla ya da okul
+          aracılığıyla açılmalıdır. Öğrenci profillerinde herkese açık bilgi yoktur; öğrenciler yalnızca kendi
+          sınıflarındaki arkadaşlarıyla (lig, düello) ad ve avatar paylaşır. Veliler çocuklarının verilerine erişim, düzeltme
+          ve silme taleplerini <strong>{{ email }}</strong> adresine iletebilir.
+        </p>
+
+        <h2>Değişiklikler ve iletişim</h2>
+        <p>
+          Bu politikayı güncellediğimizde tarih yukarıda değişir; önemli değişiklikleri uygulama içinde duyururuz.
+          Sorularınız için: <strong>{{ email }}</strong> · {{ controller }}
+        </p>
+      }
+
+      @case ('cerez') {
+        <p>
+          OdivonSchool çerez ve benzeri tarayıcı depolama teknolojilerini (localStorage, IndexedDB) aşağıdaki amaçlarla kullanır.
+          Reklam veya pazarlama çerezi kullanmayız.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Tür</th><th>Ne için</th><th>İzin</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Zorunlu</strong></td><td>Oturum açma (Firebase Authentication), güvenlik, çevrimdışı kabuk (service worker)</td><td>Gerekmez; site bunlarsız çalışmaz</td></tr>
+              <tr><td><strong>Tercih</strong></td><td>Erişilebilirlik ayarları, misafir test hakkı, taslaklar (ödev, evrak, yoklama), sınıf araçlarındaki listeler, kütüphanede kaldığınız sayfa</td><td>Gerekmez; yalnızca sizin cihazınızda tutulur</td></tr>
+              <tr><td><strong>Analitik</strong></td><td>Google Analytics 4: hangi sayfaların kullanıldığını anonim olarak ölçmek (_ga, _ga_*)</td><td><strong>Açık rıza</strong>: yalnızca “Kabul et” derseniz</td></tr>
+              <tr><td><strong>Üçüncü taraf içerik</strong></td><td>Gömülü YouTube videoları; çerezsiz alan adı (youtube-nocookie.com) kullanılır</td><td>Videoyu oynattığınızda</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Tercihinizi değiştirin</h2>
+        <p>
+          Şu anki tercih:
+          <strong>
+            @switch (analytics.consent()) {
+              @case ('granted') { analitik çerezlere izin verildi }
+              @case ('denied') { analitik çerezler kapalı }
+              @default { henüz seçilmedi }
+            }
+          </strong>
+        </p>
+        <div class="actions">
+          <button type="button" class="btn outline" (click)="analytics.setConsent('denied')">Analitik çerezleri kapat</button>
+          <button type="button" class="btn primary" (click)="analytics.setConsent('granted')">Analitik çerezlere izin ver</button>
+        </div>
+        <p class="muted">Tarayıcı ayarlarından da çerezleri silebilir veya engelleyebilirsiniz; zorunlu çerezler engellenirse oturum açılamaz.</p>
+      }
+
+      @case ('hesap-silme') {
+        <p>OdivonSchool hesabınızı ve ona bağlı kişisel verilerinizi istediğiniz zaman sildirebilirsiniz.</p>
+
+        <h2>Nasıl?</h2>
+        <ol>
+          <li>Hesabınızda kayıtlı e-posta adresinden <strong>{{ email }}</strong> adresine “Hesap silme talebi” konulu bir e-posta gönderin.</li>
+          <li>E-postada kullanıcı adınızı veya hesabınızın e-posta adresini yazın. Öğrenci hesabıysa talebi veli gönderebilir.</li>
+          <li>Öğretmenin açtığı öğrenci hesapları için öğretmeninize de başvurabilirsiniz; öğretmen öğrenciyi sınıftan çıkarabilir.</li>
+        </ol>
+        @if (hasEmail) {
+          <p><a class="btn primary" [href]="'mailto:' + email + '?subject=' + 'Hesap silme talebi'">E-posta ile talep gönder</a></p>
+        }
+
+        <h2>Neler silinir?</h2>
+        <ul>
+          <li>Profil (ad, e-posta, sınıf, avatar), test ve oyun sonuçları, tekrar kartları, notlarınız, okuma kayıtları, veli bağlantıları.</li>
+          <li>Sınıf ödev teslimleriniz ve ilerleme kayıtlarınız (öğretmen panelinden de kalkar).</li>
+        </ul>
+        <h2>Neler saklanır?</h2>
+        <ul>
+          <li>Ödeme ve fatura kayıtları: vergi mevzuatı gereği 10 yıl.</li>
+          <li>Anonim hâle getirilmiş istatistikler (kimseyle ilişkilendirilemez).</li>
+          <li>Öğretmen olarak hazırlayıp kütüphanede paylaştığınız içerikler, siz istemedikçe adınız kaldırılarak kalabilir.</li>
+        </ul>
+        <p>Talepler en geç 30 gün içinde tamamlanır ve size e-postayla bildirilir.</p>
+      }
+    }
+  </article>
+</div>

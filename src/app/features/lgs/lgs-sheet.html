@@ -1,0 +1,119 @@
+<div class="container sheet">
+  <a routerLink="/lgs" class="back">← LGS</a>
+
+  @if (!year) {
+    <div class="card empty"><h1>Bu yılın kitapçığı bulunamadı</h1><a routerLink="/lgs">Çıkmış sorulara dön</a></div>
+  } @else {
+    <header>
+      <h1>{{ year.year }} LGS · Optik form</h1>
+      <p class="muted">Kitapçığı aç, her sorunun cevabını burada işaretle. İşaretlerin bu cihazda saklanır. Yanlış işaretlediğin harfe tekrar dokunursan silinir.</p>
+      <div class="pdfs">
+        <a class="btn sm outline" [href]="year.sozelPdf" target="_blank" rel="noopener">📄 Sözel kitapçık</a>
+        <a class="btn sm outline" [href]="year.sayisalPdf" target="_blank" rel="noopener">📄 Sayısal kitapçık</a>
+        @if (isAdmin()) {
+          <button type="button" class="btn sm" (click)="openKeyEditor()">🔑 Cevap anahtarını gir</button>
+        }
+      </div>
+    </header>
+
+    @if (editKey()) {
+      <section class="card keyed">
+        <h2>{{ year.year }} cevap anahtarı (A kitapçığı)</h2>
+        <p class="muted">MEB’in resmî cevap anahtarından her ders için harfleri sırayla yazın. “ABCD…”, “a b c d” ya da “1-A 2-B” biçimleri kabul edilir.</p>
+        <div class="key-grid">
+          @for (s of allSubjects; track s.id) {
+            <label>
+              <span>{{ s.name }} ({{ s.count }})</span>
+              <input type="text" [ngModel]="keyDraft()[s.id]" (ngModelChange)="setDraft(s.id, $event)"
+                     [class.bad]="draftOk(s.id) === false" [class.good]="draftOk(s.id) === true" autocomplete="off" />
+            </label>
+          }
+        </div>
+        @if (keyMsg()) { <p class="err">{{ keyMsg() }}</p> }
+        <div class="row">
+          <button type="button" class="btn outline" (click)="editKey.set(false)">Vazgeç</button>
+          <button type="button" class="btn primary" (click)="saveKey()">Kaydet</button>
+        </div>
+      </section>
+    }
+
+    <div class="tabs">
+      @for (s of sessions; track s.id) {
+        <button type="button" [class.on]="session() === s.id" (click)="switchSession(s.id)">{{ s.name }} <small>{{ s.minutes }} dk</small></button>
+      }
+    </div>
+
+    @if (result(); as r) {
+      <section class="card result">
+        <h2>Sonucun</h2>
+        <div class="totals">
+          <div><strong>{{ r.totalNet }}</strong><span>toplam net</span></div>
+          <div><strong>{{ r.weightedNet }}</strong><span>ağırlıklı net / {{ r.maxWeighted }}</span></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Ders</th><th>D</th><th>Y</th><th>B</th><th>Net</th></tr></thead>
+            <tbody>
+              @for (s of r.subjects; track s.id) {
+                <tr><td>{{ s.name }}</td><td class="c">{{ s.correct }}</td><td class="w">{{ s.wrong }}</td><td>{{ s.blank }}</td><td><strong>{{ s.net }}</strong></td></tr>
+              }
+            </tbody>
+          </table>
+        </div>
+        @for (s of r.subjects; track s.id) {
+          @if (s.mistakes.length) {
+            <p class="mist"><strong>{{ s.name }} yanlışların:</strong>
+              @for (m of s.mistakes; track m.n) { <span>{{ m.n }}. soru ({{ m.given }} → {{ m.right }})</span> }
+            </p>
+          }
+        }
+        <p class="muted">Yanlış yaptığın soruları kitapçıkta tekrar çöz; konusunu bulup <a routerLink="/defter-notlari">defter notlarından</a> ya da <a routerLink="/tekrar">akıllı tekrardan</a> pekiştir.</p>
+        <div class="row">
+          <button type="button" class="btn outline" (click)="review()">Formu göster</button>
+          <button type="button" class="btn outline" (click)="reset()">Bu bölümü sıfırla</button>
+        </div>
+      </section>
+    }
+
+    @if (loading()) {
+      <p class="muted">Yükleniyor…</p>
+    } @else {
+      <section class="form">
+        @for (s of subjects(); track s.id) {
+          <div class="card subj">
+            <h3>{{ s.name }} <small>{{ s.count }} soru</small>
+              @if (!keyed().includes(s.id)) { <span class="nokey">anahtar yok</span> }
+            </h3>
+            <div class="rows">
+              @for (i of range(s.count); track i) {
+                <div class="q">
+                  <span class="n">{{ i + 1 }}</span>
+                  @for (l of letters; track l) {
+                    <button type="button" class="bub"
+                            [class.on]="marked(s.id, i) === l"
+                            [class.right]="right(s.id, i) === l"
+                            [class.wrong]="result() && marked(s.id, i) === l && right(s.id, i) !== l && !!right(s.id, i)"
+                            [attr.aria-label]="(i + 1) + '. soru ' + l"
+                            [attr.aria-pressed]="marked(s.id, i) === l"
+                            (click)="mark(s.id, i, l)">{{ l }}</button>
+                  }
+                </div>
+              }
+            </div>
+          </div>
+        }
+      </section>
+
+      @if (!result()) {
+        <div class="bar">
+          <span>{{ filled() }}/{{ total() }} işaretli</span>
+          @if (sessionKeyed()) {
+            <button type="button" class="btn primary" (click)="finish()">Bitir ve sonucu gör</button>
+          } @else {
+            <span class="muted">Bu bölümün cevap anahtarı henüz eklenmedi; işaretlerin saklanıyor, anahtar gelince sonucu görebilirsin.</span>
+          }
+        </div>
+      }
+    }
+  }
+</div>

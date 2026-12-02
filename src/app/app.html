@@ -255,10 +255,18 @@
         <a routerLink="/defter-notlari">Defter Notları</a>
         <a routerLink="/araclar">Sınıf Araçları</a>
         <a routerLink="/simulasyonlar">Simülasyonlar</a>
+        <a routerLink="/canlandirmalar">3B Canlandırmalar</a>
+        <a routerLink="/lgs">LGS</a>
         <a routerLink="/evraklar">Evraklar</a>
         <a routerLink="/fiyatlandirma">Paketler &amp; Fiyatlar</a>
         <a routerLink="/giris">Giriş Yap</a>
         <a routerLink="/kayit">Kayıt Ol</a>
+      </div>
+      <div class="footer-links footer-legal">
+        <a routerLink="/kvkk">KVKK Aydınlatma Metni</a>
+        <a routerLink="/gizlilik">Gizlilik Politikası</a>
+        <a routerLink="/cerez-politikasi">Çerez Politikası</a>
+        <a routerLink="/hesap-silme">Hesap Silme</a>
       </div>
       <div class="footer-copy">
         &copy; 2026 OdivonSchool. Tüm hakları saklıdır.
@@ -269,6 +277,7 @@
 </div>
 
 <app-update-modal />
+<app-grade-promotion-modal />
 <app-consent-banner />
 @if (appUser(); as u) {
   <app-install-banner />

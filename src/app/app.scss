@@ -326,6 +326,7 @@
 
   .footer-links {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 18px;
     font-size: 0.85rem;
@@ -339,6 +340,11 @@
         color: var(--primary);
       }
     }
+  }
+
+  .footer-legal {
+    gap: 14px;
+    font-size: 0.78rem;
   }
 
   .footer-copy {

@@ -175,6 +175,26 @@
         </div>
       </div>
     }
+    @if (isStudent() && (appUser()?.grade ?? 0) >= 7 && (appUser()?.grade ?? 0) <= 8) {
+      <div class="action-card card card-hover">
+        <div class="action-icon bg-indigo"><span style="font-size: 22px">🎯</span></div>
+        <div class="action-info">
+          <h3>LGS Hazırlık</h3>
+          <p>Çıkmış LGS sorularını optik formla çöz; netini ve yanlışlarını hemen gör.</p>
+          <a routerLink="/lgs" class="action-link"><span>LGS’ye git →</span></a>
+        </div>
+      </div>
+    }
+    @if (isStudent() && (appUser()?.grade ?? 0) >= 4) {
+      <div class="action-card card card-hover">
+        <div class="action-icon bg-indigo"><span style="font-size: 22px">🧊</span></div>
+        <div class="action-info">
+          <h3>3B Canlandırmalar</h3>
+          <p>Güneş Sistemi, hücre, atom ve geometrik cisimleri çevir, yakınlaş, keşfet.</p>
+          <a routerLink="/canlandirmalar" class="action-link"><span>Keşfet →</span></a>
+        </div>
+      </div>
+    }
     @if (isStudent() && (appUser()?.grade ?? 0) >= 5) {
       <div class="action-card card card-hover">
         <div class="action-icon bg-indigo"><span style="font-size: 22px">🧪</span></div>

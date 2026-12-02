@@ -1,0 +1,78 @@
+@if (loaded()) {
+  <section class="tv no-print" aria-label="Konu anlatım videoları">
+    <div class="tv-head">
+      <h2>🎬 Konu anlatım videoları</h2>
+      @if (isAdmin() || canSuggest()) {
+        <button type="button" class="btn sm outline" (click)="formOpen.set(!formOpen())">
+          {{ isAdmin() ? '+ Video ekle' : '💡 Video öner' }}
+        </button>
+      }
+    </div>
+
+    @if (videos().length) {
+      <div class="tv-player">
+        @if (src(); as s) {
+          <iframe [src]="s" title="Konu anlatım videosu" loading="lazy" allowfullscreen
+                  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"></iframe>
+        }
+      </div>
+      <ol class="tv-list">
+        @for (v of videos(); track v.id; let i = $index) {
+          <li [class.on]="i === current()">
+            <button type="button" class="tv-item" (click)="current.set(i)">
+              <span class="tv-title">{{ v.title }}</span>
+              @if (v.channel) { <small>{{ v.channel }}</small> }
+            </button>
+            @if (isAdmin()) {
+              <span class="tv-admin">
+                <button type="button" (click)="move(i, -1)" aria-label="Yukarı">↑</button>
+                <button type="button" (click)="move(i, 1)" aria-label="Aşağı">↓</button>
+                <button type="button" (click)="remove(i)" aria-label="Kaldır">✕</button>
+              </span>
+            }
+          </li>
+        }
+      </ol>
+      <p class="tv-note">Videolar YouTube’dan, çerezsiz oynatıcıyla gösterilir. İçerik sahiplerine aittir.</p>
+    } @else {
+      <p class="tv-empty">
+        Bu konu için henüz seçilmiş video yok.
+        <a [href]="searchUrl()" target="_blank" rel="noopener">YouTube’da “{{ grade() }}. sınıf {{ title() }}” anlatımlarını ara ↗</a>
+      </p>
+    }
+
+    @if (formOpen()) {
+      <div class="tv-form">
+        <label>YouTube bağlantısı<input type="url" [ngModel]="link()" (ngModelChange)="link.set($event)" placeholder="https://www.youtube.com/watch?v=…" /></label>
+        <label>Başlık<input type="text" [ngModel]="vTitle()" (ngModelChange)="vTitle.set($event)" maxlength="120" placeholder="Örn. Kesirlerde toplama" /></label>
+        <label>Kanal (isteğe bağlı)<input type="text" [ngModel]="channel()" (ngModelChange)="channel.set($event)" maxlength="60" /></label>
+        @if (!isAdmin()) {
+          <label>Neden bu video? (isteğe bağlı)<textarea rows="2" [ngModel]="note()" (ngModelChange)="note.set($event)" maxlength="300"></textarea></label>
+        }
+        <div class="tv-row">
+          <button type="button" class="btn sm outline" (click)="formOpen.set(false)">Vazgeç</button>
+          <button type="button" class="btn sm primary" [disabled]="busy() || (isAdmin() && videos().length >= max)" (click)="submit()">
+            {{ isAdmin() ? 'Ekle' : 'Öner' }}
+          </button>
+        </div>
+      </div>
+    }
+    @if (msg(); as m) { <p class="tv-msg" [class.err]="m.type === 'danger'">{{ m.text }}</p> }
+
+    @if (isAdmin() && suggestions().length) {
+      <div class="tv-sugg">
+        <h3>Öğretmen önerileri ({{ suggestions().length }})</h3>
+        @for (s of suggestions(); track s.id) {
+          <div class="tv-s">
+            <a [href]="'https://www.youtube.com/watch?v=' + s.video.id" target="_blank" rel="noopener">{{ s.video.title }}</a>
+            <small>{{ s.name }}@if (s.note) { · {{ s.note }} }</small>
+            <span class="tv-row">
+              <button type="button" class="btn sm primary" (click)="approve(s)">Onayla</button>
+              <button type="button" class="btn sm outline" (click)="reject(s)">Sil</button>
+            </span>
+          </div>
+        }
+      </div>
+    }
+  </section>
+}

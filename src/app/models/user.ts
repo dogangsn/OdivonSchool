@@ -14,6 +14,8 @@ export interface AppUser {
   role: UserRole;
   gradeLevel?: EducationLevel;
   grade?: number | null; // sınıf 1-12 (null/missing for KPSS)
+  /** Ders yılı (başladığı yıl) the grade was chosen for; see core/grade-promotion.ts. */
+  gradeYear?: number;
   createdAt: number; // epoch ms
   subscriptionId?: string;
   subscriptionStatus: 'active' | 'trial' | 'expired' | 'none';

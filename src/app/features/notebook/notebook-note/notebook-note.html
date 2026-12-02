@@ -115,6 +115,8 @@
       <footer class="nn-foot">Kaynak: MEB Türkiye Yüzyılı Maarif Modeli öğretim programı · OdivonSchool defter notu</footer>
     </article>
 
+    <app-topic-videos [slug]="n.slug" [grade]="n.grade" [subject]="n.subject" [title]="n.title" />
+
     <section class="nn-cta no-print">
       @if (n.note) {
         <a class="btn primary" [routerLink]="['/ders', n.slug]">▶ Mini ders olarak çalış</a>

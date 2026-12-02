@@ -3,11 +3,12 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { NoteDetail, NoteSummary, NotebookService } from '../../../core/services/notebook';
 import { SUBJECT_ICONS } from '../notebook-list/notebook-list';
+import { TopicVideos } from '../topic-videos/topic-videos';
 
 /** /defter-notlari/:slug — one tema as a page of lined notebook paper. */
 @Component({
   selector: 'app-notebook-note',
-  imports: [RouterLink],
+  imports: [RouterLink, TopicVideos],
   templateUrl: './notebook-note.html',
   styleUrl: './notebook-note.scss',
 })

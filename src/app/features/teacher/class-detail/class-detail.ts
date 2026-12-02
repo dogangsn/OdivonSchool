@@ -19,6 +19,7 @@ import { SPEED_PRESETS } from '../../../games/math-generator';
 import { ClassTrackingComponent } from '../class-tracking/class-tracking';
 import { ClassFamily } from '../class-family/class-family';
 import { isForStudent } from '../../../core/remedial';
+import { promotedClassName } from '../../../core/grade-promotion';
 import { ClassGrades } from '../class-grades/class-grades';
 import { ClassAttendance } from '../class-attendance/class-attendance';
 import { ClassCalendar } from '../class-calendar/class-calendar';
@@ -206,6 +207,26 @@ export class ClassDetail {
       this.notice.set({ type: 'success', text: `Yeni sınıf kodu: ${code}` });
     } catch (err: any) {
       this.notice.set({ type: 'danger', text: `Kod yenilenemedi: ${err?.message ?? err}` });
+    }
+  }
+
+  /** Yıl sonu: sınıfı bir üst sınıf düzeyine taşır (ad "5-A" → "6-A"). */
+  async promoteClass() {
+    const c = this.classroom();
+    if (!c || c.grade >= 12) return;
+    const to = c.grade + 1;
+    const name = promotedClassName(c.name, c.grade, to);
+    const msg =
+      `"${c.name}" sınıfı ${to}. sınıf düzeyine taşınsın mı?` +
+      (name !== c.name ? ` Sınıfın adı "${name}" olur.` : '') +
+      ' Öğrenciler, ödev geçmişi ve notlar yerinde kalır; yeni ödevler ve havuz soruları ' + to + '. sınıfa göre gelir. ' +
+      'Öğrencilere de 1 Temmuz’dan sonra uygulamayı ilk açtıklarında yeni sınıfları sorulur.';
+    if (!confirm(msg)) return;
+    try {
+      await this.classroomSvc.renameClass(c, name, to);
+      this.notice.set({ type: 'success', text: `Sınıf ${to}. sınıf düzeyine taşındı.` });
+    } catch (err: any) {
+      this.notice.set({ type: 'danger', text: `Taşınamadı: ${err?.message ?? err}` });
     }
   }
 

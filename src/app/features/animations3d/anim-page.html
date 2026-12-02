@@ -1,0 +1,86 @@
+<div class="container ap">
+  <a routerLink="/canlandirmalar" class="back">← 3B canlandırmalar</a>
+
+  @if (!info) {
+    <div class="card empty">Bu canlandırma bulunamadı. <a routerLink="/canlandirmalar">Tümüne dön</a></div>
+  } @else {
+    <header>
+      <h1>{{ info.emoji }} {{ info.title }}</h1>
+      <small>{{ info.subject }} · {{ info.grades }}. sınıf</small>
+    </header>
+
+    <div class="layout">
+      <div class="stage-col">
+        <div #host class="stage">
+          @if (supported) {
+            <canvas #canvas (pointerdown)="pointerDown($event)" (pointerup)="pointerUp($event)"
+                    aria-label="3B sahne: sürükleyerek döndür, iki parmakla ya da tekerlekle yakınlaştır"></canvas>
+            <button type="button" class="fs" (click)="fullscreen()" aria-label="Tam ekran">⛶</button>
+          } @else {
+            <p class="nogl">Bu cihaz ya da tarayıcı 3B grafik (WebGL) desteklemiyor. Güncel bir Chrome, Edge, Safari veya Firefox ile deneyin.</p>
+          }
+        </div>
+        @if (status()) { <p class="status">{{ status() }}</p> }
+
+        <div class="controls card">
+          @switch (slug) {
+            @case ('gunes-sistemi') {
+              <label>Hız: günde {{ speed() }} gün/sn
+                <input type="range" min="0" max="400" step="5" [value]="speed()" (input)="speed.set(num($event)); set('speed', speed())" />
+              </label>
+              <label class="chk"><input type="checkbox" [checked]="labels()" (change)="labels.set(checked($event)); set('labels', labels())" /> İsimleri göster</label>
+            }
+            @case ('mevsimler') {
+              <label>Eksen eğikliği: {{ tilt() }}°
+                <input type="range" min="0" max="45" step="0.5" [value]="tilt()" (input)="tilt.set(num($event)); set('tilt', tilt())" />
+              </label>
+              <label>Dolanma hızı
+                <input type="range" min="0.05" max="1.5" step="0.05" [value]="orbitSpeed()" (input)="orbitSpeed.set(num($event)); set('speed', orbitSpeed())" />
+              </label>
+              <div class="btns">
+                <button type="button" class="btn sm outline" (click)="playing.set(!playing()); set('play', playing())">{{ playing() ? '⏸ Durdur' : '▶ Oynat' }}</button>
+                <button type="button" class="btn sm outline" (click)="set('jump', 0)">21 Haziran</button>
+                <button type="button" class="btn sm outline" (click)="set('jump', 1.5708)">23 Eylül</button>
+                <button type="button" class="btn sm outline" (click)="set('jump', 3.1416)">21 Aralık</button>
+                <button type="button" class="btn sm outline" (click)="set('jump', 4.7124)">21 Mart</button>
+              </div>
+            }
+            @case ('hucre') {
+              <label class="chk"><input type="checkbox" [checked]="membrane()" (change)="membrane.set(checked($event)); set('membrane', membrane())" /> Hücre zarını göster</label>
+            }
+            @case ('geometrik-cisimler') {
+              <div class="btns">
+                @for (s of solids; track s.id) {
+                  <button type="button" class="btn sm" [class.primary]="solid() === s.id" [class.outline]="solid() !== s.id"
+                          (click)="solid.set(s.id); set('solid', s.id)">{{ s.name }}</button>
+                }
+              </div>
+              <label class="chk"><input type="checkbox" [checked]="wire()" (change)="wire.set(checked($event)); set('wire', wire())" /> İçini gör (saydam)</label>
+            }
+            @case ('atom-modeli') {
+              <label>Element: {{ elements[z() - 1].name }} ({{ elements[z() - 1].symbol }}), Z = {{ z() }}
+                <input type="range" min="1" max="20" step="1" [value]="z()" (input)="z.set(num($event)); set('z', z())" />
+              </label>
+            }
+          }
+        </div>
+      </div>
+
+      <aside class="panel">
+        @if (title()) {
+          <div class="card info">
+            <h2>{{ title() }}</h2>
+            <p>{{ text() }}</p>
+            @if (extra().length) {
+              <ul>@for (x of extra(); track x) { <li>{{ x }}</li> }</ul>
+            }
+          </div>
+        }
+        <div class="card tasks">
+          <h3>Görevler</h3>
+          <ol>@for (t of info.tasks; track t) { <li>{{ t }}</li> }</ol>
+        </div>
+      </aside>
+    </div>
+  }
+</div>

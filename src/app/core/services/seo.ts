@@ -59,6 +59,18 @@ const PAGES: Record<string, PageSeo> = {
   '/evraklar': { title: 'Öğretmen Evrakları', description: 'Yıllık planlar ve öğretmenlerin ihtiyaç duyduğu evraklar tek yerde.' },
   '/okuma': { title: 'Sesli Okuma', description: 'Sınıf düzeyine uygun metinlerle sesli okuma, okuma hızı ve anlama çalışması.' },
   '/okuma/gunun-okumasi': { title: 'Günün Okuması', description: 'Her gün yeni, kısa bir okuma metni ve anlama soruları.' },
+  '/canlandirmalar': {
+    title: '3B Canlandırmalar',
+    description: 'Güneş Sistemi, mevsimler, hücre, geometrik cisimler ve atom modelini üç boyutlu, etkileşimli incele.',
+  },
+  '/lgs': {
+    title: 'LGS Hazırlık ve Çıkmış Sorular',
+    description: 'LGS çıkmış soru kitapçıkları (2018-2025), online optik form, net ve ağırlıklı net hesaplama, 8. sınıf konu testleri.',
+  },
+  '/kvkk': { title: 'KVKK Aydınlatma Metni', description: 'OdivonSchool kişisel verilerin korunması aydınlatma metni: işlenen veriler, amaçlar, aktarım ve haklarınız.' },
+  '/gizlilik': { title: 'Gizlilik Politikası', description: 'OdivonSchool web ve mobil uygulama gizlilik politikası: toplanan bilgiler, izinler, çocukların gizliliği.' },
+  '/cerez-politikasi': { title: 'Çerez Politikası', description: 'OdivonSchool’da kullanılan çerezler ve analitik çerez tercihinizi değiştirme.' },
+  '/hesap-silme': { title: 'Hesap ve Veri Silme', description: 'OdivonSchool hesabınızı ve kişisel verilerinizi silme talebi nasıl yapılır.' },
   '/giris': { title: 'Giriş Yap', description: 'OdivonSchool hesabına giriş yap.' },
   '/kayit': { title: 'Ücretsiz Kayıt Ol', description: 'OdivonSchool’a ücretsiz kayıt ol: öğrenci, veli ve öğretmen hesapları.' },
 };

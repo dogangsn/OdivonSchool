@@ -70,6 +70,32 @@ service cloud.firestore {
       allow delete: if isSignedIn() && resource.data.studentUid == request.auth.uid;
     }
 
+    // Konulara seçilmiş videolar (Defter Notu teması başına). Herkes okur, yönetici seçer.
+    match /topicVideos/{slug} {
+      allow read: if true;
+      allow write: if isAdmin() &&
+        request.resource.data.keys().hasOnly(['videos', 'updatedAt']) &&
+        request.resource.data.videos is list && request.resource.data.videos.size() <= 5;
+    }
+    // Öğretmen video önerisi; yönetici onaylar ya da siler.
+    match /topicVideoSuggestions/{id} {
+      allow read, delete: if isAdmin() || (isSignedIn() && resource.data.uid == request.auth.uid);
+      allow create: if isSignedIn() && isTeacherOrAdmin() &&
+        request.resource.data.keys().hasOnly(['slug', 'video', 'note', 'uid', 'name', 'createdAt']) &&
+        request.resource.data.uid == request.auth.uid &&
+        request.resource.data.slug is string && request.resource.data.slug.size() <= 120 &&
+        request.resource.data.video is map &&
+        request.resource.data.note is string && request.resource.data.note.size() <= 300;
+      allow update: if false;
+    }
+
+    // LGS çıkmış sorular: resmî cevap anahtarı (herkese açık bilgi), yalnızca yönetici girer.
+    match /lgsKeys/{year} {
+      allow read: if true;
+      allow write: if isAdmin() &&
+        request.resource.data.keys().hasOnly(['turkce', 'inkilap', 'din', 'ingilizce', 'matematik', 'fen', 'updatedAt', 'updatedBy']);
+    }
+
     // Haftalık deneme: one shared exam per grade and ISO week, built by the
     // first student (question ids only, no answers). Never changed afterwards.
     match /mockExams/{examId} {
@@ -131,7 +157,7 @@ service cloud.firestore {
       allow update: if isAdmin() ||
         (isOwner(userId) &&
           request.resource.data.diff(resource.data).affectedKeys()
-            .hasOnly(['displayName', 'gradeLevel', 'grade', 'school', 'branch',
+            .hasOnly(['displayName', 'gradeLevel', 'grade', 'gradeYear', 'school', 'branch',
                       'lastNotifSeenAt', 'xp', 'streakDays', 'lastPlayedDate', 'badges',
                       'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt',
                       'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar', 'schoolId']) &&
@@ -147,6 +173,7 @@ service cloud.firestore {
              request.resource.data.avatar.f is string && request.resource.data.avatar.f.size() <= 20)) &&
           isValidProgress(request.resource.data, resource.data) &&
           request.resource.data.get('lastSeenAt', 0) is int &&
+          request.resource.data.get('gradeYear', 2000) is int &&
           request.resource.data.get('notifyPush', true) is bool &&
           request.resource.data.get('notifyEmail', true) is bool);
       allow delete: if isAdmin();

@@ -1,3 +1,4 @@
+import { schoolYearOf } from '../grade-promotion';
 import { Injectable, inject } from '@angular/core';
 import {
   Auth,
@@ -54,7 +55,10 @@ export function newUserDoc(
     streakDays: 0,
     badges: [],
   };
-  if (profile?.grade) user.grade = profile.grade;
+  if (profile?.grade) {
+    user.grade = profile.grade;
+    user.gradeYear = schoolYearOf(Date.now());
+  }
   if (profile?.role === 'teacher') {
     if (profile.school?.trim()) user.school = profile.school.trim();
     if (profile.branch?.trim()) user.branch = profile.branch.trim();

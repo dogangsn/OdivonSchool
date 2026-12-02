@@ -15,6 +15,11 @@ export const routes: Routes = [
   { path: 'eposta-dogrula', loadComponent: () => import('./features/auth/verify-email/verify-email').then(m => m.VerifyEmail) },
   { path: 'fiyatlandirma', loadComponent: () => import('./features/pricing/pricing').then(m => m.Pricing) },
   { path: 'paketler', redirectTo: 'fiyatlandirma', pathMatch: 'full' },
+  // Yasal metinler (KVKK, gizlilik, çerez, hesap silme): mağaza uygulamaları da bu adresleri kullanır.
+  { path: 'kvkk', data: { doc: 'kvkk' }, loadComponent: () => import('./features/legal/legal-page').then(m => m.LegalPage) },
+  { path: 'gizlilik', data: { doc: 'gizlilik' }, loadComponent: () => import('./features/legal/legal-page').then(m => m.LegalPage) },
+  { path: 'cerez-politikasi', data: { doc: 'cerez' }, loadComponent: () => import('./features/legal/legal-page').then(m => m.LegalPage) },
+  { path: 'hesap-silme', data: { doc: 'hesap-silme' }, loadComponent: () => import('./features/legal/legal-page').then(m => m.LegalPage) },
   {
     path: 'odeme/sonuc',
     loadComponent: () => import('./features/payment-result/payment-result').then(m => m.PaymentResult),
@@ -165,6 +170,10 @@ export const routes: Routes = [
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/home/teacher-home').then(m => m.TeacherHome),
   },
+  { path: 'canlandirmalar', loadComponent: () => import('./features/animations3d/anim-list').then(m => m.AnimList) },
+  { path: 'canlandirma/:slug', loadComponent: () => import('./features/animations3d/anim-page').then(m => m.AnimPage) },
+  { path: 'lgs', loadComponent: () => import('./features/lgs/lgs-page').then(m => m.LgsPage) },
+  { path: 'lgs/:year', loadComponent: () => import('./features/lgs/lgs-sheet').then(m => m.LgsSheet) },
   {
     path: 'simulasyonlar',
     loadComponent: () => import('./features/simulations/sim-list').then(m => m.SimList),

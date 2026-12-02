@@ -140,6 +140,7 @@ export class FirestoreService {
       displayName?: string;
       gradeLevel?: 'ilkokul' | 'ortaokul' | 'lise' | 'kpss';
       grade?: number | null;
+      gradeYear?: number;
     }
   ): Promise<void> {
     const ref = doc(this.firestore, `users/${uid}`);

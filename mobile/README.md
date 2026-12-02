@@ -25,7 +25,7 @@ npx cap sync
 1. Android Studio'yu kurun, `npm run android` ile projeyi açın.
 2. **Build → Generate Signed Bundle (AAB)** ile imzalı paket üretin. İmza anahtarını (keystore) güvenli bir yerde saklayın, kaybolursa güncelleme yapılamaz.
 3. Google Play Console'da uygulama oluşturun (tek seferlik 25 $), AAB'yi yükleyin.
-4. Mağaza kaydı: kısa/uzun açıklama, ekran görüntüleri, gizlilik politikası bağlantısı (sitede henüz gizlilik / KVKK aydınlatma sayfası yok; mağaza başvurusundan önce eklenmeli, iki mağaza da zorunlu tutuyor), içerik derecelendirmesi. Hedef kitlesi çocuk olduğu için **"Aileler" politikası** formunu doldurun; reklam yok, analitik (GA4) çerez onayıyla çalışır.
+4. Mağaza kaydı: kısa/uzun açıklama, ekran görüntüleri, gizlilik politikası bağlantısı `https://school.odivon.com/gizlilik`, Google Play hesap silme bağlantısı `https://school.odivon.com/hesap-silme` (önce `src/app/core/legal.ts` içindeki unvan, adres ve e-postayı doldurun), içerik derecelendirmesi. Hedef kitlesi çocuk olduğu için **"Aileler" politikası** formunu doldurun; reklam yok, analitik (GA4) çerez onayıyla çalışır.
 
 ## iOS (App Store)
 

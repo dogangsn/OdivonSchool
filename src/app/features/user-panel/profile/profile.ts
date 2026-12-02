@@ -1,3 +1,4 @@
+import { schoolYearOf } from '../../../core/grade-promotion';
 import { Component, inject, signal, effect, computed } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { DatePipe } from '@angular/common';
@@ -92,6 +93,7 @@ export class Profile {
         displayName: trimmedName,
         gradeLevel: this.gradeLevel(),
         grade: this.grade(),
+        gradeYear: schoolYearOf(Date.now()),
       });
       this.saveMessage.set({ type: 'success', text: 'Profil bilgileriniz başarıyla güncellendi.' });
     } catch (err: any) {

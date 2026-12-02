@@ -155,6 +155,11 @@
           </div>
         </div>
 
+        <p class="legal-note">
+          Kişisel verilerinin nasıl işlendiğini <a routerLink="/kvkk" target="_blank">KVKK Aydınlatma Metni</a> ve
+          <a routerLink="/gizlilik" target="_blank">Gizlilik Politikası</a>’nda okuyabilirsin.
+          18 yaşından küçüksen velinin bilgisi ve onayıyla kayıt ol.
+        </p>
         <button type="submit" class="btn primary lg submit-btn" [disabled]="f.invalid || !profileComplete() || loading()">
           @if (loading()) {
             <span class="spinner"></span>

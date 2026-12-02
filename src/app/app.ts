@@ -7,6 +7,7 @@ import { AuthService } from './core/services/auth';
 import { GuestQuotaService } from './core/services/guest-quota';
 import { NotificationBell } from './features/shared/notification-bell/notification-bell';
 import { UpdateModal } from './features/shared/update-modal/update-modal';
+import { GradePromotionModal } from './features/shared/grade-promotion/grade-promotion-modal';
 import { ConsentBanner } from './features/shared/consent-banner/consent-banner';
 import { InstallBanner } from './features/shared/install-banner/install-banner';
 import { OdiChat } from './features/shared/odi-chat/odi-chat';
@@ -17,7 +18,7 @@ import { isStudent, canPlayGames, roleLabel } from './models/user';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, RouterLinkActive, NotificationBell, UpdateModal, ConsentBanner, InstallBanner, OdiChat, Avatar, A11yMenu],
+  imports: [RouterOutlet, RouterLink, RouterLinkActive, NotificationBell, UpdateModal, GradePromotionModal, ConsentBanner, InstallBanner, OdiChat, Avatar, A11yMenu],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

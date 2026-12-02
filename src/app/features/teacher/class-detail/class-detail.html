@@ -42,6 +42,9 @@
       <div class="code-actions">
         <button type="button" class="btn sm" (click)="copyCode()">{{ copied() ? '✓ Kopyalandı' : '📋 Kopyala' }}</button>
         <button type="button" class="btn sm outline" (click)="regenerateCode()">🔄 Kodu yenile</button>
+        @if (c.grade < 12) {
+          <button type="button" class="btn sm outline" (click)="promoteClass()" title="Sınıfın sınıf düzeyini bir artırır; öğrenciler ve geçmiş kayıtlar yerinde kalır">🎓 Yeni ders yılına taşı</button>
+        }
         <button type="button" class="btn sm outline" (click)="toggleArchive()">{{ c.archived ? '📂 Arşivden çıkar' : '🗄️ Arşivle' }}</button>
       </div>
     </section>

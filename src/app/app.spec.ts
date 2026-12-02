@@ -4,6 +4,7 @@ import { of } from 'rxjs';
 import { Auth } from '@angular/fire/auth';
 import { App } from './app';
 import { AuthService } from './core/services/auth';
+import { FirestoreService } from './core/services/firestore';
 
 describe('App', () => {
   beforeEach(async () => {
@@ -14,6 +15,8 @@ describe('App', () => {
         // AppVersionService (sürüm modalı) signs out on a new build; the app shell only needs the token.
         { provide: Auth, useValue: {} },
         { provide: AuthService, useValue: { appUser$: of(null), logout: () => Promise.resolve() } },
+        // Yeni ders yılı modalı writes the chosen grade through FirestoreService.
+        { provide: FirestoreService, useValue: { updateUserProfile: () => Promise.resolve() } },
       ],
     }).compileComponents();
   });

@@ -399,3 +399,11 @@
     }
   }
 }
+
+.legal-note {
+  font-size: 0.8rem;
+  color: var(--text-muted, #64748b);
+  line-height: 1.45;
+  margin: 4px 0 12px;
+  a { color: var(--primary, #4f46e5); }
+}
