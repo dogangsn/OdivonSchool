@@ -104,6 +104,8 @@ export interface Assignment {
   audience?: string[];
   /** kind 'video': a YouTube video watched before the quizItems. */
   video?: { id: string; start: number };
+  /** kind 'video': per quizItem, the second the video pauses for it (0 = after the video). */
+  videoStops?: number[];
   /** kind 'written': open-ended questions, marked by the teacher. */
   writtenPrompts?: WrittenPrompt[];
   /** Telafi ödevi: the exam it was made from. */

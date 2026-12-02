@@ -1,19 +1,100 @@
-@if (phase() === 'watch') {
+@if (!interactive()) {
+  @if (phase() === 'watch') {
+    <div class="vp container animate-fade-in">
+      <a routerLink="/panel" class="vp-back">← Panele dön</a>
+      <h1>🎬 {{ assignment().title }}</h1>
+      <p class="muted">Videoyu dikkatle izle. Bitince {{ assignment().quizItems?.length ?? 0 }} soru seni bekliyor.</p>
+      @if (embed(); as e) {
+        <div class="vp-frame">
+          <iframe [src]="e" [title]="assignment().title" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        </div>
+      } @else {
+        <p class="t-alert danger">Video açılamadı. Öğretmenine haber ver.</p>
+      }
+      <div class="vp-foot">
+        <button type="button" class="btn primary lg" (click)="phase.set('quiz')">İzledim, sorulara geç →</button>
+      </div>
+    </div>
+  } @else {
+    <app-quiz [customQuestions]="questions()" [customTitle]="assignment().title" [customSubject]="assignment().subject" [assignment]="ref()" backLink="/panel" />
+  }
+} @else {
   <div class="vp container animate-fade-in">
     <a routerLink="/panel" class="vp-back">← Panele dön</a>
     <h1>🎬 {{ assignment().title }}</h1>
-    <p class="muted">Videoyu dikkatle izle. Bitince {{ assignment().quizItems?.length ?? 0 }} soru seni bekliyor.</p>
-    @if (embed(); as e) {
-      <div class="vp-frame">
-        <iframe [src]="e" [title]="assignment().title" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-      </div>
-    } @else {
-      <p class="t-alert danger">Video açılamadı. Öğretmenine haber ver.</p>
+    @if (phase() === 'watch') {
+      <p class="muted">Video {{ plan().stops.length }} yerde duracak ve sana soru soracak. Soruyu cevaplamadan ileri saramazsın.</p>
     }
-    <div class="vp-foot">
-      <button type="button" class="btn primary lg" (click)="phase.set('quiz')">İzledim, sorulara geç →</button>
-    </div>
+
+    @if (phase() !== 'done') {
+      <div class="vp-frame" [class.hidden]="phase() === 'after'">
+        <div #host class="vp-host"></div>
+        @if (phase() === 'watch' && item(); as q) {
+          <div class="vp-overlay">
+            <ng-container *ngTemplateOutlet="qcard; context: { $implicit: q }" />
+          </div>
+        }
+      </div>
+      @if (playerError()) { <p class="t-alert danger">Video açılamadı. İnternet bağlantını kontrol et ya da öğretmenine haber ver.</p> }
+    }
+
+    @if (phase() === 'after' && item(); as q) {
+      <div class="vp-after">
+        <span class="muted">Video sonrası soru · {{ total() - afterQueue().length + 1 }} / {{ total() }}</span>
+        <ng-container *ngTemplateOutlet="qcard; context: { $implicit: q }" />
+      </div>
+    }
+
+    @if (phase() === 'watch') {
+      <div class="vp-progress">
+        @for (s of plan().stops; track s.index) {
+          <span class="vp-dot" [class.done]="answered().has(s.index)" [title]="clock(s.at)">{{ clock(s.at) }}</span>
+        }
+        <span class="spacer"></span>
+        <button type="button" class="btn primary" (click)="toQuestions()" [disabled]="current() !== null">
+          {{ ended() || !stopsLeft() ? 'Devam et →' : 'Videoyu bitirdim →' }}
+        </button>
+      </div>
+    }
+
+    @if (phase() === 'done') {
+      <section class="card vp-done">
+        <h2>{{ correctCount() === total() ? '🏆' : '✅' }} {{ correctCount() }} / {{ total() }} doğru</h2>
+        @if (reward(); as r) {
+          <p>+{{ r.xpGained }} XP{{ r.submitted ? ' · Sonucun öğretmenine gönderildi.' : '' }}{{ r.preview ? ' · Önizleme: kaydedilmedi.' : '' }}</p>
+        } @else {
+          <p class="muted">Kaydediliyor…</p>
+        }
+        @for (m of mistakes(); track m.n) {
+          <div class="vp-miss">
+            <b>{{ m.n }}. {{ m.prompt }}</b>
+            <span>Senin cevabın: {{ m.given }} · Doğru: <b>{{ m.right }}</b></span>
+            @if (m.explanation) { <small>{{ m.explanation }}</small> }
+          </div>
+        }
+        <a routerLink="/panel" class="btn primary">Panele dön</a>
+      </section>
+    }
   </div>
-} @else {
-  <app-quiz [customQuestions]="questions()" [customTitle]="assignment().title" [customSubject]="assignment().subject" [assignment]="ref()" backLink="/panel" />
 }
+
+<ng-template #qcard let-q>
+  <div class="vp-q card">
+    <strong>{{ q.prompt }}</strong>
+    <div class="vp-opts">
+      @for (o of q.options; track $index; let k = $index) {
+        <button type="button" class="vp-opt" (click)="choose(k)" [disabled]="chosen() !== null"
+          [class.right]="chosen() !== null && k === q.correctIndex" [class.wrong]="chosen() === k && k !== q.correctIndex">
+          <b>{{ letters[k] }}</b> {{ o }}
+        </button>
+      }
+    </div>
+    @if (chosen() !== null) {
+      <p class="vp-fb" [class.ok]="chosen() === q.correctIndex">
+        {{ chosen() === q.correctIndex ? '🎉 Doğru!' : '❌ Yanlış. Doğru cevap: ' + q.options[q.correctIndex] }}
+        @if (q.explanation) { <br /><small>{{ q.explanation }}</small> }
+      </p>
+      <button type="button" class="btn primary" (click)="next()">{{ phase() === 'after' ? 'Sonraki →' : '▶ Videoya devam' }}</button>
+    }
+  </div>
+</ng-template>

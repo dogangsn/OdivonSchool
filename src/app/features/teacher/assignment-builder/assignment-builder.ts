@@ -1,4 +1,4 @@
-import { Component, computed, inject, signal } from '@angular/core';
+import { Component, DestroyRef, ElementRef, computed, effect, inject, signal, viewChild } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -7,8 +7,8 @@ import { AuthService } from '../../../core/services/auth';
 import { ClassroomService } from '../../../core/services/classroom';
 import { WRITTEN_DRAFT_KEY } from '../../../core/services/teacher-assistant';
 import { QuizItem, SUBJECTS, WrittenPrompt } from '../../../models/classroom';
-import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
-import { VIDEO_MAX_QUESTIONS, cleanQuizItem, embedUrl, parseYouTube, validateVideoQuiz } from '../../../core/video';
+import { VIDEO_MAX_QUESTIONS, cleanQuizItem, clockText, parseClock, parseYouTube, validateVideoQuiz } from '../../../core/video';
+import { YtPlayer, createPlayer } from '../../../core/youtube-player';
 import { WRITTEN_MAX_PROMPTS, WRITTEN_MAX_TOTAL, evenPoints, totalPoints, validatePrompts } from '../../../core/written';
 
 type Tur = 'yazili' | 'video';
@@ -25,7 +25,6 @@ export class AssignmentBuilder {
   private router = inject(Router);
   private auth = inject(AuthService);
   private classroomSvc = inject(ClassroomService);
-  private sanitizer = inject(DomSanitizer);
 
   readonly subjects = SUBJECTS;
   readonly maxPrompts = WRITTEN_MAX_PROMPTS;
@@ -50,12 +49,23 @@ export class AssignmentBuilder {
   // --- video ---
   videoUrl = signal('');
   video = computed(() => parseYouTube(this.videoUrl()));
-  /** Only a URL built from a validated 11-char id reaches the iframe. */
-  embed = computed<SafeResourceUrl | null>(() => {
-    const v = this.video();
-    const url = v ? embedUrl(v) : '';
-    return url ? this.sanitizer.bypassSecurityTrustResourceUrl(url) : null;
-  });
+  /** Preview player: lets the teacher pin a question to the moment on screen. */
+  private previewHost = viewChild<ElementRef<HTMLElement>>('preview');
+  private player: YtPlayer | null = null;
+  private playerFor = '';
+  playerError = signal(false);
+  /** Per question: "m:ss" when the video pauses for it, '' = after the video. */
+  stopTexts = signal<string[]>(['']);
+  stopErrors = computed(() =>
+    this.stopTexts().map((t) => {
+      if (!t.trim()) return '';
+      const s = parseClock(t);
+      const start = this.video()?.start ?? 0;
+      if (s === null) return 'Zamanı dk:sn olarak yazın (ör. 1:30).';
+      if (s <= start) return 'Videonun başlangıcından sonra bir an seçin.';
+      return '';
+    })
+  );
   items = signal<QuizItem[]>([{ prompt: '', options: ['', '', '', ''], correctIndex: 0, explanation: '' }]);
 
   patchItem(i: number, p: Partial<QuizItem>) {
@@ -64,16 +74,57 @@ export class AssignmentBuilder {
   setOpt(i: number, k: number, v: string) {
     this.patchItem(i, { options: this.items()[i].options.map((o, j) => (j === k ? v : o)) });
   }
-  addItem() {
-    if (this.items().length < VIDEO_MAX_QUESTIONS)
-      this.items.update((l) => [...l, { prompt: '', options: ['', '', '', ''], correctIndex: 0, explanation: '' }]);
+  addItem(at = '') {
+    if (this.items().length >= VIDEO_MAX_QUESTIONS) return;
+    this.items.update((l) => [...l, { prompt: '', options: ['', '', '', ''], correctIndex: 0, explanation: '' }]);
+    this.stopTexts.update((l) => [...l, at]);
   }
   removeItem(i: number) {
     this.items.update((l) => l.filter((_, j) => j !== i));
+    this.stopTexts.update((l) => l.filter((_, j) => j !== i));
+  }
+  setStop(i: number, v: string) {
+    this.stopTexts.update((l) => l.map((x, j) => (j === i ? v : x)));
+  }
+  private nowText(): string | null {
+    const p = this.player;
+    if (!p) return null;
+    p.pauseVideo();
+    return clockText(p.getCurrentTime());
+  }
+  /** Pins question i to the moment the preview is showing. */
+  stopHere(i: number) {
+    const t = this.nowText();
+    if (t) this.setStop(i, t);
+  }
+  /** Pauses the preview and adds a new question at that moment. */
+  addAtNow() {
+    const t = this.nowText();
+    const last = this.items().length - 1;
+    // reuse an untouched first question
+    if (last === 0 && !this.items()[0].prompt.trim() && !this.stopTexts()[0]) this.setStop(0, t ?? '');
+    else this.addItem(t ?? '');
   }
   saving = signal(false);
 
   constructor() {
+    effect(() => {
+      const host = this.previewHost();
+      const v = this.video();
+      if (!host || !v) return;
+      const key = `${v.id}@${v.start}`;
+      if (key === this.playerFor) return;
+      this.playerFor = key;
+      this.player?.destroy();
+      this.player = null;
+      createPlayer(host.nativeElement, v.id, v.start)
+        .then((p) => {
+          if (this.playerFor === key) this.player = p;
+          else p.destroy();
+        })
+        .catch(() => this.playerError.set(true));
+    });
+    inject(DestroyRef).onDestroy(() => this.player?.destroy());
     if (this.route.snapshot.queryParamMap.get('taslak')) {
       try {
         const d = JSON.parse(sessionStorage.getItem(WRITTEN_DRAFT_KEY) || 'null');
@@ -115,6 +166,7 @@ export class AssignmentBuilder {
   async saveVideo() {
     const items = this.items();
     const errs = validateVideoQuiz(this.video(), items);
+    this.stopErrors().forEach((e, i) => e && errs.push(`${i + 1}. soru: ${e}`));
     if (!this.classId) errs.unshift('Bir sınıf seçin.');
     if (!this.title.trim()) errs.unshift('Ödeve bir başlık verin.');
     this.errors.set(errs);
@@ -129,6 +181,7 @@ export class AssignmentBuilder {
         dueAt: this.dueDate ? new Date(`${this.dueDate}T23:59:00`).getTime() : null,
         video: { id: v.id, start: v.start },
         quizItems: items.map(cleanQuizItem),
+        videoStops: this.stopTexts().map((t) => parseClock(t) ?? 0),
       });
       this.router.navigate(['/ogretmen/sinif', this.classId], { queryParams: { sekme: 'odevler' } });
     } catch (err: any) {

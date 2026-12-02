@@ -1,4 +1,4 @@
-import { cleanQuizItem, embedUrl, parseTime, parseYouTube, validateVideoQuiz } from './video';
+import { cleanQuizItem, clockText, dueStop, embedUrl, parseClock, parseTime, parseYouTube, validateVideoQuiz, videoPlan } from './video';
 
 describe('video', () => {
   it('parses YouTube links', () => {
@@ -20,5 +20,29 @@ describe('video', () => {
     expect(validateVideoQuiz({ id: 'dQw4w9WgXcQ', start: 0 }, [q])).toEqual([]);
     expect(validateVideoQuiz(null, []).length).toBe(2);
     expect(cleanQuizItem(q)).toEqual({ prompt: 'Videoda ne anlatıldı?', options: ['A', 'C'], correctIndex: 1, explanation: '' });
+  });
+});
+
+describe('videoda duran sorular', () => {
+  it('reads and writes clock times', () => {
+    expect(parseClock('1:30')).toBe(90);
+    expect(parseClock('1:02:03')).toBe(3723);
+    expect(parseClock('75')).toBe(75);
+    expect(parseClock('1:75')).toBeNull();
+    expect(parseClock('')).toBeNull();
+    expect(clockText(90)).toBe('1:30');
+    expect(clockText(3723)).toBe('1:02:03');
+  });
+
+  it('splits stops from after-video questions and finds the due one', () => {
+    const plan = videoPlan(4, [120, 0, 30, 5], 10);
+    expect(plan.stops).toEqual([{ at: 30, index: 2 }, { at: 120, index: 0 }]);
+    expect(plan.after).toEqual([1, 3]);
+    expect(dueStop(plan, 20, new Set())).toBeNull();
+    expect(dueStop(plan, 31, new Set())).toEqual({ at: 30, index: 2 });
+    // jumping ahead still stops at the first unanswered question
+    expect(dueStop(plan, 200, new Set())).toEqual({ at: 30, index: 2 });
+    expect(dueStop(plan, 200, new Set([2]))).toEqual({ at: 120, index: 0 });
+    expect(dueStop(plan, 200, new Set([0, 2]))).toBeNull();
   });
 });

@@ -8,7 +8,7 @@
       }
       @if (tur === 'video') {
         <h1>🎬 Video ödevi</h1>
-        <p class="t-sub">Bir YouTube videosu seçin ve altına sorular ekleyin. Öğrenci videoyu izler, sonra soruları çözer; puanı not defterine geçer.</p>
+        <p class="t-sub">Bir YouTube videosu seçin ve sorular ekleyin. Soruya bir an verirseniz video o anda durur ve öğrenci cevaplamadan ileri saramaz; zamanı boş sorular video bitince sorulur. Puan not defterine geçer.</p>
       } @else {
         <h1>✍️ Yazılı cevaplı ödev</h1>
         <p class="t-sub">
@@ -55,9 +55,14 @@
   <section class="card ab-video">
     <label for="ab-url">YouTube bağlantısı</label>
     <input id="ab-url" [ngModel]="videoUrl()" (ngModelChange)="videoUrl.set($event)" placeholder="https://www.youtube.com/watch?v=…  (başlangıç için &t=1m30s ekleyebilirsiniz)" />
-    @if (embed(); as e) {
-      <div class="ab-frame"><iframe [src]="e" title="Video önizleme" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+    @if (video()) {
+      <div class="ab-frame"><div #preview class="ab-host"></div></div>
       @if (video()!.start) { <small class="muted">Video {{ video()!.start }}. saniyeden başlayacak.</small> }
+      @if (playerError()) { <small class="err">Önizleme yüklenemedi; soru zamanlarını elle yazabilirsiniz.</small> }
+      <div class="ab-stop-bar">
+        <button type="button" class="btn sm primary" (click)="addAtNow()" [disabled]="items().length >= maxVideoQ">⏸️ Videoyu burada durdur, soru ekle</button>
+        <small class="muted">Videoyu oynatın, soru sormak istediğiniz anda bu düğmeye basın. Zamanı boş bırakılan sorular video bitince sorulur.</small>
+      </div>
     } @else if (videoUrl().trim()) {
       <small class="err">Bu bağlantıdan video bulunamadı.</small>
     }
@@ -68,9 +73,15 @@
       <section class="card ab-q">
         <div class="ab-q-head">
           <b>{{ i + 1 }}. soru</b>
+          <label class="ab-stop">
+            ⏸️ Durma anı
+            <input class="stop-at" [ngModel]="stopTexts()[i]" (ngModelChange)="setStop(i, $event)" placeholder="video sonu" maxlength="8" />
+          </label>
+          @if (video()) { <button type="button" class="btn sm ghost" (click)="stopHere(i)" title="Önizlemedeki anı al">Şu an</button> }
           <span class="spacer"></span>
           @if (items().length > 1) { <button type="button" class="btn sm outline" (click)="removeItem(i)" aria-label="Sil">🗑️</button> }
         </div>
+        @if (stopErrors()[i]) { <small class="err">{{ stopErrors()[i] }}</small> }
         <textarea rows="2" maxlength="500" [ngModel]="q.prompt" (ngModelChange)="patchItem(i, { prompt: $event })" placeholder="Örn. Videoda suyun kaynama sıcaklığı kaç derece olarak söylendi?"></textarea>
         @for (o of q.options; track $index; let k = $index) {
           <div class="ab-opt">
