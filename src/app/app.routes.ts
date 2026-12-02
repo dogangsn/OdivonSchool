@@ -109,6 +109,10 @@ export const routes: Routes = [
   { path: 'araclar/kac-ders-kaldi', loadComponent: () => import('./features/tools/lessons-left/lessons-left').then(m => m.LessonsLeft) },
   { path: 'araclar/grup', loadComponent: () => import('./features/tools/group-maker/group-maker').then(m => m.GroupMaker) },
   { path: 'araclar/kelime-avi', loadComponent: () => import('./features/tools/word-search-maker/word-search-maker').then(m => m.WordSearchMaker) },
+  { path: 'araclar/ses-olcer', loadComponent: () => import('./features/tools/noise-meter/noise-meter').then(m => m.NoiseMeter) },
+  { path: 'araclar/rastgele-ogrenci', loadComponent: () => import('./features/tools/random-student/random-student').then(m => m.RandomStudent) },
+  { path: 'araclar/trafik-isigi', loadComponent: () => import('./features/tools/traffic-light/traffic-light').then(m => m.TrafficLight) },
+  { path: 'araclar/beyaz-tahta', loadComponent: () => import('./features/tools/whiteboard/whiteboard').then(m => m.Whiteboard) },
   { path: 'araclar/goz-jimnastigi', loadComponent: () => import('./features/tools/eye-gym/eye-gym').then(m => m.EyeGym) },
   {
     path: 'okuma-kurdu',

@@ -1,0 +1,30 @@
+<div class="tool-page container wide animate-fade-in">
+  <div class="tool-topbar">
+    <a routerLink="/araclar" class="tool-back">← Araçlar</a>
+    <h1>🚦 Trafik Işığı</h1>
+    <button type="button" class="btn sm outline" (click)="editing.set(!editing())">✏️ Yazıları düzenle</button>
+    <button type="button" class="btn sm outline" (click)="fullscreen()">⛶ Tam ekran</button>
+  </div>
+
+  <div class="tool-stage tl-stage" #stage>
+    <div class="tl-box">
+      @for (c of colors; track c; let i = $index) {
+        <button type="button" class="tl-lamp" [class]="c" [class.on]="on() === i" (click)="on.set($any(i))" [attr.aria-pressed]="on() === i" [attr.aria-label]="labels()[i]"></button>
+      }
+    </div>
+    <div class="tl-text" [class]="colors[on()]">
+      <span>{{ emoji[on()] }}</span>
+      <strong>{{ labels()[on()] }}</strong>
+    </div>
+    <small class="tool-muted">Işığa tıklayın ya da klavyede 1, 2, 3'e basın.</small>
+  </div>
+
+  @if (editing()) {
+    <div class="card tool-box tl-edit">
+      @for (c of colors; track c; let i = $index) {
+        <label><span class="dot" [class]="c"></span><input [value]="labels()[i]" (input)="setLabel(i, $any($event.target).value)" maxlength="60" /></label>
+      }
+      <button type="button" class="btn sm ghost" (click)="resetLabels()">Varsayılana dön</button>
+    </div>
+  }
+</div>

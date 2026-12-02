@@ -1,0 +1,40 @@
+<div class="tool-page container wide animate-fade-in">
+  <div class="tool-topbar">
+    <a routerLink="/araclar" class="tool-back">← Araçlar</a>
+    <h1>🖍️ Beyaz Tahta</h1>
+    <button type="button" class="btn sm outline" (click)="fullscreen()">⛶ Tam ekran</button>
+  </div>
+
+  <div class="wb" #stage>
+    <div class="wb-bar">
+      @for (c of colors; track c) {
+        <button type="button" class="wb-color" [style.background]="c" [class.on]="!erase() && color() === c" (click)="pickColor(c)" [attr.aria-label]="'Renk ' + c"></button>
+      }
+      <span class="sep"></span>
+      @for (s of sizes; track s) {
+        <button type="button" class="wb-size" [class.on]="size() === s" (click)="size.set(s)" [attr.aria-label]="'Kalınlık ' + s"><i [style.width.px]="s + 2" [style.height.px]="s + 2"></i></button>
+      }
+      <span class="sep"></span>
+      <button type="button" class="wb-btn" [class.on]="erase()" (click)="erase.set(!erase())" title="Silgi">🧽</button>
+      <button type="button" class="wb-btn" (click)="undo()" title="Geri al (Ctrl+Z)">↶</button>
+      <button type="button" class="wb-btn" (click)="redoOne()" title="Yinele">↷</button>
+      <button type="button" class="wb-btn" (click)="clear()" title="Temizle">🗑️</button>
+      <span class="sep"></span>
+      <select class="wb-bg" [value]="bg()" (change)="bg.set($any($event.target).value)" aria-label="Zemin">
+        <option value="bos">Boş</option>
+        <option value="kareli">Kareli</option>
+        <option value="cizgili">Çizgili</option>
+        <option value="nokta">Noktalı</option>
+      </select>
+      <span class="spacer"></span>
+      <button type="button" class="wb-btn" (click)="goPage(page() - 1)" [disabled]="page() === 0">‹</button>
+      <span class="wb-page">{{ page() + 1 }} / {{ pages().length }}</span>
+      <button type="button" class="wb-btn" (click)="goPage(page() + 1)" [disabled]="page() >= pages().length - 1">›</button>
+      <button type="button" class="wb-btn" (click)="addPage()" title="Yeni sayfa">＋</button>
+      <button type="button" class="wb-btn" (click)="download()" title="PNG indir">⬇️</button>
+    </div>
+    <div class="wb-surface" [class]="'bg-' + bg()">
+      <canvas #canvas (pointerdown)="down($event)" (pointermove)="move($event)" (pointerup)="up()" (pointercancel)="up()" (lostpointercapture)="up()"></canvas>
+    </div>
+  </div>
+</div>

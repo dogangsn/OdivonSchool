@@ -1,0 +1,50 @@
+<div class="tool-page container wide animate-fade-in">
+  <div class="tool-topbar">
+    <a routerLink="/araclar" class="tool-back">← Araçlar</a>
+    <h1>🎯 Rastgele Öğrenci</h1>
+    <button type="button" class="btn sm outline" (click)="fullscreen()">⛶ Tam ekran</button>
+  </div>
+
+  <div class="tool-layout">
+    <div class="tool-stage rs-stage" #stage>
+      @if (!names().length) {
+        <div class="tool-empty"><span>📋</span><p>Sağdaki listeye öğrenci adlarını yazın ya da sınıfınızdan alın.</p></div>
+      } @else {
+        <div class="rs-cards" [class.rolling]="rolling()">
+          @for (n of shown(); track $index) {
+            <div class="rs-card">{{ n }}</div>
+          } @empty {
+            <div class="rs-card muted">?</div>
+          }
+        </div>
+        <button type="button" class="btn primary lg" (click)="roll()" [disabled]="rolling()">🎲 {{ count() > 1 ? count() + ' öğrenci seç' : 'Öğrenci seç' }}</button>
+        <small class="tool-muted">
+          @if (noRepeat()) { Bu turda sırası gelmeyen: <b>{{ left() }}</b> / {{ names().length }} }
+          @if (newRound()) { · Herkes seçildi, yeni tur başladı 🔄 }
+        </small>
+      }
+    </div>
+
+    <div class="tool-side">
+      <app-class-list-editor [(names)]="names" />
+      <div class="card tool-box">
+        <label class="tool-check"><input type="checkbox" [checked]="noRepeat()" (change)="noRepeat.set(!noRepeat())" /> Herkes seçilmeden tekrar etme</label>
+        <div class="rs-count">
+          <span class="tool-muted">Aynı anda:</span>
+          @for (n of [1, 2, 3, 4]; track n) {
+            <button type="button" class="chip" [class.active]="count() === n" (click)="count.set(n)">{{ n }}</button>
+          }
+        </div>
+        <button type="button" class="btn sm outline" (click)="restart()">↺ Turu baştan başlat</button>
+      </div>
+      @if (state().history.length) {
+        <div class="card tool-box">
+          <strong>Son seçilenler</strong>
+          <ol class="rs-hist">
+            @for (h of state().history.slice(0, 12); track $index) { <li>{{ h }}</li> }
+          </ol>
+        </div>
+      }
+    </div>
+  </div>
+</div>

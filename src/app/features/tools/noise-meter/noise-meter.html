@@ -1,0 +1,47 @@
+<div class="tool-page container wide animate-fade-in">
+  <div class="tool-topbar">
+    <a routerLink="/araclar" class="tool-back">← Araçlar</a>
+    <h1>🔊 Ses Ölçer</h1>
+    <button type="button" class="btn sm outline" (click)="fullscreen()">⛶ Tam ekran</button>
+  </div>
+
+  <div class="tool-stage nm-stage" #stage [class]="'z-' + zone()">
+    @if (!running()) {
+      <div class="nm-start">
+        <span class="nm-face">🤫</span>
+        <p>Tahtaya yansıtın, mikrofonu açın: sınıfın ses düzeyi canlı görünsün. Sınır aşılınca uyarır, sessiz geçen her dakika bir yıldız kazandırır.</p>
+        <button type="button" class="btn primary lg" (click)="start()">🎤 Mikrofonu aç</button>
+        @if (error()) { <p class="t-alert danger">{{ error() }}</p> }
+        <small class="tool-muted">Ses kaydedilmez, hiçbir yere gönderilmez; yalnızca anlık düzey ölçülür.</small>
+      </div>
+    } @else {
+      <span class="nm-face big">{{ face() }}</span>
+      <strong class="nm-label">{{ label() }}</strong>
+      <div class="nm-meter" role="meter" aria-label="Ses düzeyi" [attr.aria-valuenow]="level()" aria-valuemin="0" aria-valuemax="100">
+        <div class="nm-fill" [style.width.%]="level()"></div>
+        <div class="nm-limit" [style.left.%]="limit()" title="Sınır"></div>
+      </div>
+      <div class="nm-stats">
+        <span>⭐ <b>{{ stars() }}</b></span>
+        <span>🤫 Sessiz: <b>{{ quietText() }}</b></span>
+        <span>⚠️ Uyarı: <b>{{ overCount() }}</b></span>
+      </div>
+      <div class="nm-next"><div [style.width.%]="nextStarPct()"></div></div>
+      <small class="tool-muted">Bir sonraki yıldıza</small>
+    }
+  </div>
+
+  <div class="card tool-box nm-settings">
+    <label>Sınır: <b>{{ limit() }}</b>
+      <input type="range" min="20" max="95" [value]="limit()" (input)="setLimit(+$any($event.target).value)" />
+    </label>
+    <label>Hassasiyet
+      <input type="range" min="0.5" max="4" step="0.1" [value]="sensitivity()" (input)="sensitivity.set(+$any($event.target).value)" />
+    </label>
+    <label class="tool-check"><input type="checkbox" [checked]="beep()" (change)="beep.set(!beep())" /> Sınır aşılınca sesli uyar</label>
+    <div class="nm-btns">
+      <button type="button" class="btn sm outline" (click)="resetStats()">Yıldızları sıfırla</button>
+      @if (running()) { <button type="button" class="btn sm outline" (click)="stop()">⏹ Mikrofonu kapat</button> }
+    </div>
+  </div>
+</div>
