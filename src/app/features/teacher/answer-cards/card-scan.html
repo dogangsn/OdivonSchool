@@ -1,0 +1,111 @@
+<div class="cs container animate-fade-in">
+  <div class="cs-head">
+    <div>
+      <a [routerLink]="['/ogretmen/sinif', classId]">← {{ cls()?.name || 'Sınıf' }}</a>
+      <h1>🃏 Kartla anlık cevap</h1>
+      <p class="muted">Soruyu sorun, öğrenciler cevap harfini üste getirip kartı kaldırsın. Telefonun arka kamerasıyla sınıfı yavaşça tarayın; okunan her kart yeşil çerçeveyle işaretlenir. Öğrencilerin telefonuna gerek yok.</p>
+    </div>
+    <a class="btn outline" [routerLink]="['/ogretmen/sinif', classId, 'cevap-kartlari']">🖨️ Kartları yazdır</a>
+  </div>
+
+  @if (members().length && !withCards()) {
+    <p class="t-alert">Bu sınıf için henüz kart basılmamış. Önce <a [routerLink]="['/ogretmen/sinif', classId, 'cevap-kartlari']">kartları yazdırın</a>; numaralar orada verilir.</p>
+  }
+
+  <section class="card cs-q">
+    <input class="cs-question" [(ngModel)]="question" maxlength="300" placeholder="Soru (isteğe bağlı), örn. 3/4 ile 6/8 eşit midir?" />
+    <div class="cs-correct">
+      <span>Doğru cevap</span>
+      @for (s of sides; track s) {
+        <button type="button" [class.on]="correct() === s" (click)="correct.set(correct() === s ? '' : s)">{{ s }}</button>
+      }
+    </div>
+  </section>
+
+  <div class="cs-main">
+    <section class="card cs-cam">
+      @if (running()) {
+        <div class="cs-frame">
+          <video #video playsinline muted></video>
+          <canvas #overlay></canvas>
+        </div>
+        <div class="cs-cam-bar">
+          <b>{{ count() }} / {{ withCards() || members().length }}</b> cevap
+          <span class="spacer"></span>
+          <button type="button" class="btn sm outline" (click)="stop()">⏹ Kamerayı kapat</button>
+        </div>
+      } @else {
+        <div class="cs-start">
+          <button type="button" class="btn primary lg" (click)="start()">📷 Taramayı başlat</button>
+          <label class="btn outline">🖼️ Fotoğraf yükle<input type="file" accept="image/*" capture="environment" (change)="onPhoto($event)" hidden /></label>
+          @if (camError()) { <p class="t-alert danger">{{ camError() }}</p> }
+          <small class="muted">İpucu: 3-6 metreden, kartlar kadraja dik girecek şekilde tarayın. Işığa karşı tutmayın.</small>
+        </div>
+      }
+      @if (notice()) { <p class="t-alert success">{{ notice() }}</p> }
+      @if (unknown().length) {
+        <p class="muted small">Sınıfta kayıtlı olmayan kart numaraları: {{ unknown().join(', ') }}</p>
+      }
+    </section>
+
+    <section class="card cs-side">
+      <div class="cs-side-head">
+        <strong>Sonuçlar</strong>
+        <label class="small"><input type="checkbox" [checked]="reveal()" (change)="reveal.set(!reveal())" /> Cevapları göster</label>
+      </div>
+      @if (reveal()) {
+        <div class="cs-bars">
+          @for (s of sides; track s) {
+            <div class="cs-bar" [class.right]="correct() === s">
+              <span>{{ s }}</span>
+              <div class="track"><div class="fill" [style.width.%]="(counts()[s] / maxCount()) * 100"></div></div>
+              <b>{{ counts()[s] }}</b>
+            </div>
+          }
+          @if (correct() && count()) {
+            <p class="small">Doğru: <b>{{ rightCount() }}</b> / {{ count() }} (%{{ ((rightCount() / count()) * 100).toFixed(0) }})</p>
+          }
+        </div>
+      }
+      <div class="cs-roster">
+        @for (r of roster(); track r.m.uid) {
+          @let a = answerOf(r.m.uid);
+          <button type="button" class="cs-st" [class.got]="a" [class.ok]="reveal() && a && correct() === a" [class.bad]="reveal() && a && correct() && correct() !== a"
+            (click)="a && clearOne(r.m.uid)" [title]="a ? 'Cevabı sil' : ''">
+            <span class="no">{{ r.card ?? '–' }}</span>
+            <span class="nm">{{ r.m.displayName }}</span>
+            <span class="an">{{ a ? (reveal() ? a : '✓') : '' }}</span>
+          </button>
+        }
+      </div>
+      <div class="cs-actions">
+        <button type="button" class="btn sm ghost" (click)="reset()" [disabled]="!count()">Sıfırla</button>
+        <button type="button" class="btn sm primary" (click)="saveRound()" [disabled]="busy() || !count()">💾 Kaydet, sıradaki soru</button>
+      </div>
+    </section>
+  </div>
+
+  @if (rounds().length) {
+    <section class="card cs-hist">
+      <div class="cs-side-head">
+        <strong>Bu sınıftaki kart soruları</strong>
+        <button type="button" class="btn sm outline" (click)="downloadCsv()">⬇️ Excel (CSV)</button>
+      </div>
+      <table class="t-table">
+        <thead><tr><th>Tarih</th><th>Soru</th><th>Doğru</th><th>Cevap</th><th>Başarı</th></tr></thead>
+        <tbody>
+          @for (r of rounds(); track r.id) {
+            @let sc = roundScore(r);
+            <tr>
+              <td>{{ r.createdAt | date: 'd MMM HH:mm' }}</td>
+              <td>{{ r.question || '—' }}</td>
+              <td>{{ r.correct || '—' }}</td>
+              <td>{{ sc.n }}</td>
+              <td>{{ sc.pct === null ? '—' : '%' + sc.pct }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </section>
+  }
+</div>

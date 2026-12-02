@@ -879,6 +879,26 @@ service cloud.firestore {
           request.resource.data.updatedAt is int;
       }
 
+      // Kartla anlık cevap: card numbers per student and finished rounds. Teacher only.
+      match /cards/{docId} {
+        allow read, delete: if isClassTeacher(classId) || isAdmin();
+        allow create, update: if isClassTeacher(classId) && docId == 'map' &&
+          request.resource.data.keys().hasOnly(['assign', 'updatedAt']) &&
+          request.resource.data.assign is map && request.resource.data.assign.size() <= 60 &&
+          request.resource.data.updatedAt is int;
+      }
+
+      match /cardRounds/{roundId} {
+        allow read, delete: if isClassTeacher(classId) || isAdmin();
+        allow create: if isClassTeacher(classId) &&
+          request.resource.data.keys().hasOnly(['id', 'question', 'correct', 'answers', 'createdAt']) &&
+          request.resource.data.id == roundId &&
+          request.resource.data.question is string && request.resource.data.question.size() <= 300 &&
+          request.resource.data.correct in ['', 'A', 'B', 'C', 'D'] &&
+          request.resource.data.answers is map && request.resource.data.answers.size() <= 60 &&
+          request.resource.data.createdAt is int;
+      }
+
       match /grades/{columnId} {
         allow read, delete: if isClassTeacher(classId) || isAdmin();
         allow create, update: if isClassTeacher(classId) &&

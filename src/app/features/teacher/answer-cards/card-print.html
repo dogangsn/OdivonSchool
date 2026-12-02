@@ -1,0 +1,44 @@
+<div class="cp container">
+  <div class="cp-head no-print">
+    <div>
+      <a [routerLink]="['/ogretmen/sinif', classId]">← {{ cls()?.name || 'Sınıf' }}</a>
+      <h1>🃏 Cevap kartları</h1>
+      <p class="muted">
+        Her öğrencinin kendi numaralı kartı var. Öğrenci cevabı olan harfi <b>üste</b> getirip kartı kaldırır; siz
+        <a [routerLink]="['/ogretmen/sinif', classId, 'kart-tara']">Kartla cevap</a> ekranından telefonla sınıfı tararsınız.
+        Kartları kalın kağıda basın, katlamayın. Numaralar kaydedilir; yeniden yazdırınca herkesin kartı aynı kalır.
+      </p>
+    </div>
+    <div class="cp-actions">
+      <label><input type="checkbox" [checked]="blank()" (change)="blank.set(!blank())" /> İsimsiz kartlar</label>
+      @if (blank()) {
+        <label>Adet <input type="number" min="1" [max]="max" [value]="blankCount()" (change)="blankCount.set(+$any($event.target).value || 1)" /></label>
+      }
+      <button type="button" class="btn primary" (click)="print()">🖨️ Yazdır</button>
+    </div>
+  </div>
+  @if (error()) { <p class="t-alert danger no-print">{{ error() }}</p> }
+  @if (overflow()) { <p class="t-alert danger no-print">Bir sınıfta en fazla {{ max }} kart olabilir; ilk {{ max }} öğrenciye kart basıldı.</p> }
+  @if (members() === undefined) {
+    <p class="muted">Yükleniyor…</p>
+  } @else if (!list().length) {
+    <p class="card t-empty">Sınıfta öğrenci yok. "İsimsiz kartlar" ile numaralı kart basabilirsiniz.</p>
+  }
+
+  <div class="cp-sheet">
+    @for (c of list(); track c.n) {
+      <svg class="cp-card" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <rect x="0.4" y="0.4" width="99.2" height="99.2" rx="4" fill="#fff" stroke="#cbd5e1" stroke-width="0.4" stroke-dasharray="1.5 1" />
+        @for (q of c.cells; track $index) {
+          <rect [attr.x]="q.x" [attr.y]="q.y" [attr.width]="cell + 0.05" [attr.height]="cell + 0.05" fill="#000" />
+        }
+        <text x="50" y="12" class="lt">A</text>
+        <text x="50" y="12" class="lt" transform="rotate(90 50 50)">B</text>
+        <text x="50" y="12" class="lt" transform="rotate(180 50 50)">C</text>
+        <text x="50" y="12" class="lt" transform="rotate(270 50 50)">D</text>
+        <text x="4" y="6" class="meta">{{ c.n }}</text>
+        @if (c.name) { <text x="96" y="96" class="meta name">{{ c.name }}</text> }
+      </svg>
+    }
+  </div>
+</div>

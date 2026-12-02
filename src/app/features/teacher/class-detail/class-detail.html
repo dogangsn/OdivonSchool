@@ -9,6 +9,7 @@
       <div class="t-head-actions">
         <button type="button" class="btn live-btn" (click)="openLive()">⚡ Canlı yarışma</button>
         <button type="button" class="btn duel-btn" (click)="openDuel()">⚔️ Karşılaşma kur</button>
+        <a class="btn outline" [routerLink]="['/ogretmen/sinif', classId, 'kart-tara']">🃏 Kartla cevap</a>
         <a class="btn outline" routerLink="/ogretmen/sinav/yeni" [queryParams]="{ sinif: classId }">📝 Sınav oluştur</a>
         <button type="button" class="btn primary" (click)="openDrawer()">+ Ödev ver</button>
       </div>

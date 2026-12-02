@@ -279,6 +279,16 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/print/paper-exam/paper-exam').then(m => m.PaperExam),
   },
   {
+    path: 'ogretmen/sinif/:classId/kart-tara',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/answer-cards/card-scan').then(m => m.CardScan),
+  },
+  {
+    path: 'ogretmen/sinif/:classId/cevap-kartlari',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/answer-cards/card-print').then(m => m.CardPrint),
+  },
+  {
     path: 'ogretmen/sinif/:classId/kartlar',
     canActivate: [teacherGuard],
     loadComponent: () =>
