@@ -1,0 +1,420 @@
+<ng-template #optik let-tests="tests" let-done="done">
+  <div class="optik" [class.done]="done">
+    <div class="optik-head">
+      <strong>{{ def?.name }} · Cevap kâğıdı</strong>
+      <span>Kitapçık türü: <b>A</b></span>
+    </div>
+    @for (t of tests; track t.id) {
+      <div class="optik-test">
+        <h4>{{ t.name }}</h4>
+        <div class="optik-rows" [style.--cols]="done && t.count > 20 ? 2 : 1">
+          @for (i of range(t.count); track i) {
+            <div class="orow" [class.marked-later]="flagged(t.id, i)">
+              <button type="button" class="num" (click)="goTo(t.id, i)" [disabled]="done || !paper()" [attr.aria-label]="t.name + ' ' + (i + 1) + '. soruya git'">{{ i + 1 }}</button>
+              @for (l of letters(); track l) {
+                <button
+                  type="button"
+                  class="bub"
+                  [class.on]="marked(t.id, i) === l"
+                  [class.right]="done && right(t.id, i) === l"
+                  [class.wrong]="done && marked(t.id, i) === l && right(t.id, i) && right(t.id, i) !== l"
+                  [disabled]="done"
+                  (click)="mark(t.id, i, l)"
+                  [attr.aria-label]="(i + 1) + '. soru ' + l"
+                >{{ l }}</button>
+              }
+            </div>
+          }
+        </div>
+      </div>
+    }
+  </div>
+</ng-template>
+
+<div class="sim" [class.running]="phase() === 'running'">
+  @if (toast()) { <div class="toast" role="status">{{ toast() }}</div> }
+
+  @switch (phase()) {
+    @case ('loading') {
+      <div class="container pad"><p class="muted">Sınav hazırlanıyor…</p></div>
+    }
+
+    @case ('missing') {
+      <div class="container pad">
+        <div class="card empty">
+          <h1>Bu sınav bulunamadı</h1>
+          <p><a routerLink="/lgs">LGS</a> ya da <a routerLink="/yks">YKS</a> sayfasından bir sınav seç.</p>
+        </div>
+      </div>
+    }
+
+    @case ('intro') {
+      <div class="container pad intro">
+        <a [routerLink]="backLink()" class="back">← {{ def!.name }}</a>
+        <div class="entry card">
+          <div class="entry-top">
+            <div>
+              <span class="org">{{ def!.id === 'lgs' ? 'T.C. Millî Eğitim Bakanlığı biçiminde' : 'ÖSYM biçiminde' }}</span>
+              <h1>{{ title() }}</h1>
+              <p class="long">{{ def!.long }}</p>
+            </div>
+            <div class="stamp">{{ def!.name }}</div>
+          </div>
+          <table class="plan">
+            <thead><tr><th>Oturum</th><th>Testler</th><th>Soru</th><th>Süre</th></tr></thead>
+            <tbody>
+              @for (s of def!.sessions; track s.id; let si = $index) {
+                <tr>
+                  <td><strong>{{ si + 1 }}. {{ s.name }}</strong></td>
+                  <td>@for (t of s.tests; track t.id; let last = $last) { {{ t.name }} ({{ t.count }})@if (!last) {, } }</td>
+                  <td>{{ totalIn(s.tests) }}</td>
+                  <td>{{ s.minutes }} dk</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+          @if (def!.breakMin && def!.sessions.length > 1) {
+            <p class="muted">Oturumlar arasında {{ def!.breakMin }} dakika ara vardır; istersen arayı kısaltıp ikinci oturuma hemen geçebilirsin.</p>
+          }
+          <h3>Sınav kuralları</h3>
+          <ul class="rules">
+            @for (r of def!.rules; track r) { <li>{{ r }}</li> }
+          </ul>
+
+          @if (past) {
+            <div class="note">
+              <strong>Çıkmış sınav modu.</strong>
+              Soru kitapçığı {{ def!.id === 'lgs' ? 'MEB’in' : 'ÖSYM’nin' }} resmî sitesinden açılır; soruların telif hakkı {{ def!.id === 'lgs' ? 'MEB’e' : 'ÖSYM’ye' }} aittir, Odivon soruları kopyalamaz.
+              Sen kitapçıktan çözüp cevaplarını buradaki optik forma işaretlersin; süre, oturum ve puanlama gerçek sınavdaki gibidir.
+              @if (keyedCount() === allTestsOf().length) {
+                <span class="ok">Cevap anahtarı hazır.</span>
+              } @else if (keyedCount()) {
+                <span class="part">{{ keyedCount() }}/{{ allTestsOf().length }} testin anahtarı hazır; diğerleri girilince puanın tamamlanır.</span>
+              } @else {
+                <span class="wait">Cevap anahtarı henüz girilmedi; çözebilirsin, puanın anahtar girilince hesaplanır.</span>
+              }
+              <div class="links">
+                @for (l of past.links; track l.url) {
+                  <a [href]="l.url" target="_blank" rel="noopener">📄 {{ l.label }}</a>
+                }
+              </div>
+            </div>
+          } @else {
+            <div class="note">
+              <strong>Odivon kitapçıklı deneme.</strong>
+              Sorular Odivon ekibinin {{ def!.name }} biçimine göre yazdığı özgün sorulardır. Soruyu kitapçıkta çöz, şıkka dokunarak optik forma işaretle.
+              Bir şıkkı elemek için yanındaki ✕’e, soruya sonra dönmek için 🚩’ye dokun.
+            </div>
+          }
+
+          <label class="ready">
+            <input type="checkbox" [ngModel]="ready()" (ngModelChange)="ready.set($event)" />
+            Telefon bildirimlerimi kapattım; masamda kalem, silgi ve müsvedde kâğıdı var. Hazırım.
+          </label>
+          <div class="row">
+            <button type="button" class="btn primary lg" [disabled]="!ready()" (click)="start()">
+              Sınavı başlat · {{ def!.sessions[0].minutes }} dakika
+            </button>
+            @if (isAdmin() && past) {
+              <button type="button" class="btn outline" (click)="openKeyEditor()">🔑 Cevap anahtarı</button>
+            }
+          </div>
+        </div>
+        <ng-container *ngTemplateOutlet="keyEditor"></ng-container>
+      </div>
+    }
+
+    @case ('break') {
+      <div class="container pad">
+        <div class="card break">
+          <span class="org">Ara</span>
+          <h1>{{ def!.sessions[sessionIndex() - 1].name }} bitti</h1>
+          <p>
+            {{ answeredIn(def!.sessions[sessionIndex() - 1].tests) }} / {{ totalIn(def!.sessions[sessionIndex() - 1].tests) }} soruyu işaretledin.
+            Sonuçlar tüm oturumlar bitince açıklanır.
+          </p>
+          @if (breakLeft() > 0) {
+            <div class="big-clock">{{ clock(breakLeft()) }}</div>
+            <p class="muted">Gerçek sınavda oturumlar arasında {{ def!.breakMin }} dakika ara vardır. Su iç, biraz yürü, dinlen.</p>
+          } @else {
+            <p class="muted">Ara bitti.</p>
+          }
+          <button type="button" class="btn primary lg" (click)="start()">
+            {{ session()!.name }} başlasın · {{ session()!.minutes }} dakika
+          </button>
+        </div>
+      </div>
+    }
+
+    @case ('running') {
+      <header class="topbar">
+        <div class="tb-title">
+          <strong>{{ title() }}</strong>
+          <span>{{ session()!.name }}</span>
+        </div>
+        <div class="tb-clock" [class.hot]="lastMinutes()" aria-live="off">
+          <small>Kalan süre</small>
+          <strong>{{ clock(remaining()) }}</strong>
+        </div>
+        <div class="tb-actions">
+          <span class="count">{{ answeredIn(sessionTests()) }}/{{ totalIn(sessionTests()) }}</span>
+          <button type="button" class="btn sm outline only-phone" (click)="sheetOpen.set(!sheetOpen())">📝 Optik form</button>
+          <button type="button" class="btn sm primary" (click)="endSession()">Oturumu bitir</button>
+        </div>
+      </header>
+
+      <div class="tests">
+        @for (t of sessionTests(); track t.id) {
+          <button type="button" [class.on]="currentTest()?.id === t.id" (click)="activeTest.set(t.id)">
+            {{ t.name }} <small>{{ answeredIn([t]) }}/{{ t.count }}</small>
+          </button>
+        }
+      </div>
+
+      <div class="desk">
+        <main class="booklet-wrap">
+          @if (paper(); as p) {
+            @if (currentTest(); as t) {
+              <article class="booklet">
+                <div class="page-head">
+                  <span>{{ def!.name }} · A</span>
+                  <strong>{{ upper(t.name) }} TESTİ</strong>
+                  <span>{{ title() }}</span>
+                </div>
+                <p class="test-note">
+                  Bu testte {{ t.count }} soru vardır. Cevaplarınızı cevap kâğıdının {{ t.name }} testi için ayrılan kısmına işaretleyiniz.
+                </p>
+                <div class="cols">
+                  @for (q of shown()[t.id]; track $index; let i = $index) {
+                    @if (partLabel(t, i); as part) { <h3 class="part">{{ part }}</h3> }
+                    <section class="q" [id]="'q-' + t.id + '-' + i" [class.flagged]="flagged(t.id, i)">
+                      <div class="q-top">
+                        <span class="qn">{{ i + 1 }}.</span>
+                        <button type="button" class="flag" [class.on]="flagged(t.id, i)" (click)="toggleFlag(t.id, i)" title="Sonra bak">🚩</button>
+                      </div>
+                      @if (q.text) { <div class="q-text" [innerHTML]="rich(q.text)"></div> }
+                      <p class="q-stem" [innerHTML]="rich(q.q)"></p>
+                      <ol class="opts">
+                        @for (o of q.options; track $index; let oi = $index) {
+                          <li
+                            [class.on]="marked(t.id, i) === letters()[oi]"
+                            [class.struck]="isStruck(t.id, i, letters()[oi])"
+                          >
+                            <button type="button" class="opt" (click)="mark(t.id, i, letters()[oi])">
+                              <span class="ol">{{ letters()[oi] }})</span>
+                              <span class="ot" [innerHTML]="rich(o)"></span>
+                            </button>
+                            <button type="button" class="x" (click)="strike(t.id, i, letters()[oi], $event)" title="Şıkkı ele">✕</button>
+                          </li>
+                        }
+                      </ol>
+                    </section>
+                  }
+                </div>
+                <div class="page-foot">
+                  {{ t.name }} testi bitti.
+                  @if (sessionTests().indexOf(t) < sessionTests().length - 1) {
+                    <button type="button" class="btn sm outline" (click)="activeTest.set(sessionTests()[sessionTests().indexOf(t) + 1].id); scrollTop()">Sonraki test →</button>
+                  } @else {
+                    Cevaplarını kontrol et, sonra oturumu bitir.
+                  }
+                </div>
+              </article>
+            }
+          } @else if (past) {
+            <div class="pdf-box">
+              <div class="pdf-bar">
+                @for (l of past.links; track l.url) {
+                  <a class="btn sm outline" [href]="l.url" target="_blank" rel="noopener">📄 {{ l.label }}</a>
+                }
+                @if (pdfUrl()) {
+                  <button type="button" class="btn sm" (click)="showPdf.set(!showPdf())">{{ showPdf() ? 'Kitapçığı gizle' : 'Kitapçığı burada göster' }}</button>
+                }
+              </div>
+              @if (pdfUrl() && showPdf()) {
+                <iframe class="pdf" [src]="pdfUrl()" title="Soru kitapçığı"></iframe>
+                <p class="muted small">Kitapçık görünmüyorsa yukarıdaki bağlantıdan yeni sekmede aç. Telefonda kitapçığı kâğıda basmak ya da başka bir ekranda açmak en rahatıdır.</p>
+              } @else if (!pdfUrl()) {
+                <div class="card how">
+                  <h3>Kitapçığı aç</h3>
+                  <p>
+                    {{ def!.name }} kitapçığını ÖSYM’nin resmî sayfasından aç (yeni sekmede). Soruları kitapçıktan çöz, cevaplarını sağdaki
+                    optik forma işaretle. Süre işliyor.
+                  </p>
+                </div>
+              }
+            </div>
+          }
+        </main>
+
+        <aside class="sheet-col" [class.open]="sheetOpen()">
+          <div class="sheet-close only-phone">
+            <strong>Optik form</strong>
+            <button type="button" class="btn sm outline" (click)="sheetOpen.set(false)">Kapat</button>
+          </div>
+          <ng-container *ngTemplateOutlet="optik; context: { tests: sessionTests(), done: false }"></ng-container>
+        </aside>
+      </div>
+    }
+
+    @case ('done') {
+      <div class="container pad done">
+        <a [routerLink]="backLink()" class="back">← {{ def!.name }}</a>
+        <header class="res-head">
+          <span class="org">Sonuç belgesi</span>
+          <h1>{{ title() }}</h1>
+        </header>
+
+        @if (!results().length) {
+          <div class="card">
+            <h2>Cevap anahtarı bekleniyor</h2>
+            <p class="muted">İşaretlerin kaydedildi. Cevap anahtarı girildiğinde bu sayfayı açınca netin ve puan tahminin görünecek.</p>
+          </div>
+        } @else {
+          <section class="card">
+            <div class="totals">
+              <div><strong>{{ totals().net }}</strong><span>toplam net</span></div>
+              <div><strong class="c">{{ totals().correct }}</strong><span>doğru</span></div>
+              <div><strong class="w">{{ totals().wrong }}</strong><span>yanlış</span></div>
+              <div><strong>{{ totals().blank }}</strong><span>boş</span></div>
+            </div>
+
+            @if (estimate(); as e) {
+              @if (e.kind === 'lgs') {
+                <div class="score">
+                  <div><small>Tahmini LGS puanı</small><strong>{{ e.score }}</strong></div>
+                  <div><small>Tahmini yüzdelik dilim</small><strong>%{{ e.percentile }}</strong></div>
+                </div>
+                @if (!e.complete) { <p class="muted">Bazı testlerin anahtarı olmadığı için puan eksik hesaplandı.</p> }
+              } @else {
+                @if (e.needTyt) {
+                  <p class="muted">Puanını hesaplamak için TYT netlerin de gerekir. Önce bir TYT denemesi çöz; son TYT netlerin buraya otomatik eklenir.</p>
+                } @else {
+                  @if (e.tytLow) { <p class="muted">Son TYT puanın 150’nin altında; ÖSYM bu durumda {{ def!.name }} puanı hesaplamaz.</p> }
+                  <div class="score">
+                    @for (row of e.rows; track row.type) {
+                      <div>
+                        <small>{{ row.type }} puanı (tahmini)</small>
+                        <strong>{{ row.raw }}</strong>
+                        <em>OBP ile {{ row.withObp }} · sıralama ≈ {{ fmtRank(row.rank) }}</em>
+                      </div>
+                    }
+                  </div>
+                  @if (def!.id !== 'tyt') { <p class="muted small">AYT/YDT puanı, son TYT denemendeki netlerle birlikte hesaplandı.</p> }
+                  <label class="obp">
+                    Diploma notun (50-100):
+                    <input type="number" min="50" max="100" step="0.01" [ngModel]="diploma()" (ngModelChange)="setDiploma($event)" />
+                    <span>OBP katkısı: {{ diploma() ? (diploma()! * 0.6).toFixed(2) : '0' }} puan</span>
+                  </label>
+                }
+              }
+              <p class="muted small">
+                Puan ve sıralama tahminidir: {{ def!.id === 'lgs' ? 'MEB' : 'ÖSYM' }} gerçek puanı o yılki tüm adayların ortalaması ve standart sapmasıyla hesaplar.
+                Katsayılar son yılların sonuçlarından türetilmiş yaklaşık değerlerdir.
+              </p>
+            }
+
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Test</th><th>Soru</th><th>D</th><th>Y</th><th>B</th><th>Net</th></tr></thead>
+                <tbody>
+                  @for (r of results(); track r.id) {
+                    <tr class="main"><td>{{ r.name }}</td><td>{{ r.count }}</td><td class="c">{{ r.correct }}</td><td class="w">{{ r.wrong }}</td><td>{{ r.blank }}</td><td><strong>{{ r.net }}</strong></td></tr>
+                    @for (p of r.parts; track p.name) {
+                      <tr class="sub"><td>↳ {{ p.name }}</td><td>{{ p.correct + p.wrong + p.blank }}</td><td class="c">{{ p.correct }}</td><td class="w">{{ p.wrong }}</td><td>{{ p.blank }}</td><td>{{ p.net }}</td></tr>
+                    }
+                  }
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          @if (paper()) {
+            <section class="card review">
+              <div class="rev-head">
+                <h2>Soruların çözümü</h2>
+                <div class="seg">
+                  <button type="button" [class.on]="reviewFilter() === 'wrong'" (click)="reviewFilter.set('wrong')">Yanlış ve boşlar</button>
+                  <button type="button" [class.on]="reviewFilter() === 'all'" (click)="reviewFilter.set('all')">Tümü</button>
+                </div>
+              </div>
+              @for (t of allTestsOf(); track t.id) {
+                <details>
+                  <summary>{{ t.name }} <small>{{ reviewItems(t).length }} soru</small></summary>
+                  @for (it of reviewItems(t); track it.i) {
+                    <div class="rv" [class.ok]="it.given === it.q.answer" [class.bad]="it.given && it.given !== it.q.answer">
+                      <div class="rv-head">
+                        <strong>{{ it.i + 1 }}.</strong>
+                        <span>Cevabın: <b>{{ it.given || 'boş' }}</b> · Doğru: <b>{{ it.q.answer }}</b></span>
+                      </div>
+                      @if (it.q.text) { <div class="q-text" [innerHTML]="rich(it.q.text)"></div> }
+                      <p class="q-stem" [innerHTML]="rich(it.q.q)"></p>
+                      <ol class="opts ro">
+                        @for (o of it.q.options; track $index; let oi = $index) {
+                          <li [class.right]="letters()[oi] === it.q.answer" [class.mine]="letters()[oi] === it.given">
+                            <span class="ol">{{ letters()[oi] }})</span> <span [innerHTML]="rich(o)"></span>
+                          </li>
+                        }
+                      </ol>
+                      @if (it.q.ex) { <p class="ex"><strong>Çözüm:</strong> <span [innerHTML]="rich(it.q.ex)"></span></p> }
+                    </div>
+                  }
+                </details>
+              }
+            </section>
+          } @else {
+            <section class="card">
+              <h2>Yanlışların</h2>
+              @for (r of results(); track r.id) {
+                @if (r.mistakes.length) {
+                  <p class="mist"><strong>{{ r.name }}:</strong>
+                    @for (m of r.mistakes; track m.n) { <span>{{ m.n }}. soru ({{ m.given }} → {{ m.right }})</span> }
+                  </p>
+                }
+              }
+              <p class="muted">Yanlış ve boş bıraktığın soruları kitapçıkta yeniden çöz; konusunu <a routerLink="/defter-notlari">defter notlarından</a> ya da <a routerLink="/tekrar">akıllı tekrardan</a> pekiştir.</p>
+            </section>
+          }
+        }
+
+        <section class="card">
+          <h2>Cevap kâğıdın</h2>
+          <p class="muted small">Yeşil halka doğru cevabı, kırmızı senin yanlış işaretini gösterir.</p>
+          <ng-container *ngTemplateOutlet="optik; context: { tests: allTestsOf(), done: true }"></ng-container>
+        </section>
+
+        <div class="row">
+          <button type="button" class="btn outline" (click)="restart()">Denemeyi sıfırla ve yeniden çöz</button>
+          <a class="btn primary" [routerLink]="backLink()">Başka bir sınav seç</a>
+          @if (isAdmin() && past) {
+            <button type="button" class="btn outline" (click)="openKeyEditor()">🔑 Cevap anahtarı</button>
+          }
+        </div>
+        <ng-container *ngTemplateOutlet="keyEditor"></ng-container>
+      </div>
+    }
+  }
+</div>
+
+<ng-template #keyEditor>
+  @if (editKey()) {
+    <section class="card keyed">
+      <h2>{{ title() }} cevap anahtarı (A kitapçığı)</h2>
+      <p class="muted">Resmî cevap anahtarından her test için harfleri sırayla yazın. “ABCD…”, “a b c d” ya da “1-A 2-B” biçimleri kabul edilir. Yalnızca harfler saklanır.</p>
+      <div class="key-grid">
+        @for (t of allTestsOf(); track t.id) {
+          <label>
+            <span>{{ t.name }} ({{ t.count }})</span>
+            <input type="text" [ngModel]="keyDraft()[t.id]" (ngModelChange)="setDraft(t.id, $event)"
+                   [class.bad]="draftOk(t) === false" [class.good]="draftOk(t) === true" autocomplete="off" />
+          </label>
+        }
+      </div>
+      @if (keyMsg()) { <p class="err">{{ keyMsg() }}</p> }
+      <div class="row">
+        <button type="button" class="btn outline" (click)="editKey.set(false)">Vazgeç</button>
+        <button type="button" class="btn primary" (click)="saveKey()">Kaydet</button>
+      </div>
+    </section>
+  }
+</ng-template>

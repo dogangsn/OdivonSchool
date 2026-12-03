@@ -1,3 +1,4 @@
+import type { MinikProgress } from '../minik';
 import { Injectable, inject } from '@angular/core';
 import {
   Firestore,
@@ -107,6 +108,16 @@ export class ParentService {
   async unlinkChild(parentUid: string, childUid: string) {
     await deleteDoc(doc(this.firestore, `users/${childUid}/parents/${parentUid}`)).catch(() => {});
     await deleteDoc(doc(this.firestore, `users/${parentUid}/children/${childUid}`));
+  }
+
+  /** Minik (okul öncesi) progress of a linked child, or null. */
+  async childMinik(childUid: string): Promise<MinikProgress | null> {
+    try {
+      const s = await getDoc(doc(this.firestore, `users/${childUid}/minik/progress`));
+      return s.exists() ? (s.data() as MinikProgress) : null;
+    } catch {
+      return null;
+    }
   }
 
   /** Everything the veli paneli shows for one child (last 14 days of activity). */

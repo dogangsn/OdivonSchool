@@ -32,6 +32,12 @@ describe('nav-config', () => {
     expect(ids(user({ grade: 7, gradeLevel: 'ortaokul' }))).not.toContain('oyunlar');
   });
 
+  it('okul öncesi çocuğa sade menü verir', () => {
+    const m = user({ gradeLevel: 'okuloncesi' as AppUser['gradeLevel'] });
+    expect(homePath(m)).toBe('/minik');
+    expect(ids(m)).not.toContain('ogren');
+  });
+
   it('bir grupta aynı bağlantı iki kez yer almaz', () => {
     for (const u of [null, user({}), user({ role: 'teacher' }), user({ role: 'parent' })]) {
       for (const g of buildNav(u)) {

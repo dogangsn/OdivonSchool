@@ -1,3 +1,4 @@
+import type { EducationLevel } from '../../models/test-category';
 import { Injectable, inject } from '@angular/core';
 import {
   Firestore,
@@ -138,9 +139,10 @@ export class FirestoreService {
     uid: string,
     updates: {
       displayName?: string;
-      gradeLevel?: 'ilkokul' | 'ortaokul' | 'lise' | 'kpss';
+      gradeLevel?: EducationLevel;
       grade?: number | null;
       gradeYear?: number;
+      preschoolAge?: 4 | 5 | null;
     }
   ): Promise<void> {
     const ref = doc(this.firestore, `users/${uid}`);

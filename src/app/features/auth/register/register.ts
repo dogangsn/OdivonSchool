@@ -21,6 +21,7 @@ export class Register {
 
   readonly gradeChoices = SIGNUP_GRADES;
   readonly levelGroups: { level: EducationLevel; title: string; icon: string }[] = [
+    { level: 'okuloncesi', title: 'Okul öncesi (Minik)', icon: '🧸' },
     { level: 'ilkokul', title: 'İlkokul', icon: '🌱' },
     { level: 'ortaokul', title: 'Ortaokul', icon: '🎒' },
     { level: 'lise', title: 'Lise', icon: '🏛️' },
@@ -69,6 +70,7 @@ export class Register {
       return { role: 'parent', gradeLevel: 'ilkokul', grade: null };
     }
     const grade = this.grade() ?? 0;
+    if (grade < 0) return { role: 'student', gradeLevel: 'okuloncesi', grade: null, preschoolAge: grade === -4 ? 4 : 5 };
     return {
       role: 'student',
       gradeLevel: grade === 0 ? 'kpss' : levelForGrade(grade),

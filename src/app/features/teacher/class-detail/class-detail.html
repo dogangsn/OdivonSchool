@@ -4,7 +4,7 @@
       <div>
         <a routerLink="/ogretmen" class="t-crumb">← Sınıflarım</a>
         <h1>{{ c.name }}</h1>
-        <p class="t-sub">{{ c.grade ? c.grade + '. sınıf' : 'Karma sınıf' }} · {{ members().length }} öğrenci</p>
+        <p class="t-sub">{{ c.preschool ? 'Okul öncesi' : c.grade ? c.grade + '. sınıf' : 'Karma sınıf' }} · {{ members().length }} öğrenci</p>
       </div>
       <div class="t-head-actions">
         <button type="button" class="btn live-btn" (click)="openLive()">⚡ Canlı yarışma</button>
@@ -42,7 +42,7 @@
       <div class="code-actions">
         <button type="button" class="btn sm" (click)="copyCode()">{{ copied() ? '✓ Kopyalandı' : '📋 Kopyala' }}</button>
         <button type="button" class="btn sm outline" (click)="regenerateCode()">🔄 Kodu yenile</button>
-        @if (c.grade < 12) {
+        @if (c.grade < 12 && (c.grade >= 1 || c.preschool)) {
           <button type="button" class="btn sm outline" (click)="promoteClass()" title="Sınıfın sınıf düzeyini bir artırır; öğrenciler ve geçmiş kayıtlar yerinde kalır">🎓 Yeni ders yılına taşı</button>
         }
         <button type="button" class="btn sm outline" (click)="toggleArchive()">{{ c.archived ? '📂 Arşivden çıkar' : '🗄️ Arşivle' }}</button>

@@ -1,3 +1,5 @@
+import { MINIK_ACTIVITIES, MinikActivity, emptyProgress, weeklySummary } from '../../core/minik';
+import { localDay } from '../../games/scoring';
 import { Component, computed, effect, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -27,6 +29,15 @@ interface ChildView {
   due: number;
   weak: { code: string; text: string; pct: number; topic: string }[];
   tips: string[];
+  minik: MinikView | null;
+}
+
+interface MinikView {
+  minutes: number;
+  activeDays: number;
+  stars: number;
+  suggest: MinikActivity;
+  acts: { a: MinikActivity; played: number; best: number }[];
 }
 
 /** /veli — veli paneli: bağlı çocukların haftalık özeti. */
@@ -74,7 +85,7 @@ export class ParentHome {
   }
 
   private emptyView(link: ChildLink): ChildView {
-    return { link, loading: true, error: null, data: null, week: null, premium: false, level: 1, streak: 0, due: 0, weak: [], tips: [] };
+    return { link, loading: true, error: null, data: null, week: null, premium: false, level: 1, streak: 0, due: 0, weak: [], tips: [], minik: null };
   }
 
   private setView(uid: string, v: ChildView) {
@@ -90,6 +101,22 @@ export class ParentHome {
           ...this.emptyView(link),
           loading: false,
           error: 'Bu hesaba artık erişim yok. Çocuğunuz bağlantıyı kaldırmış olabilir.',
+        });
+        return;
+      }
+      if (data.user.gradeLevel === 'okuloncesi') {
+        const p = (await this.parents.childMinik(link.childUid)) ?? emptyProgress();
+        const s = weeklySummary(p, localDay(new Date()));
+        this.setView(link.childUid, {
+          ...this.emptyView(link),
+          loading: false,
+          data,
+          premium: hasPremium(data.user),
+          minik: {
+            ...s,
+            stars: p.stars,
+            acts: MINIK_ACTIVITIES.map((a) => ({ a, played: p.acts[a.id]?.played ?? 0, best: p.acts[a.id]?.best ?? 0 })),
+          },
         });
         return;
       }
@@ -110,6 +137,7 @@ export class ParentHome {
         due,
         weak,
         tips: parentTips(week, weakStats, due),
+        minik: null,
       });
     } catch (err) {
       console.error('[ParentHome] load failed:', err);

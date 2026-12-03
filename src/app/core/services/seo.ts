@@ -59,13 +59,21 @@ const PAGES: Record<string, PageSeo> = {
   '/evraklar': { title: 'Öğretmen Evrakları', description: 'Yıllık planlar ve öğretmenlerin ihtiyaç duyduğu evraklar tek yerde.' },
   '/okuma': { title: 'Sesli Okuma', description: 'Sınıf düzeyine uygun metinlerle sesli okuma, okuma hızı ve anlama çalışması.' },
   '/okuma/gunun-okumasi': { title: 'Günün Okuması', description: 'Her gün yeni, kısa bir okuma metni ve anlama soruları.' },
+  '/minik': {
+    title: 'Minik — Okul Öncesi Eğitici Oyunlar (4-6 Yaş)',
+    description: 'Okul öncesi çocuklar için sesli, reklamsız eğitici oyunlar: sayma, renkler, şekiller, örüntü, sesler ve çizgi takibi. Günlük süre sınırı ve veli köşesi.',
+  },
   '/canlandirmalar': {
     title: '3B Canlandırmalar',
     description: 'Güneş Sistemi, mevsimler, hücre, geometrik cisimler ve atom modelini üç boyutlu, etkileşimli incele.',
   },
   '/lgs': {
     title: 'LGS Hazırlık ve Çıkmış Sorular',
-    description: 'LGS çıkmış soru kitapçıkları (2018-2025), online optik form, net ve ağırlıklı net hesaplama, 8. sınıf konu testleri.',
+    description: 'LGS sınav simülasyonu: gerçek süre ve oturumlarla kitapçıklı deneme, çıkmış sorular (2018-2026), optik form, net ve tahmini LGS puanı.',
+  },
+  '/yks': {
+    title: 'YKS Sınav Simülasyonu (TYT, AYT, YDT)',
+    description: 'TYT, AYT ve YDT’yi gerçek süre, kitapçık ve cevap kâğıdıyla çöz; net, tahmini puan ve başarı sırası. Çıkmış YKS sınavları için optik form.',
   },
   '/kvkk': { title: 'KVKK Aydınlatma Metni', description: 'OdivonSchool kişisel verilerin korunması aydınlatma metni: işlenen veriler, amaçlar, aktarım ve haklarınız.' },
   '/gizlilik': { title: 'Gizlilik Politikası', description: 'OdivonSchool web ve mobil uygulama gizlilik politikası: toplanan bilgiler, izinler, çocukların gizliliği.' },
@@ -77,7 +85,7 @@ const PAGES: Record<string, PageSeo> = {
 
 /** Personal, per-session or admin pages: kept out of search results. */
 const NOINDEX_PREFIXES = [
-  '/panel', '/ogretmen', '/okul', '/veli', '/deneme', '/program', '/soru-coz', '/test/', '/oyun/', '/canli/', '/duello', '/odev/',
+  '/panel', '/sinav/', '/ogretmen', '/okul', '/veli', '/deneme', '/program', '/soru-coz', '/test/', '/oyun/', '/canli/', '/duello', '/odev/',
   '/odeme', '/tekrar', '/eposta-dogrula', '/defter-notlari/notlarim',
 ];
 

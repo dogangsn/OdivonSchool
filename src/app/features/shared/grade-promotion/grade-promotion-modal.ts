@@ -38,7 +38,7 @@ const LATER_KEY = 'odivon.gradePromotion.later';
         <div class="gp-card">
           <div class="gp-icon" aria-hidden="true">🎒</div>
           <h2 id="gp-title">{{ yearLabel }} ders yılı başladı!</h2>
-          <p>Kaçıncı sınıftasın? Testler, notlar ve öneriler yeni sınıfına göre ayarlansın.</p>
+          <p>{{ minik() ? 'Minik’imiz bu yıl hangi grupta? Etkinlikler ona göre ayarlansın.' : 'Kaçıncı sınıftasın? Testler, notlar ve öneriler yeni sınıfına göre ayarlansın.' }}</p>
           <div class="gp-choices">
             @for (c of choices(); track c.label) {
               <button type="button" class="btn" [class.primary]="c.primary" [class.outline]="!c.primary"
@@ -77,6 +77,7 @@ export class GradePromotionModal {
   done = signal<string | null>(null);
   lgs = signal(false);
 
+  minik = computed(() => this.user()?.gradeLevel === 'okuloncesi');
   show = computed(() => !this.postponed() && needsPromotion(this.user()));
   choices = computed(() => {
     const u = this.user();
@@ -93,7 +94,9 @@ export class GradePromotionModal {
       const from = u.grade ?? 0;
       this.lgs.set(c.grade === 8);
       this.done.set(
-        c.grade === from
+        c.gradeLevel === 'okuloncesi'
+          ? 'Tamam! Minik etkinlikleri yeni yaş grubuna göre ayarlandı.'
+          : c.grade === from
           ? `Tamam, ${from}. sınıf içerikleriyle devam ediyoruz.`
           : levelChangeMessage(from, c.grade) ?? `${c.grade}. sınıfa hoş geldin! İçerikler yeni sınıfına göre ayarlandı.`
       );

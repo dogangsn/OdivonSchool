@@ -1,3 +1,4 @@
+import type { EducationLevel } from '../../../models/test-category';
 import { schoolYearOf } from '../../../core/grade-promotion';
 import { Component, inject, signal, effect, computed } from '@angular/core';
 import { FormsModule } from '@angular/forms';
@@ -33,8 +34,9 @@ export class Profile {
   planLabel = computed(() => PLANS[effectivePlan(this.appUser())].label);
 
   displayName = signal('');
-  gradeLevel = signal<'ilkokul' | 'ortaokul' | 'lise' | 'kpss'>('ortaokul');
+  gradeLevel = signal<EducationLevel>('ortaokul');
   grade = signal<number | null>(null);
+  preschoolAge = signal<4 | 5>(5);
   gradeOptions = computed(() => LEVEL_GRADES[this.gradeLevel()]);
 
   isSaving = signal(false);
@@ -66,11 +68,12 @@ export class Profile {
           this.gradeLevel.set(user.gradeLevel);
         }
         this.grade.set(user.grade ?? null);
+        if (user.preschoolAge) this.preschoolAge.set(user.preschoolAge);
       }
     });
   }
 
-  setGradeLevel(level: 'ilkokul' | 'ortaokul' | 'lise' | 'kpss') {
+  setGradeLevel(level: EducationLevel) {
     this.gradeLevel.set(level);
     const g = this.grade();
     if (g !== null && !LEVEL_GRADES[level].includes(g)) this.grade.set(null);
@@ -92,7 +95,8 @@ export class Profile {
       await this.firestoreSvc.updateUserProfile(user.uid, {
         displayName: trimmedName,
         gradeLevel: this.gradeLevel(),
-        grade: this.grade(),
+        grade: this.gradeLevel() === 'okuloncesi' ? null : this.grade(),
+        preschoolAge: this.gradeLevel() === 'okuloncesi' ? this.preschoolAge() : null,
         gradeYear: schoolYearOf(Date.now()),
       });
       this.saveMessage.set({ type: 'success', text: 'Profil bilgileriniz başarıyla güncellendi.' });

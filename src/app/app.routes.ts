@@ -170,10 +170,15 @@ export const routes: Routes = [
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/home/teacher-home').then(m => m.TeacherHome),
   },
+  // Minik (okul öncesi): public, progress is saved for a signed-in child.
+  { path: 'minik', loadComponent: () => import('./features/minik/minik-home').then(m => m.MinikHome) },
+  { path: 'minik/:id', loadComponent: () => import('./features/minik/minik-play').then(m => m.MinikPlay) },
   { path: 'canlandirmalar', loadComponent: () => import('./features/animations3d/anim-list').then(m => m.AnimList) },
   { path: 'canlandirma/:slug', loadComponent: () => import('./features/animations3d/anim-page').then(m => m.AnimPage) },
   { path: 'lgs', loadComponent: () => import('./features/lgs/lgs-page').then(m => m.LgsPage) },
-  { path: 'lgs/:year', loadComponent: () => import('./features/lgs/lgs-sheet').then(m => m.LgsSheet) },
+  { path: 'lgs/:year', redirectTo: 'sinav/lgs/:year' },
+  { path: 'yks', loadComponent: () => import('./features/exam-sim/yks-page').then(m => m.YksPage) },
+  { path: 'sinav/:exam/:paper', loadComponent: () => import('./features/exam-sim/exam-sim').then(m => m.ExamSim) },
   {
     path: 'simulasyonlar',
     loadComponent: () => import('./features/simulations/sim-list').then(m => m.SimList),

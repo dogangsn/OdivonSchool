@@ -1,5 +1,5 @@
 import type { AppUser } from '../../models/user';
-import { canPlayGames, isParent, isStudent, isTeacher } from '../../models/user';
+import { canPlayGames, isMinik, isParent, isStudent, isTeacher } from '../../models/user';
 import type { NavIconName } from './nav-icons';
 
 /**
@@ -38,6 +38,7 @@ export function homePath(user: Viewer): string {
   if (!user) return '/';
   if (isTeacher(user)) return '/ogretmen';
   if (isParent(user)) return '/veli';
+  if (isMinik(user)) return '/minik';
   return '/panel/anasayfa';
 }
 
@@ -47,6 +48,8 @@ export function buildNav(user: Viewer): NavGroup[] {
   const student = isStudent(user);
   const teacher = isTeacher(user) || user?.role === 'admin';
   const parent = isParent(user);
+  /** Okul öncesi çocuk: sade menü (Panel = /minik, Keşfet). */
+  const minik = isMinik(user);
   const groups: NavGroup[] = [];
 
   if (!guest) {
@@ -79,7 +82,7 @@ export function buildNav(user: Viewer): NavGroup[] {
     });
   }
 
-  if (!parent) {
+  if (!parent && !minik) {
     const learn: NavItem[] = [
       {
         label: 'Test çöz',
@@ -98,7 +101,10 @@ export function buildNav(user: Viewer): NavGroup[] {
         { label: 'Fotoğrafla soru sor', desc: 'Takıldığın soruyu çek', path: '/soru-coz', icon: 'camera' },
       );
     }
-    learn.push({ label: 'LGS çıkmış sorular', desc: 'Yıllara göre + optik form', path: '/lgs', icon: 'target' });
+    learn.push(
+      { label: 'LGS çıkmış sorular', desc: 'Gerçek süreyle, optik formla', path: '/lgs', icon: 'target' },
+      { label: 'YKS simülasyonu', desc: 'TYT/AYT oturumları, net ve puan', path: '/yks', icon: 'clipboard' },
+    );
     if (student) {
       learn.push({ label: 'Geçmişim', desc: 'Çözdüğün testler ve sonuçlar', path: '/panel/gecmis', icon: 'clock' });
     }
@@ -110,6 +116,7 @@ export function buildNav(user: Viewer): NavGroup[] {
     { label: 'Kütüphane', desc: 'Ders kitapları ve okuma', path: '/kutuphane', icon: 'book' },
     { label: 'Sesli okuma', desc: 'Oku, hızını ve doğruluğunu ölç', path: '/okuma', icon: 'mic' },
     { label: 'Okuma Kurdu', desc: 'Kitap oku, rozet kazan', path: '/okuma-kurdu', icon: 'bookmark' },
+    { label: 'Minik (okul öncesi)', desc: '4-6 yaş için oyunlu etkinlikler', path: '/minik', icon: 'sparkles' },
   ];
   if (!parent) {
     explore.push(
@@ -123,7 +130,7 @@ export function buildNav(user: Viewer): NavGroup[] {
     groups.push({ id: 'oyunlar', label: 'Oyunlar', icon: 'gamepad', path: '/oyunlar', tone: 'games' });
   }
 
-  if (!parent) {
+  if (!parent && !minik) {
     const tools: NavItem[] = [
       { label: 'Beyaz tahta', desc: 'Çok sayfalı çizim tahtası', path: '/araclar/beyaz-tahta', icon: 'pen' },
       { label: 'Geri sayım', desc: 'Etkinlik ve sınav süresi', path: '/araclar/geri-sayim', icon: 'timer' },

@@ -1,26 +1,29 @@
 import { Component, OnInit, inject, signal } from '@angular/core';
+import { DatePipe } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { LGS_SESSIONS, LGS_SUBJECTS, LGS_YEARS, MAX_WEIGHTED_NET, NEXT_LGS_DATE, WRONG_PER_CORRECT, daysUntil, keyedSubjects } from '../../core/lgs';
-import { LgsService } from '../../core/services/lgs';
+import { LGS_SESSIONS, LGS_SUBJECTS, MAX_WEIGHTED_NET, NEXT_LGS_DATE, WRONG_PER_CORRECT, daysUntil } from '../../core/lgs';
+import { EXAMS, ORIGINAL_PAPERS, keyedTests, pastPapers } from '../../core/central-exam';
+import { CentralExamService } from '../../core/services/central-exam';
 
 /** /lgs — LGS hazırlık: sınav biçimi, çıkmış soru kitapçıkları, optik formla çözme. */
 @Component({
   selector: 'app-lgs-page',
-  imports: [RouterLink],
+  imports: [RouterLink, DatePipe],
   template: `
     <div class="container lgs">
       <header class="hero">
         <span class="badge">🎯 8. sınıf · LGS</span>
         <h1>LGS hazırlık</h1>
         <p>
-          MEB’in yayımladığı çıkmış soru kitapçıklarını aç, cevaplarını optik forma işaretle; netini, ağırlıklı netini ve
-          yanlış yaptığın soruları hemen gör. Sonra eksik konularını haftalık deneme ve çalışma programıyla kapat.
+          LGS’yi gerçek sınav gibi yaşa: iki oturum, gerçek süre, aradaki 45 dakikalık mola, kitapçık ve optik form. Sınav bitince
+          netini, tahmini LGS puanını ve yüzdelik dilimini gör. Çıkmış sınavları MEB’in resmî kitapçığıyla aynı koşullarda çöz.
         </p>
         @if (daysLeft !== null) {
           <div class="countdown"><strong>{{ daysLeft }}</strong> gün kaldı</div>
         }
         <div class="cta">
-          <a class="btn primary" [routerLink]="['/lgs', years[0].year]">{{ years[0].year }} sorularını çöz</a>
+          <a class="btn primary" routerLink="/sinav/lgs/odivon-1">Kitapçıklı denemeye başla</a>
+          <a class="btn outline" [routerLink]="['/sinav', 'lgs', years[0].year]">{{ years[0].year }} LGS’yi gerçek sürede çöz</a>
           <a class="btn outline" routerLink="/deneme">Haftalık deneme</a>
           <a class="btn outline" routerLink="/program">Çalışma programım</a>
         </div>
@@ -48,8 +51,37 @@ import { LgsService } from '../../core/services/lgs';
       </section>
 
       <section class="card">
+        <h2>Kitapçıklı deneme</h2>
+        <p class="muted">
+          Odivon’un LGS biçiminde yazdığı özgün sorular. Kitapçık ekranda açılır; şıkka dokununca optik forma işlenir, şık eleyebilir,
+          soruyu sonraya bırakabilirsin. Sınav bitince her sorunun çözümü açılır.
+        </p>
+        <div class="papers">
+          @for (p of originals; track p.id) {
+            <a class="paper" [routerLink]="['/sinav', 'lgs', p.id]"><strong>{{ p.title }}</strong><small>{{ p.note }}</small></a>
+          }
+        </div>
+        @if (history.length) {
+          <h3 class="hist-h">Son denemelerin</h3>
+          <ul class="hist">
+            @for (h of history; track h.at) {
+              <li>
+                <a [routerLink]="['/sinav', 'lgs', h.paper]">{{ h.title }}</a>
+                <span>{{ h.at | date: 'd MMM HH:mm' }}</span>
+                <span>net <b>{{ h.totalNet }}</b></span>
+                @if (h.score) { <span>puan ≈ <b>{{ h.score }}</b></span> }
+              </li>
+            }
+          </ul>
+        }
+      </section>
+
+      <section class="card">
         <h2>Çıkmış sorular</h2>
-        <p class="muted">Kitapçıklar MEB’in resmî PDF dosyalarıdır ve yeni sekmede açılır. Optik formu telefonda, kitapçığı bilgisayarda ya da kâğıtta açabilirsin.</p>
+        <p class="muted">
+          Kitapçıklar MEB’in resmî PDF dosyalarıdır; soruların telif hakkı MEB’dedir, biz soruları kopyalamıyoruz. Simülasyonda kitapçık
+          bilgisayarda yan panelde açılır (telefonda yeni sekmede), cevaplarını optik forma işaretlersin, süre gerçek sınavdaki gibi işler.
+        </p>
         <div class="years">
           @for (y of years; track y.year) {
             <div class="year">
@@ -62,11 +94,9 @@ import { LgsService } from '../../core/services/lgs';
                 }
               </div>
               <div class="y-links">
-                <a [href]="y.sozelPdf" target="_blank" rel="noopener">📄 Sözel kitapçık</a>
-                <a [href]="y.sayisalPdf" target="_blank" rel="noopener">📄 Sayısal kitapçık</a>
-                @if (y.announcement) { <a [href]="y.announcement" target="_blank" rel="noopener">MEB duyurusu</a> }
+                @for (l of y.links; track l.url) { <a [href]="l.url" target="_blank" rel="noopener">📄 {{ l.label }}</a> }
               </div>
-              <a class="btn sm primary" [routerLink]="['/lgs', y.year]">Optik formla çöz</a>
+              <a class="btn sm primary" [routerLink]="['/sinav', 'lgs', y.year]">Sınav modunda çöz</a>
             </div>
           }
         </div>
@@ -110,14 +140,24 @@ import { LgsService } from '../../core/services/lgs';
     .part { background: #fef9c3; color: #854d0e; }
     .wait { background: #f1f5f9; color: #64748b; }
     .y-links { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 0.85rem; }
+    .papers { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+    .paper { display: grid; gap: 4px; border: 1px solid #e2e8f0; border-top: 4px solid #4f46e5; border-radius: 12px; padding: 12px; text-decoration: none; color: inherit; }
+    .paper:hover { border-color: #4f46e5; }
+    .paper small { color: #64748b; }
+    .hist-h { font-size: 0.95rem; margin: 14px 0 6px; }
+    .hist { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+    .hist li { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.86rem; padding: 6px 0; border-bottom: 1px dashed #e2e8f0; }
+    .hist li span { color: #64748b; }
     .tip-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
     .tip-grid a { padding: 10px 12px; border: 1px solid #e2e8f0; border-radius: 10px; text-decoration: none; color: inherit; font-weight: 600; font-size: 0.9rem; }
     .tip-grid a:hover { border-color: #6366f1; }
   `,
 })
 export class LgsPage implements OnInit {
-  private lgs = inject(LgsService);
-  readonly years = LGS_YEARS;
+  private exams = inject(CentralExamService);
+  readonly years = pastPapers('lgs');
+  readonly originals = ORIGINAL_PAPERS.filter((p) => p.exam === 'lgs');
+  readonly history = this.exams.history('lgs').slice(0, 5);
   readonly sessions = LGS_SESSIONS;
   readonly maxWeighted = MAX_WEIGHTED_NET;
   readonly wrongPer = WRONG_PER_CORRECT;
@@ -130,7 +170,7 @@ export class LgsPage implements OnInit {
 
   async ngOnInit() {
     const entries = await Promise.all(
-      this.years.map(async (y) => [y.year, keyedSubjects(await this.lgs.key(y.year).catch(() => null)).length] as const)
+      this.years.map(async (y) => [y.year, keyedTests(EXAMS.lgs, await this.exams.key('lgs', y.year).catch(() => null)).length] as const)
     );
     this.keyed.set(Object.fromEntries(entries));
   }

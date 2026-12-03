@@ -16,6 +16,8 @@ const STATIC = [
   ['/araclar', '0.8', 'monthly'],
   ['/simulasyonlar', '0.8', 'monthly'],
   ['/lgs', '0.9', 'monthly'],
+  ['/minik', '0.9', 'monthly'],
+  ['/yks', '0.9', 'monthly'],
   ['/canlandirmalar', '0.8', 'monthly'],
   ['/canlandirma/gunes-sistemi', '0.6', 'monthly'],
   ['/canlandirma/mevsimler', '0.6', 'monthly'],

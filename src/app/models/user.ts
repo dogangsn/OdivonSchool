@@ -16,6 +16,8 @@ export interface AppUser {
   grade?: number | null; // sınıf 1-12 (null/missing for KPSS)
   /** Ders yılı (başladığı yıl) the grade was chosen for; see core/grade-promotion.ts. */
   gradeYear?: number;
+  /** Minik (okul öncesi): 4 = 4-5 yaş grubu, 5 = 5-6 yaş (ana sınıfı). Only with gradeLevel 'okuloncesi'. */
+  preschoolAge?: 4 | 5 | null;
   createdAt: number; // epoch ms
   subscriptionId?: string;
   subscriptionStatus: 'active' | 'trial' | 'expired' | 'none';
@@ -77,6 +79,7 @@ export interface SignupProfile {
   role: SignupRole;
   gradeLevel: EducationLevel;
   grade: number | null;
+  preschoolAge?: 4 | 5;
   school?: string;
   branch?: string;
 }
@@ -91,8 +94,14 @@ export const GAMES_MAX_GRADE = 4;
 /** Guests, teachers and ilkokul students see the games; older students don't. */
 export function canPlayGames(user: Pick<AppUser, 'role' | 'grade' | 'gradeLevel'> | null | undefined): boolean {
   if (!user || !isStudent(user)) return true;
+  if (user.gradeLevel === 'okuloncesi') return false; // Minik has its own activities (/minik)
   if (user.grade) return user.grade <= GAMES_MAX_GRADE;
   return !user.gradeLevel || user.gradeLevel === 'ilkokul';
+}
+
+/** Minik (okul öncesi) student. */
+export function isMinik(user: Pick<AppUser, 'role' | 'gradeLevel'> | null | undefined): boolean {
+  return isStudent(user) && user!.gradeLevel === 'okuloncesi';
 }
 
 export function isTeacher(user: Pick<AppUser, 'role'> | null | undefined): boolean {
