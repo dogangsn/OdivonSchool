@@ -69,7 +69,11 @@ const PAGES: Record<string, PageSeo> = {
   },
   '/lgs': {
     title: 'LGS Hazırlık ve Çıkmış Sorular',
-    description: 'LGS çıkmış soru kitapçıkları (2018-2025), online optik form, net ve ağırlıklı net hesaplama, 8. sınıf konu testleri.',
+    description: 'LGS sınav simülasyonu: gerçek süre ve oturumlarla kitapçıklı deneme, çıkmış sorular (2018-2026), optik form, net ve tahmini LGS puanı.',
+  },
+  '/yks': {
+    title: 'YKS Sınav Simülasyonu (TYT, AYT, YDT)',
+    description: 'TYT, AYT ve YDT’yi gerçek süre, kitapçık ve cevap kâğıdıyla çöz; net, tahmini puan ve başarı sırası. Çıkmış YKS sınavları için optik form.',
   },
   '/kvkk': { title: 'KVKK Aydınlatma Metni', description: 'OdivonSchool kişisel verilerin korunması aydınlatma metni: işlenen veriler, amaçlar, aktarım ve haklarınız.' },
   '/gizlilik': { title: 'Gizlilik Politikası', description: 'OdivonSchool web ve mobil uygulama gizlilik politikası: toplanan bilgiler, izinler, çocukların gizliliği.' },
@@ -81,7 +85,7 @@ const PAGES: Record<string, PageSeo> = {
 
 /** Personal, per-session or admin pages: kept out of search results. */
 const NOINDEX_PREFIXES = [
-  '/panel', '/ogretmen', '/okul', '/veli', '/deneme', '/program', '/soru-coz', '/test/', '/oyun/', '/canli/', '/duello', '/odev/',
+  '/panel', '/sinav/', '/ogretmen', '/okul', '/veli', '/deneme', '/program', '/soru-coz', '/test/', '/oyun/', '/canli/', '/duello', '/odev/',
   '/odeme', '/tekrar', '/eposta-dogrula', '/defter-notlari/notlarim',
 ];
 
