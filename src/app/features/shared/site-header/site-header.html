@@ -1,0 +1,299 @@
+<header class="site-header">
+  <div class="sh-bar" [class.is-user]="!!user()">
+    <a [routerLink]="home()" class="sh-brand" aria-label="OdivonSchool ana sayfa">
+      <img src="logo.png" alt="" class="sh-brand-img" width="38" height="38" />
+      <span class="sh-brand-name">Odivon<span class="sh-brand-accent">School</span></span>
+    </a>
+
+    <!-- Masaüstü menü -->
+    <nav class="sh-nav" aria-label="Ana menü">
+      <ul class="sh-nav-list">
+        @for (g of groups(); track g.id) {
+          <li
+            class="sh-nav-item"
+            [class.tone-games]="g.tone === 'games'"
+            [class.tone-teacher]="g.tone === 'teacher'"
+            (mouseenter)="g.items ? hoverOpen(g.id) : null"
+            (mouseleave)="g.items ? hoverClose() : null"
+          >
+            @if (g.path) {
+              <a
+                [routerLink]="g.path"
+                routerLinkActive="is-active"
+                class="sh-link"
+                [routerLinkActiveOptions]="{ exact: g.path === '/' }"
+              >
+                <app-nav-icon [name]="g.icon" [size]="17" />
+                <span>{{ g.label }}</span>
+              </a>
+            } @else {
+              <button
+                type="button"
+                class="sh-link sh-trigger"
+                [class.is-active]="activeGroupId() === g.id"
+                [class.is-open]="openGroup() === g.id"
+                [attr.aria-expanded]="openGroup() === g.id"
+                [attr.aria-controls]="'nav-panel-' + g.id"
+                (click)="toggleGroup(g.id, $event)"
+                (keydown)="onTriggerKey(g.id, $event)"
+              >
+                <app-nav-icon [name]="g.icon" [size]="17" />
+                <span>{{ g.label }}</span>
+                <app-nav-icon name="chevron" [size]="14" class="sh-chev" />
+              </button>
+
+              @if (openGroup() === g.id) {
+                <div
+                  class="sh-panel"
+                  [class.wide]="(g.items?.length ?? 0) > 8"
+                  [id]="'nav-panel-' + g.id"
+                  (mouseenter)="cancelClose()"
+                >
+                  <ul class="sh-panel-grid">
+                    @for (it of g.items; track it.path) {
+                      <li>
+                        <a
+                          [routerLink]="it.path"
+                          routerLinkActive="is-active"
+                          [routerLinkActiveOptions]="{ exact: !!it.exact }"
+                          class="sh-panel-link"
+                        >
+                          <span class="sh-panel-ico"><app-nav-icon [name]="it.icon" [size]="18" /></span>
+                          <span class="sh-panel-text">
+                            <span class="sh-panel-label">
+                              {{ it.label }}
+                              @if (it.badge) {
+                                <em class="sh-badge">{{ it.badge }}</em>
+                              }
+                            </span>
+                            @if (it.desc) {
+                              <span class="sh-panel-desc">{{ it.desc }}</span>
+                            }
+                          </span>
+                        </a>
+                      </li>
+                    }
+                  </ul>
+                  @if (g.more) {
+                    <a [routerLink]="g.more.path" class="sh-panel-more">
+                      {{ g.more.label }} <app-nav-icon name="arrow" [size]="15" />
+                    </a>
+                  }
+                </div>
+              }
+            }
+          </li>
+        }
+      </ul>
+    </nav>
+
+    <!-- Sağ taraf -->
+    <div class="sh-actions">
+      <app-a11y-menu />
+
+      @if (user(); as u) {
+        @if (showBell()) {
+          <app-notification-bell />
+        }
+
+        <div class="sh-account">
+          <button
+            type="button"
+            class="sh-account-btn"
+            [class.is-open]="accountOpen()"
+            [attr.aria-expanded]="accountOpen()"
+            aria-haspopup="menu"
+            [attr.aria-label]="'Hesap menüsü: ' + (u.displayName || roleLabel(u.role))"
+            (click)="toggleAccount($event)"
+          >
+            @if (showAvatar()) {
+              <app-avatar [user]="u" [size]="34" />
+            } @else {
+              <span class="sh-initial">{{ initial(u) }}</span>
+            }
+            <span class="sh-account-text">
+              <span class="sh-account-name">{{ firstName(u) }}</span>
+              <span class="sh-account-role">{{ roleLabel(u.role) }}</span>
+            </span>
+            <app-nav-icon name="chevron" [size]="14" class="sh-chev" />
+          </button>
+
+          @if (accountOpen()) {
+            <div class="sh-account-menu" role="menu">
+              <div class="sh-account-head">
+                <strong>{{ u.displayName || 'Kullanıcı' }}</strong>
+                <span>{{ u.email }}</span>
+              </div>
+              @for (l of accountLinks(); track l.path) {
+                <a role="menuitem" [routerLink]="l.path" class="sh-menu-link">
+                  <app-nav-icon [name]="l.icon" [size]="17" />
+                  <span>{{ l.label }}</span>
+                </a>
+              }
+              @if (u.role === 'admin') {
+                <a role="menuitem" [href]="adminUrl" target="_blank" rel="noopener" class="sh-menu-link is-admin">
+                  <app-nav-icon name="shield" [size]="17" />
+                  <span>Yönetim paneli</span>
+                </a>
+              }
+              <button type="button" role="menuitem" class="sh-menu-link is-danger" (click)="doLogout()">
+                <app-nav-icon name="logout" [size]="17" />
+                <span>Çıkış yap</span>
+              </button>
+            </div>
+          }
+        </div>
+      } @else {
+        <a routerLink="/kategoriler" class="sh-quota" title="Üye olmadan çözebileceğin deneme testi hakkı">
+          <span class="sh-quota-dot"></span>
+          <span>Deneme: <strong>{{ guestRemaining() }}/5</strong></span>
+        </a>
+        <a routerLink="/giris" class="btn sm outline sh-login">Giriş Yap</a>
+        <a routerLink="/kayit" class="btn sm primary sh-signup">Ücretsiz Başla</a>
+      }
+
+      <button
+        type="button"
+        class="sh-burger"
+        (click)="openDrawer()"
+        [attr.aria-expanded]="drawerOpen()"
+        aria-controls="nav-drawer"
+        aria-label="Menüyü aç"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Telefon / tablet çekmecesi -->
+@if (drawerOpen()) {
+  <div class="sh-backdrop" (click)="closeDrawer()"></div>
+  <aside class="sh-drawer" id="nav-drawer" role="dialog" aria-modal="true" aria-label="Menü">
+    <div class="sh-drawer-head">
+      @if (user(); as u) {
+        <a routerLink="/panel/profil" class="sh-drawer-user">
+          @if (showAvatar()) {
+            <app-avatar [user]="u" [size]="42" />
+          } @else {
+            <span class="sh-initial lg">{{ initial(u) }}</span>
+          }
+          <span class="sh-drawer-user-text">
+            <strong>{{ u.displayName || 'Kullanıcı' }}</strong>
+            <span>{{ roleLabel(u.role) }} · Profilim</span>
+          </span>
+        </a>
+      } @else {
+        <span class="sh-brand-name sm">Odivon<span class="sh-brand-accent">School</span></span>
+      }
+      <button type="button" class="sh-drawer-close" (click)="closeDrawer()" aria-label="Menüyü kapat">
+        <app-nav-icon name="close" [size]="20" />
+      </button>
+    </div>
+
+    <label class="sh-search">
+      <app-nav-icon name="search" [size]="17" />
+      <input
+        type="search"
+        placeholder="Menüde ara (ör. deneme, tahta)"
+        [value]="query()"
+        (input)="onQuery($event)"
+        aria-label="Menüde ara"
+      />
+    </label>
+
+    <nav class="sh-drawer-body" aria-label="Ana menü">
+      @for (g of drawerGroups(); track g.id) {
+        @if (g.path) {
+          <a
+            [routerLink]="g.path"
+            routerLinkActive="is-active"
+            class="sh-d-top"
+            [class.tone-games]="g.tone === 'games'"
+          >
+            <span class="sh-d-ico"><app-nav-icon [name]="g.icon" [size]="19" /></span>
+            <span>{{ g.label }}</span>
+          </a>
+        } @else {
+          <section class="sh-d-section" [class.tone-teacher]="g.tone === 'teacher'">
+            <button
+              type="button"
+              class="sh-d-top sh-d-toggle"
+              [class.is-active]="activeGroupId() === g.id"
+              [attr.aria-expanded]="isExpanded(g.id)"
+              (click)="toggleSection(g.id)"
+            >
+              <span class="sh-d-ico"><app-nav-icon [name]="g.icon" [size]="19" /></span>
+              <span>{{ g.label }}</span>
+              <span class="sh-d-count">{{ g.items?.length }}</span>
+              <app-nav-icon name="chevron" [size]="16" class="sh-chev" />
+            </button>
+            @if (isExpanded(g.id)) {
+              <ul class="sh-d-list">
+                @for (it of g.items; track it.path) {
+                  <li>
+                    <a
+                      [routerLink]="it.path"
+                      routerLinkActive="is-active"
+                      [routerLinkActiveOptions]="{ exact: !!it.exact }"
+                      class="sh-d-link"
+                    >
+                      <app-nav-icon [name]="it.icon" [size]="17" />
+                      <span class="sh-d-text">
+                        <span>{{ it.label }}</span>
+                        @if (it.desc) {
+                          <small>{{ it.desc }}</small>
+                        }
+                      </span>
+                    </a>
+                  </li>
+                }
+                @if (g.more && !query().trim()) {
+                  <li>
+                    <a [routerLink]="g.more.path" class="sh-d-more">
+                      {{ g.more.label }} <app-nav-icon name="arrow" [size]="14" />
+                    </a>
+                  </li>
+                }
+              </ul>
+            }
+          </section>
+        }
+      } @empty {
+        <p class="sh-d-empty">“{{ query() }}” için menüde bir şey bulunamadı.</p>
+      }
+    </nav>
+
+    <div class="sh-drawer-foot">
+      @if (user(); as u) {
+        @for (l of accountLinks(); track l.path) {
+          @if (l.path !== '/panel/profil' && l.path !== '/panel/gecmis') {
+            <a [routerLink]="l.path" class="sh-foot-link">
+              <app-nav-icon [name]="l.icon" [size]="17" />
+              <span>{{ l.label }}</span>
+            </a>
+          }
+        }
+        @if (u.role === 'admin') {
+          <a [href]="adminUrl" target="_blank" rel="noopener" class="sh-foot-link">
+            <app-nav-icon name="shield" [size]="17" />
+            <span>Yönetim paneli</span>
+          </a>
+        }
+        <button type="button" class="sh-foot-link is-danger" (click)="doLogout()">
+          <app-nav-icon name="logout" [size]="17" />
+          <span>Çıkış yap</span>
+        </button>
+      } @else {
+        <a routerLink="/kategoriler" class="sh-quota block">
+          <span class="sh-quota-dot"></span>
+          <span>Üye olmadan <strong>{{ guestRemaining() }}/5</strong> deneme testi hakkın var</span>
+        </a>
+        <div class="sh-foot-btns">
+          <a routerLink="/giris" class="btn outline">Giriş Yap</a>
+          <a routerLink="/kayit" class="btn primary">Ücretsiz Başla</a>
+        </div>
+      }
+    </div>
+  </aside>
+}

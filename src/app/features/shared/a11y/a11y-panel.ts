@@ -45,6 +45,9 @@ import { A11yService } from '../../../core/services/a11y';
     .sizes button { width: 38px; height: 34px; border-radius: 8px; border: 1px solid var(--border, #cbd5e1); background: transparent; color: inherit; cursor: pointer; font-weight: 800; }
     .sizes button.on { background: #4f46e5; color: #fff; border-color: #4f46e5; }
     .reset { align-self: flex-start; border: 0; background: none; color: #4f46e5; cursor: pointer; padding: 0; font-weight: 600; }
+    @media (max-width: 768px) {
+      .a11y-pop { position: fixed; top: 68px; left: auto; right: 12px; width: min(340px, calc(100vw - 24px)); max-height: calc(100dvh - 88px); overflow-y: auto; }
+    }
   `,
 })
 export class A11yMenu {

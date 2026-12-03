@@ -33,20 +33,52 @@
     font-size: 0.85rem;
   }
 
+  /* Kısayollar: çok sayıda bağlantı alt alta uzamasın, ızgarada çip olarak dursun */
   .t-hero-actions {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    width: min(100%, 620px);
+
+    > :first-child {
+      grid-column: 1 / -1;
+      justify-self: start;
+    }
   }
 
   .t-hero-link {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 8px 12px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.22);
     color: #fff;
-    font-weight: 800;
+    font-weight: 700;
+    font-size: 0.86rem;
+    line-height: 1.25;
+    transition: background-color 0.15s ease;
 
     &:hover {
       color: #fff;
-      text-decoration: underline;
+      background: rgba(255, 255, 255, 0.28);
+    }
+  }
+
+  @media (max-width: 900px) {
+    .t-hero-actions {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 640px) {
+    padding: 22px 18px;
+    border-radius: 22px;
+
+    .t-hero-link {
+      font-size: 0.82rem;
+      padding: 8px 10px;
     }
   }
 }

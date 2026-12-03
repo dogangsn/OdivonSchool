@@ -31,7 +31,9 @@
 }
 
 @media print {
-  .app-header,
+  .site-header,
+  .sh-drawer,
+  .sh-backdrop,
   .app-footer,
   .print-toolbar,
   .no-print {

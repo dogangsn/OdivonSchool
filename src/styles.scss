@@ -547,3 +547,8 @@ html.a11y-reduce-motion *::after {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Mobil menü çekmecesi açıkken arka sayfa kaymasın */
+body.nav-drawer-open {
+  overflow: hidden;
+}

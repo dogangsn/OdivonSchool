@@ -1,225 +1,9 @@
 <div class="app-layout">
   <!-- Top Navigation Header -->
   <a class="skip-link" href="#main">İçeriğe geç</a>
-  <header class="app-header">
-    <div class="nav-container">
-      <a routerLink="/" class="brand-logo">
-        <img src="logo.png" alt="OdivonSchool" class="brand-logo-img" width="38" height="38" />
-        <div class="brand-text">
-          <span class="brand-name">Odivon<span class="brand-accent">School</span></span>
-          <span class="brand-badge">PRO</span>
-        </div>
-      </a>
-
-      <button
-        type="button"
-        class="menu-toggle"
-        [class.open]="menuOpen()"
-        (click)="toggleMenu()"
-        [attr.aria-expanded]="menuOpen()"
-        aria-label="Menüyü aç/kapat"
-      >
-        <span></span><span></span><span></span>
-      </button>
-
-      <!-- Authenticated User Navigation -->
-      @if (appUser(); as user) {
-        <nav class="main-nav" [class.open]="menuOpen()" (click)="closeMenu()">
-          <a [routerLink]="user.role === 'teacher' ? '/ogretmen' : user.role === 'parent' ? '/veli' : '/panel/anasayfa'" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect width="7" height="9" x="3" y="3" rx="1"/>
-              <rect width="7" height="5" x="14" y="3" rx="1"/>
-              <rect width="7" height="9" x="14" y="12" rx="1"/>
-              <rect width="7" height="5" x="3" y="16" rx="1"/>
-            </svg>
-            <span>Panel</span>
-          </a>
-
-          @if (user.role !== 'parent') {
-          <a routerLink="/panel/kategoriler" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/>
-              <path d="M6 6h10M6 10h10"/>
-            </svg>
-            <span>Test Çöz</span>
-          </a>
-          }
-
-          @if (user.role !== 'parent') {
-            <a routerLink="/deneme" routerLinkActive="active" class="nav-link">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/>
-                <path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>
-              </svg>
-              <span>Deneme</span>
-            </a>
-          }
-
-          <a routerLink="/defter-notlari" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M5 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5z"/>
-              <path d="M9 3v18M12 8h4M12 12h4"/>
-            </svg>
-            <span>Defter</span>
-          </a>
-
-          <a routerLink="/kutuphane" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/>
-              <path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>
-            </svg>
-            <span>Kütüphane</span>
-          </a>
-
-          <a routerLink="/araclar" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
-            </svg>
-            <span>Araçlar</span>
-          </a>
-
-          @if (showGames() && user.role !== 'parent') {
-            <a routerLink="/oyunlar" routerLinkActive="active" class="nav-link nav-games">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="6" x2="10" y1="12" y2="12"/>
-                <line x1="8" x2="8" y1="10" y2="14"/>
-                <line x1="15" x2="15.01" y1="13" y2="13"/>
-                <line x1="18" x2="18.01" y1="11" y2="11"/>
-                <rect width="20" height="12" x="2" y="6" rx="2"/>
-              </svg>
-              <span>Oyunlar</span>
-            </a>
-          }
-
-          @if (user.role !== 'parent') {
-          <a routerLink="/panel/gecmis" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="10"/>
-              <polyline points="12 6 12 12 16 14"/>
-            </svg>
-            <span>Geçmişim</span>
-          </a>
-          }
-
-          <a routerLink="/fiyatlandirma" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-            </svg>
-            <span>Paketler</span>
-          </a>
-
-          @if (user.role === 'admin') {
-            <a [href]="adminUrl" target="_blank" rel="noopener" class="nav-link admin-link">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/>
-                <path d="m9 12 2 2 4-4"/>
-              </svg>
-              <span>Yönetim</span>
-            </a>
-          }
-        </nav>
-
-        <div class="user-actions">
-          <app-a11y-menu />
-          @if (showBell()) {
-            <app-notification-bell />
-          }
-          <a routerLink="/panel/profil" class="user-chip" title="Profil Ayarlarım">
-            @if (user.role === 'student' || user.role === 'user') {
-              <app-avatar [user]="user" [size]="36" />
-            } @else {
-              <div class="user-avatar">
-                {{ (user.displayName || user.email || 'U').charAt(0).toUpperCase() }}
-              </div>
-            }
-            <div class="user-info-text">
-              <span class="user-name">{{ user.displayName || 'Öğrenci' }}</span>
-              <span class="user-role">{{ roleLabel(user.role) }}</span>
-            </div>
-          </a>
-
-          <button class="btn sm outline btn-logout" (click)="logout()" title="Çıkış Yap">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/>
-              <polyline points="16 17 21 12 16 7"/>
-              <line x1="21" x2="9" y1="12" y2="12"/>
-            </svg>
-            <span>Çıkış</span>
-          </button>
-        </div>
-      } @else {
-        <!-- Guest Navigation -->
-        <nav class="main-nav" [class.open]="menuOpen()" (click)="closeMenu()">
-          <a routerLink="/kategoriler" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/>
-              <path d="M6 6h10M6 10h10"/>
-            </svg>
-            <span>Test Çöz</span>
-          </a>
-
-          <a routerLink="/defter-notlari" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M5 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5z"/>
-              <path d="M9 3v18M12 8h4M12 12h4"/>
-            </svg>
-            <span>Defter</span>
-          </a>
-
-          <a routerLink="/kutuphane" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/>
-              <path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>
-            </svg>
-            <span>Kütüphane</span>
-          </a>
-
-          <a routerLink="/araclar" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
-            </svg>
-            <span>Araçlar</span>
-          </a>
-
-          @if (showGames()) {
-            <a routerLink="/oyunlar" routerLinkActive="active" class="nav-link nav-games">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="6" x2="10" y1="12" y2="12"/>
-                <line x1="8" x2="8" y1="10" y2="14"/>
-                <line x1="15" x2="15.01" y1="13" y2="13"/>
-                <line x1="18" x2="18.01" y1="11" y2="11"/>
-                <rect width="20" height="12" x="2" y="6" rx="2"/>
-              </svg>
-              <span>Oyunlar</span>
-            </a>
-          }
-
-          <a routerLink="/fiyatlandirma" routerLinkActive="active" class="nav-link">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-            </svg>
-            <span>Fiyatlandırma</span>
-          </a>
-        </nav>
-
-        <!-- Anonymous Actions -->
-        <div class="guest-actions">
-          <app-a11y-menu />
-          <a routerLink="/kategoriler" class="guest-quota-badge" title="Ücretsiz deneme test hakkı">
-            <span class="quota-dot"></span>
-            <span>Deneme: <strong>{{ guestQuota.remainingCount() }}/5 Hak</strong></span>
-          </a>
-          <a routerLink="/giris" class="btn sm outline">Giriş Yap</a>
-          <a routerLink="/kayit" class="btn sm primary">Ücretsiz Başla</a>
-        </div>
-      }
-    </div>
-  </header>
+  <app-site-header [user]="appUser()" [guestRemaining]="guestQuota.remainingCount()" (logout)="logout()" />
 
   <!-- Main Content Route -->
-  @if (menuOpen()) {
-    <div class="menu-backdrop" (click)="closeMenu()"></div>
-  }
 
   <main class="main-body" id="main" tabindex="-1">
     @if (suspended()) {
@@ -245,31 +29,45 @@
   <!-- Minimal Modern Footer -->
   <footer class="app-footer">
     <div class="footer-container">
-      <div class="footer-brand">
-        <img src="logo.png" alt="OdivonSchool" class="footer-logo-img" width="26" height="26" />
-        <span class="brand-name">Odivon<span class="brand-accent">School</span></span>
-        <span class="footer-tagline">— İlkokul, Ortaokul, Lise &amp; KPSS Akıllı Test Platformu</span>
-      </div>
-      <div class="footer-links">
-        <a routerLink="/kategoriler">Müfredat &amp; Testler</a>
-        <a routerLink="/defter-notlari">Defter Notları</a>
-        <a routerLink="/araclar">Sınıf Araçları</a>
-        <a routerLink="/simulasyonlar">Simülasyonlar</a>
-        <a routerLink="/canlandirmalar">3B Canlandırmalar</a>
-        <a routerLink="/lgs">LGS</a>
-        <a routerLink="/evraklar">Evraklar</a>
-        <a routerLink="/fiyatlandirma">Paketler &amp; Fiyatlar</a>
-        <a routerLink="/giris">Giriş Yap</a>
-        <a routerLink="/kayit">Kayıt Ol</a>
-      </div>
-      <div class="footer-links footer-legal">
-        <a routerLink="/kvkk">KVKK Aydınlatma Metni</a>
-        <a routerLink="/gizlilik">Gizlilik Politikası</a>
-        <a routerLink="/cerez-politikasi">Çerez Politikası</a>
-        <a routerLink="/hesap-silme">Hesap Silme</a>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-row">
+            <img src="logo.png" alt="" class="footer-logo-img" width="30" height="30" />
+            <span class="brand-name">Odivon<span class="brand-accent">School</span></span>
+          </div>
+          <p class="footer-tagline">İlkokul, ortaokul, lise ve KPSS için akıllı test ve öğrenme platformu.</p>
+        </div>
+        <nav class="footer-col" aria-label="Ders ve sınav">
+          <h2>Ders &amp; Sınav</h2>
+          <a routerLink="/kategoriler">Müfredat &amp; testler</a>
+          <a routerLink="/lgs">LGS çıkmış sorular</a>
+          <a routerLink="/oyunlar">Eğitici oyunlar</a>
+          <a routerLink="/okuma">Sesli okuma</a>
+        </nav>
+        <nav class="footer-col" aria-label="Keşfet">
+          <h2>Keşfet</h2>
+          <a routerLink="/defter-notlari">Defter notları</a>
+          <a routerLink="/kutuphane">Kütüphane</a>
+          <a routerLink="/simulasyonlar">Simülasyonlar</a>
+          <a routerLink="/canlandirmalar">3B canlandırmalar</a>
+        </nav>
+        <nav class="footer-col" aria-label="Öğretmenler">
+          <h2>Öğretmenler</h2>
+          <a routerLink="/araclar">Sınıf araçları</a>
+          <a routerLink="/evraklar">Yıllık plan &amp; evraklar</a>
+          <a routerLink="/okuma-kurdu">Okuma Kurdu</a>
+          <a routerLink="/fiyatlandirma">Paketler &amp; fiyatlar</a>
+        </nav>
+        <nav class="footer-col" aria-label="Yasal">
+          <h2>Yasal</h2>
+          <a routerLink="/kvkk">KVKK aydınlatma metni</a>
+          <a routerLink="/gizlilik">Gizlilik politikası</a>
+          <a routerLink="/cerez-politikasi">Çerez politikası</a>
+          <a routerLink="/hesap-silme">Hesap silme</a>
+        </nav>
       </div>
       <div class="footer-copy">
-        &copy; 2026 OdivonSchool. Tüm hakları saklıdır.
+        <span>&copy; 2026 OdivonSchool. Tüm hakları saklıdır.</span>
         <span class="footer-version">v{{ appVersion }}</span>
       </div>
     </div>

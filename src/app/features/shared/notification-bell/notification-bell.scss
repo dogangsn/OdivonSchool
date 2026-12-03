@@ -131,10 +131,16 @@
   60% { transform: rotate(-6deg); }
 }
 
+/* Telefon/tablet: panel ekranın iki kenarına yaslanır, dışarı taşmaz */
 @media (max-width: 768px) {
   .bell-panel {
-    right: auto;
-    left: 0;
+    position: fixed;
+    top: 68px;
+    left: auto;
+    right: 12px;
+    width: min(380px, calc(100vw - 24px));
+    max-height: calc(100dvh - 88px);
+    overflow-y: auto;
   }
 }
 
