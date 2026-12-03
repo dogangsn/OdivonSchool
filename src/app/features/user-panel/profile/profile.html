@@ -144,6 +144,7 @@
                 (ngModelChange)="setGradeLevel($event)"
                 name="gradeLevel"
               >
+                <option value="okuloncesi">🧸 Okul öncesi (Minik, 4-6 yaş)</option>
                 <option value="ilkokul">🌱 İlkokul (1, 2, 3 ve 4. Sınıflar)</option>
                 <option value="ortaokul">🎒 Ortaokul (5, 6, 7, 8. Sınıf &amp; LGS)</option>
                 <option value="lise">🏛️ Lise (9, 10, 11, 12. Sınıf &amp; YKS TYT/AYT)</option>
@@ -151,6 +152,17 @@
               </select>
               <span class="field-hint">Seçtiğiniz kademe test seçim ekranında öncelikli olarak karşınıza çıkar.</span>
             </div>
+
+            @if (gradeLevel() === 'okuloncesi') {
+              <div class="form-group">
+                <label for="ageField">Yaş grubu</label>
+                <select id="ageField" [ngModel]="preschoolAge()" (ngModelChange)="preschoolAge.set($event)" name="preschoolAge">
+                  <option [ngValue]="4">4-5 yaş</option>
+                  <option [ngValue]="5">5-6 yaş (ana sınıfı)</option>
+                </select>
+                <span class="field-hint">Minik etkinlikleri yaş grubuna göre kolaylaşır ya da zorlaşır.</span>
+              </div>
+            }
 
             @if (gradeOptions().length) {
               <div class="form-group">

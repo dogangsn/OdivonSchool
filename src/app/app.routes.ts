@@ -170,6 +170,9 @@ export const routes: Routes = [
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/home/teacher-home').then(m => m.TeacherHome),
   },
+  // Minik (okul öncesi): public, progress is saved for a signed-in child.
+  { path: 'minik', loadComponent: () => import('./features/minik/minik-home').then(m => m.MinikHome) },
+  { path: 'minik/:id', loadComponent: () => import('./features/minik/minik-play').then(m => m.MinikPlay) },
   { path: 'canlandirmalar', loadComponent: () => import('./features/animations3d/anim-list').then(m => m.AnimList) },
   { path: 'canlandirma/:slug', loadComponent: () => import('./features/animations3d/anim-page').then(m => m.AnimPage) },
   { path: 'lgs', loadComponent: () => import('./features/lgs/lgs-page').then(m => m.LgsPage) },

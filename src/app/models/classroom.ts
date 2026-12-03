@@ -11,6 +11,8 @@ export interface Classroom {
   joinCode: string;
   createdAt: number;
   archived?: boolean;
+  /** Okul öncesi (anaokulu / ana sınıfı) class; grade stays 0. */
+  preschool?: boolean;
 }
 
 /** classes/{classId}/members/{uid} */

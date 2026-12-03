@@ -157,7 +157,7 @@ service cloud.firestore {
       allow update: if isAdmin() ||
         (isOwner(userId) &&
           request.resource.data.diff(resource.data).affectedKeys()
-            .hasOnly(['displayName', 'gradeLevel', 'grade', 'gradeYear', 'school', 'branch',
+            .hasOnly(['displayName', 'gradeLevel', 'grade', 'gradeYear', 'preschoolAge', 'school', 'branch',
                       'lastNotifSeenAt', 'xp', 'streakDays', 'lastPlayedDate', 'badges',
                       'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt',
                       'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar', 'schoolId']) &&
@@ -228,6 +228,17 @@ service cloud.firestore {
           request.resource.data.outcomes is map && request.resource.data.outcomes.size() <= 1500 &&
           request.resource.data.updatedAt is int;
         allow delete: if isOwner(userId);
+      }
+
+      // Minik (okul öncesi): stars, per-activity stats and daily play time.
+      match /minik/{docId} {
+        allow read: if isOwner(userId) || isParentOf(userId);
+        allow delete: if isOwner(userId);
+        allow create, update: if isOwner(userId) && docId == 'progress' &&
+          request.resource.data.keys().hasOnly(['days', 'acts', 'stars', 'updatedAt']) &&
+          request.resource.data.days is map && request.resource.data.days.size() <= 62 &&
+          request.resource.data.acts is map && request.resource.data.acts.size() <= 20 &&
+          request.resource.data.stars is int && request.resource.data.updatedAt is int;
       }
 
       // Kişisel çalışma programı (7 days of tasks + ticked task ids).

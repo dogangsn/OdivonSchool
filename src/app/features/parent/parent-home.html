@@ -46,7 +46,7 @@
           <div class="avatar">{{ c.link.name.charAt(0) }}</div>
           <div>
             <h2>{{ c.link.name }}</h2>
-            <small>{{ c.link.grade ? c.link.grade + '. sınıf' : 'Öğrenci' }} · {{ c.premium ? 'Pro üye' : 'Ücretsiz paket' }}</small>
+            <small>{{ c.minik ? 'Okul öncesi (Minik)' : c.link.grade ? c.link.grade + '. sınıf' : 'Öğrenci' }} · {{ c.premium ? 'Pro üye' : 'Ücretsiz paket' }}</small>
           </div>
           <button type="button" class="btn ghost sm unlink" (click)="unlink(c)">Bağlantıyı kaldır</button>
         </div>
@@ -55,6 +55,26 @@
           <p class="muted">Yükleniyor…</p>
         } @else if (c.error) {
           <div class="t-alert danger">{{ c.error }}</div>
+        } @else if (c.minik; as m) {
+          <div class="kpis">
+            <div class="kpi"><strong>⭐ {{ m.stars }}</strong><span>yıldız</span></div>
+            <div class="kpi"><strong>{{ m.minutes }}</strong><span>dakika (7 gün)</span></div>
+            <div class="kpi"><strong>{{ m.activeDays }}</strong><span>gün oynadı</span></div>
+          </div>
+          <h3>Minik etkinlikleri</h3>
+          <ul class="minik-acts">
+            @for (x of m.acts; track x.a.id) {
+              <li>
+                <span>{{ x.a.emoji }} {{ x.a.title }} <small>{{ x.a.area }}</small></span>
+                <span>{{ x.played }} kez · @for (i of [1, 2, 3]; track i) {<b [class.on]="x.best >= i">★</b>}</span>
+              </li>
+            }
+          </ul>
+          <div class="minik-tip">
+            <strong>💡 Bu hafta evde: {{ m.suggest.emoji }} {{ m.suggest.title }}</strong>
+            <p>{{ m.suggest.home }}</p>
+          </div>
+          <p class="muted">Günlük oyun süresini ve sesi, çocuğunuzun cihazında Minik ekranındaki “Veli köşesi”nden ayarlayabilirsiniz.</p>
         } @else if (c.week; as w) {
           <div class="kpis">
             <div class="kpi"><strong>{{ c.streak }}</strong><span>🔥 gün seri</span></div>

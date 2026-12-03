@@ -93,7 +93,7 @@ export class ClassroomService {
     >;
   }
 
-  async createClass(name: string, grade: number): Promise<string> {
+  async createClass(name: string, grade: number, preschool = false): Promise<string> {
     const me = await this.me();
     const classRef = doc(collection(this.firestore, 'classes'));
     for (let attempt = 0; attempt < MAX_CODE_TRIES; attempt++) {
@@ -106,6 +106,7 @@ export class ClassroomService {
         grade,
         joinCode,
         createdAt: Date.now(),
+        ...(preschool ? { preschool: true } : {}),
       };
       batch.set(classRef, classroom);
       batch.set(doc(this.firestore, `classCodes/${joinCode}`), { classId: classRef.id, teacherId: me.uid });
@@ -121,7 +122,9 @@ export class ClassroomService {
   }
 
   async renameClass(c: Classroom, name: string, grade: number): Promise<void> {
-    await updateDoc(doc(this.firestore, `classes/${c.id}`), { name: name.trim(), grade });
+    // A class moving to 1. sınıf or above is no longer okul öncesi.
+    const extra = c.preschool && grade >= 1 ? { preschool: false } : {};
+    await updateDoc(doc(this.firestore, `classes/${c.id}`), { name: name.trim(), grade, ...extra });
   }
 
   /** New join code; the old one stops working (existing members stay). */

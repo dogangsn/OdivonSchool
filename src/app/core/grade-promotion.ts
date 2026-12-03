@@ -21,7 +21,7 @@ export function schoolYearLabel(year: number): string {
   return `${year}-${year + 1}`;
 }
 
-type PromotionUser = Pick<AppUser, 'role' | 'grade' | 'gradeLevel' | 'createdAt'> & { gradeYear?: number };
+type PromotionUser = Pick<AppUser, 'role' | 'grade' | 'gradeLevel' | 'createdAt'> & { gradeYear?: number; preschoolAge?: 4 | 5 | null };
 
 /** The ders yılı the stored grade was chosen for (old accounts: the year they signed up). */
 export function gradeYearOf(user: PromotionUser): number | null {
@@ -33,15 +33,19 @@ export function gradeYearOf(user: PromotionUser): number | null {
 /** True when a student should be asked about the new ders yılı. */
 export function needsPromotion(user: PromotionUser | null | undefined, now = Date.now()): boolean {
   if (!user || !(user.role === 'student' || user.role === 'user')) return false;
-  if (!user.grade || user.grade < 1 || user.grade > 12) return false;
+  if (user.gradeLevel === 'okuloncesi') {
+    if (!user.preschoolAge) return false;
+  } else if (!user.grade || user.grade < 1 || user.grade > 12) return false;
   const year = gradeYearOf(user);
   return year !== null && year < schoolYearOf(now);
 }
 
 export interface PromotionChoice {
   label: string;
-  grade: number | null; // null = mezun (KPSS / üniversite hazırlık)
+  grade: number | null; // null = mezun (KPSS / üniversite hazırlık) or Minik
   gradeLevel: EducationLevel;
+  /** Minik yaş grubu after the choice (null when leaving okul öncesi). */
+  preschoolAge?: 4 | 5 | null;
   primary?: boolean;
 }
 
@@ -51,6 +55,14 @@ export interface PromotionChoice {
  * move up by more than one.
  */
 export function promotionChoices(user: PromotionUser, now = Date.now()): PromotionChoice[] {
+  if (user.gradeLevel === 'okuloncesi') {
+    const toSchool: PromotionChoice = { label: '1. sınıfa başladım', grade: 1, gradeLevel: 'ilkokul', preschoolAge: null };
+    const stay5: PromotionChoice = { label: 'Ana sınıfındayım (5-6 yaş)', grade: null, gradeLevel: 'okuloncesi', preschoolAge: 5 };
+    if (user.preschoolAge === 4) {
+      return [{ ...stay5, primary: true }, toSchool, { label: 'Hâlâ 4-5 yaş grubundayım', grade: null, gradeLevel: 'okuloncesi', preschoolAge: 4 }];
+    }
+    return [{ ...toSchool, primary: true }, stay5];
+  }
   const grade = user.grade ?? 0;
   const years = Math.max(1, schoolYearOf(now) - (gradeYearOf(user) ?? schoolYearOf(now) - 1));
   const choices: PromotionChoice[] = [];
@@ -67,11 +79,18 @@ export function promotionChoices(user: PromotionUser, now = Date.now()): Promoti
 
 /** Fields written to users/{uid} when the student answers. */
 export function promotionUpdate(choice: PromotionChoice, now = Date.now()) {
-  return { grade: choice.grade, gradeLevel: choice.gradeLevel, gradeYear: schoolYearOf(now) };
+  const u: { grade: number | null; gradeLevel: EducationLevel; gradeYear: number; preschoolAge?: 4 | 5 | null } = {
+    grade: choice.grade,
+    gradeLevel: choice.gradeLevel,
+    gradeYear: schoolYearOf(now),
+  };
+  if (choice.preschoolAge !== undefined) u.preschoolAge = choice.preschoolAge;
+  return u;
 }
 
 /** Kademe change worth celebrating ("Ortaokula hoş geldin!"). */
 export function levelChangeMessage(from: number, to: number | null): string | null {
+  if (from === 0 && to === 1) return 'İlkokula hoş geldin! 1. sınıf oyunları, okuma ve testler seni bekliyor.';
   if (to === null) return 'Tebrikler, mezun oldun! KPSS ve üniversite hazırlık içerikleri açıldı.';
   if (from <= 4 && to >= 5 && to <= 8) return 'Ortaokula hoş geldin! Yeni derslerin ve deneme sınavların hazır.';
   if (from <= 8 && to >= 9) return 'Liseye hoş geldin! Lise testleri ve konu notları açıldı.';

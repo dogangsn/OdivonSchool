@@ -55,7 +55,7 @@
       @for (c of classes(); track c.id) {
         <a class="class-card card" [class.archived]="c.archived" [routerLink]="['/ogretmen/sinif', c.id]">
           <div class="cc-top">
-            <span class="cc-grade">{{ c.grade ? c.grade + '. sınıf' : 'Karma' }}</span>
+            <span class="cc-grade">{{ c.preschool ? 'Okul öncesi' : c.grade ? c.grade + '. sınıf' : 'Karma' }}</span>
             @if (c.archived) {
               <span class="t-pill">Arşivde</span>
             }
@@ -116,7 +116,7 @@
         <label>Sınıf seviyesi</label>
         <div class="t-chip-row">
           @for (g of gradeChoices; track g) {
-            <button type="button" [class.selected]="newGrade() === g" (click)="newGrade.set(g)">{{ g }}. sınıf</button>
+            <button type="button" [class.selected]="newGrade() === g" (click)="newGrade.set(g)">{{ g < 0 ? 'Okul öncesi' : g + '. sınıf' }}</button>
           }
         </div>
       </div>

@@ -21,7 +21,8 @@ export class TeacherHome {
   private classroom = inject(ClassroomService);
   private router = inject(Router);
 
-  readonly gradeChoices = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
+  /** -1 = okul öncesi (anaokulu / ana sınıfı), saved as grade 0 + preschool. */
+  readonly gradeChoices = [-1, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12];
 
   appUser = toSignal(this.auth.appUser$, { initialValue: null });
   classes = toSignal(
@@ -66,7 +67,8 @@ export class TeacherHome {
     this.saving.set(true);
     this.error.set(null);
     try {
-      const id = await this.classroom.createClass(this.newName, this.newGrade());
+      const g = this.newGrade();
+      const id = await this.classroom.createClass(this.newName, Math.max(0, g), g < 0);
       this.drawerOpen.set(false);
       this.router.navigate(['/ogretmen/sinif', id]);
     } catch (err: any) {

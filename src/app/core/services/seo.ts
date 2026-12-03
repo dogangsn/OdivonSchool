@@ -59,6 +59,10 @@ const PAGES: Record<string, PageSeo> = {
   '/evraklar': { title: 'Öğretmen Evrakları', description: 'Yıllık planlar ve öğretmenlerin ihtiyaç duyduğu evraklar tek yerde.' },
   '/okuma': { title: 'Sesli Okuma', description: 'Sınıf düzeyine uygun metinlerle sesli okuma, okuma hızı ve anlama çalışması.' },
   '/okuma/gunun-okumasi': { title: 'Günün Okuması', description: 'Her gün yeni, kısa bir okuma metni ve anlama soruları.' },
+  '/minik': {
+    title: 'Minik — Okul Öncesi Eğitici Oyunlar (4-6 Yaş)',
+    description: 'Okul öncesi çocuklar için sesli, reklamsız eğitici oyunlar: sayma, renkler, şekiller, örüntü, sesler ve çizgi takibi. Günlük süre sınırı ve veli köşesi.',
+  },
   '/canlandirmalar': {
     title: '3B Canlandırmalar',
     description: 'Güneş Sistemi, mevsimler, hücre, geometrik cisimler ve atom modelini üç boyutlu, etkileşimli incele.',

@@ -1,0 +1,118 @@
+<div class="mk">
+  <header class="mk-top">
+    <div class="mk-hello">
+      <span class="mk-mascot" aria-hidden="true">🐣</span>
+      <div>
+        <h1>Minik</h1>
+        <p>Oyna, say, keşfet!</p>
+      </div>
+    </div>
+    <div class="mk-badges">
+      <span class="mk-stars" aria-label="Yıldızların">⭐ {{ stars() }}</span>
+      @if (minutesLeft() !== null) {
+        <span class="mk-time" [class.low]="(minutesLeft() ?? 99) <= 3">⏱️ {{ minutesLeft() }} dk</span>
+      }
+      <button type="button" class="mk-parent-btn" (click)="openParent()">👪 Veli köşesi</button>
+    </div>
+  </header>
+
+  @if (loading()) {
+    <p class="mk-wait">Yükleniyor…</p>
+  } @else if (!age()) {
+    <section class="mk-age">
+      <h2>Kaç yaşındasın?</h2>
+      <div class="mk-age-btns">
+        <button type="button" (click)="chooseAge(4)"><span>🧒</span>4-5 yaş</button>
+        <button type="button" (click)="chooseAge(5)"><span>🎒</span>5-6 yaş<small>ana sınıfı</small></button>
+      </div>
+    </section>
+  } @else if (remaining() <= 0) {
+    <section class="mk-done">
+      <span class="mk-big">🌙</span>
+      <h2>Bugünlük bu kadar!</h2>
+      <p>Çok güzel oynadın. Şimdi gözlerini dinlendirme zamanı. Yarın yine bekleriz!</p>
+      <button type="button" class="mk-say" (click)="say('Bugünlük bu kadar! Çok güzel oynadın. Yarın yine bekleriz.')">🔊</button>
+    </section>
+  } @else {
+    <section class="mk-grid" aria-label="Oyunlar">
+      @for (a of acts; track a.id) {
+        <a class="mk-card" [routerLink]="['/minik', a.id]" [style.--c]="a.color">
+          <span class="mk-emoji" aria-hidden="true">{{ a.emoji }}</span>
+          <strong>{{ a.title }}</strong>
+          <span class="mk-card-stars" [attr.aria-label]="starsOf(a.id) + ' yıldız'">
+            @for (i of [1, 2, 3]; track i) { <span [class.on]="starsOf(a.id) >= i">★</span> }
+          </span>
+        </a>
+      }
+    </section>
+  }
+
+  @if (!user() && age()) {
+    <aside class="mk-cta">
+      <p>👪 <strong>Veliler:</strong> ücretsiz hesap açarsanız çocuğunuzun yıldızları ve ilerlemesi kaybolmaz, veli panelinden haftalık özetini görürsünüz.</p>
+      <a routerLink="/kayit" class="btn primary">Ücretsiz hesap aç</a>
+    </aside>
+  }
+</div>
+
+@if (gate(); as g) {
+  <div class="mk-modal" role="dialog" aria-modal="true" aria-labelledby="gate-t">
+    <div class="mk-modal-card">
+      <h2 id="gate-t">Yetişkin kontrolü</h2>
+      <p>Veli köşesine girmek için işlemi yapın:</p>
+      <p class="mk-q">{{ g.q }}</p>
+      <input type="number" inputmode="numeric" [value]="gateAnswer()" (input)="gateAnswer.set($any($event.target).value)" (keydown.enter)="checkGate()" aria-label="Cevap" />
+      @if (gateError()) { <p class="mk-err">Cevap yanlış.</p> }
+      <div class="mk-row">
+        <button type="button" class="btn outline" (click)="gate.set(null)">Vazgeç</button>
+        <button type="button" class="btn primary" (click)="checkGate()">Gir</button>
+      </div>
+    </div>
+  </div>
+}
+
+@if (parentOpen()) {
+  <div class="mk-modal" role="dialog" aria-modal="true" aria-labelledby="par-t">
+    <div class="mk-modal-card wide">
+      <h2 id="par-t">👪 Veli köşesi</h2>
+
+      <h3>Günlük oyun süresi</h3>
+      <div class="mk-chips">
+        @for (m of minuteChoices; track m) {
+          <button type="button" [class.on]="minik.settings().dailyMinutes === m" (click)="setLimit(m)">{{ m }} dk</button>
+        }
+        <button type="button" [class.on]="minik.settings().dailyMinutes === 0" (click)="setLimit(0)">Sınırsız</button>
+      </div>
+      <p class="mk-note">Okul öncesi çocuklar için uzmanlar günde kısa ve yetişkinle birlikte ekran süresi öneriyor. Süre dolunca oyunlar kapanır.</p>
+      @if (remaining() <= 0) {
+        <button type="button" class="btn sm outline" (click)="addTime(10)">Bugün için +10 dakika ver</button>
+      }
+
+      @if (!isChild()) {
+        <h3>Yaş grubu</h3>
+        <div class="mk-chips">
+          <button type="button" [class.on]="age() === 4" (click)="setGuestAge(4)">4-5 yaş</button>
+          <button type="button" [class.on]="age() === 5" (click)="setGuestAge(5)">5-6 yaş</button>
+        </div>
+      } @else {
+        <p class="mk-note">Yaş grubunu çocuğunuzun hesabında Profil sayfasından değiştirebilirsiniz.</p>
+      }
+
+      <h3>Ses</h3>
+      <div class="mk-chips">
+        <button type="button" [class.on]="minik.settings().sound" (click)="toggleSound()">{{ minik.settings().sound ? '🔊 Açık' : '🔇 Kapalı' }}</button>
+      </div>
+
+      <h3>Evde birlikte yapın</h3>
+      <ul class="mk-home">
+        @for (a of acts; track a.id) {
+          <li><strong>{{ a.emoji }} {{ a.title }}</strong> <small>{{ a.area }} · {{ a.goal }}</small><br />{{ a.home }}</li>
+        }
+      </ul>
+
+      <div class="mk-row">
+        <button type="button" class="btn primary" (click)="parentOpen.set(false)">Kapat</button>
+      </div>
+    </div>
+  </div>
+}

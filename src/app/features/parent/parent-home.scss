@@ -62,3 +62,11 @@ b.low { color: #dc2626; }
   .child-head { flex-wrap: wrap; }
   .unlink { margin-left: 0; }
 }
+
+.minik-acts { list-style: none; padding: 0; margin: 0 0 12px; display: grid; gap: 6px; }
+.minik-acts li { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px dashed #e2e8f0; font-size: 0.9rem; }
+.minik-acts small { color: #64748b; margin-left: 4px; }
+.minik-acts b { color: #e2e8f0; }
+.minik-acts b.on { color: #f59e0b; }
+.minik-tip { background: #fff7ed; border-radius: 12px; padding: 12px 14px; margin-bottom: 8px; }
+.minik-tip p { margin: 4px 0 0; }

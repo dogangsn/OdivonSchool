@@ -46,6 +46,19 @@ describe('grade-promotion', () => {
     expect(c[c.length - 1].grade).toBe(12);
   });
 
+  it('Minik: 5-6 yaş 1. sınıfa, 4-5 yaş ana sınıfına geçer', () => {
+    const now = at('2026-09-10');
+    const big = { role: 'student' as const, grade: null, gradeLevel: 'okuloncesi' as const, preschoolAge: 5 as const, createdAt: 0, gradeYear: 2025 };
+    expect(needsPromotion(big, now)).toBeTrue();
+    expect(needsPromotion({ ...big, gradeYear: 2026 }, now)).toBeFalse();
+    const c = promotionChoices(big, now);
+    expect(c[0]).toEqual(jasmine.objectContaining({ grade: 1, gradeLevel: 'ilkokul', preschoolAge: null, primary: true }));
+    expect(promotionUpdate(c[0], now)).toEqual({ grade: 1, gradeLevel: 'ilkokul', gradeYear: 2026, preschoolAge: null });
+    const small = promotionChoices({ ...big, preschoolAge: 4 }, now);
+    expect(small[0]).toEqual(jasmine.objectContaining({ gradeLevel: 'okuloncesi', preschoolAge: 5 }));
+    expect(levelChangeMessage(0, 1)).toContain('İlkokul');
+  });
+
   it('cevap güncel ders yılını yazar', () => {
     const u = promotionUpdate({ label: '', grade: 9, gradeLevel: 'lise' }, at('2026-08-20'));
     expect(u).toEqual({ grade: 9, gradeLevel: 'lise', gradeYear: 2026 });

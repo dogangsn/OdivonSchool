@@ -1,0 +1,77 @@
+<div class="mp" [style.--c]="act?.color ?? '#6366f1'">
+  <div class="mp-top">
+    <a routerLink="/minik" class="mp-home" aria-label="Minik ana sayfası">🏠</a>
+    <div class="mp-bar" role="progressbar" [attr.aria-valuenow]="index()" [attr.aria-valuemax]="total()"><div [style.width.%]="finished() ? 100 : progressPct()"></div></div>
+    <button type="button" class="mp-sound" (click)="sayPrompt()" aria-label="Soruyu tekrar dinle">🔊</button>
+  </div>
+
+  @if (!act) {
+    <section class="mp-center"><p>Bu oyun bulunamadı.</p><a routerLink="/minik" class="btn primary">Oyunlara dön</a></section>
+  } @else if (timeUp()) {
+    <section class="mp-center">
+      <span class="mp-big">🌙</span>
+      <h2>Bugünlük bu kadar!</h2>
+      <p>Çok güzel oynadın. Yarın yine bekleriz!</p>
+      <a routerLink="/minik" class="btn primary">Tamam</a>
+    </section>
+  } @else if (finished()) {
+    <section class="mp-center">
+      <div class="mp-stars" [attr.aria-label]="stars() + ' yıldız'">
+        @for (i of [1, 2, 3]; track i) { <span [class.on]="stars() >= i" [style.animation-delay.ms]="i * 200">★</span> }
+      </div>
+      <h2>{{ stars() === 3 ? 'Muhteşem!' : stars() === 2 ? 'Çok güzel!' : 'Bitirdin!' }}</h2>
+      <div class="mp-actions">
+        <button type="button" class="mp-btn" (click)="start()">🔁 Tekrar oyna</button>
+        <button type="button" class="mp-btn alt" (click)="home()">🎈 Başka oyun</button>
+      </div>
+      <aside class="mp-home-tip">
+        <strong>👪 Evde birlikte yapın:</strong> {{ act.home }}
+      </aside>
+    </section>
+  } @else if (tracing()) {
+    <section class="mp-q">
+      <h2>Yıldızdan başla, bayrağa kadar yolu izle!</h2>
+      <div class="mp-trace">
+        <canvas #trace [attr.aria-label]="traceLabel()" (pointerdown)="traceDown($event)" (pointermove)="traceMove($event)"
+                (pointerup)="traceUp()" (pointercancel)="traceUp()" (pointerleave)="traceUp()"></canvas>
+      </div>
+    </section>
+  } @else if (round(); as r) {
+    <section class="mp-q">
+      <h2>{{ r.prompt }}</h2>
+
+      @if (r.visual; as v) {
+        <div class="mp-visual" [class.pattern]="v.kind === 'pattern'">
+          @for (e of v.items; track $index) { <span>{{ e }}</span> }
+          @if (v.kind === 'pattern') { <span class="mp-qmark">?</span> }
+        </div>
+      }
+
+      <div class="mp-options" [class.two]="r.options.length === 2" [class.four]="r.options.length === 4">
+        @for (o of r.options; track $index; let i = $index) {
+          <button type="button" class="mp-opt" [class.shake]="wrongPick() === i" [class.right]="locked() && i === r.correct"
+                  (click)="choose(i)" [attr.aria-label]="o.kind === 'number' ? o.value : o.kind === 'emoji' ? (o.label ?? o.value) : 'seçenek ' + (i + 1)">
+            @switch (o.kind) {
+              @case ('number') {
+                <span class="mp-num">{{ o.value }}</span>
+                <span class="mp-dots">@for (d of dots(o.value); track $index) { <i></i> }</span>
+              }
+              @case ('emoji') {
+                <span class="mp-emoji">{{ o.value }}</span>
+                @if (o.label && locked()) { <small>{{ o.label }}</small> }
+              }
+              @case ('shape') { <span class="mp-shape"><app-minik-shape [shape]="o.shape" [color]="o.color" /></span> }
+              @case ('group') {
+                <span class="mp-group">@for (e of o.items; track $index) { <span>{{ e }}</span> }</span>
+              }
+            }
+          </button>
+        }
+      </div>
+    </section>
+  }
+
+  @if (feedback(); as f) {
+    <div class="mp-fb" [class.ok]="f.ok" role="status">{{ f.ok ? '🎉' : '🤔' }} {{ f.text }}</div>
+  }
+</div>

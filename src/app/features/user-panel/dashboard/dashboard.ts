@@ -1,5 +1,5 @@
-import { Component, inject, computed, signal } from '@angular/core';
-import { RouterLink } from '@angular/router';
+import { Component, inject, computed, signal, effect } from '@angular/core';
+import { Router, RouterLink } from '@angular/router';
 import { DatePipe } from '@angular/common';
 import { StudentClasses } from '../student-classes/student-classes';
 import { MyBehavior } from '../my-behavior/my-behavior';
@@ -9,7 +9,7 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { switchMap, of } from 'rxjs';
 import { AuthService } from '../../../core/services/auth';
 import { FirestoreService } from '../../../core/services/firestore';
-import { canPlayGames, isStudent } from '../../../models/user';
+import { canPlayGames, isMinik, isStudent } from '../../../models/user';
 import { SIGNUP_GRADES, levelForGrade } from '../../../models/test-category';
 import { levelForXp, levelProgress } from '../../../games/scoring';
 import { LearningService } from '../../../core/services/learning';
@@ -24,6 +24,7 @@ import { environment } from '../../../../environments/environment';
 })
 export class Dashboard {
   private auth = inject(AuthService);
+  private router = inject(Router);
   private firestoreSvc = inject(FirestoreService);
   private learning = inject(LearningService);
 
@@ -72,11 +73,16 @@ export class Dashboard {
   streakDays = computed(() => this.appUser()?.streakDays ?? 0);
   badgeCount = computed(() => this.appUser()?.badges?.length ?? 0);
 
+  // Minik (okul öncesi) has its own child-friendly home.
+  private minikRedirect = effect(() => {
+    if (isMinik(this.appUser())) this.router.navigateByUrl('/minik', { replaceUrl: true });
+  });
+
   // --- "Kaçıncı sınıftasın?" for accounts created without a sınıf ---
-  readonly gradeChoices = SIGNUP_GRADES;
+  readonly gradeChoices = SIGNUP_GRADES.filter((g) => g.value >= 0);
   needsGrade = computed(() => {
     const u = this.appUser();
-    return isStudent(u) && !u!.grade && u!.gradeLevel !== 'kpss';
+    return isStudent(u) && !u!.grade && u!.gradeLevel !== 'kpss' && u!.gradeLevel !== 'okuloncesi';
   });
   savingGrade = signal(false);
   isStudent = computed(() => isStudent(this.appUser()));
