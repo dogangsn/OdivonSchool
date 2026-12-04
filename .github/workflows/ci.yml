@@ -40,12 +40,30 @@ jobs:
       - run: npm ci
       - run: npx tsc --noEmit
 
-  # Every push to master that passes build + tests is deployed to Firebase.
-  # Authentication uses GitHub OIDC (no long-lived JSON key/repository secret).
-  # Cloud Functions are only deployed when the repo variable
-  # DEPLOY_FUNCTIONS is "true" (requires the Blaze plan).
+  # Cloudflare Worker (cloudflare/): API that replaced the Blaze-only functions.
+  worker:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cloudflare
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm test
+
+  # Every push to master that passes build + tests is deployed.
+  # - Site + /api: Cloudflare Workers (cloudflare/wrangler.jsonc), when the
+  #   repository secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID exist.
+  # - Firestore rules/indexes: Firebase (GitHub OIDC, no JSON key).
+  # - Firebase Hosting: kept as a fallback until the domain points to
+  #   Cloudflare; set the repo variable FIREBASE_HOSTING to "off" to stop it.
+  # - Cloud Functions: only when the repo variable DEPLOY_FUNCTIONS is "true" (Blaze).
   deploy:
-    needs: [web, functions]
+    needs: [web, functions, worker]
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     permissions:
@@ -54,22 +72,39 @@ jobs:
     concurrency:
       group: firebase-deploy
       cancel-in-progress: false
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       - uses: actions/download-artifact@v4
         with:
           name: web-dist
           path: dist/odivon-school/browser
+      - name: Deploy site + API to Cloudflare Workers
+        working-directory: cloudflare
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::warning::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID secrets yok; Cloudflare'e yayın atlandı."
+            exit 0
+          fi
+          npm ci
+          npx wrangler deploy
       - name: Authenticate to Google Cloud
         uses: google-github-actions/auth@v2
         with:
           workload_identity_provider: projects/85105551551/locations/global/workloadIdentityPools/github-actions/providers/github
           service_account: github-deploy@odivonschool.iam.gserviceaccount.com
-      - name: Deploy hosting + Firestore rules/indexes
-        run: npx -y firebase-tools@13 deploy --only hosting,firestore:rules,firestore:indexes --project odivonschool --non-interactive --force
+      - name: Deploy Firestore rules/indexes
+        run: npx -y firebase-tools@13 deploy --only firestore:rules,firestore:indexes --project odivonschool --non-interactive --force
+      - name: Deploy Firebase Hosting (fallback)
+        if: vars.FIREBASE_HOSTING != 'off'
+        # Firebase Hosting kotası dolarsa Cloudflare yayınını bozmasın.
+        continue-on-error: true
+        run: npx -y firebase-tools@13 deploy --only hosting --project odivonschool --non-interactive --force
       - name: Deploy functions
         if: vars.DEPLOY_FUNCTIONS == 'true'
         run: |

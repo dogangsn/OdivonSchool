@@ -1,0 +1,30 @@
+/**
+ * OdivonSchool on Cloudflare Workers.
+ * Static files (Angular build) are served by the assets layer with SPA
+ * fallback; only /api/* reaches this code (run_worker_first in wrangler.jsonc).
+ */
+import type { Env } from './env';
+import { HttpsError, errorResponse, runCallable, type CallableHandler } from './callable';
+import { paytrCallback, paytrStart } from './paytr';
+import { kitapPdf } from './bookProxy';
+
+/** Callable endpoints: the client calls them with httpsCallableFromURL(`/api/<name>`). */
+const CALLABLES: Record<string, CallableHandler> = {
+  paytrStart,
+};
+
+export default {
+  async fetch(request, env, ctx): Promise<Response> {
+    const url = new URL(request.url);
+    if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(request);
+    const name = url.pathname.slice(5).replace(/\/$/, '');
+
+    if (name === 'health') return new Response('ok', { headers: { 'Cache-Control': 'no-store' } });
+    if (name === 'paytrCallback') return paytrCallback(request, env);
+    if (name === 'kitapPdf') return kitapPdf(request);
+
+    const handler = CALLABLES[name];
+    if (handler) return runCallable(handler, request, env, ctx);
+    return errorResponse(new HttpsError('not-found', 'Böyle bir servis yok.'));
+  },
+} satisfies ExportedHandler<Env>;

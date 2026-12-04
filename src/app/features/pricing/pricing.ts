@@ -4,7 +4,8 @@ import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { DomSanitizer, SafeResourceUrl } from '@angular/platform-browser';
-import { Functions, httpsCallable } from '@angular/fire/functions';
+import { Functions, httpsCallableFromURL } from '@angular/fire/functions';
+import { apiUrl } from '../../core/utils/api-url';
 import { AuthService } from '../../core/services/auth';
 
 interface PricingPlan {
@@ -191,10 +192,11 @@ export class Pricing {
     this.checkoutError.set(null);
     this.checkoutStep.set('processing');
     try {
-      const start = httpsCallable<
+      // Cloudflare Worker (cloudflare/src/paytr.ts), Firebase callable protokolüyle.
+      const start = httpsCallableFromURL<
         { plan: string; period: string; phone: string },
         { token: string; merchantOid: string }
-      >(this.functions, 'paytrStart');
+      >(this.functions, apiUrl('paytrStart'));
       const res = await start({ plan: plan.id, period: this.isYearly() ? 'yearly' : 'monthly', phone });
       this.merchantOid = res.data.merchantOid;
       this.paytrUrl.set(

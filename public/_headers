@@ -1,0 +1,15 @@
+# Cloudflare Workers static assets: response headers (firebase.json "headers" karşılığı).
+# Bu dosya yayınlanmaz; yalnızca Cloudflare tarafından okunur. Diğer dosyalar
+# varsayılan olarak ETag ile yeniden doğrulanır (hash'li paketleri service worker önbelleğe alır).
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/version.json
+  Cache-Control: no-cache, no-store, must-revalidate
+
+/index.html
+  Cache-Control: no-cache
+
+/sw.js
+  Cache-Control: no-cache

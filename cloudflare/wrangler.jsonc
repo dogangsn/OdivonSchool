@@ -1,0 +1,26 @@
+// Cloudflare Worker: serves the Angular build (static assets, SPA fallback)
+// and the small API that used to be Cloud Functions (PayTR, kitap PDF proxy).
+// Deployed by .github/workflows/ci.yml (wrangler deploy) on every master push.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "odivon-school",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-11-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "../dist/odivon-school/browser",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // Only /api/* runs Worker code; every other request is a free static asset hit.
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    "FIREBASE_PROJECT_ID": "odivonschool",
+    "APP_URL": "https://school.odivon.com",
+    // "1" while testing PayTR, "0" when taking real payments.
+    "PAYTR_TEST_MODE": "1"
+  },
+  // Secrets (wrangler secret put / CI): PAYTR_MERCHANT_ID, PAYTR_MERCHANT_KEY,
+  // PAYTR_MERCHANT_SALT, FIREBASE_SERVICE_ACCOUNT (service account JSON).
+  "observability": { "enabled": true }
+}

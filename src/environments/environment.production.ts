@@ -25,15 +25,20 @@ export const environment = {
    * Akıllı Kütüphane: optional URL of the kitapPdf function
    * (functions/src/bookProxy.ts), used when MEB's server does not let the
    * browser read a PDF cross-site. Empty = only MEB's own links are tried.
-   * After deploying functions: https://us-central1-odivonschool.cloudfunctions.net/kitapPdf
+   * Cloudflare Worker'da çalışır (cloudflare/src/bookProxy.ts).
    */
-  libraryProxyUrl: '',
+  libraryProxyUrl: '/api/kitapPdf',
   /**
    * Akıllı Kütüphane: MEB kitaplarının sayfa resimleri (WebP) bu sitede durur.
    * .github/workflows/kutuphane.yml PDF'leri MEB'den alıp buraya yükler.
    * Okuyucu kitabı önce buradan açar; yoksa MEB PDF'ine döner.
    */
   libraryPagesUrl: 'https://odivon-kitap.web.app',
+  /**
+   * Cloudflare Worker API'si (cloudflare/src): PayTR vb. eski Cloud Functions.
+   * Göreli yol = sitenin kendi adresi (school.odivon.com/api/...).
+   */
+  apiUrl: '/api',
   /** Ayrı yönetim paneli (OdivonSchoolAdmin), yöneticilere üst menüde bağlantı olarak gösterilir. */
   adminUrl: 'https://odivon-school-admin.web.app',
 };
