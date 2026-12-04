@@ -44,6 +44,10 @@ export interface AppUser {
   school?: string;
   branch?: string;
   teacherVerified?: boolean; // set by admins only
+  /** Admin marked the e-mail as confirmed in the admin panel: no verification link needed. */
+  emailConfirmed?: boolean;
+  /** Mirrors Firebase Auth emailVerified (written by the user once the link is clicked). */
+  emailVerified?: boolean;
 
   // Notifications: pool updates newer than this are shown as unread.
   lastNotifSeenAt?: number;

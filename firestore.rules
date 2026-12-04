@@ -158,7 +158,8 @@ service cloud.firestore {
         !('teacherVerified' in request.resource.data) &&
         !request.resource.data.keys().hasAny(['subscriptionPlan', 'subscriptionPeriod',
                                               'subscriptionStartedAt', 'subscriptionSource',
-                                              'suspended', 'suspendedReason', 'schoolId']) &&
+                                              'suspended', 'suspendedReason', 'schoolId',
+                                              'emailConfirmed', 'emailVerified']) &&
         request.resource.data.get('xp', 0) == 0 &&
         request.resource.data.get('badges', []).size() == 0;
       allow update: if isAdmin() ||
@@ -167,7 +168,10 @@ service cloud.firestore {
             .hasOnly(['displayName', 'gradeLevel', 'grade', 'gradeYear', 'preschoolAge', 'school', 'branch',
                       'lastNotifSeenAt', 'xp', 'streakDays', 'lastPlayedDate', 'badges',
                       'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt',
-                      'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar', 'schoolId']) &&
+                      'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar', 'schoolId', 'emailVerified']) &&
+          // emailVerified only mirrors a real Auth verification (emailConfirmed stays admin-only).
+          (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['emailVerified']) ||
+            (request.resource.data.emailVerified == true && request.auth.token.email_verified == true)) &&
           (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['schoolId']) ||
             request.resource.data.get('schoolId', '') == '' ||
             existsAfter(/databases/$(database)/documents/schools/$(request.resource.data.schoolId)/staff/$(userId)) ||

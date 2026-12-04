@@ -29,7 +29,7 @@ export class Login {
     try {
       await this.auth.login(loginIdToEmail(this.email), this.password);
       const back = this.returnUrl();
-      if (back && this.auth.needsVerification()) {
+      if (back && (await this.auth.needsVerification())) {
         this.router.navigate(['/eposta-dogrula'], { queryParams: { donus: back } });
       } else {
         this.router.navigateByUrl(back ?? (await this.auth.homeUrl()));

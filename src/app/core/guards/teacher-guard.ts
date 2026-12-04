@@ -1,7 +1,7 @@
 import { inject } from '@angular/core';
 import { CanActivateFn, Router } from '@angular/router';
 import { filter, map, take } from 'rxjs';
-import { AuthService } from '../services/auth';
+import { AuthService, needsEmailVerification } from '../services/auth';
 
 /** Teacher area: teachers and admins only. UX gate; Firestore rules are the real boundary. */
 export const teacherGuard: CanActivateFn = () => {
@@ -12,7 +12,7 @@ export const teacherGuard: CanActivateFn = () => {
     filter((u) => u !== undefined),
     take(1),
     map((u) => {
-      if (u && auth.needsVerification()) return router.createUrlTree(['/eposta-dogrula']);
+      if (u && needsEmailVerification(auth.currentUser(), u)) return router.createUrlTree(['/eposta-dogrula']);
       if (u?.role === 'teacher' || u?.role === 'admin') return true;
       return router.createUrlTree([u ? '/panel' : '/giris']);
     })

@@ -24,6 +24,11 @@ describe('needsEmailVerification', () => {
     expect(needsEmailVerification(fakeUser('ayse.k7m2@ogrenci.odivonschool.firebaseapp.com', false, after))).toBeFalse();
   });
 
+  it('skips accounts an admin marked as confirmed', () => {
+    expect(needsEmailVerification(fakeUser('a@b.com', false, after), { emailConfirmed: true })).toBeFalse();
+    expect(needsEmailVerification(fakeUser('a@b.com', false, after), { emailConfirmed: false })).toBeTrue();
+  });
+
   it('is false when nobody is signed in', () => {
     expect(needsEmailVerification(null)).toBeFalse();
   });

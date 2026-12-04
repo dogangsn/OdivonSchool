@@ -1,6 +1,6 @@
 import { inject } from '@angular/core';
 import { CanActivateFn, Router } from '@angular/router';
-import { map, take } from 'rxjs';
+import { from, map, of, switchMap, take } from 'rxjs';
 import { AuthService, needsEmailVerification } from '../services/auth';
 
 /**
@@ -13,12 +13,13 @@ export const authGuard: CanActivateFn = (_route, state) => {
 
   return auth.authState$.pipe(
     take(1),
-    map((fbUser) => {
-      if (!fbUser) return router.createUrlTree(['/giris'], { queryParams: { donus: state.url } });
-      if (needsEmailVerification(fbUser)) {
-        return router.createUrlTree(['/eposta-dogrula'], { queryParams: { donus: state.url } });
-      }
-      return true;
+    switchMap((fbUser) => {
+      if (!fbUser) return of(router.createUrlTree(['/giris'], { queryParams: { donus: state.url } }));
+      if (!needsEmailVerification(fbUser)) return of(true);
+      // Not verified via the link: an admin may have confirmed the e-mail instead.
+      return from(auth.needsVerification()).pipe(
+        map((needs) => (needs ? router.createUrlTree(['/eposta-dogrula'], { queryParams: { donus: state.url } }) : true))
+      );
     })
   );
 };

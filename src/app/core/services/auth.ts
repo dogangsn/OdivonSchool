@@ -25,9 +25,14 @@ export const EMAIL_VERIFICATION_CUTOFF = Date.parse('2026-10-25T01:00:00Z');
 
 const LAST_SEEN_EVERY_MS = 6 * 60 * 60 * 1000;
 
-/** True when this signed-in user must confirm their e-mail before using the app. */
-export function needsEmailVerification(user: User | null | undefined): boolean {
+/**
+ * True when this signed-in user must confirm their e-mail before using the app.
+ * `profile` is the users/{uid} doc: an admin can mark the e-mail as confirmed
+ * there (emailConfirmed) from the admin panel instead of the user clicking the link.
+ */
+export function needsEmailVerification(user: User | null | undefined, profile?: Pick<AppUser, 'emailConfirmed'> | null): boolean {
   if (!user || user.emailVerified) return false;
+  if (profile?.emailConfirmed === true) return false;
   // Teacher-made student accounts use an address nobody receives mail at.
   if (isStudentAccountEmail(user.email)) return false;
   const created = Date.parse(user.metadata?.creationTime ?? '');
@@ -103,13 +108,37 @@ export class AuthService {
    * when it is older than 6 hours.
    */
   private stampLastSeen(uid: string, u: AppUser | undefined) {
-    if (!u || this.lastSeenUid === uid) return;
+    if (!u) return;
+    this.mirrorEmailVerified(uid, u);
+    if (this.lastSeenUid === uid) return;
     this.lastSeenUid = uid;
     const now = Date.now();
     if (u.lastSeenAt && now - u.lastSeenAt < LAST_SEEN_EVERY_MS) return;
     updateDoc(doc(this.firestore, `users/${uid}`), { lastSeenAt: now }).catch(() => {
       // Metrics only; never bother the user.
     });
+  }
+
+  /** Lets the admin panel see who clicked the verification link (rules check the token). */
+  private mirrorEmailVerified(uid: string, u: AppUser) {
+    const fb = this.auth.currentUser;
+    if (u.emailVerified || !fb || fb.uid !== uid || !fb.emailVerified) return;
+    updateDoc(doc(this.firestore, `users/${uid}`), { emailVerified: true }).catch(() => {});
+  }
+
+  /** The signed-in Firebase user, if any. */
+  currentUser(): User | null {
+    return this.auth.currentUser;
+  }
+
+  /** Reads users/{uid}.emailConfirmed (set by an admin). */
+  private async adminConfirmed(uid: string): Promise<boolean> {
+    try {
+      const snap = await getDoc(doc(this.firestore, `users/${uid}`));
+      return snap.data()?.['emailConfirmed'] === true;
+    } catch {
+      return false;
+    }
   }
 
   async register(
@@ -183,17 +212,19 @@ export class AuthService {
     if (!user) return false;
     await user.reload();
     if (user.emailVerified) await user.getIdToken(true);
-    return !needsEmailVerification(this.auth.currentUser);
+    return !(await this.needsVerification());
   }
 
-  /** Whether the current Firebase user still has to verify their e-mail. */
-  needsVerification(): boolean {
-    return needsEmailVerification(this.auth.currentUser);
+  /** Whether the current Firebase user still has to verify their e-mail (or have an admin confirm it). */
+  async needsVerification(): Promise<boolean> {
+    const user = this.auth.currentUser;
+    if (!needsEmailVerification(user)) return false;
+    return !(await this.adminConfirmed(user!.uid));
   }
 
   /** Landing page for the signed-in user's role (waits for the user doc). */
   async homeUrl(): Promise<string> {
-    if (this.needsVerification()) return '/eposta-dogrula';
+    if (await this.needsVerification()) return '/eposta-dogrula';
     const user = await firstValueFrom(
       this.appUser$.pipe(
         filter((u) => u !== undefined),
