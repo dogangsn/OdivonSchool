@@ -26,7 +26,7 @@ OdivonSchool; Türkiye Cumhuriyeti MEB ve ÖSYM müfredatına tam uyumlu, İlkok
 ### Teknoloji Bileşenleri
 - **Frontend Çatısı:** Angular 20.3 (Standalone Components, Signals, `toSignal`, modern `@if`/`@for` kontrol blokları)
 - **Stil & Tasarım:** Vanilla SCSS, CSS Custom Properties (CSS Değişkenleri), responsive tasarım sistemi, Glassmorphism ve mikro animasyonlar
-- **BaaS (Backend-as-a-Service):** Firebase 11 (Authentication, Cloud Firestore, Cloud Functions v2, Firebase Hosting)
+- **BaaS (Backend-as-a-Service):** Firebase 11 (Authentication, Cloud Firestore, Cloud Functions v2); barındırma Cloudflare Workers
 - **Yapay Zekâ Entegrasyonu:** Google Gemini 2.0 Flash (`gemini-2.0-flash`) — JSON Schema ve REST API tabanlı doğrudan üretim
 - **Derleyici & Paketleyici:** `@angular/build` (Vite & esbuild tabanlı ultra hızlı derleme)
 
@@ -37,7 +37,7 @@ OdivonSchool; Türkiye Cumhuriyeti MEB ve ÖSYM müfredatına tam uyumlu, İlkok
 ```
 OdivonSchool/
 ├── .firebaserc                     # Firebase proje ve ortam eşleştirmeleri
-├── firebase.json                   # Hosting, Firestore kuralları ve Functions tanımları
+├── firebase.json                   # Firestore kuralları ve Functions tanımları
 ├── firestore.rules                 # Rol bazlı Firestore güvenlik kuralları
 ├── firestore.indexes.json          # Composite indeks tanımlamaları
 ├── package.json                    # Proje bağımlılıkları ve npm scriptleri
@@ -361,16 +361,14 @@ Projeyi Firebase altyapısına canlı olarak dağıtmak için aşağıdaki adım
 firebase deploy --only firestore:rules,firestore:indexes
 ```
 
-### 9.2. Web Uygulamasını (Hosting) Yayınlama
-1. Production derlemesini alın:
-   ```bash
-   npm run build
-   ```
-2. Hosting'e dağıtın:
-   ```bash
-   firebase deploy --only hosting
-   ```
-Uygulamanız Firebase tarafından sağlanan canlı alan adında (Örn: `https://odivonschool.web.app`) yayınlanacaktır.
+### 9.2. Web Uygulamasını Yayınlama (Cloudflare Workers)
+`master`'a her push'ta GitHub Actions siteyi derler ve `cloudflare/` Worker'ı ile
+`https://school.odivon.com` adresine yayınlar. Elle yayın:
+```bash
+npm run build
+cd cloudflare && npm ci && npx wrangler deploy
+```
+Ayrıntılar: `cloudflare/README.md`.
 
 ---
 

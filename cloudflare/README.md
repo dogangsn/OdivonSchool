@@ -25,13 +25,12 @@ Statik dosya istekleri Worker kodunu çalıştırmaz (ücretsiz ve sınırsız).
 4. **Alan adı**: `odivon.com` Cloudflare'de olmalı (nameserver'lar Cloudflare'e
    yönlendirilir; MX/TXT kayıtları içe aktarılırken korunur). Sonra Worker →
    Settings → Domains & Routes → Add Custom Domain → `school.odivon.com`
-   (admin için `admin.odivon.com` gibi). Firebase Hosting'deki eski özel alan kaydını
-   kaldırın.
+   (admin paneli: `adminschool.odivon.com`). İkisi de artık `wrangler.jsonc` `routes` ile bağlı.
 5. **Firebase Auth yetkili alanlar**: Firebase konsolu → Authentication → Settings →
    Authorized domains → `school.odivon.com` zaten var; workers.dev adresiyle
    denemek için onu da ekleyin.
-6. Alan Cloudflare'e geçtikten sonra GitHub'da repo değişkeni `FIREBASE_HOSTING=off`
-   yapın; Firebase Hosting'e yayın durur.
+6. Firebase Hosting artık kullanılmıyor (2026-12-05); yalnızca kütüphane sayfa
+   resimleri sitesi `odivon-kitap` orada duruyor.
 
 ## Ödeme (PayTR) için secret'lar
 
