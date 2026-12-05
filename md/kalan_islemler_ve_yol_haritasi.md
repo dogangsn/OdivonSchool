@@ -6,7 +6,7 @@ Bu belge; OdivonSchool projesinin mevcut durumunu, tamamlanmış bileşenlerini 
 
 ## 📊 Mevcut Durum Özeti
 
-- **Canlı Dağıtım URL'i:** [https://odivonschool.web.app](https://odivonschool.web.app) (Firebase Hosting üzerinde canlıda)
+- **Canlı Dağıtım URL'i:** [https://school.odivon.com](https://school.odivon.com) (Cloudflare Workers üzerinde canlıda)
 - **Firebase Konsolu:** [https://console.firebase.google.com/project/odivonschool/overview](https://console.firebase.google.com/project/odivonschool/overview)
 - **Kategori Sayısı:** Firestore'da **88 Kategori** (İlkokul, Ortaokul, Lise, KPSS) tanımlı.
 - **Soru Sayısı:** Firestore'da şu an **77 Onaylı Soru** bulunuyor.
@@ -58,13 +58,8 @@ Bu belge; OdivonSchool projesinin mevcut durumunu, tamamlanmış bileşenlerini 
 
 ### 3. 🌐 Özel Alan Adı (Custom Domain) Bağlama
 
-- **Mevcut Durum:**
-  Platform şu an Firebase'in ücretsiz `https://odivonschool.web.app` alan adında çalışıyor.
-- **Yapılacak İşlem:**
-  Kurumsal alan adının (örneğin `odivonschool.com` veya `odivon.com`) bağlanması:
-  1. Firebase Console > Hosting > **"Özel etki alanı ekle"** butonuna tıklanır.
-  2. Domain sağlayıcınızın (GoDaddy, Namecheap, Natro vb.) DNS yönetim paneline Firebase'in vereceği **A** ve **TXT** kayıtları girilir.
-  3. Firebase otomatik olarak ücretsiz SSL sertifikası (HTTPS) tanımlar.
+- **Durum: TAMAMLANDI (2026-12-05).** Site `https://school.odivon.com`, yönetim paneli
+  `https://adminschool.odivon.com` adresinde Cloudflare Workers üzerinde yayında (DNS Cloudflare'de).
 
 ---
 

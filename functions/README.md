@@ -60,7 +60,7 @@ hesaplarına hiçbir zaman e-posta gönderilmez.
    ```bash
    cd functions && npm install && npm test && cd ..
    npx ng build
-   firebase deploy --only functions,hosting
+   firebase deploy --only functions
    ```
    İlk dağıtımda Firebase, Cloud Scheduler ve ilgili API'leri açmak için onay
    isteyebilir; "y" ile onaylayın.
@@ -106,6 +106,9 @@ Fonksiyon yalnızca MEB adreslerini (tymm.meb.gov.tr, meb.ai) açar; PDF'leri sa
 
 ## PayTR ödeme (paytrStart + paytrCallback)
 
+> **2026-12-05:** PayTR artık Cloudflare Worker'da çalışıyor (`cloudflare/src/paytr.ts`,
+> kurulum `cloudflare/README.md`). Aşağıdaki Cloud Functions sürümü yalnızca Blaze'e geçilirse kullanılır.
+
 Fiyatlandırma sayfasındaki Pro/VIP butonları PayTR iFrame API ile çalışır.
 Kart bilgisi sitemize hiç girmez; PayTR'nin kendi sayfası modalın içinde açılır.
 Ödemeler tek seferliktir (aylık/yıllık süre), otomatik yenileme yoktur.
@@ -133,7 +136,7 @@ Canlıya alma (proje sahibi):
    ```
 3. PayTR Mağaza Paneli → *Destek & Kurulum → Ayarlar → Bildirim URL*:
    `https://us-central1-odivonschool.cloudfunctions.net/paytrCallback`
-4. Deploy: `firebase deploy --only functions:paytrStart,functions:paytrCallback,firestore:rules,hosting`
+4. Deploy: `firebase deploy --only functions:paytrStart,functions:paytrCallback,firestore:rules`
    (veya GitHub'da `DEPLOY_FUNCTIONS=true` değişkeniyle CI. Gizli anahtarlar
    girilmeden fonksiyon deploy'u hata verir.)
 5. Test modu varsayılan açıktır (`PAYTR_TEST_MODE=1`). PayTR test kartıyla

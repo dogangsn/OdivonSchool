@@ -84,7 +84,8 @@ export const DATA_CATEGORIES: { cat: string; items: string; purpose: string; bas
 
 /** Hizmet sağlayıcılar (aktarım yapılan alıcı grupları, md. 8-9). */
 export const PROCESSORS: { name: string; what: string; where: string }[] = [
-  { name: 'Google Firebase (Authentication, Firestore, Hosting, Cloud Functions)', what: 'Hesap, uygulama verisi, barındırma', where: 'Yurt dışı (Google LLC / Google Ireland)' },
+  { name: 'Google Firebase (Authentication, Firestore, Cloud Functions)', what: 'Hesap ve uygulama verisi', where: 'Yurt dışı (Google LLC / Google Ireland)' },
+  { name: 'Cloudflare, Inc.', what: 'Sitenin barındırılması, ödeme ve kitap servisleri (IP adresi, istek kayıtları)', where: 'Yurt dışı' },
   { name: 'Google Analytics 4', what: 'Anonim kullanım istatistiği (yalnızca izinle)', where: 'Yurt dışı' },
   { name: 'Google Gemini API', what: 'Yapay zekâ özellikleri açıksa: soru metni veya fotoğrafı', where: 'Yurt dışı' },
   { name: 'PayTR Ödeme Hizmetleri A.Ş.', what: 'Kartla ödeme', where: 'Türkiye' },
