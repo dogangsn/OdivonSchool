@@ -40,5 +40,5 @@ export const environment = {
    */
   apiUrl: '/api',
   /** Ayrı yönetim paneli (OdivonSchoolAdmin), yöneticilere üst menüde bağlantı olarak gösterilir. */
-  adminUrl: 'https://odivon-school-admin.web.app',
+  adminUrl: 'https://adminschool.odivon.com',
 };
