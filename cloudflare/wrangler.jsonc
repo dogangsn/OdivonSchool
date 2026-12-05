@@ -14,6 +14,8 @@
     // Only /api/* runs Worker code; every other request is a free static asset hit.
     "run_worker_first": ["/api/*"]
   },
+  // school.odivon.com DNS'i Cloudflare'de; alan Worker'a özel alan adı olarak bağlı.
+  "routes": [{ "pattern": "school.odivon.com", "custom_domain": true }],
   "vars": {
     "FIREBASE_PROJECT_ID": "odivonschool",
     "APP_URL": "https://school.odivon.com",

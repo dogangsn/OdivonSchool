@@ -59,8 +59,8 @@ jobs:
   # - Site + /api: Cloudflare Workers (cloudflare/wrangler.jsonc), when the
   #   repository secrets CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID exist.
   # - Firestore rules/indexes: Firebase (GitHub OIDC, no JSON key).
-  # - Firebase Hosting: kept as a fallback until the domain points to
-  #   Cloudflare; set the repo variable FIREBASE_HOSTING to "off" to stop it.
+  # - Firebase Hosting: off since school.odivon.com moved to Cloudflare
+  #   (2026-12-05); set the repo variable FIREBASE_HOSTING to "on" to publish there too.
   # - Cloud Functions: only when the repo variable DEPLOY_FUNCTIONS is "true" (Blaze).
   deploy:
     needs: [web, functions, worker]
@@ -101,7 +101,7 @@ jobs:
       - name: Deploy Firestore rules/indexes
         run: npx -y firebase-tools@13 deploy --only firestore:rules,firestore:indexes --project odivonschool --non-interactive --force
       - name: Deploy Firebase Hosting (fallback)
-        if: vars.FIREBASE_HOSTING != 'off'
+        if: vars.FIREBASE_HOSTING == 'on'
         # Firebase Hosting kotası dolarsa Cloudflare yayınını bozmasın.
         continue-on-error: true
         run: npx -y firebase-tools@13 deploy --only hosting --project odivonschool --non-interactive --force
