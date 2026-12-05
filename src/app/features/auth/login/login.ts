@@ -18,6 +18,7 @@ export class Login {
 
   email = '';
   password = '';
+  showPassword = signal(false);
   errorMessage = signal<string | null>(null);
   infoMessage = signal<string | null>(null);
   loading = signal(false);

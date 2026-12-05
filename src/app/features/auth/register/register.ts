@@ -30,6 +30,7 @@ export class Register {
 
   email = '';
   password = '';
+  showPassword = signal(false);
   displayName = '';
   school = '';
   branch = '';

@@ -181,6 +181,30 @@
   input {
     padding-left: 44px !important;
   }
+
+  .pw-toggle {
+    position: absolute;
+    right: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: none;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--text-subtle);
+    cursor: pointer;
+    transition: color 0.15s ease, background 0.15s ease;
+
+    &:hover { color: var(--text-main); background: color-mix(in srgb, currentColor 8%, transparent); }
+    &:focus-visible { outline: 2px solid var(--primary, currentColor); outline-offset: 1px; }
+  }
+
+  input.has-toggle {
+    padding-right: 48px !important;
+  }
 }
 
 .submit-btn {
