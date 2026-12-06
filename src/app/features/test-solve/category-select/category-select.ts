@@ -87,7 +87,11 @@ export class CategorySelect {
    */
   categories = computed(() => {
     const g = this.grade();
-    const list = this.levelCategories();
+    // The old catalog (no MEB learning outcomes) duplicates the MEB themes and is mostly
+    // empty, so students only see MEB themes. KPSS has no MEB themes and keeps its own list.
+    const list = this.levelCategories().filter(
+      (c) => this.level() === 'kpss' || !!c.outcomes?.length
+    );
     if (g === null) return list;
     return list.filter((c) => !c.grades || c.grades.includes(g));
   });
