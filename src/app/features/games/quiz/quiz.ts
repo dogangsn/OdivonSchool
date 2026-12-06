@@ -7,6 +7,7 @@ import { GameProgressService } from '../../../core/services/game-progress';
 import { Question } from '../../../models/question';
 import { LearningService, answeredPool } from '../../../core/services/learning';
 import { AuthService } from '../../../core/services/auth';
+import { SeenQuestionsService } from '../../../core/services/seen-questions';
 import { TestCategory } from '../../../models/test-category';
 import { AssignmentRef } from '../../../models/classroom';
 import { GameMistake, GameOutcome, GameReward } from '../../../games/game-models';
@@ -87,6 +88,7 @@ export class Quiz implements OnInit, OnDestroy {
   private answerLog: { q: Question; correct: boolean }[] = [];
   private learning = inject(LearningService);
   private authSvc = inject(AuthService);
+  private seen = inject(SeenQuestionsService);
   private maxCombo = 0;
   private startedAt = 0;
   private questionStartedAt = 0;
@@ -101,7 +103,9 @@ export class Quiz implements OnInit, OnDestroy {
     }
     const [category, questions] = await Promise.all([
       firstValueFrom(this.firestoreSvc.categoryById(this.categoryId).pipe(take(1))),
-      firstValueFrom(this.firestoreSvc.questionsForCategory(this.categoryId, QUESTION_COUNT)),
+      firstValueFrom(this.authSvc.authState$.pipe(take(1))).then((u) =>
+        this.seen.pick(u?.uid ?? null, this.categoryId, QUESTION_COUNT).then((p) => p.questions)
+      ),
     ]);
     this.category.set(category ?? null);
     this.questions.set(questions.map((q) => ({ ...q, options: shuffled(Math.random, q.options) })));

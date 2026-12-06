@@ -39,6 +39,11 @@
       <a routerLink="/kategoriler" class="btn primary">Kategorilere Dön</a>
     </div>
   } @else if (session.currentQuestion(); as q) {
+    @if (rotationInfo(); as info) {
+      @if (session.currentIndex() === 0) {
+        <div class="rotation-note card" role="status">🔁 {{ info }}</div>
+      }
+    }
     <!-- Top Quiz Header & Progress -->
     <div class="quiz-top-bar card">
       <div class="top-meta">

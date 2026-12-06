@@ -16,11 +16,13 @@ import { AppUser } from '../../models/user';
 import { Question } from '../../models/question';
 import { AnsweredPoolQuestion, OutcomeStat, OutcomeStatsDoc, ReviewCard } from '../../models/learning';
 import { nextCard, outcomeDeltas } from '../learning';
+import { SeenQuestionsService } from './seen-questions';
 
 /** Akıllı tekrar: review cards and kazanım totals for the signed-in student. */
 @Injectable({ providedIn: 'root' })
 export class LearningService {
   private firestore = inject(Firestore);
+  private seen = inject(SeenQuestionsService);
 
   cards(uid: string): Observable<ReviewCard[]> {
     return (
@@ -52,6 +54,8 @@ export class LearningService {
    */
   async record(user: AppUser, answers: AnsweredPoolQuestion[]): Promise<void> {
     if (answers.length === 0) return;
+    // Soru rotasyonu: çözülen havuz soruları bu konuda tekrar ilk sırada gelmesin.
+    void this.seen.record(user.uid, answers.filter((a) => !a.noCard));
     try {
       const now = Date.now();
       const deck = await getDocs(collection(this.firestore, `users/${user.uid}/reviewCards`));

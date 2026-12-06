@@ -232,6 +232,15 @@ service cloud.firestore {
           request.resource.data.updatedAt is int;
       }
 
+      // Soru rotasyonu: konu başına çözülen sorular (son görülme + doğru mu).
+      match /seenQuestions/{categoryId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId) &&
+          request.resource.data.keys().hasOnly(['q', 'updatedAt']) &&
+          request.resource.data.q is map && request.resource.data.q.size() <= 3000 &&
+          request.resource.data.updatedAt is int;
+      }
+
       match /learning/{docId} {
         allow read: if isOwner(userId) || isParentOf(userId);
         allow create, update: if isOwner(userId) && docId == 'outcomes' &&

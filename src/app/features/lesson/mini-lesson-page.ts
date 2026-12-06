@@ -2,10 +2,10 @@ import { SpeakButton } from '../shared/a11y/speak-button';
 import { Component, computed, inject, signal } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { firstValueFrom } from 'rxjs';
+import { firstValueFrom, take } from 'rxjs';
 import { AuthService } from '../../core/services/auth';
+import { SeenQuestionsService } from '../../core/services/seen-questions';
 import { NotebookService, NoteDetail } from '../../core/services/notebook';
-import { FirestoreService } from '../../core/services/firestore';
 import { GameProgressService } from '../../core/services/game-progress';
 import { LearningService, answeredPool } from '../../core/services/learning';
 import { LessonStep, buildLesson } from '../../core/mini-lesson';
@@ -25,8 +25,8 @@ type Step = LessonStep | QuizStep | { kind: 'done' };
 export class MiniLessonPage {
   private route = inject(ActivatedRoute);
   private auth = inject(AuthService);
+  private seen = inject(SeenQuestionsService);
   private notebook = inject(NotebookService);
-  private firestoreSvc = inject(FirestoreService);
   private progress = inject(GameProgressService);
   private learning = inject(LearningService);
 
@@ -67,7 +67,8 @@ export class MiniLessonPage {
       if (!note?.note) return;
       let quiz: QuizStep[] = [];
       if (note.categoryId) {
-        const qs = await firstValueFrom(this.firestoreSvc.questionsForCategory(note.categoryId, 3)).catch(() => []);
+        const uid = (await firstValueFrom(this.auth.authState$.pipe(take(1))))?.uid ?? null;
+        const qs = await this.seen.pick(uid, note.categoryId, 3).then((p) => p.questions).catch(() => []);
         quiz = qs.map((q) => ({ kind: 'quiz', q }));
       }
       this.steps.set([...buildLesson(note), ...quiz, { kind: 'done' }]);

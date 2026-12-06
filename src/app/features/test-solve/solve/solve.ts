@@ -11,6 +11,8 @@ import { categoryEntry } from '../../../core/tracking';
 import { LearningService, answeredPool } from '../../../core/services/learning';
 import { GameProgressService } from '../../../core/services/game-progress';
 import { OdiService } from '../../../core/services/odi';
+import { SeenQuestionsService } from '../../../core/services/seen-questions';
+import { rotationNote } from '../../../core/question-rotation';
 import { filter, firstValueFrom, take, timeout } from 'rxjs';
 import { FREE_DAILY_TESTS, isUnlimited, startOfToday } from '../../../core/entitlements';
 import { UpgradeWall } from '../../shared/upgrade-wall/upgrade-wall';
@@ -33,6 +35,7 @@ export class Solve implements OnInit {
   private learning = inject(LearningService);
   private progress = inject(GameProgressService);
   private odi = inject(OdiService);
+  private seen = inject(SeenQuestionsService);
   readonly odiEnabled = this.odi.enabled;
   guestQuota = inject(GuestQuotaService);
   session = inject(TestSessionService);
@@ -46,6 +49,8 @@ export class Solve implements OnInit {
   isAnswerChecked = signal(false);
   lastAnswerCorrect = signal<boolean | null>(null);
   isLoading = signal(true);
+  /** Havuzda yeni soru kalmadıysa öğrenciye kısa açıklama. */
+  rotationInfo = signal<string | null>(null);
   isQuotaBlocked = signal(false);
   /** Signed-in free student who used today's tests. */
   isDailyLimit = signal(false);
@@ -78,11 +83,17 @@ export class Solve implements OnInit {
         }
       }
 
-      this.firestoreSvc.questionsForCategory(this.categoryId, QUESTIONS_PER_TEST).subscribe((qs) => {
-        this.session.start(qs);
-        this.questionStartedAt = Date.now();
-        this.isLoading.set(false);
-      });
+      // Önce çözülmemiş sorular; havuz bittiyse yanlışlar ve en eski görülenler.
+      try {
+        const pick = await this.seen.pick(fbUser?.uid ?? null, this.categoryId, QUESTIONS_PER_TEST);
+        this.session.start(pick.questions);
+        this.rotationInfo.set(rotationNote(pick));
+      } catch (err) {
+        console.warn('[Solve] questions not loaded:', err);
+        this.session.start([]);
+      }
+      this.questionStartedAt = Date.now();
+      this.isLoading.set(false);
     });
   }
 
@@ -178,6 +189,10 @@ export class Solve implements OnInit {
       // Guest attempt - save into local storage quota
       const attempt = await this.session.finish('guest', this.categoryId, level, subject);
       this.guestQuota.recordGuestAttempt(attempt);
+      void this.seen.record(
+        null,
+        attempt.answers.map((a) => ({ questionId: a.questionId, categoryId: this.categoryId, correct: a.isCorrect }))
+      );
     }
 
     this.router.navigate(['/test', this.categoryId, 'sonuc']);
