@@ -1,0 +1,37 @@
+{
+  "lise-11-matematik-t1": [
+    { "o": "MAT.11.1.1", "d": 2, "q": "İki nicel değişken arasındaki ilişkiyi görmek için en uygun grafik hangisidir?", "s": ["Serpme (saçılım) diyagramı", "Daire grafiği", "Sütun grafiği", "Çapraz tablo"], "a": 0, "e": "Serpme diyagramında her gözlem bir nokta ile gösterilir; iki nicel değişken arasındaki ilişkinin yönü ve gücü görülür." },
+    { "o": "MAT.11.1.1", "d": 2, "q": "Ders çalışma süresi arttıkça sınav puanının da arttığı görülüyorsa bu iki değişken arasında nasıl bir ilişki vardır?", "s": ["Pozitif (doğrusal) ilişki", "Negatif ilişki", "İlişki yok", "Ters orantı"], "a": 0, "e": "Bir değişken artarken diğeri de artıyorsa ilişki pozitiftir." },
+    { "o": "MAT.11.1.1", "d": 3, "q": "Korelasyon katsayısı r = −0,9 olan iki değişken için hangisi doğrudur?", "s": ["Güçlü negatif doğrusal ilişki vardır.", "Zayıf pozitif ilişki vardır.", "Hiç ilişki yoktur.", "Mükemmel pozitif ilişki vardır."], "a": 0, "e": "r, −1 ile 1 arasındadır. −1'e yakın değer güçlü negatif doğrusal ilişkiyi gösterir." },
+    { "o": "MAT.11.1.2", "d": 3, "q": "Bir şehirde dondurma satışları ile boğulma vakaları arasında güçlü pozitif ilişki bulunmuştur. En doğru yorum hangisidir?", "s": ["Her ikisini de etkileyen ortak bir değişken (sıcak hava) olabilir.", "Dondurma boğulmaya neden olur.", "Boğulmalar dondurma satışını artırır.", "Veriler kesin olarak yanlıştır."], "a": 0, "e": "İlişki nedensellik değildir. Yaz sıcakları hem dondurma satışını hem de denize girenlerin sayısını artırır." },
+    { "o": "MAT.11.1.1", "d": 3, "q": "Serpme diyagramındaki noktalara en iyi uyan doğru y = 2x + 10 ise x = 15 için tahmini y değeri kaçtır?", "s": ["40", "30", "25", "50"], "a": 0, "e": "y = 2 · 15 + 10 = 40. Regresyon doğrusu tahmin yapmak için kullanılır." }
+  ],
+  "lise-11-matematik-t2": [
+    { "o": "MAT.11.2.4", "d": 2, "q": "Bir dışbükey altıgenin iç açılarının toplamı kaç derecedir?", "s": ["720°", "540°", "360°", "900°"], "a": 0, "e": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°'dir: (6 − 2) · 180° = 720°." },
+    { "o": "MAT.11.2.4", "d": 2, "q": "Düzgün bir sekizgenin bir dış açısı kaç derecedir?", "s": ["45°", "135°", "60°", "40°"], "a": 0, "e": "Dışbükey çokgenlerde dış açılar toplamı 360°'dir. Düzgün sekizgende her dış açı 360° ÷ 8 = 45°." },
+    { "o": "MAT.11.2.4", "d": 3, "q": "Bir dışbükey yedigenin kaç köşegeni vardır?", "s": ["14", "21", "7", "35"], "a": 0, "e": "Köşegen sayısı n(n − 3)/2'dir: 7 · 4 / 2 = 14." },
+    { "o": "MAT.11.2.2", "d": 2, "q": "Köşegenleri birbirine dik ve birbirini ortalayan, ancak eşit uzunlukta olmayan dörtgen hangisidir?", "s": ["Eşkenar dörtgen", "Kare", "Dikdörtgen", "Yamuk"], "a": 0, "e": "Eşkenar dörtgenin köşegenleri dik keser ve birbirini ortalar. Köşegenler eşit de olsaydı şekil kare olurdu." },
+    { "o": "MAT.11.2.3", "d": 2, "q": "İç açılarından en az biri 180°'den büyük olan çokgene ne ad verilir?", "s": ["İçbükey çokgen", "Dışbükey çokgen", "Düzgün çokgen", "Eşkenar çokgen"], "a": 0, "e": "İç açılarından biri 180°'den büyük olan çokgen içbükeydir; dışbükey çokgenlerde tüm iç açılar 180°'den küçüktür." }
+  ],
+  "lise-11-matematik-t3": [
+    { "o": "MAT.11.3.1", "d": 2, "q": "f(x) = sin x fonksiyonunun esas periyodu kaçtır?", "s": ["2π", "π", "π/2", "4π"], "a": 0, "e": "Sinüs fonksiyonu her 2π'de bir aynı değerleri alır; esas periyodu 2π'dir." },
+    { "o": "MAT.11.3.1", "d": 2, "q": "f(x) = 3 sin(2x) fonksiyonunun en büyük değeri kaçtır?", "s": ["3", "1", "6", "2"], "a": 0, "e": "sin(2x) en fazla 1 olur. 3 · 1 = 3, en büyük değer 3'tür." },
+    { "o": "MAT.11.3.1", "d": 3, "q": "f(x) = cos(3x) fonksiyonunun esas periyodu kaçtır?", "s": ["2π/3", "3π", "6π", "π/3"], "a": 0, "e": "cos(ax) fonksiyonunun periyodu 2π/|a|'dır: 2π/3." },
+    { "o": "MAT.11.3.2", "d": 3, "q": "[0, 2π) aralığında sin x = 1/2 denkleminin çözümleri hangileridir?", "s": ["π/6 ve 5π/6", "π/3 ve 2π/3", "π/6 ve 7π/6", "π/4 ve 3π/4"], "a": 0, "e": "sin x = 1/2 birinci bölgede π/6'dır. Sinüs ikinci bölgede de pozitif olduğu için π − π/6 = 5π/6 da çözümdür." },
+    { "o": "MAT.11.3.1", "d": 2, "q": "tan 45° değeri kaçtır?", "s": ["1", "0", "√3", "√2/2"], "a": 0, "e": "45°'de sinüs ve kosinüs eşittir (√2/2). tan 45° = sin 45°/cos 45° = 1." }
+  ],
+  "lise-11-matematik-t4": [
+    { "o": "MAT.11.3.5", "d": 2, "q": "log₂ 32 değeri kaçtır?", "s": ["5", "16", "6", "4"], "a": 0, "e": "2⁵ = 32 olduğundan log₂ 32 = 5." },
+    { "o": "MAT.11.3.6", "d": 2, "q": "3^(x+1) = 81 denkleminin çözümü kaçtır?", "s": ["3", "4", "2", "27"], "a": 0, "e": "81 = 3⁴'tür. x + 1 = 4, x = 3." },
+    { "o": "MAT.11.3.5", "d": 3, "q": "log 2 = a ise log 8 ifadesinin a türünden eşiti hangisidir?", "s": ["3a", "a³", "8a", "a + 3"], "a": 0, "e": "log 8 = log 2³ = 3 log 2 = 3a." },
+    { "o": "MAT.11.3.4", "d": 2, "q": "f(x) = 2ˣ fonksiyonunun ters fonksiyonu hangisidir?", "s": ["f⁻¹(x) = log₂ x", "f⁻¹(x) = x²", "f⁻¹(x) = 1/2ˣ", "f⁻¹(x) = √x"], "a": 0, "e": "Üstel fonksiyonun tersi logaritma fonksiyonudur: y = 2ˣ ise x = log₂ y." },
+    { "o": "MAT.11.3.6", "d": 3, "q": "Bir bakteri popülasyonu her saat 2 katına çıkıyor. Başlangıçta 500 bakteri varsa kaç saat sonra 8 000 bakteri olur?", "s": ["4", "16", "3", "8"], "a": 0, "e": "500 · 2ᵗ = 8 000 ise 2ᵗ = 16 = 2⁴, t = 4 saat." }
+  ],
+  "lise-11-matematik-t5": [
+    { "o": "MAT.11.3.7", "d": 2, "q": "f(x) = 2x + 1 ve g(x) = x² ise (f ∘ g)(3) kaçtır?", "s": ["19", "49", "10", "7"], "a": 0, "e": "Önce g(3) = 9, sonra f(9) = 2 · 9 + 1 = 19." },
+    { "o": "MAT.11.3.7", "d": 2, "q": "f(x) = 2x + 1 ve g(x) = x² ise (g ∘ f)(3) kaçtır?", "s": ["49", "19", "36", "10"], "a": 0, "e": "Önce f(3) = 7, sonra g(7) = 49. Bileşke işleminde sıra önemlidir; (f ∘ g)(3) ≠ (g ∘ f)(3)." },
+    { "o": "MAT.11.3.8", "d": 2, "q": "f(x) = x + 3 ve g(x) = x − 1 ise (f · g)(x) hangisidir?", "s": ["x² + 2x − 3", "2x + 2", "x² − 3", "x² + 4x + 3"], "a": 0, "e": "(x + 3)(x − 1) = x² − x + 3x − 3 = x² + 2x − 3." },
+    { "o": "MAT.11.3.7", "d": 3, "q": "f(x) = 3x − 2 ise (f ∘ f)(x) hangisidir?", "s": ["9x − 8", "9x − 2", "6x − 4", "3x² − 2"], "a": 0, "e": "f(f(x)) = 3(3x − 2) − 2 = 9x − 6 − 2 = 9x − 8." },
+    { "o": "MAT.11.3.8", "d": 3, "q": "f(x) = x² − 4 ve g(x) = x − 2 ise (f/g)(x) fonksiyonunun sadeleşmiş hâli ve tanım kümesi hangisidir?", "s": ["x + 2, x ≠ 2", "x − 2, x ≠ 2", "x + 2, tüm gerçek sayılar", "x² − 2, x ≠ 0"], "a": 0, "e": "(x² − 4)/(x − 2) = (x − 2)(x + 2)/(x − 2) = x + 2. Payda sıfır olamayacağı için x ≠ 2." }
+  ]
+}

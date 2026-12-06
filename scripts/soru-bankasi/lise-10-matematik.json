@@ -1,0 +1,51 @@
+{
+  "lise-10-matematik-t1": [
+    { "o": "MAT.10.1.1", "d": 2, "q": "Dik üçgende bir dar açının karşısındaki kenar 3, hipotenüs 5 ise bu açının kosinüsü kaçtır?", "s": ["4/5", "3/5", "3/4", "5/4"], "a": 0, "e": "Diğer dik kenar √(25 − 9) = 4'tür. Kosinüs = komşu dik kenar / hipotenüs = 4/5." },
+    { "o": "MAT.10.1.1", "d": 2, "q": "sin²x + cos²x ifadesinin değeri kaçtır?", "s": ["1", "0", "2", "tan x"], "a": 0, "e": "Temel trigonometrik özdeşliğe göre her x için sin²x + cos²x = 1'dir." },
+    { "o": "MAT.10.1.3", "d": 2, "q": "İki kenarı 6 ve 8 olan ve bu kenarlar arasındaki açı 30° olan üçgenin alanı kaçtır?", "s": ["12", "24", "48", "12√3"], "a": 0, "e": "Alan = (1/2) · a · b · sin C = (1/2) · 6 · 8 · (1/2) = 12." },
+    { "o": "MAT.10.1.4", "d": 3, "q": "ABC üçgeninde b = 5, c = 8 ve A = 60° ise a kenarının uzunluğu kaçtır?", "s": ["7", "√89", "13", "√129"], "a": 0, "e": "Kosinüs teoremi: a² = 25 + 64 − 2 · 5 · 8 · (1/2) = 89 − 40 = 49, a = 7." },
+    { "o": "MAT.10.1.2", "d": 3, "q": "Bir üçgenin üç kenarortayının kesiştiği nokta (ağırlık merkezi), her kenarortayı köşeden itibaren hangi oranda böler?", "s": ["2 : 1", "1 : 1", "3 : 1", "1 : 2"], "a": 0, "e": "Ağırlık merkezi kenarortayı köşeye uzak olan parça 2, kenara yakın parça 1 olacak şekilde 2 : 1 oranında böler." }
+  ],
+  "lise-10-matematik-t2": [
+    { "o": "MAT.10.2.1", "d": 2, "q": "200 öğrenciye spor yapıp yapmadıkları ve cinsiyetleri sorulmuştur. Bu verileri düzenlemek için en uygun gösterim hangisidir?", "s": ["İki yönlü (çapraz) tablo", "Kutu grafiği", "Serpme diyagramı", "Histogram"], "a": 0, "e": "İki kategorik değişken arasındaki ilişki iki yönlü (çapraz) tabloyla gösterilir." },
+    { "o": "MAT.10.2.1", "d": 3, "q": "Bir çapraz tabloda kızların 60'ından 45'i, erkeklerin 40'ından 20'si spor yapıyor. Spor yapma oranları hakkında hangisi doğrudur?", "s": ["Kızlarda %75, erkeklerde %50'dir.", "İki grupta da %50'dir.", "Erkeklerde oran daha yüksektir.", "Kızlarda %45'tir."], "a": 0, "e": "45/60 = 0,75 yani %75; 20/40 = 0,5 yani %50. Kızlarda spor yapma oranı daha yüksektir." },
+    { "o": "MAT.10.2.2", "d": 3, "q": "Bir araştırma \"Kahvaltı yapan öğrencilerin notları daha yüksek\" sonucuna varıyor. Hangi yorum doğrudur?", "s": ["İki değişken ilişkili olabilir ama bu, birinin diğerine neden olduğunu kanıtlamaz.", "Kahvaltı yapmak kesinlikle notu yükseltir.", "Notlar kahvaltıyı etkiler.", "İki değişken arasında hiçbir ilişki yoktur."], "a": 0, "e": "İlişki (korelasyon) nedensellik değildir. Başka etkenler (uyku düzeni, aile desteği vb.) her iki değişkeni de etkileyebilir." },
+    { "o": "MAT.10.2.1", "d": 2, "q": "Aşağıdakilerden hangisi kategorik bir değişkendir?", "s": ["Kan grubu", "Boy uzunluğu", "Yaş", "Sınav puanı"], "a": 0, "e": "Kan grubu (A, B, AB, 0) bir sınıflandırmadır, kategorik değişkendir. Diğerleri nicel değişkendir." },
+    { "o": "MAT.10.2.2", "d": 3, "q": "Yalnızca bir okulun öğrencileriyle yapılan anketin sonucu \"Türkiye'deki tüm öğrenciler\" için genelleniyor. Bu yorumdaki temel sorun nedir?", "s": ["Örneklem evreni temsil etmemektedir.", "Anket sorusu çok kısadır.", "Veriler sayısal değildir.", "Çapraz tablo kullanılmıştır."], "a": 0, "e": "Tek bir okuldan alınan örneklem tüm ülke öğrencilerini temsil etmez; genelleme hatalıdır." }
+  ],
+  "lise-10-matematik-t3": [
+    { "o": "MAT.10.3.1", "d": 2, "q": "72 sayısının pozitif bölen sayısı kaçtır?", "s": ["12", "8", "6", "10"], "a": 0, "e": "72 = 2³ · 3². Pozitif bölen sayısı (3 + 1)(2 + 1) = 12." },
+    { "o": "MAT.10.3.2", "d": 2, "q": "EBOB(24, 36) + EKOK(24, 36) kaçtır?", "s": ["84", "60", "72", "96"], "a": 0, "e": "EBOB(24, 36) = 12, EKOK(24, 36) = 72. Toplam 84." },
+    { "o": "MAT.10.3.3", "d": 3, "q": "Bir doğal sayının 5'e bölümünden kalan 3'tür. Bu sayının 4 katının 5'e bölümünden kalan kaçtır?", "s": ["2", "3", "12", "4"], "a": 0, "e": "Sayı 5k + 3 ise 4 katı 20k + 12'dir. 12'nin 5'e bölümünden kalan 2'dir." },
+    { "o": "MAT.10.3.2", "d": 3, "q": "İki doğal sayının EBOB'u 6, EKOK'u 72'dir. Sayılardan biri 18 ise diğeri kaçtır?", "s": ["24", "12", "36", "4"], "a": 0, "e": "İki sayının çarpımı EBOB · EKOK'a eşittir: 6 · 72 = 432. 432 ÷ 18 = 24." },
+    { "o": "MAT.10.3.1", "d": 2, "q": "Aşağıdaki sayılardan hangisi 2 ile 3'ün ikisine de bölünüp 9'a bölünmez?", "s": ["24", "36", "54", "35"], "a": 0, "e": "24 = 2³ · 3, 2 ve 3'e bölünür ama 9'a bölünmez. 36 ve 54 9'a bölünür, 35 ise 2 ve 3'e bölünmez." }
+  ],
+  "lise-10-matematik-t4": [
+    { "o": "MAT.10.4.2", "d": 2, "q": "f(x) = (x − 2)² + 3 fonksiyonunun grafiğinin tepe noktası hangisidir?", "s": ["(2, 3)", "(−2, 3)", "(2, −3)", "(3, 2)"], "a": 0, "e": "f(x) = (x − r)² + k biçimindeki parabolün tepe noktası (r, k) = (2, 3)'tür." },
+    { "o": "MAT.10.4.5", "d": 2, "q": "f(x) = 2x + 6 fonksiyonunun tersi hangisidir?", "s": ["f⁻¹(x) = (x − 6)/2", "f⁻¹(x) = 2x − 6", "f⁻¹(x) = (x + 6)/2", "f⁻¹(x) = 1/(2x + 6)"], "a": 0, "e": "y = 2x + 6 ise x = (y − 6)/2. Değişkenler yer değiştirince f⁻¹(x) = (x − 6)/2." },
+    { "o": "MAT.10.4.3", "d": 2, "q": "f(x) = √(x − 4) fonksiyonunun en geniş tanım kümesi hangisidir?", "s": ["[4, ∞)", "(4, ∞)", "(−∞, 4]", "Tüm gerçek sayılar"], "a": 0, "e": "Karekökün içi negatif olamaz: x − 4 ≥ 0, x ≥ 4. Tanım kümesi [4, ∞)." },
+    { "o": "MAT.10.4.4", "d": 3, "q": "f(x) = 1/(x − 3) + 2 fonksiyonunun düşey ve yatay asimptotları hangileridir?", "s": ["x = 3 ve y = 2", "x = −3 ve y = 2", "x = 3 ve y = −2", "x = 2 ve y = 3"], "a": 0, "e": "Payda x = 3'te sıfır olur, düşey asimptot x = 3. Kesirli kısım sonsuzda 0'a gittiği için yatay asimptot y = 2." },
+    { "o": "MAT.10.4.6", "d": 3, "q": "x² − 5x + 6 < 0 eşitsizliğinin çözüm aralığı hangisidir?", "s": ["(2, 3)", "(−∞, 2) ∪ (3, ∞)", "[2, 3]", "(−3, −2)"], "a": 0, "e": "x² − 5x + 6 = (x − 2)(x − 3). Parabol yukarı açıldığı için kökler arasında negatiftir: 2 < x < 3." }
+  ],
+  "lise-10-matematik-t5": [
+    { "o": "MAT.10.5.1", "d": 2, "q": "5 kişi bir sıraya kaç farklı şekilde dizilebilir?", "s": ["120", "25", "60", "24"], "a": 0, "e": "n farklı nesnenin sıralanma sayısı n!'dir: 5! = 5 · 4 · 3 · 2 · 1 = 120." },
+    { "o": "MAT.10.5.1", "d": 2, "q": "8 kişilik bir sınıftan 3 kişilik bir temsilci grubu kaç farklı şekilde seçilebilir?", "s": ["56", "336", "24", "40"], "a": 0, "e": "Sıra önemli olmadığı için kombinasyon kullanılır: C(8, 3) = (8 · 7 · 6)/(3 · 2 · 1) = 56." },
+    { "o": "MAT.10.5.1", "d": 3, "q": "KİTAP kelimesinin harfleriyle anlamlı ya da anlamsız 5 harfli kaç farklı kelime yazılabilir?", "s": ["120", "60", "25", "3125"], "a": 0, "e": "KİTAP'ın 5 harfi birbirinden farklıdır. Permütasyon sayısı 5! = 120." },
+    { "o": "MAT.10.5.1", "d": 3, "q": "ANKARA kelimesinin harfleri yer değiştirilerek kaç farklı sıralama elde edilir?", "s": ["120", "720", "360", "60"], "a": 0, "e": "6 harften A üç kez tekrar eder. Tekrarlı permütasyon: 6!/3! = 720/6 = 120." },
+    { "o": "MAT.10.5.2", "d": 2, "q": "Bir algoritmada \"n'yi al; n > 1 olduğu sürece n'yi 2'ye böl ve sayacı 1 artır\" adımları var. n = 32 için sayacın son değeri kaçtır?", "s": ["5", "4", "6", "16"], "a": 0, "e": "32 → 16 → 8 → 4 → 2 → 1. Beş bölme yapılır; sayaç 5 olur (2⁵ = 32)." }
+  ],
+  "lise-10-matematik-t6": [
+    { "o": "MAT.10.6.1", "d": 2, "q": "A(1, 2) ve B(4, 6) noktaları arasındaki uzaklık kaç birimdir?", "s": ["5", "7", "25", "√7"], "a": 0, "e": "|AB| = √((4 − 1)² + (6 − 2)²) = √(9 + 16) = √25 = 5." },
+    { "o": "MAT.10.6.1", "d": 2, "q": "A(−2, 4) ve B(6, 0) noktalarını birleştiren doğru parçasının orta noktası hangisidir?", "s": ["(2, 2)", "(4, 4)", "(8, −4)", "(2, 4)"], "a": 0, "e": "Orta nokta ((−2 + 6)/2, (4 + 0)/2) = (2, 2)." },
+    { "o": "MAT.10.6.2", "d": 2, "q": "A(1, 3) ve B(3, 7) noktalarından geçen doğrunun eğimi kaçtır?", "s": ["2", "1/2", "4", "−2"], "a": 0, "e": "Eğim = (7 − 3)/(3 − 1) = 4/2 = 2." },
+    { "o": "MAT.10.6.2", "d": 3, "q": "y = 3x − 1 doğrusuna dik olan ve orijinden geçen doğrunun denklemi hangisidir?", "s": ["y = −x/3", "y = 3x", "y = −3x", "y = x/3"], "a": 0, "e": "Dik doğruların eğimleri çarpımı −1'dir. 3 · m = −1, m = −1/3. Orijinden geçtiği için y = −x/3." },
+    { "o": "MAT.10.6.2", "d": 3, "q": "2x + y − 4 = 0 doğrusunun eksenleri kestiği noktalar hangileridir?", "s": ["(2, 0) ve (0, 4)", "(4, 0) ve (0, 2)", "(−2, 0) ve (0, −4)", "(0, 0) ve (2, 4)"], "a": 0, "e": "y = 0 için x = 2; x = 0 için y = 4. Doğru (2, 0) ve (0, 4) noktalarından geçer." }
+  ],
+  "lise-10-matematik-t7": [
+    { "o": "MAT.10.7.1", "d": 2, "q": "P(A ∩ B) = 0,2 ve P(B) = 0,5 ise P(A | B) kaçtır?", "s": ["0,4", "0,1", "0,7", "0,25"], "a": 0, "e": "Koşullu olasılık P(A | B) = P(A ∩ B)/P(B) = 0,2/0,5 = 0,4." },
+    { "o": "MAT.10.7.1", "d": 3, "q": "Bir zar atılıyor ve sonucun çift olduğu biliniyor. Sonucun 4 olma olasılığı kaçtır?", "s": ["1/3", "1/6", "1/2", "2/3"], "a": 0, "e": "Çift sonuçlar {2, 4, 6} olmak üzere 3 tanedir. Bunlardan biri 4'tür: 1/3." },
+    { "o": "MAT.10.7.2", "d": 3, "q": "Bir sınıfta öğrencilerin %40'ı gözlüklüdür; gözlüklülerin %25'i ön sırada oturur. Rastgele seçilen bir öğrencinin gözlüklü ve ön sırada olma olasılığı kaçtır?", "s": ["0,10", "0,65", "0,25", "0,15"], "a": 0, "e": "P(G ∩ Ö) = P(G) · P(Ö | G) = 0,40 · 0,25 = 0,10." },
+    { "o": "MAT.10.7.1", "d": 3, "q": "A ve B bağımsız olaylar, P(A) = 0,3 ve P(B) = 0,6 ise P(A ∩ B) kaçtır?", "s": ["0,18", "0,9", "0,3", "0,5"], "a": 0, "e": "Bağımsız olaylarda P(A ∩ B) = P(A) · P(B) = 0,3 · 0,6 = 0,18." },
+    { "o": "MAT.10.7.2", "d": 3, "q": "Bir kutuda 4 sağlam ve 2 bozuk ampul var. İlk çekilen ampulün bozuk olduğu biliniyor. Geri konmadan çekilen ikinci ampulün de bozuk olma olasılığı kaçtır?", "s": ["1/5", "1/3", "2/5", "1/6"], "a": 0, "e": "İlk bozuk ampul çekildikten sonra kutuda 4 sağlam ve 1 bozuk kalır. Olasılık 1/5." }
+  ]
+}

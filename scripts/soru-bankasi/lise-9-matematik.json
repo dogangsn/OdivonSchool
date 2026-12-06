@@ -1,0 +1,51 @@
+{
+  "lise-9-matematik-t1": [
+    { "o": "MAT.9.1.1", "d": 2, "q": "2⁵ · 2⁻³ / 2⁴ işleminin sonucu kaçtır?", "s": ["1/4", "4", "1/2", "2⁶"], "a": 0, "e": "Üsler toplanıp çıkarılır: 5 + (−3) − 4 = −2. 2⁻² = 1/4." },
+    { "o": "MAT.9.1.1", "d": 2, "q": "√12 + √27 ifadesinin en sade hâli hangisidir?", "s": ["5√3", "√39", "6√3", "13√3"], "a": 0, "e": "√12 = 2√3 ve √27 = 3√3'tür. Toplam 2√3 + 3√3 = 5√3." },
+    { "o": "MAT.9.1.2", "d": 2, "q": "A = [−2, 5) ve B = (1, 7] aralıkları için A ∩ B hangisidir?", "s": ["(1, 5)", "[−2, 7]", "[1, 5]", "(1, 5]"], "a": 0, "e": "Kesişim iki aralıkta da bulunan sayılardır. 1 B'de yok (açık), 5 A'da yok (açık). A ∩ B = (1, 5)." },
+    { "o": "MAT.9.1.3", "d": 2, "q": "Aşağıdaki sayılardan hangisi rasyonel sayı değildir?", "s": ["√2", "0,333...", "−7", "√9"], "a": 0, "e": "√2'nin ondalık açılımı devirsiz ve sonsuzdur, irrasyoneldir. 0,333... = 1/3, −7 ve √9 = 3 rasyoneldir." },
+    { "o": "MAT.9.1.1", "d": 3, "q": "1/(√5 − 2) ifadesinin paydası rasyonel yapıldığında sonuç hangisidir?", "s": ["√5 + 2", "√5 − 2", "(√5 + 2)/3", "1/3"], "a": 0, "e": "Pay ve payda √5 + 2 ile çarpılır: payda (√5)² − 2² = 5 − 4 = 1 olur. Sonuç √5 + 2." }
+  ],
+  "lise-9-matematik-t2": [
+    { "o": "MAT.9.2.1", "d": 2, "q": "f(x) = −3x + 6 doğrusal fonksiyonu için hangisi doğrudur?", "s": ["Azalandır ve x eksenini (2, 0) noktasında keser.", "Artandır ve x eksenini (2, 0) noktasında keser.", "Azalandır ve x eksenini (−2, 0) noktasında keser.", "Sabit fonksiyondur."], "a": 0, "e": "Eğim −3 negatif olduğu için fonksiyon azalandır. f(x) = 0 için −3x + 6 = 0, x = 2 bulunur." },
+    { "o": "MAT.9.2.2", "d": 2, "q": "|2x − 4| = 6 denkleminin çözüm kümesi hangisidir?", "s": ["{−1, 5}", "{5}", "{−5, 1}", "{1, 5}"], "a": 0, "e": "2x − 4 = 6 ise x = 5; 2x − 4 = −6 ise x = −1. Çözüm kümesi {−1, 5}." },
+    { "o": "MAT.9.2.2", "d": 3, "q": "|x − 3| < 2 eşitsizliğinin çözüm aralığı hangisidir?", "s": ["(1, 5)", "(−5, −1)", "[1, 5]", "(−∞, 1) ∪ (5, ∞)"], "a": 0, "e": "|x − 3| < 2 ise −2 < x − 3 < 2, yani 1 < x < 5 olur." },
+    { "o": "MAT.9.2.3", "d": 2, "q": "Bir telefon tarifesinde aylık sabit ücret 150 TL, her dakika 2 TL'dir. Aylık faturası 330 TL olan biri kaç dakika konuşmuştur?", "s": ["90", "165", "75", "240"], "a": 0, "e": "150 + 2x = 330 denkleminden 2x = 180, x = 90 dakika bulunur." },
+    { "o": "MAT.9.2.3", "d": 3, "q": "3x − 5 ≤ 2x + 4 eşitsizliğini sağlayan en büyük tam sayı kaçtır?", "s": ["9", "8", "10", "−1"], "a": 0, "e": "Her iki taraftan 2x çıkarılıp 5 eklenir: x ≤ 9. En büyük tam sayı 9'dur." }
+  ],
+  "lise-9-matematik-t3": [
+    { "o": "MAT.9.3.1", "d": 2, "q": "Bir üçgende iç açılardan ikisi 48° ve 67° ise üçüncü açının dış açısı kaç derecedir?", "s": ["115°", "65°", "125°", "113°"], "a": 0, "e": "Bir dış açı, kendisine komşu olmayan iki iç açının toplamına eşittir: 48° + 67° = 115°." },
+    { "o": "MAT.9.3.1", "d": 2, "q": "Kenar uzunlukları 4 ve 9 olan bir üçgenin üçüncü kenarı tam sayı ise kaç farklı değer alabilir?", "s": ["7", "8", "5", "13"], "a": 0, "e": "Üçgen eşitsizliğine göre 9 − 4 < x < 9 + 4, yani 5 < x < 13. Tam sayılar 6, 7, 8, 9, 10, 11, 12 olmak üzere 7 tanedir." },
+    { "o": "MAT.9.3.1", "d": 3, "q": "ABC üçgeninde |AB| = 7, |BC| = 5, |AC| = 9 ise en büyük açı hangisidir?", "s": ["B açısı", "A açısı", "C açısı", "Açılar eşittir."], "a": 0, "e": "En uzun kenarın karşısındaki açı en büyüktür. En uzun kenar AC = 9'dur; karşısındaki açı B'dir." },
+    { "o": "MAT.9.3.1", "d": 2, "q": "İkizkenar bir üçgende tepe açısı 40° ise taban açılarından biri kaç derecedir?", "s": ["70°", "40°", "140°", "50°"], "a": 0, "e": "Taban açıları eşittir: (180° − 40°) ÷ 2 = 70°." },
+    { "o": "MAT.9.3.1", "d": 3, "q": "Bir üçgenin iç açıları 2 : 3 : 4 oranındadır. En küçük açı kaç derecedir?", "s": ["40°", "20°", "60°", "80°"], "a": 0, "e": "Açılar 2k, 3k, 4k olsun: 9k = 180°, k = 20°. En küçük açı 2k = 40°." }
+  ],
+  "lise-9-matematik-t4": [
+    { "o": "MAT.9.4.4", "d": 2, "q": "Dik kenarları 9 ve 12 olan dik üçgenin hipotenüsü kaçtır?", "s": ["15", "21", "√63", "18"], "a": 0, "e": "Pisagor teoremiyle 9² + 12² = 81 + 144 = 225, hipotenüs √225 = 15." },
+    { "o": "MAT.9.4.2", "d": 2, "q": "İki üçgenin benzer olduğunu göstermek için aşağıdakilerden hangisi yeterlidir?", "s": ["İki açısının karşılıklı eşit olması", "Bir kenarının eşit olması", "Bir açısının eşit olması", "Çevrelerinin eşit olması"], "a": 0, "e": "Açı-açı (AA) benzerlik kuralına göre iki açısı eşit olan üçgenler benzerdir; üçüncü açılar da kendiliğinden eşit olur." },
+    { "o": "MAT.9.4.5", "d": 3, "q": "Benzerlik oranı 2/3 olan iki üçgenden küçüğünün alanı 20 cm² ise büyüğünün alanı kaç cm²'dir?", "s": ["45", "30", "40", "60"], "a": 0, "e": "Alanların oranı benzerlik oranının karesidir: (2/3)² = 4/9. 20/A = 4/9 ise A = 45 cm²." },
+    { "o": "MAT.9.4.4", "d": 3, "q": "Bir dik üçgende hipotenüse ait yükseklik hipotenüsü 4 ve 9 uzunluğunda iki parçaya ayırıyor. Yükseklik kaçtır?", "s": ["6", "13", "36", "√13"], "a": 0, "e": "Öklid bağıntısına göre h² = 4 · 9 = 36, h = 6." },
+    { "o": "MAT.9.4.1", "d": 2, "q": "Bir şekle öteleme dönüşümü uygulandığında aşağıdakilerden hangisi değişir?", "s": ["Şeklin konumu", "Kenar uzunlukları", "Açı ölçüleri", "Alanı"], "a": 0, "e": "Öteleme bir eşlik dönüşümüdür; uzunluk, açı ve alan korunur, yalnızca konum değişir." }
+  ],
+  "lise-9-matematik-t5": [
+    { "o": "MAT.9.5.2", "d": 2, "q": "p doğru, q yanlış önermeler ise (p ∧ q) ∨ ¬q önermesinin doğruluk değeri nedir?", "s": ["Doğru", "Yanlış", "Belirlenemez", "Hem doğru hem yanlış"], "a": 0, "e": "p ∧ q = D ∧ Y = Y. ¬q = D. Y ∨ D = D, önerme doğrudur." },
+    { "o": "MAT.9.5.2", "d": 2, "q": "\"Her doğal sayı çifttir.\" önermesinin değili hangisidir?", "s": ["Bazı doğal sayılar çift değildir.", "Hiçbir doğal sayı çift değildir.", "Her doğal sayı tektir.", "Bazı doğal sayılar çifttir."], "a": 0, "e": "\"Her\" niceleyicisinin değili \"en az bir (bazı)\" olur ve yüklem olumsuzlanır: \"Bazı doğal sayılar çift değildir.\"" },
+    { "o": "MAT.9.5.1", "d": 2, "q": "Bir algoritma: 1) x = 1, toplam = 0 al. 2) toplam = toplam + x. 3) x = x + 2. 4) x ≤ 9 ise 2. adıma dön, değilse toplamı yaz. Algoritma hangi sayıyı yazar?", "s": ["25", "45", "16", "36"], "a": 0, "e": "Toplanan değerler 1, 3, 5, 7, 9'dur. 1 + 3 + 5 + 7 + 9 = 25." },
+    { "o": "MAT.9.5.3", "d": 3, "q": "p ⇒ q koşullu önermesi hangi durumda yanlıştır?", "s": ["p doğru, q yanlış iken", "p yanlış, q doğru iken", "p ve q yanlış iken", "p ve q doğru iken"], "a": 0, "e": "Koşullu önerme yalnızca hipotez doğru, hüküm yanlış olduğunda (D ⇒ Y) yanlıştır." },
+    { "o": "MAT.9.5.1", "d": 3, "q": "Bir sayının tek mi çift mi olduğunu bulan algoritmada hangi koşul kullanılmalıdır?", "s": ["Sayının 2'ye bölümünden kalan 0 mı?", "Sayı 0'dan büyük mü?", "Sayı 10'dan küçük mü?", "Sayının karesi pozitif mi?"], "a": 0, "e": "2'ye bölümünden kalanı 0 olan sayılar çift, 1 olanlar tektir. Bu koşul algoritmanın karar adımıdır." }
+  ],
+  "lise-9-matematik-t6": [
+    { "o": "MAT.9.6.1", "d": 2, "q": "4, 7, 7, 9, 13 veri grubunun aritmetik ortalaması ile medyanı arasındaki fark kaçtır?", "s": ["1", "0", "2", "3"], "a": 0, "e": "Ortalama (4 + 7 + 7 + 9 + 13) ÷ 5 = 40 ÷ 5 = 8. Medyan 7'dir. Fark 8 − 7 = 1." },
+    { "o": "MAT.9.6.1", "d": 2, "q": "Bir veri grubunun çeyrekler açıklığı neyi gösterir?", "s": ["Verilerin ortadaki %50'sinin yayılımını", "En büyük ve en küçük değerin toplamını", "En çok tekrar eden değeri", "Veri sayısını"], "a": 0, "e": "Çeyrekler açıklığı Q3 − Q1'dir ve verilerin ortadaki yarısının ne kadar yayıldığını gösterir. Uç değerlerden az etkilenir." },
+    { "o": "MAT.9.6.1", "d": 3, "q": "2, 4, 6, 8, 10 veri grubunun standart sapması yaklaşık kaçtır? (Örneklem için n − 1'e bölünür.)", "s": ["√10", "10", "√8", "2"], "a": 0, "e": "Ortalama 6'dır. Farkların kareleri 16, 4, 0, 4, 16; toplam 40. 40 ÷ (5 − 1) = 10, standart sapma √10 ≈ 3,16." },
+    { "o": "MAT.9.6.2", "d": 3, "q": "Bir sınıfın not dağılımında birkaç çok düşük not vardır. Sınıfın tipik başarısını en iyi gösteren ölçü hangisidir?", "s": ["Medyan", "Aritmetik ortalama", "Açıklık", "En küçük değer"], "a": 0, "e": "Aritmetik ortalama uç değerlerden çok etkilenir. Medyan sıralı verinin ortasındaki değer olduğu için uç değerlerden etkilenmez." },
+    { "o": "MAT.9.6.1", "d": 2, "q": "Kutu grafiğinde kutunun içindeki çizgi neyi gösterir?", "s": ["Medyanı", "Ortalamayı", "En büyük değeri", "Tepe değerini"], "a": 0, "e": "Kutu grafiğinde kutu Q1 ile Q3 arasını, kutunun içindeki çizgi ise medyanı (Q2) gösterir." }
+  ],
+  "lise-9-matematik-t7": [
+    { "o": "MAT.9.7.1", "d": 2, "q": "Bir zar 300 kez atılmış ve 6 sayısı 48 kez gelmiştir. 6 gelmesinin deneysel olasılığı kaçtır?", "s": ["0,16", "1/6", "0,48", "0,06"], "a": 0, "e": "Deneysel olasılık 48/300 = 0,16'dır. Teorik olasılık ise 1/6 ≈ 0,167'dir." },
+    { "o": "MAT.9.7.2", "d": 2, "q": "İki madeni para birlikte atılıyor. İkisinin de yazı gelme olasılığı kaçtır?", "s": ["1/4", "1/2", "1/3", "3/4"], "a": 0, "e": "Örnek uzay {YY, YT, TY, TT} olmak üzere 4 elemanlıdır. Yalnızca YY istenir: 1/4." },
+    { "o": "MAT.9.7.2", "d": 3, "q": "İki zar birlikte atılıyor. Üst yüzlerdeki sayıların toplamının 7 olma olasılığı kaçtır?", "s": ["1/6", "7/36", "1/12", "1/9"], "a": 0, "e": "Toplamı 7 olan durumlar (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) olmak üzere 6 tanedir. 6/36 = 1/6." },
+    { "o": "MAT.9.7.1", "d": 3, "q": "Deney sayısı arttıkça deneysel olasılık için hangisi beklenir?", "s": ["Teorik olasılığa yaklaşması", "Sıfıra yaklaşması", "Bire yaklaşması", "Her denemede iki katına çıkması"], "a": 0, "e": "Büyük sayılar yasasına göre deneme sayısı arttıkça deneysel olasılık teorik olasılığa yaklaşır." },
+    { "o": "MAT.9.7.2", "d": 3, "q": "Bir torbada 3 kırmızı ve 2 mavi top var. Geri koymadan art arda iki top çekiliyor. İkisinin de kırmızı olma olasılığı kaçtır?", "s": ["3/10", "9/25", "3/5", "1/5"], "a": 0, "e": "İlk çekilişte kırmızı 3/5, ikincide 2/4'tür. (3/5) · (2/4) = 6/20 = 3/10." }
+  ]
+}

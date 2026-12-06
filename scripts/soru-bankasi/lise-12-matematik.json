@@ -1,0 +1,58 @@
+{
+  "lise-12-matematik-t1": [
+    { "o": "MAT.12.1.1", "d": 2, "q": "İlk terimi 5, ortak farkı 3 olan aritmetik dizinin 10. terimi kaçtır?", "s": ["32", "35", "30", "50"], "a": 0, "e": "aₙ = a₁ + (n − 1)d = 5 + 9 · 3 = 32." },
+    { "o": "MAT.12.1.1", "d": 2, "q": "İlk terimi 3, ortak çarpanı 2 olan geometrik dizinin 5. terimi kaçtır?", "s": ["48", "96", "24", "30"], "a": 0, "e": "aₙ = a₁ · rⁿ⁻¹ = 3 · 2⁴ = 48." },
+    { "o": "MAT.12.1.1", "d": 3, "q": "1 + 2 + 3 + ... + 50 toplamı kaçtır?", "s": ["1275", "1250", "2550", "1225"], "a": 0, "e": "Aritmetik dizide toplam n(a₁ + aₙ)/2 = 50 · 51 / 2 = 1275." },
+    { "o": "MAT.12.1.1", "d": 3, "q": "Bir aritmetik dizide a₃ = 11 ve a₇ = 23 ise ortak fark kaçtır?", "s": ["3", "4", "12", "6"], "a": 0, "e": "a₇ − a₃ = 4d = 12, d = 3." },
+    { "o": "MAT.12.1.2", "d": 2, "q": "Gerçek sayı dizileri için hangisi doğrudur?", "s": ["Tanım kümesi pozitif tam sayılar olan fonksiyonlardır.", "Tanım kümesi tüm gerçek sayılardır.", "Her zaman artandırlar.", "Terimleri yalnızca tam sayı olabilir."], "a": 0, "e": "Dizi, pozitif tam sayılardan gerçek sayılara tanımlı bir fonksiyondur; terimleri herhangi bir gerçek sayı olabilir." }
+  ],
+  "lise-12-matematik-t2": [
+    { "o": "MAT.12.1.4", "d": 2, "q": "P(x) = 2x³ − 5x² + x − 7 polinomunun derecesi ve baş katsayısı nedir?", "s": ["Derece 3, baş katsayı 2", "Derece 3, baş katsayı −7", "Derece 2, baş katsayı −5", "Derece 4, baş katsayı 2"], "a": 0, "e": "En büyük üs 3'tür, bu terimin katsayısı 2'dir. Derece 3, baş katsayı 2." },
+    { "o": "MAT.12.1.4", "d": 2, "q": "P(x) = x³ − 2x + 4 polinomunun x − 1 ile bölümünden kalan kaçtır?", "s": ["3", "4", "5", "1"], "a": 0, "e": "Kalan teoremine göre kalan P(1)'dir: 1 − 2 + 4 = 3." },
+    { "o": "MAT.12.1.5", "d": 3, "q": "x³ − 6x² + 11x − 6 = 0 denkleminin kökleri hangileridir?", "s": ["1, 2, 3", "−1, −2, −3", "1, 3, 6", "2, 3, 6"], "a": 0, "e": "x = 1 köktür (1 − 6 + 11 − 6 = 0). Bölüm x² − 5x + 6 = (x − 2)(x − 3). Kökler 1, 2, 3." },
+    { "o": "MAT.12.1.4", "d": 3, "q": "Baş katsayısı pozitif ve derecesi çift olan bir polinom fonksiyonun grafiği için hangisi doğrudur?", "s": ["x → +∞ ve x → −∞ iken her iki uçta da +∞'a gider.", "Sol uçta −∞, sağ uçta +∞'a gider.", "Her iki uçta −∞'a gider.", "Hiçbir zaman x eksenini kesmez."], "a": 0, "e": "Çift dereceli ve baş katsayısı pozitif polinomlarda (ör. x²) grafiğin iki ucu da yukarı (+∞) gider." },
+    { "o": "MAT.12.1.5", "d": 3, "q": "(x − 1)/(x + 2) ≥ 0 eşitsizliğinin çözüm kümesi hangisidir?", "s": ["(−∞, −2) ∪ [1, ∞)", "(−2, 1]", "[−2, 1]", "(−∞, −2] ∪ [1, ∞)"], "a": 0, "e": "Pay x = 1'de sıfır olur (dahil), payda x = −2'de sıfır olur (dahil edilemez). İşaret tablosundan x < −2 veya x ≥ 1." }
+  ],
+  "lise-12-matematik-t3": [
+    { "o": "MAT.12.2.2", "d": 2, "q": "Bir çemberde 80°'lik yayı gören çevre açı kaç derecedir?", "s": ["40°", "80°", "160°", "100°"], "a": 0, "e": "Çevre açının ölçüsü gördüğü yayın ölçüsünün yarısıdır: 80° ÷ 2 = 40°." },
+    { "o": "MAT.12.2.2", "d": 2, "q": "Çapı gören çevre açı kaç derecedir?", "s": ["90°", "180°", "45°", "60°"], "a": 0, "e": "Çap 180°'lik yayı belirler; onu gören çevre açı 180° ÷ 2 = 90°'dir." },
+    { "o": "MAT.12.2.1", "d": 2, "q": "Çemberin dışındaki bir noktadan çembere çizilen teğet ile bu teğetin değme noktasından geçen yarıçap arasındaki açı kaç derecedir?", "s": ["90°", "45°", "180°", "60°"], "a": 0, "e": "Teğet, değme noktasındaki yarıçapa diktir." },
+    { "o": "MAT.12.2.3", "d": 3, "q": "Merkezden 5 cm uzaklıktaki kirişin uzunluğu 24 cm ise çemberin yarıçapı kaç cm'dir?", "s": ["13", "12", "17", "√119"], "a": 0, "e": "Merkezden kirişe inilen dikme kirişi ortalar: 12 cm. r² = 12² + 5² = 169, r = 13." },
+    { "o": "MAT.12.2.3", "d": 3, "q": "Dış bir P noktasından çembere çizilen iki teğetin uzunlukları için hangisi doğrudur?", "s": ["Eşittir.", "Biri diğerinin iki katıdır.", "Toplamları çapa eşittir.", "Hiçbir ilişki yoktur."], "a": 0, "e": "Dış bir noktadan çembere çizilen teğet parçalarının uzunlukları eşittir." }
+  ],
+  "lise-12-matematik-t4": [
+    { "o": "MAT.12.3.2", "d": 2, "q": "Taban alanı 36 cm² ve yüksekliği 10 cm olan bir piramidin hacmi kaç cm³'tür?", "s": ["120", "360", "180", "46"], "a": 0, "e": "Piramidin hacmi (taban alanı · yükseklik)/3'tür: 36 · 10 / 3 = 120 cm³." },
+    { "o": "MAT.12.3.2", "d": 2, "q": "Yarıçapı 3 cm olan kürenin hacmi kaç cm³'tür? (π = 3 alınız.)", "s": ["108", "36", "324", "81"], "a": 0, "e": "Kürenin hacmi (4/3)πr³'tür: (4/3) · 3 · 27 = 108 cm³." },
+    { "o": "MAT.12.3.2", "d": 3, "q": "Taban yarıçapı ve yüksekliği aynı olan bir koni ile bir silindirin hacimleri oranı (koni/silindir) kaçtır?", "s": ["1/3", "1/2", "2/3", "1"], "a": 0, "e": "Silindirin hacmi πr²h, koninin hacmi πr²h/3'tür. Oran 1/3." },
+    { "o": "MAT.12.3.1", "d": 2, "q": "Ayrıtları 3, 4 ve 12 cm olan dikdörtgenler prizmasının cisim köşegeni kaç cm'dir?", "s": ["13", "19", "12", "5"], "a": 0, "e": "Cisim köşegeni √(3² + 4² + 12²) = √(9 + 16 + 144) = √169 = 13." },
+    { "o": "MAT.12.3.3", "d": 3, "q": "Yarıçapı 2 cm olan kürenin yüzey alanı kaç cm²'dir? (π = 3 alınız.)", "s": ["48", "32", "16", "96"], "a": 0, "e": "Kürenin yüzey alanı 4πr²'dir: 4 · 3 · 4 = 48 cm²." }
+  ],
+  "lise-12-matematik-t5": [
+    { "o": "MAT.12.4.2", "d": 2, "q": "lim (x → 2) (3x² − 1) kaçtır?", "s": ["11", "12", "5", "Tanımsız"], "a": 0, "e": "Polinom fonksiyonlar süreklidir; doğrudan yerine koyulur: 3 · 4 − 1 = 11." },
+    { "o": "MAT.12.4.3", "d": 3, "q": "lim (x → 3) (x² − 9)/(x − 3) kaçtır?", "s": ["6", "0", "3", "Tanımsız"], "a": 0, "e": "0/0 belirsizliği vardır. (x − 3)(x + 3)/(x − 3) = x + 3; x → 3 iken limit 6." },
+    { "o": "MAT.12.4.2", "d": 3, "q": "lim (x → ∞) (2x² + 1)/(5x² − x) kaçtır?", "s": ["2/5", "0", "∞", "−1"], "a": 0, "e": "Pay ve paydanın dereceleri eşit olduğunda limit baş katsayıların oranıdır: 2/5." },
+    { "o": "MAT.12.4.1", "d": 2, "q": "Bir fonksiyonun x = a noktasında limitinin var olması için gerekli koşul hangisidir?", "s": ["Soldan ve sağdan limitlerin var olup birbirine eşit olması", "Fonksiyonun x = a'da tanımlı olması", "Fonksiyonun artan olması", "f(a) = 0 olması"], "a": 0, "e": "Limit için sağdan ve soldan limitlerin eşit olması yeterlidir; fonksiyonun o noktada tanımlı olması gerekmez." },
+    { "o": "MAT.12.4.4", "d": 3, "q": "f fonksiyonu x = a noktasında sürekli ise hangisi kesinlikle doğrudur?", "s": ["lim (x → a) f(x) = f(a)", "f(a) = 0", "f, x = a'da türevlenebilirdir.", "f, x = a'da tanımsızdır."], "a": 0, "e": "Süreklilik tanımı: f(a) tanımlı, limit var ve limit f(a)'ya eşittir. Süreklilik türevlenebilirliği garanti etmez." }
+  ],
+  "lise-12-matematik-t6": [
+    { "o": "MAT.12.4.7", "d": 2, "q": "f(x) = 3x⁴ − 2x + 5 fonksiyonunun türevi hangisidir?", "s": ["12x³ − 2", "12x³ + 5", "3x³ − 2", "12x⁴ − 2"], "a": 0, "e": "(xⁿ)' = n · xⁿ⁻¹ kuralıyla: 3 · 4x³ − 2 = 12x³ − 2. Sabitin türevi 0'dır." },
+    { "o": "MAT.12.4.7", "d": 3, "q": "f(x) = x² · (x + 1) ise f'(1) kaçtır?", "s": ["5", "4", "2", "3"], "a": 0, "e": "f(x) = x³ + x², f'(x) = 3x² + 2x. f'(1) = 3 + 2 = 5." },
+    { "o": "MAT.12.4.6", "d": 3, "q": "f(x) = |x| fonksiyonu x = 0 noktasında hangisi doğrudur?", "s": ["Süreklidir ama türevlenebilir değildir.", "Türevlenebilir ama sürekli değildir.", "Hem sürekli hem türevlenebilirdir.", "Tanımsızdır."], "a": 0, "e": "|x| grafiğinde x = 0'da kırılma (sivri uç) vardır. Soldan türev −1, sağdan türev 1 olduğundan türev yoktur ama fonksiyon süreklidir." },
+    { "o": "MAT.12.4.5", "d": 2, "q": "f(x) = x² fonksiyonunun [1, 3] aralığındaki ortalama değişim hızı kaçtır?", "s": ["4", "8", "2", "9"], "a": 0, "e": "Ortalama değişim hızı (f(3) − f(1))/(3 − 1) = (9 − 1)/2 = 4." },
+    { "o": "MAT.12.4.7", "d": 3, "q": "f(x) = (2x + 1)³ fonksiyonunun türevi hangisidir?", "s": ["6(2x + 1)²", "3(2x + 1)²", "6(2x + 1)³", "(2x + 1)²"], "a": 0, "e": "Zincir kuralı: 3(2x + 1)² · 2 = 6(2x + 1)²." }
+  ],
+  "lise-12-matematik-t7": [
+    { "o": "MAT.12.4.8", "d": 2, "q": "Bir aralıkta f'(x) > 0 ise f fonksiyonu bu aralıkta nasıldır?", "s": ["Artandır.", "Azalandır.", "Sabittir.", "Tanımsızdır."], "a": 0, "e": "Türevin pozitif olduğu aralıkta fonksiyon artandır; negatif olduğu aralıkta azalandır." },
+    { "o": "MAT.12.4.8", "d": 3, "q": "f(x) = x³ − 3x fonksiyonunun yerel maksimum noktasının apsisi kaçtır?", "s": ["−1", "1", "0", "3"], "a": 0, "e": "f'(x) = 3x² − 3 = 0 ise x = ±1. f'' (x) = 6x; x = −1'de f'' < 0 olduğu için yerel maksimum x = −1'dedir." },
+    { "o": "MAT.12.4.9", "d": 3, "q": "Bir cismin konumu s(t) = t² + 4t (metre) ise t = 3. saniyedeki hızı kaç m/s'dir?", "s": ["10", "21", "6", "7"], "a": 0, "e": "Hız konumun türevidir: v(t) = 2t + 4. v(3) = 10 m/s." },
+    { "o": "MAT.12.4.9", "d": 3, "q": "Çevresi 40 m olan dikdörtgen biçimindeki bir bahçenin alanı en fazla kaç m² olabilir?", "s": ["100", "96", "400", "75"], "a": 0, "e": "Kenarlar x ve 20 − x olsun: A = x(20 − x). A' = 20 − 2x = 0 ise x = 10. En büyük alan 10 · 10 = 100 m²." },
+    { "o": "MAT.12.4.8", "d": 2, "q": "f(x) = x² − 6x + 1 fonksiyonunun grafiğine x = 4 noktasında çizilen teğetin eğimi kaçtır?", "s": ["2", "−2", "−7", "8"], "a": 0, "e": "Teğetin eğimi türevin o noktadaki değeridir: f'(x) = 2x − 6, f'(4) = 2." }
+  ],
+  "lise-12-matematik-t8": [
+    { "o": "MAT.12.5.1", "d": 2, "q": "TÜİK verilerine göre bir ilin nüfusu 2020'de 800 bin, 2025'te 920 bindir. Bu dönemdeki nüfus artış oranı yüzde kaçtır?", "s": ["%15", "%12", "%120", "%8"], "a": 0, "e": "Artış 120 bindir. 120/800 = 0,15, yani %15." },
+    { "o": "MAT.12.5.1", "d": 2, "q": "Hazır verilerle çalışırken bir kaynağın güvenilirliğini değerlendirmek için ilk bakılması gereken şey nedir?", "s": ["Verinin kim tarafından, nasıl ve ne zaman toplandığı", "Grafiğin renkleri", "Tablonun uzunluğu", "Verinin sosyal medyada kaç kez paylaşıldığı"], "a": 0, "e": "Verinin kaynağı, toplama yöntemi ve tarihi güvenilirliği belirler." },
+    { "o": "MAT.12.5.1", "d": 3, "q": "Bir ülkenin ortalama hane geliri yüksek, medyan hane geliri ise çok daha düşüktür. Bu durum neyi gösterir?", "s": ["Gelir dağılımı sağa çarpıktır; az sayıda çok yüksek gelir ortalamayı yükseltmiştir.", "Gelir dağılımı tamamen eşittir.", "Medyan yanlış hesaplanmıştır.", "Hanelerin çoğu ortalamanın üstünde gelir elde eder."], "a": 0, "e": "Ortalama uç değerlerden etkilenir. Ortalamanın medyandan çok yüksek olması, birkaç çok yüksek gelirin dağılımı sağa çarpıttığını gösterir." },
+    { "o": "MAT.12.5.1", "d": 3, "q": "İki farklı yıldaki fiyatları karşılaştırırken enflasyonun etkisini dikkate almak neden gerekir?", "s": ["Paranın satın alma gücü zamanla değiştiği için", "Fiyatlar hiç değişmediği için", "Enflasyon yalnızca maaşları etkilediği için", "Eski veriler her zaman hatalı olduğu için"], "a": 0, "e": "Enflasyon paranın değerini düşürür. Gerçek değişimi görmek için fiyatlar aynı yılın parasına çevrilerek karşılaştırılmalıdır." },
+    { "o": "MAT.12.5.1", "d": 2, "q": "Bir haber \"Kaza sayısı %50 arttı\" diyor; kaza sayısı 2'den 3'e çıkmıştır. Bu bilgi için en doğru yorum hangisidir?", "s": ["Yüzde doğru ama küçük sayılarda yüzdeler etkiyi abartabilir.", "Kazalar çok büyük ölçüde artmıştır.", "Hesap yanlıştır, artış %100'dür.", "Kaza sayısı azalmıştır."], "a": 0, "e": "2'den 3'e artış gerçekten %50'dir. Ancak sayılar çok küçük olduğundan yüzde ifadesi durumu olduğundan büyük gösterebilir." }
+  ]
+}
