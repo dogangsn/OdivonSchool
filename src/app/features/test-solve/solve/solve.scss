@@ -187,6 +187,7 @@
     font-weight: 700;
     color: var(--text-main);
     line-height: 1.5;
+    white-space: pre-line; // dialogs and short texts (e.g. İngilizce LGS) keep their lines
   }
 }
 
