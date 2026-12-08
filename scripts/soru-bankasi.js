@@ -20,6 +20,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { loadMebCategories } = require('./meb-categories');
+const { LEGACY_CATEGORIES } = require('./categories');
 
 const DIR = path.join(__dirname, 'soru-bankasi');
 const BANK = 'odivon';
@@ -41,7 +42,9 @@ function docId(categoryId, prompt) {
 
 /** Reads and validates every bank file. Returns { questions, errors, stats }. */
 function loadBank() {
-  const categories = new Map(loadMebCategories().map((c) => [c.id, c]));
+  // MEB themes plus KPSS, which has no MEB themes; its questions use free-form codes like KPSS.GY.
+  const kpss = LEGACY_CATEGORIES.filter((c) => c.level === 'kpss');
+  const categories = new Map([...loadMebCategories(), ...kpss].map((c) => [c.id, c]));
   const errors = [];
   const questions = [];
   const seen = new Map();
@@ -72,7 +75,7 @@ function loadBank() {
         if (!Number.isInteger(q.a) || q.a < 0 || q.a > 3) fail('a 0-3 olmalı');
         if (!Number.isInteger(q.d) || q.d < 1 || q.d > 5) fail('d 1-5 olmalı');
         if (typeof q.e !== 'string' || q.e.trim().length < 20 || q.e.length > 1000) fail('açıklama 20-1000 karakter olmalı');
-        if (!codes.has(q.o)) fail(`kazanım kodu bu temada yok: ${q.o}`);
+        if (codes.size ? !codes.has(q.o) : !/^KPSS\.[A-Z.]+$/.test(q.o || '')) fail(`kazanım kodu bu temada yok: ${q.o}`);
         if (q.s.some((s) => /^(hepsi|hiçbiri|tümü)\b/i.test(s.trim()) && s.length <= 25)) fail('"hepsi/hiçbiri" seçeneği kullanılmamalı');
         const id = docId(categoryId, q.q || '');
         if (seen.has(id)) fail(`aynı soru iki kez (${seen.get(id)})`);
