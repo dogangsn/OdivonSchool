@@ -178,7 +178,7 @@ export const routes: Routes = [
   { path: 'lgs', loadComponent: () => import('./features/lgs/lgs-page').then(m => m.LgsPage) },
   { path: 'lgs/:year', redirectTo: 'sinav/lgs/:year' },
   { path: 'yks', loadComponent: () => import('./features/exam-sim/yks-page').then(m => m.YksPage) },
-  { path: 'sinav/:exam/:paper', loadComponent: () => import('./features/exam-sim/exam-sim').then(m => m.ExamSim) },
+  { path: 'sinav/:exam/:paper', canActivate: [authGuard], loadComponent: () => import('./features/exam-sim/exam-sim').then(m => m.ExamSim) },
   {
     path: 'simulasyonlar',
     loadComponent: () => import('./features/simulations/sim-list').then(m => m.SimList),

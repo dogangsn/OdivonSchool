@@ -142,7 +142,7 @@
 
       <div class="auth-footer">
         <p class="google-note">Daha önce Google ile giriş yapıyorsan e-postanı yazıp “Şifremi unuttum”a bas; gelen bağlantıyla şifreni belirleyebilirsin.</p>
-        <p>Henüz bir hesabınız yok mu? <a routerLink="/kayit" class="auth-link">Hemen Ücretsiz Kayıt Ol</a></p>
+        <p>Henüz bir hesabınız yok mu? <a routerLink="/kayit" [queryParams]="donusParams()" class="auth-link">Hemen Ücretsiz Kayıt Ol</a></p>
       </div>
     </div>
   </div>
