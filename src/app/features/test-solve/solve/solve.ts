@@ -1,5 +1,5 @@
 import { SpeakButton } from '../../shared/a11y/speak-button';
-import { Component, inject, signal, OnInit } from '@angular/core';
+import { Component, inject, signal, OnInit, OnDestroy } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { FirestoreService } from '../../../core/services/firestore';
@@ -18,6 +18,8 @@ import { FREE_DAILY_TESTS, isUnlimited, startOfToday } from '../../../core/entit
 import { UpgradeWall } from '../../shared/upgrade-wall/upgrade-wall';
 
 const QUESTIONS_PER_TEST = 10;
+/** LGS sözel oturumu: 50 soru / 75 dk = soru başına 90 sn. "LGS modu" testi bu süreyle çözülür. */
+export const LGS_SECONDS_PER_QUESTION = 90;
 
 @Component({
   selector: 'app-solve',
@@ -26,7 +28,7 @@ const QUESTIONS_PER_TEST = 10;
   templateUrl: './solve.html',
   styleUrl: './solve.scss',
 })
-export class Solve implements OnInit {
+export class Solve implements OnInit, OnDestroy {
   private route = inject(ActivatedRoute);
   private router = inject(Router);
   private firestoreSvc = inject(FirestoreService);
@@ -56,6 +58,12 @@ export class Solve implements OnInit {
   isDailyLimit = signal(false);
   readonly freeDailyTests = FREE_DAILY_TESTS;
   private questionStartedAt = Date.now();
+
+  /** /test/:id?mod=lgs — ünite sonu mini LGS: gerçek sınav süresiyle geri sayım, süre bitince test kapanır. */
+  readonly lgsMode = this.route.snapshot.queryParamMap.get('mod') === 'lgs';
+  remainingSeconds = signal(0);
+  private timer: ReturnType<typeof setInterval> | null = null;
+  private finishing = false;
 
   ngOnInit() {
     // Wait for Firebase to restore the session before applying the guest quota;
@@ -94,7 +102,44 @@ export class Solve implements OnInit {
       }
       this.questionStartedAt = Date.now();
       this.isLoading.set(false);
+      if (this.lgsMode && this.session.questions().length) this.startTimer();
     });
+  }
+
+  ngOnDestroy() {
+    this.stopTimer();
+  }
+
+  remainingLabel(): string {
+    const s = this.remainingSeconds();
+    return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  }
+
+  private startTimer() {
+    this.remainingSeconds.set(this.session.questions().length * LGS_SECONDS_PER_QUESTION);
+    this.timer = setInterval(() => {
+      const left = this.remainingSeconds() - 1;
+      this.remainingSeconds.set(Math.max(0, left));
+      if (left <= 0) this.timeUp();
+    }, 1000);
+  }
+
+  private stopTimer() {
+    if (this.timer) clearInterval(this.timer);
+    this.timer = null;
+  }
+
+  /** Süre bitti: cevaplanmamış sorular boş sayılır, test sonuçlanır. */
+  private timeUp() {
+    this.stopTimer();
+    if (this.finishing) return;
+    const timeSpent = Math.round((Date.now() - this.questionStartedAt) / 1000);
+    if (!this.isAnswerChecked()) this.session.answerCurrent(null, timeSpent);
+    while (!this.session.isLastQuestion()) {
+      this.session.next();
+      this.session.answerCurrent(null, 0);
+    }
+    this.finishTest();
   }
 
   selectOption(optionId: string) {
@@ -163,6 +208,9 @@ export class Solve implements OnInit {
   }
 
   private async finishTest() {
+    if (this.finishing) return;
+    this.finishing = true;
+    this.stopTimer();
     const user = this.appUser();
     const cat = this.category();
     const q = this.session.currentQuestion();

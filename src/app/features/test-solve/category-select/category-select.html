@@ -128,6 +128,11 @@
                       <polygon points="5 3 19 12 5 21 5 3"/>
                     </svg>
                   </a>
+                  @if (isLgsTopic(c)) {
+                    <a [routerLink]="['/test', c.id]" [queryParams]="{ mod: 'lgs' }" class="btn outline sm start-btn" title="10 soru, 15 dakika: LGS'deki soru başına süreyle">
+                      <span>⏱ Mini LGS (15 dk)</span>
+                    </a>
+                  }
                 }
               </div>
             </div>

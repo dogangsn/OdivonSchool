@@ -110,6 +110,20 @@
     }
   }
 
+  .lgs-timer {
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    padding: 4px 12px;
+    border-radius: var(--radius-full);
+    background: var(--primary-light);
+    color: var(--primary);
+
+    &.low {
+      background: #fee2e2;
+      color: #b91c1c;
+    }
+  }
+
   .question-counter {
     display: flex;
     align-items: baseline;

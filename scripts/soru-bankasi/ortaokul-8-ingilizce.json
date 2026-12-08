@@ -155,6 +155,201 @@
       ],
       "a": 0,
       "e": "Davetiye okul yılının sonunu kutlamak için (celebrate the end of the school year) hazırlanmış."
+    },
+    {
+      "o": "E8.1.L1",
+      "d": 2,
+      "q": "Choose the correct option to complete the dialogue.\nAyşe: ________\nMelis: I'd love to! What time does it start?\nAyşe: At 7 p.m. See you there!",
+      "s": [
+        "Would you like to come to my pyjama party?",
+        "Why didn't you come to my party?",
+        "Did you like the party?",
+        "Where was the party?"
+      ],
+      "a": 0,
+      "e": "Melis'in \"I'd love to!\" cevabı bir davet sorulduğunu gösterir; davet \"Would you like to...?\" ile yapılır."
+    },
+    {
+      "o": "E8.1.R2",
+      "d": 3,
+      "q": "From: Can\nTo: Ozan\nSubject: Thanks!\nHi Ozan, thank you for inviting me to your football match. Unfortunately, I can't come because I have a dentist appointment on Saturday morning. Good luck!\n\nWhy does Can write this e-mail?",
+      "s": [
+        "To refuse an invitation politely",
+        "To invite Ozan to a match",
+        "To make an appointment",
+        "To ask about the score"
+      ],
+      "a": 0,
+      "e": "Can teşekkür edip randevusu olduğu için gelemeyeceğini söylüyor; daveti kibarca reddediyor."
+    },
+    {
+      "o": "E8.1.R1",
+      "d": 3,
+      "q": "\"My best friend Zehra and I have known each other since kindergarten. We have a lot in common: we both love animals and we both play volleyball. But she is more outgoing than me.\"\n\nWhich of the following is NOT true?",
+      "s": [
+        "The writer is more outgoing than Zehra.",
+        "They have been friends for a long time.",
+        "They both like animals.",
+        "They both play volleyball."
+      ],
+      "a": 0,
+      "e": "Metinde Zehra'nın yazardan daha dışa dönük olduğu söyleniyor; tersi doğru değil."
+    },
+    {
+      "o": "E8.1.SI1",
+      "d": 2,
+      "q": "Which one is NOT a way to refuse an invitation?",
+      "s": [
+        "Count me in!",
+        "I'm afraid I can't.",
+        "Maybe some other time.",
+        "Sorry, I'm not available."
+      ],
+      "a": 0,
+      "e": "\"Count me in!\" (ben de varım) daveti kabul eder; diğerleri reddetme kalıplarıdır."
+    },
+    {
+      "o": "E8.1.SP1",
+      "d": 3,
+      "q": "Emre: Why didn't you come to my party yesterday?\nTarık: ________",
+      "s": [
+        "I'm sorry, I had to look after my little brother.",
+        "I'll come to your party tomorrow.",
+        "Yes, I'd love to come.",
+        "Thanks, the party was great."
+      ],
+      "a": 0,
+      "e": "Partiye neden gelmediği soruluyor; cevap özür ve geçmiş zamanda bir sebep içermeli."
+    },
+    {
+      "o": "E8.1.R1",
+      "d": 4,
+      "q": "Look at the replies to Bora's invitation.\nDefne: Sounds fun! I'll bring some snacks.\nKaan: I wish I could, but I'm going to Ankara.\nSu: Sure, why not?\nAli: Sorry, I've got a fever.\n\nHow many people will come to Bora's party?",
+      "s": [
+        "Two",
+        "One",
+        "Three",
+        "Four"
+      ],
+      "a": 0,
+      "e": "Defne ve Su daveti kabul ediyor; Kaan ve Ali reddediyor. Partiye iki kişi gelecek."
+    },
+    {
+      "o": "E8.1.L1",
+      "d": 2,
+      "q": "\"Let's meet in front of the cinema at 6.\"\n\nWhat is the speaker doing?",
+      "s": [
+        "Making an arrangement",
+        "Apologizing",
+        "Refusing an offer",
+        "Giving directions"
+      ],
+      "a": 0,
+      "e": "Konuşan kişi buluşma yeri ve saati belirliyor; bir plan (arrangement) yapıyor."
+    },
+    {
+      "o": "E8.1.W1",
+      "d": 3,
+      "q": "Complete the note.\n\"Dear Nehir, thanks for the invitation. ________ I have to go to my grandmother's birthday dinner. Have fun!\"",
+      "s": [
+        "I'm really sorry, but I can't come.",
+        "I'm looking forward to the party.",
+        "I'll definitely be there.",
+        "See you at the party!"
+      ],
+      "a": 0,
+      "e": "Notta büyükannesinin yemeğine gitmesi gerektiği yazıyor; bu yüzden özür dileyip gelemeyeceğini söylemeli."
+    },
+    {
+      "o": "E8.1.R1",
+      "d": 2,
+      "q": "\"A good friend doesn't gossip about you behind your back.\"\n\nWhat does \"gossip\" mean?",
+      "s": [
+        "Talk about other people's private lives",
+        "Help someone with homework",
+        "Share food with friends",
+        "Keep a secret"
+      ],
+      "a": 0,
+      "e": "\"Gossip\" başkalarının özel hayatı hakkında dedikodu yapmaktır."
+    },
+    {
+      "o": "E8.1.SI1",
+      "d": 3,
+      "q": "Choose the correct order.\nI. That sounds great! What time?\nII. Do you want to go bowling on Friday?\nIII. At 5. Meet me at the mall.\nIV. OK, see you then!",
+      "s": [
+        "II - I - III - IV",
+        "I - II - III - IV",
+        "II - III - I - IV",
+        "III - II - I - IV"
+      ],
+      "a": 0,
+      "e": "Önce davet (II), sonra kabul ve saat sorusu (I), saat ve yer (III), vedalaşma (IV)."
+    },
+    {
+      "o": "E8.1.R2",
+      "d": 3,
+      "q": "GRADUATION PARTY\nWhen: Friday, June 13th, 7-10 p.m.\nWhere: Sunny Café\nDress code: Smart casual\nRSVP: Call Leyla by June 10th\n\nWhat does RSVP ask guests to do?",
+      "s": [
+        "Tell Leyla if they are coming",
+        "Bring a present",
+        "Wear a costume",
+        "Arrive before 7 p.m."
+      ],
+      "a": 0,
+      "e": "RSVP davetliden katılıp katılmayacağını bildirmesini ister; burada Leyla aranmalı."
+    },
+    {
+      "o": "E8.1.SP1",
+      "d": 2,
+      "q": "\"I can't join you ________ I have a piano lesson.\"",
+      "s": [
+        "because",
+        "so",
+        "but",
+        "and"
+      ],
+      "a": 0,
+      "e": "Katılamamanın sebebi veriliyor; sebep \"because\" ile bağlanır."
+    },
+    {
+      "o": "E8.1.R1",
+      "d": 4,
+      "q": "\"Ece and I had an argument last week because I forgot her birthday. I felt terrible, so I wrote her a letter and apologized. Now we are best friends again.\"\n\nWhat happened in the end?",
+      "s": [
+        "They made up.",
+        "They broke up forever.",
+        "Ece forgot the writer's birthday.",
+        "The writer didn't apologize."
+      ],
+      "a": 0,
+      "e": "Yazar özür diliyor ve tekrar en iyi arkadaş oluyorlar; yani barıştılar (made up)."
+    },
+    {
+      "o": "E8.1.L1",
+      "d": 3,
+      "q": "A: I'm sorry I'm late. The bus didn't come.\nB: ________",
+      "s": [
+        "That's OK. Don't worry.",
+        "Yes, I'd love to.",
+        "Sure, see you later.",
+        "Thanks for inviting me."
+      ],
+      "a": 0,
+      "e": "Bir özre verilecek uygun cevap \"That's OK. Don't worry.\" olur."
+    },
+    {
+      "o": "E8.1.SP1",
+      "d": 3,
+      "q": "Which sentence gives a reason?",
+      "s": [
+        "I can't go out tonight since I have to study.",
+        "Would you like to go out tonight?",
+        "Let's go out tonight.",
+        "I went out last night."
+      ],
+      "a": 0,
+      "e": "\"Since\" burada \"because\" anlamında sebep bildirir."
     }
   ],
   "ortaokul-8-ingilizce-u2": [
@@ -313,6 +508,201 @@
       ],
       "a": 0,
       "e": "\"Be not into\" bir şeyle ilgilenmemek, sevmemek anlamına gelir."
+    },
+    {
+      "o": "E8.2.R1",
+      "d": 3,
+      "q": "Table: Free time activities\nKerem: plays chess (often), reads comics (never)\nAsya: plays chess (rarely), reads comics (always)\n\nWhich of the following is TRUE?",
+      "s": [
+        "Asya reads comics more often than Kerem.",
+        "Kerem always reads comics.",
+        "Asya plays chess more often than Kerem.",
+        "Both of them never play chess."
+      ],
+      "a": 0,
+      "e": "Asya çizgi romanı her zaman (always), Kerem hiç (never) okuyor; Asya daha sık okuyor."
+    },
+    {
+      "o": "E8.2.SP1",
+      "d": 2,
+      "q": "\"I'm fond of ________ to the park on Sundays.\"",
+      "s": [
+        "going",
+        "go",
+        "to go",
+        "goes"
+      ],
+      "a": 0,
+      "e": "\"Be fond of\" kalıbından sonra fiil -ing alır: going."
+    },
+    {
+      "o": "E8.2.L1",
+      "d": 2,
+      "q": "Batu: What do you think about reality shows?\nEylül: ________ They are a waste of time.",
+      "s": [
+        "I can't stand them.",
+        "I'm crazy about them.",
+        "I adore them.",
+        "I'm really into them."
+      ],
+      "a": 0,
+      "e": "Eylül onları zaman kaybı buluyor; sevmediğini \"I can't stand them\" ile söyler."
+    },
+    {
+      "o": "E8.2.R1",
+      "d": 3,
+      "q": "\"Teenagers today are busy. They go to school, study for exams and attend courses. Most of them don't have enough time for hobbies. However, they always find time to check social media.\"\n\nAccording to the text, teenagers ________.",
+      "s": [
+        "don't have much time for hobbies",
+        "have a lot of free time",
+        "never use social media",
+        "don't go to courses"
+      ],
+      "a": 0,
+      "e": "Metinde çoğunun hobileri için yeterli zamanı olmadığı söyleniyor."
+    },
+    {
+      "o": "E8.2.SI1",
+      "d": 2,
+      "q": "A: ________\nB: Twice a week, on Tuesdays and Thursdays.",
+      "s": [
+        "How often do you go to the swimming course?",
+        "Where do you go swimming?",
+        "What time do you go swimming?",
+        "Who do you go swimming with?"
+      ],
+      "a": 0,
+      "e": "\"Twice a week\" bir sıklık bildirir; soru \"How often...?\" olmalı."
+    },
+    {
+      "o": "E8.2.SP2",
+      "d": 3,
+      "q": "\"Sarp ________ goes to bed late because he gets up early for school.\"",
+      "s": [
+        "never",
+        "always",
+        "usually",
+        "often"
+      ],
+      "a": 0,
+      "e": "Okul için erken kalktığı için geç yatmaz; anlamı \"never\" verir."
+    },
+    {
+      "o": "E8.2.R1",
+      "d": 4,
+      "q": "Poll: Favourite music genre (8/A class)\nPop: 12 students\nRock: 8 students\nRap: 8 students\nClassical: 2 students\n\nWhich sentence is CORRECT?",
+      "s": [
+        "Rock and rap are equally popular.",
+        "Classical music is the most popular.",
+        "More students like rock than pop.",
+        "Nobody likes classical music."
+      ],
+      "a": 0,
+      "e": "Rock ve rap'in her ikisini de 8 öğrenci seçmiş; eşit derecede popülerler."
+    },
+    {
+      "o": "E8.2.L1",
+      "d": 2,
+      "q": "\"Hanging out with friends at the mall is my favourite free time activity.\"\n\nWhat does the speaker like doing?",
+      "s": [
+        "Spending time with friends at the mall",
+        "Shopping alone",
+        "Working at a mall",
+        "Staying at home"
+      ],
+      "a": 0,
+      "e": "\"Hang out with friends\" arkadaşlarla vakit geçirmektir; konuşan bunu AVM'de yapmayı seviyor."
+    },
+    {
+      "o": "E8.2.SP1",
+      "d": 3,
+      "q": "Doruk: Which do you prefer, watching films at home or at the cinema?\nMina: ________ The big screen is amazing.",
+      "s": [
+        "I prefer the cinema.",
+        "I prefer watching at home.",
+        "I'd rather stay at home.",
+        "I don't like the cinema."
+      ],
+      "a": 0,
+      "e": "Mina büyük ekranın harika olduğunu söylüyor; sinemayı tercih ediyor."
+    },
+    {
+      "o": "E8.2.W1",
+      "d": 3,
+      "q": "Which sentence does NOT fit in a paragraph about Sude's routine?",
+      "s": [
+        "Sude will become a famous singer one day.",
+        "Sude wakes up at 6.30 every morning.",
+        "She usually walks to school with her friends.",
+        "In the evening, she does her homework."
+      ],
+      "a": 0,
+      "e": "Rutin paragrafında her gün yapılanlar anlatılır; gelecek hayali rutin değildir."
+    },
+    {
+      "o": "E8.2.R1",
+      "d": 3,
+      "q": "\"I'm Hasan. I'm a bookworm. I read at least one book every week. I also love writing short stories. I'm not keen on sports, so I rarely go to the gym.\"\n\nWhat can we say about Hasan?",
+      "s": [
+        "He loves reading and writing.",
+        "He is a good athlete.",
+        "He goes to the gym every day.",
+        "He hates books."
+      ],
+      "a": 0,
+      "e": "\"Bookworm\" kitap kurdu demektir; Hasan okumayı ve yazmayı seviyor, spora ilgisi yok."
+    },
+    {
+      "o": "E8.2.SP1",
+      "d": 2,
+      "q": "Which one shows dislike?",
+      "s": [
+        "I detest getting up early.",
+        "I enjoy getting up early.",
+        "I'm keen on getting up early.",
+        "Getting up early is fun."
+      ],
+      "a": 0,
+      "e": "\"Detest\" nefret etmek anlamına gelir."
+    },
+    {
+      "o": "E8.2.L1",
+      "d": 3,
+      "q": "Gül: Do you mind doing the shopping with me?\nAlp: Not at all. I like shopping.\n\nWhat does Alp mean?",
+      "s": [
+        "He is happy to go shopping.",
+        "He doesn't want to go shopping.",
+        "He hates shopping.",
+        "He is too busy."
+      ],
+      "a": 0,
+      "e": "\"Do you mind...?\" sorusuna \"Not at all\" cevabı sorun olmadığını, kabul ettiğini gösterir."
+    },
+    {
+      "o": "E8.2.SI1",
+      "d": 3,
+      "q": "A: How do you spend your weekends?\nB: ________",
+      "s": [
+        "I generally visit my grandparents and go cycling.",
+        "I spent my weekend in Bursa.",
+        "I'm going to visit my cousin.",
+        "I was at home last weekend."
+      ],
+      "a": 0,
+      "e": "Hafta sonlarının genelde nasıl geçtiği soruluyor; geniş zamanla bir alışkanlık anlatılmalı."
+    },
+    {
+      "o": "E8.2.R1",
+      "d": 2,
+      "q": "\"Most teenagers find doing sports relaxing.\"\n\nWhich word has the opposite meaning of \"relaxing\"?",
+      "s": [
+        "Stressful",
+        "Calming",
+        "Peaceful",
+        "Enjoyable"
+      ],
+      "a": 0,
+      "e": "\"Relaxing\" rahatlatıcı demektir; zıt anlamlısı \"stressful\" (stresli)."
     }
   ],
   "ortaokul-8-ingilizce-u3": [
@@ -471,6 +861,201 @@
       ],
       "a": 0,
       "e": "Son adım patlama sesi durunca tencereyi ocaktan almaktır."
+    },
+    {
+      "o": "E8.3.R1",
+      "d": 3,
+      "q": "\"To make pancakes, first mix flour, milk and an egg in a bowl. Then, heat a little butter in a pan. Pour some of the mixture into the pan and cook each side for one minute.\"\n\nWhat do we need to heat in the pan?",
+      "s": [
+        "Butter",
+        "Milk",
+        "Flour",
+        "Eggs"
+      ],
+      "a": 0,
+      "e": "Tarifte tavada biraz tereyağı ısıtılması gerektiği yazıyor."
+    },
+    {
+      "o": "E8.3.L1",
+      "d": 2,
+      "q": "Which kitchen tool do we use to grate cheese?",
+      "s": [
+        "Grater",
+        "Pan",
+        "Kettle",
+        "Oven"
+      ],
+      "a": 0,
+      "e": "Peyniri rendelemek için rende (grater) kullanılır."
+    },
+    {
+      "o": "E8.3.SP1",
+      "d": 3,
+      "q": "\"After the pasta ________, it is drained and served with sauce.\"",
+      "s": [
+        "is boiled",
+        "boils",
+        "boiling",
+        "boil"
+      ],
+      "a": 0,
+      "e": "Süreç anlatımında edilgen yapı kullanılır: is + V3 → is boiled."
+    },
+    {
+      "o": "E8.3.R2",
+      "d": 3,
+      "q": "\"Sprinkle some salt and pepper on the salad.\"\n\nWhat does \"sprinkle\" mean?",
+      "s": [
+        "To drop small amounts on something",
+        "To cut into slices",
+        "To cook in water",
+        "To keep in the fridge"
+      ],
+      "a": 0,
+      "e": "\"Sprinkle\" bir şeyin üzerine az miktarda serpmek demektir."
+    },
+    {
+      "o": "E8.3.SI1",
+      "d": 2,
+      "q": "Mert: How do you make Turkish coffee?\nAylin: ________, put water, coffee and sugar in a coffee pot.",
+      "s": [
+        "First",
+        "Finally",
+        "Then",
+        "After that"
+      ],
+      "a": 0,
+      "e": "Sürecin ilk adımı anlatıldığı için \"First\" kullanılır."
+    },
+    {
+      "o": "E8.3.R1",
+      "d": 4,
+      "q": "Recipe: Fruit salad (4 people)\n- 2 apples, 2 bananas, 1 orange, 200 g strawberries\n- Wash and peel the fruit.\n- Cut them into small pieces.\n- Add a spoon of honey and mix.\n- Keep it in the fridge for 30 minutes.\n\nWhich of the following is NOT in the recipe?",
+      "s": [
+        "Heating the fruit",
+        "Adding honey",
+        "Peeling the fruit",
+        "Keeping it cold"
+      ],
+      "a": 0,
+      "e": "Tarifte meyveler ısıtılmıyor; buzdolabında soğutuluyor."
+    },
+    {
+      "o": "E8.3.W1",
+      "d": 3,
+      "q": "Complete the process.\n\"Put the dough on the tray. ________, bake it at 180°C for 20 minutes.\"",
+      "s": [
+        "Next",
+        "Because",
+        "Before",
+        "Although"
+      ],
+      "a": 0,
+      "e": "Sıradaki adıma geçmek için \"Next\" kullanılır."
+    },
+    {
+      "o": "E8.3.L1",
+      "d": 2,
+      "q": "\"Stir the soup slowly with a wooden spoon.\"\n\nWhat should you do?",
+      "s": [
+        "Mix the soup",
+        "Pour the soup",
+        "Taste the soup",
+        "Heat the soup"
+      ],
+      "a": 0,
+      "e": "\"Stir\" karıştırmak demektir."
+    },
+    {
+      "o": "E8.3.R2",
+      "d": 3,
+      "q": "Which word does NOT belong to the group?",
+      "s": [
+        "Microwave",
+        "Boil",
+        "Fry",
+        "Roast"
+      ],
+      "a": 0,
+      "e": "Boil, fry ve roast pişirme yöntemleridir; microwave bir mutfak aletidir."
+    },
+    {
+      "o": "E8.3.SP1",
+      "d": 4,
+      "q": "Which sentence describes a process in the passive?",
+      "s": [
+        "The tomatoes are washed and then chopped.",
+        "I washed the tomatoes yesterday.",
+        "My mother is chopping tomatoes now.",
+        "Tomatoes are my favourite vegetables."
+      ],
+      "a": 0,
+      "e": "\"Are washed and chopped\" edilgen yapıyla bir süreci anlatır."
+    },
+    {
+      "o": "E8.3.R1",
+      "d": 3,
+      "q": "\"Ayran is a popular Turkish drink. It is made by mixing yoghurt, cold water and a pinch of salt.\"\n\nWhich ingredient is NOT used in ayran?",
+      "s": [
+        "Sugar",
+        "Yoghurt",
+        "Water",
+        "Salt"
+      ],
+      "a": 0,
+      "e": "Ayranda yoğurt, su ve tuz var; şeker kullanılmıyor."
+    },
+    {
+      "o": "E8.3.SI1",
+      "d": 3,
+      "q": "A: How long do you bake the cookies?\nB: ________",
+      "s": [
+        "For about fifteen minutes.",
+        "At the bakery.",
+        "Two eggs and some flour.",
+        "With a big spoon."
+      ],
+      "a": 0,
+      "e": "\"How long\" süre sorar; cevap süre bildirmelidir."
+    },
+    {
+      "o": "E8.3.L1",
+      "d": 3,
+      "q": "Order the steps for making tea.\nI. Pour the tea into glasses.\nII. Boil the water.\nIII. Put the tea leaves in the teapot.\nIV. Wait for 15 minutes.",
+      "s": [
+        "II - III - IV - I",
+        "III - II - I - IV",
+        "I - II - III - IV",
+        "II - I - III - IV"
+      ],
+      "a": 0,
+      "e": "Önce su kaynatılır (II), çay demliğe konur (III), demlenmesi beklenir (IV), en son bardaklara dökülür (I)."
+    },
+    {
+      "o": "E8.3.R2",
+      "d": 2,
+      "q": "\"Pour a cup of milk into the bowl.\"\n\nWhat does \"pour\" mean?",
+      "s": [
+        "Make a liquid flow into a container",
+        "Cut into pieces",
+        "Cook in an oven",
+        "Mix with a spoon"
+      ],
+      "a": 0,
+      "e": "\"Pour\" sıvıyı bir kaba dökmek demektir."
+    },
+    {
+      "o": "E8.3.W1",
+      "d": 4,
+      "q": "Which one is the best title for this text?\n\"Wash the rice. Fry it in butter for two minutes. Add hot water and salt. Cook it on low heat for 15 minutes.\"",
+      "s": [
+        "How to Cook Rice",
+        "My Favourite Restaurant",
+        "Healthy Breakfast Ideas",
+        "Kitchen Safety Rules"
+      ],
+      "a": 0,
+      "e": "Metin pilav pişirme adımlarını anlatıyor; uygun başlık \"How to Cook Rice\"."
     }
   ],
   "ortaokul-8-ingilizce-u4": [
@@ -629,6 +1214,201 @@
       ],
       "a": 0,
       "e": "Ece önce odasını temizleyeceğini, bir saat sonra Tuba'yı geri arayacağını söylüyor."
+    },
+    {
+      "o": "E8.4.L2",
+      "d": 2,
+      "q": "A: Hello, can I talk to Bora?\nB: ________ I'll get him.\nA: Thanks.",
+      "s": [
+        "Just a moment, please.",
+        "Sorry, wrong number.",
+        "He isn't here now.",
+        "Can I take a message?"
+      ],
+      "a": 0,
+      "e": "B, Bora'yı çağıracağını söylüyor; önce beklemesini ister: \"Just a moment, please.\""
+    },
+    {
+      "o": "E8.4.R1",
+      "d": 3,
+      "q": "Message: \"Mum, my phone's battery is low. I'll call you when I get home. Love, Ece\"\n\nWhy will Ece call later?",
+      "s": [
+        "Her phone's battery is almost empty.",
+        "She has the wrong number.",
+        "The line is busy.",
+        "She lost her phone."
+      ],
+      "a": 0,
+      "e": "Mesajda telefonunun şarjının azaldığını (battery is low) söylüyor."
+    },
+    {
+      "o": "E8.4.SP1",
+      "d": 3,
+      "q": "A: It's getting dark and I'm afraid of walking home alone.\nB: Don't worry. ________ you home.",
+      "s": [
+        "I'll walk",
+        "I walked",
+        "I have walked",
+        "I was walking"
+      ],
+      "a": 0,
+      "e": "Konuşma sırasında anlık bir karar veriliyor; \"will\" kullanılır."
+    },
+    {
+      "o": "E8.4.L1",
+      "d": 2,
+      "q": "Which phrase means \"end a phone call\"?",
+      "s": [
+        "Hang up",
+        "Pick up",
+        "Call back",
+        "Hold on"
+      ],
+      "a": 0,
+      "e": "\"Hang up\" telefonu kapatmak demektir."
+    },
+    {
+      "o": "E8.4.L2",
+      "d": 3,
+      "q": "Secretary: Mr. Can's office. How can I help you?\nCaller: Can I speak to Mr. Can, please?\nSecretary: I'm sorry, he's in a meeting. ________\nCaller: No, thanks. I'll call back in the afternoon.",
+      "s": [
+        "Would you like to leave a message?",
+        "Who's speaking, please?",
+        "Can you speak up?",
+        "Is that Mr. Can?"
+      ],
+      "a": 0,
+      "e": "Arayanın \"No, thanks. I'll call back\" cevabı, mesaj bırakmak isteyip istemediğinin sorulduğunu gösterir."
+    },
+    {
+      "o": "E8.4.W1",
+      "d": 3,
+      "q": "Complete the phone conversation.\nA: Hi, is that Kaan?\nB: ________\nA: Oh, sorry. Can I speak to him?",
+      "s": [
+        "No, it's his brother, Efe.",
+        "Yes, speaking.",
+        "Kaan is fourteen.",
+        "See you later, Kaan."
+      ],
+      "a": 0,
+      "e": "A'nın özür dileyip Kaan ile konuşmak istemesi, telefonu açanın Kaan olmadığını gösterir."
+    },
+    {
+      "o": "E8.4.R1",
+      "d": 2,
+      "q": "\"Sorry, I missed your call. I was in the shower.\"\n\nWhat does \"missed your call\" mean?",
+      "s": [
+        "Didn't answer the call",
+        "Made a call",
+        "Called back",
+        "Hung up early"
+      ],
+      "a": 0,
+      "e": "\"Miss a call\" bir aramayı kaçırmak, cevaplayamamaktır."
+    },
+    {
+      "o": "E8.4.SI1",
+      "d": 3,
+      "q": "Which one is the correct answer to \"Who's calling, please?\"",
+      "s": [
+        "It's Damla from school.",
+        "I'm calling Damla.",
+        "Damla isn't here.",
+        "Please call Damla."
+      ],
+      "a": 0,
+      "e": "Arayanın kim olduğu soruluyor; kendimizi tanıtırız: \"It's Damla from school.\""
+    },
+    {
+      "o": "E8.4.L2",
+      "d": 4,
+      "q": "Can: Hello, Deniz? It's Can. Are you coming to the library?\nDeniz: Hi Can. I'm stuck in traffic. I think I'll be 20 minutes late.\nCan: No problem. I'll wait for you in the café.\n\nWhat will Can do?",
+      "s": [
+        "Wait for Deniz in the café",
+        "Go home",
+        "Take a taxi",
+        "Call Deniz again"
+      ],
+      "a": 0,
+      "e": "Can \"I'll wait for you in the café\" diyerek anlık bir karar veriyor."
+    },
+    {
+      "o": "E8.4.SP1",
+      "d": 2,
+      "q": "A: The music is too loud. I can't hear you.\nB: OK, ________ it down.",
+      "s": [
+        "I'll turn",
+        "I turned",
+        "I turn always",
+        "I have turned"
+      ],
+      "a": 0,
+      "e": "Anlık karar \"will\" ile ifade edilir: \"I'll turn it down.\""
+    },
+    {
+      "o": "E8.4.R1",
+      "d": 3,
+      "q": "Phone note\nCaller: Dr. Arslan's office\nFor: Mrs. Toprak\nMessage: Your appointment is moved from Monday to Wednesday, 10 a.m.\n\nWhen is Mrs. Toprak's new appointment?",
+      "s": [
+        "On Wednesday at 10 a.m.",
+        "On Monday at 10 a.m.",
+        "On Wednesday at 2 p.m.",
+        "On Friday at 10 a.m."
+      ],
+      "a": 0,
+      "e": "Notta randevunun pazartesiden çarşamba saat 10'a alındığı yazıyor."
+    },
+    {
+      "o": "E8.4.L1",
+      "d": 3,
+      "q": "\"Can you hold the line, please?\"\n\nWhat does the speaker want?",
+      "s": [
+        "The caller to wait",
+        "The caller to hang up",
+        "The caller to call later",
+        "The caller to speak louder"
+      ],
+      "a": 0,
+      "e": "\"Hold the line\" hatta beklemek demektir."
+    },
+    {
+      "o": "E8.4.W1",
+      "d": 2,
+      "q": "Which one is a correct way to end a phone call?",
+      "s": [
+        "Thanks for calling. Bye!",
+        "Hello, who's this?",
+        "Can I speak to Sena?",
+        "Hold on, please."
+      ],
+      "a": 0,
+      "e": "Telefon görüşmesi teşekkür ve vedalaşmayla bitirilir."
+    },
+    {
+      "o": "E8.4.L2",
+      "d": 3,
+      "q": "A: Hello, is Selim there?\nB: Sorry, there is no Selim here. What number did you dial?\nA: 555 32 10.\nB: This is 555 32 01.\n\nWhat is the problem?",
+      "s": [
+        "A has dialled the wrong number.",
+        "Selim is in a meeting.",
+        "The line is very bad.",
+        "B doesn't want to talk."
+      ],
+      "a": 0,
+      "e": "Numaralar farklı; A yanlış numarayı aramış."
+    },
+    {
+      "o": "E8.4.SI1",
+      "d": 4,
+      "q": "Put the conversation in order.\nI. OK. I'll tell her. Bye!\nII. She's out. Do you want to leave a message?\nIII. Hello, can I speak to Melek?\nIV. Yes. Tell her the meeting is at 3.",
+      "s": [
+        "III - II - IV - I",
+        "II - III - IV - I",
+        "III - IV - II - I",
+        "I - III - II - IV"
+      ],
+      "a": 0,
+      "e": "Önce Melek istenir (III), dışarıda olduğu ve mesaj bırakma sorulur (II), mesaj verilir (IV), iletileceği söylenip kapanır (I)."
     }
   ],
   "ortaokul-8-ingilizce-u5": [
@@ -787,6 +1567,201 @@
       ],
       "a": 0,
       "e": "Yazar önce yararını (arkadaşlarla iletişim), \"However\" ile de zararlarını (uyku sorunu, stres) anlatıyor."
+    },
+    {
+      "o": "E8.5.L1",
+      "d": 2,
+      "q": "\"I always ________ my photos to the cloud so I don't lose them.\"",
+      "s": [
+        "upload",
+        "download",
+        "delete",
+        "print"
+      ],
+      "a": 0,
+      "e": "Fotoğrafları buluta yüklemek \"upload\" ile ifade edilir."
+    },
+    {
+      "o": "E8.5.R2",
+      "d": 3,
+      "q": "\"I use a search engine when I need information for my projects. I also use online encyclopedias. I never copy and paste; I write in my own words.\"\n\nWhat does the writer NOT do?",
+      "s": [
+        "Copy and paste information",
+        "Use a search engine",
+        "Use online encyclopedias",
+        "Write in her own words"
+      ],
+      "a": 0,
+      "e": "Yazar asla kopyala-yapıştır yapmadığını söylüyor."
+    },
+    {
+      "o": "E8.5.SI1",
+      "d": 2,
+      "q": "A: Do you want to watch the new series online with me?\nB: ________ I've already watched it twice!",
+      "s": [
+        "No, thanks.",
+        "Yes, let's watch it.",
+        "Sure, I haven't seen it.",
+        "Great idea, I'm in!"
+      ],
+      "a": 0,
+      "e": "B diziyi zaten iki kez izlediğini söylüyor; teklifi reddeder."
+    },
+    {
+      "o": "E8.5.R1",
+      "d": 3,
+      "q": "Online safety tips:\n1. Create strong passwords.\n2. Don't click on unknown links.\n3. Log out after using public computers.\n4. Think before you post.\n\nWhich of the following is a tip from the list?",
+      "s": [
+        "Logging out on public computers",
+        "Sharing passwords with friends",
+        "Clicking every link you see",
+        "Posting your home address"
+      ],
+      "a": 0,
+      "e": "Listede 3. madde ortak bilgisayarlarda oturumu kapatmayı öneriyor."
+    },
+    {
+      "o": "E8.5.L1",
+      "d": 2,
+      "q": "Which one is NOT an internet activity?",
+      "s": [
+        "Ironing clothes",
+        "Sending e-mails",
+        "Streaming music",
+        "Video chatting"
+      ],
+      "a": 0,
+      "e": "Ütü yapmak internetle yapılan bir etkinlik değildir."
+    },
+    {
+      "o": "E8.5.SP1",
+      "d": 3,
+      "q": "\"My brother is addicted to the internet. He ________ spends less than five hours online.\"",
+      "s": [
+        "rarely",
+        "always",
+        "usually",
+        "often"
+      ],
+      "a": 0,
+      "e": "İnternet bağımlısı biri nadiren beş saatten az çevrim içi olur; \"rarely\" anlama uygundur."
+    },
+    {
+      "o": "E8.5.R2",
+      "d": 4,
+      "q": "Daily internet use (minutes)\nGames: Arda 120 - Sena 30\nHomework: Arda 30 - Sena 90\nSocial media: Arda 60 - Sena 60\n\nWhich sentence is TRUE?",
+      "s": [
+        "They spend the same time on social media.",
+        "Sena plays games more than Arda.",
+        "Arda spends more time on homework than Sena.",
+        "Arda never plays games."
+      ],
+      "a": 0,
+      "e": "İkisi de sosyal medyada 60 dakika geçiriyor."
+    },
+    {
+      "o": "E8.5.SI1",
+      "d": 3,
+      "q": "Which one accepts an offer?",
+      "s": [
+        "That would be great, thanks!",
+        "I'm afraid I can't.",
+        "No, thanks. Maybe later.",
+        "Sorry, I've got other plans."
+      ],
+      "a": 0,
+      "e": "\"That would be great, thanks!\" teklifi kabul eder."
+    },
+    {
+      "o": "E8.5.R1",
+      "d": 3,
+      "q": "\"Online courses are very useful. You can learn at your own speed and watch lessons again. But you need self-discipline because no teacher checks you every day.\"\n\nWhat is a disadvantage of online courses?",
+      "s": [
+        "You need self-discipline.",
+        "You can learn at your own speed.",
+        "You can watch lessons again.",
+        "They are very useful."
+      ],
+      "a": 0,
+      "e": "Metinde öz disiplin gerektiği, her gün kontrol eden bir öğretmen olmadığı dezavantaj olarak veriliyor."
+    },
+    {
+      "o": "E8.5.L1",
+      "d": 3,
+      "q": "\"Please attach the file to the e-mail.\"\n\nWhat should you do?",
+      "s": [
+        "Add the document to the e-mail",
+        "Delete the e-mail",
+        "Print the e-mail",
+        "Read the e-mail aloud"
+      ],
+      "a": 0,
+      "e": "\"Attach\" e-postaya dosya eklemek demektir."
+    },
+    {
+      "o": "E8.5.W1",
+      "d": 3,
+      "q": "Which sentence fits best in a paragraph about internet habits?",
+      "s": [
+        "I usually go online after dinner to chat with my cousins.",
+        "My grandmother lives in a village.",
+        "I have got two brothers and a sister.",
+        "We had pizza for dinner yesterday."
+      ],
+      "a": 0,
+      "e": "İnternet alışkanlığı anlatan cümle çevrim içi ne zaman ve ne için olunduğunu söyler."
+    },
+    {
+      "o": "E8.5.SI1",
+      "d": 3,
+      "q": "A: Let's do our project on the computer this evening.\nB: I'd like to, but ________",
+      "s": [
+        "our internet connection isn't working.",
+        "it's a good idea.",
+        "I'll bring my laptop.",
+        "let's start at 7."
+      ],
+      "a": 0,
+      "e": "\"I'd like to, but...\" bir mazeretle devam etmeli; internet bağlantısının çalışmaması bir mazerettir."
+    },
+    {
+      "o": "E8.5.R1",
+      "d": 2,
+      "q": "\"Don't believe everything you read online. Some news is fake.\"\n\nWhat does \"fake\" mean?",
+      "s": [
+        "Not true",
+        "Very new",
+        "Very long",
+        "Interesting"
+      ],
+      "a": 0,
+      "e": "\"Fake\" sahte, gerçek olmayan demektir."
+    },
+    {
+      "o": "E8.5.R2",
+      "d": 3,
+      "q": "\"I have a blog about cooking. I post a new recipe every Friday. I have about 2,000 followers.\"\n\nHow often does the writer post a recipe?",
+      "s": [
+        "Once a week",
+        "Every day",
+        "Twice a week",
+        "Once a month"
+      ],
+      "a": 0,
+      "e": "Her cuma bir tarif paylaşıyor; yani haftada bir kez."
+    },
+    {
+      "o": "E8.5.SP1",
+      "d": 4,
+      "q": "Mete: I use the internet to learn new languages.\nZerrin: I mostly use it for online shopping.\nUmut: I play online games with my friends.\n\nWho uses the internet for education?",
+      "s": [
+        "Mete",
+        "Zerrin",
+        "Umut",
+        "Mete and Zerrin"
+      ],
+      "a": 0,
+      "e": "Yeni dil öğrenmek eğitim amaçlı bir kullanımdır; bunu Mete yapıyor."
     }
   ],
   "ortaokul-8-ingilizce-u6": [
@@ -945,6 +1920,201 @@
       ],
       "a": 0,
       "e": "\"Would you rather A or B?\" iki seçenek arasında tercih sorar."
+    },
+    {
+      "o": "E8.6.SP1",
+      "d": 2,
+      "q": "\"Climbing Everest is ________ than climbing Uludağ.\"",
+      "s": [
+        "harder",
+        "hard",
+        "the hardest",
+        "more hard"
+      ],
+      "a": 0,
+      "e": "Kısa sıfatlarda karşılaştırma -er ile yapılır: harder."
+    },
+    {
+      "o": "E8.6.R1",
+      "d": 3,
+      "q": "\"Last year, Defne tried kayaking in Köprülü Canyon. It was challenging but she loved it. This year, she wants to try something more extreme, like skydiving.\"\n\nWhat does Defne want to do this year?",
+      "s": [
+        "Try skydiving",
+        "Go kayaking again",
+        "Visit Köprülü Canyon",
+        "Stay at home"
+      ],
+      "a": 0,
+      "e": "Bu yıl daha ekstrem bir şey, paraşütle atlamayı denemek istiyor."
+    },
+    {
+      "o": "E8.6.SI1",
+      "d": 2,
+      "q": "A: Would you rather go surfing or go horse riding?\nB: ________ I'm scared of horses.",
+      "s": [
+        "Surfing, definitely.",
+        "Horse riding, of course.",
+        "I love horses.",
+        "Both of them."
+      ],
+      "a": 0,
+      "e": "B atlardan korktuğunu söylüyor; sörfü tercih eder."
+    },
+    {
+      "o": "E8.6.L1",
+      "d": 2,
+      "q": "Which equipment do you need for scuba diving?",
+      "s": [
+        "An oxygen tank",
+        "A parachute",
+        "A helmet and rope",
+        "A bicycle"
+      ],
+      "a": 0,
+      "e": "Tüplü dalış için oksijen tüpü gerekir."
+    },
+    {
+      "o": "E8.6.R1",
+      "d": 4,
+      "q": "Activity survey (30 students)\nParagliding: 6\nRafting: 12\nTrekking: 9\nCaving: 3\n\nWhich sentence is CORRECT?",
+      "s": [
+        "Rafting is the most popular activity.",
+        "Caving is more popular than trekking.",
+        "Paragliding is the least popular activity.",
+        "Trekking and rafting are equally popular."
+      ],
+      "a": 0,
+      "e": "En yüksek sayı 12 ile rafting'e ait."
+    },
+    {
+      "o": "E8.6.SP1",
+      "d": 3,
+      "q": "\"For me, mountain biking is ________ exciting ________ motocross.\" (eşitlik)",
+      "s": [
+        "as / as",
+        "more / than",
+        "the most / in",
+        "so / that"
+      ],
+      "a": 0,
+      "e": "Eşitlik \"as + sıfat + as\" ile kurulur."
+    },
+    {
+      "o": "E8.6.SI1",
+      "d": 3,
+      "q": "Selen: I don't like extreme sports. ________ they are too dangerous.\nWhich option completes the sentence?",
+      "s": [
+        "In my opinion,",
+        "For example,",
+        "First of all, I like",
+        "On the other hand,"
+      ],
+      "a": 0,
+      "e": "Kişisel görüş bildirmek için \"In my opinion\" kullanılır."
+    },
+    {
+      "o": "E8.6.L1",
+      "d": 3,
+      "q": "\"Bungee jumping gives me an adrenaline rush!\"\n\nHow does the speaker feel during bungee jumping?",
+      "s": [
+        "Excited",
+        "Bored",
+        "Sleepy",
+        "Sad"
+      ],
+      "a": 0,
+      "e": "\"Adrenaline rush\" yoğun heyecan anlamına gelir."
+    },
+    {
+      "o": "E8.6.R1",
+      "d": 3,
+      "q": "\"Ziplining is safe if you follow the rules. Always wear a helmet and a harness, and listen to the instructor carefully.\"\n\nWhat is the text mainly about?",
+      "s": [
+        "Safety rules for ziplining",
+        "The history of ziplining",
+        "The price of ziplining",
+        "Famous zipline places"
+      ],
+      "a": 0,
+      "e": "Metin zipline yaparken uyulması gereken güvenlik kurallarını anlatıyor."
+    },
+    {
+      "o": "E8.6.W1",
+      "d": 3,
+      "q": "Which sentence compares two activities correctly?",
+      "s": [
+        "Snowboarding is more difficult than skiing for me.",
+        "Snowboarding is difficult than skiing.",
+        "Snowboarding is the more difficult than skiing.",
+        "Snowboarding is most difficult skiing."
+      ],
+      "a": 0,
+      "e": "Doğru yapı \"more + sıfat + than\" dır."
+    },
+    {
+      "o": "E8.6.SP1",
+      "d": 2,
+      "q": "Which one is the superlative form of \"good\"?",
+      "s": [
+        "the best",
+        "the goodest",
+        "better",
+        "the most good"
+      ],
+      "a": 0,
+      "e": "\"Good\" düzensizdir: good - better - the best."
+    },
+    {
+      "o": "E8.6.R1",
+      "d": 4,
+      "q": "Kayra: I prefer water sports because they are refreshing in summer.\nSude: I'd rather do air sports. I love seeing the world from above.\n\nWhich activities would they probably choose?",
+      "s": [
+        "Kayra: rafting - Sude: paragliding",
+        "Kayra: paragliding - Sude: rafting",
+        "Kayra: caving - Sude: diving",
+        "Kayra: skydiving - Sude: canoeing"
+      ],
+      "a": 0,
+      "e": "Kayra su sporlarını (rafting), Sude hava sporlarını (yamaç paraşütü) tercih ediyor."
+    },
+    {
+      "o": "E8.6.SI1",
+      "d": 2,
+      "q": "A: Why do you like rock climbing?\nB: ________",
+      "s": [
+        "Because it makes me feel strong.",
+        "I went rock climbing last year.",
+        "Rock climbing is in Antalya.",
+        "Yes, I do."
+      ],
+      "a": 0,
+      "e": "\"Why\" sorusuna \"Because...\" ile sebep bildirilir."
+    },
+    {
+      "o": "E8.6.L1",
+      "d": 2,
+      "q": "Which word is the opposite of \"dangerous\"?",
+      "s": [
+        "Safe",
+        "Risky",
+        "Scary",
+        "Thrilling"
+      ],
+      "a": 0,
+      "e": "\"Dangerous\" (tehlikeli) sözcüğünün zıttı \"safe\" (güvenli)."
+    },
+    {
+      "o": "E8.6.R1",
+      "d": 3,
+      "q": "\"Base jumping is one of the riskiest sports in the world. Only experienced jumpers should try it.\"\n\nAccording to the text, base jumping ________.",
+      "s": [
+        "isn't suitable for beginners",
+        "is the safest sport",
+        "is popular with children",
+        "doesn't need experience"
+      ],
+      "a": 0,
+      "e": "Yalnızca deneyimli atlayıcıların yapması gerektiği söyleniyor; yeni başlayanlar için uygun değil."
     }
   ],
   "ortaokul-8-ingilizce-u7": [
@@ -1103,6 +2273,201 @@
       ],
       "a": 0,
       "e": "Metinde içindeki mavi çinilerden (blue tiles) dolayı bu adı aldığı söyleniyor."
+    },
+    {
+      "o": "E8.7.R1",
+      "d": 3,
+      "q": "\"Ephesus is an ancient city near İzmir. You can see the Library of Celsus and the Great Theatre there. The best time to visit is spring because summers are very hot.\"\n\nWhy is spring the best time to visit?",
+      "s": [
+        "Summers are very hot.",
+        "It is closed in summer.",
+        "Tickets are free in spring.",
+        "It snows in spring."
+      ],
+      "a": 0,
+      "e": "Metinde yazların çok sıcak olduğu için ilkbaharın en iyi zaman olduğu yazıyor."
+    },
+    {
+      "o": "E8.7.SI1",
+      "d": 2,
+      "q": "A: Have you ever tried Gaziantep baklava?\nB: ________ It's the best dessert ever!",
+      "s": [
+        "Yes, I have.",
+        "No, I haven't.",
+        "Yes, I do.",
+        "No, I don't."
+      ],
+      "a": 0,
+      "e": "B tatlının en iyisi olduğunu söylüyor; demek ki denemiş: \"Yes, I have.\""
+    },
+    {
+      "o": "E8.7.L1",
+      "d": 2,
+      "q": "Which one is a type of accommodation?",
+      "s": [
+        "Hostel",
+        "Souvenir",
+        "Guidebook",
+        "Passport"
+      ],
+      "a": 0,
+      "e": "Hostel bir konaklama türüdür."
+    },
+    {
+      "o": "E8.7.SP1",
+      "d": 3,
+      "q": "\"Trabzon is ________ than Antalya in summer, so many people go there to escape the heat.\"",
+      "s": [
+        "cooler",
+        "hotter",
+        "the coolest",
+        "more hot"
+      ],
+      "a": 0,
+      "e": "Sıcaktan kaçmak için gidilen yer daha serindir: cooler."
+    },
+    {
+      "o": "E8.7.R1",
+      "d": 4,
+      "q": "Comment 1 (Ali): The hotel was clean, but the food was terrible.\nComment 2 (Nur): Great location! The staff were friendly.\nComment 3 (Eren): Too noisy at night. I couldn't sleep.\n\nWho complained about the noise?",
+      "s": [
+        "Eren",
+        "Ali",
+        "Nur",
+        "Ali and Nur"
+      ],
+      "a": 0,
+      "e": "Gece gürültüden uyuyamadığını söyleyen Eren'dir."
+    },
+    {
+      "o": "E8.7.SI1",
+      "d": 3,
+      "q": "A: What was the most interesting place you visited in Rome?\nB: ________",
+      "s": [
+        "The Colosseum. It was really impressive.",
+        "I'm going to visit Rome next year.",
+        "I have never been to Rome.",
+        "Rome is in Italy."
+      ],
+      "a": 0,
+      "e": "Soru geçmişte gezilen en ilginç yeri soruyor; cevap bir yer ve geçmiş zaman içermeli."
+    },
+    {
+      "o": "E8.7.R1",
+      "d": 3,
+      "q": "Boat Tour - Bosphorus\nDeparture: Eminönü, every hour from 10 a.m.\nDuration: 90 minutes\nAdults: 400 TL - Children (under 12): 200 TL\n\nHow much does a 10-year-old child pay?",
+      "s": [
+        "200 TL",
+        "400 TL",
+        "600 TL",
+        "Nothing"
+      ],
+      "a": 0,
+      "e": "12 yaş altı çocuklar 200 TL ödüyor."
+    },
+    {
+      "o": "E8.7.L1",
+      "d": 2,
+      "q": "\"We bought some souvenirs at the Grand Bazaar.\"\n\nWhat are souvenirs?",
+      "s": [
+        "Things you buy to remember a place",
+        "Tickets for a museum",
+        "Rooms in a hotel",
+        "Maps of a city"
+      ],
+      "a": 0,
+      "e": "Souvenir bir yeri hatırlamak için alınan hediyelik eşyadır."
+    },
+    {
+      "o": "E8.7.SP1",
+      "d": 2,
+      "q": "\"Göbeklitepe is one of the ________ archaeological sites in the world.\"",
+      "s": [
+        "oldest",
+        "older",
+        "old",
+        "more old"
+      ],
+      "a": 0,
+      "e": "\"One of the\" kalıbından sonra en üstünlük gelir: oldest."
+    },
+    {
+      "o": "E8.7.W1",
+      "d": 3,
+      "q": "Which sentence is NOT suitable for a postcard from a holiday?",
+      "s": [
+        "Don't forget to take out the rubbish on Tuesday.",
+        "The weather is sunny and the sea is warm.",
+        "We visited an old castle yesterday.",
+        "I wish you were here!"
+      ],
+      "a": 0,
+      "e": "Tatil kartpostalında tatil anlatılır; çöp çıkarma hatırlatması uygun değildir."
+    },
+    {
+      "o": "E8.7.R1",
+      "d": 3,
+      "q": "\"Last summer, my family and I went on a cruise. We visited three Greek islands. The food on the ship was delicious, but I felt seasick on the first day.\"\n\nWhat was the problem on the first day?",
+      "s": [
+        "The writer felt sick.",
+        "The food was bad.",
+        "The ship was late.",
+        "They lost their luggage."
+      ],
+      "a": 0,
+      "e": "Yazar ilk gün deniz tuttuğunu (felt seasick) söylüyor."
+    },
+    {
+      "o": "E8.7.SI1",
+      "d": 2,
+      "q": "Which question asks about an experience?",
+      "s": [
+        "Have you ever flown in a hot-air balloon?",
+        "Are you flying to İzmir tomorrow?",
+        "How much is a balloon ticket?",
+        "When does the balloon leave?"
+      ],
+      "a": 0,
+      "e": "\"Have you ever...?\" bir deneyimi sorar."
+    },
+    {
+      "o": "E8.7.L1",
+      "d": 3,
+      "q": "\"The museum is closed on Mondays.\"\n\nWhich one is TRUE?",
+      "s": [
+        "You can't visit the museum on Mondays.",
+        "The museum is open every day.",
+        "Mondays are free.",
+        "The museum closes early on Mondays."
+      ],
+      "a": 0,
+      "e": "Pazartesi kapalı olduğu için o gün ziyaret edilemez."
+    },
+    {
+      "o": "E8.7.R1",
+      "d": 4,
+      "q": "Tourism statistics (visitors last year)\nİstanbul: 20 million\nAntalya: 15 million\nCappadocia: 4 million\nMardin: 1 million\n\nWhich sentence is FALSE?",
+      "s": [
+        "Mardin had more visitors than Cappadocia.",
+        "İstanbul was the most visited place.",
+        "Antalya had more visitors than Cappadocia.",
+        "Mardin had the fewest visitors."
+      ],
+      "a": 0,
+      "e": "Mardin 1 milyon, Kapadokya 4 milyon ziyaretçi almış; Mardin daha fazla değil."
+    },
+    {
+      "o": "E8.7.SP1",
+      "d": 3,
+      "q": "\"I've been to Paris, but I ________ to London yet.\"",
+      "s": [
+        "haven't been",
+        "didn't go",
+        "wasn't",
+        "don't go"
+      ],
+      "a": 0,
+      "e": "\"Yet\" ile olumsuz deneyim present perfect ile söylenir: haven't been."
     }
   ],
   "ortaokul-8-ingilizce-u8": [
@@ -1261,6 +2626,201 @@
       ],
       "a": 0,
       "e": "\"Hang out the washing\" yıkanmış çamaşırları kurumak için asmak demektir."
+    },
+    {
+      "o": "E8.8.R1",
+      "d": 3,
+      "q": "\"I share a room with my sister. We have to make our beds and tidy our room every day. Our parents do the cooking, but we set the table.\"\n\nWho sets the table?",
+      "s": [
+        "The writer and her sister",
+        "The parents",
+        "Only the sister",
+        "Only the writer"
+      ],
+      "a": 0,
+      "e": "Metinde masayı kendilerinin (yazar ve kız kardeşi) kurduğu söyleniyor."
+    },
+    {
+      "o": "E8.8.SI1",
+      "d": 2,
+      "q": "\"Children ________ play with matches. It's dangerous.\"",
+      "s": [
+        "mustn't",
+        "must",
+        "have to",
+        "should"
+      ],
+      "a": 0,
+      "e": "Tehlikeli olduğu için yasak bildiren \"mustn't\" kullanılır."
+    },
+    {
+      "o": "E8.8.L1",
+      "d": 2,
+      "q": "Which tool do you need to water the plants?",
+      "s": [
+        "A watering can",
+        "An iron",
+        "A dishwasher",
+        "A broom"
+      ],
+      "a": 0,
+      "e": "Çiçek sulamak için sulama kabı (watering can) kullanılır."
+    },
+    {
+      "o": "E8.8.SP1",
+      "d": 3,
+      "q": "Ufuk: I don't mind ________ the dishes, but I hate ironing.",
+      "s": [
+        "washing",
+        "wash",
+        "to washing",
+        "washed"
+      ],
+      "a": 0,
+      "e": "\"Don't mind\" ifadesinden sonra fiil -ing alır."
+    },
+    {
+      "o": "E8.8.R1",
+      "d": 4,
+      "q": "Weekly chores\nMom: cooking, shopping\nDad: vacuuming, ironing\nSelin: feeding the cat, watering plants\nKaan: taking out rubbish, setting the table\n\nWhich sentence is CORRECT?",
+      "s": [
+        "Dad has to do the ironing.",
+        "Selin has to take out the rubbish.",
+        "Kaan has to feed the cat.",
+        "Mom has to vacuum the house."
+      ],
+      "a": 0,
+      "e": "Tabloya göre ütü işi babanın görevi."
+    },
+    {
+      "o": "E8.8.SI1",
+      "d": 3,
+      "q": "A: Do I have to clean the windows today?\nB: No, you ________. I cleaned them yesterday.",
+      "s": [
+        "don't have to",
+        "have to",
+        "must",
+        "mustn't"
+      ],
+      "a": 0,
+      "e": "Pencereler dün temizlendiği için gerek yok: \"don't have to\"."
+    },
+    {
+      "o": "E8.8.L1",
+      "d": 3,
+      "q": "\"Could you fold the clean clothes and put them in the wardrobe?\"\n\nWhich chore is this?",
+      "s": [
+        "Doing the laundry",
+        "Doing the washing-up",
+        "Cooking a meal",
+        "Mopping the floor"
+      ],
+      "a": 0,
+      "e": "Temiz çamaşırları katlayıp dolaba koymak çamaşır işinin bir parçasıdır."
+    },
+    {
+      "o": "E8.8.R1",
+      "d": 3,
+      "q": "\"Hasan hates doing chores, but he loves earning pocket money. His mother gives him 50 TL every week if he cleans the car.\"\n\nWhy does Hasan clean the car?",
+      "s": [
+        "To earn pocket money",
+        "Because he loves cleaning",
+        "Because his father asks him",
+        "To go to the cinema"
+      ],
+      "a": 0,
+      "e": "Hasan harçlık kazanmak için arabayı temizliyor."
+    },
+    {
+      "o": "E8.8.SP1",
+      "d": 2,
+      "q": "Which chore do most people find tiring?",
+      "s": [
+        "Mopping the floors",
+        "Watching TV",
+        "Reading comics",
+        "Playing games"
+      ],
+      "a": 0,
+      "e": "Yer silmek yorucu bir ev işidir; diğerleri ev işi değildir."
+    },
+    {
+      "o": "E8.8.W1",
+      "d": 3,
+      "q": "Which sentence talks about a responsibility?",
+      "s": [
+        "It's my job to take the dog for a walk.",
+        "My dog is very cute.",
+        "Dogs are better than cats.",
+        "I saw a big dog yesterday."
+      ],
+      "a": 0,
+      "e": "\"It's my job to...\" bir sorumluluğu ifade eder."
+    },
+    {
+      "o": "E8.8.SI1",
+      "d": 4,
+      "q": "Mum: Melis, you ________ tidy your room before your friends come.\nMelis: OK, Mum. I'll do it now.",
+      "s": [
+        "have to",
+        "don't have to",
+        "mustn't",
+        "won't"
+      ],
+      "a": 0,
+      "e": "Arkadaşları gelmeden önce yapması gereken bir zorunluluk var: have to."
+    },
+    {
+      "o": "E8.8.L1",
+      "d": 2,
+      "q": "\"Make your bed\" means ________.",
+      "s": [
+        "tidy the sheets and blanket on your bed",
+        "buy a new bed",
+        "sleep in your bed",
+        "move your bed"
+      ],
+      "a": 0,
+      "e": "Yatağı toplamak çarşaf ve battaniyeyi düzeltmektir."
+    },
+    {
+      "o": "E8.8.R1",
+      "d": 3,
+      "q": "\"In many families, children help with the housework. This helps them become responsible and independent.\"\n\nAccording to the text, doing chores helps children ________.",
+      "s": [
+        "become responsible",
+        "get bored",
+        "have less time",
+        "become lazy"
+      ],
+      "a": 0,
+      "e": "Metne göre ev işleri çocukların sorumluluk sahibi ve bağımsız olmasına yardım eder."
+    },
+    {
+      "o": "E8.8.SP1",
+      "d": 3,
+      "q": "Which one expresses dislike?",
+      "s": [
+        "I can't bear cleaning the bathroom.",
+        "I don't mind cleaning the bathroom.",
+        "I like cleaning the bathroom.",
+        "Cleaning the bathroom is OK."
+      ],
+      "a": 0,
+      "e": "\"Can't bear\" hiç katlanamamak, sevmemek demektir."
+    },
+    {
+      "o": "E8.8.L1",
+      "d": 3,
+      "q": "Which pair is matched CORRECTLY?",
+      "s": [
+        "sweep - the floor",
+        "iron - the dishes",
+        "feed - the carpet",
+        "vacuum - the plants"
+      ],
+      "a": 0,
+      "e": "Yer süpürülür (sweep the floor); diğer eşleştirmeler anlamsızdır."
     }
   ],
   "ortaokul-8-ingilizce-u9": [
@@ -1419,6 +2979,201 @@
       ],
       "a": 0,
       "e": "\"Who invented...?\" bir buluşu kimin yaptığını sorar."
+    },
+    {
+      "o": "E8.9.R1",
+      "d": 3,
+      "q": "\"While Fleming was working in his lab in 1928, he noticed mould on a dish. This accident led to the discovery of penicillin.\"\n\nHow was penicillin discovered?",
+      "s": [
+        "By accident",
+        "After many years of planning",
+        "By a team of doctors",
+        "In a hospital"
+      ],
+      "a": 0,
+      "e": "Metinde keşfin bir kaza (accident) sonucu olduğu yazıyor."
+    },
+    {
+      "o": "E8.9.SP1",
+      "d": 2,
+      "q": "\"At the moment, the students ________ the results of the experiment.\"",
+      "s": [
+        "are checking",
+        "checked",
+        "check",
+        "have checked"
+      ],
+      "a": 0,
+      "e": "\"At the moment\" şu anda devam eden eylemi gösterir."
+    },
+    {
+      "o": "E8.9.L1",
+      "d": 2,
+      "q": "Which one is an invention?",
+      "s": [
+        "The printing press",
+        "Gravity",
+        "Electricity in nature",
+        "The moon"
+      ],
+      "a": 0,
+      "e": "Matbaa (printing press) insan yapımı bir icattır; diğerleri doğada vardır."
+    },
+    {
+      "o": "E8.9.R2",
+      "d": 4,
+      "q": "\"Ali Kuşçu was a 15th-century astronomer and mathematician. He worked in Samarkand and later moved to İstanbul. He wrote important books on astronomy.\"\n\nWhich of the following is NOT mentioned?",
+      "s": [
+        "The year he was born",
+        "His profession",
+        "The cities he lived in",
+        "His books"
+      ],
+      "a": 0,
+      "e": "Metinde mesleği, yaşadığı şehirler ve kitapları var; doğum yılı verilmemiş."
+    },
+    {
+      "o": "E8.9.SI1",
+      "d": 3,
+      "q": "A: ________\nB: Galileo did. He improved the telescope in 1609.",
+      "s": [
+        "Who improved the telescope?",
+        "What is a telescope?",
+        "Where is the telescope?",
+        "How much is the telescope?"
+      ],
+      "a": 0,
+      "e": "Cevap kişiyi veriyor (Galileo did); soru \"Who...?\" olmalı."
+    },
+    {
+      "o": "E8.9.R1",
+      "d": 3,
+      "q": "\"The first mobile phone was very heavy. It weighed about one kilogram and its battery lasted only 30 minutes.\"\n\nWhat was a problem with the first mobile phone?",
+      "s": [
+        "Its battery didn't last long.",
+        "It was very light.",
+        "It was too cheap.",
+        "It had a big screen."
+      ],
+      "a": 0,
+      "e": "Pilinin yalnızca 30 dakika dayandığı belirtiliyor."
+    },
+    {
+      "o": "E8.9.SP1",
+      "d": 3,
+      "q": "\"Penicillin ________ by Alexander Fleming.\"",
+      "s": [
+        "was discovered",
+        "discovered",
+        "is discovering",
+        "discovers"
+      ],
+      "a": 0,
+      "e": "Edilgen geçmiş zaman \"was + V3\" ile kurulur."
+    },
+    {
+      "o": "E8.9.L1",
+      "d": 3,
+      "q": "\"Scientists carry out experiments to test their ideas.\"\n\nWhat does \"carry out\" mean?",
+      "s": [
+        "Do",
+        "Stop",
+        "Forget",
+        "Buy"
+      ],
+      "a": 0,
+      "e": "\"Carry out an experiment\" deney yapmak demektir."
+    },
+    {
+      "o": "E8.9.W1",
+      "d": 3,
+      "q": "Which sentence is about a scientific achievement?",
+      "s": [
+        "In 1969, astronauts landed on the Moon for the first time.",
+        "I watched a film about space last night.",
+        "My uncle works at a bank.",
+        "Science is my favourite subject."
+      ],
+      "a": 0,
+      "e": "İnsanların Ay'a ilk kez inmesi büyük bir bilimsel başarıdır."
+    },
+    {
+      "o": "E8.9.R2",
+      "d": 4,
+      "q": "Experiment report\nAim: To see if plants need light.\nPlant A: in sunlight - grew 5 cm\nPlant B: in a dark box - didn't grow\nResult: ________\n\nWhich option completes the report?",
+      "s": [
+        "Plants need light to grow.",
+        "Plants grow better in the dark.",
+        "Light is harmful to plants.",
+        "Plants don't need water."
+      ],
+      "a": 0,
+      "e": "Işıktaki bitki büyümüş, karanlıktaki büyümemiş; sonuç: bitkilerin büyümek için ışığa ihtiyacı var."
+    },
+    {
+      "o": "E8.9.SI1",
+      "d": 2,
+      "q": "A: What were the scientists doing when the alarm rang?\nB: They ________ a new robot.",
+      "s": [
+        "were testing",
+        "test",
+        "are tested",
+        "tested yesterday"
+      ],
+      "a": 0,
+      "e": "Geçmişte devam eden eylem \"was/were + V-ing\" ile anlatılır."
+    },
+    {
+      "o": "E8.9.L1",
+      "d": 2,
+      "q": "A person who discovers a new thing makes a ________.",
+      "s": [
+        "discovery",
+        "recipe",
+        "mistake",
+        "holiday"
+      ],
+      "a": 0,
+      "e": "Keşfedilen yeni şey \"discovery\" dir."
+    },
+    {
+      "o": "E8.9.R1",
+      "d": 3,
+      "q": "\"Hezarfen Ahmed Çelebi flew from Galata Tower across the Bosphorus with wings he made himself in the 17th century, according to stories.\"\n\nWhat did Hezarfen use to fly?",
+      "s": [
+        "Wings he made",
+        "An airplane",
+        "A balloon",
+        "A rocket"
+      ],
+      "a": 0,
+      "e": "Metne göre kendi yaptığı kanatlarla uçtu."
+    },
+    {
+      "o": "E8.9.SP1",
+      "d": 4,
+      "q": "Which sentence is in the passive voice?",
+      "s": [
+        "The first computer was built in the 1940s.",
+        "Engineers built the first computer.",
+        "They are building a computer now.",
+        "I will build a computer one day."
+      ],
+      "a": 0,
+      "e": "\"Was built\" edilgen yapıdır (was + V3)."
+    },
+    {
+      "o": "E8.9.W1",
+      "d": 2,
+      "q": "Which word completes the sentence?\n\"Vaccines have ________ millions of lives.\"",
+      "s": [
+        "saved",
+        "cooked",
+        "washed",
+        "visited"
+      ],
+      "a": 0,
+      "e": "Aşılar milyonlarca hayat kurtarmıştır: saved."
     }
   ],
   "ortaokul-8-ingilizce-u10": [
@@ -1577,6 +3332,201 @@
       ],
       "a": 0,
       "e": "Selin plastiğin deniz canlılarına zarar vereceğini tahmin ediyor, Arda bez çanta kullanmayı çözüm olarak öneriyor."
+    },
+    {
+      "o": "E8.10.R1",
+      "d": 3,
+      "q": "\"Heavy rain fell for three days. The river overflowed and many houses were flooded. People were taken to safe places.\"\n\nWhat caused the flood?",
+      "s": [
+        "Heavy rain",
+        "An earthquake",
+        "A forest fire",
+        "Strong wind"
+      ],
+      "a": 0,
+      "e": "Metinde üç gün süren şiddetli yağmurun nehri taşırdığı yazıyor."
+    },
+    {
+      "o": "E8.10.SI1",
+      "d": 2,
+      "q": "A: Will there be more forest fires in the future?\nB: ________ The weather is getting hotter.",
+      "s": [
+        "Probably, yes.",
+        "No, there weren't.",
+        "Yes, there was.",
+        "I didn't see them."
+      ],
+      "a": 0,
+      "e": "B havanın ısındığını söyleyerek tahmini destekliyor."
+    },
+    {
+      "o": "E8.10.L1",
+      "d": 2,
+      "q": "Which one is NOT a natural disaster?",
+      "s": [
+        "A traffic accident",
+        "An avalanche",
+        "A hurricane",
+        "A landslide"
+      ],
+      "a": 0,
+      "e": "Trafik kazası doğal afet değildir."
+    },
+    {
+      "o": "E8.10.SP1",
+      "d": 3,
+      "q": "\"The volcano erupted, ________ people left their homes.\"",
+      "s": [
+        "so",
+        "because",
+        "although",
+        "if"
+      ],
+      "a": 0,
+      "e": "Yanardağın patlaması sebep, evlerini terk etmeleri sonuçtur; sonuç \"so\" ile bağlanır."
+    },
+    {
+      "o": "E8.10.R1",
+      "d": 4,
+      "q": "Emergency kit checklist:\n- Water (3 litres per person)\n- Torch and extra batteries\n- First aid kit\n- Whistle\n\nWhy do we need a whistle in an emergency kit?",
+      "s": [
+        "To call for help",
+        "To cook food",
+        "To see in the dark",
+        "To clean wounds"
+      ],
+      "a": 0,
+      "e": "Düdük, yardım çağırmak için kullanılır."
+    },
+    {
+      "o": "E8.10.SI1",
+      "d": 3,
+      "q": "\"If we don't stop global warming, glaciers ________ melt.\"",
+      "s": [
+        "will",
+        "did",
+        "were",
+        "have"
+      ],
+      "a": 0,
+      "e": "Koşul cümlesinin sonuç kısmında gelecek zaman \"will\" kullanılır."
+    },
+    {
+      "o": "E8.10.L1",
+      "d": 3,
+      "q": "\"The hurricane caused serious damage to the coastal towns.\"\n\nWhat does \"damage\" mean?",
+      "s": [
+        "Harm",
+        "Help",
+        "Rain",
+        "Fun"
+      ],
+      "a": 0,
+      "e": "\"Damage\" zarar, hasar demektir."
+    },
+    {
+      "o": "E8.10.R1",
+      "d": 3,
+      "q": "\"Drought is a long period without rain. Farmers can't grow crops and animals can't find water.\"\n\nWhat is a result of drought?",
+      "s": [
+        "Farmers can't grow crops.",
+        "There is too much water.",
+        "Animals have lots of food.",
+        "It rains every day."
+      ],
+      "a": 0,
+      "e": "Kuraklığın sonucu olarak çiftçiler ürün yetiştiremiyor."
+    },
+    {
+      "o": "E8.10.SP1",
+      "d": 2,
+      "q": "Which sentence makes a prediction?",
+      "s": [
+        "There will be a storm tonight.",
+        "There was a storm last night.",
+        "Storms are dangerous.",
+        "Is there a storm now?"
+      ],
+      "a": 0,
+      "e": "Tahmin \"will\" ile yapılır."
+    },
+    {
+      "o": "E8.10.W1",
+      "d": 3,
+      "q": "Which one is a precaution against forest fires?",
+      "s": [
+        "Don't leave glass bottles in the forest.",
+        "Forest fires are terrible.",
+        "There are many trees in the forest.",
+        "We had a picnic in the forest."
+      ],
+      "a": 0,
+      "e": "Cam şişeler güneşte yangın başlatabilir; ormanda bırakmamak bir önlemdir."
+    },
+    {
+      "o": "E8.10.R1",
+      "d": 4,
+      "q": "Earthquake magnitude scale\n3.0: usually not felt\n5.0: some damage to weak buildings\n7.0: serious damage\n\nAn earthquake of 5.0 hit a town. What probably happened?",
+      "s": [
+        "Some weak buildings were damaged.",
+        "Nobody felt it.",
+        "All buildings were destroyed.",
+        "Nothing happened at all."
+      ],
+      "a": 0,
+      "e": "Tabloya göre 5.0 büyüklüğünde deprem zayıf binalarda hasar yapar."
+    },
+    {
+      "o": "E8.10.L1",
+      "d": 2,
+      "q": "Which disaster is a large amount of snow falling down a mountain?",
+      "s": [
+        "Avalanche",
+        "Flood",
+        "Drought",
+        "Tsunami"
+      ],
+      "a": 0,
+      "e": "Dağdan büyük miktarda kar kayması çığ (avalanche) olarak adlandırılır."
+    },
+    {
+      "o": "E8.10.SI1",
+      "d": 3,
+      "q": "A: I think people will build earthquake-proof houses in the future.\nB: ________ It's very important.",
+      "s": [
+        "I hope so.",
+        "I didn't.",
+        "No, they weren't.",
+        "Yes, I was."
+      ],
+      "a": 0,
+      "e": "B fikri destekliyor; \"I hope so\" umut bildirir."
+    },
+    {
+      "o": "E8.10.SP1",
+      "d": 4,
+      "q": "\"Many animals lost their homes ________ the forest fire.\"",
+      "s": [
+        "because of",
+        "because",
+        "so",
+        "if"
+      ],
+      "a": 0,
+      "e": "İsimden önce sebep \"because of\" ile verilir."
+    },
+    {
+      "o": "E8.10.R1",
+      "d": 3,
+      "q": "\"Tornadoes are strong spinning winds. They can lift cars and destroy houses in minutes.\"\n\nWhich one is TRUE about tornadoes?",
+      "s": [
+        "They are very powerful.",
+        "They last for many months.",
+        "They happen only under the sea.",
+        "They are harmless."
+      ],
+      "a": 0,
+      "e": "Arabaları kaldırıp evleri dakikalar içinde yıkabildikleri için çok güçlüdürler."
     }
   ]
 }

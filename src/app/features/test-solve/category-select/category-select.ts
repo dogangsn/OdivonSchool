@@ -120,6 +120,11 @@ export class CategorySelect {
     this.grade.set(grade);
   }
 
+  /** 8. sınıf MEB konuları LGS kapsamında: kartta "Mini LGS" (süreli) seçeneği çıkar. */
+  isLgsTopic(c: TestCategory): boolean {
+    return c.level === 'ortaokul' && c.grades?.length === 1 && c.grades[0] === 8 && !!c.outcomes?.length;
+  }
+
   gradeLabel(c: TestCategory): string {
     if (!c.grades?.length) return `Konu #${c.order}`;
     if (c.grades.length === 1) return `${c.grades[0]}. Sınıf`;

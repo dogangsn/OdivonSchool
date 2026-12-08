@@ -296,62 +296,111 @@ export const ODIVON_LGS_1: OriginalPaper = {
     ],
 
     ingilizce: [
+      // Her soru bir üniteden (2018 programı, LGS 2027): Friendship → Natural Forces.
       q(
-        'Choose the correct option to complete the conversation.',
-        ['I’d love to, but I can’t.', 'Sure, I’ll be there!', 'Yes, of course. I can come.', 'No problem, see you there!'],
-        'Ece has to visit her grandmother, so she refuses politely.',
-        'Mert: Can you come to my birthday party on Saturday?\nEce: ________ I have to visit my grandmother.'
+        'Which of the following is NOT true according to the messages?',
+        [
+          'Kerem will bring a cake to the party.',
+          'Arda can’t come because of a family visit.',
+          'Eylül accepts the invitation.',
+          'The party is on Saturday afternoon.',
+        ],
+        'Kek getireceğini söyleyen Eylül’dür; Kerem ise partiye gelemeyeceği için özür diliyor. Diğer bilgiler mesajlarda var.',
+        'Selin: Hi everyone! I’m having a surprise party for Ece on Saturday at 3 p.m. Can you come?\nArda: I’d love to, but my cousins are visiting us that day. Sorry!\nKerem: Unfortunately, I can’t. I’m sorry, I have a swimming competition.\nEylül: Count me in! I’ll bring a chocolate cake.'
       ),
       q(
-        'Mary is a big fan of classical music. She ________ listening to it every evening.',
-        ['enjoys', 'hates', 'can’t stand', 'dislikes'],
-        'A big fan likes it, so “enjoys” is correct.'
+        'According to the table, which of the following is CORRECT?',
+        [
+          'Doruk hangs out with friends more often than Nehir.',
+          'Nehir never reads books.',
+          'Both of them always play video games.',
+          'Doruk reads books more often than Nehir.',
+        ],
+        'Doruk arkadaşlarıyla “usually”, Nehir “rarely” takılıyor; usually daha sık demektir. Kitap okumada Nehir “always”, Doruk “sometimes”.',
+        'Free time activities\nDoruk: reading books (sometimes) - hanging out with friends (usually) - video games (often)\nNehir: reading books (always) - hanging out with friends (rarely) - video games (never)'
       ),
       q(
-        'Choose the correct word for the blank.',
-        ['Then', 'First', 'Because', 'But'],
-        'Sequence words: First → Then → Finally.',
-        'First, chop the onions. ________, fry them in olive oil. Finally, add the tomatoes.'
+        'Which step is missing in the recipe?',
+        [
+          'Then, pour the mixture into a hot pan.',
+          'Finally, eat it with a fork.',
+          'First, buy some apples.',
+          'Next, put it in the freezer for two hours.',
+        ],
+        'Malzemeler karıştırıldıktan sonra omlet tavada pişirilir; eksik adım karışımı sıcak tavaya dökmektir.',
+        'How to make an omelette\nFirst, break two eggs into a bowl.\nAdd some salt and mix them well.\n________\nCook it for two minutes and serve.'
       ),
       q(
         'Choose the correct option to complete the phone conversation.',
-        ['Would you like to leave a message?', 'Who is your favourite singer?', 'How often do you go swimming?', 'What time do you get up?'],
-        'When the person is not available, we offer to take a message.',
-        'A: Hello, can I speak to Mr. Brown, please?\nB: I’m sorry, he isn’t here right now. ________\nA: Yes, please. Tell him that Sarah called.'
+        [
+          'Can I take a message?',
+          'Can you speak up, please?',
+          'Who is calling, please?',
+          'You have the wrong number.',
+        ],
+        'Ayaz’ın “Yes, please. Tell him...” cevabı, karşı tarafın mesaj almayı teklif ettiğini gösterir.',
+        'Ayaz: Hello, this is Ayaz. Can I speak to Mert, please?\nMert’s mum: Hi Ayaz. I’m afraid he’s at the library. ________\nAyaz: Yes, please. Tell him to bring my maths book tomorrow.'
       ),
       q(
-        'According to the text, which one is TRUE?',
-        ['Ali never plays online games.', 'Ali doesn’t use the Internet for homework.', 'Ali always chats with his friends.', 'Ali plays online games every day.'],
-        'The text says “he never plays online games”.',
-        'Ali uses the Internet every day to do his homework. He sometimes chats with his friends, but he never plays online games because he thinks they waste his time.'
+        'According to the chart, which of the following is TRUE?',
+        [
+          'More students use the internet for homework than for shopping.',
+          'Social media is the least popular activity.',
+          'Online games and homework have the same number of students.',
+          'Most students use the internet for shopping.',
+        ],
+        'Ödev 12, alışveriş 3 öğrenci; ödev daha fazla. En çok tercih edilen sosyal medya, en az tercih edilen alışveriş.',
+        'What do 8/B students mostly use the internet for? (40 students)\nSocial media: 15\nHomework: 12\nOnline games: 10\nShopping: 3'
       ),
       q(
-        'According to Burak, ________.',
-        ['rafting is more exciting than hiking', 'hiking is more exciting than rafting', 'rafting is boring', 'he doesn’t like adventure sports'],
-        'Burak prefers rafting because it is more exciting.',
-        'Burak: I prefer rafting to hiking because it is more exciting. Hiking is too slow for me.'
+        'Which activity would Pelin probably choose?',
+        ['Canoeing', 'Paragliding', 'Rock climbing', 'Skydiving'],
+        'Pelin yükseklikten korkuyor ve suyu seviyor; seçeneklerdeki tek su sporu kanodur.',
+        'Pelin: I’m terrified of heights, so I’d never try air sports. But I adore being in the water. It’s more relaxing for me than anything else.'
       ),
       q(
-        'Choose the correct question for the answer.',
-        ['Have you ever been to Antalya?', 'Where do you live?', 'Did you like the food there?', 'Are you going to travel tomorrow?'],
-        'The answer “Yes, I have.” fits a present perfect question.',
-        'A: ________\nB: Yes, I have. I visited it last summer with my family.'
+        'Which question is NOT answered in the brochure?',
+        [
+          'How much is the hotel per night?',
+          'When can we visit the museum?',
+          'What can we do in the evening?',
+          'What is the town famous for?',
+        ],
+        'Broşürde müzenin günleri, akşam etkinliği ve kasabanın neyle ünlü olduğu var; otel fiyatı verilmemiş.',
+        'Welcome to Şirince!\nThis lovely village is famous for its stone houses and fresh fruit juices.\nThe Village Museum is open from Tuesday to Sunday.\nIn the evening, you can listen to live folk music in the main square.'
       ),
       q(
-        'According to Zeynep, which one is TRUE?',
-        ['Zeynep’s brother washes the dishes.', 'Zeynep does the ironing.', 'Zeynep’s mum sets the table.', 'Everyone in the family loves ironing.'],
-        '“My brother does the washing-up” means he washes the dishes.',
-        'Zeynep: I’m responsible for setting the table. My brother does the washing-up. Nobody likes ironing in our family, so my mum does it.'
+        'According to the chore chart, which sentence is CORRECT?',
+        [
+          'Bora doesn’t have to cook on Wednesday.',
+          'Leyla has to vacuum on Monday.',
+          'Bora has to do the laundry on Monday.',
+          'Leyla doesn’t have to do anything on Wednesday.',
+        ],
+        'Çarşamba günü yemek Leyla’nın görevi; Bora’nın yemek yapmasına gerek yok. Pazartesi Bora süpürüyor, Leyla çamaşır yıkıyor.',
+        'Chore chart\nMonday: Bora - vacuum the carpet / Leyla - do the laundry\nWednesday: Bora - water the plants / Leyla - cook dinner'
       ),
       q(
-        'Marie Curie ________ radium and polonium in 1898.',
-        ['discovered', 'invented', 'cooked', 'visited'],
-        'Elements are discovered, not invented.'
+        'What is the main idea of the text?',
+        [
+          'A Turkish scientist made an important discovery that helps medicine.',
+          'Scientists should win prizes every year.',
+          'DNA is very easy to understand.',
+          'Many people want to study chemistry.',
+        ],
+        'Metin, Aziz Sancar’ın tıbba katkı sağlayan DNA onarımı keşfini ve aldığı ödülü anlatıyor.',
+        'Aziz Sancar was born in Mardin in 1946. He studied medicine and later worked on how cells repair damaged DNA. His discovery helps doctors develop better cancer treatments. In 2015, he was awarded the Nobel Prize in Chemistry.'
       ),
       q(
-        'If people keep cutting down trees, ________.',
-        ['the air will be more polluted', 'the forests will grow bigger', 'animals will have more homes', 'we will have cleaner air'],
-        'Fewer trees mean less clean air.'
+        'Which of the following is NOT a piece of advice in the leaflet?',
+        [
+          'Use the lift to leave the building quickly.',
+          'Stay away from windows.',
+          'Take cover under a strong table.',
+          'Prepare an emergency bag.',
+        ],
+        'Broşürde asansör kullanılmaması gerektiği yazıyor; diğerleri verilen tavsiyelerdir.',
+        'EARTHQUAKE SAFETY\nBefore: Prepare an emergency bag with water, a torch and a whistle.\nDuring: Drop, cover and hold on under a strong table. Stay away from windows.\nAfter: Don’t use the lift. Go to an open area.'
       ),
     ],
 
