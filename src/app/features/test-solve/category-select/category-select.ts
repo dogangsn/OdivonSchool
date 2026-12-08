@@ -15,6 +15,8 @@ interface LevelMeta {
   icon: string;
 }
 
+const HIDDEN_KPSS = new Set(['kpss-genel-kultur-cografya', 'kpss-genel-kultur-vatandaslik']);
+
 @Component({
   selector: 'app-category-select',
   imports: [RouterLink],
@@ -89,8 +91,10 @@ export class CategorySelect {
     const g = this.grade();
     // The old catalog (no MEB learning outcomes) duplicates the MEB themes and is mostly
     // empty, so students only see MEB themes. KPSS has no MEB themes and keeps its own list.
+    // Two early KPSS documents duplicate the catalog's coğrafya and hukuk topics.
     const list = this.levelCategories().filter(
-      (c) => this.level() === 'kpss' || !!c.outcomes?.length
+      (c) =>
+        (this.level() === 'kpss' && !HIDDEN_KPSS.has(c.id)) || !!c.outcomes?.length
     );
     if (g === null) return list;
     return list.filter((c) => !c.grades || c.grades.includes(g));
