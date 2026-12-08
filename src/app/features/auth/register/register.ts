@@ -1,6 +1,6 @@
 import { Component, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { Router, RouterLink } from '@angular/router';
+import { Router, ActivatedRoute, RouterLink } from '@angular/router';
 import { AuthService } from '../../../core/services/auth';
 import { GuestQuotaService } from '../../../core/services/guest-quota';
 import { EducationLevel, SIGNUP_GRADES, levelForGrade } from '../../../models/test-category';
@@ -17,6 +17,7 @@ import { getAuthErrorMessage } from '../../../core/utils/auth-error';
 export class Register {
   private auth = inject(AuthService);
   private router = inject(Router);
+  private route = inject(ActivatedRoute);
   private guestQuota = inject(GuestQuotaService);
 
   readonly gradeChoices = SIGNUP_GRADES;
@@ -93,7 +94,8 @@ export class Register {
       await this.auth.register(this.email, this.password, this.displayName, this.buildProfile());
       // Clean slate - ensure new registered user starts with 0 data
       this.guestQuota.clearGuestData();
-      this.router.navigateByUrl('/eposta-dogrula');
+      const donus = this.route.snapshot.queryParamMap.get('donus');
+      this.router.navigate(['/eposta-dogrula'], donus ? { queryParams: { donus } } : {});
     } catch (err: any) {
       console.error('[Register] submit error:', err);
       this.errorMessage.set(getAuthErrorMessage(err));
