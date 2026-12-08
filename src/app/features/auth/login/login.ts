@@ -12,6 +12,11 @@ import { loginIdToEmail } from '../../../core/student-accounts';
   styleUrl: './login.scss',
 })
 export class Login {
+  donusParams() {
+    const d = this.route.snapshot.queryParamMap.get('donus');
+    return d ? { donus: d } : {};
+  }
+
   private auth = inject(AuthService);
   private router = inject(Router);
   private route = inject(ActivatedRoute);

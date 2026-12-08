@@ -1,0 +1,538 @@
+{
+  "ortaokul-7-ingilizce-t1": [
+    {
+      "o": "ENG.7.1.V1",
+      "d": 2,
+      "q": "Which one is an extra-curricular activity?",
+      "s": [
+        "Robotics club",
+        "Maths exam",
+        "Homework",
+        "Timetable"
+      ],
+      "a": 0,
+      "e": "Robotik kulübü ders dışı (extra-curricular) bir etkinliktir."
+    },
+    {
+      "o": "ENG.7.1.G1",
+      "d": 2,
+      "q": "\"Our team ________ the science competition last year.\"",
+      "s": [
+        "won",
+        "wins",
+        "is winning",
+        "will win"
+      ],
+      "a": 0,
+      "e": "\"Last year\" geçmiş zamanı gösterir: won."
+    },
+    {
+      "o": "ENG.7.1.R2",
+      "d": 3,
+      "q": "Poster: School Talent Show - Date: 10th May - Sign up: Library until 1st May\n\nWhere can students sign up?",
+      "s": [
+        "In the library",
+        "In the gym",
+        "In the canteen",
+        "In the classroom"
+      ],
+      "a": 0,
+      "e": "Afişe göre kayıt kütüphaneden yapılıyor."
+    },
+    {
+      "o": "ENG.7.1.S4",
+      "d": 2,
+      "q": "A: Would you like to join the debate club?\nB: ________ I love discussing ideas.",
+      "s": [
+        "Yes, I'd love to.",
+        "No, I wouldn't.",
+        "Sorry, I can't.",
+        "I don't know you."
+      ],
+      "a": 0,
+      "e": "B fikir tartışmayı sevdiğini söylüyor; daveti kabul eder."
+    },
+    {
+      "o": "ENG.7.1.R3",
+      "d": 3,
+      "q": "\"Last week, we celebrated our school's 50th birthday. Students performed folk dances and the choir sang songs.\"\n\nWhat did the choir do?",
+      "s": [
+        "They sang songs.",
+        "They performed folk dances.",
+        "They played football.",
+        "They gave a speech."
+      ],
+      "a": 0,
+      "e": "Metinde koronun şarkı söylediği yazıyor."
+    }
+  ],
+  "ortaokul-7-ingilizce-t2": [
+    {
+      "o": "ENG.7.2.V1",
+      "d": 2,
+      "q": "Which one is a technological tool for learning?",
+      "s": [
+        "Tablet",
+        "Eraser",
+        "Ruler",
+        "Notebook"
+      ],
+      "a": 0,
+      "e": "Tablet öğrenmede kullanılan teknolojik bir araçtır."
+    },
+    {
+      "o": "ENG.7.2.G1",
+      "d": 3,
+      "q": "\"A smart board is ________ than a blackboard.\"",
+      "s": [
+        "more useful",
+        "useful",
+        "the most useful",
+        "usefuller"
+      ],
+      "a": 0,
+      "e": "Uzun sıfatlarda karşılaştırma \"more + sıfat + than\" ile yapılır."
+    },
+    {
+      "o": "ENG.7.2.R2",
+      "d": 3,
+      "q": "\"I use an online dictionary to learn new words. I also watch videos to practise listening.\"\n\nWhy does the writer watch videos?",
+      "s": [
+        "To practise listening",
+        "To learn maths",
+        "To play games",
+        "To chat with friends"
+      ],
+      "a": 0,
+      "e": "Yazar dinleme pratiği için video izlediğini söylüyor."
+    },
+    {
+      "o": "ENG.7.2.V1",
+      "d": 2,
+      "q": "\"Our school is the ________ school in the town.\" (ordinal: 1)",
+      "s": [
+        "first",
+        "one",
+        "once",
+        "oneth"
+      ],
+      "a": 0,
+      "e": "1 sayısının sıra sayısı \"first\" tır."
+    },
+    {
+      "o": "ENG.7.2.S4",
+      "d": 2,
+      "q": "Which sentence is about using technology in class?",
+      "s": [
+        "We do quizzes on tablets.",
+        "We have lunch at noon.",
+        "We play football at break.",
+        "We go home at 4."
+      ],
+      "a": 0,
+      "e": "Tabletle quiz yapmak sınıfta teknoloji kullanımıdır."
+    }
+  ],
+  "ortaokul-7-ingilizce-t3": [
+    {
+      "o": "ENG.7.3.V1",
+      "d": 2,
+      "q": "I have a high temperature. I've got a ________.",
+      "s": [
+        "fever",
+        "toothache",
+        "backache",
+        "cut"
+      ],
+      "a": 0,
+      "e": "Yüksek ateş \"fever\" ile ifade edilir."
+    },
+    {
+      "o": "ENG.7.3.G1",
+      "d": 2,
+      "q": "A: I have a sore throat.\nB: You ________ drink warm water with honey.",
+      "s": [
+        "should",
+        "shouldn't",
+        "mustn't",
+        "won't"
+      ],
+      "a": 0,
+      "e": "Tavsiye \"should\" ile verilir."
+    },
+    {
+      "o": "ENG.7.3.R2",
+      "d": 3,
+      "q": "\"To stay healthy, sleep eight hours, eat fruit and vegetables, and exercise three times a week. Don't spend too much time looking at screens.\"\n\nWhich one is NOT advice in the text?",
+      "s": [
+        "Eat fast food every day.",
+        "Sleep eight hours.",
+        "Exercise regularly.",
+        "Limit screen time."
+      ],
+      "a": 0,
+      "e": "Metinde fast food yemek önerilmiyor; diğerleri sağlık tavsiyeleridir."
+    },
+    {
+      "o": "ENG.7.3.V1",
+      "d": 1,
+      "q": "Which one is healthy?",
+      "s": [
+        "Drinking water",
+        "Eating lots of sweets",
+        "Sleeping late",
+        "Skipping breakfast"
+      ],
+      "a": 0,
+      "e": "Su içmek sağlıklı bir alışkanlıktır."
+    },
+    {
+      "o": "ENG.7.3.R3",
+      "d": 3,
+      "q": "\"Smart watches count our steps and check our heart rate. They help people follow their health.\"\n\nWhat do smart watches do?",
+      "s": [
+        "They check our heart rate.",
+        "They cook healthy meals.",
+        "They cure illnesses.",
+        "They give injections."
+      ],
+      "a": 0,
+      "e": "Metinde akıllı saatlerin kalp atışını ölçtüğü yazıyor."
+    }
+  ],
+  "ortaokul-7-ingilizce-t4": [
+    {
+      "o": "ENG.7.4.V1",
+      "d": 2,
+      "q": "The difference between old and young people's ideas is called the ________.",
+      "s": [
+        "generation gap",
+        "family tree",
+        "hobby",
+        "neighbourhood"
+      ],
+      "a": 0,
+      "e": "Kuşaklar arasındaki fikir farkı \"generation gap\" tir."
+    },
+    {
+      "o": "ENG.7.4.G1",
+      "d": 2,
+      "q": "\"When my grandfather was young, he ________ letters to his friends.\"",
+      "s": [
+        "wrote",
+        "writes",
+        "is writing",
+        "will write"
+      ],
+      "a": 0,
+      "e": "Geçmişteki bir durum geçmiş zamanla anlatılır: wrote."
+    },
+    {
+      "o": "ENG.7.4.R2",
+      "d": 3,
+      "q": "\"My dad loves cooking on Sundays. My mum enjoys reading novels. My little brother is keen on drawing.\"\n\nWho likes reading?",
+      "s": [
+        "The mother",
+        "The father",
+        "The brother",
+        "Nobody"
+      ],
+      "a": 0,
+      "e": "Metinde annenin roman okumayı sevdiği yazıyor."
+    },
+    {
+      "o": "ENG.7.4.S4",
+      "d": 3,
+      "q": "A: My parents don't let me use my phone after 9 p.m.\nB: ________",
+      "s": [
+        "Why don't you talk to them and explain your ideas?",
+        "I'm going to the cinema.",
+        "My phone is new.",
+        "It's nine o'clock."
+      ],
+      "a": 0,
+      "e": "Aile sorununa çözüm önerisi \"Why don't you ...?\" kalıbıyla verilir."
+    },
+    {
+      "o": "ENG.7.4.R3",
+      "d": 3,
+      "q": "\"My grandmother listens to the radio, but my sister listens to music on her phone.\"\n\nThis text shows ________.",
+      "s": [
+        "a generation gap",
+        "a family problem about money",
+        "a holiday plan",
+        "a school rule"
+      ],
+      "a": 0,
+      "e": "Büyükanne ile kız kardeşin farklı alışkanlıkları kuşak farkını gösterir."
+    }
+  ],
+  "ortaokul-7-ingilizce-t5": [
+    {
+      "o": "ENG.7.5.V1",
+      "d": 2,
+      "q": "Where can you borrow books?",
+      "s": [
+        "Public library",
+        "Fire station",
+        "Post office",
+        "Police station"
+      ],
+      "a": 0,
+      "e": "Kitap ödünç almak için halk kütüphanesine gidilir."
+    },
+    {
+      "o": "ENG.7.5.G1",
+      "d": 3,
+      "q": "\"İstanbul is ________ than Bolu.\"",
+      "s": [
+        "more crowded",
+        "crowded",
+        "the most crowded",
+        "crowdeder"
+      ],
+      "a": 0,
+      "e": "İki şehir karşılaştırılıyor; uzun sıfat \"more crowded\" olur."
+    },
+    {
+      "o": "ENG.7.5.R2",
+      "d": 3,
+      "q": "\"In big cities there are many hospitals and museums, but traffic is a big problem. In small towns life is quiet, but there aren't many jobs.\"\n\nWhat is a problem in big cities?",
+      "s": [
+        "Traffic",
+        "Quiet life",
+        "Few jobs",
+        "No hospitals"
+      ],
+      "a": 0,
+      "e": "Metinde büyük şehirlerde trafiğin sorun olduğu söyleniyor."
+    },
+    {
+      "o": "ENG.7.5.V1",
+      "d": 2,
+      "q": "If there is a fire, you should call the ________.",
+      "s": [
+        "fire brigade",
+        "library",
+        "bakery",
+        "museum"
+      ],
+      "a": 0,
+      "e": "Yangında itfaiye (fire brigade) aranır."
+    },
+    {
+      "o": "ENG.7.5.S4",
+      "d": 2,
+      "q": "Which public service helps sick people?",
+      "s": [
+        "Hospital",
+        "Park",
+        "Shopping mall",
+        "Stadium"
+      ],
+      "a": 0,
+      "e": "Hastalara hizmet veren kamu kurumu hastanedir."
+    }
+  ],
+  "ortaokul-7-ingilizce-t6": [
+    {
+      "o": "ENG.7.6.V1",
+      "d": 1,
+      "q": "What is the capital of France?",
+      "s": [
+        "Paris",
+        "Rome",
+        "Madrid",
+        "Berlin"
+      ],
+      "a": 0,
+      "e": "Fransa'nın başkenti Paris'tir."
+    },
+    {
+      "o": "ENG.7.6.G1",
+      "d": 2,
+      "q": "\"The Eiffel Tower is famous ________ its view of Paris.\"",
+      "s": [
+        "for",
+        "at",
+        "with",
+        "in"
+      ],
+      "a": 0,
+      "e": "\"Be famous for\" ile ünlü olmak demektir."
+    },
+    {
+      "o": "ENG.7.6.R2",
+      "d": 3,
+      "q": "\"London is the capital of the UK. You can visit Big Ben, take a boat on the River Thames and watch a football match.\"\n\nWhat can you NOT do according to the text?",
+      "s": [
+        "Climb the Eiffel Tower",
+        "Visit Big Ben",
+        "Take a boat trip",
+        "Watch a football match"
+      ],
+      "a": 0,
+      "e": "Eyfel Kulesi Paris'tedir; metinde Londra için sayılmıyor."
+    },
+    {
+      "o": "ENG.7.6.V1",
+      "d": 2,
+      "q": "Which one is a landmark in Türkiye?",
+      "s": [
+        "Galata Tower",
+        "Statue of Liberty",
+        "Colosseum",
+        "Taj Mahal"
+      ],
+      "a": 0,
+      "e": "Galata Kulesi Türkiye'deki simge yapılardan biridir."
+    },
+    {
+      "o": "ENG.7.6.R3",
+      "d": 3,
+      "q": "\"The Olympic Games take place every four years. Athletes from all over the world compete in many sports.\"\n\nHow often are the Olympic Games held?",
+      "s": [
+        "Every four years",
+        "Every year",
+        "Every two months",
+        "Every ten years"
+      ],
+      "a": 0,
+      "e": "Metne göre Olimpiyatlar dört yılda bir yapılır."
+    }
+  ],
+  "ortaokul-7-ingilizce-t7": [
+    {
+      "o": "ENG.7.7.V1",
+      "d": 2,
+      "q": "Animals that may disappear soon are ________.",
+      "s": [
+        "endangered",
+        "domestic",
+        "wild only",
+        "pets"
+      ],
+      "a": 0,
+      "e": "Nesli tükenmekte olan hayvanlar \"endangered\" olarak adlandırılır."
+    },
+    {
+      "o": "ENG.7.7.G1",
+      "d": 2,
+      "q": "\"We ________ cut down forests. Animals live there.\"",
+      "s": [
+        "mustn't",
+        "must",
+        "have to",
+        "can"
+      ],
+      "a": 0,
+      "e": "Ormanları kesmek yasak/yanlış olmalı: mustn't."
+    },
+    {
+      "o": "ENG.7.7.R2",
+      "d": 3,
+      "q": "\"Sea turtles lay their eggs on beaches. Bright lights and rubbish on the beaches are dangerous for them.\"\n\nWhat is dangerous for sea turtles?",
+      "s": [
+        "Rubbish on beaches",
+        "Clean water",
+        "Sand",
+        "Eggs"
+      ],
+      "a": 0,
+      "e": "Metinde parlak ışıklar ve kumsaldaki çöplerin tehlikeli olduğu söyleniyor."
+    },
+    {
+      "o": "ENG.7.7.V1",
+      "d": 2,
+      "q": "Which one is a natural resource?",
+      "s": [
+        "Water",
+        "Plastic",
+        "Glass bottle",
+        "Car"
+      ],
+      "a": 0,
+      "e": "Su doğal bir kaynaktır."
+    },
+    {
+      "o": "ENG.7.7.S4",
+      "d": 3,
+      "q": "Which sentence is about protecting nature?",
+      "s": [
+        "We should save water and plant trees.",
+        "We go shopping at weekends.",
+        "My favourite animal is a cat.",
+        "Lions are faster than turtles."
+      ],
+      "a": 0,
+      "e": "Su tasarrufu ve ağaç dikmek doğayı korumaya yöneliktir."
+    }
+  ],
+  "ortaokul-7-ingilizce-t8": [
+    {
+      "o": "ENG.7.8.V1",
+      "d": 2,
+      "q": "A person who travels into space is an ________.",
+      "s": [
+        "astronaut",
+        "architect",
+        "athlete",
+        "actor"
+      ],
+      "a": 0,
+      "e": "Uzaya giden kişi astronottur (astronaut)."
+    },
+    {
+      "o": "ENG.7.8.G1",
+      "d": 2,
+      "q": "\"In 2050, robots ________ help people at home.\"",
+      "s": [
+        "will",
+        "did",
+        "were",
+        "have"
+      ],
+      "a": 0,
+      "e": "Gelecek tahmini \"will\" ile yapılır."
+    },
+    {
+      "o": "ENG.7.8.R2",
+      "d": 3,
+      "q": "\"Space telescopes take photos of faraway stars. Satellites help us use GPS and watch TV.\"\n\nWhat do satellites help us do?",
+      "s": [
+        "Use GPS",
+        "Grow vegetables",
+        "Cook food",
+        "Build houses"
+      ],
+      "a": 0,
+      "e": "Metinde uyduların GPS kullanmamıza yardım ettiği yazıyor."
+    },
+    {
+      "o": "ENG.7.8.V1",
+      "d": 2,
+      "q": "Which one is a robot's job in the future?",
+      "s": [
+        "Delivering packages",
+        "Sleeping",
+        "Getting ill",
+        "Eating lunch"
+      ],
+      "a": 0,
+      "e": "Paket teslim etmek robotların yapabileceği bir iştir."
+    },
+    {
+      "o": "ENG.7.8.S4",
+      "d": 3,
+      "q": "A: Will people live on the Moon one day?\nB: ________ Scientists are working on it.",
+      "s": [
+        "Maybe they will.",
+        "No, they didn't.",
+        "Yes, they were.",
+        "No, it isn't."
+      ],
+      "a": 0,
+      "e": "B bilim insanlarının çalıştığını söylüyor; olasılık bildiren \"Maybe they will\" uygundur."
+    }
+  ]
+}

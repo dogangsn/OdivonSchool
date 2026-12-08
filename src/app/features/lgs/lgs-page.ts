@@ -27,6 +27,7 @@ import { CentralExamService } from '../../core/services/central-exam';
           <a class="btn outline" routerLink="/deneme">Haftalık deneme</a>
           <a class="btn outline" routerLink="/program">Çalışma programım</a>
         </div>
+        <p class="member">🔒 Sınavlara girmek ücretsiz üyelik ister. <a routerLink="/kayit">Ücretsiz üye ol</a> · <a routerLink="/giris">Giriş yap</a></p>
       </header>
 
       <section class="card">
@@ -122,6 +123,7 @@ import { CentralExamService } from '../../core/services/central-exam';
     .badge { font-size: 0.8rem; font-weight: 700; color: #4f46e5; }
     .countdown { display: inline-block; padding: 8px 14px; border-radius: 12px; background: #eef2ff; color: #3730a3; margin-bottom: 12px; }
     .countdown strong { font-size: 1.4rem; }
+    .member { font-size: 0.85rem; color: #64748b; margin: 10px 0 0; }
     .cta { display: flex; gap: 8px; flex-wrap: wrap; }
     .card { padding: 18px; }
     .card h2 { margin: 0 0 10px; font-size: 1.15rem; }

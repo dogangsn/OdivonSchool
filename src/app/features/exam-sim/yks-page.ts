@@ -21,6 +21,7 @@ import { CentralExamService } from '../../core/services/central-exam';
           <a class="btn primary" routerLink="/sinav/tyt/odivon-1">TYT denemesine başla</a>
           <a class="btn outline" [routerLink]="['/sinav', 'tyt', tytYears[0].year]">{{ tytYears[0].year }} TYT’yi optik formla çöz</a>
         </div>
+        <p class="member">🔒 Sınavlara girmek ücretsiz üyelik ister. <a routerLink="/kayit">Ücretsiz üye ol</a> · <a routerLink="/giris">Giriş yap</a></p>
       </header>
 
       <section class="card">
@@ -125,6 +126,7 @@ import { CentralExamService } from '../../core/services/central-exam';
     .hero h1 { margin: 6px 0; }
     .hero p { color: var(--text-muted, #64748b); max-width: 760px; margin: 0 0 14px; line-height: 1.55; }
     .badge { font-size: 0.8rem; font-weight: 700; color: #9f1239; }
+    .member { font-size: 0.85rem; color: #64748b; margin: 10px 0 0; }
     .cta { display: flex; gap: 8px; flex-wrap: wrap; }
     .card { padding: 18px; }
     .card h2 { margin: 0 0 10px; font-size: 1.15rem; }

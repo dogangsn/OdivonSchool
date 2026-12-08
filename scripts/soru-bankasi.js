@@ -8,7 +8,8 @@
  *
  * Kullanım:
  *   node scripts/soru-bankasi.js --check          Sadece doğrula (CI'da build öncesi çalışır).
- *   node scripts/soru-bankasi.js --seed           Doğrula, Firestore'a yaz (onaylı), dosyadan silinen banka sorularını kaldır.
+ *   node scripts/soru-bankasi.js --seed           Doğrula, MEB tema kategorilerini güncelle (emekli olanları sil),
+ *                                                 soruları Firestore'a yaz (onaylı), dosyadan silinen banka sorularını kaldır.
  *   node scripts/soru-bankasi.js --seed --dry-run Ne yazılacağını göster, yazma.
  *   node scripts/soru-bankasi.js --seed --draft   Yeni soruları onaylı değil taslak olarak yaz (yönetim panelinden onaylanır).
  *
@@ -19,7 +20,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
-const { loadMebCategories } = require('./meb-categories');
+const { loadMebCategories, RETIRED_CATEGORY_IDS } = require('./meb-categories');
 const { LEGACY_CATEGORIES } = require('./categories');
 
 const DIR = path.join(__dirname, 'soru-bankasi');
@@ -48,7 +49,12 @@ function loadBank() {
   const errors = [];
   const questions = [];
   const seen = new Map();
-  const files = fs.existsSync(DIR) ? fs.readdirSync(DIR).filter((f) => f.endsWith('.json')).sort() : [];
+  const files = fs.existsSync(DIR)
+    ? fs
+        .readdirSync(DIR)
+        .filter((f) => f.endsWith('.json'))
+        .sort()
+    : [];
 
   for (const file of files) {
     let data;
@@ -68,15 +74,20 @@ function loadBank() {
       (list || []).forEach((q, i) => {
         const where = `${file} ${categoryId} #${i + 1}`;
         const fail = (msg) => errors.push(`${where}: ${msg}`);
-        if (typeof q.q !== 'string' || q.q.trim().length < 15 || q.q.length > 1000) fail('soru kökü 15-1000 karakter olmalı');
+        if (typeof q.q !== 'string' || q.q.trim().length < 15 || q.q.length > 1000)
+          fail('soru kökü 15-1000 karakter olmalı');
         if (!Array.isArray(q.s) || q.s.length !== 4) return fail('tam 4 seçenek olmalı');
-        if (q.s.some((s) => typeof s !== 'string' || !s.trim() || s.length > 300)) fail('boş/uzun seçenek');
+        if (q.s.some((s) => typeof s !== 'string' || !s.trim() || s.length > 300))
+          fail('boş/uzun seçenek');
         if (new Set(q.s.map((s) => s.trim())).size !== 4) fail('aynı seçenek iki kez');
         if (!Number.isInteger(q.a) || q.a < 0 || q.a > 3) fail('a 0-3 olmalı');
         if (!Number.isInteger(q.d) || q.d < 1 || q.d > 5) fail('d 1-5 olmalı');
-        if (typeof q.e !== 'string' || q.e.trim().length < 20 || q.e.length > 1000) fail('açıklama 20-1000 karakter olmalı');
-        if (codes.size ? !codes.has(q.o) : !/^KPSS\.[A-Z.]+$/.test(q.o || '')) fail(`kazanım kodu bu temada yok: ${q.o}`);
-        if (q.s.some((s) => /^(hepsi|hiçbiri|tümü)\b/i.test(s.trim()) && s.length <= 25)) fail('"hepsi/hiçbiri" seçeneği kullanılmamalı');
+        if (typeof q.e !== 'string' || q.e.trim().length < 20 || q.e.length > 1000)
+          fail('açıklama 20-1000 karakter olmalı');
+        if (codes.size ? !codes.has(q.o) : !/^KPSS\.[A-Z.]+$/.test(q.o || ''))
+          fail(`kazanım kodu bu temada yok: ${q.o}`);
+        if (q.s.some((s) => /^(hepsi|hiçbiri|tümü)\b/i.test(s.trim()) && s.length <= 25))
+          fail('"hepsi/hiçbiri" seçeneği kullanılmamalı');
         const id = docId(categoryId, q.q || '');
         if (seen.has(id)) fail(`aynı soru iki kez (${seen.get(id)})`);
         seen.set(id, where);
@@ -87,7 +98,8 @@ function loadBank() {
 
   const perAnswer = { a: 0, b: 0, c: 0, d: 0 };
   questions.forEach((item) => {
-    if (Number.isInteger(item.q.a) && Array.isArray(item.q.s)) perAnswer[toDoc(item, 0).correctOptionId]++;
+    if (Number.isInteger(item.q.a) && Array.isArray(item.q.s))
+      perAnswer[toDoc(item, 0).correctOptionId]++;
   });
   return { questions, errors, stats: { files: files.length, perAnswer } };
 }
@@ -131,7 +143,9 @@ async function listBankDocs(rest, token) {
   for (;;) {
     const structuredQuery = {
       from: [{ collectionId: 'questions' }],
-      where: { fieldFilter: { field: { fieldPath: 'bank' }, op: 'EQUAL', value: { stringValue: BANK } } },
+      where: {
+        fieldFilter: { field: { fieldPath: 'bank' }, op: 'EQUAL', value: { stringValue: BANK } },
+      },
       orderBy: [{ field: { fieldPath: '__name__' } }],
       select: { fields: [{ fieldPath: 'categoryId' }] },
       limit: 500,
@@ -145,15 +159,38 @@ async function listBankDocs(rest, token) {
   }
 }
 
+/** Writes every MEB theme category (names/descriptions change with the program files) and deletes retired ones. */
+async function syncCategories(rest, token, dryRun) {
+  const categories = loadMebCategories();
+  console.log(
+    `Kategoriler: ${categories.length} MEB teması yazılacak, ${RETIRED_CATEGORY_IDS.length} emekli kategori silinecek.`,
+  );
+  if (dryRun) return;
+  const base = `projects/${rest.PROJECT_ID}/databases/(default)/documents/categories/`;
+  const writes = [
+    ...categories.map((c) => ({
+      update: { name: base + c.id, fields: rest.firestoreValue(c).mapValue.fields },
+    })),
+    ...RETIRED_CATEGORY_IDS.map((id) => ({ delete: base + id })),
+  ];
+  for (let i = 0; i < writes.length; i += 400) {
+    await rest.firestoreRequest(token, 'POST', ':commit', { writes: writes.slice(i, i + 400) });
+  }
+  console.log('Kategoriler güncellendi.');
+}
+
 async function seed(questions) {
   const rest = require('./firebase-rest');
   const dryRun = has('--dry-run');
   const token = rest.readFirebaseToken();
+  await syncCategories(rest, token, dryRun);
   const existing = new Set(await listBankDocs(rest, token));
   const wanted = new Set(questions.map((q) => q.id));
   const toWrite = questions.filter((q) => !existing.has(q.id));
   const toDelete = [...existing].filter((id) => !wanted.has(id));
-  console.log(`Firestore'da ${existing.size} banka sorusu var. Yeni: ${toWrite.length}, kaldırılacak: ${toDelete.length}.`);
+  console.log(
+    `Firestore'da ${existing.size} banka sorusu var. Yeni: ${toWrite.length}, kaldırılacak: ${toDelete.length}.`,
+  );
   if (dryRun) return;
   const now = Date.now();
   const base = `projects/${rest.PROJECT_ID}/databases/(default)/documents/questions/`;
@@ -177,7 +214,7 @@ async function main() {
   questions.forEach((q) => (perCategory[q.categoryId] = (perCategory[q.categoryId] || 0) + 1));
   console.log(
     `Soru bankası: ${stats.files} dosya, ${Object.keys(perCategory).length} tema, ${questions.length} soru. ` +
-      `Doğru cevap dağılımı (karıştırma sonrası) a/b/c/d = ${Object.values(stats.perAnswer).join('/')}`
+      `Doğru cevap dağılımı (karıştırma sonrası) a/b/c/d = ${Object.values(stats.perAnswer).join('/')}`,
   );
   if (errors.length) {
     errors.slice(0, 50).forEach((e) => console.error(`✗ ${e}`));

@@ -1,0 +1,538 @@
+{
+  "ortaokul-6-ingilizce-t1": [
+    {
+      "o": "ENG.6.1.V1",
+      "d": 2,
+      "q": "Who is responsible for cleaning the school?",
+      "s": [
+        "The caretaker",
+        "The principal",
+        "The librarian",
+        "The cook"
+      ],
+      "a": 0,
+      "e": "Okulun temizliği ve bakımı hizmetliye (caretaker) aittir."
+    },
+    {
+      "o": "ENG.6.1.G1",
+      "d": 2,
+      "q": "\"Students ________ wear their school uniforms.\"",
+      "s": [
+        "must",
+        "mustn't",
+        "can't",
+        "don't"
+      ],
+      "a": 0,
+      "e": "Okul kuralı olarak zorunluluk \"must\" ile söylenir."
+    },
+    {
+      "o": "ENG.6.1.R2",
+      "d": 2,
+      "q": "\"I'm the class president. I collect homework and help my teacher every day.\"\n\nWhat is the writer's role?",
+      "s": [
+        "Class president",
+        "School nurse",
+        "Head teacher",
+        "Librarian"
+      ],
+      "a": 0,
+      "e": "Yazar sınıf başkanı olduğunu söylüyor (class president)."
+    },
+    {
+      "o": "ENG.6.1.V1",
+      "d": 1,
+      "q": "\"Republic Day is on ________.\"",
+      "s": [
+        "29th October",
+        "23rd April",
+        "1st January",
+        "19th May"
+      ],
+      "a": 0,
+      "e": "Cumhuriyet Bayramı 29 Ekim'de kutlanır."
+    },
+    {
+      "o": "ENG.6.1.R3",
+      "d": 3,
+      "q": "\"Every morning, we line up in the schoolyard at 8.15. Then we go to our classrooms. Lessons start at 8.30.\"\n\nWhat do students do before lessons start?",
+      "s": [
+        "They line up in the schoolyard.",
+        "They have lunch.",
+        "They go home.",
+        "They play football."
+      ],
+      "a": 0,
+      "e": "Metne göre öğrenciler derslerden önce bahçede sıraya giriyor."
+    }
+  ],
+  "ortaokul-6-ingilizce-t2": [
+    {
+      "o": "ENG.6.2.V1",
+      "d": 1,
+      "q": "Which one is an ordinal number?",
+      "s": [
+        "Third",
+        "Three",
+        "Thirty",
+        "Thirteen"
+      ],
+      "a": 0,
+      "e": "Sıra sayıları sıralamayı gösterir: third (üçüncü)."
+    },
+    {
+      "o": "ENG.6.2.V1",
+      "d": 2,
+      "q": "Three hundred and fifty = ?",
+      "s": [
+        "350",
+        "305",
+        "530",
+        "315"
+      ],
+      "a": 0,
+      "e": "Three hundred (300) and fifty (50) = 350."
+    },
+    {
+      "o": "ENG.6.2.R2",
+      "d": 2,
+      "q": "\"I study for two hours every evening. First, I do my homework. Then, I read a book.\"\n\nWhat does the writer do first?",
+      "s": [
+        "Homework",
+        "Reading a book",
+        "Watching TV",
+        "Sleeping"
+      ],
+      "a": 0,
+      "e": "Yazar önce ödevini yapıyor (First, I do my homework)."
+    },
+    {
+      "o": "ENG.6.2.G1",
+      "d": 2,
+      "q": "\"How often ________ you study English?\"",
+      "s": [
+        "do",
+        "does",
+        "are",
+        "is"
+      ],
+      "a": 0,
+      "e": "\"You\" öznesiyle geniş zaman sorusu \"do\" ile kurulur."
+    },
+    {
+      "o": "ENG.6.2.S4",
+      "d": 2,
+      "q": "Which one is a learning activity in the classroom?",
+      "s": [
+        "Working in groups",
+        "Sleeping",
+        "Cooking dinner",
+        "Washing the car"
+      ],
+      "a": 0,
+      "e": "Grup çalışması sınıfta yapılan bir öğrenme etkinliğidir."
+    }
+  ],
+  "ortaokul-6-ingilizce-t3": [
+    {
+      "o": "ENG.6.3.V1",
+      "d": 2,
+      "q": "Ahmet always helps other people. He is ________.",
+      "s": [
+        "kind",
+        "rude",
+        "lazy",
+        "selfish"
+      ],
+      "a": 0,
+      "e": "Başkalarına hep yardım eden biri naziktir (kind)."
+    },
+    {
+      "o": "ENG.6.3.G1",
+      "d": 2,
+      "q": "\"What does your brother look like?\"",
+      "s": [
+        "He is tall and has got brown hair.",
+        "He likes football.",
+        "He is a doctor.",
+        "He is fine, thanks."
+      ],
+      "a": 0,
+      "e": "\"What does ... look like?\" dış görünüşü sorar."
+    },
+    {
+      "o": "ENG.6.3.R2",
+      "d": 3,
+      "q": "\"My cousin is very funny. He tells jokes all the time. But he is a bit messy, his room is never tidy.\"\n\nWhich one is TRUE about the cousin?",
+      "s": [
+        "He isn't tidy.",
+        "He is serious.",
+        "He is very tidy.",
+        "He never tells jokes."
+      ],
+      "a": 0,
+      "e": "Metinde odasının hiç düzenli olmadığı, yani dağınık olduğu söyleniyor."
+    },
+    {
+      "o": "ENG.6.3.V1",
+      "d": 1,
+      "q": "Which one is a personality adjective?",
+      "s": [
+        "Generous",
+        "Tall",
+        "Curly",
+        "Slim"
+      ],
+      "a": 0,
+      "e": "Generous (cömert) kişilik sıfatıdır; diğerleri dış görünüşü anlatır."
+    },
+    {
+      "o": "ENG.6.3.R3",
+      "d": 2,
+      "q": "\"Ela has got long blonde hair and blue eyes. She is short and slim.\"\n\nWhat colour are Ela's eyes?",
+      "s": [
+        "Blue",
+        "Brown",
+        "Green",
+        "Black"
+      ],
+      "a": 0,
+      "e": "Metinde Ela'nın mavi gözlü olduğu yazıyor."
+    }
+  ],
+  "ortaokul-6-ingilizce-t4": [
+    {
+      "o": "ENG.6.4.V1",
+      "d": 1,
+      "q": "A ________ works in a hospital.",
+      "s": [
+        "nurse",
+        "pilot",
+        "farmer",
+        "chef"
+      ],
+      "a": 0,
+      "e": "Hemşire (nurse) hastanede çalışır."
+    },
+    {
+      "o": "ENG.6.4.G1",
+      "d": 2,
+      "q": "\"Where ________ your father work?\"",
+      "s": [
+        "does",
+        "do",
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "e": "Üçüncü tekil şahısla geniş zaman sorusu \"does\" ile sorulur."
+    },
+    {
+      "o": "ENG.6.4.R2",
+      "d": 2,
+      "q": "\"My aunt is a vet. She looks after sick animals. She starts work at 9 a.m.\"\n\nWhat is the aunt's job?",
+      "s": [
+        "Vet",
+        "Teacher",
+        "Dentist",
+        "Engineer"
+      ],
+      "a": 0,
+      "e": "Hasta hayvanlara bakan kişi veterinerdir (vet)."
+    },
+    {
+      "o": "ENG.6.4.V1",
+      "d": 2,
+      "q": "Which one is a type of home?",
+      "s": [
+        "Cottage",
+        "Office",
+        "Factory",
+        "Stadium"
+      ],
+      "a": 0,
+      "e": "Cottage (kır evi) bir konut türüdür."
+    },
+    {
+      "o": "ENG.6.4.R3",
+      "d": 3,
+      "q": "\"We live in a detached house with a garden. My uncle lives in a flat in the city centre.\"\n\nWho lives in the city centre?",
+      "s": [
+        "The uncle",
+        "The writer",
+        "The writer's parents",
+        "Nobody"
+      ],
+      "a": 0,
+      "e": "Metne göre şehir merkezindeki dairede amca yaşıyor."
+    }
+  ],
+  "ortaokul-6-ingilizce-t5": [
+    {
+      "o": "ENG.6.5.V1",
+      "d": 1,
+      "q": "Which one is a means of transportation?",
+      "s": [
+        "Tram",
+        "Library",
+        "Festival",
+        "Concert"
+      ],
+      "a": 0,
+      "e": "Tramvay (tram) bir ulaşım aracıdır."
+    },
+    {
+      "o": "ENG.6.5.G1",
+      "d": 2,
+      "q": "\"How do you go to school?\"",
+      "s": [
+        "I go by bus.",
+        "I go at 8.",
+        "I go with happy.",
+        "I go to school."
+      ],
+      "a": 0,
+      "e": "\"How\" ulaşım şeklini sorar; \"by bus\" ile cevap verilir."
+    },
+    {
+      "o": "ENG.6.5.R2",
+      "d": 2,
+      "q": "Music Festival - Place: City Park - Date: 15th June - Ticket: Free\n\nWhich one is TRUE?",
+      "s": [
+        "People don't pay for the festival.",
+        "The festival is in the museum.",
+        "It is in July.",
+        "Tickets are 100 TL."
+      ],
+      "a": 0,
+      "e": "Bilet ücretsiz (free); para ödenmiyor."
+    },
+    {
+      "o": "ENG.6.5.S4",
+      "d": 2,
+      "q": "A: Shall we go to the kite festival on Saturday?\nB: ________ I love kites!",
+      "s": [
+        "Sure!",
+        "Sorry, I can't.",
+        "No, thanks.",
+        "I don't like kites."
+      ],
+      "a": 0,
+      "e": "B uçurtmaları sevdiğini söylüyor; öneriyi kabul eder: \"Sure!\""
+    },
+    {
+      "o": "ENG.6.5.R3",
+      "d": 3,
+      "q": "\"I live far from school, so I take the metro. My sister's school is near our house, so she walks.\"\n\nHow does the sister go to school?",
+      "s": [
+        "On foot",
+        "By metro",
+        "By car",
+        "By bus"
+      ],
+      "a": 0,
+      "e": "Kız kardeşin okulu yakın, yürüyerek (on foot) gidiyor."
+    }
+  ],
+  "ortaokul-6-ingilizce-t6": [
+    {
+      "o": "ENG.6.6.V1",
+      "d": 1,
+      "q": "People in Japan speak ________.",
+      "s": [
+        "Japanese",
+        "Chinese",
+        "Spanish",
+        "English"
+      ],
+      "a": 0,
+      "e": "Japonya'da Japonca (Japanese) konuşulur."
+    },
+    {
+      "o": "ENG.6.6.G1",
+      "d": 2,
+      "q": "\"Pizza ________ from Italy.\"",
+      "s": [
+        "comes",
+        "come",
+        "coming",
+        "are coming"
+      ],
+      "a": 0,
+      "e": "Tekil özneyle geniş zamanda fiil -s alır: comes."
+    },
+    {
+      "o": "ENG.6.6.R2",
+      "d": 2,
+      "q": "\"Sushi is a famous food from Japan. It is made with rice and fish.\"\n\nWhat is sushi made with?",
+      "s": [
+        "Rice and fish",
+        "Bread and cheese",
+        "Meat and potatoes",
+        "Pasta and tomatoes"
+      ],
+      "a": 0,
+      "e": "Metinde suşinin pirinç ve balıkla yapıldığı yazıyor."
+    },
+    {
+      "o": "ENG.6.6.V1",
+      "d": 2,
+      "q": "Germany - German, Spain - ________",
+      "s": [
+        "Spanish",
+        "Spainish",
+        "Spainese",
+        "Spanian"
+      ],
+      "a": 0,
+      "e": "İspanya'nın milliyeti/dili Spanish'tir."
+    },
+    {
+      "o": "ENG.6.6.R3",
+      "d": 3,
+      "q": "\"In Mexico, people eat tacos. In India, curry is popular. In Türkiye, we love kebab.\"\n\nWhich food is popular in India?",
+      "s": [
+        "Curry",
+        "Tacos",
+        "Kebab",
+        "Pizza"
+      ],
+      "a": 0,
+      "e": "Metne göre Hindistan'da köri (curry) popülerdir."
+    }
+  ],
+  "ortaokul-6-ingilizce-t7": [
+    {
+      "o": "ENG.6.7.V1",
+      "d": 2,
+      "q": "Which one is an environmental problem?",
+      "s": [
+        "Air pollution",
+        "Picnic",
+        "Recycling",
+        "Planting trees"
+      ],
+      "a": 0,
+      "e": "Hava kirliliği bir çevre sorunudur; geri dönüşüm ve ağaç dikmek çözümlerdir."
+    },
+    {
+      "o": "ENG.6.7.G1",
+      "d": 2,
+      "q": "\"We ________ throw rubbish into the sea.\"",
+      "s": [
+        "shouldn't",
+        "should",
+        "must",
+        "can"
+      ],
+      "a": 0,
+      "e": "Denize çöp atmamak gerektiği için \"shouldn't\" kullanılır."
+    },
+    {
+      "o": "ENG.6.7.R2",
+      "d": 2,
+      "q": "\"Recycle paper, glass and plastic. Save water. Use public transport.\"\n\nThese sentences are about ________.",
+      "s": [
+        "protecting the environment",
+        "cooking food",
+        "school rules",
+        "free time activities"
+      ],
+      "a": 0,
+      "e": "Cümleler geri dönüşüm, su tasarrufu gibi çevreyi koruma önerileridir."
+    },
+    {
+      "o": "ENG.6.7.V1",
+      "d": 1,
+      "q": "Which activity do people do in nature?",
+      "s": [
+        "Hiking",
+        "Shopping",
+        "Watching TV",
+        "Doing homework"
+      ],
+      "a": 0,
+      "e": "Doğa yürüyüşü (hiking) doğada yapılır."
+    },
+    {
+      "o": "ENG.6.7.R3",
+      "d": 3,
+      "q": "\"Plastic bags are dangerous for sea animals. Turtles think they are food and eat them. We should use cloth bags.\"\n\nWhat is the solution in the text?",
+      "s": [
+        "Using cloth bags",
+        "Eating turtles",
+        "Buying more plastic",
+        "Swimming in the sea"
+      ],
+      "a": 0,
+      "e": "Metinde çözüm olarak bez çanta kullanmak öneriliyor."
+    }
+  ],
+  "ortaokul-6-ingilizce-t8": [
+    {
+      "o": "ENG.6.8.V1",
+      "d": 1,
+      "q": "Which planet is the closest to the Sun?",
+      "s": [
+        "Mercury",
+        "Mars",
+        "Jupiter",
+        "Neptune"
+      ],
+      "a": 0,
+      "e": "Güneş'e en yakın gezegen Merkür'dür (Mercury)."
+    },
+    {
+      "o": "ENG.6.8.G1",
+      "d": 2,
+      "q": "\"In the future, people ________ live on Mars.\"",
+      "s": [
+        "will",
+        "did",
+        "were",
+        "are being"
+      ],
+      "a": 0,
+      "e": "Gelecekle ilgili tahminlerde \"will\" kullanılır."
+    },
+    {
+      "o": "ENG.6.8.R2",
+      "d": 2,
+      "q": "\"Jupiter is the biggest planet in our solar system. It has got many moons.\"\n\nWhich one is TRUE?",
+      "s": [
+        "Jupiter is very big.",
+        "Jupiter has no moons.",
+        "Jupiter is the smallest planet.",
+        "Jupiter is a star."
+      ],
+      "a": 0,
+      "e": "Metinde Jüpiter'in güneş sistemindeki en büyük gezegen olduğu yazıyor."
+    },
+    {
+      "o": "ENG.6.8.V1",
+      "d": 2,
+      "q": "The Earth goes around the ________.",
+      "s": [
+        "Sun",
+        "Moon",
+        "Mars",
+        "Stars"
+      ],
+      "a": 0,
+      "e": "Dünya Güneş'in etrafında döner."
+    },
+    {
+      "o": "ENG.6.8.S4",
+      "d": 3,
+      "q": "A: Do you think robots will do our homework in the future?\nB: ________ They will be very smart.",
+      "s": [
+        "Yes, I think so.",
+        "No, I didn't.",
+        "Yes, they did.",
+        "No, it isn't."
+      ],
+      "a": 0,
+      "e": "B robotların çok akıllı olacağını söylüyor; tahmine katılıyor: \"Yes, I think so.\""
+    }
+  ]
+}
