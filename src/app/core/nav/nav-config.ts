@@ -138,6 +138,8 @@ export function buildNav(user: Viewer): NavGroup[] {
       { label: 'Rastgele öğrenci', desc: 'Tekrarsız söz hakkı', path: '/araclar/rastgele-ogrenci', icon: 'shuffle' },
       { label: 'Ses ölçer', desc: 'Sınıfın gürültü seviyesi', path: '/araclar/ses-olcer', icon: 'volume' },
       { label: 'Grup oluştur', desc: 'Sınıfı gruplara ayır', path: '/araclar/grup', icon: 'users' },
+      { label: 'Oturma planı', desc: 'Sıraları karıştır, yazdır', path: '/araclar/oturma-plani', icon: 'layers' },
+      { label: 'Puan tablosu', desc: 'Takım yarışması skoru', path: '/araclar/puan-tablosu', icon: 'trophy' },
     ];
     if (teacher || guest) {
       tools.push({ label: 'Yıllık plan & evraklar', desc: 'Ders yılı planları', path: '/evraklar', icon: 'folder' });

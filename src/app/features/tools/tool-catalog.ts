@@ -10,7 +10,7 @@ export interface ToolDef {
 export const TOOL_CATEGORIES: { id: ToolDef['category']; title: string }[] = [
   { id: 'yonetim', title: 'Sınıf Yönetimi' },
   { id: 'zaman', title: 'Zaman' },
-  { id: 'okuma', title: 'Okuma ve Dikkat' },
+  { id: 'okuma', title: 'Okuma, Dikkat ve Mola' },
   { id: 'etkinlik', title: 'Etkinlik Üreticileri' },
 ];
 
@@ -64,6 +64,30 @@ export const TOOLS: ToolDef[] = [
     category: 'yonetim',
   },
   {
+    id: 'oturma-plani',
+    emoji: '🪑',
+    title: 'Oturma Planı',
+    description: 'Sıraları karıştır, tıklayarak yer değiştir, planı yazdır.',
+    link: '/araclar/oturma-plani',
+    category: 'yonetim',
+  },
+  {
+    id: 'puan-tablosu',
+    emoji: '🏆',
+    title: 'Puan Tablosu',
+    description: 'Takım yarışmaları için büyük ekran skor tablosu; 2-8 takım.',
+    link: '/araclar/puan-tablosu',
+    category: 'yonetim',
+  },
+  {
+    id: 'zar',
+    emoji: '🎲',
+    title: 'Zar, Yazı-Tura ve Sayı',
+    description: 'Zar at, para at ya da tekrarsız rastgele sayı çek (tombala).',
+    link: '/araclar/zar',
+    category: 'yonetim',
+  },
+  {
     id: 'geri-sayim',
     emoji: '⏱️',
     title: 'Geri Sayım ve Kronometre',
@@ -80,11 +104,27 @@ export const TOOLS: ToolDef[] = [
     category: 'zaman',
   },
   {
+    id: 'ders-akisi',
+    emoji: '🗒️',
+    title: 'Ders Akışı',
+    description: 'Dersin adımlarını tahtada göster, sıradakine geç, her adımın süresini tut.',
+    link: '/araclar/ders-akisi',
+    category: 'zaman',
+  },
+  {
     id: 'goz-jimnastigi',
     emoji: '👀',
     title: 'Göz Jimnastiği',
     description: 'Okuma öncesi göz ısınması: yatay, dikey, Z, sonsuzluk ve çevresel takip.',
     link: '/araclar/goz-jimnastigi',
+    category: 'okuma',
+  },
+  {
+    id: 'nefes-molasi',
+    emoji: '🌬️',
+    title: 'Nefes Molası',
+    description: 'Büyüyüp küçülen daireyle kutu nefesi ve 4-7-8; sınav öncesi ve teneffüs sonrası.',
+    link: '/araclar/nefes-molasi',
     category: 'okuma',
   },
   {
@@ -101,6 +141,14 @@ export const TOOLS: ToolDef[] = [
     title: 'Kelime Avı Tasarla',
     description: 'Kelimelerini yaz, bulmacayı oluştur, cevap anahtarıyla yazdır veya PDF kaydet.',
     link: '/araclar/kelime-avi',
+    category: 'etkinlik',
+  },
+  {
+    id: 'islem-kagidi',
+    emoji: '➗',
+    title: 'İşlem Kağıdı Hazırla',
+    description: 'Dört işlem alıştırması üret; alt alta ya da yan yana, cevap anahtarıyla yazdır.',
+    link: '/araclar/islem-kagidi',
     category: 'etkinlik',
   },
   {

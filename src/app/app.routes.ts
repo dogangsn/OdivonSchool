@@ -123,6 +123,12 @@ export const routes: Routes = [
   { path: 'araclar/trafik-isigi', loadComponent: () => import('./features/tools/traffic-light/traffic-light').then(m => m.TrafficLight) },
   { path: 'araclar/beyaz-tahta', loadComponent: () => import('./features/tools/whiteboard/whiteboard').then(m => m.Whiteboard) },
   { path: 'araclar/goz-jimnastigi', loadComponent: () => import('./features/tools/eye-gym/eye-gym').then(m => m.EyeGym) },
+  { path: 'araclar/oturma-plani', loadComponent: () => import('./features/tools/seating-plan/seating-plan').then(m => m.SeatingPlan) },
+  { path: 'araclar/puan-tablosu', loadComponent: () => import('./features/tools/scoreboard/scoreboard').then(m => m.Scoreboard) },
+  { path: 'araclar/zar', loadComponent: () => import('./features/tools/dice/dice').then(m => m.Dice) },
+  { path: 'araclar/ders-akisi', loadComponent: () => import('./features/tools/lesson-flow/lesson-flow').then(m => m.LessonFlow) },
+  { path: 'araclar/nefes-molasi', loadComponent: () => import('./features/tools/breathing/breathing').then(m => m.Breathing) },
+  { path: 'araclar/islem-kagidi', loadComponent: () => import('./features/tools/worksheet-maker/worksheet-maker').then(m => m.WorksheetMaker) },
   {
     path: 'okuma-kurdu',
     loadComponent: () => import('./features/bookworm/bookworm-page').then(m => m.BookwormPage),
