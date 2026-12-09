@@ -16,6 +16,7 @@ import { FRACTION_PRESETS } from '../../../games/fraction-game';
 import { readingTextsForGrade } from '../../../games/reading-texts';
 import { LISTEN_PRESETS, RADAR_PRESETS } from '../../../games/attention';
 import { ALL_BADGES, levelForXp, levelProgress } from '../../../games/scoring';
+import { ADVENTURES, HEROES, adventureSetsFor } from '../../../games/adventure3d';
 
 const MIN_QUIZ_QUESTIONS = 3;
 const DEFAULT_GRADE = 3;
@@ -70,6 +71,12 @@ export class GamesHub {
       ...FRACTION_PRESETS.filter((p) => p.grades.includes(g)).map((p) => ({ ...p, game: 'Kesir Pizzası', link: ['/oyun/kesir', p.id], tile: 'tile-fraction' })),
     ];
   });
+
+  /** 3B Macera: each adventure with the sets it can be played with for this sınıf. */
+  readonly heroesLine = HEROES.map((h) => `${h.emoji} ${h.name}`).join(', ');
+  adventures = computed(() =>
+    ADVENTURES.map((a) => ({ ...a, sets: adventureSetsFor(a.id, this.gameGrade()) })).filter((a) => a.sets.length)
+  );
 
   /** Dikkat Radarı + Dinle ve Uygula. */
   attentionGames = computed<InteractiveTile[]>(() => {

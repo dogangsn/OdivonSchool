@@ -50,6 +50,10 @@ export const routes: Routes = [
     loadComponent: () => import('./features/games/speed-round/speed-round').then(m => m.SpeedRound),
   },
   {
+    path: 'oyun/macera/:game/:setId',
+    loadComponent: () => import('./features/games/adventure3d/adventure-game').then(m => m.AdventureGame),
+  },
+  {
     path: 'oyun/eslestir/:setId',
     loadComponent: () => import('./features/games/memory-match/memory-match').then(m => m.MemoryMatch),
   },

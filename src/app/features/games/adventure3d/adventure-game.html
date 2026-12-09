@@ -1,0 +1,132 @@
+<div class="game-page adv-page" [attr.data-adv]="adv?.id">
+  <div class="game-topbar">
+    <a [routerLink]="backLink" class="game-back">← Oyunlar</a>
+    @if (phase() !== 'intro' && phase() !== 'done') {
+      <div class="adv-bar" role="progressbar" [attr.aria-valuenow]="index()" [attr.aria-valuemax]="total()">
+        <div [style.width.%]="progressPct()"></div>
+      </div>
+    }
+    <div class="game-tools">
+      @if (canSpeak && (phase() === 'playing' || phase() === 'learn')) {
+        <button class="icon-btn" type="button" title="Sesli oku" (click)="readAloud()">🔊</button>
+      }
+      <button class="icon-btn" type="button" [title]="sound() ? 'Sesi kapat' : 'Sesi aç'" (click)="toggleSound()">
+        {{ sound() ? '🔔' : '🔕' }}
+      </button>
+    </div>
+  </div>
+
+  @if (!adv || !set) {
+    <div class="game-stage">
+      <div class="game-intro">
+        <div class="intro-emoji">🤔</div>
+        <h1>Bu oyunu bulamadık</h1>
+        <p>Oyun listesinden yeni bir oyun seçebilirsin.</p>
+        <a routerLink="/oyunlar" class="btn-play">Oyunlara Dön</a>
+      </div>
+    </div>
+  } @else if (!webgl) {
+    <div class="game-stage">
+      <div class="game-intro">
+        <div class="intro-emoji">🖥️</div>
+        <h1>3B oyunlar bu cihazda açılamadı</h1>
+        <p>Tarayıcın 3B grafikleri (WebGL) desteklemiyor. Aynı soruları klasik oyunlarda çözebilirsin.</p>
+        <a routerLink="/oyunlar" class="btn-play">Oyunlara Dön</a>
+      </div>
+    </div>
+  } @else if (phase() === 'done') {
+    @if (outcome(); as o) {
+      <app-game-result [outcome]="o" [reward]="reward()" [backLink]="backLink" (replay)="replay()" />
+    }
+  } @else {
+    <div class="adv-stage" #host>
+      <canvas #cv (click)="canvasClick($event)" [attr.aria-label]="adv.title + ' oyun sahnesi'"></canvas>
+
+      @if (loading()) {
+        <div class="adv-loading">Dünya hazırlanıyor…</div>
+      }
+
+      <div class="adv-hud">
+        <span class="hud-pill">{{ adv.emoji }} {{ adv.title }}</span>
+        @if (phase() !== 'intro') {
+          @if (adv.id === 'kule') {
+            <span class="hud-pill">🏢 {{ floors() }} kat</span>
+          } @else if (adv.id === 'kosu') {
+            <span class="hud-pill">🪙 {{ correct() }}</span>
+          } @else {
+            <span class="hud-pill">🏝️ {{ correct() }}</span>
+          }
+          @if (streak() >= 3) {
+            <span class="hud-pill hud-combo">🔥 {{ streak() }}</span>
+          }
+          <span class="hud-pill">⭐ {{ score() }}</span>
+        }
+      </div>
+
+      @if (bubble(); as b) {
+        <div class="adv-bubble">{{ heroDef().emoji }} {{ b }}</div>
+      }
+
+      @if (phase() === 'intro') {
+        <div class="adv-intro">
+          <h1>{{ adv.emoji }} {{ adv.title }}</h1>
+          <p class="adv-set">{{ set.emoji }} {{ set.title }} · <span>{{ set.description }}</span></p>
+          <p>{{ adv.howTo }}</p>
+          <h2>Kahramanını seç</h2>
+          <div class="adv-heroes" role="radiogroup" aria-label="Kahraman">
+            @for (h of heroes; track h.id) {
+              <button type="button" role="radio" [attr.aria-checked]="hero() === h.id" [class.on]="hero() === h.id" (click)="chooseHero(h.id)">
+                <span class="h-emoji">{{ h.emoji }}</span>
+                <strong>{{ h.name }}</strong>
+                <small>{{ h.tagline }}</small>
+              </button>
+            }
+          </div>
+          <button class="btn-play" type="button" (click)="start()" [disabled]="loading()">▶ {{ heroDef().name }} ile başla</button>
+        </div>
+      } @else if (round(); as r) {
+        @if (phase() !== 'finishing') {
+          <div class="adv-prompt" [class.long]="r.prompt.length > 60">
+            @if (adv.id === 'ada') { <small>Eşini bul:</small> }
+            {{ r.prompt }}
+          </div>
+        }
+      }
+
+      @if (phase() === 'learn' && round(); as r) {
+        <div class="learn-panel adv-learn">
+          <div class="learn-title">💡 Doğru cevap: {{ r.options[r.correct] }}</div>
+          @if (adv.id !== 'ada') { <p>{{ r.explanation }}</p> }
+          <div class="learn-actions">
+            <button class="btn-play small" type="button" (click)="continueAfterLearn()">Anladım, devam →</button>
+          </div>
+        </div>
+      }
+    </div>
+
+    @if (phase() !== 'intro' && phase() !== 'finishing' && round(); as r) {
+      <div class="adv-options" [class.two]="r.options.length === 2">
+        @for (o of r.options; track $index; let i = $index) {
+          <button
+            type="button"
+            class="adv-opt"
+            [class.tf-true]="adv.id === 'kule' && i === 0"
+            [class.tf-false]="adv.id === 'kule' && i === 1"
+            [class.correct]="picked() !== null && phase() !== 'busy' && i === r.correct"
+            [class.wrong]="picked() === i && i !== r.correct && phase() !== 'busy'"
+            [class.chosen]="picked() === i"
+            [disabled]="phase() !== 'playing'"
+            (click)="choose(i)"
+          >
+            <span class="key-hint">{{ i + 1 }}</span>
+            @if (adv.id === 'kule') { {{ i === 0 ? '✅' : '❌' }} }
+            {{ o }}
+          </button>
+        }
+      </div>
+      @if (adv.id !== 'kule') {
+        <p class="adv-tip">İpucu: Sahnedeki {{ adv.id === 'kosu' ? 'kapılara' : 'adalara' }} dokunarak da seçebilirsin.</p>
+      }
+    }
+  }
+</div>

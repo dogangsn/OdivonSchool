@@ -428,7 +428,7 @@ service cloud.firestore {
         isParentOf(resource.data.userId);
       allow create: if isSignedIn() &&
         request.resource.data.userId == request.auth.uid &&
-        request.resource.data.gameType in ['speed', 'quiz', 'match', 'truefalse', 'sort', 'clock', 'numberline', 'fraction', 'reading', 'attention'] &&
+        request.resource.data.gameType in ['speed', 'quiz', 'match', 'truefalse', 'sort', 'clock', 'numberline', 'fraction', 'reading', 'attention', 'adventure'] &&
         request.resource.data.score is int && request.resource.data.score >= 0 &&
         request.resource.data.score <= 100000 &&
         request.resource.data.correct is int && request.resource.data.total is int &&

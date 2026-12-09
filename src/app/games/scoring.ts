@@ -132,6 +132,13 @@ const BADGE_RULES: BadgeRule[] = [
     description: 'Sınıflandır’ı hiç hata yapmadan bitirdin',
     earned: (c) => c.outcome.gameType === 'sort' && c.outcome.total > 0 && c.outcome.mistakes.length === 0,
   },
+  {
+    id: 'macera-kahramani',
+    emoji: '🦸',
+    title: 'Macera Kahramanı',
+    description: 'Bir 3B Macera oyununu hiç hata yapmadan bitirdin',
+    earned: (c) => c.outcome.gameType === 'adventure' && c.outcome.total > 0 && c.outcome.correct === c.outcome.total,
+  },
 ];
 
 export const ALL_BADGES: BadgeDef[] = BADGE_RULES.map(({ earned, ...def }) => def);

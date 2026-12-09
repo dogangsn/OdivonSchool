@@ -338,3 +338,27 @@
     padding: 22px;
   }
 }
+
+// 3B Macera
+.new-pill {
+  display: inline-block; vertical-align: middle; margin-left: 6px; padding: 2px 10px; border-radius: 999px;
+  background: #22c55e; color: #fff; font-size: 0.75rem; font-weight: 800;
+}
+.adv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.adv-card {
+  border-radius: 22px; padding: 16px; color: #fff; display: grid; gap: 12px; align-content: start;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.15);
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  &[data-adv='kule'] { background: linear-gradient(135deg, #f97316, #facc15); }
+  &[data-adv='ada'] { background: linear-gradient(135deg, #0ea5e9, #22c55e); }
+}
+.adv-card-head { display: flex; gap: 12px; align-items: center; }
+.adv-card-head strong { display: block; font-size: 1.25rem; }
+.adv-card-head small { opacity: 0.92; }
+.adv-card-emoji { font-size: 2.6rem; line-height: 1; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2)); }
+.adv-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.adv-chips a {
+  background: rgba(255, 255, 255, 0.92); color: #0f172a; text-decoration: none; font-weight: 700; font-size: 0.85rem;
+  padding: 6px 10px; border-radius: 999px; transition: transform 0.15s;
+  &:hover { transform: translateY(-2px); background: #fff; }
+}

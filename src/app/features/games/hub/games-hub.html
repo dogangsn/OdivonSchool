@@ -42,6 +42,31 @@
   </section>
 
 
+  <section class="game-section adv-section">
+    <div class="section-head">
+      <h2>🦸 3B Macera <span class="new-pill">Yeni</span></h2>
+      <p>Kahramanını seç: {{ heroesLine }}. Koş, kule kur, adadan adaya zıpla!</p>
+    </div>
+    <div class="adv-grid">
+      @for (a of adventures(); track a.id) {
+        <article class="adv-card" [attr.data-adv]="a.id">
+          <div class="adv-card-head">
+            <span class="adv-card-emoji">{{ a.emoji }}</span>
+            <div>
+              <strong>{{ a.title }}</strong>
+              <small>{{ a.pitch }}</small>
+            </div>
+          </div>
+          <div class="adv-chips">
+            @for (s of a.sets; track s.setId) {
+              <a [routerLink]="['/oyun/macera', a.id, s.setId]">{{ s.emoji }} {{ s.title }}</a>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  </section>
+
   <section class="game-section">
     <div class="section-head">
       <h2>⚡ Hız Turu</h2>
