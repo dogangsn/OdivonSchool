@@ -3,6 +3,7 @@ import { MATCH_SETS, matchSetById } from './match-sets';
 import { TRUEFALSE_SETS, statementsForGame, trueFalseSetById, answerLabel } from './truefalse-sets';
 import { CLOCK_PRESETS, ClockTime, clockPresetById, generateClockProblem } from './clock-game';
 import { FRACTION_PRESETS, Fraction, fractionLabel, fractionPresetById, generateFractionProblem } from './fraction-game';
+import { COORD_PRESETS, ENGLISH_WORD_SETS, MOLECULE_PRESETS, coordRounds, moleculeRounds, wordRounds } from './ortaokul-games';
 
 /**
  * 3B Macera oyunları: the same learning content as Hız Turu, Doğru/Yanlış and
@@ -10,10 +11,21 @@ import { FRACTION_PRESETS, Fraction, fractionLabel, fractionPresetById, generate
  * Everything here is plain logic so it can be unit-tested without WebGL.
  */
 
-export type AdventureId = 'kosu' | 'kule' | 'ada' | 'labirent' | 'uzay' | 'pasta' | 'saat';
+export type AdventureId =
+  | 'kosu'
+  | 'kule'
+  | 'ada'
+  | 'labirent'
+  | 'uzay'
+  | 'pasta'
+  | 'saat'
+  | 'lgs'
+  | 'kelime'
+  | 'koordinat'
+  | 'molekul';
 
 /** Adventures whose rounds come from the Firestore question pool (setId = category id). */
-export const POOL_ADVENTURES: AdventureId[] = ['labirent'];
+export const POOL_ADVENTURES: AdventureId[] = ['labirent', 'lgs'];
 
 export interface AdventureDef {
   id: AdventureId;
@@ -24,6 +36,8 @@ export interface AdventureDef {
   /** How to play, shown on the intro screen. */
   howTo: string;
   rounds: number;
+  /** Sınıf range for pool adventures (others follow their sets). */
+  grades?: [number, number];
 }
 
 export const ADVENTURES: AdventureDef[] = [
@@ -81,6 +95,39 @@ export const ADVENTURES: AdventureDef[] = [
     emoji: '🕰️',
     pitch: 'Meydandaki kule saatini oku, kuşları uçur!',
     howTo: 'Kule saatinin akrebine ve yelkovanına bak. Saati doğru okursan kuleden kuşlar havalanır.',
+    rounds: 8,
+  },
+  {
+    id: 'lgs',
+    title: 'LGS Koşusu',
+    emoji: '🏁',
+    pitch: 'Ortaokul konularında hızlı koşu: doğru kapıdan geç, rekor kır!',
+    howTo: 'Soru havuzundan gelen soruyu oku, doğru cevabın kapısını seç. Seriler puanını katlar.',
+    rounds: 10,
+    grades: [5, 8],
+  },
+  {
+    id: 'kelime',
+    title: 'Kelime Labirenti',
+    emoji: '🔤',
+    pitch: 'İngilizce kelimenin kapısını bul, labirentten çık!',
+    howTo: 'Her odada üç kapı var. Kelimenin anlamını taşıyan kapıyı seç. Bazen Türkçeden İngilizceye soracağım.',
+    rounds: 10,
+  },
+  {
+    id: 'koordinat',
+    title: 'Koordinat Avcısı',
+    emoji: '🧭',
+    pitch: 'Koordinat düzleminde hazineyi bul, kahramanını oraya yürüt!',
+    howTo: 'Hazine sandığının yerine bak. Önce x eksenini, sonra y eksenini oku ve doğru sıralı ikiliyi seç.',
+    rounds: 8,
+  },
+  {
+    id: 'molekul',
+    title: 'Molekül Atölyesi',
+    emoji: '⚗️',
+    pitch: 'Dönen molekül modelini incele: formülü ne, element mi bileşik mi?',
+    howTo: 'Beyaz hidrojen, kırmızı oksijen, siyah karbon, mavi azot, yeşil klor. Modeldeki atomları say ve doğru cevabı seç.',
     rounds: 8,
   },
 ];
@@ -178,7 +225,9 @@ export interface AdventureRound {
 export type RoundVisual =
   | { kind: 'clock'; time: ClockTime }
   | { kind: 'cake'; parts: number; filled: number }
-  | { kind: 'cakes'; left: Fraction; right: Fraction };
+  | { kind: 'cakes'; left: Fraction; right: Fraction }
+  | { kind: 'grid'; x: number; y: number }
+  | { kind: 'molecule'; id: string };
 
 /** What the hub needs to list a playable set. */
 export interface AdventureSet {
@@ -192,11 +241,42 @@ export interface AdventureSet {
   grade: number | null;
 }
 
-/** All sets an adventure can be played with for a sınıf (1-4). */
+/** All sets an adventure can be played with for a sınıf (1-8). */
 export function adventureSetsFor(adventure: AdventureId, grade: number): AdventureSet[] {
   switch (adventure) {
     case 'labirent':
+    case 'lgs':
       return []; // pool categories, listed from Firestore
+    case 'kelime':
+      return ENGLISH_WORD_SETS.filter((w) => w.grade === grade).map((w) => ({
+        adventure,
+        setId: w.id,
+        title: w.title,
+        description: `${w.grade}. sınıf İngilizce · ${w.words.length} kelime`,
+        emoji: w.emoji,
+        subject: 'İngilizce',
+        grade: w.grade,
+      }));
+    case 'koordinat':
+      return COORD_PRESETS.filter((p) => p.grades.includes(grade)).map((p) => ({
+        adventure,
+        setId: p.id,
+        title: p.title,
+        description: p.description,
+        emoji: p.emoji,
+        subject: 'Matematik',
+        grade: p.grades.length === 1 ? p.grades[0] : null,
+      }));
+    case 'molekul':
+      return MOLECULE_PRESETS.filter((p) => p.grades.includes(grade)).map((p) => ({
+        adventure,
+        setId: p.id,
+        title: p.title,
+        description: p.description,
+        emoji: p.emoji,
+        subject: 'Fen Bilimleri',
+        grade: p.grades.length === 1 ? p.grades[0] : null,
+      }));
     case 'uzay':
       return SPEED_PRESETS.filter((p) => p.grade === grade && p.grade >= 2).map((p) => ({
         adventure,
@@ -261,7 +341,7 @@ export function adventureSetsFor(adventure: AdventureId, grade: number): Adventu
 }
 
 export function adventureSet(adventure: AdventureId, setId: string): AdventureSet | undefined {
-  for (let g = 1; g <= 4; g++) {
+  for (let g = 1; g <= 8; g++) {
     const hit = adventureSetsFor(adventure, g).find((s) => s.setId === setId);
     if (hit) return hit;
   }
@@ -347,7 +427,14 @@ export function roundsFor(adventure: AdventureId, setId: string, rng: () => numb
     case 'ada':
       return islandRounds(setId, n, rng);
     case 'labirent':
+    case 'lgs':
       return []; // async, see poolRounds
+    case 'kelime':
+      return wordRounds(setId, n, rng);
+    case 'koordinat':
+      return coordRounds(setId, n, rng);
+    case 'molekul':
+      return moleculeRounds(setId, n, rng);
     case 'uzay':
       return runnerRounds(setId, n, rng);
     case 'pasta':
@@ -473,7 +560,7 @@ export function adventureStars(correct: number, total: number): 0 | 1 | 2 | 3 {
 // ------------------------------------------------------------------ Odivon Adası haritası
 
 /** The order of the regions on the Odivon Adası map. */
-export const MAP_ORDER: AdventureId[] = ['kosu', 'ada', 'kule', 'pasta', 'saat', 'uzay'];
+export const MAP_ORDER: AdventureId[] = ['kosu', 'ada', 'kule', 'pasta', 'saat', 'uzay', 'kelime', 'koordinat', 'molekul'];
 export const BEST_STARS_KEY = 'odivon.advStars';
 
 export type BestStars = Partial<Record<AdventureId, number>>;

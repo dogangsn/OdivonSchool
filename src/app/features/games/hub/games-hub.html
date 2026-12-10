@@ -27,8 +27,8 @@
 
   @if (!allowed()) {
     <section class="card review-note older-note">
-      <h3>🎒 Oyunlar ilkokul öğrencileri için</h3>
-      <p>Bu bölümdeki oyunlar 1-4. sınıf konularını içerir. {{ appUser()?.grade ? appUser()!.grade + '. sınıf' : 'Senin seviyen' }} için sana uygun testler seni bekliyor.</p>
+      <h3>🎒 Oyunlar ilkokul ve ortaokul öğrencileri için</h3>
+      <p>Bu bölümdeki oyunlar 1-8. sınıf konularını içerir. {{ appUser()?.grade ? appUser()!.grade + '. sınıf' : 'Senin seviyen' }} için sana uygun testler seni bekliyor.</p>
       <a routerLink="/panel/kategoriler" class="btn primary">Test çözmeye git</a>
     </section>
   } @else {
@@ -68,6 +68,7 @@
     </div>
   </section>
 
+  @if (speedPresets().length) {
   <section class="game-section">
     <div class="section-head">
       <h2>⚡ Hız Turu</h2>
@@ -84,7 +85,9 @@
       }
     </div>
   </section>
+  }
 
+  @if (interactiveGames().length) {
   <section class="game-section">
     <div class="section-head">
       <h2>🧮 Etkileşimli Matematik</h2>
@@ -103,7 +106,9 @@
       }
     </div>
   </section>
+  }
 
+  @if (attentionGames().length) {
   <section class="game-section">
     <div class="section-head">
       <h2>🎯 Dikkat Oyunları</h2>
@@ -120,7 +125,9 @@
       }
     </div>
   </section>
+  }
 
+  @if (readingTexts().length) {
   <section class="game-section">
     <div class="section-head">
       <h2>📖 Sesli Okuma</h2>
@@ -137,7 +144,9 @@
       }
     </div>
   </section>
+  }
 
+  @if (matchSets().length) {
   <section class="game-section">
     <div class="section-head">
       <h2>🧠 Eşleştir</h2>
@@ -156,7 +165,9 @@
       }
     </div>
   </section>
+  }
 
+  @if (trueFalseSets().length) {
   <section class="game-section">
     <div class="section-head">
       <h2>✅ Doğru mu Yanlış mı?</h2>
@@ -175,7 +186,9 @@
       }
     </div>
   </section>
+  }
 
+  @if (sortSets().length) {
   <section class="game-section">
     <div class="section-head">
       <h2>🗂️ Sınıflandır</h2>
@@ -194,6 +207,7 @@
       }
     </div>
   </section>
+  }
 
   <section class="game-section">
     <div class="section-head">

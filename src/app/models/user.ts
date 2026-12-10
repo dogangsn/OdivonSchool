@@ -93,14 +93,14 @@ export function isStudent(user: Pick<AppUser, 'role'> | null | undefined): boole
 }
 
 /** Games (and düellolar) are for ilkokul: sınıf 1-4. */
-export const GAMES_MAX_GRADE = 4;
+export const GAMES_MAX_GRADE = 8;
 
 /** Guests, teachers and ilkokul students see the games; older students don't. */
 export function canPlayGames(user: Pick<AppUser, 'role' | 'grade' | 'gradeLevel'> | null | undefined): boolean {
   if (!user || !isStudent(user)) return true;
   if (user.gradeLevel === 'okuloncesi') return false; // Minik has its own activities (/minik)
   if (user.grade) return user.grade <= GAMES_MAX_GRADE;
-  return !user.gradeLevel || user.gradeLevel === 'ilkokul';
+  return !user.gradeLevel || user.gradeLevel === 'ilkokul' || user.gradeLevel === 'ortaokul';
 }
 
 /** Minik (okul öncesi) student. */

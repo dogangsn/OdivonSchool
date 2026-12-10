@@ -355,6 +355,10 @@
   &[data-adv='uzay'] { background: linear-gradient(135deg, #1e1b4b, #4f46e5); }
   &[data-adv='pasta'] { background: linear-gradient(135deg, #db2777, #f59e0b); }
   &[data-adv='saat'] { background: linear-gradient(135deg, #0e7490, #a16207); }
+  &[data-adv='lgs'] { background: linear-gradient(135deg, #7c3aed, #db2777); }
+  &[data-adv='kelime'] { background: linear-gradient(135deg, #0d9488, #2563eb); }
+  &[data-adv='koordinat'] { background: linear-gradient(135deg, #ca8a04, #16a34a); }
+  &[data-adv='molekul'] { background: linear-gradient(135deg, #9333ea, #0ea5e9); }
 }
 .adv-card-head { display: flex; gap: 12px; align-items: center; }
 .adv-card-head strong { display: block; font-size: 1.25rem; }

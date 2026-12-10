@@ -64,7 +64,7 @@
             <span class="hud-pill">🏢 {{ floors() }} kat</span>
           } @else if (adv.id === 'kosu') {
             <span class="hud-pill">🪙 {{ correct() }}</span>
-          } @else if (adv.id === 'labirent') {
+          } @else if (adv.id === 'labirent' || adv.id === 'kelime') {
             <span class="hud-pill">🚪 {{ correct() }}</span>
           } @else {
             <span class="hud-pill">{{ hudIcon[adv.id] ?? '🏝️' }} {{ correct() }}</span>

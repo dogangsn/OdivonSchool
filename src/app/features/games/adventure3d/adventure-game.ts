@@ -117,7 +117,7 @@ export class AdventureGame implements OnInit, OnDestroy {
   progressPct = computed(() => (this.total() ? (this.index() / this.total()) * 100 : 0));
   /** Kule Ustası: floors built so far. */
   floors = computed(() => this.correct());
-  readonly hudIcon: Partial<Record<string, string>> = { uzay: '📦', pasta: '🎂', saat: '🔔', ada: '🏝️' };
+  readonly hudIcon: Partial<Record<string, string>> = { uzay: '📦', pasta: '🎂', saat: '🔔', ada: '🏝️', lgs: '🏁', koordinat: '💰', molekul: '⚗️' };
 
   /** Teachers and admins can try every hero and costume. */
   private allOpen = computed(() => {

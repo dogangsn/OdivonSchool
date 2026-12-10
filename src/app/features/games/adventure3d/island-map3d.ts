@@ -15,6 +15,9 @@ const SPOTS: [number, number][] = [
   [4.1, 0.6],
   [1.4, -1.4],
   [-2.4, -1.4],
+  [-0.2, -3.8],
+  [3.0, -3.4],
+  [5.2, -1.6],
 ];
 
 const REGION_COLORS: Record<AdventureId, number> = {
@@ -25,10 +28,14 @@ const REGION_COLORS: Record<AdventureId, number> = {
   saat: 0x0e7490,
   uzay: 0x4338ca,
   labirent: 0x16a34a,
+  lgs: 0x7c3aed,
+  kelime: 0x0d9488,
+  koordinat: 0xca8a04,
+  molekul: 0x9333ea,
 };
 
-function mat(color: number) {
-  return new THREE.MeshStandardMaterial({ color, roughness: 0.7, flatShading: true });
+function mat(color: number, flat = true) {
+  return new THREE.MeshStandardMaterial({ color, roughness: 0.7, flatShading: flat });
 }
 
 /** A small landmark that says which game lives in the region. */
@@ -88,6 +95,26 @@ function landmark(id: AdventureId): THREE.Group {
         fin.position.z = Math.cos((i / 3) * Math.PI * 2) * 0.26;
         fin.rotation.y = (i / 3) * Math.PI * 2;
       }
+      break;
+    }
+    case 'kelime': {
+      ['#f43f5e', '#3b82f6', '#22c55e'].forEach((c, i) => {
+        const b = add(new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.42, 0.42), mat(new THREE.Color(c).getHex())), (i - 1) * 0.46, 0.21);
+        b.rotation.y = (i - 1) * 0.3;
+      });
+      add(new THREE.Mesh(new THREE.BoxGeometry(0.42, 0.42, 0.42), mat(0xfacc15)), 0, 0.63);
+      break;
+    }
+    case 'koordinat': {
+      add(new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1.4, 6), mat(0xffffff)), 0, 0.7);
+      add(new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.35, 0.04), mat(0xdc2626)), 0.28, 1.2);
+      add(new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.3, 0.36), mat(0x92400e)), -0.4, 0.15);
+      break;
+    }
+    case 'molekul': {
+      add(new THREE.Mesh(new THREE.SphereGeometry(0.3, 16, 12), mat(0xef4444, false)), 0, 0.75);
+      add(new THREE.Mesh(new THREE.SphereGeometry(0.2, 16, 12), mat(0xf8fafc, false)), -0.42, 0.45);
+      add(new THREE.Mesh(new THREE.SphereGeometry(0.2, 16, 12), mat(0xf8fafc, false)), 0.42, 0.45);
       break;
     }
     default:

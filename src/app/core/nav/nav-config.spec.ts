@@ -27,9 +27,10 @@ describe('nav-config', () => {
     expect(homePath(p)).toBe('/veli');
   });
 
-  it('oyunları yalnızca ilkokul öğrencisine gösterir', () => {
+  it('oyunları ilkokul ve ortaokul öğrencisine gösterir', () => {
     expect(ids(user({ grade: 3, gradeLevel: 'ilkokul' }))).toContain('oyunlar');
-    expect(ids(user({ grade: 7, gradeLevel: 'ortaokul' }))).not.toContain('oyunlar');
+    expect(ids(user({ grade: 7, gradeLevel: 'ortaokul' }))).toContain('oyunlar');
+    expect(ids(user({ grade: 10, gradeLevel: 'lise' }))).not.toContain('oyunlar');
   });
 
   it('okul öncesi çocuğa sade menü verir', () => {

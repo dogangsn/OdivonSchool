@@ -9,7 +9,9 @@ describe('canPlayGames', () => {
   });
 
   it('keeps older students out', () => {
-    expect(canPlayGames({ role: 'student', grade: 5, gradeLevel: 'ortaokul' })).toBeFalse();
+    expect(canPlayGames({ role: 'student', grade: 5, gradeLevel: 'ortaokul' })).toBeTrue();
+    expect(canPlayGames({ role: 'student', grade: 8, gradeLevel: 'ortaokul' })).toBeTrue();
+    expect(canPlayGames({ role: 'student', grade: 9, gradeLevel: 'lise' })).toBeFalse();
     expect(canPlayGames({ role: 'user', grade: 10, gradeLevel: 'lise' })).toBeFalse();
     expect(canPlayGames({ role: 'student', grade: null, gradeLevel: 'kpss' })).toBeFalse();
   });

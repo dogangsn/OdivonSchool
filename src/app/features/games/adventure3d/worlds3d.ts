@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { AdventureId, AdventureRound, CostumeId, HeroId } from '../../../games/adventure3d';
 import { Hero3D, Particles, addLights } from './heroes3d';
+import { ElementSym, MoleculeDef, moleculeById } from '../../../games/ortaokul-games';
 
 /**
  * The three 3D worlds of the Macera oyunları. The Angular component owns the
@@ -1424,6 +1425,282 @@ export class ClockTowerWorld extends AdventureWorld {
   }
 }
 
+// ------------------------------------------------------------------ Koordinat Avcısı
+
+const GRID = 5;
+const CELL = 0.9;
+
+export class CoordWorld extends AdventureWorld {
+  private chest = new THREE.Group();
+  private lid!: THREE.Mesh;
+  private marks: THREE.Object3D[] = [];
+  private point = { x: 0, y: 0 };
+
+  protected build() {
+    const s = this.stage.scene;
+    s.background = new THREE.Color(0xe0f2fe);
+    addLights(s, 10);
+    const ground = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.MeshStandardMaterial({ color: 0x86efac, roughness: 1 }));
+    ground.rotation.x = -Math.PI / 2;
+    ground.position.y = -0.05;
+    ground.receiveShadow = true;
+    s.add(ground);
+    // The plane: a light board with grid lines, x to the right, y away from the camera.
+    const size = GRID * 2 * CELL + 0.8;
+    const board = new THREE.Mesh(new THREE.BoxGeometry(size, 0.1, size), new THREE.MeshStandardMaterial({ color: 0xfefce8 }));
+    board.receiveShadow = true;
+    s.add(board);
+    const lineMat = new THREE.MeshBasicMaterial({ color: 0xcbd5e1 });
+    const axisMat = new THREE.MeshBasicMaterial({ color: 0x0f172a });
+    for (let i = -GRID; i <= GRID; i++) {
+      const axis = i === 0;
+      const w = axis ? 0.07 : 0.025;
+      const v = new THREE.Mesh(new THREE.BoxGeometry(w, 0.02, GRID * 2 * CELL), axis ? axisMat : lineMat);
+      v.position.set(i * CELL, 0.06, 0);
+      const h = new THREE.Mesh(new THREE.BoxGeometry(GRID * 2 * CELL, 0.02, w), axis ? axisMat : lineMat);
+      h.position.set(0, 0.06, -i * CELL);
+      s.add(v, h);
+      if (i !== 0) {
+        const lx = sign(String(i), 0.42, '#ffffff', '#0f172a', 0.7);
+        lx.rotation.x = -Math.PI / 2;
+        lx.position.set(i * CELL, 0.08, 0.28);
+        const ly = sign(String(i), 0.42, '#ffffff', '#0f172a', 0.7);
+        ly.rotation.x = -Math.PI / 2;
+        ly.position.set(-0.32, 0.08, -i * CELL);
+        s.add(lx, ly);
+      }
+    }
+    const xl = sign('x', 0.5, '#dc2626', '#ffffff', 0.6);
+    xl.position.set(GRID * CELL + 0.6, 0.4, 0);
+    const yl = sign('y', 0.5, '#2563eb', '#ffffff', 0.6);
+    yl.position.set(0, 0.4, -GRID * CELL - 0.6);
+    s.add(xl, yl);
+    // Treasure chest.
+    const base = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.36, 0.42), new THREE.MeshStandardMaterial({ color: 0x92400e }));
+    base.position.y = 0.18;
+    base.castShadow = true;
+    this.lid = new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.14, 0.44), new THREE.MeshStandardMaterial({ color: 0xb45309 }));
+    this.lid.position.set(0, 0.43, 0);
+    const band = new THREE.Mesh(new THREE.BoxGeometry(0.64, 0.06, 0.1), new THREE.MeshStandardMaterial({ color: 0xfacc15, metalness: 0.4 }));
+    band.position.y = 0.3;
+    this.chest.add(base, this.lid, band);
+    s.add(this.chest);
+    [[-7.5, -6], [7.5, -6], [-9, -1.5], [9, -1.5], [-3.5, -9], [4, -9]].forEach(([x, z], i) => {
+      const t = tree(1 + (i % 3) * 0.15);
+      t.position.set(x, 0, z);
+      s.add(t);
+    });
+    this.stage.camera.position.set(0, 12.2, 6.4);
+    this.stage.camera.lookAt(0, 0, -1.3);
+  }
+
+  protected placeHero() {
+    this.hero.root.scale.setScalar(0.55);
+    this.hero.root.position.set(0, 0.05, 0);
+    this.stage.scene.add(this.hero.root);
+  }
+
+  private at(x: number, y: number) {
+    return new THREE.Vector3(x * CELL, 0.05, -y * CELL);
+  }
+
+  showRound(round: AdventureRound) {
+    const v = round.visual;
+    if (v?.kind !== 'grid') return;
+    this.point = { x: v.x, y: v.y };
+    this.marks.forEach((m) => this.stage.scene.remove(m));
+    this.marks = [];
+    this.lid.rotation.x = 0;
+    this.lid.position.set(0, 0.43, 0);
+    const p = this.at(v.x, v.y);
+    this.chest.position.set(p.x, 3, p.z);
+    void this.tween(0.5, (k) => (this.chest.position.y = 3 * (1 - ease(k))));
+    this.hero.root.position.copy(this.at(0, 0));
+    this.hero.root.rotation.y = 0;
+    this.hero.setPose('idle');
+  }
+
+  /** Walk along x first, then y, leaving footprints: the ordered pair, step by step. */
+  private async walk() {
+    const { x, y } = this.point;
+    const step = async (to: THREE.Vector3, rotY: number) => {
+      const from = this.hero.root.position.clone();
+      const d = from.distanceTo(to);
+      if (d < 0.01) return;
+      this.hero.root.rotation.y = rotY;
+      this.hero.setPose('run');
+      await this.tween(Math.max(0.3, d * 0.28), (k) => this.hero.root.position.lerpVectors(from, to, k));
+      const dot = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 0.02, 12), new THREE.MeshBasicMaterial({ color: rotY === 0 || rotY === Math.PI ? 0x2563eb : 0xdc2626 }));
+      dot.position.set(to.x, 0.08, to.z);
+      this.stage.scene.add(dot);
+      this.marks.push(dot);
+    };
+    await step(this.at(x, 0), x >= 0 ? Math.PI / 2 : -Math.PI / 2);
+    await step(this.at(x, y), y >= 0 ? Math.PI : 0);
+    this.hero.setPose('idle');
+  }
+
+  async playAnswer(_pick: number, correct: boolean) {
+    if (!correct) {
+      this.hero.setPose('sad');
+      await this.wait(0.6);
+    }
+    await this.walk();
+    // Open the chest.
+    await this.tween(0.4, (k) => {
+      this.lid.rotation.x = -k * 1.2;
+      this.lid.position.set(0, 0.43 + k * 0.12, -k * 0.16);
+    });
+    this.particles.burst(this.chest.position.clone().add(new THREE.Vector3(0, 0.6, 0)), correct ? [0xfacc15, 0xfde047, 0xf59e0b] : [0x94a3b8], correct ? 30 : 8, 4);
+    this.hero.setPose(correct ? 'cheer' : 'idle');
+    await this.wait(0.8);
+  }
+
+  async celebrate() {
+    this.hero.setPose('cheer');
+    this.particles.burst(new THREE.Vector3(0, 1.5, 0), CONFETTI, 60, 7);
+    await this.wait(1);
+  }
+
+  protected tick(_dt: number, t: number) {
+    this.chest.rotation.y = Math.sin(t * 1.5) * 0.08;
+  }
+}
+
+// ------------------------------------------------------------------ Molekül Atölyesi
+
+const ATOM_STYLE: Record<ElementSym, { color: number; r: number }> = {
+  H: { color: 0xf8fafc, r: 0.28 },
+  O: { color: 0xef4444, r: 0.42 },
+  C: { color: 0x1f2937, r: 0.42 },
+  N: { color: 0x3b82f6, r: 0.42 },
+  Cl: { color: 0x22c55e, r: 0.5 },
+};
+
+function moleculeModel(m: MoleculeDef): THREE.Group {
+  const g = new THREE.Group();
+  const pts = m.atoms.map((a) => new THREE.Vector3(...a.p));
+  m.atoms.forEach((a, i) => {
+    const st = ATOM_STYLE[a.el];
+    const ball = new THREE.Mesh(new THREE.SphereGeometry(st.r, 28, 20), new THREE.MeshStandardMaterial({ color: st.color, roughness: 0.35, metalness: 0.05 }));
+    ball.position.copy(pts[i]);
+    ball.castShadow = true;
+    g.add(ball);
+  });
+  const stick = new THREE.MeshStandardMaterial({ color: 0xcbd5e1, roughness: 0.5 });
+  for (const [a, b, order = 1] of m.bonds) {
+    const from = pts[a];
+    const to = pts[b];
+    const dir = to.clone().sub(from);
+    const len = dir.length();
+    const mid = from.clone().add(to).multiplyScalar(0.5);
+    const side = new THREE.Vector3(0, 0, 1).cross(dir).normalize().multiplyScalar(0.12);
+    for (let k = 0; k < order; k++) {
+      const off = side.clone().multiplyScalar(k - (order - 1) / 2);
+      const c = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, len, 10), stick);
+      c.position.copy(mid).add(off);
+      c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.clone().normalize());
+      g.add(c);
+    }
+  }
+  return g;
+}
+
+export class MoleculeWorld extends AdventureWorld {
+  private model: THREE.Group | null = null;
+  private holder = new THREE.Group();
+  private ring!: THREE.Mesh;
+  private spin = 0.6;
+
+  protected build() {
+    const s = this.stage.scene;
+    s.background = new THREE.Color(0xeef2ff);
+    addLights(s, 10);
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshStandardMaterial({ color: 0xe2e8f0 }));
+    floor.rotation.x = -Math.PI / 2;
+    floor.receiveShadow = true;
+    s.add(floor);
+    const wall = new THREE.Mesh(new THREE.PlaneGeometry(40, 14), new THREE.MeshStandardMaterial({ color: 0xc7d2fe }));
+    wall.position.set(0, 7, -6);
+    s.add(wall);
+    // Lab bench with flasks.
+    const bench = new THREE.Mesh(new THREE.BoxGeometry(9, 1, 2), new THREE.MeshStandardMaterial({ color: 0xf8fafc }));
+    bench.position.set(0, 0.5, -3.6);
+    bench.castShadow = bench.receiveShadow = true;
+    s.add(bench);
+    const flaskColors = [0x22c55e, 0x3b82f6, 0xf472b6, 0xfacc15];
+    flaskColors.forEach((c, i) => {
+      const f = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.35, 0.7, 14), new THREE.MeshStandardMaterial({ color: c, transparent: true, opacity: 0.75 }));
+      f.position.set(-3.6 + i * 0.6 + (i > 1 ? 5.4 : 0), 1.35, -3.6);
+      s.add(f);
+    });
+    // Glowing pedestal where the model floats.
+    const ped = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 1.1, 0.5, 32), new THREE.MeshStandardMaterial({ color: 0x334155 }));
+    ped.position.set(0, 0.25, -0.6);
+    ped.castShadow = true;
+    this.ring = new THREE.Mesh(new THREE.TorusGeometry(0.85, 0.05, 8, 48), new THREE.MeshBasicMaterial({ color: 0x38bdf8 }));
+    this.ring.rotation.x = Math.PI / 2;
+    this.ring.position.set(0, 0.52, -0.6);
+    s.add(ped, this.ring);
+    this.holder.position.set(0, 2.1, -0.6);
+    s.add(this.holder);
+    this.stage.camera.position.set(0, 3.4, 6.2);
+    this.stage.camera.lookAt(0, 1.7, -0.6);
+  }
+
+  protected placeHero() {
+    this.hero.root.position.set(2.7, 0, 0.4);
+    this.hero.root.rotation.y = -0.6;
+    this.stage.scene.add(this.hero.root);
+  }
+
+  showRound(round: AdventureRound) {
+    const v = round.visual;
+    if (v?.kind !== 'molecule') return;
+    const m = moleculeById(v.id);
+    if (this.model) this.holder.remove(this.model);
+    this.model = m ? moleculeModel(m) : null;
+    if (!this.model) return;
+    this.model.scale.setScalar(0.01);
+    this.holder.add(this.model);
+    const model = this.model;
+    void this.tween(0.5, (k) => model.scale.setScalar(Math.max(0.01, ease(k) * 1.6)));
+    this.spin = 0.6;
+  }
+
+  async playAnswer(_pick: number, correct: boolean) {
+    if (correct) {
+      this.hero.setPose('cheer');
+      this.spin = 6;
+      (this.ring.material as THREE.MeshBasicMaterial).color.set(0x22c55e);
+      this.particles.burst(new THREE.Vector3(0, 2.2, -0.6), CONFETTI, 30, 5);
+      await this.wait(1);
+    } else {
+      this.hero.setPose('sad');
+      (this.ring.material as THREE.MeshBasicMaterial).color.set(0xef4444);
+      const y0 = this.holder.position.x;
+      await this.tween(0.6, (k) => (this.holder.position.x = y0 + Math.sin(k * Math.PI * 6) * 0.15 * (1 - k)));
+      await this.wait(0.4);
+    }
+    (this.ring.material as THREE.MeshBasicMaterial).color.set(0x38bdf8);
+    this.spin = 0.6;
+    this.hero.setPose('idle');
+  }
+
+  async celebrate() {
+    this.hero.setPose('cheer');
+    this.particles.burst(new THREE.Vector3(0, 2.2, -0.6), CONFETTI, 60, 7);
+    this.spin = 4;
+    await this.wait(1);
+  }
+
+  protected tick(dt: number, t: number) {
+    this.holder.rotation.y += dt * this.spin;
+    this.holder.rotation.x = Math.sin(t * 0.7) * 0.25;
+    this.holder.position.y = 2.35 + Math.sin(t * 1.6) * 0.06;
+  }
+}
+
 const WORLDS: Record<AdventureId, new (c: HTMLCanvasElement, h: HTMLElement, hero: HeroId, costume: CostumeId) => AdventureWorld> = {
   kosu: RunnerWorld,
   kule: TowerWorld,
@@ -1432,6 +1709,10 @@ const WORLDS: Record<AdventureId, new (c: HTMLCanvasElement, h: HTMLElement, her
   uzay: SpaceWorld,
   pasta: BakeryWorld,
   saat: ClockTowerWorld,
+  lgs: RunnerWorld,
+  kelime: MazeWorld,
+  koordinat: CoordWorld,
+  molekul: MoleculeWorld,
 };
 
 export function createWorld(id: AdventureId, canvas: HTMLCanvasElement, host: HTMLElement, hero: HeroId, costume: CostumeId = 'yok'): AdventureWorld {

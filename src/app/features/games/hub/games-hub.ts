@@ -16,7 +16,7 @@ import { FRACTION_PRESETS } from '../../../games/fraction-game';
 import { readingTextsForGrade } from '../../../games/reading-texts';
 import { LISTEN_PRESETS, RADAR_PRESETS } from '../../../games/attention';
 import { ALL_BADGES, levelForXp, levelProgress } from '../../../games/scoring';
-import { ADVENTURES, HEROES, adventureSetsFor } from '../../../games/adventure3d';
+import { ADVENTURES, HEROES, POOL_ADVENTURES, adventureSetsFor } from '../../../games/adventure3d';
 
 const MIN_QUIZ_QUESTIONS = 3;
 const DEFAULT_GRADE = 3;
@@ -75,10 +75,10 @@ export class GamesHub {
   /** 3B Macera: each adventure with the sets it can be played with for this sınıf. */
   readonly heroesLine = HEROES.map((h) => `${h.emoji} ${h.name}`).join(', ');
   adventures = computed(() =>
-    ADVENTURES.map((a) => ({
+    ADVENTURES.filter((a) => !a.grades || (this.gameGrade() >= a.grades[0] && this.gameGrade() <= a.grades[1])).map((a) => ({
       ...a,
       sets:
-        a.id === 'labirent'
+        POOL_ADVENTURES.includes(a.id)
           ? this.quizGroups()
               .flatMap((g) => g.categories)
               .map((c) => ({ setId: c.id, title: c.topic, emoji: '📚', subject: c.subject }))

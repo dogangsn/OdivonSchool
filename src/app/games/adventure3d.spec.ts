@@ -31,7 +31,7 @@ function seeded(seed = 7): () => number {
 
 describe('3B Macera', () => {
   it('has three adventures and four heroes', () => {
-    expect(ADVENTURES.map((a) => a.id)).toEqual(['kosu', 'kule', 'ada', 'labirent', 'uzay', 'pasta', 'saat']);
+    expect(ADVENTURES.map((a) => a.id)).toEqual(['kosu', 'kule', 'ada', 'labirent', 'uzay', 'pasta', 'saat', 'lgs', 'kelime', 'koordinat', 'molekul']);
     expect(HEROES.length).toBe(8);
     expect(HEROES.filter((h) => h.level === 1).length).toBe(4);
     expect(heroById('yok').id).toBe('odi');
