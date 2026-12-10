@@ -9,7 +9,7 @@ import { Hero3D, Particles, addLights } from './heroes3d';
 
 // ------------------------------------------------------------------ stage
 
-class GameStage {
+export class GameStage {
   readonly renderer: THREE.WebGLRenderer;
   readonly scene = new THREE.Scene();
   readonly camera = new THREE.PerspectiveCamera(50, 1, 0.1, 400);
@@ -86,7 +86,7 @@ class GameStage {
 
 // ------------------------------------------------------------------ helpers
 
-const ease = (p: number) => (p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2);
+export const ease = (p: number) => (p < 0.5 ? 2 * p * p : 1 - Math.pow(-2 * p + 2, 2) / 2);
 
 /** A sign: rounded board with big text, drawn on a canvas. */
 function signTexture(text: string, bg: string, fg: string): { tex: THREE.CanvasTexture; aspect: number } {
@@ -122,7 +122,7 @@ function signTexture(text: string, bg: string, fg: string): { tex: THREE.CanvasT
   return { tex, aspect: w / h };
 }
 
-function sign(text: string, height: number, bg = '#ffffff', fg = '#1e293b', maxWidth = 3): THREE.Mesh {
+export function sign(text: string, height: number, bg = '#ffffff', fg = '#1e293b', maxWidth = 3): THREE.Mesh {
   const { tex, aspect } = signTexture(text, bg, fg);
   let h = height;
   let w = h * aspect;
@@ -134,7 +134,7 @@ function sign(text: string, height: number, bg = '#ffffff', fg = '#1e293b', maxW
   return m;
 }
 
-function tree(scale = 1, color = 0x16a34a): THREE.Group {
+export function tree(scale = 1, color = 0x16a34a): THREE.Group {
   const g = new THREE.Group();
   const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.16, 0.8, 8), new THREE.MeshStandardMaterial({ color: 0x92400e }));
   trunk.position.y = 0.4;
@@ -151,7 +151,7 @@ function tree(scale = 1, color = 0x16a34a): THREE.Group {
   return g;
 }
 
-function cloud(): THREE.Group {
+export function cloud(): THREE.Group {
   const g = new THREE.Group();
   const m = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 1, flatShading: true });
   for (let i = 0; i < 5; i++) {
@@ -169,7 +169,7 @@ interface Tween {
   done: () => void;
 }
 
-const CONFETTI = [0xfbbf24, 0x34d399, 0x38bdf8, 0xfb7185, 0xa78bfa];
+export const CONFETTI = [0xfbbf24, 0x34d399, 0x38bdf8, 0xfb7185, 0xa78bfa];
 
 // ------------------------------------------------------------------ base
 
@@ -956,11 +956,482 @@ export class MazeWorld extends AdventureWorld {
   }
 }
 
+// ------------------------------------------------------------------ Uzay Kargo
+
+const PLANET_X = [-3.4, 0, 3.4];
+const PLANET_COLORS = [0xf97316, 0x38bdf8, 0xa78bfa, 0x34d399, 0xf472b6, 0xfacc15];
+
+export class SpaceWorld extends AdventureWorld {
+  private rocket = new THREE.Group();
+  private flame!: THREE.Mesh;
+  private stars!: THREE.Points;
+  private planets: THREE.Group[] = [];
+  private home = new THREE.Vector3(0, 0, 2);
+  private crate: THREE.Mesh | null = null;
+
+  protected build() {
+    const s = this.stage.scene;
+    s.background = new THREE.Color(0x0b1026);
+    s.add(new THREE.HemisphereLight(0xc7d2fe, 0x1e1b4b, 1.6));
+    const sun = new THREE.DirectionalLight(0xffffff, 2);
+    sun.position.set(5, 8, 6);
+    s.add(sun);
+    const pos = new Float32Array(1500 * 3);
+    for (let i = 0; i < 1500; i++) {
+      pos[i * 3] = (Math.random() - 0.5) * 120;
+      pos[i * 3 + 1] = (Math.random() - 0.5) * 70;
+      pos[i * 3 + 2] = -Math.random() * 120 + 10;
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    this.stars = new THREE.Points(g, new THREE.PointsMaterial({ color: 0xffffff, size: 0.18 }));
+    s.add(this.stars);
+    // Rocket: body, nose, fins, window, flame.
+    const white = new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.4 });
+    const red = new THREE.MeshStandardMaterial({ color: 0xef4444 });
+    const body = new THREE.Mesh(new THREE.CylinderGeometry(0.55, 0.65, 1.6, 20), white);
+    body.rotation.x = Math.PI / 2;
+    const nose = new THREE.Mesh(new THREE.ConeGeometry(0.55, 0.9, 20), red);
+    nose.rotation.x = -Math.PI / 2;
+    nose.position.z = -1.25;
+    const win = new THREE.Mesh(new THREE.CircleGeometry(0.22, 16), new THREE.MeshStandardMaterial({ color: 0x38bdf8, emissive: 0x0ea5e9, emissiveIntensity: 0.5 }));
+    win.position.set(0, 0.56, -0.3);
+    win.rotation.x = -Math.PI / 2;
+    this.rocket.add(body, nose, win);
+    for (let i = 0; i < 3; i++) {
+      const fin = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.6, 0.6), red);
+      const a = (i / 3) * Math.PI * 2 + Math.PI / 2;
+      fin.position.set(Math.cos(a) * 0.65, Math.sin(a) * 0.65, 0.6);
+      fin.rotation.z = a - Math.PI / 2;
+      this.rocket.add(fin);
+    }
+    this.flame = new THREE.Mesh(new THREE.ConeGeometry(0.4, 1.1, 16), new THREE.MeshBasicMaterial({ color: 0xfb923c, transparent: true, opacity: 0.85 }));
+    this.flame.rotation.x = -Math.PI / 2;
+    this.flame.position.z = 1.35;
+    this.rocket.add(this.flame);
+    this.rocket.position.copy(this.home);
+    s.add(this.rocket);
+    this.stage.camera.position.set(0, 3.6, 8.5);
+    this.stage.camera.lookAt(0, 0.6, -4);
+  }
+
+  protected placeHero() {
+    // The hero rides on top of the rocket.
+    this.hero.root.scale.setScalar(0.7);
+    this.hero.root.position.set(0, 0.45, -0.1);
+    this.hero.root.rotation.y = Math.PI;
+    this.rocket.add(this.hero.root);
+  }
+
+  showRound(round: AdventureRound, index: number) {
+    this.planets.forEach((p) => this.stage.scene.remove(p));
+    this.planets = [];
+    this.pickables = [];
+    round.options.forEach((text, i) => {
+      const g = new THREE.Group();
+      const color = PLANET_COLORS[(index + i * 2) % PLANET_COLORS.length];
+      const ball = new THREE.Mesh(new THREE.SphereGeometry(1.1, 28, 20), new THREE.MeshStandardMaterial({ color, roughness: 0.6, flatShading: true }));
+      g.add(ball);
+      if ((index + i) % 2 === 0) {
+        const ring = new THREE.Mesh(new THREE.TorusGeometry(1.6, 0.08, 8, 40), new THREE.MeshStandardMaterial({ color: 0xfde68a }));
+        ring.rotation.x = Math.PI / 2.4;
+        g.add(ring);
+      }
+      const board = sign(text, 0.8, '#ffffff', '#0f172a', 2.6);
+      board.position.set(0, 1.85, 0);
+      g.add(board);
+      g.position.set(PLANET_X[i], 0.4, -40);
+      g.userData['option'] = i;
+      g.userData['ball'] = ball;
+      this.planets.push(g);
+      this.pickables.push(g);
+      this.stage.scene.add(g);
+      const z0 = -40;
+      void this.tween(1 + i * 0.15, (p) => (g.position.z = z0 + (z0 * -1 - 9) * ease(p)));
+    });
+  }
+
+  async playAnswer(pick: number, correct: boolean, correctIndex: number) {
+    this.pickables = [];
+    const fly = async (i: number) => {
+      const p = this.planets[i].position;
+      const from = this.rocket.position.clone();
+      const to = new THREE.Vector3(p.x, p.y + 1.25, p.z + 1.7);
+      this.hero.setPose('jump');
+      await this.tween(0.8, (k) => {
+        this.rocket.position.lerpVectors(from, to, ease(k));
+        this.rocket.rotation.z = Math.sin(k * Math.PI) * (from.x - to.x) * 0.12;
+      });
+      this.hero.setPose('idle');
+    };
+    await fly(pick);
+    if (correct) {
+      (this.planets[pick].userData['ball'].material as THREE.MeshStandardMaterial).emissive.set(0x166534);
+      this.dropCrate(this.planets[pick].position);
+      this.particles.burst(this.planets[pick].position.clone().add(new THREE.Vector3(0, 1.2, 0)), CONFETTI, 30, 5);
+      this.hero.setPose('cheer');
+      await this.wait(0.9);
+    } else {
+      (this.planets[pick].userData['ball'].material as THREE.MeshStandardMaterial).emissive.set(0x7f1d1d);
+      this.hero.setPose('fall');
+      const r0 = this.rocket.position.clone();
+      await this.tween(0.5, (k) => (this.rocket.position.x = r0.x + Math.sin(k * Math.PI * 6) * 0.25 * (1 - k)));
+      this.hero.setPose('sad');
+      await this.wait(0.3);
+      await fly(correctIndex);
+      this.dropCrate(this.planets[correctIndex].position);
+      await this.wait(0.5);
+    }
+    // Back to the start, planets drift away.
+    const from = this.rocket.position.clone();
+    const planets = this.planets;
+    await this.tween(0.7, (k) => {
+      this.rocket.position.lerpVectors(from, this.home, ease(k));
+      this.rocket.rotation.z = 0;
+      planets.forEach((p) => (p.position.z -= 0.6));
+    });
+    this.hero.setPose('idle');
+  }
+
+  private dropCrate(at: THREE.Vector3) {
+    if (this.crate) this.stage.scene.remove(this.crate);
+    const crate = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.5, 0.5), new THREE.MeshStandardMaterial({ color: 0xd97706 }));
+    crate.position.set(at.x, at.y + 1.6, at.z + 1);
+    this.stage.scene.add(crate);
+    this.crate = crate;
+    const y0 = crate.position.y;
+    void this.tween(0.5, (k) => (crate.position.y = y0 - 0.5 * k, crate.position.z = at.z + 1 - k * 0.4));
+  }
+
+  async celebrate() {
+    this.hero.setPose('cheer');
+    const from = this.rocket.position.clone();
+    this.particles.burst(new THREE.Vector3(0, 2, 0), CONFETTI, 60, 7);
+    await this.tween(1, (k) => this.rocket.position.set(from.x, from.y + Math.sin(k * Math.PI) * 1.2, from.z));
+  }
+
+  protected tick(dt: number, t: number) {
+    this.stars.position.z = (t * 6) % 40;
+    const f = 0.85 + Math.sin(t * 30) * 0.15;
+    this.flame.scale.set(f, f * (1 + Math.sin(t * 22) * 0.1), f);
+    this.rocket.position.y = this.rocket.position.y + Math.sin(t * 2.4) * 0.002;
+    for (const p of this.planets) p.rotation.y += dt * 0.3;
+  }
+}
+
+// ------------------------------------------------------------------ Kesir Pastanesi
+
+export function cake(parts: number, filled: number, radius = 1.3): THREE.Group {
+  const g = new THREE.Group();
+  const plate = new THREE.Mesh(new THREE.CylinderGeometry(radius * 1.25, radius * 1.25, 0.08, 40), new THREE.MeshStandardMaterial({ color: 0xffffff }));
+  g.add(plate);
+  const sponge = new THREE.MeshStandardMaterial({ color: 0xfde68a, roughness: 0.8 });
+  const straw = new THREE.MeshStandardMaterial({ color: 0xf472b6, roughness: 0.5 });
+  const cream = new THREE.MeshStandardMaterial({ color: 0xfff7ed, roughness: 0.6 });
+  const step = (Math.PI * 2) / parts;
+  const gap = parts > 1 ? 0.035 : 0;
+  for (let i = 0; i < parts; i++) {
+    const slice = new THREE.Group();
+    const a0 = i * step + gap / 2;
+    const geo = new THREE.CylinderGeometry(radius, radius, 0.6, Math.max(6, Math.round(48 / parts)), 1, false, a0, step - gap);
+    const body = new THREE.Mesh(geo, sponge);
+    body.position.y = 0.34;
+    body.castShadow = true;
+    slice.add(body);
+    const top = new THREE.Mesh(new THREE.CylinderGeometry(radius, radius, 0.14, Math.max(6, Math.round(48 / parts)), 1, false, a0, step - gap), i < filled ? straw : cream);
+    top.position.y = 0.71;
+    slice.add(top);
+    if (i < filled) {
+      const mid = a0 + (step - gap) / 2;
+      const berry = new THREE.Mesh(new THREE.SphereGeometry(0.12, 10, 8), new THREE.MeshStandardMaterial({ color: 0xdc2626 }));
+      berry.position.set(Math.sin(mid) * radius * 0.65, 0.84, Math.cos(mid) * radius * 0.65);
+      slice.add(berry);
+    }
+    // Pull each slice out a little so the cuts read clearly.
+    const mid = a0 + (step - gap) / 2;
+    slice.position.set(Math.sin(mid) * 0.04, 0, Math.cos(mid) * 0.04);
+    g.add(slice);
+  }
+  return g;
+}
+
+export class BakeryWorld extends AdventureWorld {
+  private cakes: THREE.Object3D[] = [];
+  private table = new THREE.Group();
+
+  protected build() {
+    const s = this.stage.scene;
+    s.background = new THREE.Color(0xfff1f2);
+    addLights(s, 8);
+    const floor = new THREE.Mesh(new THREE.PlaneGeometry(40, 40), new THREE.MeshStandardMaterial({ color: 0xfde2e4 }));
+    floor.rotation.x = -Math.PI / 2;
+    floor.receiveShadow = true;
+    s.add(floor);
+    const wall = new THREE.Mesh(new THREE.PlaneGeometry(40, 14), new THREE.MeshStandardMaterial({ color: 0xfecdd3 }));
+    wall.position.set(0, 7, -6);
+    s.add(wall);
+    // Striped awning.
+    for (let i = 0; i < 10; i++) {
+      const stripe = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.12, 2), new THREE.MeshStandardMaterial({ color: i % 2 ? 0xffffff : 0xf43f5e }));
+      stripe.position.set(-5.4 + i * 1.2, 5.2, -5);
+      stripe.rotation.x = 0.35;
+      s.add(stripe);
+    }
+    const shop = sign('Odivon Pastanesi', 0.9, '#f43f5e', '#ffffff', 6);
+    shop.position.set(0, 0.55, 1.43);
+    const top = new THREE.Mesh(new THREE.BoxGeometry(8, 0.25, 3), new THREE.MeshStandardMaterial({ color: 0xffffff }));
+    top.position.y = 1.2;
+    top.castShadow = top.receiveShadow = true;
+    const front = new THREE.Mesh(new THREE.BoxGeometry(8, 1.1, 2.8), new THREE.MeshStandardMaterial({ color: 0xfbcfe8 }));
+    front.position.y = 0.55;
+    front.receiveShadow = true;
+    this.table.add(top, front, shop);
+    this.table.position.z = -1;
+    s.add(this.table);
+    this.stage.camera.position.set(0, 4.6, 6.2);
+    this.stage.camera.lookAt(0, 1.3, -1);
+  }
+
+  protected placeHero() {
+    this.hero.root.position.set(3.2, 1.33, -1.2);
+    this.hero.root.rotation.y = -0.5;
+    this.stage.scene.add(this.hero.root);
+  }
+
+  showRound(round: AdventureRound) {
+    this.cakes.forEach((c) => this.stage.scene.remove(c));
+    this.cakes = [];
+    const v = round.visual;
+    const add = (c: THREE.Group, x: number) => {
+      c.position.set(x, 1.33, -1);
+      c.scale.setScalar(0.01);
+      this.stage.scene.add(c);
+      this.cakes.push(c);
+      void this.tween(0.45, (k) => c.scale.setScalar(Math.max(0.01, ease(k))));
+    };
+    if (v?.kind === 'cake') add(cake(v.parts, v.filled), -0.4);
+    else if (v?.kind === 'cakes') {
+      add(cake(v.left.d, v.left.n, 1.05), -2);
+      add(cake(v.right.d, v.right.n, 1.05), 1.3);
+      // Labels stay still on the table edge while the cakes turn.
+      const label = (text: string, x: number) => {
+        const l = sign(text, 0.55, '#ffffff', '#0f172a', 1.5);
+        l.position.set(x, 1.62, 0.4);
+        l.userData['label'] = true;
+        this.stage.scene.add(l);
+        this.cakes.push(l);
+      };
+      label(`${v.left.n}/${v.left.d}`, -2);
+      label(`${v.right.n}/${v.right.d}`, 1.3);
+    }
+  }
+
+  async playAnswer(_: number, correct: boolean) {
+    const c = this.cakes[0];
+    if (correct) {
+      this.hero.setPose('cheer');
+      this.particles.burst(new THREE.Vector3(-0.4, 2.4, -1), CONFETTI, 30, 5);
+      // Candles pop up.
+      for (const k of this.cakes.filter((x) => !x.userData['label'])) {
+        for (let i = 0; i < 3; i++) {
+          const candle = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.4, 8), new THREE.MeshStandardMaterial({ color: [0x60a5fa, 0xfacc15, 0x34d399][i] }));
+          candle.position.set((i - 1) * 0.35, 1, 0);
+          const fire = new THREE.Mesh(new THREE.SphereGeometry(0.06, 8, 6), new THREE.MeshBasicMaterial({ color: 0xfb923c }));
+          fire.position.y = 0.25;
+          candle.add(fire);
+          k.add(candle);
+        }
+      }
+      await this.tween(0.9, (k) => this.cakes.forEach((x) => !x.userData['label'] && (x.rotation.y = k * Math.PI * 2)));
+    } else {
+      this.hero.setPose('sad');
+      await this.tween(0.8, (k) => c && (c.position.y = 1.33 + Math.abs(Math.sin(k * Math.PI * 3)) * 0.15));
+    }
+    this.hero.setPose('idle');
+  }
+
+  async celebrate() {
+    this.hero.setPose('cheer');
+    this.particles.burst(new THREE.Vector3(0, 2.6, -1), CONFETTI, 60, 7);
+    await this.wait(1);
+  }
+
+  protected tick(dt: number) {
+    for (const c of this.cakes) if (!c.userData['label']) c.rotation.y += dt * 0.15;
+  }
+}
+
+// ------------------------------------------------------------------ Saat Kulesi
+
+export class ClockTowerWorld extends AdventureWorld {
+  private hourHand = new THREE.Group();
+  private minuteHand = new THREE.Group();
+  private target = { h: 0, m: 0 };
+  private birds: THREE.Group[] = [];
+
+  protected build() {
+    const s = this.stage.scene;
+    s.background = new THREE.Color(0xdbeafe);
+    addLights(s, 12);
+    const ground = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.MeshStandardMaterial({ color: 0xd6d3d1 }));
+    ground.rotation.x = -Math.PI / 2;
+    ground.receiveShadow = true;
+    s.add(ground);
+    // Cobblestone square ring of grass and trees.
+    [[-6, -3], [6, -3], [-7, 2], [7, 2]].forEach(([x, z], i) => {
+      const t = tree(1 + (i % 2) * 0.3);
+      t.position.set(x, 0, z);
+      s.add(t);
+    });
+    const stone = new THREE.MeshStandardMaterial({ color: 0xfde68a, roughness: 0.8 });
+    const roofM = new THREE.MeshStandardMaterial({ color: 0x1d4ed8, flatShading: true });
+    const tower = new THREE.Mesh(new THREE.BoxGeometry(3, 8, 3), stone);
+    tower.position.set(0, 4, -4);
+    tower.castShadow = tower.receiveShadow = true;
+    s.add(tower);
+    const roof = new THREE.Mesh(new THREE.ConeGeometry(2.4, 2.4, 4), roofM);
+    roof.position.set(0, 9.2, -4);
+    roof.rotation.y = Math.PI / 4;
+    s.add(roof);
+    // Clock face drawn on a canvas.
+    const c = document.createElement('canvas');
+    c.width = c.height = 512;
+    const ctx = c.getContext('2d')!;
+    ctx.fillStyle = '#fffbeb';
+    ctx.beginPath();
+    ctx.arc(256, 256, 250, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.lineWidth = 16;
+    ctx.strokeStyle = '#92400e';
+    ctx.stroke();
+    ctx.fillStyle = '#1e293b';
+    ctx.font = '800 64px Lexend, system-ui, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    for (let i = 1; i <= 12; i++) {
+      const a = (i / 12) * Math.PI * 2;
+      ctx.fillText(String(i), 256 + Math.sin(a) * 190, 256 - Math.cos(a) * 190);
+    }
+    for (let i = 0; i < 60; i++) {
+      const a = (i / 60) * Math.PI * 2;
+      const r1 = i % 5 ? 232 : 222;
+      ctx.lineWidth = i % 5 ? 3 : 7;
+      ctx.beginPath();
+      ctx.moveTo(256 + Math.sin(a) * r1, 256 - Math.cos(a) * r1);
+      ctx.lineTo(256 + Math.sin(a) * 244, 256 - Math.cos(a) * 244);
+      ctx.stroke();
+    }
+    const tex = new THREE.CanvasTexture(c);
+    tex.colorSpace = THREE.SRGBColorSpace;
+    const face = new THREE.Mesh(new THREE.CircleGeometry(1.3, 48), new THREE.MeshBasicMaterial({ map: tex }));
+    face.position.set(0, 6, -2.48);
+    s.add(face);
+    const handMat = new THREE.MeshStandardMaterial({ color: 0x0f172a });
+    const hh = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.7, 0.04), handMat);
+    hh.position.y = 0.3;
+    this.hourHand.add(hh);
+    const mh = new THREE.Mesh(new THREE.BoxGeometry(0.08, 1.05, 0.04), new THREE.MeshStandardMaterial({ color: 0xdc2626 }));
+    mh.position.y = 0.48;
+    this.minuteHand.add(mh);
+    this.hourHand.position.set(0, 6, -2.44);
+    this.minuteHand.position.set(0, 6, -2.42);
+    const pin = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 0.06, 12), new THREE.MeshStandardMaterial({ color: 0xfacc15 }));
+    pin.rotation.x = Math.PI / 2;
+    pin.position.set(0, 6, -2.38);
+    s.add(this.hourHand, this.minuteHand, pin);
+    // A door and two windows.
+    const door = new THREE.Mesh(new THREE.BoxGeometry(1.1, 1.8, 0.1), new THREE.MeshStandardMaterial({ color: 0x92400e }));
+    door.position.set(0, 0.9, -2.48);
+    s.add(door);
+    this.stage.camera.position.set(0, 4.4, 8.8);
+    this.stage.camera.lookAt(0, 5.1, -3);
+  }
+
+  protected placeHero() {
+    this.hero.root.position.set(-2.6, 0, 0.6);
+    this.hero.root.rotation.y = 0.4;
+    this.stage.scene.add(this.hero.root);
+  }
+
+  showRound(round: AdventureRound) {
+    if (round.visual?.kind !== 'clock') return;
+    const t = round.visual.time;
+    const m = t.minute;
+    const h = (t.hour % 12) + m / 60;
+    // Hands sweep forward to the new time.
+    const fromH = this.target.h;
+    const fromM = this.target.m;
+    let toM = (m / 60) * Math.PI * 2;
+    let toH = (h / 12) * Math.PI * 2;
+    while (toM < fromM) toM += Math.PI * 2;
+    while (toH < fromH) toH += Math.PI * 2;
+    this.target = { h: toH, m: toM };
+    void this.tween(0.9, (k) => {
+      this.minuteHand.rotation.z = -(fromM + (toM - fromM) * ease(k));
+      this.hourHand.rotation.z = -(fromH + (toH - fromH) * ease(k));
+    });
+    this.hero.root.rotation.y = 0.4;
+  }
+
+  async playAnswer(_: number, correct: boolean) {
+    if (correct) {
+      this.hero.setPose('cheer');
+      this.releaseBirds();
+      await this.wait(1);
+    } else {
+      this.hero.setPose('sad');
+      await this.wait(0.9);
+    }
+    this.hero.setPose('idle');
+  }
+
+  private releaseBirds() {
+    for (let i = 0; i < 5; i++) {
+      const b = new THREE.Group();
+      const body = new THREE.Mesh(new THREE.SphereGeometry(0.16, 10, 8), new THREE.MeshStandardMaterial({ color: 0xffffff }));
+      b.add(body);
+      [-1, 1].forEach((sd) => {
+        const w = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.03, 0.18), new THREE.MeshStandardMaterial({ color: 0xe2e8f0 }));
+        w.position.x = sd * 0.25;
+        b.add(w);
+      });
+      b.position.set((i - 2) * 0.5, 8.2, -2.5);
+      b.userData['v'] = new THREE.Vector3((i - 2) * 1.2, 1.5 + Math.random(), 1.5 + Math.random());
+      b.userData['life'] = 2.5;
+      this.birds.push(b);
+      this.stage.scene.add(b);
+    }
+  }
+
+  async celebrate() {
+    this.hero.setPose('cheer');
+    this.releaseBirds();
+    this.particles.burst(new THREE.Vector3(0, 6, -2), CONFETTI, 50, 6);
+    await this.wait(1);
+  }
+
+  protected tick(dt: number, t: number) {
+    this.birds = this.birds.filter((b) => {
+      b.userData['life'] -= dt;
+      b.position.addScaledVector(b.userData['v'], dt);
+      b.children.slice(1).forEach((w, i) => (w.rotation.z = (i ? -1 : 1) * Math.sin(t * 20) * 0.6));
+      if (b.userData['life'] <= 0) {
+        this.stage.scene.remove(b);
+        return false;
+      }
+      return true;
+    });
+  }
+}
+
 const WORLDS: Record<AdventureId, new (c: HTMLCanvasElement, h: HTMLElement, hero: HeroId, costume: CostumeId) => AdventureWorld> = {
   kosu: RunnerWorld,
   kule: TowerWorld,
   ada: IslandWorld,
   labirent: MazeWorld,
+  uzay: SpaceWorld,
+  pasta: BakeryWorld,
+  saat: ClockTowerWorld,
 };
 
 export function createWorld(id: AdventureId, canvas: HTMLCanvasElement, host: HTMLElement, hero: HeroId, costume: CostumeId = 'yok'): AdventureWorld {

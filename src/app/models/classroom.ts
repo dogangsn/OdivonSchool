@@ -1,5 +1,6 @@
 import { GameMistake } from '../games/game-models';
 import { ExamQuestion } from './teacher-question';
+import { AdventureId as AdventureIdRef } from '../games/adventure3d';
 
 /** A teacher's class. Students join with `joinCode`. */
 export interface Classroom {
@@ -94,7 +95,7 @@ export interface Assignment {
   categoryId?: string;
   presetId?: string;
   /** kind 'adventure': which 3B Macera game; the set id is in presetId. */
-  adventureId?: 'kosu' | 'kule' | 'ada' | 'labirent';
+  adventureId?: AdventureIdRef;
   /** kind 'exam': questions without answers (the key lives in examKey/key). */
   examQuestions?: ExamQuestion[];
   questionCount?: number;

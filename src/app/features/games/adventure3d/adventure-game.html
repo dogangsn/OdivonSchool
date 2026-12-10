@@ -67,7 +67,7 @@
           } @else if (adv.id === 'labirent') {
             <span class="hud-pill">🚪 {{ correct() }}</span>
           } @else {
-            <span class="hud-pill">🏝️ {{ correct() }}</span>
+            <span class="hud-pill">{{ hudIcon[adv.id] ?? '🏝️' }} {{ correct() }}</span>
           }
           @if (streak() >= 3) {
             <span class="hud-pill hud-combo">🔥 {{ streak() }}</span>

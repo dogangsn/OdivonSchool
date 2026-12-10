@@ -1,5 +1,8 @@
 import {
   ADVENTURES,
+  mapRegions,
+  parseBestStars,
+  withBestStars,
   COSTUMES,
   POOL_ADVENTURES,
   costumeById,
@@ -28,7 +31,7 @@ function seeded(seed = 7): () => number {
 
 describe('3B Macera', () => {
   it('has three adventures and four heroes', () => {
-    expect(ADVENTURES.map((a) => a.id)).toEqual(['kosu', 'kule', 'ada', 'labirent']);
+    expect(ADVENTURES.map((a) => a.id)).toEqual(['kosu', 'kule', 'ada', 'labirent', 'uzay', 'pasta', 'saat']);
     expect(HEROES.length).toBe(8);
     expect(HEROES.filter((h) => h.level === 1).length).toBe(4);
     expect(heroById('yok').id).toBe('odi');
@@ -37,7 +40,31 @@ describe('3B Macera', () => {
 
   it('offers sets for every adventure in every sınıf 1-4', () => {
     for (let g = 1; g <= 4; g++) {
-      for (const a of ADVENTURES.filter((x) => !POOL_ADVENTURES.includes(x.id))) expect(adventureSetsFor(a.id, g).length).withContext(`${a.id} ${g}`).toBeGreaterThan(0);
+      for (const a of ADVENTURES.filter((x) => ['kosu', 'kule', 'ada'].includes(x.id))) expect(adventureSetsFor(a.id, g).length).withContext(`${a.id} ${g}`).toBeGreaterThan(0);
+    }
+  });
+
+  it('offers the new worlds in at least one sınıf', () => {
+    for (const id of ['uzay', 'pasta', 'saat'] as const) {
+      const total = [1, 2, 3, 4].reduce((n, g) => n + adventureSetsFor(id, g).length, 0);
+      expect(total).withContext(id).toBeGreaterThan(0);
+    }
+    expect(adventureSetsFor('uzay', 1).length).toBe(0);
+  });
+
+  it('builds clock and cake rounds with the right answer among the options', () => {
+    for (const id of ['saat', 'pasta'] as const) {
+      for (let g = 1; g <= 4; g++) {
+        for (const set of adventureSetsFor(id, g)) {
+          const rounds = roundsFor(id, set.setId, seeded(g));
+          expect(rounds.length).withContext(set.setId).toBeGreaterThanOrEqual(5);
+          for (const r of rounds) {
+            expect(r.options[r.correct]).toBeDefined();
+            expect(new Set(r.options).size).withContext(`${set.setId} ${r.prompt}`).toBe(r.options.length);
+            expect(r.visual).withContext(set.setId).toBeDefined();
+          }
+        }
+      }
     }
   });
 
@@ -120,5 +147,29 @@ describe('3B Macera', () => {
 
   it('has a badge for a flawless adventure', () => {
     expect(ALL_BADGES.some((b) => b.id === 'macera-kahramani')).toBeTrue();
+  });
+});
+
+describe('Odivon Adası haritası', () => {
+  it('opens regions one by one as stars are earned', () => {
+    let r = mapRegions(3, {});
+    expect(r.map((x) => x.id)).toEqual(['kosu', 'ada', 'kule', 'pasta', 'saat', 'uzay']);
+    expect(r.filter((x) => x.unlocked).map((x) => x.id)).toEqual(['kosu']);
+    r = mapRegions(3, { kosu: 2, ada: 1 });
+    expect(r.filter((x) => x.unlocked).map((x) => x.id)).toEqual(['kosu', 'ada', 'kule']);
+    expect(mapRegions(3, {}, true).every((x) => x.unlocked)).toBeTrue();
+  });
+
+  it('skips worlds without a set for the sınıf', () => {
+    expect(mapRegions(1, {}).some((x) => x.id === 'uzay')).toBeFalse();
+    for (const g of [1, 2, 3, 4]) for (const x of mapRegions(g, {})) expect(adventureSet(x.id, x.setId)).withContext(`${g} ${x.id}`).toBeTruthy();
+  });
+
+  it('keeps the best stars and reads storage safely', () => {
+    expect(withBestStars({ kosu: 2 }, 'kosu', 1)).toEqual({ kosu: 2 });
+    expect(withBestStars({ kosu: 2 }, 'kosu', 3)).toEqual({ kosu: 3 });
+    expect(parseBestStars('{"kosu":3,"x":2,"ada":"a"}')).toEqual({ kosu: 3 });
+    expect(parseBestStars('bozuk')).toEqual({});
+    expect(parseBestStars(null)).toEqual({});
   });
 });

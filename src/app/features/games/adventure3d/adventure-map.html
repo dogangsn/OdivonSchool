@@ -1,0 +1,39 @@
+<div class="game-page map-page">
+  <div class="game-topbar">
+    <a routerLink="/oyunlar" class="game-back">← Oyunlar</a>
+    <div class="map-total">⭐ {{ totalStars() }} / {{ regions().length * 3 }}</div>
+  </div>
+
+  <header class="map-head">
+    <h1>🏝️ Odivon Adası</h1>
+    <p>Bölgeleri sırayla aç: her oyunda en az bir yıldız kazan, yol bir sonraki bölgeye uzansın.</p>
+    <div class="map-grades" role="group" aria-label="Sınıf">
+      @for (g of grades; track g) {
+        <button type="button" [class.active]="g === grade()" (click)="pickGrade(g)">{{ g }}. sınıf</button>
+      }
+    </div>
+  </header>
+
+  @if (webgl) {
+    <div class="map-stage" #host>
+      <canvas #cv (click)="onCanvasClick($event)" aria-label="Odivon Adası haritası"></canvas>
+      @if (loading()) {
+        <div class="map-loading">Ada yükleniyor…</div>
+      }
+      <div class="map-hint">{{ hint() }}</div>
+    </div>
+  }
+
+  <ol class="map-list">
+    @for (r of regions(); track r.id; let i = $index) {
+      <li>
+        <button type="button" class="map-region" [class.locked]="!r.unlocked" [attr.data-adv]="r.id" (click)="open(r)">
+          <span class="map-step">{{ i + 1 }}</span>
+          <span class="map-emoji">{{ r.unlocked ? r.emoji : '🔒' }}</span>
+          <span class="map-title">{{ r.title }}</span>
+          <span class="map-stars" [attr.aria-label]="r.stars + ' yıldız'">{{ starText(r.stars) }}</span>
+        </button>
+      </li>
+    }
+  </ol>
+</div>

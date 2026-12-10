@@ -1,6 +1,8 @@
 import { SPEED_PRESETS, generateProblem, presetById, shuffled, Difficulty } from './math-generator';
 import { MATCH_SETS, matchSetById } from './match-sets';
 import { TRUEFALSE_SETS, statementsForGame, trueFalseSetById, answerLabel } from './truefalse-sets';
+import { CLOCK_PRESETS, ClockTime, clockPresetById, generateClockProblem } from './clock-game';
+import { FRACTION_PRESETS, Fraction, fractionLabel, fractionPresetById, generateFractionProblem } from './fraction-game';
 
 /**
  * 3B Macera oyunları: the same learning content as Hız Turu, Doğru/Yanlış and
@@ -8,7 +10,7 @@ import { TRUEFALSE_SETS, statementsForGame, trueFalseSetById, answerLabel } from
  * Everything here is plain logic so it can be unit-tested without WebGL.
  */
 
-export type AdventureId = 'kosu' | 'kule' | 'ada' | 'labirent';
+export type AdventureId = 'kosu' | 'kule' | 'ada' | 'labirent' | 'uzay' | 'pasta' | 'saat';
 
 /** Adventures whose rounds come from the Firestore question pool (setId = category id). */
 export const POOL_ADVENTURES: AdventureId[] = ['labirent'];
@@ -55,6 +57,30 @@ export const ADVENTURES: AdventureDef[] = [
     emoji: '🌀',
     pitch: 'Doğru kapıyı aç, labirentten çıkıp hazineyi bul!',
     howTo: 'Her odada üç kapı var. Doğru cevabın kapısı açılır, yanlış kapı kilitli kalır. Sonda hazine sandığı seni bekliyor.',
+    rounds: 8,
+  },
+  {
+    id: 'uzay',
+    title: 'Uzay Kargo',
+    emoji: '🚀',
+    pitch: 'Roketinle doğru gezegene kargoyu ulaştır!',
+    howTo: 'Önünde üç gezegen var. İşlemin cevabını taşıyan gezegeni seç, roketin oraya uçup kargoyu indirsin.',
+    rounds: 10,
+  },
+  {
+    id: 'pasta',
+    title: 'Kesir Pastanesi',
+    emoji: '🎂',
+    pitch: 'Pastanın ne kadarı çilekli? Kesri bul, müşteriyi sevindir!',
+    howTo: 'Pastaya bak: kaç eş dilime bölünmüş, kaç dilimi çilekli? Doğru kesri seç. Bazen iki pastayı karşılaştıracaksın.',
+    rounds: 8,
+  },
+  {
+    id: 'saat',
+    title: 'Saat Kulesi',
+    emoji: '🕰️',
+    pitch: 'Meydandaki kule saatini oku, kuşları uçur!',
+    howTo: 'Kule saatinin akrebine ve yelkovanına bak. Saati doğru okursan kuleden kuşlar havalanır.',
     rounds: 8,
   },
 ];
@@ -145,7 +171,14 @@ export interface AdventureRound {
   explanation: string;
   /** Filled in while playing. */
   answeredRight?: boolean;
+  /** What the world draws for this round (clock hands, cake slices). */
+  visual?: RoundVisual;
 }
+
+export type RoundVisual =
+  | { kind: 'clock'; time: ClockTime }
+  | { kind: 'cake'; parts: number; filled: number }
+  | { kind: 'cakes'; left: Fraction; right: Fraction };
 
 /** What the hub needs to list a playable set. */
 export interface AdventureSet {
@@ -164,6 +197,36 @@ export function adventureSetsFor(adventure: AdventureId, grade: number): Adventu
   switch (adventure) {
     case 'labirent':
       return []; // pool categories, listed from Firestore
+    case 'uzay':
+      return SPEED_PRESETS.filter((p) => p.grade === grade && p.grade >= 2).map((p) => ({
+        adventure,
+        setId: p.id,
+        title: p.title,
+        description: p.description,
+        emoji: p.emoji,
+        subject: 'Matematik',
+        grade: p.grade,
+      }));
+    case 'pasta':
+      return FRACTION_PRESETS.filter((p) => p.grades.includes(grade)).map((p) => ({
+        adventure,
+        setId: p.id,
+        title: p.title,
+        description: p.description,
+        emoji: p.emoji,
+        subject: 'Matematik',
+        grade: p.grades.length === 1 ? p.grades[0] : null,
+      }));
+    case 'saat':
+      return CLOCK_PRESETS.filter((p) => p.grades.includes(grade)).map((p) => ({
+        adventure,
+        setId: p.id,
+        title: p.title,
+        description: p.description,
+        emoji: p.emoji,
+        subject: 'Matematik',
+        grade: p.grades.length === 1 ? p.grades[0] : null,
+      }));
     case 'kosu':
       return SPEED_PRESETS.filter((p) => p.grade === grade).map((p) => ({
         adventure,
@@ -285,7 +348,88 @@ export function roundsFor(adventure: AdventureId, setId: string, rng: () => numb
       return islandRounds(setId, n, rng);
     case 'labirent':
       return []; // async, see poolRounds
+    case 'uzay':
+      return runnerRounds(setId, n, rng);
+    case 'pasta':
+      return cakeRounds(setId, n, rng);
+    case 'saat':
+      return clockRounds(setId, n, rng);
   }
+}
+
+/** Saat Kulesi: read the tower clock, three digital times to choose from. */
+export function clockRounds(presetId: string, count: number, rng: () => number = Math.random): AdventureRound[] {
+  const preset = clockPresetById(presetId);
+  if (!preset) return [];
+  const out: AdventureRound[] = [];
+  const seen = new Set<string>();
+  for (let guard = 0; out.length < count && guard < count * 20; guard++) {
+    const p = generateClockProblem(preset, 'read', rng);
+    if (seen.has(p.digital)) continue;
+    seen.add(p.digital);
+    const { options, correct } = threeOf(rng, p.digital, p.options);
+    out.push({ prompt: 'Kule saati kaçı gösteriyor?', options, correct, explanation: p.explanation, visual: { kind: 'clock', time: p.target } });
+  }
+  return out;
+}
+
+/** 2. sınıf names: yarım, çeyrek, üç çeyrek, bütün. */
+function wordsLabel(f: Fraction): string {
+  if (f.n === f.d) return `bütün (${fractionLabel(f)})`;
+  if (f.n * 2 === f.d) return f.d === 2 ? 'yarım (1/2)' : `iki çeyrek (${fractionLabel(f)})`;
+  if (f.d === 4 && f.n === 1) return 'çeyrek (1/4)';
+  if (f.d === 4 && f.n === 3) return 'üç çeyrek (3/4)';
+  return fractionLabel(f);
+}
+
+/** Kesir Pastanesi: name the frosted part of a cake, or compare two cakes. */
+export function cakeRounds(presetId: string, count: number, rng: () => number = Math.random): AdventureRound[] {
+  const preset = fractionPresetById(presetId);
+  if (!preset) return [];
+  const out: AdventureRound[] = [];
+  const seen = new Set<string>();
+  for (let guard = 0; out.length < count && guard < count * 30; guard++) {
+    const p = generateFractionProblem(preset, rng);
+    if (p.kind === 'compare') {
+      const key = `c${fractionLabel(p.left)}-${fractionLabel(p.right)}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push({
+        prompt: p.prompt,
+        options: p.options,
+        correct: p.options.indexOf(p.answer),
+        explanation: p.explanation,
+        visual: { kind: 'cakes', left: p.left, right: p.right },
+      });
+      continue;
+    }
+    const t = p.target;
+    const label = preset.words ? wordsLabel(t) : fractionLabel(t);
+    const key = `s${p.answer}/${p.parts}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    // Distractors: the unfrosted part, one slice more or less, a neighbouring denominator.
+    const cands: Fraction[] = preset.words
+      ? [{ n: 1, d: 2 }, { n: 1, d: 4 }, { n: 3, d: 4 }, { n: 4, d: 4 }]
+      : [{ n: t.d - t.n, d: t.d }, { n: t.n + 1, d: t.d }, { n: t.n - 1, d: t.d }, { n: t.n, d: t.d + 1 }, { n: t.n, d: t.d - 1 }, { n: t.d, d: t.n }];
+    const labels = new Set<string>();
+    for (const c of shuffled(rng, cands)) {
+      if (c.n <= 0 || c.d <= 1 || c.n > c.d || c.n * t.d === t.n * c.d) continue;
+      const l = preset.words ? wordsLabel(c) : fractionLabel(c);
+      if (l !== label) labels.add(l);
+      if (labels.size === 2) break;
+    }
+    if (labels.size < 2) continue;
+    const options = shuffled(rng, [label, ...labels]);
+    out.push({
+      prompt: 'Pastanın ne kadarı çilekli?',
+      options,
+      correct: options.indexOf(label),
+      explanation: `Pasta ${p.parts} eş dilime bölünmüş, ${p.answer} dilimi çilekli: ${p.answer}/${p.parts}${p.parts !== t.d ? ` = ${fractionLabel(t)}` : ''}.`,
+      visual: { kind: 'cake', parts: p.parts, filled: p.answer },
+    });
+  }
+  return out;
 }
 
 /** Minimal pool question shape (models/question Question). */
@@ -324,4 +468,66 @@ export function adventureStars(correct: number, total: number): 0 | 1 | 2 | 3 {
   if (r >= 0.9) return 3;
   if (r >= 0.7) return 2;
   return 1;
+}
+
+// ------------------------------------------------------------------ Odivon Adası haritası
+
+/** The order of the regions on the Odivon Adası map. */
+export const MAP_ORDER: AdventureId[] = ['kosu', 'ada', 'kule', 'pasta', 'saat', 'uzay'];
+export const BEST_STARS_KEY = 'odivon.advStars';
+
+export type BestStars = Partial<Record<AdventureId, number>>;
+
+export interface MapRegion {
+  id: AdventureId;
+  title: string;
+  emoji: string;
+  /** First set for the player's sınıf; the map's region button opens it. */
+  setId: string;
+  stars: number;
+  unlocked: boolean;
+}
+
+export function parseBestStars(raw: string | null | undefined): BestStars {
+  if (!raw) return {};
+  try {
+    const v = JSON.parse(raw) as Record<string, unknown>;
+    const out: BestStars = {};
+    for (const id of MAP_ORDER) {
+      const n = Number(v?.[id]);
+      if (Number.isFinite(n) && n > 0) out[id] = Math.min(3, Math.round(n));
+    }
+    return out;
+  } catch {
+    return {};
+  }
+}
+
+/** Keeps the best result per adventure. */
+export function withBestStars(best: BestStars, id: AdventureId, stars: number): BestStars {
+  return (best[id] ?? 0) >= stars ? best : { ...best, [id]: stars };
+}
+
+/**
+ * Regions for one sınıf: an adventure without a set for that sınıf is left
+ * out; the first region is always open and each next one opens once the
+ * previous one has at least one star. Teachers can open them all.
+ */
+export function mapRegions(grade: number, best: BestStars, openAll = false): MapRegion[] {
+  const out: MapRegion[] = [];
+  for (const id of MAP_ORDER) {
+    const set = adventureSetsFor(id, grade)[0];
+    const def = adventureById(id);
+    if (!set || !def) continue;
+    const prev = out[out.length - 1];
+    out.push({
+      id,
+      title: def.title,
+      emoji: def.emoji,
+      setId: set.setId,
+      stars: best[id] ?? 0,
+      unlocked: openAll || !prev || (prev.unlocked && prev.stars > 0),
+    });
+  }
+  return out;
 }

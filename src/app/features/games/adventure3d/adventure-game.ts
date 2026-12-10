@@ -17,6 +17,7 @@ import {
   COSTUMES,
   COSTUME_STORAGE_KEY,
   CostumeId,
+  BEST_STARS_KEY,
   HERO_STORAGE_KEY,
   HEROES,
   HeroDef,
@@ -28,7 +29,9 @@ import {
   adventureStars,
   costumeById,
   heroById,
+  parseBestStars,
   poolRounds,
+  withBestStars,
   roundsFor,
 } from '../../../games/adventure3d';
 import { setSoundEnabled, sfx, soundEnabled, speak, speechSupported } from '../../../games/sound';
@@ -114,6 +117,7 @@ export class AdventureGame implements OnInit, OnDestroy {
   progressPct = computed(() => (this.total() ? (this.index() / this.total()) * 100 : 0));
   /** Kule Ustası: floors built so far. */
   floors = computed(() => this.correct());
+  readonly hudIcon: Partial<Record<string, string>> = { uzay: '📦', pasta: '🎂', saat: '🔔', ada: '🏝️' };
 
   /** Teachers and admins can try every hero and costume. */
   private allOpen = computed(() => {
@@ -310,6 +314,9 @@ export class AdventureGame implements OnInit, OnDestroy {
       mistakes: this.mistakes,
       meta: { maxCombo: this.maxCombo },
     };
+    if (!this.preview() && !POOL_ADVENTURES.includes(adv.id)) {
+      store(BEST_STARS_KEY, JSON.stringify(withBestStars(parseBestStars(stored(BEST_STARS_KEY)), adv.id, stars)));
+    }
     this.disposeWorld();
     this.outcome.set(outcome);
     this.phase.set('done');

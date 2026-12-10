@@ -352,6 +352,9 @@
   &[data-adv='kule'] { background: linear-gradient(135deg, #f97316, #facc15); }
   &[data-adv='ada'] { background: linear-gradient(135deg, #0ea5e9, #22c55e); }
   &[data-adv='labirent'] { background: linear-gradient(135deg, #16a34a, #65a30d); }
+  &[data-adv='uzay'] { background: linear-gradient(135deg, #1e1b4b, #4f46e5); }
+  &[data-adv='pasta'] { background: linear-gradient(135deg, #db2777, #f59e0b); }
+  &[data-adv='saat'] { background: linear-gradient(135deg, #0e7490, #a16207); }
 }
 .adv-card-head { display: flex; gap: 12px; align-items: center; }
 .adv-card-head strong { display: block; font-size: 1.25rem; }
@@ -362,4 +365,10 @@
   background: rgba(255, 255, 255, 0.92); color: #0f172a; text-decoration: none; font-weight: 700; font-size: 0.85rem;
   padding: 6px 10px; border-radius: 999px; transition: transform 0.15s;
   &:hover { transform: translateY(-2px); background: #fff; }
+}
+
+.adv-map-link {
+  display: inline-block; margin-top: 6px; padding: 8px 16px; border-radius: 999px; font-weight: 800;
+  background: linear-gradient(135deg, #0ea5e9, #22c55e); color: #fff; text-decoration: none;
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
 }
