@@ -136,6 +136,7 @@ export const routes: Routes = [
   { path: 'araclar/zar', loadComponent: () => import('./features/tools/dice/dice').then(m => m.Dice) },
   { path: 'araclar/ders-akisi', loadComponent: () => import('./features/tools/lesson-flow/lesson-flow').then(m => m.LessonFlow) },
   { path: 'araclar/nefes-molasi', loadComponent: () => import('./features/tools/breathing/breathing').then(m => m.Breathing) },
+  { path: 'araclar/grafik-hesap-makinesi', loadComponent: () => import('./features/tools/graphing-calc/graphing-calc').then(m => m.GraphingCalc) },
   { path: 'araclar/islem-kagidi', loadComponent: () => import('./features/tools/worksheet-maker/worksheet-maker').then(m => m.WorksheetMaker) },
   {
     path: 'okuma-kurdu',

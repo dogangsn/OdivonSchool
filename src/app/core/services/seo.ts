@@ -60,6 +60,10 @@ const PAGES: Record<string, PageSeo> = {
   '/araclar/zar': { title: 'Zar, Yazı-Tura ve Rastgele Sayı', description: 'Akıllı tahta için sanal zar, yazı-tura ve tekrarsız rastgele sayı çekme.' },
   '/araclar/ders-akisi': { title: 'Ders Akışı', description: 'Dersin adımlarını tahtada göster, süreleriyle adım adım ilerle.' },
   '/araclar/nefes-molasi': { title: 'Nefes Molası', description: 'Öğrenciler için kutu nefesi ve 4-7-8 nefes egzersizi; sınav öncesi sakinleşme.' },
+  '/araclar/grafik-hesap-makinesi': {
+    title: 'Grafik Hesap Makinesi',
+    description: 'Ücretsiz online grafik hesap makinesi: fonksiyon grafiği çiz, kaydırıcılarla parametre değiştir, kök, tepe ve kesişim noktalarını bul.',
+  },
   '/araclar/islem-kagidi': { title: 'İşlem Kağıdı Hazırla', description: 'Toplama, çıkarma, çarpma ve bölme alıştırma kağıdı üret, cevap anahtarıyla yazdır.' },
   '/okuma-kurdu': { title: 'Okuma Kurdu', description: 'Okunan kitapları kaydet, okuma alışkanlığı kazan, rozetler topla.' },
   '/evraklar': { title: 'Öğretmen Evrakları', description: 'Yıllık planlar ve öğretmenlerin ihtiyaç duyduğu evraklar tek yerde.' },

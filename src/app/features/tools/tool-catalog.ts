@@ -4,10 +4,11 @@ export interface ToolDef {
   title: string;
   description: string;
   link: string;
-  category: 'yonetim' | 'zaman' | 'okuma' | 'etkinlik';
+  category: 'matematik' | 'yonetim' | 'zaman' | 'okuma' | 'etkinlik';
 }
 
 export const TOOL_CATEGORIES: { id: ToolDef['category']; title: string }[] = [
+  { id: 'matematik', title: 'Matematik' },
   { id: 'yonetim', title: 'Sınıf Yönetimi' },
   { id: 'zaman', title: 'Zaman' },
   { id: 'okuma', title: 'Okuma, Dikkat ve Mola' },
@@ -15,6 +16,14 @@ export const TOOL_CATEGORIES: { id: ToolDef['category']; title: string }[] = [
 ];
 
 export const TOOLS: ToolDef[] = [
+  {
+    id: 'grafik-hesap-makinesi',
+    emoji: '📈',
+    title: 'Grafik Hesap Makinesi',
+    description: 'Fonksiyonu yaz, grafiği anında çizilsin; kaydırıcılar, kökler, kesişimler ve hesaplama.',
+    link: '/araclar/grafik-hesap-makinesi',
+    category: 'matematik',
+  },
   {
     id: 'sans-carki',
     emoji: '🎡',
