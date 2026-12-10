@@ -1,5 +1,8 @@
-import { cakeRounds } from '../games/adventure3d';
-import { HERO_LESSONS, LESSON_PHASES, gradedCount, heroLessonBySlug, heroLessonsForGrade, lessonText, sceneAt } from './hero-lessons';
+import { roundsFor } from '../games/adventure3d';
+import { PROVINCE_POINTS, provinceRegion } from '../games/explore-games';
+import { REGIONS } from '../games/bookworm';
+import { PLANETS } from '../games/explore-games';
+import { HERO_LESSONS, LESSON_PHASES, LessonScene, gradedCount, heroLessonBySlug, heroLessonsForGrade, lessonText, sceneAt } from './hero-lessons';
 
 describe('hero-lessons', () => {
   it('every lesson walks through the six phases in order', () => {
@@ -46,12 +49,51 @@ describe('hero-lessons', () => {
     }
   });
 
-  it('practice beats have enough rounds from their generator', () => {
+  it('practice beats have enough rounds', () => {
     for (const l of HERO_LESSONS) {
       for (const b of l.beats) {
         if (b.kind !== 'practice') continue;
-        expect(cakeRounds(b.presetId, b.count).length).withContext(b.presetId).toBe(b.count);
+        const rounds = b.rounds ?? (b.adventure && b.setId ? roundsFor(b.adventure, b.setId) : []);
+        expect(rounds.length).withContext(l.slug).toBeGreaterThanOrEqual(b.count);
+        for (const r of b.rounds ?? []) {
+          expect(r.correct).toBeLessThan(r.options.length);
+          expect(new Set(r.options).size).toBe(r.options.length);
+        }
       }
+    }
+  });
+
+  it('scenes and actions belong to the lesson’s world', () => {
+    const sceneKinds: Record<string, string[]> = {
+      pasta: ['cake', 'compare'],
+      saat: ['clock'],
+      harita: ['map'],
+      gezegen: ['planets'],
+      hucre: ['cell'],
+    };
+    const actionKind: Record<string, string> = { pasta: 'cut', saat: 'turn', harita: 'regions', gezegen: 'orbit', hucre: 'open-cell' };
+    for (const l of HERO_LESSONS) {
+      const scenes: LessonScene[] = [];
+      for (const b of l.beats) {
+        if ((b.kind === 'say' || b.kind === 'ask') && b.scene) scenes.push(b.scene);
+        if (b.kind === 'practice') for (const r of b.rounds ?? []) if (r.scene) scenes.push(r.scene);
+        if (b.kind === 'do') expect(b.action.kind).withContext(l.slug).toBe(actionKind[l.world]);
+      }
+      for (const sc of scenes) expect(sceneKinds[l.world]).withContext(`${l.slug} ${sc.kind}`).toContain(sc.kind);
+      for (const sc of scenes) {
+        if (sc.kind === 'map' && sc.province) expect(PROVINCE_POINTS[sc.province]).withContext(sc.province).toBeTruthy();
+        if (sc.kind === 'planets' && sc.focus && sc.focus !== 'gunes') expect(PLANETS.some((p) => p.id === sc.focus)).withContext(sc.focus).toBeTrue();
+        if (sc.kind === 'clock') {
+          expect(sc.hour).toBeGreaterThanOrEqual(1);
+          expect(sc.hour).toBeLessThanOrEqual(12);
+        }
+      }
+    }
+  });
+
+  it('every region has map points for its label', () => {
+    for (const r of REGIONS) {
+      expect(Object.keys(PROVINCE_POINTS).some((n) => provinceRegion(n) === r.id)).withContext(r.id).toBeTrue();
     }
   });
 
@@ -60,6 +102,7 @@ describe('hero-lessons', () => {
     expect(l).toBeTruthy();
     expect(heroLessonsForGrade(3)).toContain(l);
     expect(heroLessonsForGrade(7)).not.toContain(l);
+    expect(new Set(HERO_LESSONS.map((x) => x.slug)).size).toBe(HERO_LESSONS.length);
     expect(gradedCount(l)).toBe(6);
     expect(lessonText('Ben {ad}, {ad} gibi', 'Odi')).toBe('Ben Odi, Odi gibi');
   });

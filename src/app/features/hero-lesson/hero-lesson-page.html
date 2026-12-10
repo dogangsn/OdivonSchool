@@ -33,7 +33,7 @@
       <div class="game-intro">
         <div class="intro-emoji">🖥️</div>
         <h1>3B ders bu cihazda açılamadı</h1>
-        <p>Tarayıcın 3B grafikleri (WebGL) desteklemiyor. Aynı konuyu Kesir Pizzası oyununda çalışabilirsin.</p>
+        <p>Tarayıcın 3B grafikleri (WebGL) desteklemiyor. Aynı konuyu Oyunlar sayfasındaki klasik oyunlarla çalışabilirsin.</p>
         <a routerLink="/oyunlar" class="btn-play">Oyunlara Dön</a>
       </div>
     </div>
@@ -52,11 +52,11 @@
       </ol>
     }
 
-    <div class="adv-stage lesson-stage" #host>
+    <div class="adv-stage lesson-stage" [attr.data-world]="lesson.world" #host>
       <canvas #cv (click)="canvasClick($event)" [attr.aria-label]="lesson.title + ' ders sahnesi'"></canvas>
 
       @if (loading()) {
-        <div class="adv-loading">Pastane hazırlanıyor…</div>
+        <div class="adv-loading">Sahne hazırlanıyor…</div>
       }
 
       <div class="adv-hud">
@@ -137,9 +137,11 @@
           </div>
         }
         @switch (wait()) {
-          @case ('cut') {
-            <button class="btn-play lesson-cut" type="button" (click)="cutNow()">🔪 Kes</button>
-            <p class="adv-tip">Pastaya dokunarak da kesebilirsin.</p>
+          @case ('do') {
+            @if (beat(); as b) {
+              <button class="btn-play lesson-cut" type="button" (click)="doNow()">{{ $any(b).button }}</button>
+              <p class="adv-tip">Sahneye dokunarak da yapabilirsin.</p>
+            }
           }
           @case ('next') { <button class="btn-play" type="button" (click)="next()">Devam ▶</button> }
           @case ('reveal') { <button class="btn-play" type="button" (click)="next()">Anladım, devam ▶</button> }

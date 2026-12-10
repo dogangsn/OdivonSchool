@@ -9,6 +9,10 @@
 }
 
 .lesson-stage { background: linear-gradient(180deg, #ffe4e6, #fff1f2); }
+.lesson-stage[data-world='saat'] { background: #dbeafe; }
+.lesson-stage[data-world='harita'] { background: #0ea5e9; }
+.lesson-stage[data-world='gezegen'] { background: #020617; }
+.lesson-stage[data-world='hucre'] { background: #ecfeff; }
 
 .lesson-bubble {
   position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);

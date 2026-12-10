@@ -1266,9 +1266,9 @@ export class BakeryWorld extends AdventureWorld {
 // ------------------------------------------------------------------ Saat Kulesi
 
 export class ClockTowerWorld extends AdventureWorld {
-  private hourHand = new THREE.Group();
-  private minuteHand = new THREE.Group();
-  private target = { h: 0, m: 0 };
+  protected hourHand = new THREE.Group();
+  protected minuteHand = new THREE.Group();
+  protected target = { h: 0, m: 0 };
   private birds: THREE.Group[] = [];
 
   protected build() {
@@ -1813,10 +1813,10 @@ export class BridgeWorld extends AdventureWorld {
 /** Map units: 1 degree of longitude ≈ 0.62, latitude ≈ 0.8 (looks right at Türkiye's latitude). */
 const LON0 = 35.2;
 const LAT0 = 39.0;
-const mapXY = ([lon, lat]: [number, number]) => new THREE.Vector2((lon - LON0) * 0.62, (lat - LAT0) * 0.8);
+export const mapXY = ([lon, lat]: [number, number]) => new THREE.Vector2((lon - LON0) * 0.62, (lat - LAT0) * 0.8);
 
 export class TurkeyMapWorld extends AdventureWorld {
-  private flag = new THREE.Group();
+  protected flag = new THREE.Group();
   private target = new THREE.Vector3();
 
   protected build() {
@@ -1919,14 +1919,19 @@ export class TurkeyMapWorld extends AdventureWorld {
 // ------------------------------------------------------------------ Gezegen Turu
 
 export class PlanetWorld extends AdventureWorld {
-  private planets = new Map<string, THREE.Group>();
+  protected planets = new Map<string, THREE.Group>();
   private angle = new Map<string, number>();
-  private visiting: string | null = null;
-  private frozen: string | null = null;
+  protected visiting: string | null = null;
+  protected frozen: string | null = null;
   private sun!: THREE.Mesh;
 
   private orbit(order: number) {
     return 1.6 + order * 0.95;
+  }
+
+  /** Moves a planet's place on its orbit (Kahramanla Ders). */
+  protected orbitAngle(id: string, a: number) {
+    this.angle.set(id, a);
   }
 
   protected build() {

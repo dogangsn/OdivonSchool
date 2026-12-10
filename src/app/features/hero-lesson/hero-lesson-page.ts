@@ -6,15 +6,15 @@ import { GameProgressService } from '../../core/services/game-progress';
 import { AuthService } from '../../core/services/auth';
 import { isUnlocked } from '../../core/avatar';
 import { GameMistake, GameOutcome, GameReward } from '../../games/game-models';
-import { AdventureRound, COSTUME_STORAGE_KEY, HERO_STORAGE_KEY, HEROES, HeroDef, HeroId, adventureStars, cakeRounds, costumeById, heroById } from '../../games/adventure3d';
+import { AdventureRound, COSTUME_STORAGE_KEY, HERO_STORAGE_KEY, HEROES, HeroDef, HeroId, adventureStars, costumeById, heroById, roundsFor } from '../../games/adventure3d';
 import { setSoundEnabled, sfx, soundEnabled, speakLine, speechSupported, stopSpeaking } from '../../games/sound';
 import { webglAvailable } from '../animations3d/stage';
-import { HeroLesson, LESSON_PHASES, LessonBeat, heroLessonBySlug, lessonText } from '../../core/hero-lessons';
-import type { LessonWorld } from './lesson-world3d';
+import { HeroLesson, LESSON_PHASES, LessonBeat, LessonScene, heroLessonBySlug, lessonText } from '../../core/hero-lessons';
+import type { LessonStage } from './lesson-world3d';
 
 type Stage = 'intro' | 'lesson' | 'done';
 /** What the current beat waits for. */
-type Wait = 'none' | 'next' | 'cut' | 'answer' | 'reveal' | 'practice' | 'practice-learn' | 'finish';
+type Wait = 'none' | 'next' | 'do' | 'answer' | 'reveal' | 'practice' | 'practice-learn' | 'finish';
 
 function stored(key: string): string | null {
   try {
@@ -79,7 +79,7 @@ export class HeroLessonPage implements OnDestroy {
   picked = signal<number | null>(null);
   explain = signal<string | null>(null);
 
-  practice = signal<AdventureRound[]>([]);
+  practice = signal<(AdventureRound & { scene?: LessonScene })[]>([]);
   pIndex = signal(0);
   pRound = computed(() => (this.wait() === 'practice' || this.wait() === 'practice-learn' ? this.practice()[this.pIndex()] ?? null : null));
 
@@ -102,7 +102,7 @@ export class HeroLessonPage implements OnDestroy {
     return b?.kind === 'ask' ? b.correct : -1;
   });
 
-  private world: LessonWorld | null = null;
+  private world: LessonStage | null = null;
   private creating = false;
   private destroyed = false;
   /** Bumped whenever the lesson moves on, so a narration that ends late doesn't advance twice. */
@@ -128,11 +128,13 @@ export class HeroLessonPage implements OnDestroy {
     this.creating = true;
     this.loading.set(true);
     try {
-      const { LessonWorld } = await import('./lesson-world3d');
-      if (this.destroyed) return;
+      const { createLessonWorld } = await import('./lesson-world3d');
+      if (this.destroyed || !this.lesson) return;
       const costume = costumeById(stored(COSTUME_STORAGE_KEY));
-      this.world = new LessonWorld(canvas, host, this.hero(), this.unlocked(costume) ? costume.id : 'yok').init();
-      this.world.showScene({ kind: 'cake', shares: [1] });
+      this.world = createLessonWorld(this.lesson.world, canvas, host, this.hero(), this.unlocked(costume) ? costume.id : 'yok');
+      // The intro shows the lesson's opening scene.
+      const first = this.lesson.beats.find((b) => (b.kind === 'say' || b.kind === 'ask') && b.scene);
+      if (first && (first.kind === 'say' || first.kind === 'ask') && first.scene) this.world.showScene(first.scene);
     } finally {
       this.creating = false;
       this.loading.set(false);
@@ -205,9 +207,9 @@ export class HeroLessonPage implements OnDestroy {
         w?.pose('idle');
         await this.afterLine(token);
         return;
-      case 'cut':
+      case 'do':
         w?.pose('point');
-        this.wait.set('cut');
+        this.wait.set('do');
         await this.say(b.prompt);
         return;
       case 'ask':
@@ -218,7 +220,7 @@ export class HeroLessonPage implements OnDestroy {
         if (token === this.token) w?.pose('idle');
         return;
       case 'practice':
-        this.practice.set(cakeRounds(b.presetId, b.count));
+        this.practice.set(b.rounds ? b.rounds.slice(0, b.count) : b.adventure && b.setId ? roundsFor(b.adventure, b.setId).slice(0, b.count) : []);
         this.pIndex.set(0);
         w?.pose('talk');
         await this.say(b.intro);
@@ -250,14 +252,14 @@ export class HeroLessonPage implements OnDestroy {
     else void this.enter(i);
   }
 
-  async cutNow() {
+  async doNow() {
     const b = this.beat();
-    if (b?.kind !== 'cut' || this.wait() !== 'cut') return;
+    if (b?.kind !== 'do' || this.wait() !== 'do') return;
     const token = ++this.token;
     this.wait.set('none');
     stopSpeaking();
     sfx.flip();
-    await this.world?.cut(b.parts, b.filled ?? 0);
+    await this.world?.act(b.action);
     if (token !== this.token) return;
     sfx.correct();
     await this.say(b.after);
@@ -318,6 +320,7 @@ export class HeroLessonPage implements OnDestroy {
     }
     this.picked.set(null);
     this.explain.set(null);
+    if (r.scene) this.world?.showScene(r.scene);
     this.world?.showRound(r);
     this.wait.set('practice');
     this.line.set(r.prompt);
@@ -338,13 +341,13 @@ export class HeroLessonPage implements OnDestroy {
       this.score += 10;
       sfx.correct();
       this.line.set(this.heroDef().cheers[this.pIndex() % this.heroDef().cheers.length]);
-      await this.world?.playAnswer(i, true);
+      await this.world?.playAnswer(i, true, r.correct);
       if (token === this.token) this.nextPractice();
       return;
     }
     sfx.wrong();
     this.mistakes.push({ prompt: r.prompt, correctAnswer: r.options[r.correct], given: r.options[i] });
-    await this.world?.playAnswer(i, false);
+    await this.world?.playAnswer(i, false, r.correct);
     if (token !== this.token) return;
     this.wait.set('practice-learn');
     this.explain.set(r.explanation);
@@ -403,8 +406,8 @@ export class HeroLessonPage implements OnDestroy {
   canvasClick(ev: MouseEvent) {
     const w = this.world;
     if (!w) return;
-    if (this.wait() === 'cut' && w.hitsCake(ev)) {
-      void this.cutNow();
+    if (this.wait() === 'do' && w.hitsTarget(ev)) {
+      void this.doNow();
       return;
     }
     const b = this.beat();
@@ -436,9 +439,9 @@ export class HeroLessonPage implements OnDestroy {
   onKey(e: KeyboardEvent) {
     if (this.stage() !== 'lesson') return;
     const w = this.wait();
-    if ((e.key === 'Enter' || e.key === ' ') && (w === 'next' || w === 'reveal' || w === 'practice-learn' || w === 'cut' || w === 'finish')) {
+    if ((e.key === 'Enter' || e.key === ' ') && (w === 'next' || w === 'reveal' || w === 'practice-learn' || w === 'do' || w === 'finish')) {
       e.preventDefault();
-      if (w === 'cut') void this.cutNow();
+      if (w === 'do') void this.doNow();
       else if (w === 'finish') void this.finish();
       else this.next();
       return;
