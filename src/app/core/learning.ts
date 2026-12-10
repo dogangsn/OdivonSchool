@@ -1,4 +1,4 @@
-import { AnsweredPoolQuestion, OutcomeMastery, OutcomeStat, ReviewCard } from '../models/learning';
+import { AnsweredPoolQuestion, OutcomeMastery, OutcomeStat, ReviewCard, WrongSource } from '../models/learning';
 
 const DAY = 24 * 60 * 60 * 1000;
 /** Days until a card in box n (1-5) comes back. */
@@ -24,11 +24,16 @@ export type CardChange = { kind: 'save'; card: ReviewCard } | { kind: 'retire' }
  * - right with a card: one box up (retired after the last box);
  * - right without a card: nothing to review.
  */
-export function nextCard(prev: ReviewCard | null, a: AnsweredPoolQuestion, now: number): CardChange {
+export function nextCard(prev: ReviewCard | null, a: AnsweredPoolQuestion, now: number, source?: WrongSource): CardChange {
   if (!a.correct) {
+    // A new wrong answer reopens the card on the radar: verdict, reason and root are dropped.
+    const radar: Partial<ReviewCard> = {};
+    if (a.chosen !== undefined) radar.chosen = a.chosen ? a.chosen.slice(0, 40) : null;
+    if (source) radar.source = source;
     return {
       kind: 'save',
       card: {
+        ...radar,
         questionId: a.questionId,
         categoryId: a.categoryId,
         subject: a.subject.slice(0, 60),

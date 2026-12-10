@@ -97,6 +97,7 @@ export function buildNav(user: Viewer): NavGroup[] {
     if (student) {
       learn.push(
         { label: 'Akıllı tekrar', desc: 'Unuttuğun konuları hatırlat', path: '/tekrar', icon: 'repeat' },
+        { label: 'Yanlış Tespit Radarı', desc: 'Yanlışlarından asıl eksiğini bul', path: '/radar', icon: 'target' },
         { label: 'Çalışma programım', desc: 'Haftalık plan ve hedef', path: '/program', icon: 'calendar' },
         { label: 'Fotoğrafla soru sor', desc: 'Takıldığın soruyu çek', path: '/soru-coz', icon: 'camera' },
       );

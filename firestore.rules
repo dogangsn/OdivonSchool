@@ -224,8 +224,20 @@ service cloud.firestore {
         allow delete: if isOwner(userId);
         allow create, update: if isOwner(userId) &&
           request.resource.data.keys().hasOnly(['questionId', 'categoryId', 'subject', 'outcomeCode',
-                                                'box', 'dueAt', 'wrongCount', 'updatedAt']) &&
+                                                'box', 'dueAt', 'wrongCount', 'updatedAt',
+                                                'chosen', 'source', 'status', 'reason', 'root', 'rootText']) &&
           request.resource.data.questionId == questionId &&
+          // Yanlış Tespit Radarı alanları (models/learning.ts ReviewCard)
+          (!('chosen' in request.resource.data) || request.resource.data.chosen == null ||
+           (request.resource.data.chosen is string && request.resource.data.chosen.size() <= 40)) &&
+          (!('source' in request.resource.data) ||
+           request.resource.data.source in ['test', 'deneme', 'tekrar', 'quiz', 'ders', 'odev', 'sinav']) &&
+          (!('status' in request.resource.data) || request.resource.data.status in ['understood', 'notYet']) &&
+          (!('reason' in request.resource.data) || request.resource.data.reason in ['bilgi', 'dikkat', 'sure', 'okuma']) &&
+          (!('root' in request.resource.data) || request.resource.data.root == null ||
+           (request.resource.data.root is string && request.resource.data.root.size() <= 200)) &&
+          (!('rootText' in request.resource.data) || request.resource.data.rootText == null ||
+           (request.resource.data.rootText is string && request.resource.data.rootText.size() <= 200)) &&
           request.resource.data.categoryId is string &&
           request.resource.data.subject is string && request.resource.data.subject.size() <= 60 &&
           (request.resource.data.outcomeCode == null ||

@@ -231,7 +231,8 @@ export class Solve implements OnInit, OnDestroy {
         user,
         attempt.answers
           .filter((a) => byId.has(a.questionId))
-          .map((a) => answeredPool(byId.get(a.questionId)!, a.isCorrect))
+          .map((a) => answeredPool(byId.get(a.questionId)!, a.isCorrect, a.selectedOptionId ?? null)),
+        'test'
       );
     } else {
       // Guest attempt - save into local storage quota

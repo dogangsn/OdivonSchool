@@ -170,7 +170,7 @@ export class ExamPlay implements OnInit, OnDestroy {
       const outcome = this.outcome(sheet, key, score);
       if (fresh) {
         await this.progress.complete(outcome, this.ref());
-        void this.learning.record(this.user!, this.learningAnswers(score));
+        void this.learning.record(this.user!, this.learningAnswers(score), 'odev');
       } else {
         // Handed in earlier but the result may not have reached the teacher's list.
         const sub = await firstValueFrom(this.classroom.mySubmission(this.ref(), sheet.uid).pipe(take(1)));

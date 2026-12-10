@@ -172,7 +172,7 @@ export class SmartReview {
   reward = signal<GameReward | null>(null);
   error = signal<string | null>(null);
   current = computed(() => this.questions()[this.index()] ?? null);
-  private log: { q: Question; correct: boolean }[] = [];
+  private log: { q: Question; correct: boolean; chosen: string }[] = [];
   private mistakes: GameMistake[] = [];
   private startedAt = 0;
 
@@ -235,7 +235,7 @@ export class SmartReview {
     if (!q || this.picked()) return;
     this.picked.set(optionId);
     const right = optionId === q.correctOptionId;
-    this.log.push({ q, correct: right });
+    this.log.push({ q, correct: right, chosen: optionId });
     if (right) {
       this.correct.update((n) => n + 1);
       sfx.correct();
@@ -261,7 +261,7 @@ export class SmartReview {
     const user = this.user();
     if (!user) return;
     const total = this.questions().length;
-    await this.learning.record(user, this.log.map((a) => answeredPool(a.q, a.correct)));
+    await this.learning.record(user, this.log.map((a) => answeredPool(a.q, a.correct, a.chosen)), 'tekrar');
     this.now = Date.now();
     this.gardenNow.set(this.now);
     try {

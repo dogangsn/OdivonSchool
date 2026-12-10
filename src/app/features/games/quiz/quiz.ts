@@ -85,7 +85,7 @@ export class Quiz implements OnInit, OnDestroy {
 
   private mistakes: GameMistake[] = [];
   /** Pool answers for Akıllı tekrar (not for a teacher's own questions). */
-  private answerLog: { q: Question; correct: boolean }[] = [];
+  private answerLog: { q: Question; correct: boolean; chosen: string | null }[] = [];
   private learning = inject(LearningService);
   private authSvc = inject(AuthService);
   private seen = inject(SeenQuestionsService);
@@ -135,7 +135,7 @@ export class Quiz implements OnInit, OnDestroy {
     this.stopTick();
     this.picked.set(optionId);
 
-    this.answerLog.push({ q, correct: optionId === q.correctOptionId });
+    this.answerLog.push({ q, correct: optionId === q.correctOptionId, chosen: optionId });
     if (optionId === q.correctOptionId) {
       const elapsed = Date.now() - this.questionStartedAt;
       const speedBonus = Math.round(50 * Math.max(0, 1 - elapsed / QUESTION_MS));
@@ -223,7 +223,7 @@ export class Quiz implements OnInit, OnDestroy {
     const q = this.current();
     this.stopTick();
     if (!q || this.phase() !== 'playing') return;
-    this.answerLog.push({ q, correct: false });
+    this.answerLog.push({ q, correct: false, chosen: null });
     this.recordMistake(q, null);
     sfx.wrong();
     this.phase.set('reveal');
@@ -271,7 +271,7 @@ export class Quiz implements OnInit, OnDestroy {
     this.reward.set(await this.progress.complete(outcome, this.assignment(), this.preview()));
     if (!custom && !this.preview()) {
       const user = await firstValueFrom(this.authSvc.appUser$);
-      if (user) void this.learning.record(user, this.answerLog.map((a) => answeredPool(a.q, a.correct)));
+      if (user) void this.learning.record(user, this.answerLog.map((a) => answeredPool(a.q, a.correct, a.chosen)), 'quiz');
     }
   }
 }

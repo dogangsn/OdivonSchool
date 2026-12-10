@@ -89,6 +89,16 @@
       </span>
       <span class="rs-cta">{{ dueReviews() > 0 ? 'Tekrara başla' : 'Kazanımlarım' }} →</span>
     </a>
+    @if (reviewCards().length > 0) {
+      <a routerLink="/radar" class="review-strip radar-strip">
+        <span class="rs-icon">🎯</span>
+        <span class="rs-info">
+          <strong>Yanlış Tespit Radarı</strong>
+          <span>{{ reviewCards().length }} yanlışın var. Neden yanlış yaptığını işaretle, asıl eksiğini bul.</span>
+        </span>
+        <span class="rs-cta">Radarı aç →</span>
+      </a>
+    }
     <app-student-classes />
     <app-my-behavior />
   }

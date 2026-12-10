@@ -43,7 +43,7 @@ export class MiniLessonPage {
   quizRight = signal(0);
   quizTotal = signal(0);
   saved = signal<{ xp: number } | null>(null);
-  private answered: { q: Question; correct: boolean }[] = [];
+  private answered: { q: Question; correct: boolean; chosen: string | null }[] = [];
 
   step = computed(() => this.steps()[this.index()] ?? null);
   pct = computed(() => Math.round((this.index() / Math.max(1, this.steps().length - 1)) * 100));
@@ -93,7 +93,7 @@ export class MiniLessonPage {
         this.quizRight.update((n) => n + 1);
         sfx.correct();
       } else sfx.wrong();
-      this.answered.push({ q: s.q, correct: right });
+      this.answered.push({ q: s.q, correct: right, chosen: s.q.options[i]?.id ?? null });
     }
   }
 
@@ -121,7 +121,7 @@ export class MiniLessonPage {
     const checks = this.steps().filter((s) => s.kind === 'check').length;
     const res = await this.progress.recordStudy(user, checks + this.quizTotal(), this.checksRight() + this.quizRight());
     if (res) this.saved.set({ xp: res.xpGained });
-    if (this.answered.length) void this.learning.record(user, this.answered.map((a) => answeredPool(a.q, a.correct)));
+    if (this.answered.length) void this.learning.record(user, this.answered.map((a) => answeredPool(a.q, a.correct, a.chosen)), 'ders');
   }
 
   restart() {

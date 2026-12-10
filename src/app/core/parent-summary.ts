@@ -94,7 +94,12 @@ export function weekSummary(attempts: TestAttempt[], games: GameLite[], now = Da
 }
 
 /** Plain-language advice for the parent. */
-export function parentTips(summary: WeekSummary, weak: OutcomeStat[], dueReview: number): string[] {
+export function parentTips(
+  summary: WeekSummary,
+  weak: OutcomeStat[],
+  dueReview: number,
+  radar: { notYet: number; root: string | null } = { notYet: 0, root: null }
+): string[] {
   const tips: string[] = [];
   const active = summary.activeDays.filter(Boolean).length;
   if (active === 0) tips.push('Bu hafta hiç çalışma yok. Günde 15 dakikalık kısa bir çalışma alışkanlığı başlatmak iyi olur.');
@@ -104,6 +109,8 @@ export function parentTips(summary: WeekSummary, weak: OutcomeStat[], dueReview:
   if (summary.trend !== null && summary.trend >= 10) tips.push(`Başarı geçen haftaya göre ${summary.trend} puan arttı. 👏`);
   if (dueReview > 0) tips.push(`${dueReview} soru akıllı tekrarda bekliyor. Bugün "Günün tekrarı"nı yapmasını hatırlatabilirsiniz.`);
   if (weak.length) tips.push(`En çok zorlandığı kazanım: ${weak[0].code}. Bu konudan birkaç soru çözmesi faydalı olur.`);
+  if (radar.root) tips.push(`Yanlış Tespit Radarı asıl eksiği daha geride buldu: ${radar.root}. Önce bu konuyu pekiştirmesi, sonraki konuları da kolaylaştırır.`);
+  else if (radar.notYet >= 3) tips.push(`${radar.notYet} soruda "Hâlâ anlamadım" dedi. Radar'da bu sorularla geriye doğru iz sürmesini önerebilirsiniz.`);
   return tips;
 }
 

@@ -385,6 +385,12 @@ export const routes: Routes = [
     loadComponent: () => import('./features/live/live-play/live-play').then(m => m.LivePlay),
   },
   {
+    path: 'radar',
+    canActivate: [authGuard],
+    title: 'Yanlış Tespit Radarı',
+    loadComponent: () => import('./features/radar/radar-page').then(m => m.RadarPage),
+  },
+  {
     path: 'tekrar',
     canActivate: [authGuard],
     loadComponent: () => import('./features/review/smart-review/smart-review').then(m => m.SmartReview),

@@ -14,7 +14,7 @@ import {
 import { Observable, catchError, map, of } from 'rxjs';
 import { AppUser } from '../../models/user';
 import { Question } from '../../models/question';
-import { AnsweredPoolQuestion, OutcomeStat, OutcomeStatsDoc, ReviewCard } from '../../models/learning';
+import { AnsweredPoolQuestion, OutcomeStat, OutcomeStatsDoc, RadarStatus, ReviewCard, WrongReason, WrongSource } from '../../models/learning';
 import { nextCard, outcomeDeltas } from '../learning';
 import { SeenQuestionsService } from './seen-questions';
 
@@ -47,12 +47,23 @@ export class LearningService {
       .map((s) => ({ ...(s!.data() as Question), id: s!.id }));
   }
 
+  /** Yanlış Tespit Radarı: the student's verdict, reason or ters iz sürme root on a wrong card. */
+  async mark(
+    uid: string,
+    questionId: string,
+    patch: { status?: RadarStatus; reason?: WrongReason; root?: string | null; rootText?: string | null }
+  ): Promise<void> {
+    const clean: Record<string, unknown> = { updatedAt: Date.now() };
+    for (const [k, v] of Object.entries(patch)) if (v !== undefined) clean[k] = typeof v === 'string' ? v.slice(0, 200) : v;
+    await setDoc(doc(this.firestore, `users/${uid}/reviewCards/${questionId}`), clean, { merge: true });
+  }
+
   /**
    * After a test, quiz or review: update the cards, the student's kazanım
    * totals and the kazanım columns their teachers see. Never throws; a failed
    * write only means a card is scheduled a little differently.
    */
-  async record(user: AppUser, answers: AnsweredPoolQuestion[]): Promise<void> {
+  async record(user: AppUser, answers: AnsweredPoolQuestion[], source?: WrongSource): Promise<void> {
     if (answers.length === 0) return;
     // Soru rotasyonu: çözülen havuz soruları bu konuda tekrar ilk sırada gelmesin.
     void this.seen.record(user.uid, answers.filter((a) => !a.noCard));
@@ -65,7 +76,7 @@ export class LearningService {
       for (const a of answers) {
         if (a.noCard) continue;
         const ref = doc(this.firestore, `users/${user.uid}/reviewCards/${a.questionId}`);
-        const change = nextCard(byId.get(a.questionId) ?? null, a, now);
+        const change = nextCard(byId.get(a.questionId) ?? null, a, now, source);
         if (change.kind === 'save') {
           batch.set(ref, change.card);
           byId.set(a.questionId, change.card);
@@ -108,8 +119,9 @@ export class LearningService {
 }
 
 /** Shapes a pool question + the student's choice for `record`. */
-export function answeredPool(q: Question, correct: boolean): AnsweredPoolQuestion {
+export function answeredPool(q: Question, correct: boolean, chosen?: string | null): AnsweredPoolQuestion {
   return {
+    ...(chosen !== undefined ? { chosen } : {}),
     questionId: q.id,
     categoryId: q.categoryId,
     subject: q.subject ?? '',

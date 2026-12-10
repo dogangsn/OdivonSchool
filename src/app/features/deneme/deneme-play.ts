@@ -342,7 +342,7 @@ export class DenemePlay implements OnDestroy {
     this.deneme.set({ ...d, ...patch });
     // Yanlışlar Akıllı Tekrar'a gider, çözülen sorular rotasyonda işaretlenir, günlük hedef ilerler.
     const answered = denemeQuestionIds(d).filter((id) => this.answers()[id] && qs.get(id));
-    void this.learning.record(user, answered.map((id) => answeredPool(qs.get(id)!, this.answers()[id] === qs.get(id)!.correctOptionId)));
+    void this.learning.record(user, answered.map((id) => answeredPool(qs.get(id)!, this.answers()[id] === qs.get(id)!.correctOptionId, this.answers()[id])), 'deneme');
     void this.progress.recordStudy(user, answered.length, result.correct);
     this.mode.set('result');
     window.scrollTo({ top: 0 });

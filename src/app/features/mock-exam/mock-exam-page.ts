@@ -229,7 +229,7 @@ export class MockExamPage implements OnDestroy {
     this.playedNow.set(true);
     // Wrong answers feed akıllı tekrar; answered questions count toward the daily goal.
     const answered = ex.sections.flatMap((s) => s.questionIds).filter((id) => this.answers()[id] && qs.get(id));
-    void this.learning.record(user, answered.map((id) => answeredPool(qs.get(id)!, this.answers()[id] === qs.get(id)!.correctOptionId)));
+    void this.learning.record(user, answered.map((id) => answeredPool(qs.get(id)!, this.answers()[id] === qs.get(id)!.correctOptionId, this.answers()[id])), 'deneme');
     void this.progress.recordStudy(user as AppUser, answered.length, score.correct);
     await this.loadRanking(result);
     this.mode.set('result');

@@ -12,6 +12,7 @@ import { isParent } from '../../models/user';
 import { hasPremium } from '../../models/subscription';
 import { WeekSummary, parentTips, weakestOutcomes, weekSummary } from '../../core/parent-summary';
 import { dueCards, outcomeKey } from '../../core/learning';
+import type { ReviewCard } from '../../models/learning';
 import { levelForXp } from '../../games/scoring';
 import { ChildSchool } from './child-school/child-school';
 
@@ -136,7 +137,7 @@ export class ParentHome {
         streak: data.user.streakDays ?? 0,
         due,
         weak,
-        tips: parentTips(week, weakStats, due),
+        tips: parentTips(week, weakStats, due, radarForParent(data.cards)),
         minik: null,
       });
     } catch (err) {
@@ -211,4 +212,17 @@ export class ParentHome {
   dateLabel(at: number): string {
     return new Date(at).toLocaleDateString('tr-TR', { day: 'numeric', month: 'short' });
   }
+}
+
+/** Most frequent kök eksik and the "hâlâ anlamadım" count from the child's radar. */
+function radarForParent(cards: ReviewCard[]): { notYet: number; root: string | null } {
+  const roots = new Map<string, number>();
+  let notYet = 0;
+  for (const c of cards) {
+    if (c.status === 'understood') continue;
+    if (c.status === 'notYet') notYet++;
+    if (c.rootText || c.root) roots.set(c.rootText || c.root!, (roots.get(c.rootText || c.root!) ?? 0) + 1);
+  }
+  const root = [...roots.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+  return { notYet, root };
 }

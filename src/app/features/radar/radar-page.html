@@ -1,0 +1,288 @@
+<div class="rd container animate-fade-in">
+  @switch (mode()) {
+    @case ('trace') {
+      @if (run(); as r) {
+        <div class="rd-session card">
+          <div class="rd-session-head">
+            <span class="rd-pill">🧭 Ters iz sürme</span>
+            <button type="button" class="btn ghost sm" (click)="home()">Vazgeç</button>
+          </div>
+          <p class="rd-small">Yanlışın: <b>{{ r.targetText }}</b>. Şimdi geriye doğru gidip asıl eksiğin nerede başladığını buluyoruz.</p>
+          <ol class="rd-chain">
+            <li class="rd-node target">❌ <span>{{ r.targetText }}</span></li>
+            @for (s of r.steps; track $index) {
+              <li class="rd-node" [class]="'rd-node ' + stepState($index)">
+                <small>{{ kindLabels[s.kind] }}</small>
+                <span>{{ s.code ? s.code + ' · ' : '' }}{{ s.text }}</span>
+              </li>
+            }
+          </ol>
+          @if (busy()) {
+            <p class="rd-small">Sorular hazırlanıyor…</p>
+          } @else if (traceCurrent(); as q) {
+            <div class="rd-q">
+              <span class="rd-count">Basamak {{ r.stepIndex + 1 }} · Soru {{ r.qIndex + 1 }}/{{ r.questions.length }}</span>
+              <h2 class="rd-prompt">{{ q.prompt }} <app-speak [text]="q.prompt" [options]="q.options" /></h2>
+              <div class="rd-options">
+                @for (o of q.options; track o.id) {
+                  <button type="button" [class]="'rd-opt ' + optClass(q, r.picked, o.id)" [disabled]="!!r.picked" (click)="tracePick(o.id)">{{ o.text }}</button>
+                }
+              </div>
+              @if (r.picked) {
+                @if (r.picked !== q.correctOptionId) {
+                  <div class="rd-feedback bad">
+                    <p>Doğru cevap: <b>{{ correctText(q) }}</b></p>
+                    @if (q.explanation) { <p class="rd-explain">💡 {{ q.explanation }}</p> }
+                  </div>
+                } @else {
+                  <p class="rd-feedback good">✔ Doğru</p>
+                }
+                <button type="button" class="btn primary" (click)="traceNext()">Devam →</button>
+              }
+            </div>
+          }
+        </div>
+      }
+    }
+    @case ('traceDone') {
+      @if (run(); as r) {
+        <div class="rd-session card rd-done">
+          <span class="rd-big">🎯</span>
+          @if (r.root; as root) {
+            <h2>Kök eksik bulundu</h2>
+            <p>Yanlışın <b>{{ r.targetText }}</b> sorusundaydı ama asıl eksik daha geride:</p>
+            <div class="rd-root">{{ root.code ? root.code + ' · ' : '' }}{{ root.text }}</div>
+            <p class="rd-small">Önce bu basamağı sağlamlaştır, sonra asıl konu kendiliğinden kolaylaşır.</p>
+            <div class="rd-actions">
+              <button type="button" class="btn primary" [disabled]="busy()" (click)="startRemedy(root.code ?? root.categoryId, root.categoryId, root.code ?? root.text)">🩹 5 soruluk telafi</button>
+              <a class="btn outline" [routerLink]="['/test', root.categoryId]">Bu konudan test çöz</a>
+            </div>
+          } @else {
+            <h2>Önkoşullar sağlam</h2>
+            <p>Geriye doğru baktık, önceki basamakları biliyorsun. Eksik doğrudan <b>{{ r.targetText }}</b> kazanımında.</p>
+            <div class="rd-actions">
+              <button type="button" class="btn primary" [disabled]="busy()" (click)="startRemedy(r.card.outcomeCode ?? r.card.categoryId, r.card.categoryId, r.targetText)">🩹 Bu kazanımdan 5 soru</button>
+              <a class="btn outline" [routerLink]="['/test', r.card.categoryId]">Bu konudan test çöz</a>
+            </div>
+          }
+          @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+          <button type="button" class="btn ghost" (click)="home()">← Radara dön</button>
+        </div>
+      }
+    }
+    @case ('remedy') {
+      @if (remedyCurrent(); as q) {
+        <div class="rd-session card">
+          <div class="rd-session-head">
+            <span class="rd-pill">🩹 Telafi · {{ remedyTitle() }}</span>
+            <span class="rd-count">Soru {{ remedyIndex() + 1 }}/{{ remedyQs().length }}</span>
+          </div>
+          <h2 class="rd-prompt">{{ q.prompt }} <app-speak [text]="q.prompt" [options]="q.options" /></h2>
+          <div class="rd-options">
+            @for (o of q.options; track o.id) {
+              <button type="button" [class]="'rd-opt ' + optClass(q, remedyPicked(), o.id)" [disabled]="!!remedyPicked()" (click)="remedyPick(o.id)">{{ o.text }}</button>
+            }
+          </div>
+          @if (remedyPicked(); as p) {
+            @if (p !== q.correctOptionId) {
+              <div class="rd-feedback bad">
+                <p>Doğru cevap: <b>{{ correctText(q) }}</b></p>
+                @if (q.explanation) { <p class="rd-explain">💡 {{ q.explanation }}</p> }
+              </div>
+            } @else {
+              <p class="rd-feedback good">✔ Doğru</p>
+            }
+            <button type="button" class="btn primary" (click)="remedyNext()">{{ remedyIndex() < remedyQs().length - 1 ? 'Sonraki →' : 'Bitir' }}</button>
+          }
+        </div>
+      }
+    }
+    @case ('remedyDone') {
+      <div class="rd-session card rd-done">
+        <span class="rd-big">{{ remedyCorrect() === remedyQs().length ? '🏆' : '🌱' }}</span>
+        <h2>{{ remedyCorrect() }}/{{ remedyQs().length }} doğru</h2>
+        <p>{{ remedyCorrect() === remedyQs().length ? 'Bu basamak artık sağlam. Asıl soruya dönüp "Anladım" diyebilirsin.' : 'Yanlışların Akıllı Tekrar’a eklendi. Birkaç gün içinde yeniden karşına çıkacak.' }}</p>
+        <button type="button" class="btn primary" (click)="home()">← Radara dön</button>
+      </div>
+    }
+    @default {
+      <a routerLink="/panel" class="rd-back">← Panel</a>
+      <section class="rd-hero">
+        <div>
+          <span class="rd-badge">🎯 Yanlış Tespit Radarı</span>
+          <h1>Her yanlışın izini sür</h1>
+          <p>Yanlışlarını tek tek incele, neden yanlış yaptığını işaretle. Anlamadığın sorularda geriye doğru iz sürüp asıl eksiğin hangi basamakta başladığını bul.</p>
+        </div>
+        <div class="rd-stats">
+          <button type="button" class="rd-stat bad" [class.on]="filter() === 'notYet'" (click)="setFilter('notYet')">
+            <strong>{{ counts().notYet }}</strong><span>Hâlâ anlamadım</span>
+          </button>
+          <button type="button" class="rd-stat good" [class.on]="filter() === 'understood'" (click)="setFilter('understood')">
+            <strong>{{ counts().understood }}</strong><span>Anladım</span>
+          </button>
+          <button type="button" class="rd-stat" [class.on]="filter() === 'open'" (click)="setFilter('open')">
+            <strong>{{ counts().open }}</strong><span>İncelenmedi</span>
+          </button>
+          <button type="button" class="rd-stat" [class.on]="filter() === 'all'" (click)="setFilter('all')">
+            <strong>{{ counts().total }}</strong><span>Tümü</span>
+          </button>
+        </div>
+      </section>
+      @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+
+      @if (cards() === null) {
+        <p class="rd-small">Yükleniyor…</p>
+      } @else if (!cards()!.length) {
+        <div class="card rd-empty">
+          <span class="rd-big">🎉</span>
+          <h2>Radarda yanlış yok</h2>
+          <p>Test, deneme ve Bilgi Yarışması'nda yaptığın yanlışlar buraya gelir.</p>
+          <div class="rd-actions">
+            <a routerLink="/panel/kategoriler" class="btn primary">Test çöz</a>
+            <a routerLink="/deneme" class="btn outline">Deneme çöz</a>
+          </div>
+        </div>
+      } @else {
+        <div class="rd-grid">
+          <section class="card rd-chart">
+            <h3>Yanlış yoğunluğu</h3>
+            @if (chart(); as ch) {
+              <svg [attr.viewBox]="'0 0 ' + size + ' ' + size" role="img" aria-label="Derslere göre açık yanlış sayısı">
+                @for (ring of ch.rings; track $index) { <polygon [attr.points]="ring" class="rd-ring" /> }
+                @for (a of ch.axes; track a.name) {
+                  <line [attr.x1]="ch.center" [attr.y1]="ch.center" [attr.x2]="a.x" [attr.y2]="a.y" class="rd-axis" />
+                  <text [attr.x]="a.label.x" [attr.y]="a.label.y" class="rd-label" text-anchor="middle" dominant-baseline="middle"
+                    [class.on]="subject() === a.name" (click)="setSubject(a.name)">{{ a.name }} ({{ a.open }})</text>
+                }
+                <polygon [attr.points]="ch.polygon" class="rd-area" />
+                @for (d of ch.dots; track $index) { <circle [attr.cx]="d.x" [attr.cy]="d.y" r="3.5" class="rd-dot" /> }
+              </svg>
+            } @else {
+              <ul class="rd-bars">
+                @for (l of loads(); track l.subject) {
+                  <li>
+                    <button type="button" (click)="setSubject(l.subject)" [class.on]="subject() === l.subject">{{ l.subject }}</button>
+                    <div class="rd-bar"><div [style.width.%]="l.load * 100"></div></div>
+                    <b>{{ l.open }}</b>
+                  </li>
+                }
+              </ul>
+            }
+            <small class="rd-small">Bir derse dokunarak listeyi süzebilirsin. "Anladım" dediklerin sayılmaz.</small>
+          </section>
+
+          <section class="card rd-why">
+            <h3>Neden yanlış yapıyorum?</h3>
+            <ul class="rd-bars">
+              @for (r of reasons; track r) {
+                <li>
+                  <span>{{ reasonLabels[r].icon }} {{ reasonLabels[r].label }}</span>
+                  <div class="rd-bar"><div [style.width.%]="counts().total ? (counts().byReason[r] / counts().total) * 100 : 0"></div></div>
+                  <b>{{ counts().byReason[r] }}</b>
+                </li>
+              }
+            </ul>
+            @if (counts().byReason.dikkat + counts().byReason.okuma > counts().byReason.bilgi && counts().byReason.dikkat + counts().byReason.okuma >= 3) {
+              <p class="rd-tip">💡 Yanlışlarının çoğu bilgi eksiğinden değil, dikkatten. Soru kökünü işaretleyerek oku, şıkları elemeden işaretleme.</p>
+            } @else if (counts().byReason.sure >= 3) {
+              <p class="rd-tip">⏱️ Süre yetmiyor. Deneme Merkezi'nde mini denemelerle hızını artırabilirsin.</p>
+            }
+            @if (roots().length) {
+              <h3>🎯 Kök eksiklerim</h3>
+              <ul class="rd-roots">
+                @for (r of roots(); track r.root) {
+                  <li>
+                    <span>{{ r.text || r.root }} <small>({{ r.count }} yanlış)</small></span>
+                    <button type="button" class="btn outline sm" [disabled]="busy()" (click)="startRemedy(r.root, r.categoryId, r.text || r.root)">Telafi</button>
+                  </li>
+                }
+              </ul>
+            }
+            <a routerLink="/tekrar" class="btn ghost sm">🧠 Akıllı Tekrar'a git</a>
+          </section>
+        </div>
+
+        <div class="rd-filters">
+          <span>{{ shown().length }} soru</span>
+          @if (subject(); as s) { <button type="button" class="rd-chip on" (click)="setSubject(null)">{{ s }} ✕</button> }
+        </div>
+
+        <ul class="rd-list">
+          @for (c of visible(); track c.questionId) {
+            <li class="card rd-item" [class.nf]="c.status === 'notYet'" [class.ok]="c.status === 'understood'">
+              <button type="button" class="rd-item-head" (click)="toggle(c.questionId)" [attr.aria-expanded]="expanded() === c.questionId">
+                <span class="rd-tags">
+                  <span class="rd-tag">{{ c.subject }}</span>
+                  @if (c.source) { <span class="rd-tag soft">{{ sourceLabels[c.source] }}</span> }
+                  @if (c.wrongCount > 1) { <span class="rd-tag warn">{{ c.wrongCount }}. kez yanlış</span> }
+                  @if (c.status === 'notYet') { <span class="rd-tag bad">Hâlâ anlamadım</span> }
+                  @if (c.status === 'understood') { <span class="rd-tag good">Anladım</span> }
+                  @if (c.reason) { <span class="rd-tag soft">{{ reasonLabels[c.reason].icon }} {{ reasonLabels[c.reason].label }}</span> }
+                </span>
+                @if (question(c.questionId); as q) {
+                  <span class="rd-prompt-sm">{{ q.prompt }}</span>
+                } @else if (missing().has(c.questionId)) {
+                  <span class="rd-prompt-sm muted">Bu soru artık havuzda değil.</span>
+                } @else {
+                  <span class="rd-prompt-sm muted">Yükleniyor…</span>
+                }
+                <small class="rd-kaz">{{ label(c) }}</small>
+              </button>
+              @if (expanded() === c.questionId) {
+                @if (question(c.questionId); as q) {
+                  <div class="rd-detail">
+                    <div class="rd-options">
+                      @for (o of q.options; track o.id) {
+                        <div class="rd-opt" [class.right]="o.id === q.correctOptionId" [class.wrong]="o.id === c.chosen && o.id !== q.correctOptionId">
+                          {{ o.text }}
+                          @if (o.id === c.chosen && o.id !== q.correctOptionId) { <small>← senin cevabın</small> }
+                          @if (o.id === q.correctOptionId) { <small>✔ doğru</small> }
+                        </div>
+                      }
+                    </div>
+                    @if (c.chosen === null) { <p class="rd-small">Bu soruyu boş bırakmıştın.</p> }
+                    @if (q.explanation) { <p class="rd-explain">💡 {{ q.explanation }}</p> }
+                    @if (odiEnabled) { <button type="button" class="btn outline sm" (click)="askOdi(q, c.chosen)">🦉 Odi'ye sor</button> }
+
+                    <p class="rd-ask">Neden yanlış yaptın?</p>
+                    <div class="rd-reasons">
+                      @for (r of reasons; track r) {
+                        <button type="button" class="rd-chip" [class.on]="c.reason === r" [title]="reasonLabels[r].hint" (click)="mark(c, { reason: r })">
+                          {{ reasonLabels[r].icon }} {{ reasonLabels[r].label }}
+                        </button>
+                      }
+                    </div>
+                    <div class="rd-verdict">
+                      <button type="button" class="btn sm rd-yes" [class.on]="c.status === 'understood'" (click)="mark(c, { status: 'understood' })">✅ Anladım</button>
+                      <button type="button" class="btn sm rd-no" [class.on]="c.status === 'notYet'" (click)="mark(c, { status: 'notYet' })">❓ Hâlâ anlamadım</button>
+                    </div>
+                    @if (c.root) {
+                      <div class="rd-rootline">
+                        🎯 Kök eksik: <b>{{ c.rootText || c.root }}</b>
+                        <button type="button" class="btn outline sm" [disabled]="busy()" (click)="startRemedy(c.root, c.categoryId, c.rootText || c.root)">Telafi</button>
+                      </div>
+                    }
+                    @if (c.status === 'notYet' && c.reason !== 'dikkat' && c.reason !== 'okuma') {
+                      @if (canTrace(c)) {
+                        <button type="button" class="btn primary sm" [disabled]="busy()" (click)="startTrace(c)">🧭 Geriye doğru iz sür</button>
+                      } @else {
+                        <button type="button" class="btn primary sm" [disabled]="busy()" (click)="startRemedy(c.outcomeCode ?? c.categoryId, c.categoryId, label(c))">🩹 Bu konudan 5 soru</button>
+                      }
+                    } @else if (c.reason === 'dikkat' || c.reason === 'okuma') {
+                      <p class="rd-small">Dikkat hatalarında konu eksiği yok. Bu soru Akıllı Tekrar'da yeniden karşına çıkacak.</p>
+                    }
+                  </div>
+                } @else {
+                  <p class="rd-small">Bu soru havuzdan kaldırılmış.</p>
+                }
+              }
+            </li>
+          }
+        </ul>
+        @if (shown().length > visible().length) {
+          <button type="button" class="btn outline rd-more" (click)="more()">Daha fazla göster</button>
+        }
+      }
+    }
+  }
+</div>
