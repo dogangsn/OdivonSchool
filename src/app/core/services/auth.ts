@@ -11,6 +11,8 @@ import {
   updateProfile,
   User,
 } from '@angular/fire/auth';
+import { Functions, httpsCallableFromURL } from '@angular/fire/functions';
+import { apiUrl } from '../utils/api-url';
 import { Firestore, doc, docData, setDoc, getDoc, updateDoc } from '@angular/fire/firestore';
 import { Observable, switchMap, of, firstValueFrom, filter, take, tap, combineLatest, map, catchError, distinctUntilChanged } from 'rxjs';
 import type { SchoolSeat } from '../../models/school';
@@ -79,6 +81,7 @@ export function newUserDoc(
 export class AuthService {
   private auth = inject(Auth);
   private firestore = inject(Firestore);
+  private functions = inject(Functions);
 
   /** Firebase auth user (or null) as an observable. */
   readonly authState$ = authState(this.auth);
@@ -194,10 +197,33 @@ export class AuthService {
     return cred;
   }
 
-  /** Sends (or re-sends) the verification e-mail to the signed-in user. */
+  /**
+   * Sends (or re-sends) the verification e-mail to the signed-in user.
+   * First choice: Odivon's branded Turkish HTML mail from info@odivon.com
+   * (Worker /api/dogrulamaMaili). If that isn't available (SMTP secrets not
+   * set, mail server down), falls back to Firebase's own mail in Turkish.
+   */
   async sendVerificationEmail() {
     const user = this.auth.currentUser;
     if (!user) throw new Error('not-signed-in');
+    try {
+      const call = httpsCallableFromURL<null, { sent: boolean; alreadyVerified?: boolean }>(
+        this.functions,
+        apiUrl('dogrulamaMaili'),
+      );
+      const res = await call(null);
+      if (res.data?.sent || res.data?.alreadyVerified) return;
+    } catch (err) {
+      const code = (err as { code?: string })?.code ?? '';
+      // Rate limit: tell the user instead of sending a second mail another way.
+      if (code === 'functions/resource-exhausted') throw { code: 'auth/too-many-requests' };
+      console.warn('[AuthService] branded verification mail failed, using Firebase mail:', code || err);
+    }
+    await this.sendFirebaseVerificationEmail(user);
+  }
+
+  private async sendFirebaseVerificationEmail(user: User) {
+    this.auth.languageCode = 'tr';
     try {
       await sendEmailVerification(user, {
         url: `${location.origin}/eposta-dogrula`,
@@ -254,6 +280,7 @@ export class AuthService {
   }
 
   sendPasswordReset(email: string) {
+    this.auth.languageCode = 'tr';
     return sendPasswordResetEmail(this.auth, email.trim());
   }
 }

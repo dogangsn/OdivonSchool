@@ -32,7 +32,7 @@ export class AnalyticsService {
   pageView(title: string) {
     this.gtag?.('event', 'page_view', {
       page_title: title,
-      page_location: location.origin + location.pathname + location.search,
+      page_location: location.origin + location.pathname + safeSearch(location.search),
       page_path: location.pathname,
     });
   }
@@ -57,4 +57,14 @@ function readConsent(): ConsentChoice | null {
   } catch {
     return null;
   }
+}
+
+/** E-posta doğrulama / şifre sıfırlama kodları (oobCode) GA'ya gitmesin. */
+const SECRET_PARAMS = ['oobCode', 'apiKey', 'token'];
+function safeSearch(search: string): string {
+  if (!search) return '';
+  const params = new URLSearchParams(search);
+  for (const key of SECRET_PARAMS) params.delete(key);
+  const out = params.toString();
+  return out ? `?${out}` : '';
 }

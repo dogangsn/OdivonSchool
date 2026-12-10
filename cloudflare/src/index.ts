@@ -8,11 +8,13 @@ import { HttpsError, errorResponse, runCallable, type CallableHandler } from './
 import { paytrCallback, paytrStart } from './paytr';
 import { kitapPdf } from './bookProxy';
 import { destekMesaj } from './support';
+import { dogrulamaMaili } from './verifyEmail';
 
 /** Callable endpoints: the client calls them with httpsCallableFromURL(`/api/<name>`). */
 const CALLABLES: Record<string, CallableHandler> = {
   paytrStart,
   destekMesaj,
+  dogrulamaMaili,
 };
 
 export default {

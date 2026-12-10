@@ -37,7 +37,8 @@ export async function googleAccessToken(env: Env): Promise<string> {
   const claims = strToB64url(
     JSON.stringify({
       iss: sa.client_email,
-      scope: 'https://www.googleapis.com/auth/datastore',
+      // datastore: Firestore REST; cloud-platform: Identity Toolkit (doğrulama bağlantısı üretimi).
+      scope: 'https://www.googleapis.com/auth/datastore https://www.googleapis.com/auth/cloud-platform',
       aud: 'https://oauth2.googleapis.com/token',
       iat: now,
       exp: now + 3600,

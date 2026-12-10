@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "check": "tsc --noEmit",
-    "test": "esbuild test/api.test.ts test/support.test.ts --bundle --platform=node --format=esm --outdir=.test --out-extension:.js=.mjs --log-level=warning && node .test/api.test.mjs && node .test/support.test.mjs",
+    "test": "esbuild test/api.test.ts test/support.test.ts test/verifyEmail.test.ts --bundle --external:cloudflare:sockets --platform=node --format=esm --outdir=.test --out-extension:.js=.mjs --log-level=warning && node .test/api.test.mjs && node .test/support.test.mjs && node .test/verifyEmail.test.mjs",
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },

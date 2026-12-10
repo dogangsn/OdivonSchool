@@ -24,8 +24,14 @@
     "ADMIN_URL": "https://adminschool.odivon.com"
   },
   // Canlı destek hız sınırı: IP başına dakikada 6 mesaj (cloudflare/src/support.ts).
-  "ratelimits": [{ "name": "SUPPORT_LIMITER", "namespace_id": "1701", "simple": { "limit": 6, "period": 60 } }],
+  // Doğrulama e-postası: kullanıcı başına dakikada 3 (cloudflare/src/verifyEmail.ts).
+  "ratelimits": [
+    { "name": "SUPPORT_LIMITER", "namespace_id": "1701", "simple": { "limit": 6, "period": 60 } },
+    { "name": "EMAIL_LIMITER", "namespace_id": "1702", "simple": { "limit": 3, "period": 60 } }
+  ],
   // Secrets (wrangler secret put / CI): PAYTR_MERCHANT_ID, PAYTR_MERCHANT_KEY,
-  // PAYTR_MERCHANT_SALT, FIREBASE_SERVICE_ACCOUNT (service account JSON).
+  // PAYTR_MERCHANT_SALT, FIREBASE_SERVICE_ACCOUNT (service account JSON),
+  // SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS (doğrulama e-postası, info@odivon.com).
+  // İsteğe bağlı var: MAIL_FROM (varsayılan "Odivon <SMTP_USER>").
   "observability": { "enabled": true }
 }

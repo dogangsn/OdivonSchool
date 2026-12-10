@@ -59,6 +59,20 @@ Test bitince `wrangler.jsonc` içinde `PAYTR_TEST_MODE` değerini `"0"` yapın.
   `npx wrangler secret put TELEGRAM_BOT_TOKEN` ve `npx wrangler secret put TELEGRAM_CHAT_ID`.
 - **Hız sınırı:** `wrangler.jsonc` → `ratelimits` (IP başına dakikada 6 mesaj).
 
+## Doğrulama e-postası (info@odivon.com, Odivon tasarımı)
+
+`/api/dogrulamaMaili` Türkçe, markalı HTML doğrulama e-postasını SMTP ile yollar;
+bağlantı `https://school.odivon.com/hesap-islem` sayfasına gelir. Secret'lar
+(Worker → Settings → Variables and Secrets):
+
+- `SMTP_HOST` (ör. mail sağlayıcının SMTP sunucusu), `SMTP_PORT` (465 = SSL/TLS, 587 = STARTTLS; 25 Workers'ta kapalı)
+- `SMTP_USER` = `info@odivon.com`, `SMTP_PASS` = posta kutusu / uygulama şifresi
+- İsteğe bağlı `MAIL_FROM` (varsayılan `Odivon <SMTP_USER>`)
+
+Bunlar yoksa uygulama Firebase'in kendi (Türkçe) e-postasına geri düşer.
+Bağlantı `FIREBASE_SERVICE_ACCOUNT` ile Identity Toolkit'ten üretilir (ek IAM gerekmez,
+firebase-adminsdk hesabında yetki var). Kullanıcı başına dakikada 3 e-posta (`EMAIL_LIMITER`).
+
 ## Geliştirme
 
 ```

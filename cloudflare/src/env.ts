@@ -17,4 +17,13 @@ export interface Env {
   TELEGRAM_CHAT_ID?: string;
   /** Canlı destek: IP başına dakikada 6 mesaj (wrangler.jsonc ratelimits). */
   SUPPORT_LIMITER?: RateLimit;
+  /** Doğrulama e-postası (info@odivon.com): SMTP bilgileri. Port 465 = TLS, 587 = STARTTLS. */
+  SMTP_HOST?: string;
+  SMTP_PORT?: string;
+  SMTP_USER?: string;
+  SMTP_PASS?: string;
+  /** Görünen gönderen; yoksa "Odivon <SMTP_USER>". */
+  MAIL_FROM?: string;
+  /** Kullanıcı başına dakikada 3 doğrulama e-postası. */
+  EMAIL_LIMITER?: RateLimit;
 }

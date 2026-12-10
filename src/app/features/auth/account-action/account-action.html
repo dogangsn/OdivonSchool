@@ -1,0 +1,73 @@
+<div class="action-wrapper animate-fade-in">
+  <div class="action-card">
+    <a routerLink="/" class="brand">
+      <img src="/logo.png" alt="" width="40" height="40" />
+      <span>Odivon</span>
+    </a>
+
+    @switch (view()) {
+      @case ('loading') {
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Bağlantı kontrol ediliyor...</p>
+      }
+
+      @case ('verified') {
+        <div class="badge success">✓</div>
+        <h1>E-postan doğrulandı!</h1>
+        <p>Teşekkürler, hesabın artık hazır. Öğrenmeye kaldığın yerden devam edebilirsin.</p>
+        <button type="button" class="btn primary lg" (click)="continue()">
+          {{ signedIn() ? 'Odivon\'a devam et' : 'Giriş yap' }}
+        </button>
+      }
+
+      @case ('reset-form') {
+        <div class="badge">🔑</div>
+        <h1>Yeni şifreni belirle</h1>
+        <p><strong>{{ resetEmail() }}</strong> hesabı için yeni bir şifre seç.</p>
+        <form class="reset-form" (ngSubmit)="saveNewPassword()">
+          <label for="pw">Yeni şifre</label>
+          <input id="pw" name="pw" [type]="showPassword() ? 'text' : 'password'" autocomplete="new-password" [(ngModel)]="password" required minlength="6" />
+          <label for="pw2">Yeni şifre (tekrar)</label>
+          <input id="pw2" name="pw2" [type]="showPassword() ? 'text' : 'password'" autocomplete="new-password" [(ngModel)]="password2" required />
+          <label class="check">
+            <input type="checkbox" [checked]="showPassword()" (change)="showPassword.set(!showPassword())" />
+            Şifreyi göster
+          </label>
+          @if (formError()) {
+            <div class="alert danger">{{ formError() }}</div>
+          }
+          <button type="submit" class="btn primary lg" [disabled]="saving()">
+            {{ saving() ? 'Kaydediliyor...' : 'Şifreyi kaydet' }}
+          </button>
+        </form>
+      }
+
+      @case ('reset-done') {
+        <div class="badge success">✓</div>
+        <h1>Şifren güncellendi</h1>
+        <p>Artık yeni şifrenle giriş yapabilirsin.</p>
+        <a routerLink="/giris" class="btn primary lg">Giriş yap</a>
+      }
+
+      @case ('recovered') {
+        <div class="badge success">✓</div>
+        <h1>E-posta adresin geri alındı</h1>
+        <p>
+          Hesabının e-posta adresi yeniden <strong>{{ restoredEmail() }}</strong> oldu.
+          Bu değişikliği sen yapmadıysan güvenliğin için şifreni de değiştir.
+        </p>
+        <a routerLink="/giris" class="btn primary lg">Giriş yap</a>
+      }
+
+      @case ('error') {
+        <div class="badge danger">!</div>
+        <h1>Bağlantı açılamadı</h1>
+        <p>{{ errorText() }}</p>
+        <div class="actions">
+          <a routerLink="/eposta-dogrula" class="btn primary lg">Yeni doğrulama e-postası iste</a>
+          <a routerLink="/giris" class="btn outline lg">Giriş yap</a>
+        </div>
+      }
+    }
+  </div>
+</div>
