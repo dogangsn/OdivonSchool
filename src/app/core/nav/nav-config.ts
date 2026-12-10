@@ -132,6 +132,7 @@ export function buildNav(user: Viewer): NavGroup[] {
 
   if (!parent && !minik) {
     const tools: NavItem[] = [
+      { label: 'Grafik hesap makinesi', desc: 'Fonksiyon çiz, hesapla', path: '/araclar/grafik-hesap-makinesi', icon: 'chart' },
       { label: 'Beyaz tahta', desc: 'Çok sayfalı çizim tahtası', path: '/araclar/beyaz-tahta', icon: 'pen' },
       { label: 'Geri sayım', desc: 'Etkinlik ve sınav süresi', path: '/araclar/geri-sayim', icon: 'timer' },
       { label: 'Şans çarkı', desc: 'Çarkı çevir, isim seç', path: '/araclar/sans-carki', icon: 'wheel' },

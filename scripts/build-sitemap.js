@@ -50,6 +50,7 @@ const STATIC = [
   ['/araclar/ders-akisi', '0.6', 'monthly'],
   ['/araclar/nefes-molasi', '0.6', 'monthly'],
   ['/araclar/islem-kagidi', '0.6', 'monthly'],
+  ['/araclar/grafik-hesap-makinesi', '0.7', 'monthly'],
   ['/okuma', '0.7', 'weekly'],
   ['/okuma/gunun-okumasi', '0.6', 'daily'],
   ['/okuma-kurdu', '0.6', 'monthly'],
