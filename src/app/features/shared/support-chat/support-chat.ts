@@ -130,7 +130,9 @@ function loadTurnstile(): Promise<void> {
                   <input type="text" maxlength="80" placeholder="Adınız *" autocomplete="name"
                     [value]="name()" (input)="name.set($any($event.target).value)" aria-label="Adınız" />
                   <input type="email" maxlength="120" placeholder="E-posta (isteğe bağlı)" autocomplete="email"
-                    [value]="email()" (input)="email.set($any($event.target).value)" aria-label="E-posta" />
+                    [value]="email()" (input)="email.set($any($event.target).value)" aria-label="E-posta"
+                    [class.bad]="emailInvalid()" [attr.aria-invalid]="emailInvalid()" />
+                  @if (emailInvalid()) { <small class="sc-hint">E-posta adresi geçerli görünmüyor (ör. ad&#64;ornek.com).</small> }
                   <label class="sc-consent">
                     <input type="checkbox" [checked]="consent()" (change)="consent.set($any($event.target).checked)" />
                     <span><a routerLink="/kvkk" target="_blank">Aydınlatma metnini</a> okudum; mesajımın yanıtlanması için işlenmesini kabul ediyorum.</span>
@@ -219,10 +221,16 @@ export class SupportChat implements AfterViewChecked, OnDestroy {
     return !!c && c.lastFrom === 'user' && c.adminSeenAt >= c.lastAt;
   });
 
+  /** E-posta isteğe bağlı; yazıldıysa geçerli olmalı (Worker da aynı kontrolü yapar). */
+  emailInvalid = computed(() => {
+    const e = this.email().trim();
+    return !!e && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e);
+  });
+
   canSend = computed(() => {
     if (this.sending() || !this.draft().trim()) return false;
     if (!this.support.chatId() && this.isGuest()) {
-      if (this.name().trim().length < 2 || !this.consent()) return false;
+      if (this.name().trim().length < 2 || !this.consent() || this.emailInvalid()) return false;
       if (environment.turnstileSiteKey && !this.turnstileToken()) return false;
     }
     return true;
