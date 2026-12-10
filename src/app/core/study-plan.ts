@@ -113,7 +113,7 @@ export function buildStudyPlan(input: PlanInput, week: string): StudyPlan {
     }
 
     if (weekend && (input.grade >= 5) && !out.some((x) => x.tasks.some((t) => t.type === 'mock'))) {
-      tasks.push({ id: `${key}-mock`, type: 'mock', title: 'Haftalık deneme', detail: 'Netini ve sıralamanı gör.', link: '/deneme', minutes: 60 });
+      tasks.push({ id: `${key}-mock`, type: 'mock', title: 'Haftalık deneme', detail: 'Netini ve sıralamanı gör.', link: '/deneme/haftalik', minutes: 60 });
     } else {
       const c = freshQueue[fi] ?? (weak.length ? undefined : revisit[ri % Math.max(1, revisit.length)]);
       if (freshQueue[fi]) fi++;

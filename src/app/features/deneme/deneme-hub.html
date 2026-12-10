@@ -1,0 +1,131 @@
+<div class="container hub">
+  <header class="hero">
+    <div>
+      <span class="badge">📝 Deneme Merkezi</span>
+      <h1>Deneme sınavları</h1>
+      <p>Soru havuzumuzdan sana özel kurulan, gerçek sınav gibi süreli denemeler. Optik form, oturumlar, net ve puan hesabı, konu konu analiz.</p>
+    </div>
+    @if (grade() !== null) {
+      <label class="grade-pick">
+        <span>Sınıf</span>
+        <select [value]="grade()" (change)="chooseGrade($any($event.target).value)">
+          @if (grade() === -1) { <option value="-1" disabled>Seç</option> }
+          @for (g of gradeChoices; track g.value) {
+            <option [value]="g.value" [selected]="g.value === grade()">{{ g.label }}</option>
+          }
+        </select>
+      </label>
+    }
+  </header>
+
+  @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+
+  @if (active().length) {
+    <section class="card">
+      <h2>⏳ Yarım kalan denemelerin</h2>
+      <ul class="rows">
+        @for (h of active(); track h.id) {
+          <li>
+            <span class="ico">{{ h.icon }}</span>
+            <div class="grow"><b>{{ h.title }}</b><small>{{ date(h.createdAt) }} · {{ statusText(h) }}</small></div>
+            <a class="btn primary sm" [routerLink]="['/deneme', h.id]">Devam et</a>
+            <button type="button" class="btn ghost sm" (click)="remove(h)" aria-label="Sil">🗑</button>
+          </li>
+        }
+      </ul>
+    </section>
+  }
+
+  <a class="card weekly" routerLink="/deneme/haftalik">
+    <span class="ico big">🏆</span>
+    <div class="grow">
+      <b>Haftalık Ortak Deneme</b>
+      <small>Bu hafta sınıfındaki herkes aynı soruları çözüyor. Netini ve Odivon geneli sıralamanı gör.</small>
+    </div>
+    <span class="go">→</span>
+  </a>
+
+  @if (grade() === -1) {
+    <div class="card center"><p>Sana uygun denemeleri gösterebilmemiz için yukarıdan sınıfını seç.</p></div>
+  }
+
+  @if (main().length) {
+    <section>
+      <h2>Deneme seç</h2>
+      <div class="grid">
+        @for (t of main(); track t.id) {
+          <article class="card tpl" [class.full]="t.kind === 'tam'">
+            <div class="tpl-head"><span class="ico">{{ t.icon }}</span><b>{{ t.title }}</b></div>
+            <p>{{ t.desc }}</p>
+            <ul class="secs">
+              @for (s of t.sessions; track s.id) {
+                @if (t.sessions.length > 1) { <li class="sess">{{ s.name }} · {{ s.minutes }} dk</li> }
+                @for (x of s.sections; track x.id) {
+                  <li>{{ x.name }}<span>{{ sectionCount(x) }}</span></li>
+                }
+              }
+            </ul>
+            <button type="button" class="btn primary" [disabled]="!!building()" (click)="start(t)">
+              {{ building() === t.id ? 'Sorular seçiliyor…' : 'Başla' }}
+            </button>
+          </article>
+        }
+      </div>
+    </section>
+  }
+
+  @if (brans().length) {
+    <section>
+      <h2>Branş denemeleri</h2>
+      <p class="muted">Tek dersten 20 soru, 30 dakika. Konulara eşit dağıtılır.</p>
+      <div class="chips">
+        @for (t of brans(); track t.id) {
+          <button type="button" class="chip" [disabled]="!!building()" (click)="start(t)">
+            {{ building() === t.id ? '…' : '📚' }} {{ t.title.replace(' Branş Denemesi', '') }}
+          </button>
+        }
+      </div>
+    </section>
+  }
+
+  @if (trend().length > 1) {
+    <section class="card">
+      <h2>📈 Net gelişimin (tam denemeler)</h2>
+      <div class="trend">
+        @for (h of trend(); track h.id) {
+          <a class="bar" [routerLink]="['/deneme', h.id]" [title]="h.title + ': ' + h.result!.net + ' net'">
+            <span class="v">{{ h.result!.net }}</span>
+            <span class="fill" [style.height.%]="(h.result!.net / trendMax()) * 100"></span>
+            <small>{{ date(h.createdAt).split(' ').slice(0, 2).join(' ') }}</small>
+          </a>
+        }
+      </div>
+    </section>
+  }
+
+  <section class="card">
+    <h2>Geçmiş denemelerim</h2>
+    @if (!historyLoaded()) {
+      <p class="muted">Yükleniyor…</p>
+    } @else if (!done().length) {
+      <p class="muted">Henüz bitirdiğin bir deneme yok. Yukarıdan bir deneme seçerek başla.</p>
+    } @else {
+      <ul class="rows">
+        @for (h of done(); track h.id) {
+          <li>
+            <span class="ico">{{ h.icon }}</span>
+            <div class="grow">
+              <b>{{ h.title }}</b>
+              <small>{{ date(h.createdAt) }} · {{ h.result?.correct }}D {{ h.result?.wrong }}Y {{ h.result?.empty }}B</small>
+            </div>
+            <div class="score">
+              <b>{{ h.result?.net }} net</b>
+              @if (h.result?.score) { <small>{{ h.result?.score }} puan</small> }
+            </div>
+            <a class="btn outline sm" [routerLink]="['/deneme', h.id]">Sonuç</a>
+          </li>
+        }
+      </ul>
+    }
+  </section>
+</div>

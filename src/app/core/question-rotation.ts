@@ -80,6 +80,22 @@ export function pickRotating<T extends { id: string }>(
   };
 }
 
+/**
+ * Havuzun tamamını öncelik sırasıyla verir (karıştırmadan): önce görülmemişler
+ * (rastgele), sonra son cevabı yanlış olanlar, sonra en eski görülenler.
+ * Deneme sınavı bir konudan birkaç soru alırken bu sırayla alır.
+ */
+export function rotationOrder<T extends { id: string }>(pool: T[], seen: SeenMap, rng: () => number = Math.random): T[] {
+  const unseen = shuffle(pool.filter((q) => !seen[q.id]), rng);
+  const seenQs = shuffle(pool.filter((q) => !!seen[q.id]), rng).sort((a, b) => {
+    const sa = seen[a.id];
+    const sb = seen[b.id];
+    if (sa.c !== sb.c) return sa.c ? 1 : -1;
+    return sa.t - sb.t;
+  });
+  return [...unseen, ...seenQs];
+}
+
 /** Cevapları kategori başına görülme kayıtlarına çevirir. */
 export function seenUpdates(answers: SeenAnswer[], now: number): Map<string, SeenMap> {
   const out = new Map<string, SeenMap>();

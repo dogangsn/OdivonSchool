@@ -92,7 +92,7 @@ export function buildNav(user: Viewer): NavGroup[] {
       },
     ];
     if (!guest) {
-      learn.push({ label: 'Deneme sınavı', desc: 'Süreli, karışık deneme', path: '/deneme', icon: 'trophy' });
+      learn.push({ label: 'Deneme sınavı', desc: 'LGS, TYT ve sınıf denemeleri', path: '/deneme', icon: 'trophy' });
     }
     if (student) {
       learn.push(

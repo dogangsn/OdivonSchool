@@ -235,6 +235,26 @@ service cloud.firestore {
           request.resource.data.updatedAt is int;
       }
 
+      // Kişisel deneme sınavları (Deneme Merkezi, core/deneme.ts): yalnızca sahibi.
+      match /denemeler/{denemeId} {
+        allow read, delete: if isOwner(userId);
+        allow create: if isOwner(userId) &&
+          request.resource.data.keys().hasOnly(['templateId', 'kind', 'title', 'icon', 'grade', 'wrongPerCorrect', 'scoreKind',
+                                                 'sessions', 'topicNames', 'status', 'current', 'startedAt', 'usedSec',
+                                                 'answers', 'flags', 'createdAt', 'finishedAt', 'result']) &&
+          request.resource.data.status == 'ready' &&
+          request.resource.data.title is string && request.resource.data.title.size() <= 80 &&
+          request.resource.data.grade is int && request.resource.data.grade >= 0 && request.resource.data.grade <= 12 &&
+          request.resource.data.sessions is list && request.resource.data.sessions.size() >= 1 && request.resource.data.sessions.size() <= 3 &&
+          request.resource.data.answers is map && request.resource.data.answers.size() == 0;
+        allow update: if isOwner(userId) &&
+          request.resource.data.diff(resource.data).affectedKeys()
+            .hasOnly(['status', 'current', 'startedAt', 'usedSec', 'answers', 'flags', 'finishedAt', 'result']) &&
+          resource.data.status != 'done' &&
+          request.resource.data.status in ['active', 'break', 'done'] &&
+          request.resource.data.answers is map && request.resource.data.answers.size() <= 200;
+      }
+
       // Soru rotasyonu: konu başına çözülen sorular (son görülme + doğru mu).
       match /seenQuestions/{categoryId} {
         allow read, delete: if isOwner(userId);
