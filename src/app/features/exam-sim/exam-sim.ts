@@ -34,6 +34,9 @@ import {
   roundNet,
   scoreExam,
   yksRank,
+  kpssScores,
+  KpssScoreType,
+  KPSS_SCORE_LABELS,
   yksScores,
 } from '../../core/central-exam';
 import { AttemptState, CentralExamService, emptyAttempt } from '../../core/services/central-exam';
@@ -204,6 +207,13 @@ export class ExamSim implements OnInit, OnDestroy {
       const score = lgsScore(nets(r));
       return { kind: 'lgs' as const, complete, score, percentile: lgsPercentile(score) };
     }
+    if (def.id === 'kpss') {
+      const complete = r.length === allTests(def).length;
+      const n = nets(r);
+      const s = kpssScores(n['gy'] ?? 0, n['gk'] ?? 0);
+      const rows = (Object.keys(s) as KpssScoreType[]).map((t) => ({ type: t, label: KPSS_SCORE_LABELS[t], score: s[t] }));
+      return { kind: 'kpss' as const, complete, rows };
+    }
     let tyt: Record<string, number> | null = null;
     let ayt = null;
     let ydt: number | null = null;
@@ -334,6 +344,9 @@ export class ExamSim implements OnInit, OnDestroy {
     if (est?.kind === 'lgs') {
       score = est.score;
       scoreLabel = 'LGS puanı (tahmini)';
+    } else if (est?.kind === 'kpss') {
+      score = est.rows[0].score;
+      scoreLabel = 'KPSS P3 puanı (tahmini)';
     } else if (est?.kind === 'yks' && est.rows.length) {
       score = est.rows[0].raw;
       scoreLabel = `${est.rows[0].type} puanı (tahmini)`;
@@ -486,7 +499,7 @@ export class ExamSim implements OnInit, OnDestroy {
   }
 
   backLink(): string {
-    return this.def?.id === 'lgs' ? '/lgs' : '/yks';
+    return this.def?.id === 'lgs' ? '/lgs' : this.def?.id === 'kpss' ? '/kpss' : '/yks';
   }
 
   // --- yönetici: anahtar girişi ---

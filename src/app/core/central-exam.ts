@@ -1,5 +1,5 @@
 /**
- * Merkezî sınav simülasyonu: LGS (MEB) ve YKS (ÖSYM: TYT, AYT, YDT).
+ * Merkezî sınav simülasyonu: LGS (MEB), YKS (ÖSYM: TYT, AYT, YDT) ve KPSS GY-GK (ÖSYM).
  *
  * Telif: MEB ve ÖSYM soru kitapçıklarının telif hakkı kurumlarındadır. Soru
  * metinlerini kopyalamıyoruz; çıkmış sınavlar için yalnızca resmî kaynağa
@@ -8,7 +8,7 @@
  * Kitapçıklı denemeler Odivon’un kendi yazdığı, sınav biçimine uygun sorulardır.
  */
 
-export type ExamId = 'lgs' | 'tyt' | 'ayt' | 'ydt';
+export type ExamId = 'lgs' | 'tyt' | 'ayt' | 'ydt' | 'kpss';
 
 export interface ExamPart {
   name: string;
@@ -219,9 +219,56 @@ export const EXAMS: Record<ExamId, ExamDef> = {
       'Sınavın ilk 60 ve son 15 dakikasında salondan çıkılamaz.',
     ],
   },
+  kpss: {
+    id: 'kpss',
+    name: 'KPSS',
+    long: 'KPSS Lisans · Genel Yetenek-Genel Kültür oturumu',
+    letters: 'ABCDE',
+    wrongPerCorrect: 4,
+    breakMin: 0,
+    noExitFirstMin: 75,
+    noExitLastMin: 15,
+    sessions: [
+      {
+        id: 'gygk',
+        name: 'Genel Yetenek-Genel Kültür',
+        minutes: 130,
+        tests: [
+          {
+            id: 'gy',
+            name: 'Genel Yetenek',
+            count: 60,
+            parts: [
+              { name: 'Türkçe', count: 30 },
+              { name: 'Matematik', count: 30 },
+            ],
+          },
+          {
+            id: 'gk',
+            name: 'Genel Kültür',
+            count: 60,
+            parts: [
+              { name: 'Tarih', count: 27 },
+              { name: 'Coğrafya', count: 18 },
+              { name: 'Vatandaşlık', count: 9 },
+              { name: 'Güncel Bilgiler', count: 6 },
+            ],
+          },
+        ],
+      },
+    ],
+    rules: [
+      'Genel Yetenek-Genel Kültür tek oturumdur: 120 soru, 130 dakika.',
+      'Genel Yetenek: Türkçe 30 + Matematik 30. Genel Kültür: Tarih 27, Coğrafya 18, Vatandaşlık 9, Güncel Bilgiler 6.',
+      'Her sorunun 5 seçeneği vardır; dört yanlış bir doğruyu götürür.',
+      'P3 (lisans), P93 (ön lisans) ve P94 (ortaöğretim) puanlarında Genel Yetenek ve Genel Kültür %50-%50 ağırlıklıdır.',
+      'Sınavın ilk 75 ve son 15 dakikasında salondan çıkılamaz.',
+      'Cevaplar yalnızca cevap kâğıdına işaretlendiğinde değerlendirilir.',
+    ],
+  },
 };
 
-export const EXAM_IDS: ExamId[] = ['lgs', 'tyt', 'ayt', 'ydt'];
+export const EXAM_IDS: ExamId[] = ['lgs', 'tyt', 'ayt', 'ydt', 'kpss'];
 
 export function isExamId(v: string | null | undefined): v is ExamId {
   return !!v && (EXAM_IDS as string[]).includes(v);
@@ -271,6 +318,14 @@ const OSYM_YKS: Record<number, string> = {
   2022: 'https://osym.gov.tr/2022yuksekogretim-kurumlari-sinavi-2022yks-oturumlari-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi',
 };
 
+const OSYM_KPSS: Record<number, string> = {
+  2026: 'https://osym.gov.tr/2026-kpss-lisans-sinavi-genel-yetenek-genel-kultur-oturumunun-temel-soru-kitapcigi-ve-cevap-anahtari-yayimlandi',
+  2024: 'https://osym.gov.tr/2024kpss-lisans-genel-yetenekgenel-kulturegitim-bilimleri-oturumlarinin-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi',
+  2022: 'https://osym.gov.tr/2022kpss-lisans-genel-yetenekgenel-kultur-ve-egitim-bilimleri-oturumlarinin-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi',
+  2020: 'https://osym.gov.tr/2020kpss-lisans-genel-yetenekgenel-kultur-egitim-bilimleri-oturumlarinin-temel-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi',
+  2018: 'https://osym.gov.tr/2018-kpss-lisans-genel-yetenekgenel-kultur-ve-egitim-bilimleri-temel-soru-kitapciklarinin-ve-cevap-anahtarlarinin-yayimlanmasi',
+};
+
 const LGS_PDFS: [number, string, string, string?][] = [
   [2026, 'https://cdn.eba.gov.tr/yardimcikaynaklar/2026/06/trlgs/a_2026_sozel.pdf', 'https://cdn.eba.gov.tr/yardimcikaynaklar/2026/06/trlgs/a_2026_sayisal.pdf', 'https://www.meb.gov.tr/lgs-kapsamindaki-merkezi-sinavin-soru-kitapciklari-ve-cevap-anahtarlari-yayimlandi/haber/41055/tr'],
   [2025, 'https://cdn.eba.gov.tr/yardimcikaynaklar/2025/06/lgs/2025sozel.pdf', 'https://cdn.eba.gov.tr/yardimcikaynaklar/2025/06/lgss/2025sayisal.pdf', 'https://www.meb.gov.tr/lgs-kapsamindaki-merkezi-sinav-tamamlandi-soru-kitapciklari-yayimlandi/haber/37522/tr'],
@@ -308,6 +363,14 @@ export const PAST_PAPERS: PastPaper[] = [
         ],
       }))
   ),
+  ...Object.keys(OSYM_KPSS)
+    .map(Number)
+    .sort((a, b) => b - a)
+    .map((year) => ({
+      exam: 'kpss' as const,
+      year,
+      links: [{ label: `ÖSYM ${year}-KPSS Lisans GY-GK kitapçığı ve cevap anahtarı`, url: OSYM_KPSS[year] }],
+    })),
 ];
 
 export function pastPapers(exam: ExamId): PastPaper[] {
@@ -535,6 +598,41 @@ const LGS_PERCENTILE: [number, number][] = [
   [150, 99],
   [100, 100],
 ];
+
+// ---------------------------------------------------------------------------
+// KPSS puan tahmini
+// ---------------------------------------------------------------------------
+// ÖSYM, GY ve GK netlerini o yılın ortalama ve standart sapmasıyla standart
+// puana çevirip %50-%50 toplar; formül yayımlanmaz. Aşağıdaki doğrusal yaklaşım
+// son sınavlarda dolaşan net-puan karşılıklarına göre kurulmuş kaba bir tahmindir
+// (örn. lisansta 80 net ≈ 83 P3). Ön lisans ve ortaöğretim adayları arasında
+// ortalama daha düşük olduğundan aynı net daha yüksek puan getirir.
+
+export type KpssScoreType = 'P3' | 'P93' | 'P94';
+
+export const KPSS_SCORE_LABELS: Record<KpssScoreType, string> = {
+  P3: 'P3 · Lisans',
+  P93: 'P93 · Ön lisans',
+  P94: 'P94 · Ortaöğretim',
+};
+
+const KPSS_LINEAR: Record<KpssScoreType, [number, number]> = {
+  P3: [51.5, 0.4],
+  P93: [57, 0.38],
+  P94: [60, 0.36],
+};
+
+/** GY ve GK netlerinden (0-60) yaklaşık KPSS puanları (40-100). */
+export function kpssScores(gyNet: number, gkNet: number): Record<KpssScoreType, number> {
+  const gy = Math.min(60, Math.max(0, gyNet || 0));
+  const gk = Math.min(60, Math.max(0, gkNet || 0));
+  const out = {} as Record<KpssScoreType, number>;
+  for (const t of Object.keys(KPSS_LINEAR) as KpssScoreType[]) {
+    const [base, k] = KPSS_LINEAR[t];
+    out[t] = clampScore(base + k * (gy + gk), 40, 100);
+  }
+  return out;
+}
 
 export function lgsPercentile(score: number): number {
   return Math.round(interpolate(LGS_PERCENTILE, score) * 100) / 100;

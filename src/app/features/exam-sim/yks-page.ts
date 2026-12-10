@@ -161,9 +161,9 @@ import { CentralExamService } from '../../core/services/central-exam';
 export class YksPage {
   private svc = inject(CentralExamService);
   readonly exams = [EXAMS.tyt, EXAMS.ayt, EXAMS.ydt];
-  readonly originals = ORIGINAL_PAPERS.filter((p) => p.exam !== 'lgs');
+  readonly originals = ORIGINAL_PAPERS.filter((p) => p.exam !== 'lgs' && p.exam !== 'kpss');
   readonly tytYears = pastPapers('tyt');
-  history = signal(this.svc.history().filter((h) => h.exam !== 'lgs').slice(0, 10));
+  history = signal(this.svc.history().filter((h) => h.exam !== 'lgs' && h.exam !== 'kpss').slice(0, 10));
 
   tests(id: ExamId) {
     return allTests(EXAMS[id]);

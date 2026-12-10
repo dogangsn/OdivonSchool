@@ -85,6 +85,10 @@ const PAGES: Record<string, PageSeo> = {
     title: 'YKS Sınav Simülasyonu (TYT, AYT, YDT)',
     description: 'TYT, AYT ve YDT’yi gerçek süre, kitapçık ve cevap kâğıdıyla çöz; net, tahmini puan ve başarı sırası. Çıkmış YKS sınavları için optik form.',
   },
+  '/kpss': {
+    title: 'KPSS Hazırlık: Konu Testleri, Deneme ve Çıkmış Sorular',
+    description: 'KPSS Genel Yetenek ve Genel Kültür konu testleri, 120 soruluk KPSS denemesi, ÖSYM çıkmış sınavları için optik form ve P3, P93, P94 puan hesaplama.',
+  },
   '/kvkk': { title: 'KVKK Aydınlatma Metni', description: 'OdivonSchool kişisel verilerin korunması aydınlatma metni: işlenen veriler, amaçlar, aktarım ve haklarınız.' },
   '/gizlilik': { title: 'Gizlilik Politikası', description: 'OdivonSchool web ve mobil uygulama gizlilik politikası: toplanan bilgiler, izinler, çocukların gizliliği.' },
   '/cerez-politikasi': { title: 'Çerez Politikası', description: 'OdivonSchool’da kullanılan çerezler ve analitik çerez tercihinizi değiştirme.' },

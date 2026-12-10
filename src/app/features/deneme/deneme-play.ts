@@ -377,7 +377,8 @@ export class DenemePlay implements OnDestroy {
   }
 
   scoreLabel(r: DenemeResult): string {
-    return this.deneme()?.scoreKind === 'lgs' ? 'LGS puanı (tahmini)' : 'TYT puanı (tahmini)';
+    const k = this.deneme()?.scoreKind;
+    return k === 'lgs' ? 'LGS puanı (tahmini)' : k === 'kpss' ? 'KPSS P3 puanı (tahmini)' : 'TYT puanı (tahmini)';
   }
 
   weakTopics = computed(() => (this.result()?.topics ?? []).filter((t) => t.correct < t.total).slice(0, 8));

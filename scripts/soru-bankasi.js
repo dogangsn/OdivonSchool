@@ -159,11 +159,12 @@ async function listBankDocs(rest, token) {
   }
 }
 
-/** Writes every MEB theme category (names/descriptions change with the program files) and deletes retired ones. */
+/** Writes every MEB theme and KPSS category (names/descriptions/order change with the files) and deletes retired ones. */
 async function syncCategories(rest, token, dryRun) {
-  const categories = loadMebCategories();
+  const kpss = LEGACY_CATEGORIES.filter((c) => c.level === 'kpss');
+  const categories = [...loadMebCategories(), ...kpss];
   console.log(
-    `Kategoriler: ${categories.length} MEB teması yazılacak, ${RETIRED_CATEGORY_IDS.length} emekli kategori silinecek.`,
+    `Kategoriler: ${categories.length - kpss.length} MEB teması + ${kpss.length} KPSS konusu yazılacak, ${RETIRED_CATEGORY_IDS.length} emekli kategori silinecek.`,
   );
   if (dryRun) return;
   const base = `projects/${rest.PROJECT_ID}/databases/(default)/documents/categories/`;

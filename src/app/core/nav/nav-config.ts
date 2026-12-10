@@ -104,6 +104,7 @@ export function buildNav(user: Viewer): NavGroup[] {
     learn.push(
       { label: 'LGS çıkmış sorular', desc: 'Gerçek süreyle, optik formla', path: '/lgs', icon: 'target' },
       { label: 'YKS simülasyonu', desc: 'TYT/AYT oturumları, net ve puan', path: '/yks', icon: 'clipboard' },
+      { label: 'KPSS hazırlık', desc: 'Konu testi, deneme, çıkmış sorular', path: '/kpss', icon: 'clipboard' },
     );
     if (student) {
       learn.push({ label: 'Geçmişim', desc: 'Çözdüğün testler ve sonuçlar', path: '/panel/gecmis', icon: 'clock' });

@@ -96,11 +96,11 @@ service cloud.firestore {
         request.resource.data.keys().hasOnly(['turkce', 'inkilap', 'din', 'ingilizce', 'matematik', 'fen', 'updatedAt', 'updatedBy']);
     }
 
-    // YKS çıkmış sınav cevap anahtarları: examKeys/{tyt|ayt|ydt}_{year}, yalnızca harfler.
+    // YKS ve KPSS çıkmış sınav cevap anahtarları: examKeys/{tyt|ayt|ydt|kpss}_{year}, yalnızca harfler.
     match /examKeys/{id} {
       allow read: if true;
-      allow write: if isAdmin() && id.matches('^(tyt|ayt|ydt)_[0-9]{4}$') &&
-        request.resource.data.keys().hasOnly(['turkce', 'sosyal', 'matematik', 'fen', 'edsos1', 'sos2', 'dil', 'updatedAt', 'updatedBy']);
+      allow write: if isAdmin() && id.matches('^(tyt|ayt|ydt|kpss)_[0-9]{4}$') &&
+        request.resource.data.keys().hasOnly(['turkce', 'sosyal', 'matematik', 'fen', 'edsos1', 'sos2', 'dil', 'gy', 'gk', 'updatedAt', 'updatedBy']);
     }
 
     // Haftalık deneme: one shared exam per grade and ISO week, built by the

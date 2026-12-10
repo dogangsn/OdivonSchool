@@ -15,7 +15,8 @@
  * (core/mock-exam.ts, /deneme/haftalik).
  */
 import { SeenMap, rotationOrder } from './question-rotation';
-import { lgsPercentile, lgsScore, tytScore, yksRank } from './central-exam';
+import { kpssScores, lgsPercentile, lgsScore, tytScore, yksRank } from './central-exam';
+import { KPSS_AREAS } from './kpss';
 
 // ---------------------------------------------------------------------------
 // Şablonlar
@@ -26,6 +27,8 @@ export interface PartSpec {
   label: string;
   subjects: string[];
   count: number;
+  /** Varsa ders adı yerine bu konular (kategori kimliği) kullanılır; KPSS'de dersler tek "Genel Yetenek/Genel Kültür" adı altında. */
+  categoryIds?: string[];
 }
 
 /** Optik formdaki bir test (Türkçe, Matematik, Sosyal Bilimler…). */
@@ -42,7 +45,7 @@ export interface SessionSpec {
   sections: SectionSpec[];
 }
 
-export type ScoreKind = 'lgs' | 'tyt' | null;
+export type ScoreKind = 'lgs' | 'tyt' | 'kpss' | null;
 export type TemplateKind = 'tam' | 'yarim' | 'mini' | 'brans';
 
 export interface DenemeTemplate {
@@ -145,13 +148,23 @@ function tytSessions(): SessionSpec[] {
   ];
 }
 
+/** KPSS GY-GK: ÖSYM dağılımı (Türkçe 30, Matematik 30; Tarih 27, Coğrafya 18, Vatandaşlık 9, Güncel 6). */
 function kpssSessions(): SessionSpec[] {
+  const part = (area: keyof typeof KPSS_AREAS, subjects: string[]): PartSpec => ({
+    label: KPSS_AREAS[area].label,
+    subjects,
+    count: KPSS_AREAS[area].count,
+    categoryIds: KPSS_AREAS[area].categoryIds,
+  });
   return [
     {
       id: 'kpss',
       name: 'Genel Yetenek - Genel Kültür',
       minutes: 130,
-      sections: [sec('gy', 'Genel Yetenek', S.gy, 60), sec('gk', 'Genel Kültür', S.gk, 60)],
+      sections: [
+        { id: 'gy', name: 'Genel Yetenek', parts: [part('turkce', S.gy), part('matematik', S.gy)] },
+        { id: 'gk', name: 'Genel Kültür', parts: [part('tarih', S.gk), part('cografya', S.gk), part('vatandaslik', S.gk), part('guncel', S.gk)] },
+      ],
     },
   ];
 }
@@ -197,7 +210,7 @@ function genelSessions(grade: number): SessionSpec[] {
 export function fullTemplate(grade: number): DenemeTemplate {
   const wpc = wrongPerCorrectFor(grade);
   if (grade === 0) {
-    return { id: 'kpss', kind: 'tam', title: 'KPSS GY-GK Denemesi', desc: '120 soru · 130 dakika · 4 yanlış 1 doğruyu götürür', icon: '🏛️', grade, wrongPerCorrect: wpc, scoreKind: null, sessions: kpssSessions() };
+    return { id: 'kpss', kind: 'tam', title: 'KPSS GY-GK Denemesi', desc: '120 soru · 130 dakika · 4 yanlış 1 doğruyu götürür', icon: '🏛️', grade, wrongPerCorrect: wpc, scoreKind: 'kpss', sessions: kpssSessions() };
   }
   if (grade === 8) {
     return { id: 'lgs', kind: 'tam', title: 'LGS Deneme Sınavı', desc: 'Gerçek LGS düzeni: 90 soru, sözel 75 dk + sayısal 80 dk, 3 yanlış 1 doğruyu götürür', icon: '🎯', grade, wrongPerCorrect: wpc, scoreKind: 'lgs', sessions: lgsSessions() };
@@ -432,7 +445,12 @@ export function assemble(sessions: SessionSpec[], pool: PoolCategory[], rng: () 
   for (const s of sessions) {
     const outSections: DenemeSection[] = [];
     for (const x of s.sections) {
-      const partQueues = x.parts.map((p) => shuffle(pool.filter((c) => matchesSubjects(c.subject, p.subjects)), rng).map((c) => queues.get(c.id)!));
+      const partQueues = x.parts.map((p) =>
+        shuffle(
+          pool.filter((c) => (p.categoryIds ? p.categoryIds.includes(c.id) : matchesSubjects(c.subject, p.subjects))),
+          rng
+        ).map((c) => queues.get(c.id)!)
+      );
       const picked: string[] = [];
       let missing = 0;
       x.parts.forEach((p, i) => {
@@ -575,7 +593,7 @@ export interface DenemeResult extends Tally {
   sections: SectionResult[];
   topics: TopicResult[];
   outcomes: OutcomeResult[];
-  /** LGS (100-500) ya da TYT ham puanı tahmini. */
+  /** LGS (100-500), TYT ham puanı ya da KPSS P3 (40-100) tahmini. */
   score: number | null;
   /** LGS: yüzdelik dilim; TYT: başarı sırası. */
   percentile: number | null;
@@ -669,6 +687,9 @@ export function estimateScore(
     const factor = s.total > 0 && s.total < s.expected ? s.expected / s.total : 1;
     if (factor !== 1) scaled = true;
     nets[s.id] = s.net * factor;
+  }
+  if (kind === 'kpss') {
+    return { score: kpssScores(nets['gy'] ?? 0, nets['gk'] ?? 0).P3, percentile: null, rank: null, scaled };
   }
   if (kind === 'lgs') {
     const score = lgsScore(nets);

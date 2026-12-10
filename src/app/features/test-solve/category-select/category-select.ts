@@ -5,6 +5,7 @@ import { switchMap } from 'rxjs';
 import { FirestoreService } from '../../../core/services/firestore';
 import { AuthService } from '../../../core/services/auth';
 import { GuestQuotaService } from '../../../core/services/guest-quota';
+import { KPSS_HIDDEN } from '../../../core/kpss';
 import { EducationLevel, LEVEL_GRADES, TestCategory } from '../../../models/test-category';
 
 interface LevelMeta {
@@ -15,7 +16,7 @@ interface LevelMeta {
   icon: string;
 }
 
-const HIDDEN_KPSS = new Set(['kpss-genel-kultur-cografya', 'kpss-genel-kultur-vatandaslik']);
+const HIDDEN_KPSS = KPSS_HIDDEN;
 
 @Component({
   selector: 'app-category-select',

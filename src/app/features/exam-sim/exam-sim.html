@@ -286,6 +286,13 @@
                   <div><small>Tahmini yüzdelik dilim</small><strong>%{{ e.percentile }}</strong></div>
                 </div>
                 @if (!e.complete) { <p class="muted">Bazı testlerin anahtarı olmadığı için puan eksik hesaplandı.</p> }
+              } @else if (e.kind === 'kpss') {
+                <div class="score">
+                  @for (row of e.rows; track row.type) {
+                    <div><small>{{ row.label }} (tahmini)</small><strong>{{ row.score }}</strong></div>
+                  }
+                </div>
+                @if (!e.complete) { <p class="muted">Bazı testlerin anahtarı olmadığı için puan eksik hesaplandı.</p> }
               } @else {
                 @if (e.needTyt) {
                   <p class="muted">Puanını hesaplamak için TYT netlerin de gerekir. Önce bir TYT denemesi çöz; son TYT netlerin buraya otomatik eklenir.</p>

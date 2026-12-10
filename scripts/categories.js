@@ -590,15 +590,14 @@ const LEGACY_CATEGORIES = [
   },
 
   // ==========================================
-  // 4. KPSS (Genel Yetenek & Genel Kültür)
+  // 4. KPSS (Genel Yetenek & Genel Kültür) — src/app/core/kpss.ts alanlarıyla aynı sırada
   // ==========================================
-  // Genel Yetenek (Türkçe & Matematik)
   {
-    id: 'kpss-genel-yetenek-sozel-mantik',
+    id: 'kpss-genel-yetenek-sozcuk-cumle-anlam',
     level: 'kpss',
     subject: 'Genel Yetenek',
-    topic: 'Sözel Mantık ve Muhakeme',
-    description: 'ÖSYM tarzı sıralama, eşleştirme, çıkarım ve tablo analizi soruları.',
+    topic: 'Sözcükte ve Cümlede Anlam',
+    description: 'Gerçek-mecaz anlam, deyim ve atasözleri, cümlede anlam ilişkileri (neden-sonuç, amaç-sonuç, koşul).',
     order: 1,
   },
   {
@@ -618,11 +617,11 @@ const LEGACY_CATEGORIES = [
     order: 3,
   },
   {
-    id: 'kpss-genel-yetenek-sayisal-mantik',
+    id: 'kpss-genel-yetenek-sozel-mantik',
     level: 'kpss',
     subject: 'Genel Yetenek',
-    topic: 'Sayısal Mantık ve Akıl Yürütme',
-    description: 'Örüntüler, şekil-grafik ilişkileri, modüler aritmetik ve problem kurguları.',
+    topic: 'Sözel Mantık ve Muhakeme',
+    description: 'ÖSYM tarzı sıralama, eşleştirme, çıkarım ve tablo analizi soruları.',
     order: 4,
   },
   {
@@ -642,22 +641,28 @@ const LEGACY_CATEGORIES = [
     order: 6,
   },
   {
+    id: 'kpss-genel-yetenek-sayisal-mantik',
+    level: 'kpss',
+    subject: 'Genel Yetenek',
+    topic: 'Sayısal Mantık ve Akıl Yürütme',
+    description: 'Örüntüler, şekil-grafik ilişkileri, modüler aritmetik ve problem kurguları.',
+    order: 7,
+  },
+  {
     id: 'kpss-genel-yetenek-geometri',
     level: 'kpss',
     subject: 'Genel Yetenek',
     topic: 'Temel Geometri ve Ölçmeler',
     description: 'Doğruda ve üçgende açılar, özel üçgenler, dörtgenler, çember ve alan hesapları.',
-    order: 7,
+    order: 8,
   },
-
-  // Genel Kültür (Tarih, Coğrafya, Vatandaşlık, Güncel)
   {
     id: 'kpss-genel-kultur-ilk-turk-devletleri',
     level: 'kpss',
     subject: 'Genel Kültür',
     topic: 'İslamiyet Öncesi Türk Tarihi ve Selçuklular',
     description: 'Orta Asya Türk kültürü, ilk devletler, Türk-İslam sentezi ve Anadolu Selçuklu.',
-    order: 8,
+    order: 9,
   },
   {
     id: 'kpss-genel-kultur-osmanli-tarihi',
@@ -665,7 +670,7 @@ const LEGACY_CATEGORIES = [
     subject: 'Genel Kültür',
     topic: 'Osmanlı Tarihi ve Kültür Medeniyet',
     description: 'Osmanlı devlet teşkilatı, ordu, toprak sistemi, ıslahatlar ve çöküş dönemi.',
-    order: 9,
+    order: 10,
   },
   {
     id: 'kpss-genel-kultur-inkilap-tarihi',
@@ -673,7 +678,23 @@ const LEGACY_CATEGORIES = [
     subject: 'Genel Kültür',
     topic: 'Milli Mücadele ve Cumhuriyet Tarihi',
     description: 'Kongreler, Misak-ı Milli, Muharebeler, Lozan Antlaşması ve Atatürk inkılapları.',
-    order: 10,
+    order: 11,
+  },
+  {
+    id: 'kpss-genel-kultur-ataturk-ilkeleri',
+    level: 'kpss',
+    subject: 'Genel Kültür',
+    topic: 'Atatürk İlkeleri ve İnkılapları',
+    description: 'Cumhuriyetçilik, milliyetçilik, halkçılık, devletçilik, laiklik, inkılapçılık; hukuk, eğitim ve toplumsal alandaki inkılaplar.',
+    order: 12,
+  },
+  {
+    id: 'kpss-genel-kultur-cagdas-tarih',
+    level: 'kpss',
+    subject: 'Genel Kültür',
+    topic: 'Çağdaş Türk ve Dünya Tarihi',
+    description: 'Atatürk dönemi dış politika, II. Dünya Savaşı, Soğuk Savaş, Türkiye’nin NATO’ya girişi ve sonrası.',
+    order: 13,
   },
   {
     id: 'kpss-genel-kultur-turkiye-fiziki-cografyasi',
@@ -681,7 +702,7 @@ const LEGACY_CATEGORIES = [
     subject: 'Genel Kültür',
     topic: "Türkiye'nin Fiziki Coğrafyası ve İklimi",
     description: 'Türkiye’nin coğrafi konumu, yer şekilleri, dağlar, ovalar, akarsular ve iklim tipleri.',
-    order: 11,
+    order: 14,
   },
   {
     id: 'kpss-genel-kultur-turkiye-beseri-cografyasi',
@@ -689,7 +710,7 @@ const LEGACY_CATEGORIES = [
     subject: 'Genel Kültür',
     topic: "Türkiye'nin Beşeri ve Ekonomik Coğrafyası",
     description: 'Nüfus ve yerleşme dinamikleri, tarım, hayvancılık, madenler, sanayi ve ulaşım.',
-    order: 12,
+    order: 15,
   },
   {
     id: 'kpss-genel-kultur-temel-hukuk',
@@ -697,7 +718,7 @@ const LEGACY_CATEGORIES = [
     subject: 'Genel Kültür',
     topic: 'Temel Hukuk Kavramları',
     description: 'Hukukun kaynakları, normlar hiyerarşisi, hak kavramı, ehliyetler ve yaptırım türleri.',
-    order: 13,
+    order: 16,
   },
   {
     id: 'kpss-genel-kultur-anayasa-hukuku',
@@ -705,7 +726,15 @@ const LEGACY_CATEGORIES = [
     subject: 'Genel Kültür',
     topic: '1982 Anayasası: Yasama, Yürütme, Yargı',
     description: 'TBMM’nin görevleri, Cumhurbaşkanlığı kararnameleri, bakanlıklar ve yüksek mahkemeler.',
-    order: 14,
+    order: 17,
+  },
+  {
+    id: 'kpss-genel-kultur-temel-haklar',
+    level: 'kpss',
+    subject: 'Genel Kültür',
+    topic: 'Temel Hak ve Ödevler',
+    description: 'Kişi hakları, sosyal ve ekonomik haklar, siyasi haklar ve ödevler; hakların sınırlanması ve kullanılmasının durdurulması.',
+    order: 18,
   },
   {
     id: 'kpss-genel-kultur-idare-hukuku',
@@ -713,7 +742,7 @@ const LEGACY_CATEGORIES = [
     subject: 'Genel Kültür',
     topic: 'İdare Hukuku ve Türkiye’nin İdari Yapısı',
     description: 'Merkezden yönetim, yerinden yönetim, valilik, belediyeler ve kamu görevlileri.',
-    order: 15,
+    order: 19,
   },
   {
     id: 'kpss-genel-kultur-guncel-olaylar',
@@ -721,7 +750,7 @@ const LEGACY_CATEGORIES = [
     subject: 'Genel Kültür',
     topic: 'Güncel Bilgiler ve Uluslararası Kuruluşlar',
     description: 'BM, NATO, AB gibi örgütler, Türkiye’nin uluslararası ilişkileri ve güncel kültür olayları.',
-    order: 16,
+    order: 20,
   },
 ];
 
