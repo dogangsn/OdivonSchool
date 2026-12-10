@@ -62,10 +62,15 @@ export function setSmtpConnector(c: Connector | undefined): void {
 
 export async function dogrulamaMaili({ auth }: CallableRequest, env: Env): Promise<{ sent: boolean; alreadyVerified?: boolean }> {
   if (!auth) throw new HttpsError('unauthenticated', 'Önce giriş yapmalısın.');
+  if (!auth.email) console.warn('dogrulamaMaili: token e-postasız', auth.uid);
   if (!auth.email) throw new HttpsError('failed-precondition', 'Hesapta e-posta adresi yok.');
   if (auth.email_verified) return { sent: false, alreadyVerified: true };
   const cfg = smtpConfig(env);
-  if (!cfg) throw new HttpsError('failed-precondition', 'smtp-not-configured');
+  if (!cfg) {
+    const missing = (['SMTP_HOST', 'SMTP_USER', 'SMTP_PASS'] as const).filter((k) => !env[k]);
+    console.warn('dogrulamaMaili smtp-not-configured, eksik:', missing.join(','));
+    throw new HttpsError('failed-precondition', 'smtp-not-configured');
+  }
 
   if (env.EMAIL_LIMITER) {
     const { success } = await env.EMAIL_LIMITER.limit({ key: auth.uid });
