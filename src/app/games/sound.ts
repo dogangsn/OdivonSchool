@@ -82,3 +82,49 @@ export function speak(text: string) {
 export function speechSupported(): boolean {
   return typeof window !== 'undefined' && 'speechSynthesis' in window;
 }
+
+/** Turkish voices the device offers (empty until the browser has loaded them). */
+function turkishVoice(): SpeechSynthesisVoice | null {
+  try {
+    return window.speechSynthesis.getVoices().find((v) => v.lang?.toLowerCase().startsWith('tr')) ?? null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Says a line and resolves when it has been spoken (Kahramanla Ders). Resolves
+ * anyway after a reading-time timeout, so a silent or stuck voice never blocks
+ * the lesson.
+ */
+export function speakLine(text: string, rate = 0.95): Promise<void> {
+  return new Promise((resolve) => {
+    const fallback = setTimeout(resolve, 1500 + text.length * 75);
+    const done = () => {
+      clearTimeout(fallback);
+      resolve();
+    };
+    try {
+      if (!('speechSynthesis' in window)) return;
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text.replace(/’/g, "'"));
+      u.lang = 'tr-TR';
+      const v = turkishVoice();
+      if (v) u.voice = v;
+      u.rate = rate;
+      u.onend = done;
+      u.onerror = done;
+      window.speechSynthesis.speak(u);
+    } catch {
+      // Falls back to the timer.
+    }
+  });
+}
+
+export function stopSpeaking() {
+  try {
+    window.speechSynthesis?.cancel();
+  } catch {
+    // Nothing to stop.
+  }
+}

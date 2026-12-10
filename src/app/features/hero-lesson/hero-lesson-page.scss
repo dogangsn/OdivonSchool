@@ -1,0 +1,50 @@
+.lesson-phases {
+  list-style: none; display: flex; gap: 6px; padding: 0; margin: 0 0 10px; overflow-x: auto;
+  li {
+    flex: 1 0 auto; text-align: center; padding: 6px 10px; border-radius: 999px; font-size: 0.85rem; font-weight: 700;
+    background: #f1f5f9; color: #64748b; white-space: nowrap;
+  }
+  li.done { background: #dcfce7; color: #166534; }
+  li.now { background: #6366f1; color: #fff; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.35); }
+}
+
+.lesson-stage { background: linear-gradient(180deg, #ffe4e6, #fff1f2); }
+
+.lesson-bubble {
+  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
+  width: min(94%, 680px); padding: 12px 18px; border-radius: 20px;
+  background: rgba(255, 255, 255, 0.97); color: #0f172a; font-size: clamp(1rem, 2.6vw, 1.25rem); font-weight: 700; line-height: 1.35;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.18); animation: lesson-pop 0.25s ease-out;
+}
+.lesson-bubble .lb-hero { display: block; font-size: 0.8rem; color: #6366f1; font-weight: 800; margin-bottom: 2px; }
+@keyframes lesson-pop { from { transform: translate(-50%, 10px); opacity: 0; } }
+
+.lesson-card {
+  position: absolute; top: 52px; right: 12px; width: min(46%, 300px); padding: 12px 14px; border-radius: 18px;
+  background: #fffbeb; border: 3px solid #fcd34d; color: #0f172a; box-shadow: 0 8px 20px rgba(15, 23, 42, 0.15);
+  animation: lesson-pop-card 0.3s ease-out;
+  small { display: block; font-weight: 800; color: #b45309; }
+  strong { display: block; font-size: 1.4rem; margin: 2px 0; }
+  p { margin: 0; font-weight: 600; line-height: 1.35; }
+  ul { margin: 6px 0 0; padding-left: 18px; font-weight: 600; line-height: 1.4; }
+}
+.lesson-remember { width: min(60%, 380px); }
+@keyframes lesson-pop-card { from { transform: scale(0.85); opacity: 0; } }
+
+.lesson-explain { bottom: 110px; }
+
+.lesson-actions { display: grid; gap: 8px; justify-items: center; margin-top: 12px; min-height: 64px; }
+.lesson-actions .adv-options { width: 100%; margin-top: 0; }
+.lesson-cut { font-size: 1.3rem; }
+.lesson-kicker { font-weight: 800; color: #6366f1 !important; font-size: 0.85rem; }
+.lesson-voice-note { font-size: 0.85rem; color: #64748b !important; }
+.icon-btn.off { opacity: 0.6; }
+
+@media (max-width: 560px) {
+  .lesson-card { left: 12px; right: 12px; width: auto; top: 48px; }
+  .lesson-explain { bottom: 120px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lesson-bubble, .lesson-card { animation: none; }
+}

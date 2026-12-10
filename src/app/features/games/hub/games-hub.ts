@@ -16,6 +16,7 @@ import { FRACTION_PRESETS } from '../../../games/fraction-game';
 import { readingTextsForGrade } from '../../../games/reading-texts';
 import { LISTEN_PRESETS, RADAR_PRESETS } from '../../../games/attention';
 import { ALL_BADGES, levelForXp, levelProgress } from '../../../games/scoring';
+import { heroLessonsForGrade } from '../../../core/hero-lessons';
 import { ADVENTURES, HEROES, POOL_ADVENTURES, adventureSetsFor } from '../../../games/adventure3d';
 
 const MIN_QUIZ_QUESTIONS = 3;
@@ -58,6 +59,8 @@ export class GamesHub {
   allowed = computed(() => canPlayGames(this.appUser()));
   private gameGrade = computed(() => Math.min(GAMES_MAX_GRADE, this.grade()));
 
+  /** Kahramanla Ders topics for the chosen sınıf. */
+  heroLessons = computed(() => heroLessonsForGrade(this.gameGrade()));
   speedPresets = computed(() => SPEED_PRESETS.filter((p) => p.grade === this.gameGrade()));
   matchSets = computed(() => MATCH_SETS.filter((s) => s.grades.includes(this.gameGrade())));
   trueFalseSets = computed(() => TRUEFALSE_SETS.filter((s) => s.grades.includes(this.gameGrade())));

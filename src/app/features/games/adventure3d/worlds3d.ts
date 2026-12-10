@@ -1158,7 +1158,7 @@ export function cake(parts: number, filled: number, radius = 1.3): THREE.Group {
 }
 
 export class BakeryWorld extends AdventureWorld {
-  private cakes: THREE.Object3D[] = [];
+  protected cakes: THREE.Object3D[] = [];
   private table = new THREE.Group();
 
   protected build() {

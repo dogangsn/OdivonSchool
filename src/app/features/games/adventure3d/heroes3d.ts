@@ -6,7 +6,8 @@ import { CostumeId, HeroId } from '../../../games/adventure3d';
  * with a small hand-written animator: idle, run, jump, cheer, sad, fall.
  */
 
-export type HeroPose = 'idle' | 'run' | 'jump' | 'cheer' | 'sad' | 'fall';
+/** talk, point and think are the Kahramanla Ders poses. */
+export type HeroPose = 'idle' | 'run' | 'jump' | 'cheer' | 'sad' | 'fall' | 'talk' | 'point' | 'think';
 
 const mat = (color: number | string, opts: Partial<THREE.MeshStandardMaterialParameters> = {}) =>
   new THREE.MeshStandardMaterial({ color, roughness: 0.55, metalness: 0.05, ...opts });
@@ -650,6 +651,33 @@ export class Hero3D {
         target.armLz = 0.05;
         target.armRz = -0.05;
         target.headZ = Math.sin(t * 3) * 0.12;
+        break;
+      case 'talk': {
+        // Explaining: small nods and both hands gesturing in turn.
+        target.bodyY = Math.sin(t * 2.2) * 0.03;
+        target.headX = Math.sin(t * 8) * 0.07;
+        target.headZ = Math.sin(t * 1.6) * 0.08;
+        target.armL = -0.45 + Math.sin(t * 4.5) * 0.3;
+        target.armR = -0.45 - Math.sin(t * 4.5) * 0.3;
+        target.armLz = 0.25;
+        target.armRz = -0.25;
+        break;
+      }
+      case 'point':
+        // Right arm stretched toward what the hero shows.
+        target.bodyY = Math.sin(t * 2.2) * 0.02;
+        target.armR = -1.45 + Math.sin(t * 5) * 0.06;
+        target.armRz = -0.35;
+        target.armLz = 0.15;
+        target.headZ = -0.12;
+        break;
+      case 'think':
+        // Hand to the chin, head tilted, a slow sway.
+        target.armR = -2.3;
+        target.armRz = 0.55;
+        target.armLz = 0.1;
+        target.headZ = 0.22 + Math.sin(t * 1.5) * 0.05;
+        target.headX = -0.12;
         break;
       case 'fall':
         target.bodyRotX = Math.min(1.3, this.poseT * 4);

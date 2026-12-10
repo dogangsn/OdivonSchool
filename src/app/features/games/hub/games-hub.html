@@ -42,6 +42,29 @@
   </section>
 
 
+  @if (heroLessons().length) {
+    <section class="game-section lesson-section">
+      <div class="section-head">
+        <h2>🦸 Kahramanla Ders <span class="new-pill">Yeni</span></h2>
+        <p>Kahramanın konuyu 3B dünyasında anlatsın: keşfet, dene, hatırla.</p>
+      </div>
+      <div class="adv-grid">
+        @for (l of heroLessons(); track l.slug) {
+          <a class="adv-card lesson-card-link" [routerLink]="['/konu', l.slug]">
+            <div class="adv-card-head">
+              <span class="adv-card-emoji">{{ l.emoji }}</span>
+              <div>
+                <strong>{{ l.title }}</strong>
+                <small>{{ l.summary }}</small>
+              </div>
+            </div>
+            <span class="lesson-meta">{{ l.subject }} · ~{{ l.minutes }} dk · ▶ Derse başla</span>
+          </a>
+        }
+      </div>
+    </section>
+  }
+
   <section class="game-section adv-section">
     <div class="section-head">
       <h2>🦸 3B Macera <span class="new-pill">Yeni</span></h2>

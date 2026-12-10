@@ -1,0 +1,155 @@
+<div class="game-page adv-page lesson-page">
+  <div class="game-topbar">
+    <a routerLink="/oyunlar" class="game-back">← Geri</a>
+    @if (stage() === 'lesson') {
+      <div class="adv-bar" role="progressbar" [attr.aria-valuenow]="index()" [attr.aria-valuemax]="lesson?.beats?.length">
+        <div [style.width.%]="progressPct()"></div>
+      </div>
+    }
+    <div class="game-tools">
+      @if (canSpeak && stage() === 'lesson') {
+        <button class="icon-btn" type="button" title="Tekrar dinle" (click)="replayLine()">🔁</button>
+      }
+      @if (canSpeak) {
+        <button class="icon-btn" type="button" [class.off]="!voice()" [title]="voice() ? 'Sesli anlatımı kapat' : 'Sesli anlatımı aç'" (click)="toggleVoice()">
+          {{ voice() ? '🗣️' : '🤐' }}
+        </button>
+      }
+      <button class="icon-btn" type="button" [title]="sound() ? 'Efektleri kapat' : 'Efektleri aç'" (click)="toggleSound()">{{ sound() ? '🔔' : '🔕' }}</button>
+    </div>
+  </div>
+
+  @if (!lesson) {
+    <div class="game-stage">
+      <div class="game-intro">
+        <div class="intro-emoji">🤔</div>
+        <h1>Bu dersi bulamadık</h1>
+        <p>Kahramanla Ders listesinden bir konu seçebilirsin.</p>
+        <a routerLink="/oyunlar" class="btn-play">Oyunlara Dön</a>
+      </div>
+    </div>
+  } @else if (!webgl) {
+    <div class="game-stage">
+      <div class="game-intro">
+        <div class="intro-emoji">🖥️</div>
+        <h1>3B ders bu cihazda açılamadı</h1>
+        <p>Tarayıcın 3B grafikleri (WebGL) desteklemiyor. Aynı konuyu Kesir Pizzası oyununda çalışabilirsin.</p>
+        <a routerLink="/oyunlar" class="btn-play">Oyunlara Dön</a>
+      </div>
+    </div>
+  } @else if (stage() === 'done') {
+    @if (outcome(); as o) {
+      <app-game-result [outcome]="o" [reward]="reward()" backLink="/oyunlar" (replay)="replay()" />
+    }
+  } @else {
+    @if (stage() === 'lesson') {
+      <ol class="lesson-phases" aria-label="Dersin bölümleri">
+        @for (p of phases; track p.id; let i = $index) {
+          <li [class.done]="i < phaseIdx()" [class.now]="i === phaseIdx()" [attr.aria-current]="i === phaseIdx() ? 'step' : null">
+            <span>{{ i < phaseIdx() ? '✓' : p.emoji }}</span> {{ p.label }}
+          </li>
+        }
+      </ol>
+    }
+
+    <div class="adv-stage lesson-stage" #host>
+      <canvas #cv (click)="canvasClick($event)" [attr.aria-label]="lesson.title + ' ders sahnesi'"></canvas>
+
+      @if (loading()) {
+        <div class="adv-loading">Pastane hazırlanıyor…</div>
+      }
+
+      <div class="adv-hud">
+        <span class="hud-pill">{{ lesson.emoji }} {{ lesson.title }}</span>
+      </div>
+
+      @if (card(); as c) {
+        <div class="lesson-card" role="note">
+          <small>💡 Kavram</small>
+          <strong>{{ c.title }}</strong>
+          <p>{{ c.text }}</p>
+        </div>
+      }
+
+      @if (remember(); as items) {
+        <div class="lesson-card lesson-remember" role="note">
+          <small>⭐ Hatırla</small>
+          <ul>
+            @for (it of items; track it) { <li>{{ it }}</li> }
+          </ul>
+        </div>
+      }
+
+      @if (stage() === 'lesson' && line()) {
+        <div class="lesson-bubble" aria-live="polite">
+          <span class="lb-hero">{{ heroDef().emoji }} {{ heroDef().name }}</span>
+          {{ line() }}
+        </div>
+      }
+
+      @if (explain(); as ex) {
+        <div class="learn-panel adv-learn lesson-explain">
+          <div class="learn-title">💡 Doğru cevap: {{ options()[correctIdx()] }}</div>
+          <p>{{ ex }}</p>
+        </div>
+      }
+
+      @if (stage() === 'intro') {
+        <div class="adv-intro">
+          <p class="lesson-kicker">🦸 Kahramanla Ders · {{ lesson.subject }} · {{ lesson.grades.join('-') }}. sınıf · ~{{ lesson.minutes }} dk</p>
+          <h1>{{ lesson.emoji }} {{ lesson.title }}</h1>
+          <p>{{ lesson.summary }}</p>
+          <h2>Dersi kim anlatsın?</h2>
+          <div class="adv-heroes" role="radiogroup" aria-label="Kahraman">
+            @for (h of heroes; track h.id) {
+              <button type="button" role="radio" [attr.aria-checked]="hero() === h.id" [class.on]="hero() === h.id" [class.locked]="!unlocked(h)" (click)="chooseHero(h)">
+                <span class="h-emoji">{{ h.emoji }}</span>
+                <strong>{{ h.name }}</strong>
+                @if (unlocked(h)) { <small>{{ h.tagline }}</small> } @else { <small class="lock">🔒 {{ h.level }}. seviye</small> }
+              </button>
+            }
+          </div>
+          @if (canSpeak) {
+            <p class="lesson-voice-note">{{ voice() ? '🗣️ ' + heroDef().name + ' dersi sesli anlatacak.' : '🤐 Sesli anlatım kapalı; her adımda “Devam”a bas.' }}</p>
+          }
+          <button class="btn-play" type="button" (click)="start()" [disabled]="loading()">▶ {{ heroDef().name }} ile derse başla</button>
+        </div>
+      }
+    </div>
+
+    @if (stage() === 'lesson') {
+      <div class="lesson-actions">
+        @if (options().length) {
+          <div class="adv-options" [class.two]="options().length === 2">
+            @for (o of options(); track $index; let i = $index) {
+              <button
+                type="button"
+                class="adv-opt"
+                [class.correct]="i === correctIdx() && (wait() === 'reveal' || wait() === 'practice-learn' || picked() === i)"
+                [class.wrong]="disabled().includes(i) || (wait() === 'practice-learn' && picked() === i)"
+                [disabled]="(wait() !== 'answer' && wait() !== 'practice') || disabled().includes(i)"
+                (click)="choose(i)"
+              >
+                <span class="key-hint">{{ i + 1 }}</span>
+                {{ o }}
+              </button>
+            }
+          </div>
+        }
+        @switch (wait()) {
+          @case ('cut') {
+            <button class="btn-play lesson-cut" type="button" (click)="cutNow()">🔪 Kes</button>
+            <p class="adv-tip">Pastaya dokunarak da kesebilirsin.</p>
+          }
+          @case ('next') { <button class="btn-play" type="button" (click)="next()">Devam ▶</button> }
+          @case ('reveal') { <button class="btn-play" type="button" (click)="next()">Anladım, devam ▶</button> }
+          @case ('practice-learn') { <button class="btn-play" type="button" (click)="next()">Anladım, devam ▶</button> }
+          @case ('finish') { <button class="btn-play" type="button" (click)="finish()">🏁 Dersi bitir</button> }
+          @case ('answer') {
+            @if (beat()?.kind === 'ask' && $any(beat()).pickScene) { <p class="adv-tip">Sahnedeki pastaya dokunarak da seçebilirsin.</p> }
+          }
+        }
+      </div>
+    }
+  }
+</div>
