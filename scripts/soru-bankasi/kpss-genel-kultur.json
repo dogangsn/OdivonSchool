@@ -1,110 +1,3614 @@
 {
-  "kpss-genel-kultur-ilk-turk-devletleri": [
-    { "o": "KPSS.GK.TARIH", "d": 2, "q": "Tarihte bilinen ilk Türk devleti hangisidir?", "s": ["Asya Hun Devleti", "Göktürk Devleti", "Uygur Devleti", "Karahanlı Devleti"], "a": 0, "e": "Asya Hun Devleti MÖ 3. yüzyılda kurulmuş, bilinen ilk Türk devletidir. En parlak dönemi Mete Han zamanıdır." },
-    { "o": "KPSS.GK.TARIH", "d": 2, "q": "Orduda onlu sistemi kuran Asya Hun hükümdarı kimdir?", "s": ["Mete Han", "Bilge Kağan", "Attila", "Bumin Kağan"], "a": 0, "e": "Mete Han orduyu onluk, yüzlük, binlik ve tümen şeklinde düzenlemiştir; bu sistem günümüz ordularına da örnek olmuştur." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Yerleşik hayata geçen, Mani dinini benimseyen ve matbaayı kullanan ilk Türk devleti hangisidir?", "s": ["Uygurlar", "Göktürkler", "Avarlar", "Hazarlar"], "a": 0, "e": "Uygurlar yerleşik hayata geçmiş, Maniheizmi benimsemiş, kendi alfabelerini oluşturmuş ve matbaayı kullanmıştır." },
-    { "o": "KPSS.GK.TARIH", "d": 2, "q": "İslamiyet'i resmî din olarak kabul eden ilk Türk devleti hangisidir?", "s": ["Karahanlılar", "Gazneliler", "Büyük Selçuklular", "Uygurlar"], "a": 0, "e": "Karahanlılar Satuk Buğra Han döneminde İslamiyet'i kabul eden ilk Türk devletidir." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Kutadgu Bilig adlı eserin yazarı kimdir?", "s": ["Yusuf Has Hacip", "Kaşgarlı Mahmut", "Edip Ahmet Yükneki", "Ahmet Yesevi"], "a": 0, "e": "Kutadgu Bilig Karahanlılar döneminde Yusuf Has Hacip tarafından yazılmıştır. Divan-ı Lügati't-Türk ise Kaşgarlı Mahmut'undur." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Abbasiler ile Çin arasında yapılan, Karlukların Abbasileri desteklediği ve kâğıdın İslam dünyasına geçmesinde etkili olan 751 tarihli savaş hangisidir?", "s": ["Talas Savaşı", "Dandanakan Savaşı", "Malazgirt Savaşı", "Katvan Savaşı"], "a": 0, "e": "751 Talas Savaşı'nda Karluklar Abbasilerin yanında Çin'e karşı savaştı; Türklerin İslamiyet'e geçişi hızlandı ve kâğıt yapımı İslam dünyasına yayıldı." },
-    { "o": "KPSS.GK.TARIH", "d": 2, "q": "Eski Türklerde devlet işlerinin görüşüldüğü meclise ne ad verilirdi?", "s": ["Kurultay (Toy)", "Divan-ı Hümayun", "Pankuş", "Senato"], "a": 0, "e": "Kurultay ya da Toy, kağanın başkanlığında devlet işlerinin görüşüldüğü meclistir." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Büyük Selçuklu veziri Nizamülmülk'ün devlet yönetimine dair yazdığı eser hangisidir?", "s": ["Siyasetname", "Kutadgu Bilig", "Atabetü'l-Hakayık", "Divan-ı Hikmet"], "a": 0, "e": "Siyasetname, Nizamülmülk'ün Melikşah'a sunduğu devlet yönetimi kitabıdır. Nizamiye Medreseleri de onun döneminde kurulmuştur." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Anadolu Selçuklu Devleti'nin Bizans'ı yenerek Anadolu'nun Türk yurdu olduğunu kesinleştirdiği 1176 savaşı hangisidir?", "s": ["Miryokefalon", "Malazgirt", "Kösedağ", "Yassıçemen"], "a": 0, "e": "II. Kılıç Arslan'ın 1176'da kazandığı Miryokefalon Savaşı ile Bizans Anadolu'yu geri alma umudunu yitirdi." },
-    { "o": "KPSS.GK.TARIH", "d": 2, "q": "Göktürk Kitabeleri (Orhun Yazıtları) hangi hükümdarlar adına dikilmiştir?", "s": ["Bilge Kağan, Kül Tigin ve Tonyukuk", "Mete Han ve Attila", "Bumin ve İstemi Yabgu", "Satuk Buğra Han ve Alparslan"], "a": 0, "e": "Orhun Yazıtları 8. yüzyılda II. Göktürk Devleti döneminde Kül Tigin, Bilge Kağan ve vezir Tonyukuk adına dikilmiştir." }
-  ],
-  "kpss-genel-kultur-osmanli-tarihi": [
-    { "o": "KPSS.GK.TARIH", "d": 2, "q": "Osmanlı Devleti'nde devlet işlerinin görüşüldüğü en üst kurul hangisidir?", "s": ["Divan-ı Hümayun", "Meclis-i Mebusan", "Kurultay", "Pankuş"], "a": 0, "e": "Divan-ı Hümayun Osmanlı'da siyasi, idari, askerî ve hukuki işlerin görüşüldüğü en üst kuruldu." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Osmanlı'da devlet arazisinin vergi gelirinin karşılığında sipahilerin asker yetiştirdiği toprak düzeni hangisidir?", "s": ["Tımar sistemi", "İltizam sistemi", "Malikâne sistemi", "Esham sistemi"], "a": 0, "e": "Tımar sisteminde sipahiler vergi gelirini alır, karşılığında savaşa cebelü denen atlı asker yetiştirirdi." },
-    { "o": "KPSS.GK.TARIH", "d": 2, "q": "Lale Devri hangi padişahın döneminde yaşanmıştır?", "s": ["III. Ahmet", "II. Mahmut", "III. Selim", "IV. Murat"], "a": 0, "e": "Lale Devri (1718-1730) III. Ahmet ve Sadrazam Nevşehirli Damat İbrahim Paşa dönemidir; Patrona Halil İsyanı ile sona ermiştir." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Yeniçeri Ocağı'nın kaldırılmasına ne ad verilir?", "s": ["Vaka-i Hayriye", "Kabakçı Mustafa İsyanı", "Patrona Halil İsyanı", "Edirne Vakası"], "a": 0, "e": "1826'da II. Mahmut Yeniçeri Ocağı'nı kaldırmış, bu olay Vaka-i Hayriye (Hayırlı Olay) olarak anılmıştır." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Osmanlı Devleti'nde ilk anayasa olan Kanun-i Esasi hangi padişah döneminde ilan edilmiştir?", "s": ["II. Abdülhamit", "Abdülmecit", "Abdülaziz", "V. Mehmet Reşat"], "a": 0, "e": "Kanun-i Esasi 1876'da II. Abdülhamit döneminde ilan edilmiş ve I. Meşrutiyet başlamıştır." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Padişahın ilk kez ayanlarla imzaladığı ve yetkilerinin sınırlandırılmasının ilk adımı sayılan belge hangisidir?", "s": ["Sened-i İttifak", "Tanzimat Fermanı", "Islahat Fermanı", "Kanun-i Esasi"], "a": 0, "e": "1808 Sened-i İttifak, II. Mahmut ile ayanlar arasında imzalanmış; padişah ilk kez kendi dışında bir gücü tanımıştır." },
-    { "o": "KPSS.GK.TARIH", "d": 2, "q": "Osmanlı Devleti'nin kurucusu kabul edilen hükümdar kimdir?", "s": ["Osman Bey", "Orhan Bey", "Ertuğrul Gazi", "I. Murat"], "a": 0, "e": "Osmanlı Beyliği 1299'da Osman Bey tarafından kurulmuştur; ilk düzenli ordu ve ilk para ise Orhan Bey dönemindedir." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Osmanlı Devleti'nde vergi toplama hakkının açık artırmayla süreli olarak satılması uygulamasına ne denir?", "s": ["İltizam", "Tımar", "Devşirme", "Müsadere"], "a": 0, "e": "İltizamda vergi kaynakları belirli bir süre için açık artırmayla mültezimlere verilir; tımar sisteminin bozulmasıyla yaygınlaşmıştır." },
-    { "o": "KPSS.GK.TARIH", "d": 3, "q": "Osmanlı Devleti'nde ilk dış borç hangi savaş sırasında alınmıştır?", "s": ["Kırım Savaşı", "Balkan Savaşları", "93 Harbi", "Trablusgarp Savaşı"], "a": 0, "e": "Osmanlı ilk dış borcu 1854'te Kırım Savaşı sırasında İngiltere'den almıştır." },
-    { "o": "KPSS.GK.TARIH", "d": 2, "q": "İstanbul'un fethinde surlara karşı kullanılan büyük toplar hangi padişah döneminde döktürülmüştür?", "s": ["II. Mehmet (Fatih)", "I. Bayezid", "II. Murat", "Yavuz Sultan Selim"], "a": 0, "e": "Fatih Sultan Mehmet İstanbul kuşatması için Şahi toplarını döktürmüş ve 1453'te şehri fethetmiştir." }
-  ],
-  "kpss-genel-kultur-inkilap-tarihi": [
-    { "o": "KPSS.GK.INKILAP", "d": 2, "q": "Mustafa Kemal Paşa'nın Samsun'a çıktığı tarih hangisidir?", "s": ["19 Mayıs 1919", "23 Nisan 1920", "30 Ağustos 1922", "29 Ekim 1923"], "a": 0, "e": "Mustafa Kemal 19 Mayıs 1919'da Samsun'a çıkarak Millî Mücadele'yi başlatmıştır." },
-    { "o": "KPSS.GK.INKILAP", "d": 2, "q": "\"Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.\" ifadesi hangi belgede yer alır?", "s": ["Amasya Genelgesi", "Misak-ı Milli", "Erzurum Kongresi kararları", "Mudanya Ateşkesi"], "a": 0, "e": "Amasya Genelgesi (22 Haziran 1919) Millî Mücadele'nin gerekçesini, amacını ve yöntemini belirleyen ilk belgedir." },
-    { "o": "KPSS.GK.INKILAP", "d": 3, "q": "Manda ve himaye fikrinin kesin olarak reddedildiği kongre hangisidir?", "s": ["Sivas Kongresi", "Erzurum Kongresi", "Balıkesir Kongresi", "Alaşehir Kongresi"], "a": 0, "e": "Manda ve himaye ilk kez Erzurum Kongresi'nde reddedilmiş, Sivas Kongresi'nde kesin olarak reddedilmiştir." },
-    { "o": "KPSS.GK.INKILAP", "d": 2, "q": "Misak-ı Milli hangi meclis tarafından kabul edilmiştir?", "s": ["Son Osmanlı Mebusan Meclisi", "TBMM", "Temsil Heyeti", "Kurucu Meclis"], "a": 0, "e": "Misak-ı Milli 28 Ocak 1920'de son Osmanlı Mebusan Meclisi'nde kabul edilmiştir." },
-    { "o": "KPSS.GK.INKILAP", "d": 3, "q": "Mustafa Kemal'e başkomutanlık yetkisinin verildiği Başkomutanlık Kanunu hangi savaştan önce çıkarılmıştır?", "s": ["Sakarya Meydan Muharebesi", "I. İnönü Savaşı", "Büyük Taarruz", "Kütahya-Eskişehir Savaşları"], "a": 0, "e": "Kütahya-Eskişehir yenilgisinden sonra 5 Ağustos 1921'de Başkomutanlık Kanunu çıkarıldı; ardından Sakarya Meydan Muharebesi kazanıldı." },
-    { "o": "KPSS.GK.INKILAP", "d": 3, "q": "Kurtuluş Savaşı'nın askerî safhasını sona erdiren ateşkes hangisidir?", "s": ["Mudanya Ateşkes Antlaşması", "Mondros Ateşkes Antlaşması", "Gümrü Antlaşması", "Ankara Antlaşması"], "a": 0, "e": "Büyük Taarruz zaferinin ardından 11 Ekim 1922'de imzalanan Mudanya Ateşkesi ile savaş askerî yönden sona erdi." },
-    { "o": "KPSS.GK.INKILAP", "d": 2, "q": "Saltanat hangi tarihte kaldırılmıştır?", "s": ["1 Kasım 1922", "29 Ekim 1923", "3 Mart 1924", "20 Nisan 1924"], "a": 0, "e": "Saltanat 1 Kasım 1922'de kaldırıldı. Cumhuriyet 29 Ekim 1923'te ilan edildi, halifelik 3 Mart 1924'te kaldırıldı." },
-    { "o": "KPSS.GK.INKILAP", "d": 3, "q": "Türk kadınına milletvekili seçme ve seçilme hakkı hangi yıl verilmiştir?", "s": ["1934", "1930", "1926", "1946"], "a": 0, "e": "Kadınlara 1930'da belediye, 1933'te muhtarlık, 1934'te milletvekili seçme ve seçilme hakkı tanınmıştır." },
-    { "o": "KPSS.GK.INKILAP", "d": 3, "q": "Tevhid-i Tedrisat Kanunu ile hangi alanda düzenleme yapılmıştır?", "s": ["Eğitim ve öğretimin birleştirilmesi", "Harf inkılabı", "Soyadı kullanımı", "Ölçü birimlerinin değiştirilmesi"], "a": 0, "e": "3 Mart 1924'te çıkarılan Tevhid-i Tedrisat Kanunu ile tüm eğitim kurumları Maarif Vekâleti'ne bağlanmıştır." },
-    { "o": "KPSS.GK.INKILAP", "d": 2, "q": "Lozan Barış Antlaşması hangi yıl imzalanmıştır?", "s": ["1923", "1920", "1922", "1925"], "a": 0, "e": "Lozan Barış Antlaşması 24 Temmuz 1923'te imzalanmış ve yeni Türk devletinin bağımsızlığı uluslararası alanda tanınmıştır." }
-  ],
-  "kpss-genel-kultur-turkiye-fiziki-cografyasi": [
-    { "o": "KPSS.GK.COGRAFYA", "d": 2, "q": "Türkiye'nin en yüksek dağı hangisidir?", "s": ["Ağrı Dağı", "Erciyes Dağı", "Uludağ", "Süphan Dağı"], "a": 0, "e": "Ağrı Dağı yaklaşık 5137 m ile Türkiye'nin en yüksek noktasıdır ve volkanik bir dağdır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 2, "q": "Türkiye sınırları içinden doğup yine Türkiye'de denize dökülen en uzun akarsu hangisidir?", "s": ["Kızılırmak", "Fırat", "Sakarya", "Yeşilırmak"], "a": 0, "e": "Kızılırmak tamamen Türkiye topraklarında akan en uzun akarsudur ve Karadeniz'e dökülür." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 2, "q": "Türkiye'nin en büyük gölü hangisidir?", "s": ["Van Gölü", "Tuz Gölü", "Beyşehir Gölü", "Eğirdir Gölü"], "a": 0, "e": "Van Gölü Türkiye'nin en büyük gölüdür; volkanik set gölüdür ve suyu sodalıdır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Türkiye'de yıllık yağış miktarının en fazla olduğu il hangisidir?", "s": ["Rize", "Antalya", "Muğla", "İstanbul"], "a": 0, "e": "Doğu Karadeniz kıyıları nemli rüzgârların dağlara çarpmasıyla en çok yağış alan yerdir; Rize ilk sıradadır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Türkiye'de en az yağış alan yer hangisidir?", "s": ["Tuz Gölü çevresi", "Rize kıyıları", "Antalya kıyıları", "İstanbul"], "a": 0, "e": "Çevresi dağlarla çevrili olan İç Anadolu'nun Tuz Gölü çevresi yıllık 300 mm'nin altında yağışla en kurak alandır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Türkiye'de kıyıya paralel uzanan dağlar nedeniyle boyuna kıyı tipi hangi bölgelerde görülür?", "s": ["Karadeniz ve Akdeniz", "Ege ve Marmara", "Yalnızca Ege", "Yalnızca Marmara"], "a": 0, "e": "Karadeniz ve Akdeniz'de dağlar kıyıya paraleldir; kıyılar az girintili çıkıntılıdır. Ege'de dağlar kıyıya dik uzanır (enine kıyı)." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 2, "q": "Ege Bölgesi'nde dağların kıyıya dik uzanmasının sonucu aşağıdakilerden hangisidir?", "s": ["Deniz etkisi iç kesimlere kadar sokulur.", "Kıyılar az girintilidir.", "Bölge kurak bir iklime sahiptir.", "Kıyıda ova bulunmaz."], "a": 0, "e": "Dağlar kıyıya dik uzandığından vadiler boyunca deniz etkisi içerilere girer ve kıyılar çok girintili çıkıntılıdır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Türkiye'nin en uzun kara sınırına sahip olduğu komşusu hangisidir?", "s": ["Suriye", "İran", "Gürcistan", "Irak"], "a": 0, "e": "Türkiye'nin en uzun kara sınırı yaklaşık 900 km ile Suriye'yledir; en kısa sınır Nahçıvan (Azerbaycan) iledir." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Karstik bir oluşum olan Pamukkale travertenleri hangi ildedir?", "s": ["Denizli", "Nevşehir", "Antalya", "Konya"], "a": 0, "e": "Pamukkale travertenleri Denizli'de, kalsiyum karbonatlı termal suların çökelmesiyle oluşmuştur." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 2, "q": "Türkiye'de görülen karasal iklimin bitki örtüsü hangisidir?", "s": ["Bozkır (step)", "Maki", "Tropikal orman", "Tundra"], "a": 0, "e": "Karasal iklimde yağış yetersiz olduğundan ilkbaharda yeşerip yazın kuruyan bozkır bitki örtüsü görülür." }
-  ],
-  "kpss-genel-kultur-turkiye-beseri-cografyasi": [
-    { "o": "KPSS.GK.COGRAFYA", "d": 2, "q": "Türkiye'de fındık üretiminin en fazla yapıldığı bölge hangisidir?", "s": ["Karadeniz", "Akdeniz", "Ege", "İç Anadolu"], "a": 0, "e": "Fındık Karadeniz Bölgesi'nin kıyı kesimlerinde yetişir; Türkiye dünya fındık üretiminde ilk sıradadır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 2, "q": "Türkiye'de taş kömürü hangi havzada çıkarılır?", "s": ["Zonguldak", "Afşin-Elbistan", "Soma", "Tunçbilek"], "a": 0, "e": "Türkiye'nin taş kömürü Zonguldak havzasındadır. Afşin-Elbistan, Soma ve Tunçbilek linyit yataklarıdır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Türkiye'nin en büyük barajı olan ve Fırat Nehri üzerinde kurulan baraj hangisidir?", "s": ["Atatürk Barajı", "Keban Barajı", "Hirfanlı Barajı", "Sarıyar Barajı"], "a": 0, "e": "Atatürk Barajı GAP kapsamında Fırat üzerinde kurulmuştur; Şanlıurfa Tünelleri ile Harran Ovası'nı sular." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Türkiye'de nüfus yoğunluğunun en az olduğu bölge hangisidir?", "s": ["Doğu Anadolu", "Marmara", "Ege", "Akdeniz"], "a": 0, "e": "Doğu Anadolu yüksek, engebeli ve soğuk olduğundan nüfus yoğunluğu en düşük bölgedir. En yoğun bölge Marmara'dır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 2, "q": "Türkiye'de çay tarımının yapıldığı başlıca il hangisidir?", "s": ["Rize", "Antalya", "Manisa", "Konya"], "a": 0, "e": "Çay her mevsim yağış ve ılıman iklim ister; Doğu Karadeniz'de, özellikle Rize'de yetiştirilir." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Türkiye'de pamuk üretiminde öne çıkan bölgeler hangileridir?", "s": ["Güneydoğu Anadolu, Ege ve Akdeniz", "Karadeniz ve Doğu Anadolu", "İç Anadolu ve Karadeniz", "Yalnızca Marmara"], "a": 0, "e": "Pamuk sıcaklık ve sulama ister; Harran, Çukurova ve Büyük Menderes ovaları başlıca üretim alanlarıdır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Türkiye'de bor madeni rezervleri en çok hangi ilde bulunur?", "s": ["Eskişehir (Kırka)", "Zonguldak", "Rize", "Trabzon"], "a": 0, "e": "Bor yatakları Eskişehir-Kırka, Balıkesir-Bigadiç ve Kütahya-Emet çevresinde yoğunlaşır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 2, "q": "Türkiye'nin dış ticaretinde en çok kullanılan ulaşım türü hangisidir?", "s": ["Deniz yolu", "Hava yolu", "Demir yolu", "Boru hattı"], "a": 0, "e": "Büyük hacimli yükleri düşük maliyetle taşıdığı için dış ticaretin büyük kısmı deniz yoluyla yapılır." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Jeotermal enerji santrallerinin Türkiye'de en çok bulunduğu bölge hangisidir?", "s": ["Ege", "Karadeniz", "İç Anadolu", "Doğu Anadolu"], "a": 0, "e": "Ege Bölgesi'ndeki fay hatları sıcak su kaynakları bakımından zengindir; Denizli ve Aydın jeotermal santralleriyle öne çıkar." },
-    { "o": "KPSS.GK.COGRAFYA", "d": 3, "q": "Türkiye'de büyükbaş hayvancılığın en yaygın olduğu bölge hangisidir?", "s": ["Doğu Anadolu", "Ege", "Akdeniz", "Marmara"], "a": 0, "e": "Doğu Anadolu'da yaz yağışlarıyla gelişen gür çayırlar büyükbaş hayvancılığa elverişlidir; Erzurum-Kars bölümü öne çıkar." }
-  ],
-  "kpss-genel-kultur-temel-hukuk": [
-    { "o": "KPSS.GK.HUKUK", "d": 2, "q": "Normlar hiyerarşisinde en üstte yer alan hukuk kuralı hangisidir?", "s": ["Anayasa", "Kanun", "Yönetmelik", "Cumhurbaşkanlığı kararnamesi"], "a": 0, "e": "Anayasa normlar hiyerarşisinin en üstündedir; kanunlar ve diğer düzenlemeler Anayasa'ya aykırı olamaz." },
-    { "o": "KPSS.GK.HUKUK", "d": 2, "q": "Türk Medeni Kanunu'na göre kişilik hangi anda başlar?", "s": ["Çocuğun sağ ve tam doğduğu anda", "Ana rahmine düştüğü anda", "18 yaşını doldurduğunda", "Nüfusa kaydedildiğinde"], "a": 0, "e": "Kişilik sağ ve tam doğumla başlar. Ana rahmindeki çocuk da sağ doğmak koşuluyla hak ehliyetine sahiptir." },
-    { "o": "KPSS.GK.HUKUK", "d": 3, "q": "Kişinin kendi fiilleriyle hak edinip borç altına girebilme yeteneğine ne denir?", "s": ["Fiil ehliyeti", "Hak ehliyeti", "Kişilik", "Kısıtlılık"], "a": 0, "e": "Hak ehliyeti haklara sahip olabilmedir ve her insanda vardır. Fiil ehliyeti ise ayırt etme gücü, ergin olma ve kısıtlı olmama koşullarına bağlıdır." },
-    { "o": "KPSS.GK.HUKUK", "d": 3, "q": "Türk hukukunda erginlik yaşı kaçtır?", "s": ["18", "15", "21", "16"], "a": 0, "e": "Türk Medeni Kanunu'na göre erginlik 18 yaşın doldurulmasıyla başlar. Evlenme ve mahkeme kararı ile de ergin olunabilir." },
-    { "o": "KPSS.GK.HUKUK", "d": 3, "q": "Hukuka aykırı olarak yapılan bir işlemin baştan itibaren hiç hüküm doğurmamasına ne ad verilir?", "s": ["Kesin hükümsüzlük (butlan)", "Tazminat", "Cebri icra", "İptal edilebilirlik"], "a": 0, "e": "Butlan ile işlem baştan itibaren geçersiz sayılır. İptal edilebilir işlemler ise iptal edilene kadar geçerlidir." },
-    { "o": "KPSS.GK.HUKUK", "d": 2, "q": "Yazılı hukuk kaynaklarından biri aşağıdakilerden hangisidir?", "s": ["Kanun", "Örf ve adet", "Doktrin", "Yargı kararları"], "a": 0, "e": "Anayasa, kanun, yönetmelik gibi yetkili organlarca yazılı olarak konan kurallar yazılı kaynaklardır. Örf ve adet yazısız kaynaktır." },
-    { "o": "KPSS.GK.HUKUK", "d": 3, "q": "Bir hakkın kullanılmasıyla diğer bütün kişilere karşı ileri sürülebilmesi hangi hak türünün özelliğidir?", "s": ["Mutlak hak", "Nispi hak", "Kamu hakkı", "Siyasi hak"], "a": 0, "e": "Mutlak haklar (mülkiyet gibi) herkese karşı ileri sürülebilir. Nispi haklar ise yalnızca belirli kişilere (borçlu gibi) karşı ileri sürülür." },
-    { "o": "KPSS.GK.HUKUK", "d": 3, "q": "Hukuk kuralına uymayan kişiye uygulanan devlet zorlamasına ne ad verilir?", "s": ["Yaptırım", "Ehliyet", "Zamanaşımı", "İçtihat"], "a": 0, "e": "Hukuk kurallarını diğer sosyal kurallardan ayıran temel özellik, devlet gücüyle uygulanan yaptırımdır." },
-    { "o": "KPSS.GK.HUKUK", "d": 2, "q": "Kanunu bilmemek mazeret sayılır mı?", "s": ["Hayır, kimse kanunu bilmediğini ileri süremez.", "Evet, her durumda mazerettir.", "Yalnızca 18 yaşından büyükler için mazerettir.", "Yalnızca kamu görevlileri için mazerettir."], "a": 0, "e": "Kanunlar Resmî Gazete'de yayımlanarak yürürlüğe girer ve herkesin bildiği kabul edilir; bilmemek mazeret sayılmaz." },
-    { "o": "KPSS.GK.HUKUK", "d": 3, "q": "Medeni Kanun'a göre kişiliğin sona ermesi hangisiyle olur?", "s": ["Ölüm veya gaiplik kararı", "Evlenme", "Ergin olma", "Kısıtlanma"], "a": 0, "e": "Kişilik ölümle sona erer. Ölüm kesin değilse gaiplik kararı veya ölüm karinesi de kişiliği sona erdirir." }
-  ],
-  "kpss-genel-kultur-anayasa-hukuku": [
-    { "o": "KPSS.GK.ANAYASA", "d": 2, "q": "1982 Anayasası'na göre yasama yetkisi kime aittir?", "s": ["Türkiye Büyük Millet Meclisi", "Cumhurbaşkanı", "Anayasa Mahkemesi", "Bakanlar"], "a": 0, "e": "Anayasa'ya göre yasama yetkisi Türk Milleti adına TBMM'nindir ve bu yetki devredilemez." },
-    { "o": "KPSS.GK.ANAYASA", "d": 2, "q": "TBMM kaç milletvekilinden oluşur?", "s": ["600", "550", "450", "500"], "a": 0, "e": "2017 Anayasa değişikliği ile milletvekili sayısı 550'den 600'e çıkarılmıştır." },
-    { "o": "KPSS.GK.ANAYASA", "d": 3, "q": "TBMM ve Cumhurbaşkanlığı seçimleri kaç yılda bir yapılır?", "s": ["5", "4", "7", "6"], "a": 0, "e": "2017 değişikliği ile TBMM ve Cumhurbaşkanlığı seçimleri aynı günde ve 5 yılda bir yapılır." },
-    { "o": "KPSS.GK.ANAYASA", "d": 3, "q": "Milletvekili seçilebilmek için gereken en küçük yaş kaçtır?", "s": ["18", "25", "21", "30"], "a": 0, "e": "2017 Anayasa değişikliği ile milletvekili seçilme yaşı 25'ten 18'e indirilmiştir." },
-    { "o": "KPSS.GK.ANAYASA", "d": 3, "q": "Cumhurbaşkanı seçilebilmek için en az kaç yaşını doldurmuş olmak gerekir?", "s": ["40", "35", "30", "45"], "a": 0, "e": "Cumhurbaşkanı 40 yaşını doldurmuş, yükseköğrenim yapmış ve milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından seçilir." },
-    { "o": "KPSS.GK.ANAYASA", "d": 2, "q": "Kanunların Anayasa'ya uygunluğunu denetleyen yüksek mahkeme hangisidir?", "s": ["Anayasa Mahkemesi", "Yargıtay", "Danıştay", "Sayıştay"], "a": 0, "e": "Anayasa Mahkemesi kanunların, Cumhurbaşkanlığı kararnamelerinin ve TBMM İçtüzüğü'nün Anayasa'ya uygunluğunu denetler." },
-    { "o": "KPSS.GK.ANAYASA", "d": 3, "q": "İdari yargının en üst mercii olan yüksek mahkeme hangisidir?", "s": ["Danıştay", "Yargıtay", "Anayasa Mahkemesi", "Uyuşmazlık Mahkemesi"], "a": 0, "e": "Danıştay idari mahkemelerin kararlarının son inceleme merciidir. Yargıtay ise adli yargının en üst mahkemesidir." },
-    { "o": "KPSS.GK.ANAYASA", "d": 3, "q": "TBMM adına kamu idaresinin gelir ve giderlerini denetleyen kurum hangisidir?", "s": ["Sayıştay", "Danıştay", "Kamu Denetçiliği Kurumu", "Yargıtay"], "a": 0, "e": "Sayıştay, merkezî yönetim ve sosyal güvenlik kurumları gibi kamu idarelerinin mali işlemlerini TBMM adına denetler." },
-    { "o": "KPSS.GK.ANAYASA", "d": 3, "q": "1982 Anayasası'nın ilk üç maddesi için hangisi doğrudur?", "s": ["Değiştirilemez ve değiştirilmesi teklif edilemez.", "Halk oylamasıyla değiştirilebilir.", "TBMM salt çoğunlukla değiştirebilir.", "Cumhurbaşkanı kararnameyle değiştirebilir."], "a": 0, "e": "Devletin şekli (Cumhuriyet), nitelikleri ve dil, bayrak, başkent gibi ilk üç madde 4. madde gereği değiştirilemez ve teklif edilemez." },
-    { "o": "KPSS.GK.ANAYASA", "d": 2, "q": "1982 Anayasası'na göre Türkiye Cumhuriyeti'nin başkenti neresidir?", "s": ["Ankara", "İstanbul", "İzmir", "Bursa"], "a": 0, "e": "Anayasa'nın 3. maddesine göre başkent Ankara'dır; bu madde değiştirilemez maddeler arasındadır." }
-  ],
-  "kpss-genel-kultur-idare-hukuku": [
-    { "o": "KPSS.GK.IDARE", "d": 2, "q": "Türkiye'de merkezî idarenin taşra teşkilatında en büyük birim hangisidir?", "s": ["İl", "İlçe", "Bucak", "Bölge"], "a": 0, "e": "Anayasa'ya göre merkezî idare taşrada coğrafya, ekonomi ve kamu hizmeti gereklerine göre illere, iller de kademeli bölümlere ayrılır." },
-    { "o": "KPSS.GK.IDARE", "d": 2, "q": "İlde Cumhurbaşkanının ve devletin temsilcisi kimdir?", "s": ["Vali", "Belediye başkanı", "Kaymakam", "Muhtar"], "a": 0, "e": "Vali ilde devletin, hükûmetin ve her bir bakanın temsilcisidir; Cumhurbaşkanı kararıyla atanır." },
-    { "o": "KPSS.GK.IDARE", "d": 3, "q": "Belediye, il özel idaresi ve köy hangi yönetim ilkesinin örnekleridir?", "s": ["Yerinden yönetim (mahalli idare)", "Merkezden yönetim", "Yetki genişliği", "Hiyerarşi"], "a": 0, "e": "Mahalli idareler kendi seçilmiş organlarıyla yerel ihtiyaçları karşılayan yerinden yönetim kuruluşlarıdır." },
-    { "o": "KPSS.GK.IDARE", "d": 3, "q": "Merkezî idarenin yerinden yönetim kuruluşları üzerindeki denetim yetkisine ne ad verilir?", "s": ["İdari vesayet", "Hiyerarşik denetim", "Yargısal denetim", "Yasama denetimi"], "a": 0, "e": "İdari vesayet, kanunda belirtilen sınırlar içinde merkezin yerel yönetimler üzerinde uyguladığı denetimdir. Hiyerarşi ise merkezî idare içindedir." },
-    { "o": "KPSS.GK.IDARE", "d": 2, "q": "Mahalli idare seçimleri kaç yılda bir yapılır?", "s": ["5", "4", "6", "3"], "a": 0, "e": "Anayasa'ya göre belediye, il genel meclisi ve muhtarlık seçimleri 5 yılda bir yapılır." },
-    { "o": "KPSS.GK.IDARE", "d": 3, "q": "Köyün karar organı aşağıdakilerden hangisidir?", "s": ["Köy derneği", "Köy muhtarı", "İhtiyar heyeti", "Köy kâtibi"], "a": 0, "e": "Köy derneği seçme hakkına sahip köylülerden oluşan karar organıdır. Muhtar köyün yürütme organı ve temsilcisidir." },
-    { "o": "KPSS.GK.IDARE", "d": 3, "q": "Merkezî idarenin bazı kararları başkent dışındaki temsilcilerine (vali, kaymakam) bırakmasına ne ad verilir?", "s": ["Yetki genişliği", "Yerinden yönetim", "İdari vesayet", "Kamulaştırma"], "a": 0, "e": "Yetki genişliği merkezden yönetimin yumuşatılmış hâlidir; karar yetkisi taşra teşkilatındaki temsilcilere verilir." },
-    { "o": "KPSS.GK.IDARE", "d": 3, "q": "Kamu hizmetinin belirli bir alanda uzmanlaşmış, tüzel kişiliğe sahip kuruluşlarca yürütülmesine ne denir?", "s": ["Hizmet yönünden yerinden yönetim", "Yer yönünden yerinden yönetim", "Merkezden yönetim", "Hiyerarşi"], "a": 0, "e": "Üniversiteler, TRT ve meslek odaları gibi kuruluşlar hizmet yönünden yerinden yönetim örnekleridir." },
-    { "o": "KPSS.GK.IDARE", "d": 2, "q": "İlçede merkezî idarenin temsilcisi kimdir?", "s": ["Kaymakam", "Vali", "Muhtar", "Belediye başkanı"], "a": 0, "e": "Kaymakam ilçenin genel yönetim şefidir ve valinin emrinde çalışır." },
-    { "o": "KPSS.GK.IDARE", "d": 3, "q": "Devlet memurlarına verilen disiplin cezalarından en ağırı hangisidir?", "s": ["Devlet memurluğundan çıkarma", "Uyarma", "Kınama", "Aylıktan kesme"], "a": 0, "e": "657 sayılı Kanun'da disiplin cezaları hafiften ağıra uyarma, kınama, aylıktan kesme, kademe ilerlemesinin durdurulması ve devlet memurluğundan çıkarmadır." }
-  ],
-  "kpss-genel-kultur-guncel-olaylar": [
-    { "o": "KPSS.GK.GUNCEL", "d": 2, "q": "Birleşmiş Milletler'in genel merkezi hangi şehirdedir?", "s": ["New York", "Cenevre", "Brüksel", "Paris"], "a": 0, "e": "BM'nin genel merkezi New York'tadır. Cenevre'de ise BM'nin Avrupa ofisi ve pek çok uzman kuruluşu bulunur." },
-    { "o": "KPSS.GK.GUNCEL", "d": 2, "q": "Türkiye NATO'ya hangi yıl üye olmuştur?", "s": ["1952", "1949", "1945", "1963"], "a": 0, "e": "NATO 1949'da kuruldu; Türkiye ve Yunanistan 1952'de üye oldu." },
-    { "o": "KPSS.GK.GUNCEL", "d": 3, "q": "UNESCO'nun temel görev alanı hangisidir?", "s": ["Eğitim, bilim ve kültür", "Sağlık", "Çocuk hakları", "Gıda ve tarım"], "a": 0, "e": "UNESCO BM'nin eğitim, bilim ve kültür örgütüdür. Sağlık WHO, çocuklar UNICEF, gıda ve tarım FAO'nun alanıdır." },
-    { "o": "KPSS.GK.GUNCEL", "d": 3, "q": "Türk Devletleri Teşkilatı'nın kurucu üyelerinden biri aşağıdakilerden hangisidir?", "s": ["Kazakistan", "Moğolistan", "Tacikistan", "Afganistan"], "a": 0, "e": "Türk Devletleri Teşkilatı (eski Türk Konseyi) Türkiye, Azerbaycan, Kazakistan ve Kırgızistan tarafından 2009'da kurulmuştur." },
-    { "o": "KPSS.GK.GUNCEL", "d": 2, "q": "Dünya Sağlık Örgütü'nün (WHO) merkezi hangi şehirdedir?", "s": ["Cenevre", "New York", "Roma", "Viyana"], "a": 0, "e": "WHO 1948'de kurulmuştur ve merkezi İsviçre'nin Cenevre şehrindedir." },
-    { "o": "KPSS.GK.GUNCEL", "d": 3, "q": "Petrol ihraç eden ülkelerin kurduğu örgüt hangisidir?", "s": ["OPEC", "OECD", "NATO", "ASEAN"], "a": 0, "e": "OPEC 1960'ta Bağdat'ta kurulmuştur; merkezi Viyana'dadır. Türkiye OPEC üyesi değildir." },
-    { "o": "KPSS.GK.GUNCEL", "d": 3, "q": "Türkiye'nin kurucu üyesi olduğu, ekonomik iş birliği ve kalkınmayı amaçlayan ve merkezi Paris'te bulunan örgüt hangisidir?", "s": ["OECD", "Avrupa Birliği", "ASEAN", "Arap Birliği"], "a": 0, "e": "OECD 1961'de kurulmuştur ve Türkiye kurucu üyeleri arasındadır. Türkiye AB üyesi değil, aday ülkedir." },
-    { "o": "KPSS.GK.GUNCEL", "d": 2, "q": "Türkiye'den UNESCO Dünya Mirası Listesi'ne giren alanlardan biri hangisidir?", "s": ["Göbeklitepe", "Eyfel Kulesi", "Taj Mahal", "Çin Seddi"], "a": 0, "e": "Göbeklitepe 2018'de listeye girmiştir. Diğerleri sırasıyla Fransa, Hindistan ve Çin'dedir." },
-    { "o": "KPSS.GK.GUNCEL", "d": 3, "q": "Avrupa Birliği'nin ortak para birimi hangisidir?", "s": ["Avro (Euro)", "Sterlin", "İsviçre frangı", "Dolar"], "a": 0, "e": "Avro, AB üyesi ülkelerin önemli bir bölümünde kullanılan ortak para birimidir; İngiltere sterlin, İsviçre frank kullanır." },
-    { "o": "KPSS.GK.GUNCEL", "d": 3, "q": "İslam İşbirliği Teşkilatı'nın genel merkezi hangi şehirdedir?", "s": ["Cidde", "Kahire", "Ankara", "Bağdat"], "a": 0, "e": "İslam İşbirliği Teşkilatı 1969'da kurulmuştur ve genel merkezi Suudi Arabistan'ın Cidde şehrindedir." }
-  ]
+ "kpss-genel-kultur-ilk-turk-devletleri": [
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 2,
+   "q": "Tarihte bilinen ilk Türk devleti hangisidir?",
+   "s": [
+    "Asya Hun Devleti",
+    "Göktürk Devleti",
+    "Uygur Devleti",
+    "Karahanlı Devleti"
+   ],
+   "a": 0,
+   "e": "Asya Hun Devleti MÖ 3. yüzyılda kurulmuş, bilinen ilk Türk devletidir. En parlak dönemi Mete Han zamanıdır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 2,
+   "q": "Orduda onlu sistemi kuran Asya Hun hükümdarı kimdir?",
+   "s": [
+    "Mete Han",
+    "Bilge Kağan",
+    "Attila",
+    "Bumin Kağan"
+   ],
+   "a": 0,
+   "e": "Mete Han orduyu onluk, yüzlük, binlik ve tümen şeklinde düzenlemiştir; bu sistem günümüz ordularına da örnek olmuştur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Yerleşik hayata geçen, Mani dinini benimseyen ve matbaayı kullanan ilk Türk devleti hangisidir?",
+   "s": [
+    "Uygurlar",
+    "Göktürkler",
+    "Avarlar",
+    "Hazarlar"
+   ],
+   "a": 0,
+   "e": "Uygurlar yerleşik hayata geçmiş, Maniheizmi benimsemiş, kendi alfabelerini oluşturmuş ve matbaayı kullanmıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 2,
+   "q": "İslamiyet'i resmî din olarak kabul eden ilk Türk devleti hangisidir?",
+   "s": [
+    "Karahanlılar",
+    "Gazneliler",
+    "Büyük Selçuklular",
+    "Uygurlar"
+   ],
+   "a": 0,
+   "e": "Karahanlılar Satuk Buğra Han döneminde İslamiyet'i kabul eden ilk Türk devletidir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Kutadgu Bilig adlı eserin yazarı kimdir?",
+   "s": [
+    "Yusuf Has Hacip",
+    "Kaşgarlı Mahmut",
+    "Edip Ahmet Yükneki",
+    "Ahmet Yesevi"
+   ],
+   "a": 0,
+   "e": "Kutadgu Bilig Karahanlılar döneminde Yusuf Has Hacip tarafından yazılmıştır. Divan-ı Lügati't-Türk ise Kaşgarlı Mahmut'undur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Abbasiler ile Çin arasında yapılan, Karlukların Abbasileri desteklediği ve kâğıdın İslam dünyasına geçmesinde etkili olan 751 tarihli savaş hangisidir?",
+   "s": [
+    "Talas Savaşı",
+    "Dandanakan Savaşı",
+    "Malazgirt Savaşı",
+    "Katvan Savaşı"
+   ],
+   "a": 0,
+   "e": "751 Talas Savaşı'nda Karluklar Abbasilerin yanında Çin'e karşı savaştı; Türklerin İslamiyet'e geçişi hızlandı ve kâğıt yapımı İslam dünyasına yayıldı."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 2,
+   "q": "Eski Türklerde devlet işlerinin görüşüldüğü meclise ne ad verilirdi?",
+   "s": [
+    "Kurultay (Toy)",
+    "Divan-ı Hümayun",
+    "Pankuş",
+    "Senato"
+   ],
+   "a": 0,
+   "e": "Kurultay ya da Toy, kağanın başkanlığında devlet işlerinin görüşüldüğü meclistir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Büyük Selçuklu veziri Nizamülmülk'ün devlet yönetimine dair yazdığı eser hangisidir?",
+   "s": [
+    "Siyasetname",
+    "Kutadgu Bilig",
+    "Atabetü'l-Hakayık",
+    "Divan-ı Hikmet"
+   ],
+   "a": 0,
+   "e": "Siyasetname, Nizamülmülk'ün Melikşah'a sunduğu devlet yönetimi kitabıdır. Nizamiye Medreseleri de onun döneminde kurulmuştur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Anadolu Selçuklu Devleti'nin Bizans'ı yenerek Anadolu'nun Türk yurdu olduğunu kesinleştirdiği 1176 savaşı hangisidir?",
+   "s": [
+    "Miryokefalon",
+    "Malazgirt",
+    "Kösedağ",
+    "Yassıçemen"
+   ],
+   "a": 0,
+   "e": "II. Kılıç Arslan'ın 1176'da kazandığı Miryokefalon Savaşı ile Bizans Anadolu'yu geri alma umudunu yitirdi."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 2,
+   "q": "Göktürk Kitabeleri (Orhun Yazıtları) hangi hükümdarlar adına dikilmiştir?",
+   "s": [
+    "Bilge Kağan, Kül Tigin ve Tonyukuk",
+    "Mete Han ve Attila",
+    "Bumin ve İstemi Yabgu",
+    "Satuk Buğra Han ve Alparslan"
+   ],
+   "a": 0,
+   "e": "Orhun Yazıtları 8. yüzyılda II. Göktürk Devleti döneminde Kül Tigin, Bilge Kağan ve vezir Tonyukuk adına dikilmiştir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 2,
+   "q": "\"Türk\" adını resmî devlet adı olarak kullanan ilk Türk devleti hangisidir?",
+   "s": [
+    "Göktürkler",
+    "Asya Hunları",
+    "Uygurlar",
+    "Avarlar"
+   ],
+   "a": 0,
+   "e": "Türk adı ilk kez resmî olarak Göktürk Devleti tarafından kullanılmıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Avrupa Hun Devleti'nin en güçlü dönemini yaşatan ve Batı Roma'yı vergiye bağlayan hükümdar kimdir?",
+   "s": [
+    "Attila",
+    "Mete Han",
+    "Bumin Kağan",
+    "Balamir"
+   ],
+   "a": 0,
+   "e": "Attila döneminde Avrupa Hunları en geniş sınırlarına ulaşmıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Eski Türklerde ülkenin hükümdar ailesinin ortak malı sayılması anlayışı aşağıdakilerden hangisine yol açmıştır?",
+   "s": [
+    "Taht kavgalarına ve devletlerin kısa sürede parçalanmasına",
+    "Merkezî otoritenin sürekli güçlenmesine",
+    "Kurultayın kaldırılmasına",
+    "Tarımın gelişmesine"
+   ],
+   "a": 0,
+   "e": "Kut anlayışı ve ülkenin hanedanın ortak malı sayılması, taht kavgalarına ve bölünmelere neden olmuştur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Malazgirt Savaşı (1071) hangi iki devlet arasında yapılmıştır?",
+   "s": [
+    "Büyük Selçuklu ve Bizans",
+    "Anadolu Selçuklu ve Haçlılar",
+    "Gazneliler ve Büyük Selçuklu",
+    "Karahanlılar ve Bizans"
+   ],
+   "a": 0,
+   "e": "Sultan Alparslan komutasındaki Büyük Selçuklu ordusu Bizans'ı yenmiş, Anadolu'nun kapıları Türklere açılmıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Divanü Lügati't-Türk adlı eserin yazarı kimdir?",
+   "s": [
+    "Kaşgarlı Mahmut",
+    "Yusuf Has Hacip",
+    "Edip Ahmet Yükneki",
+    "Ahmet Yesevi"
+   ],
+   "a": 0,
+   "e": "Kaşgarlı Mahmut, Türkçenin Arapça kadar zengin olduğunu göstermek için bu sözlüğü yazmıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Büyük Selçuklu Devleti'nin kuruluşunu sağlayan ve Gaznelilere karşı kazanılan savaş hangisidir?",
+   "s": [
+    "Dandanakan Savaşı",
+    "Pasinler Savaşı",
+    "Katvan Savaşı",
+    "Miryokefalon Savaşı"
+   ],
+   "a": 0,
+   "e": "1040 Dandanakan Savaşı'nda Gazneliler yenilmiş, Büyük Selçuklu Devleti resmen kurulmuştur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 4,
+   "q": "Anadolu Selçuklularının Bizans'ı yendiği ve Bizans'ın Anadolu'yu geri alma umutlarının sona erdiği savaş hangisidir?",
+   "s": [
+    "Miryokefalon (1176)",
+    "Malazgirt (1071)",
+    "Kösedağ (1243)",
+    "Yassıçemen (1230)"
+   ],
+   "a": 0,
+   "e": "Miryokefalon zaferiyle Anadolu'nun Türk yurdu olduğu kesinleşmiştir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Anadolu Selçuklu Devleti'nin Moğollara yenilerek dağılma sürecine girdiği savaş hangisidir?",
+   "s": [
+    "Kösedağ Savaşı",
+    "Yassıçemen Savaşı",
+    "Ankara Savaşı",
+    "Otlukbeli Savaşı"
+   ],
+   "a": 0,
+   "e": "1243 Kösedağ yenilgisiyle Anadolu Selçukluları Moğol (İlhanlı) egemenliğine girmiştir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Uygurların yerleşik hayata geçmesiyle ilgili aşağıdakilerden hangisi söylenemez?",
+   "s": [
+    "Göçebe kültürü tamamen korumuşlardır.",
+    "Kalıcı yapılar inşa etmişlerdir.",
+    "Tarımla uğraşmışlardır.",
+    "Kendi alfabelerini kullanmışlardır."
+   ],
+   "a": 0,
+   "e": "Uygurlar Mani dininin etkisiyle yerleşik hayata geçmiş, tarım ve mimaride gelişmişlerdir; göçebe kültürü tamamen korumamışlardır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 4,
+   "q": "Eski Türklerde hükümdarın yönetme yetkisinin Tanrı tarafından verildiğine inanılan anlayışa ne ad verilir?",
+   "s": [
+    "Kut",
+    "Töre",
+    "Kurultay",
+    "Ordu"
+   ],
+   "a": 0,
+   "e": "Kut, hükümdarlık yetkisinin Gök Tanrı tarafından verildiği inancıdır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Türk-İslam devletlerinde askerlere maaş yerine belirli toprakların vergi gelirinin verilmesi sistemi hangisidir?",
+   "s": [
+    "İkta",
+    "Divan",
+    "Atabeylik",
+    "Melik"
+   ],
+   "a": 0,
+   "e": "İkta sistemi Büyük Selçuklularda yaygınlaşmış, Osmanlı tımar sisteminin de temelini oluşturmuştur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Karahanlılar döneminde yazılan ve \"Mutluluk veren bilgi\" anlamına gelen eser hangisidir?",
+   "s": [
+    "Kutadgu Bilig",
+    "Divanü Lügati't-Türk",
+    "Atabetü'l-Hakayık",
+    "Divan-ı Hikmet"
+   ],
+   "a": 0,
+   "e": "Yusuf Has Hacip'in Kutadgu Bilig'i, Türk-İslam edebiyatının ilk büyük eserlerindendir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 4,
+   "q": "Büyük Selçuklu Devleti'nde şehzadelerin eğitiminden sorumlu devlet adamlarına ne ad verilirdi?",
+   "s": [
+    "Atabey",
+    "Vezir",
+    "Kadı",
+    "Subaşı"
+   ],
+   "a": 0,
+   "e": "Atabeyler melik denilen şehzadeleri yetiştirir; zamanla kurdukları atabeylikler bölünmeye neden olmuştur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Anadolu'da kurulan ilk Türk beyliklerinden biri olan ve Erzurum merkezli beylik hangisidir?",
+   "s": [
+    "Saltuklular",
+    "Danişmentliler",
+    "Artuklular",
+    "Mengücekliler"
+   ],
+   "a": 0,
+   "e": "Saltuklular Malazgirt sonrası Erzurum çevresinde kurulmuştur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "İlk Türk-İslam devletlerinde kurulan ve devlet memuru yetiştiren medreselerin en ünlüsü hangisidir?",
+   "s": [
+    "Nizamiye Medreseleri",
+    "Sahn-ı Seman",
+    "Enderun",
+    "Darülfünun"
+   ],
+   "a": 0,
+   "e": "Nizamiye Medreseleri Büyük Selçuklu veziri Nizamülmülk tarafından kurulmuştur."
+  }
+ ],
+ "kpss-genel-kultur-osmanli-tarihi": [
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 2,
+   "q": "Osmanlı Devleti'nde devlet işlerinin görüşüldüğü en üst kurul hangisidir?",
+   "s": [
+    "Divan-ı Hümayun",
+    "Meclis-i Mebusan",
+    "Kurultay",
+    "Pankuş"
+   ],
+   "a": 0,
+   "e": "Divan-ı Hümayun Osmanlı'da siyasi, idari, askerî ve hukuki işlerin görüşüldüğü en üst kuruldu."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Osmanlı'da devlet arazisinin vergi gelirinin karşılığında sipahilerin asker yetiştirdiği toprak düzeni hangisidir?",
+   "s": [
+    "Tımar sistemi",
+    "İltizam sistemi",
+    "Malikâne sistemi",
+    "Esham sistemi"
+   ],
+   "a": 0,
+   "e": "Tımar sisteminde sipahiler vergi gelirini alır, karşılığında savaşa cebelü denen atlı asker yetiştirirdi."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 2,
+   "q": "Lale Devri hangi padişahın döneminde yaşanmıştır?",
+   "s": [
+    "III. Ahmet",
+    "II. Mahmut",
+    "III. Selim",
+    "IV. Murat"
+   ],
+   "a": 0,
+   "e": "Lale Devri (1718-1730) III. Ahmet ve Sadrazam Nevşehirli Damat İbrahim Paşa dönemidir; Patrona Halil İsyanı ile sona ermiştir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Yeniçeri Ocağı'nın kaldırılmasına ne ad verilir?",
+   "s": [
+    "Vaka-i Hayriye",
+    "Kabakçı Mustafa İsyanı",
+    "Patrona Halil İsyanı",
+    "Edirne Vakası"
+   ],
+   "a": 0,
+   "e": "1826'da II. Mahmut Yeniçeri Ocağı'nı kaldırmış, bu olay Vaka-i Hayriye (Hayırlı Olay) olarak anılmıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Osmanlı Devleti'nde ilk anayasa olan Kanun-i Esasi hangi padişah döneminde ilan edilmiştir?",
+   "s": [
+    "II. Abdülhamit",
+    "Abdülmecit",
+    "Abdülaziz",
+    "V. Mehmet Reşat"
+   ],
+   "a": 0,
+   "e": "Kanun-i Esasi 1876'da II. Abdülhamit döneminde ilan edilmiş ve I. Meşrutiyet başlamıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Padişahın ilk kez ayanlarla imzaladığı ve yetkilerinin sınırlandırılmasının ilk adımı sayılan belge hangisidir?",
+   "s": [
+    "Sened-i İttifak",
+    "Tanzimat Fermanı",
+    "Islahat Fermanı",
+    "Kanun-i Esasi"
+   ],
+   "a": 0,
+   "e": "1808 Sened-i İttifak, II. Mahmut ile ayanlar arasında imzalanmış; padişah ilk kez kendi dışında bir gücü tanımıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 2,
+   "q": "Osmanlı Devleti'nin kurucusu kabul edilen hükümdar kimdir?",
+   "s": [
+    "Osman Bey",
+    "Orhan Bey",
+    "Ertuğrul Gazi",
+    "I. Murat"
+   ],
+   "a": 0,
+   "e": "Osmanlı Beyliği 1299'da Osman Bey tarafından kurulmuştur; ilk düzenli ordu ve ilk para ise Orhan Bey dönemindedir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Osmanlı Devleti'nde vergi toplama hakkının açık artırmayla süreli olarak satılması uygulamasına ne denir?",
+   "s": [
+    "İltizam",
+    "Tımar",
+    "Devşirme",
+    "Müsadere"
+   ],
+   "a": 0,
+   "e": "İltizamda vergi kaynakları belirli bir süre için açık artırmayla mültezimlere verilir; tımar sisteminin bozulmasıyla yaygınlaşmıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Osmanlı Devleti'nde ilk dış borç hangi savaş sırasında alınmıştır?",
+   "s": [
+    "Kırım Savaşı",
+    "Balkan Savaşları",
+    "93 Harbi",
+    "Trablusgarp Savaşı"
+   ],
+   "a": 0,
+   "e": "Osmanlı ilk dış borcu 1854'te Kırım Savaşı sırasında İngiltere'den almıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 2,
+   "q": "İstanbul'un fethinde surlara karşı kullanılan büyük toplar hangi padişah döneminde döktürülmüştür?",
+   "s": [
+    "II. Mehmet (Fatih)",
+    "I. Bayezid",
+    "II. Murat",
+    "Yavuz Sultan Selim"
+   ],
+   "a": 0,
+   "e": "Fatih Sultan Mehmet İstanbul kuşatması için Şahi toplarını döktürmüş ve 1453'te şehri fethetmiştir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Osmanlı Devleti'nin Balkanlara geçişini sağlayan ve ilk toprak edinilen yer hangisidir?",
+   "s": [
+    "Çimpe Kalesi",
+    "Edirne",
+    "Bursa",
+    "Kosova"
+   ],
+   "a": 0,
+   "e": "Orhan Bey döneminde Çimpe Kalesi'nin alınmasıyla Rumeli'ye geçilmiştir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Yavuz Sultan Selim'in Memlüklülere karşı kazandığı ve Halifeliğin Osmanlı'ya geçmesini sağlayan sefer hangisidir?",
+   "s": [
+    "Mısır Seferi",
+    "Çaldıran Seferi",
+    "Mohaç Seferi",
+    "Viyana Kuşatması"
+   ],
+   "a": 0,
+   "e": "Mercidabık (1516) ve Ridaniye (1517) zaferleriyle Mısır alınmış, halifelik Osmanlı'ya geçmiştir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Osmanlı Devleti'nin Batı'dan ilk kez toprak kaybettiği antlaşma hangisidir?",
+   "s": [
+    "Karlofça Antlaşması",
+    "Pasarofça Antlaşması",
+    "Küçük Kaynarca Antlaşması",
+    "Zitvatoruk Antlaşması"
+   ],
+   "a": 0,
+   "e": "1699 Karlofça Antlaşması, Osmanlı'nın büyük toprak kaybettiği ilk antlaşmadır ve Duraklama Dönemi'ni sona erdirir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 4,
+   "q": "Kırım'ın Osmanlı'dan ayrılarak bağımsız olmasını ve Rusya'ya Osmanlı Ortodokslarının haklarını koruma hakkı verilmesini içeren antlaşma hangisidir?",
+   "s": [
+    "Küçük Kaynarca (1774)",
+    "Yaş (1792)",
+    "Edirne (1829)",
+    "Hünkâr İskelesi (1833)"
+   ],
+   "a": 0,
+   "e": "Küçük Kaynarca ile Kırım bağımsız olmuş, Rusya Ortodoksların koruyuculuğunu üstlenmiştir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Tanzimat Fermanı hangi padişah döneminde ilan edilmiştir?",
+   "s": [
+    "Abdülmecit",
+    "II. Mahmut",
+    "Abdülaziz",
+    "II. Abdülhamit"
+   ],
+   "a": 0,
+   "e": "Tanzimat Fermanı 1839'da Abdülmecit döneminde Mustafa Reşit Paşa tarafından okunmuştur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Osmanlı'da ilk resmî gazete olan Takvim-i Vekayi hangi padişah döneminde çıkarılmıştır?",
+   "s": [
+    "II. Mahmut",
+    "III. Selim",
+    "Abdülmecit",
+    "I. Mahmut"
+   ],
+   "a": 0,
+   "e": "Takvim-i Vekayi 1831'de II. Mahmut döneminde yayımlanmaya başlamıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 4,
+   "q": "III. Selim döneminde kurulan Batı tarzı yeni ordunun adı nedir?",
+   "s": [
+    "Nizam-ı Cedit",
+    "Asakir-i Mansure-i Muhammediye",
+    "Sekban-ı Cedit",
+    "Redif"
+   ],
+   "a": 0,
+   "e": "III. Selim, Nizam-ı Cedit adıyla Avrupa tarzında yeni bir ordu kurmuştur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Osmanlı Devleti'nde I. Meşrutiyet hangi yıl ilan edilmiştir?",
+   "s": [
+    "1876",
+    "1839",
+    "1856",
+    "1908"
+   ],
+   "a": 0,
+   "e": "I. Meşrutiyet 1876'da II. Abdülhamit döneminde Kanun-i Esasi ile ilan edilmiştir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Matbaayı Osmanlı'ya getiren ve ilk Türk matbaasını kuran kişi kimdir?",
+   "s": [
+    "İbrahim Müteferrika",
+    "Katip Çelebi",
+    "Evliya Çelebi",
+    "Piri Reis"
+   ],
+   "a": 0,
+   "e": "İbrahim Müteferrika Lale Devri'nde (1727) ilk Türk matbaasını kurmuştur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 4,
+   "q": "Osmanlı Devleti'nin ilk kez Avrupa devletler hukukuna dahil edildiği ve toprak bütünlüğünün Avrupa devletlerinin güvencesine alındığı antlaşma hangisidir?",
+   "s": [
+    "Paris Antlaşması (1856)",
+    "Berlin Antlaşması (1878)",
+    "Londra Antlaşması (1840)",
+    "Ayastefanos Antlaşması (1878)"
+   ],
+   "a": 0,
+   "e": "Kırım Savaşı sonunda imzalanan 1856 Paris Antlaşması ile Osmanlı Avrupa devleti sayılmıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Osmanlı'da devşirme sistemiyle toplanan çocukların saray için yetiştirildiği okul hangisidir?",
+   "s": [
+    "Enderun",
+    "Medrese",
+    "Mektep-i Harbiye",
+    "Darüşşafaka"
+   ],
+   "a": 0,
+   "e": "Enderun, devşirmelerin devlet yöneticisi olarak yetiştirildiği saray okuludur."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Kanuni Sultan Süleyman döneminde Macaristan'ın büyük bölümünün Osmanlı'ya bağlanmasını sağlayan savaş hangisidir?",
+   "s": [
+    "Mohaç Meydan Savaşı (1526)",
+    "Preveze Deniz Savaşı (1538)",
+    "Niğbolu Savaşı (1396)",
+    "Varna Savaşı (1444)"
+   ],
+   "a": 0,
+   "e": "Mohaç'ta Macar ordusu yenilmiş, Macaristan Osmanlı'ya bağlanmıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "Osmanlı'da Akdeniz'in bir Türk gölü hâline gelmesini sağlayan deniz zaferi hangisidir?",
+   "s": [
+    "Preveze",
+    "İnebahtı",
+    "Çeşme",
+    "Navarin"
+   ],
+   "a": 0,
+   "e": "1538 Preveze Deniz Zaferi'yle Barbaros Hayrettin Paşa Haçlı donanmasını yenmiştir."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 4,
+   "q": "Islahat Fermanı'nın (1856) temel amacı aşağıdakilerden hangisidir?",
+   "s": [
+    "Gayrimüslimlere yeni haklar tanıyarak Avrupa'nın iç işlerine karışmasını önlemek",
+    "Yeniçeri Ocağı'nı kaldırmak",
+    "Meclisi açmak",
+    "Matbaayı yaygınlaştırmak"
+   ],
+   "a": 0,
+   "e": "Islahat Fermanı gayrimüslimlerin haklarını genişleterek Paris Barış Konferansı'nda Avrupa'nın müdahalesini önlemeyi amaçlamıştır."
+  },
+  {
+   "o": "KPSS.GK.TARIH",
+   "d": 3,
+   "q": "II. Meşrutiyet hangi yıl ilan edilmiştir?",
+   "s": [
+    "1908",
+    "1876",
+    "1912",
+    "1923"
+   ],
+   "a": 0,
+   "e": "II. Meşrutiyet 1908'de İttihat ve Terakki'nin baskısıyla yeniden ilan edilmiştir."
+  }
+ ],
+ "kpss-genel-kultur-inkilap-tarihi": [
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 2,
+   "q": "Mustafa Kemal Paşa'nın Samsun'a çıktığı tarih hangisidir?",
+   "s": [
+    "19 Mayıs 1919",
+    "23 Nisan 1920",
+    "30 Ağustos 1922",
+    "29 Ekim 1923"
+   ],
+   "a": 0,
+   "e": "Mustafa Kemal 19 Mayıs 1919'da Samsun'a çıkarak Millî Mücadele'yi başlatmıştır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 2,
+   "q": "\"Milletin istiklalini yine milletin azim ve kararı kurtaracaktır.\" ifadesi hangi belgede yer alır?",
+   "s": [
+    "Amasya Genelgesi",
+    "Misak-ı Milli",
+    "Erzurum Kongresi kararları",
+    "Mudanya Ateşkesi"
+   ],
+   "a": 0,
+   "e": "Amasya Genelgesi (22 Haziran 1919) Millî Mücadele'nin gerekçesini, amacını ve yöntemini belirleyen ilk belgedir."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Manda ve himaye fikrinin kesin olarak reddedildiği kongre hangisidir?",
+   "s": [
+    "Sivas Kongresi",
+    "Erzurum Kongresi",
+    "Balıkesir Kongresi",
+    "Alaşehir Kongresi"
+   ],
+   "a": 0,
+   "e": "Manda ve himaye ilk kez Erzurum Kongresi'nde reddedilmiş, Sivas Kongresi'nde kesin olarak reddedilmiştir."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 2,
+   "q": "Misak-ı Milli hangi meclis tarafından kabul edilmiştir?",
+   "s": [
+    "Son Osmanlı Mebusan Meclisi",
+    "TBMM",
+    "Temsil Heyeti",
+    "Kurucu Meclis"
+   ],
+   "a": 0,
+   "e": "Misak-ı Milli 28 Ocak 1920'de son Osmanlı Mebusan Meclisi'nde kabul edilmiştir."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Mustafa Kemal'e başkomutanlık yetkisinin verildiği Başkomutanlık Kanunu hangi savaştan önce çıkarılmıştır?",
+   "s": [
+    "Sakarya Meydan Muharebesi",
+    "I. İnönü Savaşı",
+    "Büyük Taarruz",
+    "Kütahya-Eskişehir Savaşları"
+   ],
+   "a": 0,
+   "e": "Kütahya-Eskişehir yenilgisinden sonra 5 Ağustos 1921'de Başkomutanlık Kanunu çıkarıldı; ardından Sakarya Meydan Muharebesi kazanıldı."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Kurtuluş Savaşı'nın askerî safhasını sona erdiren ateşkes hangisidir?",
+   "s": [
+    "Mudanya Ateşkes Antlaşması",
+    "Mondros Ateşkes Antlaşması",
+    "Gümrü Antlaşması",
+    "Ankara Antlaşması"
+   ],
+   "a": 0,
+   "e": "Büyük Taarruz zaferinin ardından 11 Ekim 1922'de imzalanan Mudanya Ateşkesi ile savaş askerî yönden sona erdi."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 2,
+   "q": "Saltanat hangi tarihte kaldırılmıştır?",
+   "s": [
+    "1 Kasım 1922",
+    "29 Ekim 1923",
+    "3 Mart 1924",
+    "20 Nisan 1924"
+   ],
+   "a": 0,
+   "e": "Saltanat 1 Kasım 1922'de kaldırıldı. Cumhuriyet 29 Ekim 1923'te ilan edildi, halifelik 3 Mart 1924'te kaldırıldı."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Türk kadınına milletvekili seçme ve seçilme hakkı hangi yıl verilmiştir?",
+   "s": [
+    "1934",
+    "1930",
+    "1926",
+    "1946"
+   ],
+   "a": 0,
+   "e": "Kadınlara 1930'da belediye, 1933'te muhtarlık, 1934'te milletvekili seçme ve seçilme hakkı tanınmıştır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Tevhid-i Tedrisat Kanunu ile hangi alanda düzenleme yapılmıştır?",
+   "s": [
+    "Eğitim ve öğretimin birleştirilmesi",
+    "Harf inkılabı",
+    "Soyadı kullanımı",
+    "Ölçü birimlerinin değiştirilmesi"
+   ],
+   "a": 0,
+   "e": "3 Mart 1924'te çıkarılan Tevhid-i Tedrisat Kanunu ile tüm eğitim kurumları Maarif Vekâleti'ne bağlanmıştır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 2,
+   "q": "Lozan Barış Antlaşması hangi yıl imzalanmıştır?",
+   "s": [
+    "1923",
+    "1920",
+    "1922",
+    "1925"
+   ],
+   "a": 0,
+   "e": "Lozan Barış Antlaşması 24 Temmuz 1923'te imzalanmış ve yeni Türk devletinin bağımsızlığı uluslararası alanda tanınmıştır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Mondros Ateşkes Antlaşması'nın Osmanlı Devleti'ni en çok tehdit eden maddesi hangisidir?",
+   "s": [
+    "İtilaf devletlerinin güvenliklerini tehdit eden durumda herhangi bir stratejik yeri işgal edebilmesi (7. madde)",
+    "Boğazların açılması",
+    "Ordunun terhis edilmesi",
+    "Haberleşme araçlarının denetlenmesi"
+   ],
+   "a": 0,
+   "e": "7. madde, her yerin işgaline kapı açtığı için en tehlikeli madde kabul edilir."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Kurtuluş Savaşı'nda Batı Cephesi'nde Yunanlılara karşı kazanılan ilk zafer hangisidir?",
+   "s": [
+    "I. İnönü Muharebesi",
+    "Sakarya Meydan Muharebesi",
+    "Büyük Taarruz",
+    "Kütahya-Eskişehir Muharebesi"
+   ],
+   "a": 0,
+   "e": "Ocak 1921'deki I. İnönü, düzenli ordunun ilk zaferidir."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "\"Hattı müdafaa yoktur, sathı müdafaa vardır.\" sözü hangi savaşla ilgilidir?",
+   "s": [
+    "Sakarya Meydan Muharebesi",
+    "Büyük Taarruz",
+    "II. İnönü Muharebesi",
+    "Çanakkale Savaşı"
+   ],
+   "a": 0,
+   "e": "Mustafa Kemal bu sözü Sakarya Meydan Muharebesi sırasında söylemiştir."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Doğu Cephesi'nde Ermenilerle imzalanan ve TBMM'nin uluslararası alanda imzaladığı ilk antlaşma hangisidir?",
+   "s": [
+    "Gümrü Antlaşması",
+    "Moskova Antlaşması",
+    "Kars Antlaşması",
+    "Ankara Antlaşması"
+   ],
+   "a": 0,
+   "e": "Aralık 1920 Gümrü Antlaşması, TBMM'nin ilk askerî ve siyasi başarısıdır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "TBMM hangi tarihte açılmıştır?",
+   "s": [
+    "23 Nisan 1920",
+    "29 Ekim 1923",
+    "19 Mayıs 1919",
+    "30 Ağustos 1922"
+   ],
+   "a": 0,
+   "e": "Büyük Millet Meclisi 23 Nisan 1920'de Ankara'da açılmıştır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Kurtuluş Savaşı'nın gerekçesi, amacı ve yönteminin ilk kez belirtildiği belge hangisidir?",
+   "s": [
+    "Amasya Genelgesi",
+    "Erzurum Kongresi kararları",
+    "Misak-ı Milli",
+    "Havza Genelgesi"
+   ],
+   "a": 0,
+   "e": "Amasya Genelgesi (22 Haziran 1919) Milli Mücadele'nin gerekçe, amaç ve yöntemini açıklar."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 4,
+   "q": "Fransa ile imzalanan ve Güney Cephesi'nde savaşı sona erdiren antlaşma hangisidir?",
+   "s": [
+    "Ankara Antlaşması (1921)",
+    "Mudanya Ateşkesi (1922)",
+    "Kars Antlaşması (1921)",
+    "Lozan Antlaşması (1923)"
+   ],
+   "a": 0,
+   "e": "Ekim 1921 Ankara Antlaşması ile Fransa TBMM'yi tanımış ve Güney Cephesi kapanmıştır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Teşkilat-ı Esasiye Kanunu (1921) ile ilgili hangisi doğrudur?",
+   "s": [
+    "Millet egemenliğine dayalı ilk anayasadır.",
+    "Saltanatı kaldırmıştır.",
+    "Laiklik ilkesini anayasaya eklemiştir.",
+    "Cumhuriyeti ilan etmiştir."
+   ],
+   "a": 0,
+   "e": "1921 Anayasası \"Hâkimiyet bilakayduşart milletindir\" ilkesini getirmiştir."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Cumhuriyet hangi tarihte ilan edilmiştir?",
+   "s": [
+    "29 Ekim 1923",
+    "3 Mart 1924",
+    "1 Kasım 1922",
+    "23 Nisan 1920"
+   ],
+   "a": 0,
+   "e": "TBMM 29 Ekim 1923'te Cumhuriyet'i ilan etmiş, Mustafa Kemal ilk cumhurbaşkanı seçilmiştir."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Halifelik hangi tarihte kaldırılmıştır?",
+   "s": [
+    "3 Mart 1924",
+    "1 Kasım 1922",
+    "29 Ekim 1923",
+    "10 Nisan 1928"
+   ],
+   "a": 0,
+   "e": "Halifelik 3 Mart 1924'te kaldırılmış; aynı gün Tevhid-i Tedrisat Kanunu çıkarılmıştır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 4,
+   "q": "Mudanya Ateşkes Antlaşması'nın en önemli sonucu hangisidir?",
+   "s": [
+    "Doğu Trakya'nın savaş yapılmadan kurtarılması",
+    "Musul'un alınması",
+    "Hatay'ın anavatana katılması",
+    "Kapitülasyonların kaldırılması"
+   ],
+   "a": 0,
+   "e": "Mudanya (Ekim 1922) ile İstanbul, Boğazlar ve Doğu Trakya savaşsız kurtarılmıştır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Lozan Barış Antlaşması'nda çözümü sonraya bırakılan sorun hangisidir?",
+   "s": [
+    "Musul sorunu",
+    "Kapitülasyonlar",
+    "Savaş tazminatı",
+    "Azınlıklar"
+   ],
+   "a": 0,
+   "e": "Musul meselesi Türkiye ile İngiltere arasında ikili görüşmelere bırakılmıştır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Erzurum Kongresi'nin önemi aşağıdakilerden hangisidir?",
+   "s": [
+    "Bölgesel olarak toplanmasına rağmen ulusal kararlar alması",
+    "Ulusal bir kongre olarak toplanması",
+    "Saltanatı kaldırması",
+    "TBMM'yi açması"
+   ],
+   "a": 0,
+   "e": "Erzurum Kongresi bölgesel toplanmış ama \"vatan bir bütündür\" gibi ulusal kararlar almıştır."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 4,
+   "q": "Kuvâ-yi Milliye'nin kurulmasının temel nedeni hangisidir?",
+   "s": [
+    "İşgallere karşı yerel direnişin örgütlenmesi",
+    "Saltanatın korunması",
+    "Meclisin açılması",
+    "Düzenli ordunun kurulması"
+   ],
+   "a": 0,
+   "e": "Kuvâ-yi Milliye, Mondros sonrası işgallere karşı halkın kendiliğinden oluşturduğu silahlı direniştir."
+  },
+  {
+   "o": "KPSS.GK.INKILAP",
+   "d": 3,
+   "q": "Büyük Taarruz hangi tarihte başlamıştır?",
+   "s": [
+    "26 Ağustos 1922",
+    "30 Ağustos 1922",
+    "9 Eylül 1922",
+    "23 Ağustos 1921"
+   ],
+   "a": 0,
+   "e": "Büyük Taarruz 26 Ağustos 1922'de başlamış, 30 Ağustos'ta Başkomutanlık Meydan Muharebesi kazanılmıştır."
+  }
+ ],
+ "kpss-genel-kultur-turkiye-fiziki-cografyasi": [
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 2,
+   "q": "Türkiye'nin en yüksek dağı hangisidir?",
+   "s": [
+    "Ağrı Dağı",
+    "Erciyes Dağı",
+    "Uludağ",
+    "Süphan Dağı"
+   ],
+   "a": 0,
+   "e": "Ağrı Dağı yaklaşık 5137 m ile Türkiye'nin en yüksek noktasıdır ve volkanik bir dağdır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 2,
+   "q": "Türkiye sınırları içinden doğup yine Türkiye'de denize dökülen en uzun akarsu hangisidir?",
+   "s": [
+    "Kızılırmak",
+    "Fırat",
+    "Sakarya",
+    "Yeşilırmak"
+   ],
+   "a": 0,
+   "e": "Kızılırmak tamamen Türkiye topraklarında akan en uzun akarsudur ve Karadeniz'e dökülür."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 2,
+   "q": "Türkiye'nin en büyük gölü hangisidir?",
+   "s": [
+    "Van Gölü",
+    "Tuz Gölü",
+    "Beyşehir Gölü",
+    "Eğirdir Gölü"
+   ],
+   "a": 0,
+   "e": "Van Gölü Türkiye'nin en büyük gölüdür; volkanik set gölüdür ve suyu sodalıdır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de yıllık yağış miktarının en fazla olduğu il hangisidir?",
+   "s": [
+    "Rize",
+    "Antalya",
+    "Muğla",
+    "İstanbul"
+   ],
+   "a": 0,
+   "e": "Doğu Karadeniz kıyıları nemli rüzgârların dağlara çarpmasıyla en çok yağış alan yerdir; Rize ilk sıradadır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de en az yağış alan yer hangisidir?",
+   "s": [
+    "Tuz Gölü çevresi",
+    "Rize kıyıları",
+    "Antalya kıyıları",
+    "İstanbul"
+   ],
+   "a": 0,
+   "e": "Çevresi dağlarla çevrili olan İç Anadolu'nun Tuz Gölü çevresi yıllık 300 mm'nin altında yağışla en kurak alandır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de kıyıya paralel uzanan dağlar nedeniyle boyuna kıyı tipi hangi bölgelerde görülür?",
+   "s": [
+    "Karadeniz ve Akdeniz",
+    "Ege ve Marmara",
+    "Yalnızca Ege",
+    "Yalnızca Marmara"
+   ],
+   "a": 0,
+   "e": "Karadeniz ve Akdeniz'de dağlar kıyıya paraleldir; kıyılar az girintili çıkıntılıdır. Ege'de dağlar kıyıya dik uzanır (enine kıyı)."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 2,
+   "q": "Ege Bölgesi'nde dağların kıyıya dik uzanmasının sonucu aşağıdakilerden hangisidir?",
+   "s": [
+    "Deniz etkisi iç kesimlere kadar sokulur.",
+    "Kıyılar az girintilidir.",
+    "Bölge kurak bir iklime sahiptir.",
+    "Kıyıda ova bulunmaz."
+   ],
+   "a": 0,
+   "e": "Dağlar kıyıya dik uzandığından vadiler boyunca deniz etkisi içerilere girer ve kıyılar çok girintili çıkıntılıdır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'nin en uzun kara sınırına sahip olduğu komşusu hangisidir?",
+   "s": [
+    "Suriye",
+    "İran",
+    "Gürcistan",
+    "Irak"
+   ],
+   "a": 0,
+   "e": "Türkiye'nin en uzun kara sınırı yaklaşık 900 km ile Suriye'yledir; en kısa sınır Nahçıvan (Azerbaycan) iledir."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Karstik bir oluşum olan Pamukkale travertenleri hangi ildedir?",
+   "s": [
+    "Denizli",
+    "Nevşehir",
+    "Antalya",
+    "Konya"
+   ],
+   "a": 0,
+   "e": "Pamukkale travertenleri Denizli'de, kalsiyum karbonatlı termal suların çökelmesiyle oluşmuştur."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 2,
+   "q": "Türkiye'de görülen karasal iklimin bitki örtüsü hangisidir?",
+   "s": [
+    "Bozkır (step)",
+    "Maki",
+    "Tropikal orman",
+    "Tundra"
+   ],
+   "a": 0,
+   "e": "Karasal iklimde yağış yetersiz olduğundan ilkbaharda yeşerip yazın kuruyan bozkır bitki örtüsü görülür."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'nin matematik konumunun bir sonucu olarak aşağıdakilerden hangisi gösterilebilir?",
+   "s": [
+    "Güneş ışınlarının yıl boyunca hiçbir yerde dik açıyla düşmemesi",
+    "Doğu ile batı arasında yükseltinin artması",
+    "Kıyılarda yağışın fazla olması",
+    "Karadeniz kıyılarında her mevsim yağış görülmesi"
+   ],
+   "a": 0,
+   "e": "Türkiye 36°-42° kuzey enlemleri arasında, Yengeç Dönencesi'nin kuzeyindedir; Güneş ışınları hiçbir zaman dik gelmez."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'nin en doğusu ile en batısı arasında yerel saat farkı kaç dakikadır?",
+   "s": [
+    "76",
+    "60",
+    "45",
+    "90"
+   ],
+   "a": 0,
+   "e": "Türkiye yaklaşık 26°-45° doğu boylamları arasındadır; 19 boylam × 4 dakika = 76 dakika."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de Akdeniz ikliminin görüldüğü yerlerde doğal bitki örtüsü hangisidir?",
+   "s": [
+    "Maki",
+    "Bozkır",
+    "Orman (yayvan yapraklı)",
+    "Tundra"
+   ],
+   "a": 0,
+   "e": "Akdeniz ikliminin tipik bitki örtüsü makidir; tahrip edilen ormanların yerini almıştır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'nin en uzun akarsuyu hangisidir?",
+   "s": [
+    "Kızılırmak",
+    "Fırat",
+    "Sakarya",
+    "Yeşilırmak"
+   ],
+   "a": 0,
+   "e": "Yalnızca Türkiye'den geçen akarsuların en uzunu Kızılırmak'tır (yaklaşık 1355 km)."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de tektonik kökenli göllere örnek hangisidir?",
+   "s": [
+    "Eğirdir Gölü",
+    "Van Gölü",
+    "Abant Gölü",
+    "Salda Gölü"
+   ],
+   "a": 0,
+   "e": "Göller Yöresi'ndeki Eğirdir, Beyşehir gibi göller tektonik kökenlidir. Van Gölü volkanik set gölüdür."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Van Gölü'nün oluşumuna göre türü hangisidir?",
+   "s": [
+    "Volkanik set gölü",
+    "Buzul gölü",
+    "Karstik göl",
+    "Kıyı set gölü"
+   ],
+   "a": 0,
+   "e": "Van Gölü, Nemrut Dağı'nın lavlarının çanağın önünü kapatmasıyla oluşmuştur."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de fay hatlarının yoğun olduğu ve depremlerin sık yaşandığı kuşaklardan biri hangisidir?",
+   "s": [
+    "Kuzey Anadolu Fay Hattı",
+    "Konya Ovası",
+    "Tuz Gölü havzası",
+    "Ergene Havzası"
+   ],
+   "a": 0,
+   "e": "Kuzey Anadolu Fay Hattı Türkiye'nin en etkin deprem kuşaklarındandır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 4,
+   "q": "Türkiye'de karstik şekillerin en yaygın görüldüğü bölge hangisidir?",
+   "s": [
+    "Akdeniz Bölgesi (Teke ve Taşeli platoları)",
+    "Karadeniz Bölgesi",
+    "Marmara Bölgesi",
+    "Güneydoğu Anadolu Bölgesi"
+   ],
+   "a": 0,
+   "e": "Kalkerli arazilerin geniş yer kapladığı Teke ve Taşeli platolarında karstik şekiller yaygındır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Karadeniz ikliminin en belirgin özelliği hangisidir?",
+   "s": [
+    "Her mevsimin yağışlı geçmesi",
+    "Yazların kurak geçmesi",
+    "Kışların çok soğuk ve karlı olması",
+    "Yıllık sıcaklık farkının çok büyük olması"
+   ],
+   "a": 0,
+   "e": "Karadeniz ikliminde yağış her mevsime dağılmıştır, en çok sonbaharda düşer."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'nin en büyük ovası hangisidir?",
+   "s": [
+    "Konya Ovası",
+    "Çukurova",
+    "Bafra Ovası",
+    "Harran Ovası"
+   ],
+   "a": 0,
+   "e": "Konya Ovası Türkiye'nin yüz ölçümü en büyük ovasıdır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 4,
+   "q": "Türkiye'de delta ovalarına örnek hangisidir?",
+   "s": [
+    "Bafra ve Çarşamba ovaları",
+    "Muş ve Erzurum ovaları",
+    "Konya ve Ereğli ovaları",
+    "Malatya ve Elazığ ovaları"
+   ],
+   "a": 0,
+   "e": "Kızılırmak Bafra, Yeşilırmak Çarşamba delta ovasını oluşturur."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de kış mevsiminin en soğuk geçtiği bölge hangisidir?",
+   "s": [
+    "Doğu Anadolu",
+    "Ege",
+    "Akdeniz",
+    "Marmara"
+   ],
+   "a": 0,
+   "e": "Yükseltinin fazla olduğu Doğu Anadolu'da kışlar en soğuk ve uzun geçer."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Ege Bölgesi'nde dağların kıyıya dik uzanmasının bir sonucu olarak hangisi gösterilemez?",
+   "s": [
+    "Kıyıda boyuna kıyı tipinin görülmesi",
+    "Deniz etkisinin iç kesimlere sokulması",
+    "Girintili çıkıntılı kıyıların oluşması",
+    "Ulaşımın kıyıdan içeriye kolay olması"
+   ],
+   "a": 0,
+   "e": "Dağların kıyıya dik uzanması enine kıyı tipine yol açar; boyuna kıyı tipi Karadeniz ve Akdeniz'de görülür."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'nin en yüksek volkanik dağlarından biri olan Erciyes hangi ildedir?",
+   "s": [
+    "Kayseri",
+    "Niğde",
+    "Aksaray",
+    "Ağrı"
+   ],
+   "a": 0,
+   "e": "Erciyes Dağı Kayseri'dedir; İç Anadolu'nun en yüksek dağıdır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 4,
+   "q": "Türkiye'de rüzgâr erozyonunun en etkili olduğu alanlardan biri hangisidir?",
+   "s": [
+    "Karapınar (Konya)",
+    "Rize",
+    "Artvin",
+    "Zonguldak"
+   ],
+   "a": 0,
+   "e": "Kurak ve bitki örtüsünün zayıf olduğu Karapınar çevresinde rüzgâr erozyonu belirgindir."
+  }
+ ],
+ "kpss-genel-kultur-turkiye-beseri-cografyasi": [
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 2,
+   "q": "Türkiye'de fındık üretiminin en fazla yapıldığı bölge hangisidir?",
+   "s": [
+    "Karadeniz",
+    "Akdeniz",
+    "Ege",
+    "İç Anadolu"
+   ],
+   "a": 0,
+   "e": "Fındık Karadeniz Bölgesi'nin kıyı kesimlerinde yetişir; Türkiye dünya fındık üretiminde ilk sıradadır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 2,
+   "q": "Türkiye'de taş kömürü hangi havzada çıkarılır?",
+   "s": [
+    "Zonguldak",
+    "Afşin-Elbistan",
+    "Soma",
+    "Tunçbilek"
+   ],
+   "a": 0,
+   "e": "Türkiye'nin taş kömürü Zonguldak havzasındadır. Afşin-Elbistan, Soma ve Tunçbilek linyit yataklarıdır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'nin en büyük barajı olan ve Fırat Nehri üzerinde kurulan baraj hangisidir?",
+   "s": [
+    "Atatürk Barajı",
+    "Keban Barajı",
+    "Hirfanlı Barajı",
+    "Sarıyar Barajı"
+   ],
+   "a": 0,
+   "e": "Atatürk Barajı GAP kapsamında Fırat üzerinde kurulmuştur; Şanlıurfa Tünelleri ile Harran Ovası'nı sular."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de nüfus yoğunluğunun en az olduğu bölge hangisidir?",
+   "s": [
+    "Doğu Anadolu",
+    "Marmara",
+    "Ege",
+    "Akdeniz"
+   ],
+   "a": 0,
+   "e": "Doğu Anadolu yüksek, engebeli ve soğuk olduğundan nüfus yoğunluğu en düşük bölgedir. En yoğun bölge Marmara'dır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 2,
+   "q": "Türkiye'de çay tarımının yapıldığı başlıca il hangisidir?",
+   "s": [
+    "Rize",
+    "Antalya",
+    "Manisa",
+    "Konya"
+   ],
+   "a": 0,
+   "e": "Çay her mevsim yağış ve ılıman iklim ister; Doğu Karadeniz'de, özellikle Rize'de yetiştirilir."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de pamuk üretiminde öne çıkan bölgeler hangileridir?",
+   "s": [
+    "Güneydoğu Anadolu, Ege ve Akdeniz",
+    "Karadeniz ve Doğu Anadolu",
+    "İç Anadolu ve Karadeniz",
+    "Yalnızca Marmara"
+   ],
+   "a": 0,
+   "e": "Pamuk sıcaklık ve sulama ister; Harran, Çukurova ve Büyük Menderes ovaları başlıca üretim alanlarıdır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de bor madeni rezervleri en çok hangi ilde bulunur?",
+   "s": [
+    "Eskişehir (Kırka)",
+    "Zonguldak",
+    "Rize",
+    "Trabzon"
+   ],
+   "a": 0,
+   "e": "Bor yatakları Eskişehir-Kırka, Balıkesir-Bigadiç ve Kütahya-Emet çevresinde yoğunlaşır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 2,
+   "q": "Türkiye'nin dış ticaretinde en çok kullanılan ulaşım türü hangisidir?",
+   "s": [
+    "Deniz yolu",
+    "Hava yolu",
+    "Demir yolu",
+    "Boru hattı"
+   ],
+   "a": 0,
+   "e": "Büyük hacimli yükleri düşük maliyetle taşıdığı için dış ticaretin büyük kısmı deniz yoluyla yapılır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Jeotermal enerji santrallerinin Türkiye'de en çok bulunduğu bölge hangisidir?",
+   "s": [
+    "Ege",
+    "Karadeniz",
+    "İç Anadolu",
+    "Doğu Anadolu"
+   ],
+   "a": 0,
+   "e": "Ege Bölgesi'ndeki fay hatları sıcak su kaynakları bakımından zengindir; Denizli ve Aydın jeotermal santralleriyle öne çıkar."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de büyükbaş hayvancılığın en yaygın olduğu bölge hangisidir?",
+   "s": [
+    "Doğu Anadolu",
+    "Ege",
+    "Akdeniz",
+    "Marmara"
+   ],
+   "a": 0,
+   "e": "Doğu Anadolu'da yaz yağışlarıyla gelişen gür çayırlar büyükbaş hayvancılığa elverişlidir; Erzurum-Kars bölümü öne çıkar."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de nüfusun en kalabalık olduğu il hangisidir?",
+   "s": [
+    "İstanbul",
+    "Ankara",
+    "İzmir",
+    "Bursa"
+   ],
+   "a": 0,
+   "e": "İstanbul Türkiye'nin en kalabalık ilidir."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de zeytin üretiminin en fazla yapıldığı bölge hangisidir?",
+   "s": [
+    "Ege",
+    "Karadeniz",
+    "Doğu Anadolu",
+    "İç Anadolu"
+   ],
+   "a": 0,
+   "e": "Zeytin, Akdeniz iklimi bitkisidir; üretimin büyük bölümü Ege'dedir."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de linyit rezervleri bakımından öne çıkan havzalardan biri hangisidir?",
+   "s": [
+    "Afşin-Elbistan",
+    "Zonguldak",
+    "Divriği",
+    "Murgul"
+   ],
+   "a": 0,
+   "e": "Afşin-Elbistan büyük linyit yataklarına ve termik santrallere sahiptir. Zonguldak taş kömürüdür."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Divriği (Sivas) hangi madenin çıkarıldığı yer olarak bilinir?",
+   "s": [
+    "Demir",
+    "Bakır",
+    "Krom",
+    "Bor"
+   ],
+   "a": 0,
+   "e": "Divriği ve Hekimhan çevresi demir madeniyle bilinir."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de krom madeninin en fazla çıkarıldığı illerden biri hangisidir?",
+   "s": [
+    "Elazığ (Guleman)",
+    "Zonguldak",
+    "Balıkesir",
+    "Rize"
+   ],
+   "a": 0,
+   "e": "Guleman (Elazığ) ve Fethiye çevresi krom yataklarıyla bilinir."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 4,
+   "q": "GAP (Güneydoğu Anadolu Projesi) ile aşağıdakilerden hangisi amaçlanmamıştır?",
+   "s": [
+    "Bölgede madencilik yoluyla bor üretimini artırmak",
+    "Sulama ile tarımsal üretimi artırmak",
+    "Hidroelektrik enerji üretmek",
+    "Bölgeden göçü azaltmak"
+   ],
+   "a": 0,
+   "e": "GAP sulama, enerji ve bölgesel kalkınmayı hedefler; bor üretimi projenin amacı değildir."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de turizm gelirleri bakımından en çok öne çıkan bölge hangisidir?",
+   "s": [
+    "Akdeniz",
+    "Doğu Anadolu",
+    "İç Anadolu",
+    "Güneydoğu Anadolu"
+   ],
+   "a": 0,
+   "e": "Kıyı turizmi nedeniyle Akdeniz (özellikle Antalya) turizmde öne çıkar."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de tütün tarımının yoğun yapıldığı bölgelerden biri hangisidir?",
+   "s": [
+    "Ege",
+    "Doğu Anadolu",
+    "İç Anadolu",
+    "Güneydoğu Anadolu"
+   ],
+   "a": 0,
+   "e": "Tütün üretiminde Ege Bölgesi öne çıkar."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 4,
+   "q": "Türkiye'de nüfus artış hızının son yıllarda azalmasının temel nedeni hangisidir?",
+   "s": [
+    "Doğurganlık oranının düşmesi",
+    "Ölüm oranının artması",
+    "Dışarıya yoğun göç verilmesi",
+    "Savaşlar"
+   ],
+   "a": 0,
+   "e": "Kentleşme, eğitim düzeyinin artması ve kadınların iş hayatına katılması doğurganlığı düşürmüştür."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de mısır üretiminin en fazla olduğu bölgelerden biri hangisidir?",
+   "s": [
+    "Akdeniz (Çukurova)",
+    "Doğu Anadolu",
+    "İç Anadolu",
+    "Ege'nin iç kesimleri"
+   ],
+   "a": 0,
+   "e": "Mısır üretiminde Akdeniz ve Karadeniz öne çıkar; Çukurova başlıca alandır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de çeltik (pirinç) tarımının yapıldığı yerlerden biri hangisidir?",
+   "s": [
+    "Edirne (Meriç ve Ergene havzaları)",
+    "Konya Ovası",
+    "Erzurum Ovası",
+    "Kars Platosu"
+   ],
+   "a": 0,
+   "e": "Çeltik bol su ister; Edirne ve Samsun ovaları başlıca üretim alanlarıdır."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'nin ilk nükleer santrali hangi ilde inşa edilmektedir?",
+   "s": [
+    "Mersin (Akkuyu)",
+    "Sinop",
+    "Kırklareli",
+    "Antalya"
+   ],
+   "a": 0,
+   "e": "Akkuyu Nükleer Güç Santrali Mersin'in Gülnar ilçesindedir."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 4,
+   "q": "Türkiye'de kıyı ile iç kesim arasındaki nüfus dağılışı farkının temel nedeni aşağıdakilerden hangisidir?",
+   "s": [
+    "Kıyılarda ekonomik olanakların ve ulaşımın daha gelişmiş olması",
+    "İç kesimlerin daha alçak olması",
+    "Kıyılarda tarım yapılamaması",
+    "İç kesimlerin daha yağışlı olması"
+   ],
+   "a": 0,
+   "e": "Sanayi, ticaret, turizm ve ulaşım olanakları kıyıları çekici kılar."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de bakır madeninin çıkarıldığı yerlerden biri hangisidir?",
+   "s": [
+    "Murgul (Artvin)",
+    "Divriği (Sivas)",
+    "Bigadiç (Balıkesir)",
+    "Soma (Manisa)"
+   ],
+   "a": 0,
+   "e": "Murgul, Ergani ve Küre bakır yataklarıyla bilinir."
+  },
+  {
+   "o": "KPSS.GK.COGRAFYA",
+   "d": 3,
+   "q": "Türkiye'de şeker pancarı tarımının en yaygın olduğu bölge hangisidir?",
+   "s": [
+    "İç Anadolu",
+    "Akdeniz",
+    "Karadeniz kıyıları",
+    "Ege kıyıları"
+   ],
+   "a": 0,
+   "e": "Şeker pancarı üretiminde İç Anadolu (Konya, Eskişehir) öne çıkar."
+  }
+ ],
+ "kpss-genel-kultur-temel-hukuk": [
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 2,
+   "q": "Normlar hiyerarşisinde en üstte yer alan hukuk kuralı hangisidir?",
+   "s": [
+    "Anayasa",
+    "Kanun",
+    "Yönetmelik",
+    "Cumhurbaşkanlığı kararnamesi"
+   ],
+   "a": 0,
+   "e": "Anayasa normlar hiyerarşisinin en üstündedir; kanunlar ve diğer düzenlemeler Anayasa'ya aykırı olamaz."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 2,
+   "q": "Türk Medeni Kanunu'na göre kişilik hangi anda başlar?",
+   "s": [
+    "Çocuğun sağ ve tam doğduğu anda",
+    "Ana rahmine düştüğü anda",
+    "18 yaşını doldurduğunda",
+    "Nüfusa kaydedildiğinde"
+   ],
+   "a": 0,
+   "e": "Kişilik sağ ve tam doğumla başlar. Ana rahmindeki çocuk da sağ doğmak koşuluyla hak ehliyetine sahiptir."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Kişinin kendi fiilleriyle hak edinip borç altına girebilme yeteneğine ne denir?",
+   "s": [
+    "Fiil ehliyeti",
+    "Hak ehliyeti",
+    "Kişilik",
+    "Kısıtlılık"
+   ],
+   "a": 0,
+   "e": "Hak ehliyeti haklara sahip olabilmedir ve her insanda vardır. Fiil ehliyeti ise ayırt etme gücü, ergin olma ve kısıtlı olmama koşullarına bağlıdır."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Türk hukukunda erginlik yaşı kaçtır?",
+   "s": [
+    "18",
+    "15",
+    "21",
+    "16"
+   ],
+   "a": 0,
+   "e": "Türk Medeni Kanunu'na göre erginlik 18 yaşın doldurulmasıyla başlar. Evlenme ve mahkeme kararı ile de ergin olunabilir."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Hukuka aykırı olarak yapılan bir işlemin baştan itibaren hiç hüküm doğurmamasına ne ad verilir?",
+   "s": [
+    "Kesin hükümsüzlük (butlan)",
+    "Tazminat",
+    "Cebri icra",
+    "İptal edilebilirlik"
+   ],
+   "a": 0,
+   "e": "Butlan ile işlem baştan itibaren geçersiz sayılır. İptal edilebilir işlemler ise iptal edilene kadar geçerlidir."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 2,
+   "q": "Yazılı hukuk kaynaklarından biri aşağıdakilerden hangisidir?",
+   "s": [
+    "Kanun",
+    "Örf ve adet",
+    "Doktrin",
+    "Yargı kararları"
+   ],
+   "a": 0,
+   "e": "Anayasa, kanun, yönetmelik gibi yetkili organlarca yazılı olarak konan kurallar yazılı kaynaklardır. Örf ve adet yazısız kaynaktır."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Bir hakkın kullanılmasıyla diğer bütün kişilere karşı ileri sürülebilmesi hangi hak türünün özelliğidir?",
+   "s": [
+    "Mutlak hak",
+    "Nispi hak",
+    "Kamu hakkı",
+    "Siyasi hak"
+   ],
+   "a": 0,
+   "e": "Mutlak haklar (mülkiyet gibi) herkese karşı ileri sürülebilir. Nispi haklar ise yalnızca belirli kişilere (borçlu gibi) karşı ileri sürülür."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Hukuk kuralına uymayan kişiye uygulanan devlet zorlamasına ne ad verilir?",
+   "s": [
+    "Yaptırım",
+    "Ehliyet",
+    "Zamanaşımı",
+    "İçtihat"
+   ],
+   "a": 0,
+   "e": "Hukuk kurallarını diğer sosyal kurallardan ayıran temel özellik, devlet gücüyle uygulanan yaptırımdır."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 2,
+   "q": "Kanunu bilmemek mazeret sayılır mı?",
+   "s": [
+    "Hayır, kimse kanunu bilmediğini ileri süremez.",
+    "Evet, her durumda mazerettir.",
+    "Yalnızca 18 yaşından büyükler için mazerettir.",
+    "Yalnızca kamu görevlileri için mazerettir."
+   ],
+   "a": 0,
+   "e": "Kanunlar Resmî Gazete'de yayımlanarak yürürlüğe girer ve herkesin bildiği kabul edilir; bilmemek mazeret sayılmaz."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Medeni Kanun'a göre kişiliğin sona ermesi hangisiyle olur?",
+   "s": [
+    "Ölüm veya gaiplik kararı",
+    "Evlenme",
+    "Ergin olma",
+    "Kısıtlanma"
+   ],
+   "a": 0,
+   "e": "Kişilik ölümle sona erer. Ölüm kesin değilse gaiplik kararı veya ölüm karinesi de kişiliği sona erdirir."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi tüzel kişilere örnektir?",
+   "s": [
+    "Dernek",
+    "Reşit olmayan çocuk",
+    "Kısıtlı kişi",
+    "Cenin"
+   ],
+   "a": 0,
+   "e": "Dernek ve vakıflar özel hukuk tüzel kişileridir."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Bir kimsenin hak sahibi olabilme yeteneğine ne ad verilir?",
+   "s": [
+    "Hak ehliyeti",
+    "Fiil ehliyeti",
+    "Ayırt etme gücü",
+    "Kısıtlılık"
+   ],
+   "a": 0,
+   "e": "Hak ehliyeti sağ doğmak koşuluyla ana rahmine düşmekle başlar ve herkese aittir."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Kişinin yerleşmek niyetiyle oturduğu yere ne ad verilir?",
+   "s": [
+    "Yerleşim yeri (ikametgâh)",
+    "Nüfus kütüğü",
+    "Tabiiyet",
+    "Hısımlık"
+   ],
+   "a": 0,
+   "e": "Medeni Kanun'a göre yerleşim yeri, kişinin sürekli kalma niyetiyle oturduğu yerdir."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi kamu hukuku dallarından biridir?",
+   "s": [
+    "Ceza hukuku",
+    "Ticaret hukuku",
+    "Medeni hukuk",
+    "Borçlar hukuku"
+   ],
+   "a": 0,
+   "e": "Ceza hukuku devlet ile birey arasındaki ilişkiyi düzenlediği için kamu hukukudur; diğerleri özel hukuktur."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 4,
+   "q": "Hukuka aykırı bir işlemin, ilgilinin itirazı üzerine sonradan geçersiz sayılmasına ne ad verilir?",
+   "s": [
+    "İptal edilebilirlik",
+    "Yokluk",
+    "Kesin hükümsüzlük",
+    "Tazminat"
+   ],
+   "a": 0,
+   "e": "İptal edilebilir işlem, iptal edilene kadar geçerlidir; iptal ile ortadan kalkar."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Mahkeme kararıyla 15 yaşını dolduran kişinin ergin kılınmasına ne ad verilir?",
+   "s": [
+    "Kazai rüşt",
+    "Evlenme ile erginlik",
+    "Kısıtlama",
+    "Vesayet"
+   ],
+   "a": 0,
+   "e": "15 yaşını dolduran kişi kendi isteği ve velisinin rızasıyla mahkeme kararıyla ergin kılınabilir."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Hukuk kurallarını diğer sosyal kurallardan ayıran en önemli özellik hangisidir?",
+   "s": [
+    "Devlet gücüyle desteklenen yaptırımının olması",
+    "Toplumsal hayatı düzenlemesi",
+    "Yazılı olmaması",
+    "Ahlak kurallarına dayanması"
+   ],
+   "a": 0,
+   "e": "Hukuk kuralının yaptırımı devlet zoruyla uygulanır."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi ceza hukukunda uygulanan bir yaptırımdır?",
+   "s": [
+    "Hapis cezası",
+    "Cebrî icra",
+    "Tazminat",
+    "Geçersizlik"
+   ],
+   "a": 0,
+   "e": "Hapis ve adli para cezası ceza hukuku yaptırımlarıdır; diğerleri özel hukuk yaptırımlarıdır."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 4,
+   "q": "Aynı konuda özel kanun ile genel kanun çatışırsa hangisi uygulanır?",
+   "s": [
+    "Özel kanun",
+    "Genel kanun",
+    "Daha önce çıkarılan kanun",
+    "Yönetmelik"
+   ],
+   "a": 0,
+   "e": "\"Özel kanun genel kanundan önce uygulanır\" ilkesi geçerlidir."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Bir hakkın yalnızca belirli kişilere karşı ileri sürülebildiği haklara ne ad verilir?",
+   "s": [
+    "Nispi haklar",
+    "Mutlak haklar",
+    "Kamu hakları",
+    "Siyasi haklar"
+   ],
+   "a": 0,
+   "e": "Nispi haklar (örneğin alacak hakkı) yalnızca borçluya karşı ileri sürülebilir."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 3,
+   "q": "Türk hukukunda yazılı olmayan hukuk kaynağı hangisidir?",
+   "s": [
+    "Örf ve âdet hukuku",
+    "Kanun",
+    "Yönetmelik",
+    "Cumhurbaşkanlığı kararnamesi"
+   ],
+   "a": 0,
+   "e": "Örf ve âdet hukuku, toplumda uzun süre uygulanarak hukuk kuralı hâline gelen yazısız kaynaktır."
+  },
+  {
+   "o": "KPSS.GK.HUKUK",
+   "d": 4,
+   "q": "\"Kimse yaptığı haksız fiilden dolayı başkasına verdiği zararı karşılamaktan kaçınamaz.\" ilkesine göre uygulanan yaptırım hangisidir?",
+   "s": [
+    "Tazminat",
+    "Hapis",
+    "Disiplin cezası",
+    "Sürgün"
+   ],
+   "a": 0,
+   "e": "Haksız fiil sonucu doğan zarar tazminatla giderilir."
+  }
+ ],
+ "kpss-genel-kultur-anayasa-hukuku": [
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 2,
+   "q": "1982 Anayasası'na göre yasama yetkisi kime aittir?",
+   "s": [
+    "Türkiye Büyük Millet Meclisi",
+    "Cumhurbaşkanı",
+    "Anayasa Mahkemesi",
+    "Bakanlar"
+   ],
+   "a": 0,
+   "e": "Anayasa'ya göre yasama yetkisi Türk Milleti adına TBMM'nindir ve bu yetki devredilemez."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 2,
+   "q": "TBMM kaç milletvekilinden oluşur?",
+   "s": [
+    "600",
+    "550",
+    "450",
+    "500"
+   ],
+   "a": 0,
+   "e": "2017 Anayasa değişikliği ile milletvekili sayısı 550'den 600'e çıkarılmıştır."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "TBMM ve Cumhurbaşkanlığı seçimleri kaç yılda bir yapılır?",
+   "s": [
+    "5",
+    "4",
+    "7",
+    "6"
+   ],
+   "a": 0,
+   "e": "2017 değişikliği ile TBMM ve Cumhurbaşkanlığı seçimleri aynı günde ve 5 yılda bir yapılır."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Milletvekili seçilebilmek için gereken en küçük yaş kaçtır?",
+   "s": [
+    "18",
+    "25",
+    "21",
+    "30"
+   ],
+   "a": 0,
+   "e": "2017 Anayasa değişikliği ile milletvekili seçilme yaşı 25'ten 18'e indirilmiştir."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Cumhurbaşkanı seçilebilmek için en az kaç yaşını doldurmuş olmak gerekir?",
+   "s": [
+    "40",
+    "35",
+    "30",
+    "45"
+   ],
+   "a": 0,
+   "e": "Cumhurbaşkanı 40 yaşını doldurmuş, yükseköğrenim yapmış ve milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından seçilir."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 2,
+   "q": "Kanunların Anayasa'ya uygunluğunu denetleyen yüksek mahkeme hangisidir?",
+   "s": [
+    "Anayasa Mahkemesi",
+    "Yargıtay",
+    "Danıştay",
+    "Sayıştay"
+   ],
+   "a": 0,
+   "e": "Anayasa Mahkemesi kanunların, Cumhurbaşkanlığı kararnamelerinin ve TBMM İçtüzüğü'nün Anayasa'ya uygunluğunu denetler."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "İdari yargının en üst mercii olan yüksek mahkeme hangisidir?",
+   "s": [
+    "Danıştay",
+    "Yargıtay",
+    "Anayasa Mahkemesi",
+    "Uyuşmazlık Mahkemesi"
+   ],
+   "a": 0,
+   "e": "Danıştay idari mahkemelerin kararlarının son inceleme merciidir. Yargıtay ise adli yargının en üst mahkemesidir."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "TBMM adına kamu idaresinin gelir ve giderlerini denetleyen kurum hangisidir?",
+   "s": [
+    "Sayıştay",
+    "Danıştay",
+    "Kamu Denetçiliği Kurumu",
+    "Yargıtay"
+   ],
+   "a": 0,
+   "e": "Sayıştay, merkezî yönetim ve sosyal güvenlik kurumları gibi kamu idarelerinin mali işlemlerini TBMM adına denetler."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "1982 Anayasası'nın ilk üç maddesi için hangisi doğrudur?",
+   "s": [
+    "Değiştirilemez ve değiştirilmesi teklif edilemez.",
+    "Halk oylamasıyla değiştirilebilir.",
+    "TBMM salt çoğunlukla değiştirebilir.",
+    "Cumhurbaşkanı kararnameyle değiştirebilir."
+   ],
+   "a": 0,
+   "e": "Devletin şekli (Cumhuriyet), nitelikleri ve dil, bayrak, başkent gibi ilk üç madde 4. madde gereği değiştirilemez ve teklif edilemez."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 2,
+   "q": "1982 Anayasası'na göre Türkiye Cumhuriyeti'nin başkenti neresidir?",
+   "s": [
+    "Ankara",
+    "İstanbul",
+    "İzmir",
+    "Bursa"
+   ],
+   "a": 0,
+   "e": "Anayasa'nın 3. maddesine göre başkent Ankara'dır; bu madde değiştirilemez maddeler arasındadır."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "1982 Anayasası'nın değiştirilmesi teklif dahi edilemeyen maddeleri hangileridir?",
+   "s": [
+    "İlk üç madde",
+    "Başlangıç ve son madde",
+    "Yasama ile ilgili maddeler",
+    "Temel haklar bölümü"
+   ],
+   "a": 0,
+   "e": "4. madde, ilk üç maddenin değiştirilemeyeceğini ve değiştirilmesinin teklif edilemeyeceğini düzenler."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Cumhurbaşkanı en fazla kaç kez seçilebilir?",
+   "s": [
+    "İki",
+    "Bir",
+    "Üç",
+    "Sınırsız"
+   ],
+   "a": 0,
+   "e": "Bir kişi en fazla iki defa Cumhurbaşkanı seçilebilir (meclisin seçimi yenilemesi hâli ayrıdır)."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Cumhurbaşkanı adayı gösterebilmek için seçimlerde toplam en az yüzde kaç oy almış siyasi parti ya da partiler yeterlidir?",
+   "s": [
+    "%5",
+    "%10",
+    "%3",
+    "%7"
+   ],
+   "a": 0,
+   "e": "Son genel seçimde tek başına ya da birlikte geçerli oyların en az %5'ini alan partiler aday gösterebilir."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Bütçe kanununu TBMM'ye sunma yetkisi kime aittir?",
+   "s": [
+    "Cumhurbaşkanı",
+    "TBMM Başkanı",
+    "Sayıştay",
+    "Hazine ve Maliye Bakanı"
+   ],
+   "a": 0,
+   "e": "Cumhurbaşkanlığı hükûmet sisteminde merkezî yönetim bütçe kanun teklifini Cumhurbaşkanı sunar."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Yargıtay'ın görevi aşağıdakilerden hangisidir?",
+   "s": [
+    "Adli yargı mahkemelerinin kararlarını inceleyen son merci olmak",
+    "İdari davalara bakmak",
+    "Anayasaya uygunluk denetimi yapmak",
+    "Seçimleri yönetmek"
+   ],
+   "a": 0,
+   "e": "Yargıtay adli yargının en üst mahkemesidir."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Seçimlerin genel yönetim ve denetimini yapan kurum hangisidir?",
+   "s": [
+    "Yüksek Seçim Kurulu",
+    "Anayasa Mahkemesi",
+    "Danıştay",
+    "Sayıştay"
+   ],
+   "a": 0,
+   "e": "YSK seçimlerin başlamasından bitimine kadar yönetim ve denetimi yapar."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 4,
+   "q": "TBMM'nin Cumhurbaşkanı hakkında soruşturma açılması için gereken önerge hangi çoğunlukla verilir?",
+   "s": [
+    "Üye tam sayısının salt çoğunluğu",
+    "Üye tam sayısının üçte biri",
+    "Toplantıya katılanların salt çoğunluğu",
+    "Üye tam sayısının üçte ikisi"
+   ],
+   "a": 0,
+   "e": "Soruşturma açılması önergesi üye tam sayısının salt çoğunluğuyla verilir, açılmasına beşte üç ile karar verilir."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Anayasa Mahkemesi kaç üyeden oluşur?",
+   "s": [
+    "15",
+    "11",
+    "17",
+    "21"
+   ],
+   "a": 0,
+   "e": "Anayasa Mahkemesi 15 üyeden oluşur."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Hâkimler ve Savcılar Kurulu (HSK) kaç üyeden oluşur?",
+   "s": [
+    "13",
+    "15",
+    "11",
+    "22"
+   ],
+   "a": 0,
+   "e": "2017 değişikliğiyle HSK 13 üyeden oluşur."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi TBMM'nin görevlerinden biri değildir?",
+   "s": [
+    "Kanunları yayımlamak",
+    "Kanun koymak",
+    "Bütçe kanununu kabul etmek",
+    "Savaş ilanına karar vermek"
+   ],
+   "a": 0,
+   "e": "Kanunları yayımlamak Cumhurbaşkanı'nın görevidir."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Cumhurbaşkanı kanunları kaç gün içinde yayımlar ya da yeniden görüşülmek üzere TBMM'ye geri gönderir?",
+   "s": [
+    "15",
+    "10",
+    "30",
+    "7"
+   ],
+   "a": 0,
+   "e": "Cumhurbaşkanı kabul edilen kanunları 15 gün içinde yayımlar veya geri gönderir."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 4,
+   "q": "1982 Anayasası'na göre Cumhurbaşkanlığı kararnamesi ile düzenlenemeyecek konu hangisidir?",
+   "s": [
+    "Temel haklar, kişi hakları ve siyasi haklar",
+    "Bakanlıkların kuruluşu",
+    "Üst kademe kamu yöneticilerinin atanması",
+    "Yürütme yetkisine ilişkin konular"
+   ],
+   "a": 0,
+   "e": "Temel haklar, kişi hakları ve ödevleri ile siyasi haklar ve ödevler CBK ile düzenlenemez."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Askerî yargı ile ilgili 2017 Anayasa değişikliğinden sonraki durum hangisidir?",
+   "s": [
+    "Disiplin mahkemeleri dışında askerî mahkeme kurulamaz (savaş hâli hariç).",
+    "Askerî Yargıtay yeniden kurulmuştur.",
+    "Askerî mahkemeler sivilleri yargılar.",
+    "Askerî Yüksek İdare Mahkemesi en üst idari mahkemedir."
+   ],
+   "a": 0,
+   "e": "2017 değişikliğiyle Askerî Yargıtay ve AYİM kaldırılmış; savaş hâli dışında askerî mahkeme kurulamaz."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 3,
+   "q": "Uyuşmazlık Mahkemesi'nin görevi hangisidir?",
+   "s": [
+    "Adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını çözmek",
+    "Kanunların anayasaya uygunluğunu denetlemek",
+    "Seçim itirazlarını incelemek",
+    "Kamu harcamalarını denetlemek"
+   ],
+   "a": 0,
+   "e": "Uyuşmazlık Mahkemesi yargı kolları arasındaki görev ve hüküm uyuşmazlıklarını kesin olarak çözer."
+  },
+  {
+   "o": "KPSS.GK.ANAYASA",
+   "d": 4,
+   "q": "Anayasa değişikliği teklifinin TBMM'de doğrudan kabul edilerek halkoyuna sunulmadan yürürlüğe girmesi için gereken çoğunluk nedir?",
+   "s": [
+    "Üye tam sayısının üçte iki çoğunluğu (400)",
+    "Üye tam sayısının beşte üç çoğunluğu (360)",
+    "Salt çoğunluk (301)",
+    "Üçte bir (200)"
+   ],
+   "a": 0,
+   "e": "400 ve üzeri oyla kabul edilen değişikliği Cumhurbaşkanı doğrudan yayımlayabilir (dilerse halkoyuna sunabilir); 360-399 arası halkoyuna gider."
+  }
+ ],
+ "kpss-genel-kultur-idare-hukuku": [
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 2,
+   "q": "Türkiye'de merkezî idarenin taşra teşkilatında en büyük birim hangisidir?",
+   "s": [
+    "İl",
+    "İlçe",
+    "Bucak",
+    "Bölge"
+   ],
+   "a": 0,
+   "e": "Anayasa'ya göre merkezî idare taşrada coğrafya, ekonomi ve kamu hizmeti gereklerine göre illere, iller de kademeli bölümlere ayrılır."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 2,
+   "q": "İlde Cumhurbaşkanının ve devletin temsilcisi kimdir?",
+   "s": [
+    "Vali",
+    "Belediye başkanı",
+    "Kaymakam",
+    "Muhtar"
+   ],
+   "a": 0,
+   "e": "Vali ilde devletin, hükûmetin ve her bir bakanın temsilcisidir; Cumhurbaşkanı kararıyla atanır."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Belediye, il özel idaresi ve köy hangi yönetim ilkesinin örnekleridir?",
+   "s": [
+    "Yerinden yönetim (mahalli idare)",
+    "Merkezden yönetim",
+    "Yetki genişliği",
+    "Hiyerarşi"
+   ],
+   "a": 0,
+   "e": "Mahalli idareler kendi seçilmiş organlarıyla yerel ihtiyaçları karşılayan yerinden yönetim kuruluşlarıdır."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Merkezî idarenin yerinden yönetim kuruluşları üzerindeki denetim yetkisine ne ad verilir?",
+   "s": [
+    "İdari vesayet",
+    "Hiyerarşik denetim",
+    "Yargısal denetim",
+    "Yasama denetimi"
+   ],
+   "a": 0,
+   "e": "İdari vesayet, kanunda belirtilen sınırlar içinde merkezin yerel yönetimler üzerinde uyguladığı denetimdir. Hiyerarşi ise merkezî idare içindedir."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 2,
+   "q": "Mahalli idare seçimleri kaç yılda bir yapılır?",
+   "s": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "a": 0,
+   "e": "Anayasa'ya göre belediye, il genel meclisi ve muhtarlık seçimleri 5 yılda bir yapılır."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Köyün karar organı aşağıdakilerden hangisidir?",
+   "s": [
+    "Köy derneği",
+    "Köy muhtarı",
+    "İhtiyar heyeti",
+    "Köy kâtibi"
+   ],
+   "a": 0,
+   "e": "Köy derneği seçme hakkına sahip köylülerden oluşan karar organıdır. Muhtar köyün yürütme organı ve temsilcisidir."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Merkezî idarenin bazı kararları başkent dışındaki temsilcilerine (vali, kaymakam) bırakmasına ne ad verilir?",
+   "s": [
+    "Yetki genişliği",
+    "Yerinden yönetim",
+    "İdari vesayet",
+    "Kamulaştırma"
+   ],
+   "a": 0,
+   "e": "Yetki genişliği merkezden yönetimin yumuşatılmış hâlidir; karar yetkisi taşra teşkilatındaki temsilcilere verilir."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Kamu hizmetinin belirli bir alanda uzmanlaşmış, tüzel kişiliğe sahip kuruluşlarca yürütülmesine ne denir?",
+   "s": [
+    "Hizmet yönünden yerinden yönetim",
+    "Yer yönünden yerinden yönetim",
+    "Merkezden yönetim",
+    "Hiyerarşi"
+   ],
+   "a": 0,
+   "e": "Üniversiteler, TRT ve meslek odaları gibi kuruluşlar hizmet yönünden yerinden yönetim örnekleridir."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 2,
+   "q": "İlçede merkezî idarenin temsilcisi kimdir?",
+   "s": [
+    "Kaymakam",
+    "Vali",
+    "Muhtar",
+    "Belediye başkanı"
+   ],
+   "a": 0,
+   "e": "Kaymakam ilçenin genel yönetim şefidir ve valinin emrinde çalışır."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Devlet memurlarına verilen disiplin cezalarından en ağırı hangisidir?",
+   "s": [
+    "Devlet memurluğundan çıkarma",
+    "Uyarma",
+    "Kınama",
+    "Aylıktan kesme"
+   ],
+   "a": 0,
+   "e": "657 sayılı Kanun'da disiplin cezaları hafiften ağıra uyarma, kınama, aylıktan kesme, kademe ilerlemesinin durdurulması ve devlet memurluğundan çıkarmadır."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "İl özel idaresinin karar organı hangisidir?",
+   "s": [
+    "İl genel meclisi",
+    "İl encümeni",
+    "Vali",
+    "Belediye meclisi"
+   ],
+   "a": 0,
+   "e": "İl özel idaresinin karar organı il genel meclisidir; yürütme organı validir."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Belediyenin yürütme organı hangisidir?",
+   "s": [
+    "Belediye başkanı",
+    "Belediye meclisi",
+    "Kaymakam",
+    "Muhtar"
+   ],
+   "a": 0,
+   "e": "Belediyenin organları meclis, encümen ve başkandır; başkan yürütme organı ve tüzel kişiliğin temsilcisidir."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi hizmet yönünden yerinden yönetim kuruluşudur?",
+   "s": [
+    "Üniversiteler",
+    "Valilik",
+    "Kaymakamlık",
+    "Bakanlıkların taşra birimleri"
+   ],
+   "a": 0,
+   "e": "Üniversiteler, TRT gibi kuruluşlar hizmet yönünden yerinden yönetim kuruluşudur."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 4,
+   "q": "Devlet memurlarına verilen disiplin cezalarının hafiften ağıra doğru sıralaması hangisidir?",
+   "s": [
+    "Uyarma, kınama, aylıktan kesme, kademe ilerlemesinin durdurulması, devlet memurluğundan çıkarma",
+    "Kınama, uyarma, aylıktan kesme, memurluktan çıkarma",
+    "Aylıktan kesme, uyarma, kınama, memurluktan çıkarma",
+    "Uyarma, aylıktan kesme, kınama, memurluktan çıkarma"
+   ],
+   "a": 0,
+   "e": "657 sayılı Kanun'a göre sıra: uyarma, kınama, aylıktan kesme, kademe ilerlemesinin durdurulması, devlet memurluğundan çıkarma."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "İdari işlemlere karşı açılan davalara bakan ilk derece mahkemelerinden biri hangisidir?",
+   "s": [
+    "İdare mahkemesi",
+    "Asliye hukuk mahkemesi",
+    "Ağır ceza mahkemesi",
+    "İcra mahkemesi"
+   ],
+   "a": 0,
+   "e": "İdari yargıda ilk derece mahkemeleri idare ve vergi mahkemeleridir."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Köy muhtarı ve ihtiyar heyeti kaç yılda bir seçilir?",
+   "s": [
+    "5",
+    "4",
+    "3",
+    "6"
+   ],
+   "a": 0,
+   "e": "Muhtar ve ihtiyar heyeti mahalli idareler seçimleriyle birlikte 5 yılda bir seçilir."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 4,
+   "q": "Merkezî idarenin, yerinden yönetim kuruluşlarının işlem ve faaliyetleri üzerindeki denetim yetkisinin amacı hangisidir?",
+   "s": [
+    "Kamu hizmetinin bütünlüğünü sağlamak ve kamu yararını korumak",
+    "Yerel yönetimleri kaldırmak",
+    "Seçimleri ertelemek",
+    "Vergi oranlarını belirlemek"
+   ],
+   "a": 0,
+   "e": "Anayasa 127. madde: idari vesayet, idarenin bütünlüğü ilkesi ve kamu yararı için kullanılır."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Kamu görevlilerinin işledikleri suçlardan dolayı yargılanması için kural olarak hangisi gerekir?",
+   "s": [
+    "Kanunla belirlenen merciin izni",
+    "Cumhurbaşkanının onayı",
+    "TBMM kararı",
+    "Halk oylaması"
+   ],
+   "a": 0,
+   "e": "Memurların görevleriyle ilgili suçlarından yargılanması kanunda belirtilen merciin iznine bağlıdır (Anayasa 129)."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi büyükşehir belediyesinin organlarından biri değildir?",
+   "s": [
+    "İl genel meclisi",
+    "Büyükşehir belediye meclisi",
+    "Büyükşehir belediye encümeni",
+    "Büyükşehir belediye başkanı"
+   ],
+   "a": 0,
+   "e": "Büyükşehir olan illerde il özel idareleri kaldırılmıştır; il genel meclisi büyükşehir belediyesinin organı değildir."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Devlet Denetleme Kurulu kime bağlı olarak çalışır?",
+   "s": [
+    "Cumhurbaşkanlığı",
+    "TBMM",
+    "Sayıştay",
+    "Danıştay"
+   ],
+   "a": 0,
+   "e": "Devlet Denetleme Kurulu Cumhurbaşkanlığına bağlıdır."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 4,
+   "q": "İdari işlemlerin, hukuka uygun oldukları varsayılarak yargı kararı beklenmeden uygulanabilmesine ne ad verilir?",
+   "s": [
+    "İcrailik",
+    "Geriye yürümezlik",
+    "Tek yanlılık",
+    "Kesin hüküm"
+   ],
+   "a": 0,
+   "e": "İdari işlemler icrai niteliktedir; hukuka uygunluk karinesinden yararlanır ve doğrudan uygulanır."
+  },
+  {
+   "o": "KPSS.GK.IDARE",
+   "d": 3,
+   "q": "Kamu Denetçiliği Kurumu (Ombudsmanlık) kime bağlıdır?",
+   "s": [
+    "TBMM Başkanlığı",
+    "Cumhurbaşkanlığı",
+    "Adalet Bakanlığı",
+    "Danıştay"
+   ],
+   "a": 0,
+   "e": "Kamu Denetçiliği Kurumu TBMM Başkanlığına bağlı olarak kurulmuştur."
+  }
+ ],
+ "kpss-genel-kultur-guncel-olaylar": [
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 2,
+   "q": "Birleşmiş Milletler'in genel merkezi hangi şehirdedir?",
+   "s": [
+    "New York",
+    "Cenevre",
+    "Brüksel",
+    "Paris"
+   ],
+   "a": 0,
+   "e": "BM'nin genel merkezi New York'tadır. Cenevre'de ise BM'nin Avrupa ofisi ve pek çok uzman kuruluşu bulunur."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 2,
+   "q": "Türkiye NATO'ya hangi yıl üye olmuştur?",
+   "s": [
+    "1952",
+    "1949",
+    "1945",
+    "1963"
+   ],
+   "a": 0,
+   "e": "NATO 1949'da kuruldu; Türkiye ve Yunanistan 1952'de üye oldu."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "UNESCO'nun temel görev alanı hangisidir?",
+   "s": [
+    "Eğitim, bilim ve kültür",
+    "Sağlık",
+    "Çocuk hakları",
+    "Gıda ve tarım"
+   ],
+   "a": 0,
+   "e": "UNESCO BM'nin eğitim, bilim ve kültür örgütüdür. Sağlık WHO, çocuklar UNICEF, gıda ve tarım FAO'nun alanıdır."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Türk Devletleri Teşkilatı'nın kurucu üyelerinden biri aşağıdakilerden hangisidir?",
+   "s": [
+    "Kazakistan",
+    "Moğolistan",
+    "Tacikistan",
+    "Afganistan"
+   ],
+   "a": 0,
+   "e": "Türk Devletleri Teşkilatı (eski Türk Konseyi) Türkiye, Azerbaycan, Kazakistan ve Kırgızistan tarafından 2009'da kurulmuştur."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 2,
+   "q": "Dünya Sağlık Örgütü'nün (WHO) merkezi hangi şehirdedir?",
+   "s": [
+    "Cenevre",
+    "New York",
+    "Roma",
+    "Viyana"
+   ],
+   "a": 0,
+   "e": "WHO 1948'de kurulmuştur ve merkezi İsviçre'nin Cenevre şehrindedir."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Petrol ihraç eden ülkelerin kurduğu örgüt hangisidir?",
+   "s": [
+    "OPEC",
+    "OECD",
+    "NATO",
+    "ASEAN"
+   ],
+   "a": 0,
+   "e": "OPEC 1960'ta Bağdat'ta kurulmuştur; merkezi Viyana'dadır. Türkiye OPEC üyesi değildir."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Türkiye'nin kurucu üyesi olduğu, ekonomik iş birliği ve kalkınmayı amaçlayan ve merkezi Paris'te bulunan örgüt hangisidir?",
+   "s": [
+    "OECD",
+    "Avrupa Birliği",
+    "ASEAN",
+    "Arap Birliği"
+   ],
+   "a": 0,
+   "e": "OECD 1961'de kurulmuştur ve Türkiye kurucu üyeleri arasındadır. Türkiye AB üyesi değil, aday ülkedir."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 2,
+   "q": "Türkiye'den UNESCO Dünya Mirası Listesi'ne giren alanlardan biri hangisidir?",
+   "s": [
+    "Göbeklitepe",
+    "Eyfel Kulesi",
+    "Taj Mahal",
+    "Çin Seddi"
+   ],
+   "a": 0,
+   "e": "Göbeklitepe 2018'de listeye girmiştir. Diğerleri sırasıyla Fransa, Hindistan ve Çin'dedir."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Avrupa Birliği'nin ortak para birimi hangisidir?",
+   "s": [
+    "Avro (Euro)",
+    "Sterlin",
+    "İsviçre frangı",
+    "Dolar"
+   ],
+   "a": 0,
+   "e": "Avro, AB üyesi ülkelerin önemli bir bölümünde kullanılan ortak para birimidir; İngiltere sterlin, İsviçre frank kullanır."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "İslam İşbirliği Teşkilatı'nın genel merkezi hangi şehirdedir?",
+   "s": [
+    "Cidde",
+    "Kahire",
+    "Ankara",
+    "Bağdat"
+   ],
+   "a": 0,
+   "e": "İslam İşbirliği Teşkilatı 1969'da kurulmuştur ve genel merkezi Suudi Arabistan'ın Cidde şehrindedir."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "NATO'nun karargâhı hangi şehirdedir?",
+   "s": [
+    "Brüksel",
+    "Cenevre",
+    "Strazburg",
+    "Paris"
+   ],
+   "a": 0,
+   "e": "NATO genel merkezi Belçika'nın başkenti Brüksel'dedir."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Avrupa İnsan Hakları Mahkemesi hangi şehirdedir?",
+   "s": [
+    "Strazburg",
+    "Lahey",
+    "Brüksel",
+    "Lüksemburg"
+   ],
+   "a": 0,
+   "e": "AİHM, Avrupa Konseyi bünyesinde Strazburg'dadır."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Uluslararası Adalet Divanı hangi şehirdedir?",
+   "s": [
+    "Lahey",
+    "Cenevre",
+    "New York",
+    "Viyana"
+   ],
+   "a": 0,
+   "e": "BM'nin yargı organı Uluslararası Adalet Divanı Hollanda'nın Lahey şehrindedir."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Türkiye'nin UNESCO Dünya Mirası Listesi'nde yer alan alanlarından biri hangisidir?",
+   "s": [
+    "Göbeklitepe",
+    "Anıtkabir",
+    "Galata Kulesi",
+    "Dolmabahçe Sarayı"
+   ],
+   "a": 0,
+   "e": "Göbeklitepe 2018'de Dünya Mirası Listesi'ne alınmıştır."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Dünya Ticaret Örgütü'nün (WTO) merkezi hangi şehirdedir?",
+   "s": [
+    "Cenevre",
+    "Washington",
+    "Paris",
+    "Londra"
+   ],
+   "a": 0,
+   "e": "WTO 1995'te kurulmuştur ve merkezi Cenevre'dedir."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Uluslararası Para Fonu'nun (IMF) merkezi hangi şehirdedir?",
+   "s": [
+    "Washington",
+    "New York",
+    "Cenevre",
+    "Brüksel"
+   ],
+   "a": 0,
+   "e": "IMF ve Dünya Bankası'nın merkezi Washington'dadır."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Türkiye'nin üyesi olduğu G20 hangi alanda iş birliği amacıyla kurulmuştur?",
+   "s": [
+    "Küresel ekonomi ve finans",
+    "Askerî savunma",
+    "Kültürel miras",
+    "Spor organizasyonları"
+   ],
+   "a": 0,
+   "e": "G20, dünyanın büyük ekonomilerinin ekonomik ve finansal iş birliği platformudur."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Karadeniz Ekonomik İşbirliği Örgütü'nün (KEİ) merkezi hangi şehirdedir?",
+   "s": [
+    "İstanbul",
+    "Sofya",
+    "Kiev",
+    "Bükreş"
+   ],
+   "a": 0,
+   "e": "KEİ 1992'de Türkiye'nin öncülüğünde kurulmuştur, merkezi İstanbul'dadır."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Ekonomik İşbirliği Teşkilatı'nın (ECO) kurucu üyeleri hangileridir?",
+   "s": [
+    "Türkiye, İran, Pakistan",
+    "Türkiye, Azerbaycan, Kazakistan",
+    "Türkiye, Irak, Suriye",
+    "Türkiye, Mısır, Suudi Arabistan"
+   ],
+   "a": 0,
+   "e": "ECO 1985'te Türkiye, İran ve Pakistan tarafından kurulmuştur."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Türk Devletleri Teşkilatı'nın sekretarya merkezi hangi şehirdedir?",
+   "s": [
+    "İstanbul",
+    "Bakü",
+    "Astana",
+    "Taşkent"
+   ],
+   "a": 0,
+   "e": "Türk Devletleri Teşkilatı'nın (eski Türk Konseyi) sekretaryası İstanbul'dadır."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Türkiye'nin ilk yerli ve milli haberleşme uydusu hangisidir?",
+   "s": [
+    "Türksat 6A",
+    "Türksat 4A",
+    "Göktürk-1",
+    "Rasat"
+   ],
+   "a": 0,
+   "e": "Türksat 6A, 2024'te fırlatılan ilk yerli ve milli haberleşme uydusudur."
+  },
+  {
+   "o": "KPSS.GK.GUNCEL",
+   "d": 3,
+   "q": "Kızılay'ın uluslararası alandaki çatı kuruluşu hangisidir?",
+   "s": [
+    "Uluslararası Kızılhaç ve Kızılay Dernekleri Federasyonu",
+    "UNICEF",
+    "UNESCO",
+    "Dünya Sağlık Örgütü"
+   ],
+   "a": 0,
+   "e": "Türk Kızılay, IFRC (Uluslararası Kızılhaç ve Kızılay Dernekleri Federasyonu) üyesidir."
+  }
+ ],
+ "kpss-genel-kultur-temel-haklar": [
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi 1982 Anayasası'nda \"kişinin hakları ve ödevleri\" arasında yer alır?",
+   "s": [
+    "Kişi dokunulmazlığı, maddi ve manevi varlığı",
+    "Sağlık hakkı",
+    "Seçme ve seçilme hakkı",
+    "Sendika kurma hakkı"
+   ],
+   "a": 0,
+   "e": "Kişi dokunulmazlığı kişi haklarındandır. Sağlık ve sendika sosyal-ekonomik, seçme-seçilme siyasi haktır."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi sosyal ve ekonomik haklardandır?",
+   "s": [
+    "Eğitim ve öğrenim hakkı",
+    "Yaşama hakkı",
+    "Din ve vicdan hürriyeti",
+    "Dilekçe hakkı"
+   ],
+   "a": 0,
+   "e": "Eğitim hakkı sosyal ve ekonomik haklar arasında düzenlenmiştir."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi siyasi haklardandır?",
+   "s": [
+    "Kamu hizmetlerine girme hakkı",
+    "Çalışma hakkı",
+    "Konut dokunulmazlığı",
+    "Mülkiyet hakkı"
+   ],
+   "a": 0,
+   "e": "Kamu hizmetlerine girme hakkı siyasi haklar arasındadır."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 4,
+   "q": "Savaş, seferberlik ve olağanüstü hâllerde dahi dokunulamayan haklardan biri hangisidir?",
+   "s": [
+    "Suç ve cezaların geriye yürümemesi",
+    "Toplantı ve gösteri yürüyüşü hakkı",
+    "Haberleşme hürriyeti",
+    "Yerleşme ve seyahat hürriyeti"
+   ],
+   "a": 0,
+   "e": "Anayasa 15. maddeye göre suç ve cezaların geriye yürümezliği bu hâllerde de dokunulmaz çekirdektedir."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Vergi ödevi Anayasa'da hangi başlık altında düzenlenmiştir?",
+   "s": [
+    "Siyasi haklar ve ödevler",
+    "Kişinin hakları ve ödevleri",
+    "Sosyal ve ekonomik haklar ve ödevler",
+    "Yasama"
+   ],
+   "a": 0,
+   "e": "Vergi ödevi, vatan hizmeti ile birlikte siyasi haklar ve ödevler bölümündedir."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Anayasa'ya göre temel hak ve hürriyetler nasıl sınırlanabilir?",
+   "s": [
+    "Yalnızca kanunla ve Anayasa'da belirtilen sebeplere bağlı olarak",
+    "Cumhurbaşkanlığı kararnamesiyle",
+    "Yönetmelikle",
+    "Bakanlık genelgesiyle"
+   ],
+   "a": 0,
+   "e": "Anayasa 13. madde: temel hak ve hürriyetler özlerine dokunulmaksızın yalnızca kanunla sınırlanabilir."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Vatandaşların kendileriyle ilgili dilek ve şikâyetleri hakkında yetkili makamlara başvurma hakkına ne ad verilir?",
+   "s": [
+    "Dilekçe hakkı",
+    "Hak arama hürriyeti",
+    "Bilgi edinme hakkı",
+    "Seçme hakkı"
+   ],
+   "a": 0,
+   "e": "Dilekçe hakkı (Anayasa 74. madde) siyasi haklar arasındadır."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Kişisel verilerin korunmasını isteme hakkı Anayasa'da hangi hak kapsamında düzenlenmiştir?",
+   "s": [
+    "Özel hayatın gizliliği",
+    "Mülkiyet hakkı",
+    "Çalışma hakkı",
+    "Seçme hakkı"
+   ],
+   "a": 0,
+   "e": "2010 değişikliğiyle 20. maddeye (özel hayatın gizliliği) eklenmiştir."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Anayasa'ya göre ilköğretim ile ilgili hangisi doğrudur?",
+   "s": [
+    "Kız ve erkek bütün vatandaşlar için zorunludur ve devlet okullarında parasızdır.",
+    "Yalnızca erkekler için zorunludur.",
+    "İsteğe bağlıdır.",
+    "Ücretlidir."
+   ],
+   "a": 0,
+   "e": "Anayasa 42. madde: ilköğretim zorunludur ve devlet okullarında parasızdır."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 4,
+   "q": "Ölüm cezası Türkiye'de hangi yıl yapılan anayasa değişikliğiyle tamamen kaldırılmıştır?",
+   "s": [
+    "2004",
+    "2001",
+    "1999",
+    "2010"
+   ],
+   "a": 0,
+   "e": "2002'de barış zamanı için kaldırılmış, 2004 anayasa değişikliğiyle her durumda kaldırılmıştır."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi \"pozitif statü\" hakkıdır (devletten hizmet isteme hakkı)?",
+   "s": [
+    "Sosyal güvenlik hakkı",
+    "Düşünce özgürlüğü",
+    "Konut dokunulmazlığı",
+    "Din ve vicdan hürriyeti"
+   ],
+   "a": 0,
+   "e": "Sosyal güvenlik gibi haklar devletin olumlu edimde bulunmasını gerektirir; ötekiler negatif statü haklarıdır."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi \"aktif statü\" haklarındandır?",
+   "s": [
+    "Seçme ve seçilme hakkı",
+    "Mülkiyet hakkı",
+    "Sağlık hakkı",
+    "Kişi güvenliği"
+   ],
+   "a": 0,
+   "e": "Aktif statü hakları kişinin devlet yönetimine katılmasını sağlar; seçme-seçilme bu türdendir."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Anayasa'ya göre kimse hangi hâlde yakalanamaz ve tutuklanamaz?",
+   "s": [
+    "Hâkim kararı olmadan (kanunda belirtilen istisnalar dışında)",
+    "Suçüstü hâlinde",
+    "Mahkeme kararı bulunduğunda",
+    "Kaçma şüphesi olduğunda"
+   ],
+   "a": 0,
+   "e": "Kişi özgürlüğü ve güvenliği: hâkim kararı olmadan tutuklama yapılamaz; suçüstü gibi istisnalar kanunda gösterilmiştir."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 4,
+   "q": "Bireysel başvuru yoluyla Anayasa Mahkemesi'ne başvurabilmek için hangi koşul aranır?",
+   "s": [
+    "Olağan kanun yollarının tüketilmiş olması",
+    "Avukat olmak",
+    "Dava açmadan doğrudan başvurmak",
+    "Yalnızca kamu kurumlarının başvurabilmesi"
+   ],
+   "a": 0,
+   "e": "Bireysel başvuruda olağan kanun yollarının tüketilmesi şarttır."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Anayasa'ya göre \"herkes, haklarını kullanırken başkalarının haklarına saygı göstermek zorundadır\" ilkesi hangi kavramla ilgilidir?",
+   "s": [
+    "Hakların kötüye kullanılması yasağı",
+    "Kanunsuz suç olmaz",
+    "Kanun önünde eşitlik",
+    "Masumiyet karinesi"
+   ],
+   "a": 0,
+   "e": "Anayasa 14. madde temel hak ve hürriyetlerin kötüye kullanılamayacağını düzenler."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "\"Suçluluğu hükmen sabit oluncaya kadar kimse suçlu sayılamaz.\" ilkesine ne ad verilir?",
+   "s": [
+    "Masumiyet karinesi",
+    "Kanunilik ilkesi",
+    "Eşitlik ilkesi",
+    "Hukuki güvenlik"
+   ],
+   "a": 0,
+   "e": "Masumiyet (suçsuzluk) karinesi Anayasa 38. maddede düzenlenmiştir."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Herkesin önceden izin almadan silahsız ve saldırısız toplanma hakkı Anayasa'da hangi madde başlığıyla düzenlenmiştir?",
+   "s": [
+    "Toplantı ve gösteri yürüyüşü düzenleme hakkı",
+    "Dernek kurma hürriyeti",
+    "Basın hürriyeti",
+    "Dilekçe hakkı"
+   ],
+   "a": 0,
+   "e": "Anayasa 34. madde toplantı ve gösteri yürüyüşü hakkını düzenler."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 4,
+   "q": "Olağanüstü hâlde temel hakların kullanılmasının durdurulmasıyla ilgili düzenlemeyi Cumhurbaşkanı hangi işlemle yapabilir?",
+   "s": [
+    "Olağanüstü hâl Cumhurbaşkanlığı kararnamesi",
+    "Genelge",
+    "Yönetmelik",
+    "Bakanlar Kurulu kararı"
+   ],
+   "a": 0,
+   "e": "Olağanüstü hâl CBK'leri ile temel haklar Anayasa 15. madde sınırları içinde kısıtlanabilir; bunlar TBMM onayına sunulur."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Anayasa'ya göre vatan hizmeti nasıl tanımlanmıştır?",
+   "s": [
+    "Her Türk'ün hakkı ve ödevidir.",
+    "Yalnızca bir ödevdir.",
+    "İsteğe bağlıdır.",
+    "Yalnızca kamu görevlileri için zorunludur."
+   ],
+   "a": 0,
+   "e": "Anayasa 72. madde: vatan hizmeti her Türk'ün hakkı ve ödevidir."
+  },
+  {
+   "o": "KPSS.GK.HAKLAR",
+   "d": 3,
+   "q": "Aşağıdakilerden hangisi sosyal ve ekonomik haklar arasında yer almaz?",
+   "s": [
+    "Konut dokunulmazlığı",
+    "Çalışma ve sözleşme hürriyeti",
+    "Sendika kurma hakkı",
+    "Konut hakkı"
+   ],
+   "a": 0,
+   "e": "Konut dokunulmazlığı kişinin hakları arasındadır; konut hakkı ise sosyal haktır."
+  }
+ ],
+ "kpss-genel-kultur-ataturk-ilkeleri": [
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 2,
+   "q": "Saltanatın kaldırılması doğrudan hangi Atatürk ilkesiyle ilgilidir?",
+   "s": [
+    "Cumhuriyetçilik",
+    "Devletçilik",
+    "Halkçılık",
+    "Laiklik"
+   ],
+   "a": 0,
+   "e": "Saltanatın kaldırılması millet egemenliğine dayalı yönetimin önünü açmıştır; cumhuriyetçilikle ilgilidir."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Aşar vergisinin kaldırılması hangi Atatürk ilkesiyle doğrudan ilgilidir?",
+   "s": [
+    "Halkçılık",
+    "Laiklik",
+    "Milliyetçilik",
+    "Cumhuriyetçilik"
+   ],
+   "a": 0,
+   "e": "Köylünün ağır vergi yükünü kaldırarak toplumsal eşitliği güçlendirdiği için halkçılıkla ilgilidir."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Türk Tarih Kurumu ve Türk Dil Kurumu'nun kurulması öncelikle hangi ilkeyle ilgilidir?",
+   "s": [
+    "Milliyetçilik",
+    "Devletçilik",
+    "Laiklik",
+    "Halkçılık"
+   ],
+   "a": 0,
+   "e": "Milli tarih ve dil bilincini güçlendirmeye yönelik olduğu için milliyetçilikle ilgilidir."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Halifeliğin kaldırılması ve Tevhid-i Tedrisat Kanunu öncelikle hangi ilkeyle ilgilidir?",
+   "s": [
+    "Laiklik",
+    "Devletçilik",
+    "Milliyetçilik",
+    "Halkçılık"
+   ],
+   "a": 0,
+   "e": "Din ve devlet işlerinin ayrılması ile eğitimin birleştirilmesi laiklikle ilgilidir."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Birinci Beş Yıllık Sanayi Planı'nın uygulanması hangi ilkenin gereğidir?",
+   "s": [
+    "Devletçilik",
+    "Laiklik",
+    "Cumhuriyetçilik",
+    "Milliyetçilik"
+   ],
+   "a": 0,
+   "e": "Özel sermayenin yetersiz kaldığı alanlarda devletin ekonomiye yön vermesi devletçiliktir."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Atatürk ilkelerinden hangisi diğer ilkelerin korunmasını ve sürekliliğini sağlayan dinamik ilke olarak kabul edilir?",
+   "s": [
+    "İnkılapçılık",
+    "Halkçılık",
+    "Devletçilik",
+    "Cumhuriyetçilik"
+   ],
+   "a": 0,
+   "e": "İnkılapçılık yapılan inkılapları korumayı ve çağın gereklerine göre yenilenmeyi öngörür."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Medeni Kanun'un kabulü (1926) ile aşağıdakilerden hangisi gerçekleşmiştir?",
+   "s": [
+    "Kadın-erkek eşitliği hukuken güçlendirilmiştir.",
+    "Halifelik kaldırılmıştır.",
+    "Soyadı zorunlu olmuştur.",
+    "Latin alfabesine geçilmiştir."
+   ],
+   "a": 0,
+   "e": "Medeni Kanun resmî nikâh, tek eşlilik ve miras gibi alanlarda kadın-erkek eşitliğini sağlamıştır."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Yeni Türk harfleri hangi yıl kabul edilmiştir?",
+   "s": [
+    "1928",
+    "1925",
+    "1934",
+    "1923"
+   ],
+   "a": 0,
+   "e": "Latin harflerine dayalı yeni Türk alfabesi 1 Kasım 1928'de kabul edilmiştir."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Soyadı Kanunu hangi yıl çıkarılmıştır?",
+   "s": [
+    "1934",
+    "1928",
+    "1926",
+    "1937"
+   ],
+   "a": 0,
+   "e": "Soyadı Kanunu 1934'te çıkarılmış, Mustafa Kemal'e \"Atatürk\" soyadı verilmiştir."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 4,
+   "q": "Laiklik ilkesi anayasaya hangi yıl eklenmiştir?",
+   "s": [
+    "1937",
+    "1924",
+    "1928",
+    "1931"
+   ],
+   "a": 0,
+   "e": "Altı ilke 1937'de anayasaya girmiştir. 1928'de \"Devletin dini İslam'dır\" maddesi çıkarılmıştır."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Şapka Kanunu ve tekke-zaviyelerin kapatılması hangi yıl gerçekleşmiştir?",
+   "s": [
+    "1925",
+    "1923",
+    "1930",
+    "1934"
+   ],
+   "a": 0,
+   "e": "Şapka Kanunu ve tekke, zaviye ve türbelerin kapatılması 1925'tedir."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Türk kadınına belediye seçimlerinde seçme ve seçilme hakkı hangi yıl tanınmıştır?",
+   "s": [
+    "1930",
+    "1934",
+    "1926",
+    "1933"
+   ],
+   "a": 0,
+   "e": "Kadınlar 1930'da belediye, 1933'te muhtarlık, 1934'te milletvekilliği seçimlerinde hak kazanmıştır."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 4,
+   "q": "Ölçü ve tartıda metre, kilogram ve litrenin kabulü (1931) hangi amaca yöneliktir?",
+   "s": [
+    "Uluslararası alanda ticaret ve iletişimde birlik sağlamak",
+    "Saltanatı kaldırmak",
+    "Vergi gelirlerini azaltmak",
+    "Dinî kurumları denetlemek"
+   ],
+   "a": 0,
+   "e": "Ölçü birimlerinin uluslararası sisteme uyarlanması ekonomik ve toplumsal hayatta birliği hedefler."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Millet Mektepleri'nin açılmasının (1928) temel amacı nedir?",
+   "s": [
+    "Okuma-yazma oranını artırmak ve yeni harfleri halka öğretmek",
+    "Yükseköğretimi yaygınlaştırmak",
+    "Askerî eğitim vermek",
+    "Medreseleri yeniden açmak"
+   ],
+   "a": 0,
+   "e": "Millet Mektepleri, harf inkılabından sonra yetişkinlere okuma-yazma öğretmek için açılmıştır."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "\"Hayatta en hakiki mürşit ilimdir.\" sözü Atatürk'ün hangi özelliğini en iyi yansıtır?",
+   "s": [
+    "Akılcılık ve bilimselliği",
+    "Askerî dehasını",
+    "Diplomatik yeteneğini",
+    "Sanat sevgisini"
+   ],
+   "a": 0,
+   "e": "Söz, aklı ve bilimi yol gösterici kabul eden anlayışı yansıtır."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 4,
+   "q": "Hafta sonu tatilinin cuma yerine pazar gününe alınması (1935) hangi amaca yöneliktir?",
+   "s": [
+    "Batı ile ekonomik ve ticari ilişkileri kolaylaştırmak",
+    "Dinî kurumları güçlendirmek",
+    "Askerî eğitimi artırmak",
+    "Tarımı desteklemek"
+   ],
+   "a": 0,
+   "e": "Hafta tatilinin Avrupa ile uyumlu hâle getirilmesi ticari ilişkileri kolaylaştırmıştır."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Kabotaj Kanunu (1926) ile ne düzenlenmiştir?",
+   "s": [
+    "Türk karasularında taşımacılık hakkının yalnızca Türk gemilerine verilmesi",
+    "Boğazların uluslararası yönetimi",
+    "Demiryollarının millileştirilmesi",
+    "Dış borçların ödenmesi"
+   ],
+   "a": 0,
+   "e": "Kabotaj Kanunu ile karasularında yük ve yolcu taşıma hakkı Türk denizcilerine verilmiştir."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Atatürk ilkelerinden \"halkçılık\" aşağıdakilerden hangisine karşıdır?",
+   "s": [
+    "Sınıf ayrıcalıklarına",
+    "Millet egemenliğine",
+    "Bilimsel düşünceye",
+    "Milli birliğe"
+   ],
+   "a": 0,
+   "e": "Halkçılık, hiçbir kişi, aile ya da zümreye ayrıcalık tanınmamasını öngörür."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 4,
+   "q": "İzmir İktisat Kongresi (1923) ile ilgili hangisi doğrudur?",
+   "s": [
+    "Ekonomide milli bağımsızlık ilkesini benimsemiştir.",
+    "Devletçilik politikasına geçişi başlatmıştır.",
+    "Cumhuriyeti ilan etmiştir.",
+    "Kapitülasyonları yeniden getirmiştir."
+   ],
+   "a": 0,
+   "e": "İzmir İktisat Kongresi tam bağımsızlığın ekonomiyle sağlanacağını ve yerli üretimi vurgulamıştır; devletçiliğe geçiş 1930'lardadır."
+  },
+  {
+   "o": "KPSS.GK.ILKELER",
+   "d": 3,
+   "q": "Atatürk'ün \"Yurtta sulh, cihanda sulh\" sözü hangi alanla ilgilidir?",
+   "s": [
+    "Dış politika",
+    "Eğitim",
+    "Ekonomi",
+    "Hukuk"
+   ],
+   "a": 0,
+   "e": "Bu söz barışçı Türk dış politikasının temel ilkesidir."
+  }
+ ],
+ "kpss-genel-kultur-cagdas-tarih": [
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Türkiye'nin Milletler Cemiyeti'ne üye olduğu yıl hangisidir?",
+   "s": [
+    "1932",
+    "1923",
+    "1936",
+    "1945"
+   ],
+   "a": 0,
+   "e": "Türkiye 1932'de davet üzerine Milletler Cemiyeti'ne üye olmuştur."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Boğazlar üzerindeki Türk egemenliğini büyük ölçüde sağlayan antlaşma hangisidir?",
+   "s": [
+    "Montrö Boğazlar Sözleşmesi (1936)",
+    "Lozan Antlaşması (1923)",
+    "Sadabat Paktı (1937)",
+    "Balkan Antantı (1934)"
+   ],
+   "a": 0,
+   "e": "Montrö ile Boğazlar komisyonu kaldırılmış, denetim Türkiye'ye verilmiştir."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Hatay hangi yıl anavatana katılmıştır?",
+   "s": [
+    "1939",
+    "1936",
+    "1945",
+    "1923"
+   ],
+   "a": 0,
+   "e": "Hatay Devleti meclisinin kararıyla Hatay 1939'da Türkiye'ye katılmıştır."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Balkan Antantı (1934) hangi devletler arasında imzalanmıştır?",
+   "s": [
+    "Türkiye, Yunanistan, Romanya, Yugoslavya",
+    "Türkiye, İran, Irak, Afganistan",
+    "Türkiye, İngiltere, Fransa",
+    "Türkiye, Bulgaristan, Arnavutluk, İtalya"
+   ],
+   "a": 0,
+   "e": "Balkan Antantı İtalya'nın yayılmacılığına karşı dört Balkan devleti arasında kurulmuştur."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Sadabat Paktı (1937) hangi devletler arasında imzalanmıştır?",
+   "s": [
+    "Türkiye, İran, Irak, Afganistan",
+    "Türkiye, Yunanistan, Romanya, Yugoslavya",
+    "Türkiye, Pakistan, İngiltere",
+    "Türkiye, Mısır, Suriye"
+   ],
+   "a": 0,
+   "e": "Sadabat Paktı Doğu sınırlarının güvenliği için dört komşu devlet arasında imzalanmıştır."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "II. Dünya Savaşı'nı başlatan olay hangisidir?",
+   "s": [
+    "Almanya'nın Polonya'yı işgali (1939)",
+    "Japonya'nın Pearl Harbor'a saldırısı",
+    "Avusturya veliahtının öldürülmesi",
+    "SSCB'nin kuruluşu"
+   ],
+   "a": 0,
+   "e": "Almanya'nın 1 Eylül 1939'da Polonya'ya saldırmasıyla savaş başlamıştır."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Türkiye II. Dünya Savaşı'nda genel tutum olarak hangi politikayı izlemiştir?",
+   "s": [
+    "Savaş dışı kalma (aktif tarafsızlık)",
+    "Mihver devletleriyle ittifak",
+    "Savaşın başından itibaren Müttefiklerle savaşa katılma",
+    "SSCB ile ittifak"
+   ],
+   "a": 0,
+   "e": "Türkiye savaşa fiilen girmemiş, sonuna doğru (Şubat 1945) sembolik olarak Almanya'ya savaş ilan etmiştir."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Birleşmiş Milletler hangi yıl kurulmuştur?",
+   "s": [
+    "1945",
+    "1919",
+    "1949",
+    "1955"
+   ],
+   "a": 0,
+   "e": "BM, II. Dünya Savaşı sonunda 1945'te San Francisco Konferansı ile kurulmuştur."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "ABD'nin Türkiye ve Yunanistan'a askerî ve ekonomik yardım öngören 1947 tarihli programı hangisidir?",
+   "s": [
+    "Truman Doktrini",
+    "Marshall Planı",
+    "Eisenhower Doktrini",
+    "Monroe Doktrini"
+   ],
+   "a": 0,
+   "e": "Truman Doktrini, Sovyet tehdidine karşı Türkiye ve Yunanistan'a yardım öngörür."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Türkiye'de çok partili hayata geçişte kurulan ve 1950 seçimlerini kazanan parti hangisidir?",
+   "s": [
+    "Demokrat Parti",
+    "Serbest Cumhuriyet Fırkası",
+    "Terakkiperver Cumhuriyet Fırkası",
+    "Adalet Partisi"
+   ],
+   "a": 0,
+   "e": "1946'da kurulan Demokrat Parti 14 Mayıs 1950 seçimlerini kazanmıştır."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Türkiye'nin Kore Savaşı'na asker göndermesinin dış politikadaki en önemli sonucu hangisidir?",
+   "s": [
+    "NATO'ya üyeliğin kolaylaşması",
+    "Varşova Paktı'na girmesi",
+    "Milletler Cemiyeti'ne girmesi",
+    "Bağlantısızlar hareketine katılması"
+   ],
+   "a": 0,
+   "e": "Kore'ye asker gönderilmesi, Türkiye'nin 1952'de NATO'ya kabulünü kolaylaştırmıştır."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 4,
+   "q": "Soğuk Savaş döneminde Batı Bloku'na karşı Doğu Bloku ülkelerinin kurduğu askerî örgüt hangisidir?",
+   "s": [
+    "Varşova Paktı",
+    "NATO",
+    "CENTO",
+    "SEATO"
+   ],
+   "a": 0,
+   "e": "Varşova Paktı 1955'te SSCB önderliğinde kurulmuştur."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Berlin Duvarı hangi yıl yıkılmıştır?",
+   "s": [
+    "1989",
+    "1991",
+    "1961",
+    "1985"
+   ],
+   "a": 0,
+   "e": "Berlin Duvarı 9 Kasım 1989'da yıkılmış, Almanya 1990'da birleşmiştir."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Sovyetler Birliği hangi yıl dağılmıştır?",
+   "s": [
+    "1991",
+    "1989",
+    "1985",
+    "1993"
+   ],
+   "a": 0,
+   "e": "SSCB Aralık 1991'de dağılmış, yerine bağımsız cumhuriyetler kurulmuştur."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "1962'de ABD ile SSCB'yi nükleer savaşın eşiğine getiren kriz hangisidir?",
+   "s": [
+    "Küba Füze Krizi",
+    "Süveyş Krizi",
+    "Berlin Ablukası",
+    "Kore Savaşı"
+   ],
+   "a": 0,
+   "e": "SSCB'nin Küba'ya füze yerleştirmesi, iki süper gücü karşı karşıya getirmiştir."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 4,
+   "q": "Kıbrıs Barış Harekâtı hangi yıl gerçekleştirilmiştir?",
+   "s": [
+    "1974",
+    "1964",
+    "1983",
+    "1960"
+   ],
+   "a": 0,
+   "e": "Türkiye garantörlük hakkına dayanarak 20 Temmuz 1974'te harekâtı başlatmıştır."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Kuzey Kıbrıs Türk Cumhuriyeti hangi yıl ilan edilmiştir?",
+   "s": [
+    "1983",
+    "1974",
+    "1960",
+    "1975"
+   ],
+   "a": 0,
+   "e": "KKTC 15 Kasım 1983'te ilan edilmiştir."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Türkiye ile Avrupa Ekonomik Topluluğu arasında ortaklık ilişkisini başlatan 1963 tarihli anlaşma hangisidir?",
+   "s": [
+    "Ankara Antlaşması",
+    "Roma Antlaşması",
+    "Maastricht Antlaşması",
+    "Lizbon Antlaşması"
+   ],
+   "a": 0,
+   "e": "1963 Ankara Antlaşması Türkiye-AET ortaklığını kurmuştur."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 4,
+   "q": "Marshall Planı'nın temel amacı aşağıdakilerden hangisidir?",
+   "s": [
+    "II. Dünya Savaşı sonrası Avrupa'nın ekonomik olarak yeniden kalkınmasını sağlamak",
+    "Asya'da askerî üsler kurmak",
+    "Milletler Cemiyeti'ni güçlendirmek",
+    "Sömürgelerin bağımsızlığını desteklemek"
+   ],
+   "a": 0,
+   "e": "Marshall Planı Avrupa ekonomisini canlandırarak komünizmin yayılmasını önlemeyi amaçlamıştır."
+  },
+  {
+   "o": "KPSS.GK.CAGDAS",
+   "d": 3,
+   "q": "Türkiye Avrupa Konseyi'ne hangi yıl üye olmuştur?",
+   "s": [
+    "1949",
+    "1952",
+    "1963",
+    "1987"
+   ],
+   "a": 0,
+   "e": "Türkiye 1949'da kurucu üyeler arasında yer alarak Avrupa Konseyi'ne katılmıştır."
+  }
+ ]
 }
