@@ -1,0 +1,194 @@
+<div class="container yz">
+  @if (error()) { <div class="t-alert danger no-print">{{ error() }}</div> }
+  @if (info()) { <div class="t-alert warn no-print">{{ info() }}</div> }
+
+  @switch (mode()) {
+    @case ('loading') { <div class="card center"><p>Kağıt hazırlanıyor…</p></div> }
+    @case ('saving') { <div class="card center"><p>Kaydediliyor…</p></div> }
+    @case ('missing') {
+      <div class="card center">
+        <p>Bu yazılı bulunamadı.</p>
+        <a routerLink="/yazili" class="btn primary">Okul Yazılısı</a>
+      </div>
+    }
+    @case ('intro') {
+      @if (doc(); as d) {
+        <section class="card intro">
+          <a routerLink="/yazili" class="crumb">← Okul Yazılısı</a>
+          <h1>✍️ {{ d.subject }} yazılısı</h1>
+          <p class="muted">{{ d.term }} · {{ d.grade }}. sınıf</p>
+          <ul class="facts">
+            <li><b>{{ testItems().length }}</b> test sorusu</li>
+            <li><b>{{ klasikItems().length }}</b> klasik soru</li>
+            <li><b>{{ d.minutes }}</b> dakika</li>
+            <li><b>100</b> puan</li>
+          </ul>
+          <p><b>Üniteler:</b> {{ unitNames(d.units) }}</p>
+          <ul class="rules">
+            <li>Okuldaki gibi: kitap, defter ve hesap makinesi kapalı. Süre başlayınca durmaz, sayfayı kapatsan da işler.</li>
+            <li>Test sorularında doğru şıkkı işaretle. Klasik sorularda cevabını sorunun altındaki alana yaz.</li>
+            <li>Teslim edince test kısmı otomatik okunur. Klasik cevaplarını cevap anahtarıyla karşılaştırıp kendin puanlarsın.</li>
+          </ul>
+          <button type="button" class="btn primary lg" (click)="begin()">⏱️ Sınava başla</button>
+        </section>
+      }
+    }
+    @default {
+      @if (doc(); as d) {
+        <!-- Üst çubuk -->
+        @if (mode() === 'play') {
+          <div class="bar no-print" [class.low]="lowTime()">
+            <span class="clock">⏱️ {{ clock() }}</span>
+            <span class="prog">{{ answered() }}/{{ d.items.length }} cevaplandı</span>
+            <button type="button" class="btn primary sm" (click)="finish()">📤 Kağıdı teslim et</button>
+          </div>
+        } @else if (mode() === 'grade') {
+          <div class="card grade-intro no-print">
+            <h2>🧐 Klasik sorularını değerlendir</h2>
+            <p>Test kısmı okundu. Her klasik sorunun altında cevap anahtarını ve açıklamayı görüyorsun. Kendi cevabını dürüstçe karşılaştır: hepsi doğruysa <b>Tam</b>, eksik ya da yarı doğruysa <b>Yarım</b>, yanlışsa <b>Puan yok</b> seç.</p>
+            <p class="muted">Cevap anahtarıyla birebir tutan cevaplar otomatik puanlandı; istersen değiştirebilirsin.</p>
+          </div>
+        } @else if (mode() === 'result' && result(); as r) {
+          <section class="card result no-print">
+            <div class="big">
+              <span class="score">{{ r.score }}</span>
+              <small>/ 100</small>
+              @if (band(); as b) { <span class="band n{{ b.note }}">{{ b.label }} ({{ b.note }})</span> }
+            </div>
+            <ul class="facts">
+              <li>Test <b>{{ r.testPoints }}/{{ r.testMax }}</b> <small>{{ r.testCorrect }} D · {{ r.testWrong }} Y · {{ r.testEmpty }} B</small></li>
+              <li>Klasik <b>{{ r.klasikPoints }}/{{ r.klasikMax }}</b> <small>{{ r.klasikFull }} tam · {{ r.klasikHalf }} yarım</small></li>
+              <li>Süre <b>{{ duration(r.usedSec) }}</b></li>
+            </ul>
+            <h3>Ünite ünite</h3>
+            <ul class="topics">
+              @for (t of r.topics; track t.id) {
+                <li>
+                  <span class="tn">{{ t.name }}</span>
+                  <span class="tbar"><span [style.width.%]="pct(t.earned, t.max)" [class.weak]="pct(t.earned, t.max) < 60"></span></span>
+                  <span class="tv">{{ t.earned }}/{{ t.max }}</span>
+                </li>
+              }
+            </ul>
+            <p class="muted">Yanlış yaptığın sorular Akıllı Tekrar'a eklendi.</p>
+            <div class="actions">
+              <a routerLink="/yazili" class="btn primary">✍️ Yeni yazılı</a>
+              <a routerLink="/tekrar" class="btn outline">🔁 Akıllı Tekrar</a>
+              <button type="button" class="btn outline" (click)="print()">🖨️ Kağıdı yazdır</button>
+            </div>
+          </section>
+        }
+
+        <!-- Sınav kağıdı -->
+        <article class="print-sheet paper">
+          <header class="pp-head">
+            <div class="pp-title">
+              <b>{{ d.school || '................................ Okulu' }}</b>
+              <span>{{ d.term }}</span>
+              <span>{{ d.subject }} Dersi · {{ d.grade }}. Sınıf</span>
+            </div>
+            <div class="pp-score">
+              <small>PUAN</small>
+              <b>{{ mode() === 'result' ? result()?.score : mode() === 'grade' ? liveScore() : '' }}</b>
+            </div>
+          </header>
+          <div class="pp-student">
+            <span>Adı Soyadı: <u>{{ studentName() || '..............................' }}</u></span>
+            <span>No: ..........</span>
+            <span>Süre: {{ d.minutes }} dk</span>
+          </div>
+
+          @if (testItems().length) {
+            <h3 class="pp-sec">A. Aşağıdaki soruların doğru cevabını işaretleyiniz.</h3>
+            <ol class="pp-questions">
+              @for (it of testItems(); track it.id; let i = $index) {
+                @if (q(it.id); as qq) {
+                  <li class="pq"
+                    [class.ok]="mode() !== 'play' && answers()[it.id] === qq.correctOptionId"
+                    [class.bad]="mode() !== 'play' && answers()[it.id] !== qq.correctOptionId">
+                    <div class="pp-q">
+                      <span class="pp-n">{{ i + 1 }}.</span>
+                      <span class="pp-prompt">{{ qq.prompt }}</span>
+                      <span class="pp-pts">({{ it.points }} p)</span>
+                    </div>
+                    <ul class="pp-opts">
+                      @for (o of qq.options; track o.id; let k = $index) {
+                        <li>
+                          <button type="button" class="opt"
+                            [class.sel]="answers()[it.id] === o.id"
+                            [class.key]="mode() !== 'play' && o.id === qq.correctOptionId"
+                            [disabled]="mode() !== 'play'"
+                            (click)="pick(it.id, o.id)">
+                            <span class="dot">{{ letters[k] }}</span> {{ o.text }}
+                          </button>
+                        </li>
+                      }
+                    </ul>
+                    @if (mode() !== 'play') {
+                      <div class="pp-mark">
+                        @if (!answers()[it.id]) { Boş bıraktın · 0 p }
+                        @else if (answers()[it.id] === qq.correctOptionId) { ✓ Doğru · {{ it.points }} p }
+                        @else { ✗ Senin cevabın {{ letterOf(qq, answers()[it.id]) }}, doğrusu {{ letterOf(qq, qq.correctOptionId) }} · 0 p }
+                      </div>
+                      @if (qq.explanation && answers()[it.id] !== qq.correctOptionId) { <p class="pp-exp">💡 {{ qq.explanation }}</p> }
+                    }
+                  </li>
+                }
+              }
+            </ol>
+          }
+
+          @if (klasikItems().length) {
+            <h3 class="pp-sec">B. Aşağıdaki soruları cevaplayınız.</h3>
+            <ol class="pp-questions klasik">
+              @for (it of klasikItems(); track it.id; let i = $index) {
+                @if (q(it.id); as qq) {
+                  <li class="pq">
+                    <div class="pp-q">
+                      <span class="pp-n">{{ testItems().length + i + 1 }}.</span>
+                      <span class="pp-prompt">{{ qq.prompt }}</span>
+                      <span class="pp-pts">({{ it.points }} p)</span>
+                    </div>
+                    @if (mode() === 'play') {
+                      <textarea class="lines" rows="4" [maxLength]="maxChars" [value]="answers()[it.id] || ''"
+                        (input)="write(it.id, $any($event.target).value)" placeholder="Cevabını buraya yaz…"></textarea>
+                    } @else {
+                      <div class="lines given">{{ answers()[it.id] || '(boş)' }}</div>
+                      <div class="key">
+                        <div><b>Cevap anahtarı:</b> {{ keyText(it.id) }}</div>
+                        @if (qq.explanation) { <div class="pp-exp">💡 {{ qq.explanation }}</div> }
+                      </div>
+                      @if (mode() === 'grade') {
+                        <div class="marks no-print">
+                          @for (m of [{ v: 'tam', l: 'Tam · ' + it.points + ' p' }, { v: 'yarim', l: 'Yarım · ' + earnedHalf(it.points) + ' p' }, { v: 'yok', l: 'Puan yok' }]; track m.v) {
+                            <button type="button" class="mark" [class.on]="marks()[it.id] === m.v" (click)="setMark(it.id, $any(m.v))">{{ m.l }}</button>
+                          }
+                          @if (autoSet().has(it.id)) { <small class="auto">otomatik</small> }
+                        </div>
+                      } @else {
+                        <div class="pp-mark">{{ marks()[it.id] === 'tam' ? '✓ Tam puan' : marks()[it.id] === 'yarim' ? '◐ Yarım puan' : '✗ Puan yok' }} · {{ earned(it) }} p</div>
+                      }
+                    }
+                  </li>
+                }
+              }
+            </ol>
+          }
+          <footer class="pp-foot">Başarılar dileriz. · Odivon</footer>
+        </article>
+
+        @if (mode() === 'play') {
+          <div class="actions center no-print">
+            <button type="button" class="btn primary lg" (click)="finish()">📤 Kağıdı teslim et</button>
+          </div>
+        } @else if (mode() === 'grade') {
+          <div class="card finalize no-print">
+            <span>Şu anki puanın: <b>{{ liveScore() }}</b></span>
+            @if (pending().length) { <small>{{ pending().length }} klasik soru değerlendirme bekliyor.</small> }
+            <button type="button" class="btn primary" [disabled]="pending().length > 0" (click)="finalize()">✅ Notumu hesapla</button>
+          </div>
+        }
+      }
+    }
+  }
+</div>

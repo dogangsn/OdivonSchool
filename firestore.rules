@@ -267,6 +267,29 @@ service cloud.firestore {
           request.resource.data.answers is map && request.resource.data.answers.size() <= 200;
       }
 
+      // Okul Yazılısı (core/yazili.ts): test + klasik kağıt, yalnızca sahibi.
+      // ready -> active -> done (teslim, klasikler öz değerlendirmede) -> graded (not kesinleşti).
+      match /yazililar/{yaziliId} {
+        allow read, delete: if isOwner(userId);
+        allow create: if isOwner(userId) &&
+          request.resource.data.keys().hasOnly(['title', 'term', 'school', 'grade', 'subject', 'units', 'minutes', 'items',
+                                                 'status', 'startedAt', 'answers', 'marks', 'createdAt', 'finishedAt', 'result']) &&
+          request.resource.data.status == 'ready' &&
+          request.resource.data.title is string && request.resource.data.title.size() <= 80 &&
+          request.resource.data.school is string && request.resource.data.school.size() <= 80 &&
+          request.resource.data.grade is int && request.resource.data.grade >= 1 && request.resource.data.grade <= 12 &&
+          request.resource.data.minutes is int && request.resource.data.minutes >= 5 && request.resource.data.minutes <= 180 &&
+          request.resource.data.items is list && request.resource.data.items.size() >= 1 && request.resource.data.items.size() <= 30 &&
+          request.resource.data.answers is map && request.resource.data.answers.size() == 0;
+        allow update: if isOwner(userId) &&
+          request.resource.data.diff(resource.data).affectedKeys()
+            .hasOnly(['status', 'startedAt', 'answers', 'marks', 'finishedAt', 'result']) &&
+          resource.data.status != 'graded' &&
+          request.resource.data.status in ['active', 'done', 'graded'] &&
+          request.resource.data.answers is map && request.resource.data.answers.size() <= 30 &&
+          request.resource.data.marks is map && request.resource.data.marks.size() <= 30;
+      }
+
       // Soru rotasyonu: konu başına çözülen sorular (son görülme + doğru mu).
       match /seenQuestions/{categoryId} {
         allow read, delete: if isOwner(userId);

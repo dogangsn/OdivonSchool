@@ -45,6 +45,17 @@
     <span class="go">→</span>
   </a>
 
+  @if (grade() !== 0) {
+    <a class="card weekly" routerLink="/yazili">
+      <span class="ico big">✍️</span>
+      <div class="grow">
+        <b>Okul Yazılısı</b>
+        <small>Dersini ve ünitelerini seç; test + klasik sorulu, okuldaki gibi bir yazılı kağıdına gir ve 100 üzerinden notunu gör.</small>
+      </div>
+      <span class="go">→</span>
+    </a>
+  }
+
   @if (grade() === -1) {
     <div class="card center"><p>Sana uygun denemeleri gösterebilmemiz için yukarıdan sınıfını seç.</p></div>
   }

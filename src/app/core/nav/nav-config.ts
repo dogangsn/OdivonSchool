@@ -93,6 +93,7 @@ export function buildNav(user: Viewer): NavGroup[] {
     ];
     if (!guest) {
       learn.push({ label: 'Deneme sınavı', desc: 'LGS, TYT ve sınıf denemeleri', path: '/deneme', icon: 'trophy' });
+      if (user?.gradeLevel !== 'kpss') learn.push({ label: 'Okul yazılısı', desc: 'Ünite seç, test + klasik yazılıya gir', path: '/yazili', icon: 'pen' });
     }
     if (student) {
       learn.push(

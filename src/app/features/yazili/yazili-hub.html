@@ -1,0 +1,161 @@
+<div class="container hub">
+  <header class="hero">
+    <div>
+      <span class="badge">✍️ Okul Yazılısı</span>
+      <h1>Yazılıya hazırlan</h1>
+      <p>Dersini ve ünitelerini seç, okuldaki gibi test ve klasik sorulardan oluşan bir yazılı kağıdı hazırlayalım. Süre tut, kağıdı doldur, sonunda 100 üzerinden notunu gör.</p>
+    </div>
+    @if (grade() !== null) {
+      <label class="grade-pick">
+        <span>Sınıf</span>
+        <select [value]="grade()" (change)="setGrade(+$any($event.target).value)">
+          @if (grade() === -1) { <option value="-1" disabled selected>Seç</option> }
+          @for (g of gradeChoices; track g) {
+            <option [value]="g" [selected]="g === grade()">{{ g }}. sınıf</option>
+          }
+        </select>
+      </label>
+    }
+  </header>
+
+  @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+
+  @if (active().length) {
+    <section class="card">
+      <h2>⏳ Yarım kalan yazılıların</h2>
+      <ul class="rows">
+        @for (h of active(); track h.id) {
+          <li>
+            <span class="ico">📄</span>
+            <div class="grow"><b>{{ h.title }} · {{ h.grade }}. sınıf</b><small>{{ date(h.createdAt) }} · {{ statusText(h) }}</small></div>
+            <a class="btn primary sm" [routerLink]="['/yazili', h.id]">{{ h.status === 'done' ? 'Değerlendir' : 'Devam et' }}</a>
+            <button type="button" class="btn ghost sm" (click)="remove(h)" aria-label="Sil">🗑</button>
+          </li>
+        }
+      </ul>
+    </section>
+  }
+
+  @if (grade() === -1) {
+    <div class="card center"><p>Önce yukarıdan sınıfını seç.</p></div>
+  } @else if (grade() !== null) {
+    <section class="card step">
+      <h2><span class="num">1</span> Ders</h2>
+      @if (catsLoading()) {
+        <p class="muted">Dersler yükleniyor…</p>
+      } @else if (!subjects().length) {
+        <p class="muted">Bu sınıf için henüz ünite yok.</p>
+      } @else {
+        <div class="chips">
+          @for (s of subjects(); track s) {
+            <button type="button" class="chip" [class.on]="s === subject()" (click)="pickSubject(s)">{{ s }}</button>
+          }
+        </div>
+      }
+    </section>
+
+    @if (subject()) {
+      <section class="card step">
+        <div class="step-head">
+          <h2><span class="num">2</span> Üniteler</h2>
+          <div class="links">
+            <button type="button" class="link" (click)="selectAll(true)">Tümünü seç</button>
+            <button type="button" class="link" (click)="selectAll(false)">Temizle</button>
+          </div>
+        </div>
+        <p class="muted">Yazılıda sorumlu olduğun üniteleri işaretle. 1. yazılı genelde ilk üniteleri kapsar.</p>
+        <ul class="units">
+          @for (u of units(); track u.id) {
+            <li>
+              <label [class.on]="selected().has(u.id)">
+                <input type="checkbox" [checked]="selected().has(u.id)" (change)="toggleUnit(u.id)" />
+                <span>{{ u.topic }}</span>
+              </label>
+            </li>
+          }
+        </ul>
+      </section>
+
+      <section class="card step">
+        <h2><span class="num">3</span> Kağıt ayarları</h2>
+        <div class="form">
+          <label>Test (çoktan seçmeli) <input type="number" min="0" max="25" [ngModel]="testCount()" (ngModelChange)="setCount('test', $event)" /></label>
+          <label>Klasik (açık uçlu) <input type="number" min="0" max="10" [ngModel]="klasikCount()" (ngModelChange)="setCount('klasik', $event)" /></label>
+          <label>Süre (dk)
+            <select [ngModel]="minutes()" (ngModelChange)="minutes.set(+$event)">
+              @for (m of [20, 30, 40, 60, 80]; track m) { <option [ngValue]="m">{{ m }} dakika</option> }
+            </select>
+          </label>
+          <label class="wide">Yazılı
+            <select [ngModel]="term()" (ngModelChange)="term.set($event)">
+              @for (t of terms; track t) { <option [ngValue]="t">{{ t }}</option> }
+            </select>
+          </label>
+          <label class="wide">Okul adı (isteğe bağlı) <input [ngModel]="school()" (ngModelChange)="school.set($event)" maxlength="80" placeholder="ör. Atatürk Ortaokulu" /></label>
+        </div>
+        @if (total() > maxItems) { <p class="t-alert warn">En fazla {{ maxItems }} soru olabilir.</p> }
+        <button type="button" class="btn primary" (click)="makeDraft()"
+          [disabled]="!selectedUnits().length || building() || total() < 1 || total() > maxItems">
+          {{ building() ? 'Hazırlanıyor…' : '📝 Sınav taslağını hazırla' }}
+        </button>
+      </section>
+    }
+
+    @if (draft(); as d) {
+      <section class="card draft">
+        <h2>📄 Sınav taslağı</h2>
+        <div class="draft-paper">
+          <div class="dp-head">
+            <b>{{ school() || '................ Okulu' }}</b>
+            <span>{{ term() }}</span>
+            <span>{{ subject() }} Dersi · {{ grade() }}. Sınıf · Süre {{ minutes() }} dk</span>
+          </div>
+          <table class="dp-table">
+            <thead><tr><th>Bölüm</th><th>Soru</th><th>Puan</th><th>Toplam</th></tr></thead>
+            <tbody>
+              @if (draftTest().length) {
+                <tr><td>A. Test (çoktan seçmeli)</td><td>{{ draftTest().length }}</td><td>{{ eachPoints(draftTest()) }}</td><td>{{ pointsOf(draftTest()) }}</td></tr>
+              }
+              @if (draftKlasik().length) {
+                <tr><td>B. Klasik (açık uçlu)</td><td>{{ draftKlasik().length }}</td><td>{{ eachPoints(draftKlasik()) }}</td><td>{{ pointsOf(draftKlasik()) }}</td></tr>
+              }
+              <tr class="sum"><td>Toplam</td><td>{{ d.items.length }}</td><td></td><td>100</td></tr>
+            </tbody>
+          </table>
+          <p class="dp-units"><b>Kapsadığı üniteler:</b> {{ unitNames(d.units) }}</p>
+          @if (d.movedToTest) {
+            <p class="t-alert warn">Seçtiğin ünitelerde yeterli klasik soru olmadığı için {{ d.movedToTest }} klasik sorunun yerine test sorusu kondu.</p>
+          }
+          @if (d.items.length < d.wanted.test + d.wanted.klasik) {
+            <p class="t-alert warn">Havuzda {{ d.items.length }} uygun soru bulundu, kağıt bu kadar soruyla hazırlandı.</p>
+          }
+          <p class="muted">{{ d.fresh }} soru daha önce hiç karşına çıkmadı. Sorular sınav başlayınca görünecek.</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn primary" (click)="start()" [disabled]="starting()">{{ starting() ? 'Kağıt hazırlanıyor…' : '✍️ Sınava gir' }}</button>
+          <button type="button" class="btn outline" (click)="makeDraft()" [disabled]="building()">🔄 Başka sorularla üret</button>
+        </div>
+      </section>
+    }
+  }
+
+  @if (done().length) {
+    <section class="card">
+      <h2>📚 Geçmiş yazılıların</h2>
+      <ul class="rows">
+        @for (h of done(); track h.id) {
+          <li>
+            <span class="ico">✅</span>
+            <div class="grow"><b>{{ h.title }} · {{ h.grade }}. sınıf</b><small>{{ date(h.createdAt) }} · {{ h.units.length }} ünite</small></div>
+            <div class="score">
+              <b>{{ h.result?.score ?? 0 }}</b>
+              @if (band(h); as b) { <small>{{ b.label }} ({{ b.note }})</small> }
+            </div>
+            <a class="btn outline sm" [routerLink]="['/yazili', h.id]">Kağıdı gör</a>
+            <button type="button" class="btn ghost sm" (click)="remove(h)" aria-label="Sil">🗑</button>
+          </li>
+        }
+      </ul>
+    </section>
+  }
+</div>

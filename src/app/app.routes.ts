@@ -185,6 +185,16 @@ export const routes: Routes = [
     loadComponent: () => import('./features/mock-exam/mock-exam-page').then(m => m.MockExamPage),
   },
   {
+    path: 'yazili',
+    canActivate: [authGuard],
+    loadComponent: () => import('./features/yazili/yazili-hub').then(m => m.YaziliHub),
+  },
+  {
+    path: 'yazili/:id',
+    canActivate: [authGuard],
+    loadComponent: () => import('./features/yazili/yazili-play').then(m => m.YaziliPlay),
+  },
+  {
     path: 'deneme/:id',
     canActivate: [authGuard],
     loadComponent: () => import('./features/deneme/deneme-play').then(m => m.DenemePlay),
