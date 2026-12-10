@@ -1,4 +1,5 @@
 import { PresentationService } from '../../../core/services/presentation';
+import { ClassTowerView } from '../../games/adventure3d/class-tower';
 import { DeckSession } from '../../../models/presentation';
 import { Component, computed, inject, signal } from '@angular/core';
 import { DatePipe } from '@angular/common';
@@ -26,7 +27,7 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 /** Student dashboard block: join a class with a code, see classes and ödevler. */
 @Component({
   selector: 'app-student-classes',
-  imports: [FormsModule, RouterLink, DatePipe],
+  imports: [FormsModule, RouterLink, DatePipe, ClassTowerView],
   templateUrl: './student-classes.html',
   styleUrl: './student-classes.scss',
 })

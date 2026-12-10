@@ -13,6 +13,8 @@ import { sfx } from '../../../games/sound';
 import { toMillis } from '../../../core/live-scoring';
 import { duelPath, duelPoints, everyoneDone, rankDuelPlayers, whatsappShareUrl } from '../../../core/duel';
 import { LIVE_SHAPES } from '../../live/live-host/live-host';
+import { RaceTrackView } from '../../games/adventure3d/race-track';
+import { Racer } from '../../../games/class-race';
 
 type Feedback = { right: boolean; correctIndex: number; chosen: number } | null;
 
@@ -24,7 +26,7 @@ type Feedback = { right: boolean; correctIndex: number; chosen: number } | null;
  */
 @Component({
   selector: 'app-duel-room',
-  imports: [RouterLink, NgTemplateOutlet],
+  imports: [RouterLink, NgTemplateOutlet, RaceTrackView],
   templateUrl: './duel-room.html',
   styleUrl: './duel-room.scss',
 })
@@ -328,6 +330,11 @@ export class DuelRoom {
       console.error('[DuelRoom] saving result failed:', err);
     }
   }
+
+  /** 3B düello: heroes move forward with every correct answer. */
+  racers3d = computed<Racer[]>(() =>
+    this.players().map((p) => ({ id: p.uid, name: p.name, progress: this.total() ? p.correct / this.total() : 0, done: p.done }))
+  );
 
   barPct(p: DuelPlayer): number {
     return this.total() ? Math.round((p.answered / this.total()) * 100) : 0;

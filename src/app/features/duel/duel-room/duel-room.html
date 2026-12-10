@@ -156,6 +156,9 @@
       <ng-template #race>
         <div class="lv-panel dr-race">
           <h3>🏁 Yarış durumu</h3>
+          @if (players().length) {
+            <app-race-track [racers]="racers3d()" [meId]="uid()" [height]="playing() ? 220 : 280" />
+          }
           @for (p of ranked(); track p.uid; let i = $index) {
             <div class="dr-lane" [class.me]="p.uid === uid()">
               <span class="dr-lane-name">{{ medal(i) }} {{ p.name }}</span>

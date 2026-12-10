@@ -87,6 +87,10 @@
             @if (q.explanation) {
               <p class="explain">💡 {{ q.explanation }}</p>
             }
+            @if (players().length) {
+              <h3 class="board-title">🏁 Sınıf Koşusu</h3>
+              <app-race-track [racers]="racers3d()" [maxLanes]="10" [height]="320" />
+            }
             <div class="host-actions">
               <button type="button" class="lv-btn" (click)="next()" [disabled]="busy()">
                 {{ isLast() ? '🏁 Sonuçları göster' : 'Sonraki soru →' }}

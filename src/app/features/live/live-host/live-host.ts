@@ -6,6 +6,8 @@ import { LiveService } from '../../../core/services/live';
 import { LIVE_GRACE_SEC, rankPlayers, scoreQuestion, toMillis } from '../../../core/live-scoring';
 import { LivePlayer, LiveQuestion } from '../../../models/live';
 import { sfx } from '../../../games/sound';
+import { RaceTrackView } from '../../games/adventure3d/race-track';
+import { Racer } from '../../../games/class-race';
 
 export const LIVE_SHAPES = ['▲', '◆', '●', '■', '★'];
 
@@ -16,7 +18,7 @@ export const LIVE_SHAPES = ['▲', '◆', '●', '■', '★'];
  */
 @Component({
   selector: 'app-live-host',
-  imports: [RouterLink],
+  imports: [RouterLink, RaceTrackView],
   templateUrl: './live-host.html',
   styleUrl: './live-host.scss',
 })
@@ -66,6 +68,13 @@ export class LiveHost implements OnInit {
   });
   ranked = computed(() => rankPlayers(Object.fromEntries(this.players().map((p) => [p.uid, { ...p }]))));
   podium = computed(() => this.ranked().slice(0, 3));
+  /** Canlı Sınıf Koşusu: every correct answer moves the student's hero forward. */
+  racers3d = computed<Racer[]>(() => {
+    const s = this.session();
+    const n = Math.max(1, s?.questionCount ?? 1);
+    return this.players().map((p) => ({ id: p.uid, name: p.displayName, progress: p.correct / n, done: s?.status === 'finished' }));
+  });
+
   sortedPlayers = computed(() =>
     [...this.players()].sort((a, b) => a.joinedAt - b.joinedAt)
   );
