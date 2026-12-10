@@ -1,4 +1,4 @@
-import { Component, ElementRef, OnDestroy, OnInit, computed, inject, signal, viewChild } from '@angular/core';
+import { Component, ElementRef, OnDestroy, OnInit, computed, effect, inject, signal, untracked, viewChild } from '@angular/core';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import {
   MinikActivity,
@@ -16,6 +16,9 @@ import {
 } from '../../core/minik';
 import { MinikService } from '../../core/services/minik';
 import { MinikShape } from './minik-shape';
+import { HERO_STORAGE_KEY, HeroId, heroById } from '../../games/adventure3d';
+import { webglAvailable } from '../animations3d/stage';
+import type { MinikWorld } from './minik-world3d';
 
 const TICK_SECONDS = 5;
 const TRACE_ROUNDS = 4;
@@ -32,6 +35,8 @@ export class MinikPlay implements OnInit, OnDestroy {
   private router = inject(Router);
   minik = inject(MinikService);
   private traceCanvas = viewChild<ElementRef<HTMLCanvasElement>>('trace');
+  private cv3d = viewChild<ElementRef<HTMLCanvasElement>>('cv3d');
+  private host3d = viewChild<ElementRef<HTMLElement>>('host3d');
 
   readonly act: MinikActivity | undefined = minikActivity(this.route.snapshot.paramMap.get('id') ?? '');
   age = signal<MinikAge>(5);
@@ -52,6 +57,57 @@ export class MinikPlay implements OnInit, OnDestroy {
   round = computed(() => this.rounds()[this.index()] ?? null);
   total = computed(() => (this.tracing() ? this.paths().length : this.rounds().length));
   progressPct = computed(() => (this.total() ? (this.index() / this.total()) * 100 : 0));
+
+  /** 3B oyunlar (Balon Çiftliği, Renk Bahçesi, Hayvan Treni). */
+  readonly three = this.act?.three && webglAvailable() ? this.act.three : null;
+  /** Balloons are counted with the number buttons; the other 3B games are tapped in the scene. */
+  showButtons = computed(() => !this.three || this.three === 'balon');
+  private world: MinikWorld | null = null;
+  private worldLoading = false;
+  private destroyed = false;
+
+  constructor() {
+    effect(() => {
+      const r = this.round();
+      const cv = this.cv3d()?.nativeElement;
+      const host = this.host3d()?.nativeElement;
+      if (!this.three || !r || !cv || !host) return;
+      untracked(() => void this.show3d(cv, host, r));
+    });
+  }
+
+  private worldCanvas: HTMLCanvasElement | null = null;
+
+  private async show3d(cv: HTMLCanvasElement, host: HTMLElement, r: MinikRound) {
+    // "Tekrar oyna" draws a new canvas: start a new scene on it.
+    if (this.world && this.worldCanvas !== cv) {
+      this.world.dispose();
+      this.world = null;
+    }
+    if (!this.world) {
+      if (this.worldLoading) return;
+      this.worldLoading = true;
+      const { MinikWorld } = await import('./minik-world3d');
+      this.worldLoading = false;
+      if (this.destroyed) return;
+      let hero: HeroId = 'pamuk';
+      try {
+        const h = localStorage.getItem(HERO_STORAGE_KEY);
+        if (h) hero = heroById(h).id;
+      } catch {
+        // Optional.
+      }
+      this.world = new MinikWorld(cv, host, this.three!, hero).init();
+      this.worldCanvas = cv;
+      r = this.round() ?? r;
+    }
+    this.world.show(r);
+  }
+
+  pick3d(ev: MouseEvent) {
+    const i = this.world?.pick(ev);
+    if (i !== null && i !== undefined) this.choose(i);
+  }
 
   private timer: ReturnType<typeof setInterval> | null = null;
   private stroke: Pt[] = [];
@@ -78,6 +134,8 @@ export class MinikPlay implements OnInit, OnDestroy {
   }
 
   ngOnDestroy() {
+    this.destroyed = true;
+    this.world?.dispose();
     if (this.timer) clearInterval(this.timer);
     this.minik.stopSpeaking();
     void this.minik.flush();
@@ -109,6 +167,7 @@ export class MinikPlay implements OnInit, OnDestroy {
   choose(i: number) {
     const r = this.round();
     if (!r || this.locked()) return;
+    this.world?.react(i === r.correct, i);
     if (i === r.correct) {
       if (!this.missedThis()) this.firstTry.update((n) => n + 1);
       this.locked.set(true);
@@ -116,7 +175,7 @@ export class MinikPlay implements OnInit, OnDestroy {
       this.feedback.set({ ok: true, text: r.praise ?? 'Aferin!' });
       this.minik.chime('ok');
       this.minik.speak(r.praise ?? 'Aferin!');
-      setTimeout(() => this.next(), 1500);
+      setTimeout(() => this.next(), this.three ? 2000 : 1500);
     } else {
       this.missedThis.set(true);
       this.wrongPick.set(i);

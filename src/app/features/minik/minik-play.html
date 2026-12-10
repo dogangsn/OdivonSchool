@@ -40,13 +40,18 @@
     <section class="mp-q">
       <h2>{{ r.prompt }}</h2>
 
-      @if (r.visual; as v) {
+      @if (three) {
+        <div class="mp-3d" #host3d>
+          <canvas #cv3d (click)="pick3d($event)" [attr.aria-label]="r.prompt"></canvas>
+        </div>
+      } @else if (r.visual; as v) {
         <div class="mp-visual" [class.pattern]="v.kind === 'pattern'">
           @for (e of v.items; track $index) { <span>{{ e }}</span> }
           @if (v.kind === 'pattern') { <span class="mp-qmark">?</span> }
         </div>
       }
 
+      @if (showButtons()) {
       <div class="mp-options" [class.two]="r.options.length === 2" [class.four]="r.options.length === 4">
         @for (o of r.options; track $index; let i = $index) {
           <button type="button" class="mp-opt" [class.shake]="wrongPick() === i" [class.right]="locked() && i === r.correct"
@@ -68,6 +73,7 @@
           </button>
         }
       </div>
+      }
     </section>
   }
 

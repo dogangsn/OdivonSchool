@@ -1,4 +1,5 @@
 import {
+  ANIMAL_SOUNDS,
   MINIK_ACTIVITIES,
   MinikActivityId,
   ROUNDS_PER_GAME,
@@ -142,5 +143,34 @@ describe('minik', () => {
     let q = emptyProgress();
     for (let d = 1; d <= 70; d++) q = addTime(q, `2026-0${1 + Math.floor((d - 1) / 28)}-${String(((d - 1) % 28) + 1).padStart(2, '0')}`, 60);
     expect(Object.keys(q.days).length).toBe(60);
+  });
+});
+
+describe('minik 3B oyunlar', () => {
+  it('Hayvan Treni: doğru vagon, sesi sorulan hayvan', () => {
+    for (let seed = 1; seed <= 30; seed++) {
+      for (const age of [4, 5] as const) {
+        for (const r of buildRounds('tren', age, seeded(seed))) {
+          const o = r.options[r.correct];
+          const a = ANIMAL_SOUNDS.find((x) => o.kind === 'emoji' && x.e === o.value)!;
+          expect(r.prompt).toContain(a.sound);
+          expect(r.options.length).toBe(age === 4 ? 3 : 4);
+        }
+      }
+    }
+    expect(new Set(ANIMAL_SOUNDS.map((a) => a.sound)).size).toBe(ANIMAL_SOUNDS.length);
+  });
+
+  it('Balon Çiftliği: doğru sayı balon sayısı', () => {
+    for (let seed = 1; seed <= 30; seed++) {
+      for (const r of buildRounds('balon', 5, seeded(seed))) {
+        const o = r.options[r.correct];
+        expect(r.visual?.kind === 'items' && o.kind === 'number' && r.visual.items.length === o.value).toBeTrue();
+      }
+    }
+  });
+
+  it('3B etkinlikler işaretli', () => {
+    expect(MINIK_ACTIVITIES.filter((a) => a.three).map((a) => a.id)).toEqual(['balon', 'bahce', 'tren']);
   });
 });

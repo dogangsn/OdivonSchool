@@ -54,3 +54,9 @@ h1 { margin: 0; font-size: 2rem; color: #ea580c; }
 .mk-note { font-size: 0.85rem; color: #64748b; margin: 8px 0; }
 .mk-home { padding-left: 0; list-style: none; display: grid; gap: 10px; font-size: 0.9rem; }
 .mk-home small { color: #64748b; }
+
+.mk-card { position: relative; }
+.mk-3b {
+  position: absolute; top: 8px; right: 8px; padding: 2px 8px; border-radius: 999px;
+  background: #0f172a; color: #fff; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.5px;
+}

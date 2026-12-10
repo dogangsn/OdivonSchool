@@ -39,6 +39,7 @@
         <a class="mk-card" [routerLink]="['/minik', a.id]" [style.--c]="a.color">
           <span class="mk-emoji" aria-hidden="true">{{ a.emoji }}</span>
           <strong>{{ a.title }}</strong>
+          @if (a.three) { <span class="mk-3b">3B</span> }
           <span class="mk-card-stars" [attr.aria-label]="starsOf(a.id) + ' yıldız'">
             @for (i of [1, 2, 3]; track i) { <span [class.on]="starsOf(a.id) >= i">★</span> }
           </span>

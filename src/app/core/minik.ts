@@ -9,7 +9,7 @@
 export type Rng = () => number;
 export type MinikAge = 4 | 5;
 
-export type MinikActivityId = 'sayma' | 'renkler' | 'sekiller' | 'oruntu' | 'karsilastir' | 'farkli' | 'sesler' | 'cizgi';
+export type MinikActivityId = 'sayma' | 'renkler' | 'sekiller' | 'oruntu' | 'karsilastir' | 'farkli' | 'sesler' | 'cizgi' | 'balon' | 'bahce' | 'tren';
 
 export interface MinikActivity {
   id: MinikActivityId;
@@ -21,6 +21,8 @@ export interface MinikActivity {
   goal: string;
   /** "Evde yapın": screen-free follow-up for the family. */
   home: string;
+  /** 3B oyun: the round is shown in a three.js scene (2D buttons stay as a fallback). */
+  three?: 'balon' | 'bahce' | 'tren';
 }
 
 export const MINIK_ACTIVITIES: MinikActivity[] = [
@@ -32,6 +34,9 @@ export const MINIK_ACTIVITIES: MinikActivity[] = [
   { id: 'farkli', title: 'Farklı olanı bul', emoji: '🔍', color: '#14b8a6', area: 'Bilişsel', goal: 'Dikkatini verir, benzerlik ve farklılıkları ayırt eder.', home: 'Üç meyve bir oyuncak koyun: “Hangisi gruba uymuyor, neden?” Nedenini anlatmasını isteyin.' },
   { id: 'sesler', title: 'Sesler ve sözcükler', emoji: '🔤', color: '#ec4899', area: 'Dil', goal: 'Sözcükleri resimlerle eşleştirir, sözcüğün ilk sesini fark eder.', home: '“Ben bir şey görüyorum, adı /k/ sesiyle başlıyor” oyunu oynayın (kapı, kedi, kalem…).' },
   { id: 'cizgi', title: 'Çizgi takibi', emoji: '✏️', color: '#6366f1', area: 'Motor', goal: 'Kalemi kontrollü kullanır; yazıya hazırlık için çizgi izler.', home: 'Kâğıda kesik çizgilerle yollar çizin, çocuğunuz boya kalemiyle üzerinden geçsin.' },
+  { id: 'balon', title: 'Balon Çiftliği', emoji: '🎈', color: '#f43f5e', area: 'Bilişsel', three: 'balon', goal: 'Uçan balonları sayar, sayıyı rakamla eşleştirir.', home: 'Parkta ya da pencereden gördüğünüz kuşları, arabaları birlikte sayın; parmakla tek tek göstererek saymasını isteyin.' },
+  { id: 'bahce', title: 'Renk Bahçesi', emoji: '🌷', color: '#22c55e', area: 'Bilişsel', three: 'bahce', goal: 'Renkleri ve şekilleri üç boyutlu nesnelerde tanır.', home: 'Oyuncak kutusundan bir şekil ve bir renk seçin: “Mavi bir top bul”, “Kare bir şey getir” diye ev içinde hazine avı yapın.' },
+  { id: 'tren', title: 'Hayvan Treni', emoji: '🚂', color: '#f59e0b', area: 'Dil', three: 'tren', goal: 'Hayvanları sesleriyle eşleştirir, dinlediğini ayırt eder.', home: 'Siz bir hayvan sesi çıkarın, çocuğunuz hangi hayvan olduğunu bulsun. Sonra sıra onda: o ses çıkarsın, siz tahmin edin.' },
 ];
 
 export function minikActivity(id: string): MinikActivity | undefined {
@@ -181,10 +186,10 @@ function placeAnswer<T>(answer: T, others: T[], rng: Rng): { options: T[]; corre
   return { options, correct: options.indexOf(answer) };
 }
 
-function counting(age: MinikAge, rng: Rng): MinikRound {
+function counting(age: MinikAge, rng: Rng, fixed?: Word): MinikRound {
   const max = age === 4 ? 5 : 10;
   const n = 1 + Math.floor(rng() * max);
-  const word = pick(WORDS.filter((w) => w.cat === 'meyve' || w.cat === 'hayvan'), rng);
+  const word = fixed ?? pick(WORDS.filter((w) => w.cat === 'meyve' || w.cat === 'hayvan'), rng);
   const others = shuffle(
     Array.from({ length: max }, (_, i) => i + 1).filter((x) => x !== n && Math.abs(x - n) <= 3),
     rng
@@ -339,7 +344,52 @@ function sounds(age: MinikAge, rng: Rng): MinikRound {
   };
 }
 
+// ---------------------------------------------------------------- 3B oyunlar
+
+const BALLOON: Word = { w: 'balon', e: '🎈', cat: 'esya' };
+
+function balloons(age: MinikAge, rng: Rng): MinikRound {
+  const r = counting(age, rng, BALLOON);
+  const n = r.visual?.kind === 'items' ? r.visual.items.length : 0;
+  return { ...r, speech: `Çiftlikte balonlar uçuyor! Kaç tane balon var? Birlikte sayalım.`, praise: `Evet, ${n} balon! Uçun balonlar!` };
+}
+
+function garden(age: MinikAge, rng: Rng): MinikRound {
+  return rng() < 0.5 ? colors(age, rng) : shapes(age, rng);
+}
+
+/** Animals and the sounds they make (Turkish onomatopoeia). */
+export const ANIMAL_SOUNDS: { w: string; e: string; sound: string }[] = [
+  { w: 'kedi', e: '🐱', sound: 'miyav miyav' },
+  { w: 'köpek', e: '🐶', sound: 'hav hav' },
+  { w: 'inek', e: '🐮', sound: 'möö möö' },
+  { w: 'koyun', e: '🐑', sound: 'mee mee' },
+  { w: 'ördek', e: '🦆', sound: 'vak vak' },
+  { w: 'tavuk', e: '🐔', sound: 'gıt gıt gıdak' },
+  { w: 'kurbağa', e: '🐸', sound: 'vrak vrak' },
+  { w: 'arı', e: '🐝', sound: 'vızzz' },
+  { w: 'aslan', e: '🦁', sound: 'grooaar' },
+  { w: 'baykuş', e: '🦉', sound: 'hu hu' },
+  { w: 'at', e: '🐴', sound: 'ihihihi' },
+];
+
+function train(age: MinikAge, rng: Rng): MinikRound {
+  const [target, ...rest] = sample(age === 4 ? ANIMAL_SOUNDS.slice(0, 7) : ANIMAL_SOUNDS, age === 4 ? 3 : 4, rng);
+  const { options, correct } = placeAnswer(target, rest, rng);
+  return {
+    prompt: `Kim “${target.sound}” der?`,
+    speech: `Tren geldi! Dinle: ${target.sound}! Bu sesi çıkaran hayvan hangi vagonda?`,
+    visual: null,
+    options: options.map((a) => ({ kind: 'emoji', value: a.e, label: a.w })),
+    correct,
+    praise: `Evet, ${target.w} ${target.sound} der!`,
+  };
+}
+
 const GENERATORS: Record<Exclude<MinikActivityId, 'cizgi'>, (age: MinikAge, rng: Rng) => MinikRound> = {
+  balon: balloons,
+  bahce: garden,
+  tren: train,
   sayma: counting,
   renkler: colors,
   sekiller: shapes,
