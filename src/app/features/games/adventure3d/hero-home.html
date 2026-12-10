@@ -1,0 +1,73 @@
+<div class="game-page home-page">
+  <div class="game-topbar">
+    <a routerLink="/oyunlar" class="game-back">← Oyunlar</a>
+    @if (user()) {
+      <div class="home-stars" aria-live="polite">⭐ {{ balance() }} yıldız</div>
+    }
+  </div>
+
+  <header class="home-head">
+    <h1>🏠 Kahraman Evi</h1>
+    <p>Oyunlarda kazandığın her {{ xpPerStar }} XP bir yıldız olur. Yıldızlarınla kahramanının odasını döşe; kazandığın rozetler duvarda asılı durur.</p>
+  </header>
+
+  @if (webgl) {
+    <div class="home-stage" #host>
+      <canvas #cv (click)="cheer()" aria-label="Kahramanın odası"></canvas>
+      @if (message(); as m) { <div class="home-toast">{{ m }}</div> }
+    </div>
+  } @else if (message(); as m) {
+    <p class="home-toast static">{{ m }}</p>
+  }
+
+  @if (!user()) {
+    <div class="home-guest">
+      <p>Odanı döşemek ve yıldız biriktirmek için giriş yap.</p>
+      <a routerLink="/giris" class="btn primary">Giriş yap</a>
+    </div>
+  } @else {
+    @if (goal(); as g) {
+      <p class="home-goal">Sıradaki hedef: {{ g.item.emoji }} {{ g.item.label }} için <b>{{ g.missing }} yıldız</b> daha. <a routerLink="/oyunlar">Oyun oyna</a></p>
+    }
+
+    <section class="home-pickers">
+      <div>
+        <h2>Kahramanın</h2>
+        <div class="home-chips">
+          @for (h of heroes(); track h.id) {
+            <button type="button" [class.active]="h.id === hero()" (click)="pickHero(h)" [title]="h.tagline">{{ h.emoji }} {{ h.name }}</button>
+          }
+        </div>
+      </div>
+      <div>
+        <h2>Kostümü</h2>
+        <div class="home-chips">
+          @for (c of costumes(); track c.id) {
+            <button type="button" [class.active]="c.id === costume()" (click)="pickCostume(c)">{{ c.emoji }} {{ c.label }}</button>
+          }
+        </div>
+      </div>
+    </section>
+
+    <h2 class="home-shop-title">🛍️ Eşya dükkânı</h2>
+    <ul class="home-shop">
+      @for (it of items; track it.id) {
+        @let st = status(it);
+        <li class="home-item" [class.owned]="st === 'owned'">
+          <span class="home-item-emoji">{{ it.emoji }}</span>
+          <span class="home-item-name">{{ it.label }}</span>
+          @switch (st) {
+            @case ('owned') { <span class="home-tag">✓ Odanda</span> }
+            @case ('premium') { <a routerLink="/fiyatlandirma" class="home-tag pro">⭐ Pro ile</a> }
+            @case ('stars') { <button type="button" class="home-buy" disabled>⭐ {{ it.cost }} <small>({{ missing(it) }} eksik)</small></button> }
+            @default {
+              <button type="button" class="home-buy" [disabled]="busy() === it.id" (click)="buy(it)">
+                {{ it.premium ? 'Odana ekle' : '⭐ ' + it.cost + ' · Al' }}
+              </button>
+            }
+          }
+        </li>
+      }
+    </ul>
+  }
+</div>
