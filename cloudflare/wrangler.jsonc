@@ -21,7 +21,11 @@
     "APP_URL": "https://school.odivon.com",
     // "1" while testing PayTR, "0" when taking real payments.
     "PAYTR_TEST_MODE": "1",
-    "ADMIN_URL": "https://adminschool.odivon.com"
+    "ADMIN_URL": "https://adminschool.odivon.com",
+    // Doğrulama e-postası (Hostinger, info@odivon.com). Şifre SMTP_PASS secret'ında.
+    "SMTP_HOST": "smtp.hostinger.com",
+    "SMTP_PORT": "465",
+    "SMTP_USER": "info@odivon.com"
   },
   // Canlı destek hız sınırı: IP başına dakikada 6 mesaj (cloudflare/src/support.ts).
   // Doğrulama e-postası: kullanıcı başına dakikada 3 (cloudflare/src/verifyEmail.ts).
