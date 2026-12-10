@@ -1,4 +1,5 @@
 import { SpeakButton } from '../../shared/a11y/speak-button';
+import { ReviewGardenView } from '../review-garden';
 import { Component, computed, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { toObservable, toSignal } from '@angular/core/rxjs-interop';
@@ -67,7 +68,7 @@ type Mode = 'home' | 'loading' | 'play' | 'done';
 /** /tekrar — today's review, practice for weak kazanımlar and the kazanım haritası. */
 @Component({
   selector: 'app-smart-review',
-  imports: [RouterLink, SpeakButton],
+  imports: [RouterLink, SpeakButton, ReviewGardenView],
   templateUrl: './smart-review.html',
   styleUrl: './smart-review.scss',
 })
@@ -103,6 +104,8 @@ export class SmartReview {
   });
 
   private now = Date.now();
+  /** Clock for the Tekrar Bahçesi; moves on after a review so watered plants perk up. */
+  gardenNow = signal(this.now);
   due = computed(() => dueCards(this.cards(), this.now));
   nextDue = computed(() => {
     const later = this.cards().filter((c) => c.dueAt > this.now).sort((a, b) => a.dueAt - b.dueAt);
@@ -260,6 +263,7 @@ export class SmartReview {
     const total = this.questions().length;
     await this.learning.record(user, this.log.map((a) => answeredPool(a.q, a.correct)));
     this.now = Date.now();
+    this.gardenNow.set(this.now);
     try {
       this.reward.set(
         await this.progress.complete({

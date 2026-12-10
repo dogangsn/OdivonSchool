@@ -81,6 +81,10 @@
       </section>
       @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
 
+      @if (cards().length) {
+        <app-review-garden [cards]="cards()" [now]="gardenNow()" />
+      }
+
       <section class="sr-map card">
         <div class="sr-map-head">
           <div>
