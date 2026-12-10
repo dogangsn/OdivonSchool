@@ -83,7 +83,7 @@
       @if (stage() === 'lesson' && line()) {
         <div class="lesson-bubble" aria-live="polite">
           <span class="lb-hero">{{ heroDef().emoji }} {{ heroDef().name }}</span>
-          {{ line() }}
+          <span class="lb-text"><span class="lb-ghost" aria-hidden="true">{{ line() }}</span><span class="lb-typed" aria-hidden="true">{{ shown() }}</span><span class="lb-sr">{{ line() }}</span></span>
         </div>
       }
 

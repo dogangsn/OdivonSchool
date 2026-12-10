@@ -20,6 +20,10 @@
   background: rgba(255, 255, 255, 0.97); color: #0f172a; font-size: clamp(1rem, 2.6vw, 1.25rem); font-weight: 700; line-height: 1.35;
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.18); animation: lesson-pop 0.25s ease-out;
 }
+.lesson-bubble .lb-text { display: grid; }
+.lesson-bubble .lb-ghost, .lesson-bubble .lb-typed { grid-area: 1 / 1; }
+.lesson-bubble .lb-ghost { visibility: hidden; }
+.lesson-bubble .lb-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .lesson-bubble .lb-hero { display: block; font-size: 0.8rem; color: #6366f1; font-weight: 800; margin-bottom: 2px; }
 @keyframes lesson-pop { from { transform: translate(-50%, 10px); opacity: 0; } }
 

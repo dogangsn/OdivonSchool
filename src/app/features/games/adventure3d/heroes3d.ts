@@ -573,6 +573,7 @@ export class Hero3D {
   private baseBodyY: number;
 
   private costumeObj: THREE.Object3D | null = null;
+  private squash = 0;
 
   constructor(
     readonly id: HeroId,
@@ -595,6 +596,11 @@ export class Hero3D {
 
   get currentPose(): HeroPose {
     return this.pose;
+  }
+
+  /** A cartoon squash-and-stretch (a new line, a surprise). */
+  nudge(amount = 1) {
+    this.squash = Math.max(this.squash, amount);
   }
 
   setPose(p: HeroPose) {
@@ -707,6 +713,13 @@ export class Hero3D {
     const flap = this.pose === 'run' || this.pose === 'jump' || this.pose === 'cheer';
     if (this.costumeObj?.userData['cape']) this.costumeObj.rotation.x = 0.2 + (flap ? 0.5 + Math.sin(t * 10) * 0.15 : Math.sin(t * 2) * 0.05);
     this.rig.wings?.forEach((w, i) => (w.rotation.y = (i ? -1 : 1) * (0.3 + Math.sin(t * (flap ? 14 : 3)) * (flap ? 0.5 : 0.15))));
+
+    if (this.squash > 0) {
+      this.squash = Math.max(0, this.squash - dt * 2.4);
+      const w = Math.sin((1 - this.squash) * Math.PI * 3) * this.squash * 0.14;
+      body.scale.set(1 - w * 0.5, 1 + w, 1 - w * 0.5);
+      if (this.squash === 0) body.scale.set(1, 1, 1);
+    }
 
     // Blink
     this.nextBlink -= dt;

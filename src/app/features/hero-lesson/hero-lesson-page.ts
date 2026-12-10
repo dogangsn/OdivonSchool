@@ -72,6 +72,29 @@ export class HeroLessonPage implements OnDestroy {
   index = signal(0);
   wait = signal<Wait>('none');
   line = signal<string>('');
+  /** The bubble types the line out, a few letters at a time. */
+  shown = signal<string>('');
+  private typer: ReturnType<typeof setInterval> | null = null;
+  private typing = effect(() => {
+    const l = this.line();
+    if (this.typer) clearInterval(this.typer);
+    this.typer = null;
+    if (!l) {
+      this.shown.set('');
+      return;
+    }
+    let n = 0;
+    this.shown.set('');
+    this.world?.nudge();
+    this.typer = setInterval(() => {
+      n = Math.min(l.length, n + 2);
+      this.shown.set(l.slice(0, n));
+      if (n >= l.length && this.typer) {
+        clearInterval(this.typer);
+        this.typer = null;
+      }
+    }, 28);
+  });
   card = signal<{ title: string; text: string } | null>(null);
   remember = signal<string[] | null>(null);
   tries = signal(0);
@@ -458,6 +481,7 @@ export class HeroLessonPage implements OnDestroy {
   ngOnDestroy() {
     this.destroyed = true;
     ++this.token;
+    if (this.typer) clearInterval(this.typer);
     stopSpeaking();
     this.disposeWorld();
   }
