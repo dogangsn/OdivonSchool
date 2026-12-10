@@ -198,9 +198,22 @@ export class AuthService {
   async sendVerificationEmail() {
     const user = this.auth.currentUser;
     if (!user) throw new Error('not-signed-in');
-    await sendEmailVerification(user, {
-      url: `${location.origin}/eposta-dogrula`,
-    });
+    try {
+      await sendEmailVerification(user, {
+        url: `${location.origin}/eposta-dogrula`,
+      });
+    } catch (err) {
+      // If this domain (e.g. school.odivon.com) isn't in Firebase Auth's
+      // authorized domains, the continue URL is rejected and NO mail goes out.
+      // Fall back to a plain verification mail so the user still gets one.
+      const code = (err as { code?: string })?.code ?? '';
+      if (code === 'auth/unauthorized-continue-uri' || code === 'auth/invalid-continue-uri') {
+        console.warn('[AuthService] continue URL not authorized, sending without it:', code);
+        await sendEmailVerification(user);
+      } else {
+        throw err;
+      }
+    }
   }
 
   /**

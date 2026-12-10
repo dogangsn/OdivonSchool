@@ -46,6 +46,11 @@ export function getAuthErrorMessage(error: unknown): string {
     'auth/unauthorized-domain':
       'Bu alan adı Firebase Authentication izinli alanlarında tanımlı değil.',
 
+    'auth/unauthorized-continue-uri':
+      'Doğrulama bağlantısının yönlendirme adresi Firebase izinli alanlarında tanımlı değil.',
+    'auth/quota-exceeded':
+      'Günlük e-posta gönderim sınırına ulaşıldı. Lütfen daha sonra tekrar deneyin.',
+
     // Ağ ve İletişim Hataları
     'auth/network-request-failed':
       'İnternet bağlantınızı kontrol edin. Firebase sunucularına ulaşılamadı.',
