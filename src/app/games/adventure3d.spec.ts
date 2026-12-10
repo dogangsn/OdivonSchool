@@ -31,7 +31,7 @@ function seeded(seed = 7): () => number {
 
 describe('3B Macera', () => {
   it('has three adventures and four heroes', () => {
-    expect(ADVENTURES.map((a) => a.id)).toEqual(['kosu', 'kule', 'ada', 'labirent', 'uzay', 'pasta', 'saat', 'lgs', 'kelime', 'koordinat', 'molekul']);
+    expect(ADVENTURES.map((a) => a.id)).toEqual(['kosu', 'kule', 'ada', 'labirent', 'uzay', 'pasta', 'saat', 'lgs', 'kelime', 'koordinat', 'molekul', 'kopru', 'harita', 'gezegen']);
     expect(HEROES.length).toBe(8);
     expect(HEROES.filter((h) => h.level === 1).length).toBe(4);
     expect(heroById('yok').id).toBe('odi');
@@ -153,10 +153,10 @@ describe('3B Macera', () => {
 describe('Odivon Adası haritası', () => {
   it('opens regions one by one as stars are earned', () => {
     let r = mapRegions(3, {});
-    expect(r.map((x) => x.id)).toEqual(['kosu', 'ada', 'kule', 'pasta', 'saat', 'uzay']);
+    expect(r.map((x) => x.id)).toEqual(['kosu', 'kopru', 'ada', 'kule', 'pasta', 'saat', 'harita', 'uzay']);
     expect(r.filter((x) => x.unlocked).map((x) => x.id)).toEqual(['kosu']);
-    r = mapRegions(3, { kosu: 2, ada: 1 });
-    expect(r.filter((x) => x.unlocked).map((x) => x.id)).toEqual(['kosu', 'ada', 'kule']);
+    r = mapRegions(3, { kosu: 2, kopru: 1 });
+    expect(r.filter((x) => x.unlocked).map((x) => x.id)).toEqual(['kosu', 'kopru', 'ada']);
     expect(mapRegions(3, {}, true).every((x) => x.unlocked)).toBeTrue();
   });
 

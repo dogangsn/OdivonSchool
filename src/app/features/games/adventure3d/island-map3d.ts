@@ -18,6 +18,9 @@ const SPOTS: [number, number][] = [
   [-0.2, -3.8],
   [3.0, -3.4],
   [5.2, -1.6],
+  [-1.0, 0.9],
+  [-3.6, -3.8],
+  [-5.4, -0.2],
 ];
 
 const REGION_COLORS: Record<AdventureId, number> = {
@@ -32,6 +35,9 @@ const REGION_COLORS: Record<AdventureId, number> = {
   kelime: 0x0d9488,
   koordinat: 0xca8a04,
   molekul: 0x9333ea,
+  kopru: 0x0891b2,
+  harita: 0xdc2626,
+  gezegen: 0x1e1b4b,
 };
 
 function mat(color: number, flat = true) {
@@ -109,6 +115,23 @@ function landmark(id: AdventureId): THREE.Group {
       add(new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1.4, 6), mat(0xffffff)), 0, 0.7);
       add(new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.35, 0.04), mat(0xdc2626)), 0.28, 1.2);
       add(new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.3, 0.36), mat(0x92400e)), -0.4, 0.15);
+      break;
+    }
+    case 'kopru': {
+      const arch = add(new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.12, 8, 16, Math.PI), mat(0xa16207)), 0, 0.1);
+      arch.rotation.y = Math.PI / 2;
+      break;
+    }
+    case 'harita': {
+      add(new THREE.Mesh(new THREE.BoxGeometry(0.9, 0.06, 0.6), mat(0xfef3c7)), 0, 0.05);
+      add(new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.8, 6), mat(0xffffff)), 0.2, 0.45);
+      add(new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.24, 0.03), mat(0xdc2626)), 0.38, 0.72);
+      break;
+    }
+    case 'gezegen': {
+      add(new THREE.Mesh(new THREE.SphereGeometry(0.32, 16, 12), mat(0xf3d58b, false)), 0, 0.6);
+      const ring = add(new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.04, 6, 30), mat(0xe7c98a)), 0, 0.6);
+      ring.rotation.x = Math.PI / 2.4;
       break;
     }
     case 'molekul': {

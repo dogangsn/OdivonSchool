@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { AdventureId, AdventureRound, CostumeId, HeroId } from '../../../games/adventure3d';
 import { Hero3D, Particles, addLights } from './heroes3d';
 import { ElementSym, MoleculeDef, moleculeById } from '../../../games/ortaokul-games';
+import { MARMARA_OUTLINE, PLANETS, PROVINCE_POINTS, TURKEY_OUTLINE } from '../../../games/explore-games';
 
 /**
  * The three 3D worlds of the Macera oyunları. The Angular component owns the
@@ -1701,6 +1702,362 @@ export class MoleculeWorld extends AdventureWorld {
   }
 }
 
+// ------------------------------------------------------------------ Kelime Köprüsü
+
+export class BridgeWorld extends AdventureWorld {
+  private stones: THREE.Group[] = [];
+  private water!: THREE.Mesh;
+  private home = new THREE.Vector3(-4.6, 0.3, 0.6);
+
+  protected build() {
+    const s = this.stage.scene;
+    s.background = new THREE.Color(0xbae6fd);
+    addLights(s, 12);
+    this.water = new THREE.Mesh(new THREE.PlaneGeometry(40, 6), new THREE.MeshStandardMaterial({ color: 0x38bdf8, roughness: 0.2, metalness: 0.1 }));
+    this.water.rotation.x = -Math.PI / 2;
+    this.water.position.set(0, -0.2, 0);
+    s.add(this.water);
+    for (const x of [-7, 7]) {
+      const bank = new THREE.Mesh(new THREE.BoxGeometry(6, 0.6, 30), new THREE.MeshStandardMaterial({ color: 0x4ade80 }));
+      bank.position.set(x, 0, -6);
+      bank.receiveShadow = true;
+      s.add(bank);
+    }
+    const back = new THREE.Mesh(new THREE.BoxGeometry(40, 0.6, 20), new THREE.MeshStandardMaterial({ color: 0x4ade80 }));
+    back.position.set(0, 0, -13);
+    s.add(back);
+    for (const [x, z] of [[-6.5, -3], [-8, 1], [6.8, -3.5], [8.2, 0.5], [-3, -8], [3.5, -8.5]]) {
+      const t = tree(1.1);
+      t.position.set(x, 0.3, z);
+      s.add(t);
+    }
+    this.stage.camera.position.set(0, 4.6, 8.2);
+    this.stage.camera.lookAt(0, 0.6, -0.4);
+  }
+
+  protected placeHero() {
+    this.hero.root.position.copy(this.home);
+    this.hero.root.rotation.y = Math.PI / 2;
+    this.stage.scene.add(this.hero.root);
+  }
+
+  private stone(text: string, i: number, n: number): THREE.Group {
+    const g = new THREE.Group();
+    const block = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.5, 1.4), new THREE.MeshStandardMaterial({ color: [0xfde68a, 0xfbcfe8, 0xbae6fd, 0xbbf7d0, 0xddd6fe][i % 5], roughness: 0.8 }));
+    block.castShadow = true;
+    g.add(block);
+    const label = sign(text, 0.62, '#ffffff', '#0f172a', 1.4);
+    label.position.set(0, 0.62, 0.3);
+    label.rotation.x = -0.35;
+    g.add(label);
+    g.position.set((i - (n - 1) / 2) * 1.9, 0.05, -1.6);
+    return g;
+  }
+
+  showRound(round: AdventureRound) {
+    const v = round.visual;
+    this.stones.forEach((st) => this.stage.scene.remove(st));
+    this.stones = [];
+    this.hero.root.position.copy(this.home);
+    this.hero.root.rotation.y = Math.PI / 2;
+    this.hero.setPose('idle');
+    if (v?.kind !== 'syllables') return;
+    v.parts.forEach((p, i) => {
+      const st = this.stone(p, i, v.parts.length);
+      const y = st.position.y;
+      st.position.y = 3;
+      this.stage.scene.add(st);
+      this.stones.push(st);
+      void this.tween(0.45 + i * 0.1, (k) => (st.position.y = y + 3 * (1 - ease(k))));
+    });
+  }
+
+  async playAnswer(_pick: number, correct: boolean, correctIndex: number) {
+    void correctIndex;
+    if (!correct) {
+      this.hero.setPose('sad');
+      // Stones wobble in the water.
+      await this.tween(0.6, (k) => this.stones.forEach((st, i) => (st.rotation.z = Math.sin(k * Math.PI * 4 + i) * 0.15 * (1 - k))));
+    }
+    // Stones slide into a bridge across the river, then the hero crosses.
+    const n = this.stones.length;
+    const gap = 8 / Math.max(1, n);
+    const from = this.stones.map((st) => st.position.clone());
+    await this.tween(0.6, (k) =>
+      this.stones.forEach((st, i) => {
+        st.position.lerpVectors(from[i], new THREE.Vector3(-4 + gap / 2 + i * gap, -0.05, 0.6), ease(k));
+        st.scale.set(Math.min(1.6, gap / 1.5) * ease(k) + (1 - ease(k)), 1, 1);
+      })
+    );
+    this.hero.setPose('run');
+    const start = this.hero.root.position.clone();
+    await this.tween(1.2, (k) => this.hero.root.position.set(start.x + 9.2 * k, start.y, start.z));
+    this.hero.setPose(correct ? 'cheer' : 'idle');
+    if (correct) this.particles.burst(new THREE.Vector3(4.6, 1.4, 0.6), CONFETTI, 30, 5);
+    await this.wait(0.6);
+  }
+
+  async celebrate() {
+    this.hero.setPose('cheer');
+    this.particles.burst(new THREE.Vector3(0, 2, 0), CONFETTI, 60, 7);
+    await this.wait(1);
+  }
+
+  protected tick(_dt: number, t: number) {
+    this.water.position.y = -0.2 + Math.sin(t * 1.2) * 0.03;
+  }
+}
+
+// ------------------------------------------------------------------ Harita Kaşifi
+
+/** Map units: 1 degree of longitude ≈ 0.62, latitude ≈ 0.8 (looks right at Türkiye's latitude). */
+const LON0 = 35.2;
+const LAT0 = 39.0;
+const mapXY = ([lon, lat]: [number, number]) => new THREE.Vector2((lon - LON0) * 0.62, (lat - LAT0) * 0.8);
+
+export class TurkeyMapWorld extends AdventureWorld {
+  private flag = new THREE.Group();
+  private target = new THREE.Vector3();
+
+  protected build() {
+    const s = this.stage.scene;
+    s.background = new THREE.Color(0x0ea5e9);
+    addLights(s, 14);
+    const sea = new THREE.Mesh(new THREE.PlaneGeometry(60, 40), new THREE.MeshStandardMaterial({ color: 0x38bdf8, roughness: 0.3 }));
+    sea.rotation.x = -Math.PI / 2;
+    sea.receiveShadow = true;
+    s.add(sea);
+    const shape = new THREE.Shape(TURKEY_OUTLINE.map((p) => mapXY(p)));
+    const land = new THREE.Mesh(
+      new THREE.ExtrudeGeometry(shape, { depth: 0.35, bevelEnabled: true, bevelSize: 0.08, bevelThickness: 0.08, bevelSegments: 2 }),
+      new THREE.MeshStandardMaterial({ color: 0x86efac, roughness: 0.85 })
+    );
+    land.rotation.x = -Math.PI / 2;
+    land.castShadow = land.receiveShadow = true;
+    s.add(land);
+    const marmara = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(MARMARA_OUTLINE.map((p) => mapXY(p)))), new THREE.MeshStandardMaterial({ color: 0x38bdf8 }));
+    marmara.rotation.x = -Math.PI / 2;
+    marmara.position.y = 0.45;
+    s.add(marmara);
+    // Sea names help children find their way.
+    const seas: [string, [number, number]][] = [['Karadeniz', [34.5, 42.6]], ['Akdeniz', [32.5, 35.3]], ['Ege Denizi', [25.4, 38.4]]];
+    for (const [name, at] of seas) {
+      const label = sign(name, 0.55, '#0369a1', '#ffffff', 3);
+      const p = mapXY(at);
+      label.position.set(p.x, 0.3, -p.y);
+      label.rotation.x = -Math.PI / 2;
+      s.add(label);
+    }
+    // A few dots for the big cities, always shown.
+    for (const [, lonlat] of Object.entries(PROVINCE_POINTS)) {
+      const p = mapXY(lonlat);
+      const dot = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.04, 8), new THREE.MeshBasicMaterial({ color: 0x166534 }));
+      dot.position.set(p.x, 0.46, -p.y);
+      s.add(dot);
+    }
+    // Flag.
+    const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.04, 0.04, 1.4, 8), new THREE.MeshStandardMaterial({ color: 0xffffff }));
+    pole.position.y = 0.7;
+    const cloth = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.45, 0.03), new THREE.MeshStandardMaterial({ color: 0xdc2626 }));
+    cloth.position.set(0.36, 1.18, 0);
+    const moon = new THREE.Mesh(new THREE.CircleGeometry(0.12, 16), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+    moon.position.set(0.3, 1.18, 0.02);
+    this.flag.add(pole, cloth, moon);
+    this.flag.visible = false;
+    s.add(this.flag);
+    this.stage.camera.position.set(0, 9.5, 6.2);
+    this.stage.camera.lookAt(0, 0, -0.4);
+  }
+
+  protected placeHero() {
+    this.hero.root.scale.setScalar(0.45);
+    this.hero.root.position.set(0, 0.45, 0);
+    this.stage.scene.add(this.hero.root);
+  }
+
+  showRound(round: AdventureRound) {
+    const v = round.visual;
+    if (v?.kind !== 'province') return;
+    const ll = PROVINCE_POINTS[v.name];
+    if (!ll) return;
+    const p = mapXY(ll);
+    this.target.set(p.x, 0.45, -p.y);
+    this.flag.visible = false;
+    // The hero flies to the il and plants the flag.
+    void (async () => {
+      await this.jumpTo(new THREE.Vector3(p.x - 0.35, 0.45, -p.y + 0.2), 0.9, 2.4);
+      this.flag.position.copy(this.target);
+      this.flag.scale.setScalar(0.01);
+      this.flag.visible = true;
+      await this.tween(0.35, (k) => this.flag.scale.setScalar(Math.max(0.01, ease(k))));
+    })();
+  }
+
+  async playAnswer(_pick: number, correct: boolean) {
+    if (correct) {
+      this.hero.setPose('cheer');
+      this.particles.burst(this.target.clone().add(new THREE.Vector3(0, 1.2, 0)), CONFETTI, 30, 4);
+      await this.wait(1);
+    } else {
+      this.hero.setPose('sad');
+      await this.wait(0.9);
+    }
+    this.hero.setPose('idle');
+  }
+
+  async celebrate() {
+    this.hero.setPose('cheer');
+    this.particles.burst(new THREE.Vector3(0, 2, 0), CONFETTI, 60, 7);
+    await this.wait(1);
+  }
+
+  protected tick(_dt: number, t: number) {
+    this.flag.rotation.y = Math.sin(t * 2) * 0.2;
+  }
+}
+
+// ------------------------------------------------------------------ Gezegen Turu
+
+export class PlanetWorld extends AdventureWorld {
+  private planets = new Map<string, THREE.Group>();
+  private angle = new Map<string, number>();
+  private visiting: string | null = null;
+  private frozen: string | null = null;
+  private sun!: THREE.Mesh;
+
+  private orbit(order: number) {
+    return 1.6 + order * 0.95;
+  }
+
+  protected build() {
+    const s = this.stage.scene;
+    s.background = new THREE.Color(0x020617);
+    s.add(new THREE.AmbientLight(0xffffff, 0.35));
+    const light = new THREE.PointLight(0xfff7d6, 60, 0, 1.4);
+    s.add(light);
+    this.sun = new THREE.Mesh(new THREE.SphereGeometry(1.1, 32, 24), new THREE.MeshBasicMaterial({ color: 0xfacc15 }));
+    s.add(this.sun);
+    const glow = new THREE.Mesh(new THREE.SphereGeometry(1.45, 32, 24), new THREE.MeshBasicMaterial({ color: 0xfde047, transparent: true, opacity: 0.25 }));
+    s.add(glow);
+    const pos = new Float32Array(1200 * 3);
+    for (let i = 0; i < 1200; i++) {
+      pos[i * 3] = (Math.random() - 0.5) * 120;
+      pos[i * 3 + 1] = (Math.random() - 0.5) * 60 - 10;
+      pos[i * 3 + 2] = (Math.random() - 0.5) * 120;
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    s.add(new THREE.Points(g, new THREE.PointsMaterial({ color: 0xffffff, size: 0.15 })));
+    for (const p of PLANETS) {
+      const r = this.orbit(p.order);
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(r, 0.012, 6, 120), new THREE.MeshBasicMaterial({ color: 0x475569 }));
+      ring.rotation.x = Math.PI / 2;
+      s.add(ring);
+      const grp = new THREE.Group();
+      const ball = new THREE.Mesh(new THREE.SphereGeometry(p.radius * 0.55, 28, 20), new THREE.MeshStandardMaterial({ color: p.color, roughness: 0.7 }));
+      grp.add(ball);
+      if (p.id === 'jupiter') {
+        for (const y of [-0.15, 0.1, 0.3]) {
+          const band = new THREE.Mesh(new THREE.TorusGeometry(p.radius * 0.55 * Math.cos(Math.asin(y / (p.radius * 0.55))), 0.03, 6, 40), new THREE.MeshStandardMaterial({ color: 0xa16207 }));
+          band.rotation.x = Math.PI / 2;
+          band.position.y = y;
+          grp.add(band);
+        }
+      }
+      if (p.id === 'dunya') {
+        for (let k = 0; k < 5; k++) {
+          const c = new THREE.Mesh(new THREE.SphereGeometry(0.1, 8, 6), new THREE.MeshStandardMaterial({ color: 0x22c55e }));
+          const a = k * 1.3;
+          c.position.set(Math.cos(a) * 0.25, Math.sin(k) * 0.12, Math.sin(a) * 0.25);
+          grp.add(c);
+        }
+      }
+      if (p.rings) {
+        const rr = new THREE.Mesh(new THREE.RingGeometry(p.radius * 0.75, p.radius * 1.15, 40), new THREE.MeshBasicMaterial({ color: 0xe7c98a, side: THREE.DoubleSide, transparent: true, opacity: 0.8 }));
+        rr.rotation.x = Math.PI / 2.4;
+        grp.add(rr);
+      }
+      const a0 = p.order * 1.7;
+      this.angle.set(p.id, a0);
+      grp.position.set(Math.cos(a0) * r, 0, Math.sin(a0) * r);
+      s.add(grp);
+      this.planets.set(p.id, grp);
+    }
+    this.stage.camera.position.set(0, 9.5, 10.5);
+    this.stage.camera.lookAt(0, 0, 0);
+  }
+
+  protected placeHero() {
+    this.hero.root.scale.setScalar(0.32);
+    this.stage.scene.add(this.hero.root);
+    this.hero.root.position.set(0, 1.2, 0);
+  }
+
+  private planetPos(id: string) {
+    return this.planets.get(id)?.position.clone() ?? new THREE.Vector3();
+  }
+
+  showRound(round: AdventureRound) {
+    const v = round.visual;
+    if (v?.kind !== 'planet') return;
+    this.visiting = null;
+    const id = v.id;
+    this.frozen = id;
+    const p = PLANETS.find((x) => x.id === id);
+    void (async () => {
+      const to = this.planetPos(id);
+      to.y += (p?.radius ?? 0.5) * 0.55;
+      await this.jumpTo(to, 1, 2.5);
+      this.visiting = id;
+    })();
+    // Camera leans toward the visited planet.
+    const target = this.planetPos(id).multiplyScalar(0.35);
+    const cam = this.stage.camera;
+    const from = cam.position.clone();
+    const end = new THREE.Vector3(target.x * 0.6, 8.2, target.z * 0.6 + 9.5);
+    void this.tween(1, (k) => {
+      cam.position.lerpVectors(from, end, ease(k));
+      cam.lookAt(target.x * ease(k), 0, target.z * ease(k));
+    });
+  }
+
+  async playAnswer(_pick: number, correct: boolean) {
+    if (correct) {
+      this.hero.setPose('cheer');
+      this.particles.burst(this.hero.root.position.clone().add(new THREE.Vector3(0, 0.6, 0)), CONFETTI, 30, 3);
+      await this.wait(1);
+    } else {
+      this.hero.setPose('sad');
+      await this.wait(0.9);
+    }
+    this.hero.setPose('idle');
+  }
+
+  async celebrate() {
+    this.hero.setPose('cheer');
+    this.particles.burst(new THREE.Vector3(0, 2, 0), CONFETTI, 60, 7);
+    await this.wait(1);
+  }
+
+  protected tick(dt: number) {
+    for (const p of PLANETS) {
+      const g = this.planets.get(p.id)!;
+      g.rotation.y += dt * 0.6;
+      // Slow orbits; the planet being visited waits for the hero.
+      if (this.frozen === p.id) continue;
+      const a = (this.angle.get(p.id) ?? 0) + dt * (0.12 / p.order);
+      this.angle.set(p.id, a);
+      const r = this.orbit(p.order);
+      g.position.set(Math.cos(a) * r, 0, Math.sin(a) * r);
+    }
+    if (this.visiting) {
+      const g = this.planets.get(this.visiting)!;
+      const p = PLANETS.find((x) => x.id === this.visiting)!;
+      this.hero.root.position.set(g.position.x, g.position.y + p.radius * 0.55, g.position.z);
+    }
+  }
+}
+
 const WORLDS: Record<AdventureId, new (c: HTMLCanvasElement, h: HTMLElement, hero: HeroId, costume: CostumeId) => AdventureWorld> = {
   kosu: RunnerWorld,
   kule: TowerWorld,
@@ -1713,6 +2070,9 @@ const WORLDS: Record<AdventureId, new (c: HTMLCanvasElement, h: HTMLElement, her
   kelime: MazeWorld,
   koordinat: CoordWorld,
   molekul: MoleculeWorld,
+  kopru: BridgeWorld,
+  harita: TurkeyMapWorld,
+  gezegen: PlanetWorld,
 };
 
 export function createWorld(id: AdventureId, canvas: HTMLCanvasElement, host: HTMLElement, hero: HeroId, costume: CostumeId = 'yok'): AdventureWorld {

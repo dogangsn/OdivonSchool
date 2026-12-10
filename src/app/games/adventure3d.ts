@@ -4,6 +4,7 @@ import { TRUEFALSE_SETS, statementsForGame, trueFalseSetById, answerLabel } from
 import { CLOCK_PRESETS, ClockTime, clockPresetById, generateClockProblem } from './clock-game';
 import { FRACTION_PRESETS, Fraction, fractionLabel, fractionPresetById, generateFractionProblem } from './fraction-game';
 import { COORD_PRESETS, ENGLISH_WORD_SETS, MOLECULE_PRESETS, coordRounds, moleculeRounds, wordRounds } from './ortaokul-games';
+import { MAP_PRESETS, PLANET_PRESETS, SYLLABLE_SETS, mapRounds, planetRounds, syllableRounds } from './explore-games';
 
 /**
  * 3B Macera oyunları: the same learning content as Hız Turu, Doğru/Yanlış and
@@ -22,7 +23,10 @@ export type AdventureId =
   | 'lgs'
   | 'kelime'
   | 'koordinat'
-  | 'molekul';
+  | 'molekul'
+  | 'kopru'
+  | 'harita'
+  | 'gezegen';
 
 /** Adventures whose rounds come from the Firestore question pool (setId = category id). */
 export const POOL_ADVENTURES: AdventureId[] = ['labirent', 'lgs'];
@@ -130,6 +134,30 @@ export const ADVENTURES: AdventureDef[] = [
     howTo: 'Beyaz hidrojen, kırmızı oksijen, siyah karbon, mavi azot, yeşil klor. Modeldeki atomları say ve doğru cevabı seç.',
     rounds: 8,
   },
+  {
+    id: 'kopru',
+    title: 'Kelime Köprüsü',
+    emoji: '🌉',
+    pitch: 'Hece taşlarını doğru sıraya diz, köprüden karşıya geç!',
+    howTo: 'Nehirde hece taşları yüzüyor. Taşlar doğru sırayla dizilince hangi kelime olur? Doğru kelimeyi seç, köprü kurulsun.',
+    rounds: 8,
+  },
+  {
+    id: 'harita',
+    title: 'Harita Kaşifi',
+    emoji: '🗺️',
+    pitch: 'Kahramanın Türkiye haritasında uçuyor, bayrağı nereye dikti?',
+    howTo: 'Kahraman bir ilimize uçup bayrak diker. Haritaya bak: bayrak hangi bölgede ya da hangi ilde? Denizler yolunu bulmana yardım eder.',
+    rounds: 8,
+  },
+  {
+    id: 'gezegen',
+    title: 'Gezegen Turu',
+    emoji: '🪐',
+    pitch: 'Güneş sisteminde gezegenden gezegene zıpla!',
+    howTo: 'Kahraman bir gezegene konar. Rengine, büyüklüğüne ve Güneş\'e uzaklığına bakıp hangi gezegen olduğunu bul.',
+    rounds: 8,
+  },
 ];
 
 export function adventureById(id: string): AdventureDef | undefined {
@@ -227,7 +255,10 @@ export type RoundVisual =
   | { kind: 'cake'; parts: number; filled: number }
   | { kind: 'cakes'; left: Fraction; right: Fraction }
   | { kind: 'grid'; x: number; y: number }
-  | { kind: 'molecule'; id: string };
+  | { kind: 'molecule'; id: string }
+  | { kind: 'syllables'; parts: string[] }
+  | { kind: 'province'; name: string }
+  | { kind: 'planet'; id: string };
 
 /** What the hub needs to list a playable set. */
 export interface AdventureSet {
@@ -265,6 +296,36 @@ export function adventureSetsFor(adventure: AdventureId, grade: number): Adventu
         description: p.description,
         emoji: p.emoji,
         subject: 'Matematik',
+        grade: p.grades.length === 1 ? p.grades[0] : null,
+      }));
+    case 'kopru':
+      return SYLLABLE_SETS.filter((p) => p.grades.includes(grade)).map((p) => ({
+        adventure,
+        setId: p.id,
+        title: p.title,
+        description: p.description,
+        emoji: p.emoji,
+        subject: 'Türkçe',
+        grade: p.grades.length === 1 ? p.grades[0] : null,
+      }));
+    case 'harita':
+      return MAP_PRESETS.filter((p) => p.grades.includes(grade)).map((p) => ({
+        adventure,
+        setId: p.id,
+        title: p.title,
+        description: p.description,
+        emoji: p.emoji,
+        subject: grade <= 3 ? 'Hayat Bilgisi' : 'Sosyal Bilgiler',
+        grade: p.grades.length === 1 ? p.grades[0] : null,
+      }));
+    case 'gezegen':
+      return PLANET_PRESETS.filter((p) => p.grades.includes(grade)).map((p) => ({
+        adventure,
+        setId: p.id,
+        title: p.title,
+        description: p.description,
+        emoji: p.emoji,
+        subject: 'Fen Bilimleri',
         grade: p.grades.length === 1 ? p.grades[0] : null,
       }));
     case 'molekul':
@@ -435,6 +496,12 @@ export function roundsFor(adventure: AdventureId, setId: string, rng: () => numb
       return coordRounds(setId, n, rng);
     case 'molekul':
       return moleculeRounds(setId, n, rng);
+    case 'kopru':
+      return syllableRounds(setId, n, rng);
+    case 'harita':
+      return mapRounds(setId, n, rng);
+    case 'gezegen':
+      return planetRounds(setId, n, rng);
     case 'uzay':
       return runnerRounds(setId, n, rng);
     case 'pasta':
@@ -560,7 +627,7 @@ export function adventureStars(correct: number, total: number): 0 | 1 | 2 | 3 {
 // ------------------------------------------------------------------ Odivon Adası haritası
 
 /** The order of the regions on the Odivon Adası map. */
-export const MAP_ORDER: AdventureId[] = ['kosu', 'ada', 'kule', 'pasta', 'saat', 'uzay', 'kelime', 'koordinat', 'molekul'];
+export const MAP_ORDER: AdventureId[] = ['kosu', 'kopru', 'ada', 'kule', 'pasta', 'saat', 'harita', 'uzay', 'gezegen', 'kelime', 'koordinat', 'molekul'];
 export const BEST_STARS_KEY = 'odivon.advStars';
 
 export type BestStars = Partial<Record<AdventureId, number>>;
