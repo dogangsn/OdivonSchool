@@ -63,6 +63,12 @@ export const DATA_CATEGORIES: { cat: string; items: string; purpose: string; bas
     basis: 'Sözleşmenin ifası (md. 5/2-c)',
   },
   {
+    cat: 'Canlı destek',
+    items: 'Ad, e-posta (isteğe bağlı), mesajlar, yazılan sayfa, tarayıcı türü; IP adresi yalnızca hız sınırı ve engelleme için',
+    purpose: 'Destek talebini yanıtlamak, kötüye kullanımı önlemek',
+    basis: 'Üyede sözleşmenin ifası (md. 5/2-c); misafirde meşru menfaat (md. 5/2-f)',
+  },
+  {
     cat: 'Abonelik ve ödeme',
     items: 'Paket, dönem, ödeme durumu, sipariş numarası, fatura bilgisi. Kart bilgisi OdivonSchool’a ulaşmaz, PayTR tarafından işlenir',
     purpose: 'Satın alma, fatura, iade',
@@ -85,9 +91,10 @@ export const DATA_CATEGORIES: { cat: string; items: string; purpose: string; bas
 /** Hizmet sağlayıcılar (aktarım yapılan alıcı grupları, md. 8-9). */
 export const PROCESSORS: { name: string; what: string; where: string }[] = [
   { name: 'Google Firebase (Authentication, Firestore, Cloud Functions)', what: 'Hesap ve uygulama verisi', where: 'Yurt dışı (Google LLC / Google Ireland)' },
-  { name: 'Cloudflare, Inc.', what: 'Sitenin barındırılması, ödeme ve kitap servisleri (IP adresi, istek kayıtları)', where: 'Yurt dışı' },
+  { name: 'Cloudflare, Inc.', what: 'Sitenin barındırılması, ödeme, kitap ve canlı destek servisleri, robot doğrulaması (Turnstile) (IP adresi, istek kayıtları)', where: 'Yurt dışı' },
   { name: 'Google Analytics 4', what: 'Anonim kullanım istatistiği (yalnızca izinle)', where: 'Yurt dışı' },
   { name: 'Google Gemini API', what: 'Yapay zekâ özellikleri açıksa: soru metni veya fotoğrafı', where: 'Yurt dışı' },
+  { name: 'Telegram (yönetici bildirimi)', what: 'Canlı destekte yeni mesaj bildirimi: gönderen adı ve mesajın ilk 200 karakteri', where: 'Yurt dışı' },
   { name: 'PayTR Ödeme Hizmetleri A.Ş.', what: 'Kartla ödeme', where: 'Türkiye' },
   { name: 'YouTube (youtube-nocookie.com)', what: 'Ödev ve derslerde gömülü videolar', where: 'Yurt dışı' },
   { name: 'Tarayıcının ses tanıma servisi', what: 'Sesli okuma koçunda konuşmanın yazıya çevrilmesi (tarayıcı sağlayıcısı)', where: 'Tarayıcıya göre değişir' },
