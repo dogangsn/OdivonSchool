@@ -168,7 +168,8 @@ service cloud.firestore {
             .hasOnly(['displayName', 'gradeLevel', 'grade', 'gradeYear', 'preschoolAge', 'school', 'branch',
                       'lastNotifSeenAt', 'xp', 'streakDays', 'lastPlayedDate', 'badges',
                       'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt',
-                      'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar', 'schoolId', 'emailVerified']) &&
+                      'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar', 'schoolId', 'emailVerified',
+                      'homeItems']) &&
           // emailVerified only mirrors a real Auth verification (emailConfirmed stays admin-only).
           (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['emailVerified']) ||
             (request.resource.data.emailVerified == true && request.auth.token.email_verified == true)) &&
@@ -183,6 +184,8 @@ service cloud.firestore {
              request.resource.data.avatar.bg is string && request.resource.data.avatar.bg.size() <= 20 &&
              request.resource.data.avatar.f is string && request.resource.data.avatar.f.size() <= 20)) &&
           isValidProgress(request.resource.data, resource.data) &&
+          request.resource.data.get('homeItems', []) is list &&
+          request.resource.data.get('homeItems', []).size() <= 40 &&
           request.resource.data.get('lastSeenAt', 0) is int &&
           request.resource.data.get('gradeYear', 2000) is int &&
           request.resource.data.get('notifyPush', true) is bool &&

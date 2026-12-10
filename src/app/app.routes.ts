@@ -50,6 +50,10 @@ export const routes: Routes = [
     loadComponent: () => import('./features/games/speed-round/speed-round').then(m => m.SpeedRound),
   },
   {
+    path: 'oyunlar/kahraman-evi',
+    loadComponent: () => import('./features/games/adventure3d/hero-home').then(m => m.HeroHome),
+  },
+  {
     path: 'oyunlar/macera-adasi',
     loadComponent: () => import('./features/games/adventure3d/adventure-map').then(m => m.AdventureMap),
   },

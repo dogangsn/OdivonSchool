@@ -57,6 +57,8 @@ export interface AppUser {
   streakDays?: number;
   lastPlayedDate?: string; // YYYY-MM-DD (local)
   badges?: string[];
+  /** Kahraman Evi eşyaları (games/hero-home.ts). */
+  homeItems?: string[];
   /** Günlük hedef (soru) ve bugünkü ilerleme; see core/daily-goal.ts. */
   dailyGoal?: number;
   goalDay?: string; // YYYY-MM-DD (local)
