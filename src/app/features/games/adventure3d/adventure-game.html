@@ -1,6 +1,6 @@
 <div class="game-page adv-page" [attr.data-adv]="adv?.id">
   <div class="game-topbar">
-    <a [routerLink]="backLink" class="game-back">← Oyunlar</a>
+    <a [routerLink]="backLink()" class="game-back">← Geri</a>
     @if (phase() !== 'intro' && phase() !== 'done') {
       <div class="adv-bar" role="progressbar" [attr.aria-valuenow]="index()" [attr.aria-valuemax]="total()">
         <div [style.width.%]="progressPct()"></div>
@@ -16,7 +16,9 @@
     </div>
   </div>
 
-  @if (!adv || !set) {
+  @if (adv && set === undefined) {
+    <div class="game-stage"><div class="game-intro"><p>Yükleniyor…</p></div></div>
+  } @else if (!adv || !set) {
     <div class="game-stage">
       <div class="game-intro">
         <div class="intro-emoji">🤔</div>
@@ -34,9 +36,18 @@
         <a routerLink="/oyunlar" class="btn-play">Oyunlara Dön</a>
       </div>
     </div>
+  } @else if (phase() === 'empty') {
+    <div class="game-stage">
+      <div class="game-intro">
+        <div class="intro-emoji">🌱</div>
+        <h1>Bu konuda henüz yeterli soru yok</h1>
+        <p>Soru havuzu doldukça bu labirent de açılacak. Başka bir konu seçebilirsin.</p>
+        <a [routerLink]="backLink()" class="btn-play">Geri dön</a>
+      </div>
+    </div>
   } @else if (phase() === 'done') {
     @if (outcome(); as o) {
-      <app-game-result [outcome]="o" [reward]="reward()" [backLink]="backLink" (replay)="replay()" />
+      <app-game-result [outcome]="o" [reward]="reward()" [backLink]="backLink()" (replay)="replay()" />
     }
   } @else {
     <div class="adv-stage" #host>
@@ -53,6 +64,8 @@
             <span class="hud-pill">🏢 {{ floors() }} kat</span>
           } @else if (adv.id === 'kosu') {
             <span class="hud-pill">🪙 {{ correct() }}</span>
+          } @else if (adv.id === 'labirent') {
+            <span class="hud-pill">🚪 {{ correct() }}</span>
           } @else {
             <span class="hud-pill">🏝️ {{ correct() }}</span>
           }
@@ -75,10 +88,20 @@
           <h2>Kahramanını seç</h2>
           <div class="adv-heroes" role="radiogroup" aria-label="Kahraman">
             @for (h of heroes; track h.id) {
-              <button type="button" role="radio" [attr.aria-checked]="hero() === h.id" [class.on]="hero() === h.id" (click)="chooseHero(h.id)">
+              <button type="button" role="radio" [attr.aria-checked]="hero() === h.id" [class.on]="hero() === h.id" [class.locked]="!unlocked(h)" (click)="chooseHero(h)">
                 <span class="h-emoji">{{ h.emoji }}</span>
                 <strong>{{ h.name }}</strong>
-                <small>{{ h.tagline }}</small>
+                @if (unlocked(h)) { <small>{{ h.tagline }}</small> } @else { <small class="lock">🔒 {{ h.level }}. seviye</small> }
+              </button>
+            }
+          </div>
+          <h2>Kostüm</h2>
+          <div class="adv-costumes" role="radiogroup" aria-label="Kostüm">
+            @for (c of costumes; track c.id) {
+              <button type="button" role="radio" [attr.aria-checked]="costume() === c.id" [class.on]="costume() === c.id" [class.locked]="!unlocked(c)"
+                      [title]="unlocked(c) ? c.label : (c.premium ? c.label + ' · Pro' : c.label + ' · ' + c.level + '. seviye')" (click)="chooseCostume(c.id)">
+                <span>{{ unlocked(c) ? c.emoji : '🔒' }}</span>
+                <small>{{ c.label }}</small>
               </button>
             }
           </div>
@@ -125,7 +148,7 @@
         }
       </div>
       @if (adv.id !== 'kule') {
-        <p class="adv-tip">İpucu: Sahnedeki {{ adv.id === 'kosu' ? 'kapılara' : 'adalara' }} dokunarak da seçebilirsin.</p>
+        <p class="adv-tip">İpucu: Sahnedeki {{ adv.id === 'ada' ? 'adalara' : 'kapılara' }} dokunarak da seçebilirsin.</p>
       }
     }
   }

@@ -1,58 +1,100 @@
-import { Component, ElementRef, HostListener, OnDestroy, computed, effect, inject, signal, viewChild } from '@angular/core';
+import { Component, ElementRef, HostListener, OnDestroy, OnInit, computed, effect, inject, input, signal, viewChild } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
+import { toSignal } from '@angular/core/rxjs-interop';
+import { firstValueFrom, take } from 'rxjs';
 import { GameResult } from '../game-result/game-result';
 import { GameProgressService } from '../../../core/services/game-progress';
+import { AuthService } from '../../../core/services/auth';
+import { FirestoreService } from '../../../core/services/firestore';
+import { SeenQuestionsService } from '../../../core/services/seen-questions';
+import { isUnlocked } from '../../../core/avatar';
 import { GameMistake, GameOutcome, GameReward } from '../../../games/game-models';
+import { AssignmentRef } from '../../../models/classroom';
 import {
-  ADVENTURES,
-  AdventureId,
+  AdventureDef,
   AdventureRound,
+  AdventureSet,
+  COSTUMES,
+  COSTUME_STORAGE_KEY,
+  CostumeId,
   HERO_STORAGE_KEY,
   HEROES,
+  HeroDef,
   HeroId,
+  POOL_ADVENTURES,
   adventureById,
   adventurePoints,
   adventureSet,
   adventureStars,
+  costumeById,
   heroById,
+  poolRounds,
   roundsFor,
 } from '../../../games/adventure3d';
 import { setSoundEnabled, sfx, soundEnabled, speak, speechSupported } from '../../../games/sound';
 import { webglAvailable } from '../../animations3d/stage';
 import type { AdventureWorld } from './worlds3d';
 
-type Phase = 'intro' | 'playing' | 'busy' | 'learn' | 'finishing' | 'done';
+type Phase = 'intro' | 'playing' | 'busy' | 'learn' | 'finishing' | 'done' | 'empty';
 
-function storedHero(): HeroId {
+function stored(key: string): string | null {
   try {
-    return heroById(localStorage.getItem(HERO_STORAGE_KEY)).id;
+    return localStorage.getItem(key);
   } catch {
-    return HEROES[0].id;
+    return null;
   }
 }
 
-/** /oyun/macera/:game/:setId — Sayı Koşusu, Kule Ustası, Ada Atlama with a 3D hero. */
+function store(key: string, value: string) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    // Remembering the choice is optional.
+  }
+}
+
+/** /oyun/macera/:game/:setId — the 3B Macera games, also played as an ödev. */
 @Component({
   selector: 'app-adventure-game',
   imports: [RouterLink, GameResult],
   templateUrl: './adventure-game.html',
   styleUrl: './adventure-game.scss',
 })
-export class AdventureGame implements OnDestroy {
+export class AdventureGame implements OnInit, OnDestroy {
   private route = inject(ActivatedRoute);
   private progress = inject(GameProgressService);
+  private auth = inject(AuthService);
+  private firestoreSvc = inject(FirestoreService);
+  private seen = inject(SeenQuestionsService);
   private canvasRef = viewChild<ElementRef<HTMLCanvasElement>>('cv');
   private hostRef = viewChild<ElementRef<HTMLElement>>('host');
 
-  readonly adv = adventureById(this.route.snapshot.paramMap.get('game') ?? '');
-  readonly set = this.adv ? adventureSet(this.adv.id, this.route.snapshot.paramMap.get('setId') ?? '') : undefined;
-  readonly others = ADVENTURES.filter((a) => a.id !== this.adv?.id);
+  /** Set when embedded (ödev); otherwise taken from the route. */
+  adventureId = input('');
+  setId = input('');
+  assignment = input<AssignmentRef | null>(null);
+  backLink = input('/oyunlar');
+  preview = input(false);
+
   readonly heroes = HEROES;
+  readonly costumes = COSTUMES;
   readonly webgl = webglAvailable();
   readonly canSpeak = speechSupported();
-  readonly backLink = '/oyunlar';
 
-  hero = signal<HeroId>(storedHero());
+  private user = toSignal(this.auth.appUser$, { initialValue: null });
+  private advSig = computed<AdventureDef | undefined>(() => adventureById(this.adventureId() || (this.route.snapshot.paramMap.get('game') ?? '')));
+  private setIdSig = computed(() => this.setId() || (this.route.snapshot.paramMap.get('setId') ?? ''));
+  private setInfo = signal<AdventureSet | null | undefined>(undefined);
+
+  get adv(): AdventureDef | undefined {
+    return this.advSig();
+  }
+  get set(): AdventureSet | null | undefined {
+    return this.setInfo();
+  }
+
+  hero = signal<HeroId>(heroById(stored(HERO_STORAGE_KEY)).id);
+  costume = signal<CostumeId>(costumeById(stored(COSTUME_STORAGE_KEY)).id);
   heroDef = computed(() => heroById(this.hero()));
   phase = signal<Phase>('intro');
   loading = signal(true);
@@ -73,12 +115,20 @@ export class AdventureGame implements OnDestroy {
   /** Kule Ustası: floors built so far. */
   floors = computed(() => this.correct());
 
+  /** Teachers and admins can try every hero and costume. */
+  private allOpen = computed(() => {
+    const r = this.user()?.role;
+    return r === 'teacher' || r === 'admin';
+  });
+  unlocked = (item: HeroDef | { level: number; premium?: boolean }) => this.allOpen() || isUnlocked({ id: '', label: '', ...item }, this.user());
+
   private world: AdventureWorld | null = null;
   private creating = false;
   private mistakes: GameMistake[] = [];
   private maxCombo = 0;
   private startedAt = 0;
   private bubbleTimer: ReturnType<typeof setTimeout> | null = null;
+  private destroyed = false;
 
   constructor() {
     // (Re)create the 3D world whenever the canvas appears.
@@ -87,6 +137,37 @@ export class AdventureGame implements OnDestroy {
       const h = this.hostRef()?.nativeElement;
       if (c && h && !this.world && !this.creating && this.adv && this.webgl) void this.createWorld(c, h);
     });
+    // A locked hero or costume (e.g. after signing out) falls back to a free one.
+    effect(() => {
+      if (!this.unlocked(this.heroDef())) this.hero.set(HEROES[0].id);
+      if (!this.unlocked(costumeById(this.costume()))) this.costume.set('yok');
+    });
+  }
+
+  async ngOnInit() {
+    const adv = this.adv;
+    if (!adv) {
+      this.setInfo.set(null);
+      return;
+    }
+    if (!POOL_ADVENTURES.includes(adv.id)) {
+      this.setInfo.set(adventureSet(adv.id, this.setIdSig()) ?? null);
+      return;
+    }
+    const cat = await firstValueFrom(this.firestoreSvc.categoryById(this.setIdSig()).pipe(take(1))).catch(() => undefined);
+    this.setInfo.set(
+      cat
+        ? {
+            adventure: adv.id,
+            setId: cat.id,
+            title: cat.topic,
+            description: cat.subject,
+            emoji: '📚',
+            subject: cat.subject,
+            grade: cat.grades?.length === 1 ? cat.grades[0] : null,
+          }
+        : null
+    );
   }
 
   private async createWorld(canvas: HTMLCanvasElement, host: HTMLElement) {
@@ -94,27 +175,55 @@ export class AdventureGame implements OnDestroy {
     this.loading.set(true);
     try {
       const { createWorld } = await import('./worlds3d');
-      this.world = createWorld(this.adv!.id as AdventureId, canvas, host, this.hero());
+      if (this.destroyed) return;
+      this.world = createWorld(this.adv!.id, canvas, host, this.hero(), this.costume());
     } finally {
       this.creating = false;
       this.loading.set(false);
     }
   }
 
-  chooseHero(id: HeroId) {
-    this.hero.set(id);
-    try {
-      localStorage.setItem(HERO_STORAGE_KEY, id);
-    } catch {
-      // Remembering the hero is optional.
+  chooseHero(h: HeroDef) {
+    if (!this.unlocked(h)) {
+      this.say(`${h.name} ${h.level}. seviyede açılır`);
+      return;
     }
-    this.world?.setHero(id);
-    this.say(heroById(id).cheers[0]);
+    this.hero.set(h.id);
+    store(HERO_STORAGE_KEY, h.id);
+    this.world?.setHero(h.id);
+    this.say(h.cheers[0]);
   }
 
-  start() {
-    if (!this.adv || !this.set) return;
-    this.rounds.set(roundsFor(this.adv.id, this.set.setId));
+  chooseCostume(id: CostumeId) {
+    const c = costumeById(id);
+    if (!this.unlocked(c)) {
+      this.say(c.premium ? `${c.label} Pro üyelere özel` : `${c.label} ${c.level}. seviyede açılır`);
+      return;
+    }
+    this.costume.set(id);
+    store(COSTUME_STORAGE_KEY, id);
+    this.world?.setCostume(id);
+  }
+
+  async start() {
+    const adv = this.adv;
+    const set = this.set;
+    if (!adv || !set) return;
+    this.loading.set(true);
+    let rounds: AdventureRound[];
+    if (POOL_ADVENTURES.includes(adv.id)) {
+      const uid = (await firstValueFrom(this.auth.authState$.pipe(take(1))))?.uid ?? null;
+      const pick = await this.seen.pick(uid, set.setId, adv.rounds).catch(() => null);
+      rounds = poolRounds(pick?.questions ?? []);
+    } else {
+      rounds = roundsFor(adv.id, set.setId);
+    }
+    this.loading.set(false);
+    if (rounds.length < 3) {
+      this.phase.set('empty');
+      return;
+    }
+    this.rounds.set(rounds);
     this.index.set(0);
     this.correct.set(0);
     this.streak.set(0);
@@ -141,6 +250,7 @@ export class AdventureGame implements OnDestroy {
     this.phase.set('busy');
     this.picked.set(i);
     const ok = i === r.correct;
+    r.answeredRight = ok;
     if (ok) {
       this.score.update((s) => s + adventurePoints(this.streak()));
       this.correct.update((n) => n + 1);
@@ -174,7 +284,9 @@ export class AdventureGame implements OnDestroy {
   }
 
   private async finish() {
-    if (!this.adv || !this.set) return;
+    const adv = this.adv;
+    const set = this.set;
+    if (!adv || !set) return;
     this.phase.set('finishing');
     this.index.set(this.total());
     sfx.finish();
@@ -182,12 +294,14 @@ export class AdventureGame implements OnDestroy {
     this.say(stars === 3 ? 'Muhteşem, hepsini bildin!' : stars === 2 ? 'Çok iyi gidiyorsun!' : 'Bitirdin, tekrar dene!');
     await this.world?.celebrate();
     await new Promise((r) => setTimeout(r, 600));
+    if (this.destroyed) return;
     const outcome: GameOutcome = {
       gameType: 'adventure',
-      gameKey: `${this.adv.id}-${this.set.setId}`,
-      title: `${this.adv.title} · ${this.set.title}`,
-      subject: this.set.subject,
-      grade: this.set.grade,
+      gameKey: `${adv.id}-${set.setId}`,
+      title: `${adv.title} · ${set.title}`,
+      subject: set.subject,
+      grade: set.grade,
+      categoryId: POOL_ADVENTURES.includes(adv.id) ? set.setId : undefined,
       score: this.score(),
       stars,
       correct: this.correct(),
@@ -199,7 +313,16 @@ export class AdventureGame implements OnDestroy {
     this.disposeWorld();
     this.outcome.set(outcome);
     this.phase.set('done');
-    this.reward.set(await this.progress.complete(outcome));
+    this.reward.set(await this.progress.complete(outcome, this.assignment(), this.preview()));
+    if (POOL_ADVENTURES.includes(adv.id) && !this.preview()) {
+      const uid = (await firstValueFrom(this.auth.authState$.pipe(take(1))))?.uid ?? null;
+      void this.seen.record(
+        uid,
+        this.rounds()
+          .filter((r) => r.questionId)
+          .map((r) => ({ questionId: r.questionId!, categoryId: set.setId, correct: !!r.answeredRight }))
+      );
+    }
   }
 
   replay() {
@@ -256,6 +379,7 @@ export class AdventureGame implements OnDestroy {
   }
 
   ngOnDestroy() {
+    this.destroyed = true;
     this.phase.set('done');
     if (this.bubbleTimer) clearTimeout(this.bubbleTimer);
     this.disposeWorld();

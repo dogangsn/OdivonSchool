@@ -3,6 +3,9 @@
     @case ('speed') {
       <app-speed-round [presetId]="a.presetId ?? ''" [assignment]="ref" backLink="/panel" />
     }
+    @case ('adventure') {
+      <app-adventure-game [adventureId]="a.adventureId ?? ''" [setId]="a.presetId ?? ''" [assignment]="ref" backLink="/panel" />
+    }
     @case ('pool-quiz') {
       <app-quiz [categoryId]="a.categoryId ?? ''" [assignment]="ref" backLink="/panel" />
     }

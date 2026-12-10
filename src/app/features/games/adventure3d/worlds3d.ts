@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { AdventureId, AdventureRound, HeroId } from '../../../games/adventure3d';
+import { AdventureId, AdventureRound, CostumeId, HeroId } from '../../../games/adventure3d';
 import { Hero3D, Particles, addLights } from './heroes3d';
 
 /**
@@ -180,10 +180,10 @@ export abstract class AdventureWorld {
   protected pickables: THREE.Object3D[] = [];
   private tweens: Tween[] = [];
 
-  constructor(canvas: HTMLCanvasElement, host: HTMLElement, heroId: HeroId) {
+  constructor(canvas: HTMLCanvasElement, host: HTMLElement, heroId: HeroId, costume: CostumeId = 'yok') {
     this.stage = new GameStage(canvas, host);
     this.particles = new Particles(this.stage.scene);
-    this.hero = new Hero3D(heroId);
+    this.hero = new Hero3D(heroId, costume);
   }
 
   /** Builds the scene and starts the render loop (after subclass fields exist). */
@@ -210,11 +210,17 @@ export abstract class AdventureWorld {
     if (id === this.hero.id) return;
     const old = this.hero.root;
     const parent = old.parent ?? this.stage.scene;
-    this.hero = new Hero3D(id);
+    this.hero = new Hero3D(id, this.hero.costume);
     this.hero.root.position.copy(old.position);
     this.hero.root.rotation.copy(old.rotation);
     parent.remove(old);
     parent.add(this.hero.root);
+    this.hero.setPose('cheer');
+    this.after(0.9, () => this.hero.setPose(this.restPose()));
+  }
+
+  setCostume(c: CostumeId) {
+    this.hero.setCostume(c);
     this.hero.setPose('cheer');
     this.after(0.9, () => this.hero.setPose(this.restPose()));
   }
@@ -773,13 +779,190 @@ export class IslandWorld extends AdventureWorld {
   }
 }
 
-export function createWorld(id: AdventureId, canvas: HTMLCanvasElement, host: HTMLElement, hero: HeroId): AdventureWorld {
-  switch (id) {
-    case 'kosu':
-      return new RunnerWorld(canvas, host, hero).init();
-    case 'kule':
-      return new TowerWorld(canvas, host, hero).init();
-    case 'ada':
-      return new IslandWorld(canvas, host, hero).init();
+
+// ------------------------------------------------------------------ Labirent Kaçışı
+
+const ROOM = 9;
+const DOOR_X = [-2.7, 0, 2.7];
+const DOOR_COLORS = ['#fde68a', '#bae6fd', '#fbcfe8'];
+
+export class MazeWorld extends AdventureWorld {
+  private hedge = new THREE.MeshStandardMaterial({ color: 0x15803d, roughness: 0.9, flatShading: true });
+  private rooms: THREE.Group[] = [];
+  private doors: THREE.Group[] = [];
+  private z = 0;
+  private camZ = 0;
+
+  protected build() {
+    const s = this.stage.scene;
+    s.background = new THREE.Color(0xc7f9cc);
+    s.fog = new THREE.Fog(0xc7f9cc, 14, 40);
+    addLights(s, 14);
+    const ground = new THREE.Mesh(new THREE.PlaneGeometry(60, 400), new THREE.MeshStandardMaterial({ color: 0xa3e635 }));
+    ground.rotation.x = -Math.PI / 2;
+    ground.position.z = -150;
+    ground.receiveShadow = true;
+    s.add(ground);
+    this.addCorridor(0);
+    this.updateCamera(1);
   }
+
+  private wall(w: number, x: number, z: number, depth = 0.6): THREE.Mesh {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(w, 2.2, depth), this.hedge);
+    m.position.set(x, 1.1, z);
+    m.castShadow = m.receiveShadow = true;
+    return m;
+  }
+
+  /** Side hedges and a path from z0 forward one room. */
+  private addCorridor(z0: number) {
+    const g = new THREE.Group();
+    const path = new THREE.Mesh(new THREE.PlaneGeometry(8.4, ROOM), new THREE.MeshStandardMaterial({ color: 0xfde68a }));
+    path.rotation.x = -Math.PI / 2;
+    path.position.set(0, 0.01, z0 - ROOM / 2 + 1);
+    path.receiveShadow = true;
+    g.add(path);
+    g.add(this.wall(0.6, -4.5, z0 - ROOM / 2 + 1, ROOM));
+    g.add(this.wall(0.6, 4.5, z0 - ROOM / 2 + 1, ROOM));
+    // A few flowers on the hedges.
+    for (let i = 0; i < 4; i++) {
+      const f = new THREE.Mesh(new THREE.SphereGeometry(0.12, 8, 6), new THREE.MeshStandardMaterial({ color: [0xf472b6, 0xfacc15, 0xffffff, 0xa78bfa][i] }));
+      f.position.set(i % 2 ? 4.2 : -4.2, 1.4 + (i % 3) * 0.3, z0 - 1 - i * 1.6);
+      g.add(f);
+    }
+    this.stage.scene.add(g);
+    this.rooms.push(g);
+  }
+
+  protected placeHero() {
+    this.hero.root.position.set(0, 0, 0);
+    this.hero.root.rotation.y = Math.PI;
+    this.stage.scene.add(this.hero.root);
+  }
+
+  private updateCamera(k: number) {
+    this.camZ += (this.hero.root.position.z - this.camZ) * k;
+    this.stage.camera.position.set(0, 6.6, this.camZ + 4.2);
+    this.stage.camera.lookAt(0, 0, this.camZ - 4.2);
+  }
+
+  showRound(round: AdventureRound) {
+    const wallZ = this.z - ROOM + 2;
+    const g = new THREE.Group();
+    this.doors = [];
+    this.pickables = [];
+    // Front hedge with three doorways.
+    const gaps = DOOR_X.map((x) => [x - 0.85, x + 0.85]);
+    let from = -4.8;
+    for (const [a, b] of gaps) {
+      if (a > from) g.add(this.wall(a - from, (a + from) / 2, wallZ));
+      from = b;
+    }
+    g.add(this.wall(4.8 - from, (4.8 + from) / 2, wallZ));
+    round.options.forEach((text, i) => {
+      const door = new THREE.Group();
+      door.position.set(DOOR_X[i], 0, wallZ);
+      const panel = new THREE.Mesh(new THREE.BoxGeometry(1.7, 2.1, 0.2), new THREE.MeshStandardMaterial({ color: 0x92400e, roughness: 0.7 }));
+      panel.position.y = 1.05;
+      panel.castShadow = true;
+      door.add(panel);
+      const knob = new THREE.Mesh(new THREE.SphereGeometry(0.08, 8, 6), new THREE.MeshStandardMaterial({ color: 0xfacc15, metalness: 0.6 }));
+      knob.position.set(0.55, 1, 0.14);
+      door.add(knob);
+      const board = sign(text, 0.7, DOOR_COLORS[i], '#1e293b', 1.65);
+      board.position.set(0, 1.45, 0.13);
+      board.position.y -= 1.05;
+      panel.add(board);
+      door.userData['option'] = i;
+      door.userData['panel'] = panel;
+      this.doors.push(door);
+      this.pickables.push(door);
+      g.add(door);
+    });
+    this.stage.scene.add(g);
+    this.rooms.push(g);
+    this.addCorridor(wallZ);
+    // Drop rooms far behind.
+    while (this.rooms.length > 8) this.stage.scene.remove(this.rooms.shift()!);
+  }
+
+  private async walkTo(x: number, z: number, dur: number) {
+    const from = this.hero.root.position.clone();
+    this.hero.setPose('run');
+    if (Math.abs(x - from.x) + Math.abs(z - from.z) > 0.01) this.hero.root.rotation.y = Math.atan2(x - from.x, z - from.z);
+    await this.tween(dur, (p) => this.hero.root.position.set(from.x + (x - from.x) * p, 0, from.z + (z - from.z) * p));
+    this.hero.root.rotation.y = Math.PI;
+    this.hero.setPose('idle');
+  }
+
+  private async openDoor(i: number, color: number) {
+    const panel = this.doors[i].userData['panel'] as THREE.Mesh;
+    (panel.material as THREE.MeshStandardMaterial).color.set(color);
+    await this.tween(0.45, (p) => (panel.position.y = 1.05 + 2.4 * ease(p)));
+  }
+
+  async playAnswer(pick: number, correct: boolean, correctIndex: number) {
+    this.pickables = [];
+    const wallZ = this.z - ROOM + 2;
+    await this.walkTo(DOOR_X[pick], wallZ + 1.2, 0.7);
+    if (correct) {
+      await this.openDoor(pick, 0x22c55e);
+      this.particles.burst(new THREE.Vector3(DOOR_X[pick], 2, wallZ), CONFETTI, 26, 5);
+      this.hero.setPose('cheer');
+      await this.wait(0.7);
+    } else {
+      const panel = this.doors[pick].userData['panel'] as THREE.Mesh;
+      (panel.material as THREE.MeshStandardMaterial).color.set(0xef4444);
+      this.hero.setPose('fall');
+      const x0 = this.doors[pick].position.x;
+      await this.tween(0.5, (p) => (this.doors[pick].position.x = x0 + Math.sin(p * Math.PI * 6) * 0.08 * (1 - p)));
+      this.hero.setPose('sad');
+      await this.wait(0.4);
+      await this.walkTo(DOOR_X[correctIndex], wallZ + 1.2, 0.5);
+      await this.openDoor(correctIndex, 0x22c55e);
+    }
+    const door = correct ? pick : correctIndex;
+    await this.walkTo(DOOR_X[door], wallZ - 1, 0.45);
+    this.z = wallZ - 3;
+    await this.walkTo(0, this.z, 0.5);
+  }
+
+  async celebrate() {
+    // Treasure chest at the exit.
+    const chest = new THREE.Group();
+    const wood = new THREE.MeshStandardMaterial({ color: 0x92400e });
+    const gold = new THREE.MeshStandardMaterial({ color: 0xfacc15, metalness: 0.6, roughness: 0.3, emissive: 0xb45309, emissiveIntensity: 0.3 });
+    const box = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.6, 0.8), wood);
+    box.position.y = 0.3;
+    const lid = new THREE.Group();
+    lid.position.set(0, 0.6, -0.4);
+    const lidM = new THREE.Mesh(new THREE.BoxGeometry(1.2, 0.25, 0.8), wood);
+    lidM.position.set(0, 0.12, 0.4);
+    lid.add(lidM);
+    const coins = new THREE.Mesh(new THREE.SphereGeometry(0.42, 16, 8, 0, Math.PI * 2, 0, Math.PI / 2), gold);
+    coins.position.y = 0.55;
+    coins.scale.set(1.2, 0.5, 0.8);
+    chest.add(box, lid, coins);
+    chest.position.set(0, 0, this.z - 2.5);
+    this.stage.scene.add(chest);
+    await this.tween(0.6, (p) => (lid.rotation.x = -1.6 * ease(p)));
+    this.particles.burst(new THREE.Vector3(0, 1.2, this.z - 2.5), [0xfacc15, 0xfde047, 0xf59e0b], 50, 6);
+    this.hero.setPose('cheer');
+    await this.wait(1);
+  }
+
+  protected tick(dt: number) {
+    this.updateCamera(Math.min(1, dt * 3));
+  }
+}
+
+const WORLDS: Record<AdventureId, new (c: HTMLCanvasElement, h: HTMLElement, hero: HeroId, costume: CostumeId) => AdventureWorld> = {
+  kosu: RunnerWorld,
+  kule: TowerWorld,
+  ada: IslandWorld,
+  labirent: MazeWorld,
+};
+
+export function createWorld(id: AdventureId, canvas: HTMLCanvasElement, host: HTMLElement, hero: HeroId, costume: CostumeId = 'yok'): AdventureWorld {
+  return new WORLDS[id](canvas, host, hero, costume).init();
 }

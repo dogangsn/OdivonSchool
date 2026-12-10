@@ -351,12 +351,13 @@
   background: linear-gradient(135deg, #6366f1, #22d3ee);
   &[data-adv='kule'] { background: linear-gradient(135deg, #f97316, #facc15); }
   &[data-adv='ada'] { background: linear-gradient(135deg, #0ea5e9, #22c55e); }
+  &[data-adv='labirent'] { background: linear-gradient(135deg, #16a34a, #65a30d); }
 }
 .adv-card-head { display: flex; gap: 12px; align-items: center; }
 .adv-card-head strong { display: block; font-size: 1.25rem; }
 .adv-card-head small { opacity: 0.92; }
 .adv-card-emoji { font-size: 2.6rem; line-height: 1; filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.2)); }
-.adv-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.adv-chips { display: flex; flex-wrap: wrap; gap: 6px; max-height: 230px; overflow-y: auto; }
 .adv-chips a {
   background: rgba(255, 255, 255, 0.92); color: #0f172a; text-decoration: none; font-weight: 700; font-size: 0.85rem;
   padding: 6px 10px; border-radius: 999px; transition: transform 0.15s;

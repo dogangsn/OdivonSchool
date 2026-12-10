@@ -5,6 +5,7 @@ import { catchError, map, of } from 'rxjs';
 import { ClassroomService } from '../../../core/services/classroom';
 import { AssignmentRef } from '../../../models/classroom';
 import { SpeedRound } from '../../games/speed-round/speed-round';
+import { AdventureGame } from '../../games/adventure3d/adventure-game';
 import { Quiz } from '../../games/quiz/quiz';
 import { MemoryMatch } from '../../games/memory-match/memory-match';
 import { ExamPlay } from '../exam-play/exam-play';
@@ -15,7 +16,7 @@ import { assignmentMatchSet, quizItemsToQuestions } from '../../../games/teacher
 /** /odev/:classId/:assignmentId — plays an assignment with the matching game. */
 @Component({
   selector: 'app-assignment-play',
-  imports: [RouterLink, SpeedRound, Quiz, MemoryMatch, ExamPlay, WrittenPlay, VideoPlay],
+  imports: [RouterLink, SpeedRound, AdventureGame, Quiz, MemoryMatch, ExamPlay, WrittenPlay, VideoPlay],
   templateUrl: './assignment-play.html',
 })
 export class AssignmentPlay {

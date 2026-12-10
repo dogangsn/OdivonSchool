@@ -73,6 +73,15 @@
 .adv-heroes button.on { border-color: #6366f1; background: #eef2ff; }
 .adv-heroes .h-emoji { font-size: 2rem; line-height: 1; }
 .adv-heroes small { font-size: 0.72rem; color: #64748b; line-height: 1.2; }
+.adv-heroes button.locked, .adv-costumes button.locked { opacity: 0.55; filter: grayscale(0.7); }
+.adv-heroes .lock { color: #b45309; font-weight: 700; }
+.adv-costumes { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin-bottom: 14px; }
+.adv-costumes button {
+  border: 2px solid #e2e8f0; background: #fff; border-radius: 12px; padding: 4px 8px; cursor: pointer; font-family: inherit;
+  display: flex; align-items: center; gap: 4px; font-size: 0.8rem;
+}
+.adv-costumes button span { font-size: 1.1rem; }
+.adv-costumes button.on { border-color: #6366f1; background: #eef2ff; }
 
 .adv-learn {
   position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);

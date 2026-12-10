@@ -53,7 +53,7 @@ export interface TeacherContent {
   updatedAt: number;
 }
 
-export type AssignmentKind = 'custom-quiz' | 'custom-match' | 'pool-quiz' | 'speed' | 'exam' | 'written' | 'video';
+export type AssignmentKind = 'custom-quiz' | 'custom-match' | 'pool-quiz' | 'speed' | 'exam' | 'written' | 'video' | 'adventure';
 
 /** kind 'written': one open-ended question and its points. */
 export interface WrittenPrompt {
@@ -93,6 +93,8 @@ export interface Assignment {
   pairs?: MatchPair[];
   categoryId?: string;
   presetId?: string;
+  /** kind 'adventure': which 3B Macera game; the set id is in presetId. */
+  adventureId?: 'kosu' | 'kule' | 'ada' | 'labirent';
   /** kind 'exam': questions without answers (the key lives in examKey/key). */
   examQuestions?: ExamQuestion[];
   questionCount?: number;
@@ -145,6 +147,7 @@ export const KIND_LABELS: Record<AssignmentKind, string> = {
   exam: 'Sınav',
   written: 'Yazılı cevap',
   video: 'Video ödevi',
+  adventure: '3B Macera',
 };
 
 export const SUBJECTS = [

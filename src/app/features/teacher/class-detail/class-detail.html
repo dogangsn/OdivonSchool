@@ -332,6 +332,14 @@
               <p class="pick-empty">Bu sınıf seviyesi için konu bulunamadı.</p>
             }
           }
+          @case ('adventure') {
+            @for (s of adventureChoices(); track s.key) {
+              <button type="button" [class.selected]="selectedRef() === s.key" (click)="chooseRef(s.key, s.label)">
+                <strong>{{ s.emoji }} {{ s.title }}</strong>
+                <small>{{ s.gameTitle }} · {{ s.subject }}{{ s.grade ? ' · ' + s.grade + '. sınıf' : '' }}</small>
+              </button>
+            }
+          }
           @case ('speed') {
             @for (p of presetsForClass(); track p.id) {
               <button type="button" [class.selected]="selectedRef() === p.id" (click)="chooseRef(p.id, 'Hız Turu: ' + p.title)">

@@ -75,7 +75,15 @@ export class GamesHub {
   /** 3B Macera: each adventure with the sets it can be played with for this sınıf. */
   readonly heroesLine = HEROES.map((h) => `${h.emoji} ${h.name}`).join(', ');
   adventures = computed(() =>
-    ADVENTURES.map((a) => ({ ...a, sets: adventureSetsFor(a.id, this.gameGrade()) })).filter((a) => a.sets.length)
+    ADVENTURES.map((a) => ({
+      ...a,
+      sets:
+        a.id === 'labirent'
+          ? this.quizGroups()
+              .flatMap((g) => g.categories)
+              .map((c) => ({ setId: c.id, title: c.topic, emoji: '📚', subject: c.subject }))
+          : adventureSetsFor(a.id, this.gameGrade()),
+    })).filter((a) => a.sets.length)
   );
 
   /** Dikkat Radarı + Dinle ve Uygula. */

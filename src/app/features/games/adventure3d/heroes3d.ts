@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { HeroId } from '../../../games/adventure3d';
+import { CostumeId, HeroId } from '../../../games/adventure3d';
 
 /**
  * Original Odivon heroes built from simple shapes (no model files to load),
@@ -49,6 +49,11 @@ interface Rig {
   eyes: THREE.Group[];
   tail?: THREE.Object3D;
   extra?: THREE.Object3D; // antenna / ears that wiggle
+  /** Costume anchors: top of the head (head space), back of the body and shoulder height (body space). */
+  hatY: number;
+  backZ: number;
+  shoulderY: number;
+  wings?: THREE.Object3D[];
 }
 
 const WHITE = () => mat(0xffffff, { roughness: 0.3 });
@@ -99,7 +104,7 @@ function buildOdi(): Rig {
   const legL = limb(legGeo, mat(0x1d4ed8), 0.5, -0.2, -0.45);
   const legR = limb(legGeo, mat(0x1d4ed8), 0.5, 0.2, -0.45);
   body.add(legL, legR);
-  return { root, body, head, armL, armR, legL, legR, eyes, extra: antenna };
+  return { root, body, head, armL, armR, legL, legR, eyes, extra: antenna, hatY: 0.42, backZ: -0.44, shoulderY: 0.3 };
 }
 
 function buildFistik(): Rig {
@@ -155,7 +160,7 @@ function buildFistik(): Rig {
     tail.add(s);
   }
   body.add(tail);
-  return { root, body, head, armL, armR, legL, legR, eyes, tail, extra: ears };
+  return { root, body, head, armL, armR, legL, legR, eyes, tail, extra: ears, hatY: 0.4, backZ: -0.42, shoulderY: 0.3 };
 }
 
 function buildPamuk(): Rig {
@@ -205,7 +210,7 @@ function buildPamuk(): Rig {
   armL.position.y = armR.position.y = -0.3;
   const tail = mesh(new THREE.SphereGeometry(0.14, 12, 10), wool, 0, 0.1, -0.5);
   body.add(tail);
-  return { root, body, head, armL, armR, legL, legR, eyes, tail, extra: ears };
+  return { root, body, head, armL, armR, legL, legR, eyes, tail, extra: ears, hatY: 0.46, backZ: -0.55, shoulderY: 0.32 };
 }
 
 function buildKurbi(): Rig {
@@ -255,10 +260,306 @@ function buildKurbi(): Rig {
     l.add(foot);
   });
   body.add(legL, legR);
-  return { root, body, head, armL, armR, legL, legR, eyes };
+  return { root, body, head, armL, armR, legL, legR, eyes, hatY: 0.52, backZ: -0.5, shoulderY: 0.15 };
 }
 
-const BUILDERS: Record<HeroId, () => Rig> = { odi: buildOdi, fistik: buildFistik, pamuk: buildPamuk, kurbi: buildKurbi };
+function buildTospi(): Rig {
+  const skin = mat(0x84cc16);
+  const shellM = mat(0x15803d, { flatShading: true });
+  const rim = mat(0xfacc15);
+  const root = new THREE.Group();
+  const body = new THREE.Group();
+  body.position.y = 0.75;
+  root.add(body);
+  const belly = mesh(new THREE.SphereGeometry(0.42, 20, 14), mat(0xfef08a));
+  belly.scale.set(1, 1.05, 0.8);
+  body.add(belly);
+  const shell = mesh(new THREE.SphereGeometry(0.55, 10, 8, 0, Math.PI * 2, 0, Math.PI / 2), shellM, 0, -0.1, -0.12);
+  shell.rotation.x = -Math.PI / 2.4;
+  shell.scale.set(1, 1, 0.9);
+  body.add(shell);
+  const band = mesh(new THREE.TorusGeometry(0.5, 0.05, 8, 24), rim, 0, -0.06, -0.12);
+  band.rotation.x = Math.PI / 2 - Math.PI / 2.4;
+  body.add(band);
+  const head = new THREE.Group();
+  head.position.set(0, 0.6, 0.05);
+  body.add(head);
+  head.add(mesh(new THREE.SphereGeometry(0.36, 20, 16), skin));
+  const eyes = [-0.13, 0.13].map((x) => {
+    const e = eye(WHITE(), DARK(), x, 0.06, 0.28, 0.1);
+    head.add(e);
+    return e;
+  });
+  const smile = mesh(new THREE.TorusGeometry(0.12, 0.02, 6, 16, Math.PI), DARK(), 0, -0.1, 0.32);
+  smile.rotation.z = Math.PI;
+  head.add(smile);
+  const limbGeo = new THREE.CapsuleGeometry(0.11, 0.2, 4, 10);
+  const armL = limb(limbGeo, skin, 0.38, -0.42, 0.12, 0.05);
+  const armR = limb(limbGeo, skin, 0.38, 0.42, 0.12, 0.05);
+  const legL = limb(limbGeo, skin, 0.38, -0.2, -0.35);
+  const legR = limb(limbGeo, skin, 0.38, 0.2, -0.35);
+  body.add(armL, armR, legL, legR);
+  return { root, body, head, armL, armR, legL, legR, eyes, hatY: 0.36, backZ: -0.62, shoulderY: 0.25 };
+}
+
+function buildPonpon(): Rig {
+  const black = mat(0x1e293b);
+  const white = mat(0xffffff);
+  const orange = mat(0xf97316);
+  const root = new THREE.Group();
+  const body = new THREE.Group();
+  body.position.y = 0.85;
+  root.add(body);
+  const torso = mesh(new THREE.SphereGeometry(0.5, 24, 18), black);
+  torso.scale.set(0.9, 1.15, 0.85);
+  body.add(torso);
+  const front = mesh(new THREE.SphereGeometry(0.4, 20, 16), white, 0, -0.05, 0.16);
+  front.scale.set(0.85, 1.1, 0.75);
+  body.add(front);
+  const head = new THREE.Group();
+  head.position.y = 0.62;
+  body.add(head);
+  head.add(mesh(new THREE.SphereGeometry(0.34, 20, 16), black));
+  const face = mesh(new THREE.SphereGeometry(0.26, 16, 12), white, 0, -0.03, 0.14);
+  face.scale.set(1.1, 0.9, 0.8);
+  head.add(face);
+  const beak = mesh(new THREE.ConeGeometry(0.08, 0.2, 10), orange, 0, -0.06, 0.38);
+  beak.rotation.x = Math.PI / 2;
+  head.add(beak);
+  const eyes = [-0.11, 0.11].map((x) => {
+    const e = eye(WHITE(), DARK(), x, 0.06, 0.29, 0.07);
+    head.add(e);
+    return e;
+  });
+  const flipper = new THREE.BoxGeometry(0.1, 0.5, 0.22);
+  const armL = limb(flipper, black, 0.5, -0.46, 0.2);
+  const armR = limb(flipper, black, 0.5, 0.46, 0.2);
+  const footGeo = new THREE.BoxGeometry(0.2, 0.08, 0.3);
+  const legL = limb(footGeo, orange, 0.5, -0.18, -0.42);
+  const legR = limb(footGeo, orange, 0.5, 0.18, -0.42);
+  [legL, legR].forEach((l) => (l.children[0].position.set(0, -0.3, 0.08)));
+  body.add(armL, armR, legL, legR);
+  return { root, body, head, armL, armR, legL, legR, eyes, hatY: 0.33, backZ: -0.44, shoulderY: 0.3 };
+}
+
+function buildBilge(): Rig {
+  const brown = mat(0x92400e);
+  const tan = mat(0xfde68a);
+  const amber = mat(0xf59e0b);
+  const root = new THREE.Group();
+  const body = new THREE.Group();
+  body.position.y = 0.85;
+  root.add(body);
+  const torso = mesh(new THREE.SphereGeometry(0.5, 24, 18), brown);
+  torso.scale.set(1, 1.1, 0.9);
+  body.add(torso);
+  const chest = mesh(new THREE.SphereGeometry(0.34, 20, 14), tan, 0, -0.08, 0.22);
+  chest.scale.set(1, 1.15, 0.6);
+  body.add(chest);
+  const head = new THREE.Group();
+  head.position.y = 0.6;
+  body.add(head);
+  const skull = mesh(new THREE.SphereGeometry(0.42, 24, 18), brown);
+  skull.scale.set(1.15, 0.95, 1);
+  head.add(skull);
+  const ears = new THREE.Group();
+  [-1, 1].forEach((side) => {
+    const tuft = mesh(new THREE.ConeGeometry(0.1, 0.3, 8), brown, side * 0.3, 0.38, 0);
+    tuft.rotation.z = -side * 0.4;
+    ears.add(tuft);
+  });
+  head.add(ears);
+  const eyes = [-0.17, 0.17].map((x) => {
+    const disc = mesh(new THREE.CircleGeometry(0.17, 20), tan, x, 0.03, 0.39);
+    head.add(disc);
+    const e = eye(WHITE(), mat(0x0f172a), x, 0.03, 0.36, 0.12);
+    head.add(e);
+    return e;
+  });
+  const beak = mesh(new THREE.ConeGeometry(0.06, 0.16, 8), amber, 0, -0.12, 0.42);
+  beak.rotation.x = Math.PI / 2 + 0.4;
+  head.add(beak);
+  const wingGeo = new THREE.SphereGeometry(0.22, 12, 10);
+  const armL = limb(wingGeo, brown, 0.5, -0.5, 0.25);
+  const armR = limb(wingGeo, brown, 0.5, 0.5, 0.25);
+  [armL, armR].forEach((a) => a.children[0].scale.set(0.45, 1.3, 0.9));
+  const legGeo = new THREE.CylinderGeometry(0.05, 0.05, 0.3, 6);
+  const legL = limb(legGeo, amber, 0.35, -0.18, -0.48);
+  const legR = limb(legGeo, amber, 0.35, 0.18, -0.48);
+  body.add(armL, armR, legL, legR);
+  return { root, body, head, armL, armR, legL, legR, eyes, extra: ears, hatY: 0.4, backZ: -0.48, shoulderY: 0.3 };
+}
+
+function buildAlev(): Rig {
+  const red = mat(0xef4444);
+  const cream = mat(0xfed7aa);
+  const horn = mat(0xfef3c7);
+  const wingM = mat(0xf97316, { side: THREE.DoubleSide });
+  const root = new THREE.Group();
+  const body = new THREE.Group();
+  body.position.y = 0.85;
+  root.add(body);
+  const torso = mesh(new THREE.SphereGeometry(0.46, 24, 18), red);
+  torso.scale.set(1, 1.1, 0.95);
+  body.add(torso);
+  const belly = mesh(new THREE.SphereGeometry(0.32, 20, 14), cream, 0, -0.06, 0.22);
+  belly.scale.set(1, 1.2, 0.6);
+  body.add(belly);
+  const head = new THREE.Group();
+  head.position.y = 0.66;
+  body.add(head);
+  head.add(mesh(new THREE.SphereGeometry(0.4, 24, 18), red));
+  const snout = mesh(new THREE.SphereGeometry(0.22, 16, 12), cream, 0, -0.1, 0.3);
+  snout.scale.set(1.2, 0.8, 1);
+  head.add(snout);
+  const ears = new THREE.Group();
+  [-1, 1].forEach((side) => {
+    const h = mesh(new THREE.ConeGeometry(0.07, 0.3, 8), horn, side * 0.2, 0.4, -0.05);
+    h.rotation.z = -side * 0.35;
+    ears.add(h);
+  });
+  head.add(ears);
+  const eyes = [-0.16, 0.16].map((x) => {
+    const e = eye(WHITE(), DARK(), x, 0.1, 0.3, 0.1);
+    head.add(e);
+    return e;
+  });
+  const armGeo = new THREE.CapsuleGeometry(0.09, 0.25, 4, 10);
+  const armL = limb(armGeo, red, 0.42, -0.45, 0.15, 0.1);
+  const armR = limb(armGeo, red, 0.42, 0.45, 0.15, 0.1);
+  const legGeo = new THREE.CapsuleGeometry(0.12, 0.2, 4, 10);
+  const legL = limb(legGeo, red, 0.38, -0.2, -0.42);
+  const legR = limb(legGeo, red, 0.38, 0.2, -0.42);
+  body.add(armL, armR, legL, legR);
+  const tail = new THREE.Group();
+  tail.position.set(0, -0.3, -0.4);
+  for (let i = 0; i < 5; i++) tail.add(mesh(new THREE.SphereGeometry(0.16 - i * 0.025, 12, 10), red, 0, -i * 0.04, -i * 0.17));
+  tail.add(mesh(new THREE.ConeGeometry(0.1, 0.2, 4), horn, 0, -0.2, -0.9));
+  body.add(tail);
+  const wings = [-1, 1].map((side) => {
+    const w = new THREE.Group();
+    w.position.set(side * 0.2, 0.25, -0.38);
+    const shape = new THREE.Shape();
+    shape.moveTo(0, 0);
+    shape.lineTo(side * 0.7, 0.35);
+    shape.lineTo(side * 0.6, -0.05);
+    shape.lineTo(side * 0.45, 0.05);
+    shape.lineTo(side * 0.3, -0.15);
+    shape.lineTo(0, 0);
+    const m = mesh(new THREE.ShapeGeometry(shape), wingM);
+    w.add(m);
+    body.add(w);
+    return w;
+  });
+  return { root, body, head, armL, armR, legL, legR, eyes, tail, extra: ears, wings, hatY: 0.4, backZ: -0.44, shoulderY: 0.3 };
+}
+
+/** Puts a costume on a rig. */
+function dress(rig: Rig, costume: CostumeId): THREE.Object3D | null {
+  switch (costume) {
+    case 'sapka': {
+      const g = new THREE.Group();
+      const cone = mesh(new THREE.ConeGeometry(0.18, 0.42, 16), mat(0xec4899), 0, 0.2, 0);
+      g.add(cone);
+      [0.06, 0.18].forEach((y, i) => g.add(mesh(new THREE.TorusGeometry(0.16 - y * 0.55, 0.02, 6, 20), mat(i ? 0xfacc15 : 0x22d3ee), 0, y, 0)));
+      (g.children.slice(1) as THREE.Mesh[]).forEach((t) => (t.rotation.x = Math.PI / 2));
+      g.add(mesh(new THREE.SphereGeometry(0.06, 10, 8), mat(0xfacc15), 0, 0.43, 0));
+      g.position.set(0.06, rig.hatY - 0.04, 0);
+      g.rotation.z = -0.2;
+      rig.head.add(g);
+      return g;
+    }
+    case 'gozluk': {
+      const g = new THREE.Group();
+      const frame = mat(0x1e293b, { metalness: 0.4 });
+      for (const e of rig.eyes) {
+        const p = new THREE.Vector3();
+        e.getWorldPosition(p);
+        rig.head.worldToLocal(p);
+        const ring = mesh(new THREE.TorusGeometry(0.12, 0.022, 8, 20), frame, p.x, p.y, p.z + 0.1);
+        g.add(ring);
+      }
+      if (g.children.length === 2) {
+        const [a, b] = g.children;
+        const bridge = mesh(new THREE.CylinderGeometry(0.015, 0.015, Math.abs(b.position.x - a.position.x) - 0.24, 6), frame, (a.position.x + b.position.x) / 2, a.position.y, a.position.z);
+        bridge.rotation.z = Math.PI / 2;
+        g.add(bridge);
+      }
+      rig.head.add(g);
+      return g;
+    }
+    case 'pelerin': {
+      const g = new THREE.Group();
+      g.position.set(0, rig.shoulderY + 0.05, rig.backZ);
+      const cape = mesh(new THREE.PlaneGeometry(0.8, 0.95, 1, 6), mat(0xdc2626, { side: THREE.DoubleSide }), 0, -0.47, -0.02);
+      g.add(cape);
+      g.add(mesh(new THREE.SphereGeometry(0.06, 10, 8), mat(0xfacc15), 0, 0, 0.04));
+      g.rotation.x = 0.2;
+      g.userData['cape'] = true;
+      rig.body.add(g);
+      return g;
+    }
+    case 'kep': {
+      const g = new THREE.Group();
+      g.add(mesh(new THREE.CylinderGeometry(0.2, 0.22, 0.12, 16), mat(0x1e293b), 0, 0.04, 0));
+      const board = mesh(new THREE.BoxGeometry(0.56, 0.03, 0.56), mat(0x1e293b), 0, 0.12, 0);
+      board.rotation.y = Math.PI / 4;
+      g.add(board);
+      g.add(mesh(new THREE.CylinderGeometry(0.01, 0.01, 0.22, 6), mat(0xfacc15), 0.2, 0.02, 0.2));
+      g.add(mesh(new THREE.SphereGeometry(0.035, 8, 6), mat(0xfacc15), 0.2, -0.1, 0.2));
+      g.position.y = rig.hatY - 0.02;
+      rig.head.add(g);
+      return g;
+    }
+    case 'canta': {
+      const g = new THREE.Group();
+      g.add(mesh(new THREE.BoxGeometry(0.5, 0.55, 0.22), mat(0x2563eb), 0, 0, 0));
+      g.add(mesh(new THREE.BoxGeometry(0.4, 0.2, 0.08), mat(0x60a5fa), 0, -0.1, -0.14));
+      g.add(mesh(new THREE.SphereGeometry(0.04, 8, 6), mat(0xfacc15), 0, 0.12, -0.12));
+      g.position.set(0, rig.shoulderY - 0.25, rig.backZ - 0.08);
+      rig.body.add(g);
+      return g;
+    }
+    case 'tac': {
+      const g = new THREE.Group();
+      const gold = mat(0xfacc15, { metalness: 0.6, roughness: 0.3, emissive: 0xb45309, emissiveIntensity: 0.15 });
+      g.add(mesh(new THREE.CylinderGeometry(0.2, 0.2, 0.12, 20, 1, true), gold));
+      for (let i = 0; i < 5; i++) {
+        const a = (i / 5) * Math.PI * 2;
+        g.add(mesh(new THREE.ConeGeometry(0.05, 0.14, 6), gold, Math.sin(a) * 0.2, 0.12, Math.cos(a) * 0.2));
+      }
+      g.add(mesh(new THREE.SphereGeometry(0.04, 8, 6), mat(0xef4444), 0, 0.02, 0.2));
+      g.position.y = rig.hatY + 0.02;
+      rig.head.add(g);
+      return g;
+    }
+    case 'astronot': {
+      const g = new THREE.Group();
+      const glass = new THREE.MeshStandardMaterial({ color: 0xbae6fd, transparent: true, opacity: 0.28, roughness: 0.05, metalness: 0.2 });
+      const helmet = mesh(new THREE.SphereGeometry(rig.hatY + 0.2, 24, 18), glass, 0, 0, 0);
+      helmet.castShadow = false;
+      g.add(helmet);
+      const ring = mesh(new THREE.TorusGeometry(rig.hatY + 0.05, 0.05, 8, 24), mat(0xe2e8f0), 0, -rig.hatY + 0.02, 0);
+      ring.rotation.x = Math.PI / 2;
+      g.add(ring);
+      rig.head.add(g);
+      return g;
+    }
+    default:
+      return null;
+  }
+}
+
+const BUILDERS: Record<HeroId, () => Rig> = {
+  odi: buildOdi,
+  fistik: buildFistik,
+  pamuk: buildPamuk,
+  kurbi: buildKurbi,
+  tospi: buildTospi,
+  ponpon: buildPonpon,
+  bilge: buildBilge,
+  alev: buildAlev,
+};
 
 /** An animated hero. Add `hero.root` to a scene and call `update(dt)` every frame. */
 export class Hero3D {
@@ -270,10 +571,25 @@ export class Hero3D {
   private nextBlink = 2 + Math.random() * 2;
   private baseBodyY: number;
 
-  constructor(readonly id: HeroId) {
+  private costumeObj: THREE.Object3D | null = null;
+
+  constructor(
+    readonly id: HeroId,
+    public costume: CostumeId = 'yok'
+  ) {
     this.rig = BUILDERS[id]();
     this.root = this.rig.root;
     this.baseBodyY = this.rig.body.position.y;
+    this.root.updateMatrixWorld(true);
+    this.costumeObj = dress(this.rig, costume);
+  }
+
+  setCostume(c: CostumeId) {
+    if (c === this.costume) return;
+    this.costumeObj?.parent?.remove(this.costumeObj);
+    this.costume = c;
+    this.root.updateMatrixWorld(true);
+    this.costumeObj = dress(this.rig, c);
   }
 
   get currentPose(): HeroPose {
@@ -360,6 +676,9 @@ export class Hero3D {
 
     if (tail) tail.rotation.x = Math.sin(t * (this.pose === 'run' ? 10 : 3)) * 0.18;
     if (extra) extra.rotation.z = Math.sin(t * 4) * 0.08;
+    const flap = this.pose === 'run' || this.pose === 'jump' || this.pose === 'cheer';
+    if (this.costumeObj?.userData['cape']) this.costumeObj.rotation.x = 0.2 + (flap ? 0.5 + Math.sin(t * 10) * 0.15 : Math.sin(t * 2) * 0.05);
+    this.rig.wings?.forEach((w, i) => (w.rotation.y = (i ? -1 : 1) * (0.3 + Math.sin(t * (flap ? 14 : 3)) * (flap ? 0.5 : 0.15))));
 
     // Blink
     this.nextBlink -= dt;

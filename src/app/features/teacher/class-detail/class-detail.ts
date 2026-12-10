@@ -16,6 +16,7 @@ import {
 } from '../../../models/classroom';
 import { TestCategory, levelForGrade } from '../../../models/test-category';
 import { SPEED_PRESETS } from '../../../games/math-generator';
+import { ADVENTURES, AdventureSet, adventureSetsFor } from '../../../games/adventure3d';
 import { ClassTrackingComponent } from '../class-tracking/class-tracking';
 import { ClassFamily } from '../class-family/class-family';
 import { isForStudent } from '../../../core/remedial';
@@ -75,6 +76,7 @@ export class ClassDetail {
     { kind: 'custom-match', title: '🧠 Eşleştirme setim', hint: 'Kendi kartlarınla Eşleştir' },
     { kind: 'pool-quiz', title: '🏆 Havuzdan konu', hint: 'MEB konusundan 10 soru' },
     { kind: 'speed', title: '⚡ Hız Turu', hint: 'Matematik, otomatik soru' },
+    { kind: 'adventure', title: '🦸 3B Macera', hint: 'Kahramanlı 3B oyun' },
     { kind: 'exam', title: '📝 Sınav', hint: 'Soru bankam + havuzdan, tek seferlik' },
     { kind: 'written', title: '✍️ Yazılı cevap', hint: 'Açık uçlu sorular, siz puanlarsınız' },
     { kind: 'video', title: '🎬 Video ödevi', hint: 'YouTube videosu + sorular' },
@@ -143,6 +145,24 @@ export class ClassDetail {
     const g = this.classroom()?.grade;
     return this.levelCategories().filter((c) => !g || !c.grades?.length || c.grades.includes(g));
   });
+  /** 3B Macera sets: the class's own sınıf first. */
+  adventureChoices = computed(() => {
+    const g = Math.min(4, Math.max(1, this.classroom()?.grade || 3));
+    const seen = new Set<string>();
+    const out: (AdventureSet & { label: string; gameTitle: string; key: string })[] = [];
+    for (const grade of [g, 1, 2, 3, 4]) {
+      for (const a of ADVENTURES) {
+        for (const s of adventureSetsFor(a.id, grade)) {
+          const key = `${a.id}/${s.setId}`;
+          if (seen.has(key)) continue;
+          seen.add(key);
+          out.push({ ...s, key, gameTitle: `${a.emoji} ${a.title}`, label: `${a.title}: ${s.title}` });
+        }
+      }
+    }
+    return out;
+  });
+
   presetsForClass = computed(() => {
     const g = this.classroom()?.grade ?? 0;
     const sameGrade = SPEED_PRESETS.filter((p) => p.grade === Math.min(4, Math.max(1, g)));
@@ -321,6 +341,12 @@ export class ClassDetail {
       case 'speed':
         data = { ...base, subject: 'Matematik', presetId: ref };
         break;
+      case 'adventure': {
+        const [game, setId] = ref.split('/');
+        const set = this.adventureChoices().find((s) => s.key === ref);
+        data = { ...base, subject: set?.subject ?? '', adventureId: game as Assignment['adventureId'], presetId: setId };
+        break;
+      }
       case 'exam':
       case 'written':
       case 'video':

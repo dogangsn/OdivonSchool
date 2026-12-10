@@ -1,6 +1,7 @@
 import { levelForXp } from '../games/scoring';
 import { isUnlimited } from './entitlements';
 import type { AppUser } from '../models/user';
+import { heroUnlocksAt } from '../games/adventure3d';
 
 /** Avatar: hayvan + arka plan + çerçeve. Seviye atladıkça yenileri açılır; bazıları Pro'ya özel. */
 export interface AvatarChoice {
@@ -80,5 +81,8 @@ export function resolveAvatar(choice: Partial<AvatarChoice> | null | undefined, 
 
 /** Items that unlock exactly at `level` (for the level-up message). */
 export function unlocksAt(level: number): string[] {
-  return [...ANIMALS, ...BACKGROUNDS, ...FRAMES].filter((x) => !x.premium && x.level === level).map((x) => x.label);
+  return [
+    ...[...ANIMALS, ...BACKGROUNDS, ...FRAMES].filter((x) => !x.premium && x.level === level).map((x) => x.label),
+    ...heroUnlocksAt(level),
+  ];
 }

@@ -1,5 +1,10 @@
 import {
   ADVENTURES,
+  COSTUMES,
+  POOL_ADVENTURES,
+  costumeById,
+  heroUnlocksAt,
+  poolRounds,
   HEROES,
   adventurePoints,
   adventureSet,
@@ -23,15 +28,16 @@ function seeded(seed = 7): () => number {
 
 describe('3B Macera', () => {
   it('has three adventures and four heroes', () => {
-    expect(ADVENTURES.map((a) => a.id)).toEqual(['kosu', 'kule', 'ada']);
-    expect(HEROES.length).toBe(4);
+    expect(ADVENTURES.map((a) => a.id)).toEqual(['kosu', 'kule', 'ada', 'labirent']);
+    expect(HEROES.length).toBe(8);
+    expect(HEROES.filter((h) => h.level === 1).length).toBe(4);
     expect(heroById('yok').id).toBe('odi');
     expect(heroById('kurbi').name).toBe('Kurbi');
   });
 
   it('offers sets for every adventure in every sınıf 1-4', () => {
     for (let g = 1; g <= 4; g++) {
-      for (const a of ADVENTURES) expect(adventureSetsFor(a.id, g).length).withContext(`${a.id} ${g}`).toBeGreaterThan(0);
+      for (const a of ADVENTURES.filter((x) => !POOL_ADVENTURES.includes(x.id))) expect(adventureSetsFor(a.id, g).length).withContext(`${a.id} ${g}`).toBeGreaterThan(0);
     }
   });
 
@@ -42,7 +48,7 @@ describe('3B Macera', () => {
 
   it('builds valid rounds for every set', () => {
     for (let g = 1; g <= 4; g++) {
-      for (const a of ADVENTURES) {
+      for (const a of ADVENTURES.filter((x) => !POOL_ADVENTURES.includes(x.id))) {
         for (const s of adventureSetsFor(a.id, g)) {
           const rounds = roundsFor(a.id, s.setId, seeded(g * 31 + s.setId.length));
           expect(rounds.length).withContext(`${a.id}/${s.setId}`).toBeGreaterThanOrEqual(3);
@@ -76,6 +82,31 @@ describe('3B Macera', () => {
     const siyah = r.find((x) => x.prompt === 'siyah');
     if (siyah) expect(siyah.options[siyah.correct]).toBe('kara');
     expect(r.length).toBe(8);
+  });
+
+  it('turns pool questions into three-door rounds', () => {
+    const q = (id: string, n: number) => ({
+      id,
+      prompt: `Soru ${id}`,
+      options: Array.from({ length: n }, (_, i) => ({ id: 'abcde'[i], text: `Şık ${i}` })),
+      correctOptionId: 'b',
+      explanation: 'Çünkü',
+    });
+    const r = poolRounds([q('1', 4), q('2', 2), { ...q('3', 4), correctOptionId: 'z' }], seeded(2));
+    expect(r.length).toBe(2);
+    expect(r[0].options.length).toBe(3);
+    expect(r[0].options[r[0].correct]).toBe('Şık 1');
+    expect(r[1].options.length).toBe(2);
+    expect(r[0].questionId).toBe('1');
+  });
+
+  it('opens costumes and heroes with levels', () => {
+    expect(costumeById('yok').level).toBe(1);
+    expect(costumeById('bilinmeyen').id).toBe('yok');
+    expect(COSTUMES.some((c) => c.premium)).toBeTrue();
+    expect(heroUnlocksAt(3)).toContain('Tospi (3B kahraman)');
+    expect(heroUnlocksAt(2)).toContain('Parti şapkası (kostüm)');
+    expect(heroUnlocksAt(1)).toEqual([]);
   });
 
   it('scores and stars', () => {
