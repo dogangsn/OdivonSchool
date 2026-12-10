@@ -24,7 +24,7 @@ import { CentralExamService } from '../../core/services/central-exam';
         <div class="cta">
           <a class="btn primary" routerLink="/sinav/lgs/odivon-1">Kitapçıklı denemeye başla</a>
           <a class="btn outline" [routerLink]="['/sinav', 'lgs', years[0].year]">{{ years[0].year }} LGS’yi gerçek sürede çöz</a>
-          <a class="btn outline" routerLink="/deneme">Haftalık deneme</a>
+          <a class="btn outline" routerLink="/deneme/haftalik">Haftalık deneme</a>
           <a class="btn outline" routerLink="/program">Çalışma programım</a>
         </div>
         <p class="member">🔒 Sınavlara girmek ücretsiz üyelik ister. <a routerLink="/kayit">Ücretsiz üye ol</a> · <a routerLink="/giris">Giriş yap</a></p>

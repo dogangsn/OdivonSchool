@@ -40,5 +40,10 @@ export const environment = {
    */
   apiUrl: '/api',
   /** Ayrı yönetim paneli (OdivonSchoolAdmin), yöneticilere üst menüde bağlantı olarak gösterilir. */
+  /**
+   * Canlı destek balonu: Cloudflare Turnstile site anahtarı (misafir robot kontrolü).
+   * Boş = kontrol yok; Worker'da TURNSTILE_SECRET de boş bırakılmalı.
+   */
+  turnstileSiteKey: '',
   adminUrl: 'https://adminschool.odivon.com',
 };

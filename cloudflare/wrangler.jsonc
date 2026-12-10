@@ -20,8 +20,11 @@
     "FIREBASE_PROJECT_ID": "odivonschool",
     "APP_URL": "https://school.odivon.com",
     // "1" while testing PayTR, "0" when taking real payments.
-    "PAYTR_TEST_MODE": "1"
+    "PAYTR_TEST_MODE": "1",
+    "ADMIN_URL": "https://adminschool.odivon.com"
   },
+  // Canlı destek hız sınırı: IP başına dakikada 6 mesaj (cloudflare/src/support.ts).
+  "ratelimits": [{ "name": "SUPPORT_LIMITER", "namespace_id": "1701", "simple": { "limit": 6, "period": 60 } }],
   // Secrets (wrangler secret put / CI): PAYTR_MERCHANT_ID, PAYTR_MERCHANT_KEY,
   // PAYTR_MERCHANT_SALT, FIREBASE_SERVICE_ACCOUNT (service account JSON).
   "observability": { "enabled": true }

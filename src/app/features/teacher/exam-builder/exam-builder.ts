@@ -22,8 +22,14 @@ import {
 } from '../../../models/teacher-question';
 import { categoriesForGrade, subjectsOf } from '../../../core/question-criteria';
 import { PaperExamStore } from '../../../core/services/paper-exam';
+import { DenemeService } from '../../../core/services/deneme';
+import { DenemeTemplate, assemble, questionTotal, scaleSessions, templatesFor } from '../../../core/deneme';
 
-type Source = 'bank' | 'pool';
+type Source = 'bank' | 'pool' | 'auto';
+
+interface AutoTemplate extends DenemeTemplate {
+  summary: string;
+}
 
 /** /ogretmen/sinav/yeni?sinif=<classId> — builds an exam and gives it to classes. */
 @Component({
@@ -40,6 +46,7 @@ export class ExamBuilder implements OnInit {
   private firestoreSvc = inject(FirestoreService);
   private bank = inject(QuestionBankService);
   private paper = inject(PaperExamStore);
+  private deneme = inject(DenemeService);
 
   readonly letters = OPTION_LETTERS;
   readonly durations = EXAM_DURATIONS;
@@ -74,6 +81,21 @@ export class ExamBuilder implements OnInit {
 
   items = signal<ExamItem[]>([]);
   selectedRefs = computed(() => new Set(this.items().map((i) => i.ref)));
+
+  autoBusy = signal<string | null>(null);
+  autoInfo = signal<string | null>(null);
+  /** The grade's deneme şablonları, shrunk to the exam's question limit. */
+  autoTemplates = computed<AutoTemplate[]>(() =>
+    templatesFor(this.grade()).map((t) => {
+      const full = questionTotal(t.sessions);
+      const sessions = scaleSessions(t.sessions, EXAM_MAX_QUESTIONS);
+      const n = questionTotal(sessions);
+      const min = sessions.reduce((m, s) => m + s.minutes, 0);
+      const dist = sessions.flatMap((s) => s.sections.map((x) => `${x.name} ${x.parts.reduce((k, p) => k + p.count, 0)}`)).join(', ');
+      const scaled = n < full ? ` (asıl sınav ${full} soru, oranı korunarak kısaltıldı)` : '';
+      return { ...t, sessions, summary: `${n} soru · ${min} dk · ${dist}${scaled}` };
+    })
+  );
 
   saving = signal(false);
   errors = signal<string[]>([]);
@@ -134,6 +156,7 @@ export class ExamBuilder implements OnInit {
   // --- picker ---
   chooseSource(s: Source) {
     this.source.set(s);
+    this.autoInfo.set(null);
     if (s === 'pool' && this.categoryId()) void this.loadPool();
   }
 
@@ -167,6 +190,38 @@ export class ExamBuilder implements OnInit {
       this.poolItems.set([]);
     } finally {
       this.poolLoading.set(false);
+    }
+  }
+
+  /** Fills the exam from the pool with the template's ders dağılımı (replaces the current list). */
+  async autoFill(t: AutoTemplate) {
+    if (this.autoBusy()) return;
+    if (this.items().length && !confirm('Listedeki sorular kaldırılıp yerine otomatik seçilenler gelsin mi?')) return;
+    this.autoBusy.set(t.id);
+    this.autoInfo.set(null);
+    try {
+      const { pool, questions } = await this.deneme.pool(t.sessions, t.grade, null);
+      const a = assemble(t.sessions, pool);
+      const items = a.sessions.flatMap((s) =>
+        s.sections.flatMap((x) => x.questionIds.map((id) => questions.get(id)).filter((q) => !!q).map((q) => poolItem(q!, a.topicNames[q!.categoryId] ?? null)))
+      );
+      if (!items.length) {
+        this.autoInfo.set('Bu sınıf için havuzda henüz yeterli onaylı soru yok.');
+        return;
+      }
+      this.items.set(items.slice(0, EXAM_MAX_QUESTIONS));
+      const minutes = t.sessions.reduce((m, s) => m + s.minutes, 0);
+      this.timeLimitMin.set(EXAM_DURATIONS.find((d) => d >= minutes) ?? EXAM_DURATIONS[EXAM_DURATIONS.length - 1]);
+      if (!this.title.trim()) this.title = t.title;
+      const short = a.expected - a.total;
+      this.autoInfo.set(
+        `${items.length} soru eklendi.` + (short > 0 ? ` Havuzda yeterli soru olmadığı için ${short} soru eksik kaldı; bankanızdan ekleyebilirsiniz.` : '')
+      );
+    } catch (err) {
+      console.error('[ExamBuilder] auto fill failed:', err);
+      this.autoInfo.set('Sorular seçilemedi. Tekrar deneyin.');
+    } finally {
+      this.autoBusy.set(null);
     }
   }
 

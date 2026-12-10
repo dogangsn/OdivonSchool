@@ -177,7 +177,17 @@ export const routes: Routes = [
   {
     path: 'deneme',
     canActivate: [authGuard],
+    loadComponent: () => import('./features/deneme/deneme-hub').then(m => m.DenemeHub),
+  },
+  {
+    path: 'deneme/haftalik',
+    canActivate: [authGuard],
     loadComponent: () => import('./features/mock-exam/mock-exam-page').then(m => m.MockExamPage),
+  },
+  {
+    path: 'deneme/:id',
+    canActivate: [authGuard],
+    loadComponent: () => import('./features/deneme/deneme-play').then(m => m.DenemePlay),
   },
   {
     path: 'veli',

@@ -9,12 +9,13 @@ import { GradePromotionModal } from './features/shared/grade-promotion/grade-pro
 import { ConsentBanner } from './features/shared/consent-banner/consent-banner';
 import { InstallBanner } from './features/shared/install-banner/install-banner';
 import { OdiChat } from './features/shared/odi-chat/odi-chat';
+import { SupportChat } from './features/shared/support-chat/support-chat';
 import { SiteHeader } from './features/shared/site-header/site-header';
 import { AppVersionService } from './core/services/app-version';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, SiteHeader, UpdateModal, GradePromotionModal, ConsentBanner, InstallBanner, OdiChat],
+  imports: [RouterOutlet, RouterLink, SiteHeader, UpdateModal, GradePromotionModal, ConsentBanner, InstallBanner, OdiChat, SupportChat],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

@@ -1,0 +1,250 @@
+<div class="container dp" [class.playing]="mode() === 'play'">
+  @switch (mode()) {
+    @case ('loading') {
+      <div class="card center"><div class="spinner"></div><p>Kitapçık hazırlanıyor…</p></div>
+    }
+    @case ('saving') {
+      <div class="card center"><div class="spinner"></div><p>Optik form okunuyor…</p></div>
+    }
+    @case ('missing') {
+      <div class="card center">
+        <div class="big">📝</div>
+        <p>{{ error() || 'Bu deneme bulunamadı.' }}</p>
+        <a routerLink="/deneme" class="btn primary">Deneme Merkezi</a>
+      </div>
+    }
+
+    @case ('intro') {
+      @if (deneme(); as d) {
+        <section class="card intro">
+          <a routerLink="/deneme" class="back">← Deneme Merkezi</a>
+          <span class="badge">{{ d.icon }} {{ d.grade ? d.grade + '. sınıf' : 'KPSS' }}</span>
+          <h1>{{ d.title }}</h1>
+          <div class="facts">
+            <div><strong>{{ totalQuestions() }}</strong><span>soru</span></div>
+            <div><strong>{{ d.sessions.length }}</strong><span>oturum</span></div>
+            <div><strong>{{ d.sessions.reduce(sumMinutes, 0) }}</strong><span>dakika</span></div>
+          </div>
+          @for (s of d.sessions; track s.id; let i = $index) {
+            <div class="sess-box">
+              <b>{{ d.sessions.length > 1 ? (i + 1) + '. oturum · ' : '' }}{{ s.name }} · {{ s.minutes }} dakika</b>
+              <ul class="secs">
+                @for (x of s.sections; track x.id) {
+                  <li><span>{{ x.name }}</span><b>{{ x.questionIds.length }} soru</b></li>
+                }
+              </ul>
+            </div>
+          }
+          @if (shortfalls().length) {
+            <p class="note">ℹ️ Havuzda yeterli soru olmadığı için
+              @for (x of shortfalls(); track x.id; let last = $last) { {{ x.name }} {{ x.questionIds.length }}/{{ x.expected }}{{ last ? '' : ',' }} }
+              soruyla kuruldu.</p>
+          }
+          <h2>Sınav kuralları</h2>
+          <ul class="rules">
+            <li>Süre her oturum başladığında işlemeye başlar; sayfayı kapatsan da durmaz. Süre dolunca cevapların otomatik teslim edilir.</li>
+            <li>{{ penaltyText() }} Emin olmadığın soruyu boş bırakabilirsin.</li>
+            <li>Cevabını kitapçıktaki şıka ya da sağdaki optik forma işaretleyebilirsin. Aynı şıkka tekrar dokunursan silinir.</li>
+            <li>⚑ ile işaretlediğin soruya optik formdan geri dönebilirsin.</li>
+            @if (d.sessions.length > 1) { <li>Oturumlar arasında ara verebilirsin; ikinci oturumu hazır olduğunda başlatırsın.</li> }
+            <li>Klavye: A-D (E) şık seçer, ← → sorular arasında gezer.</li>
+          </ul>
+          @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+          <button type="button" class="btn primary lg" (click)="startSession()">▶ Sınava başla</button>
+        </section>
+      }
+    }
+
+    @case ('break') {
+      @if (deneme(); as d) {
+        <section class="card center brk">
+          <div class="big">☕</div>
+          <h1>Ara</h1>
+          @if (error()) { <p class="muted">{{ error() }}</p> }
+          <p>{{ d.current }}. oturum bitti. Sıradaki: <b>{{ session()?.name }}</b> · {{ session()?.minutes }} dakika · {{ sessionIds().length }} soru.</p>
+          <p class="muted">Gerçek sınavda oturumlar arasında ara verilir. Su iç, biraz dinlen; hazır olduğunda başlat.</p>
+          <button type="button" class="btn primary lg" (click)="startSession()">▶ {{ d.current + 1 }}. oturumu başlat</button>
+        </section>
+      }
+    }
+
+    @case ('play') {
+      @if (session(); as s) {
+        <div class="bar-top">
+          <div class="ttl"><b>{{ deneme()?.title }}</b><small>{{ s.name }} · {{ sessionAnswered() }}/{{ sessionIds().length }} işaretli</small></div>
+          <div class="clock" [class.low]="remaining() < 300" aria-live="off">⏱ {{ clock() }}</div>
+          <button type="button" class="btn outline sm optik-toggle" (click)="optikOpen.set(!optikOpen())">Optik form</button>
+          <button type="button" class="btn primary sm" (click)="finishSession()">{{ isLastSession() ? 'Sınavı bitir' : 'Oturumu bitir' }}</button>
+        </div>
+
+        <div class="layout">
+          <section class="card booklet">
+            <div class="tabs" role="tablist">
+              @for (x of s.sections; track x.id; let si = $index) {
+                <button type="button" role="tab" [class.on]="si === sectionIndex()" (click)="go(si, 0)">{{ x.name }}</button>
+              }
+            </div>
+            @if (current(); as q) {
+              <div class="qhead">
+                <span class="qno">{{ qIndex() + 1 }}.</span>
+                <span class="muted">{{ section()?.name }} · {{ qIndex() + 1 }}/{{ section()?.questionIds?.length }}</span>
+                <button type="button" class="flag" [class.on]="flags().has(q.id)" (click)="toggleFlag(q.id)" [attr.aria-pressed]="flags().has(q.id)">
+                  ⚑ {{ flags().has(q.id) ? 'İşaretli' : 'Sonra dön' }}
+                </button>
+              </div>
+              <p class="prompt">{{ q.prompt }} <app-speak [text]="q.prompt" [options]="q.options" /></p>
+              <div class="opts">
+                @for (o of q.options; track o.id; let k = $index) {
+                  <button type="button" class="opt" [class.on]="answers()[q.id] === o.id" (click)="pick(q.id, o.id)">
+                    <span class="l">{{ letters[k] }}</span><span>{{ o.text }}</span>
+                  </button>
+                }
+              </div>
+            } @else {
+              <p class="muted">Bu soru artık havuzda yok; boş sayılır. Sonrakine geç.</p>
+            }
+            <div class="nav">
+              <button type="button" class="btn outline" (click)="prev()" [disabled]="sectionIndex() === 0 && qIndex() === 0">← Önceki</button>
+              @if (isLastQuestion()) {
+                <button type="button" class="btn primary" (click)="finishSession()">{{ isLastSession() ? 'Sınavı bitir' : 'Oturumu bitir' }}</button>
+              } @else {
+                <button type="button" class="btn primary" (click)="next()">Sonraki →</button>
+              }
+            </div>
+          </section>
+
+          <aside class="card optik" [class.open]="optikOpen()" aria-label="Optik form">
+            <div class="optik-head"><b>Optik form</b><button type="button" class="x" (click)="optikOpen.set(false)" aria-label="Kapat">✕</button></div>
+            @for (x of s.sections; track x.id; let si = $index) {
+              <div class="test">
+                <small>{{ x.name }}</small>
+                @for (id of x.questionIds; track id; let qi = $index) {
+                  <div class="orow" [class.cur]="si === sectionIndex() && qi === qIndex()">
+                    <button type="button" class="ono" [class.flagged]="flags().has(id)" (click)="go(si, qi)">{{ qi + 1 }}</button>
+                    @for (oid of optionIds(id); track oid; let k = $index) {
+                      <button type="button" class="bubble" [class.on]="answers()[id] === oid" (click)="pick(id, oid)" [attr.aria-label]="(qi + 1) + '. soru ' + letters[k]">{{ letters[k] }}</button>
+                    }
+                  </div>
+                }
+              </div>
+            }
+          </aside>
+        </div>
+      }
+    }
+
+    @case ('result') {
+      @if (deneme(); as d) {
+        @if (result(); as r) {
+          <section class="card result">
+            <a routerLink="/deneme" class="back">← Deneme Merkezi</a>
+            <span class="badge">{{ d.icon }} {{ d.title }}</span>
+            <div class="headline">
+              <div class="net"><strong>{{ r.net }}</strong><span>net</span></div>
+              @if (r.score) {
+                <div class="net alt"><strong>{{ r.score }}</strong><span>{{ scoreLabel(r) }}</span></div>
+              }
+            </div>
+            <p class="dyb">{{ r.correct }} doğru · {{ r.wrong }} yanlış · {{ r.empty }} boş · {{ duration(r.durationSec) }}</p>
+            @if (r.percentile != null) { <p class="rank">Yaklaşık yüzdelik dilim: <b>%{{ r.percentile }}</b></p> }
+            @if (r.rank != null) { <p class="rank">Yaklaşık TYT başarı sırası: <b>{{ r.rank.toLocaleString('tr-TR') }}</b></p> }
+            @if (r.scaled) { <p class="muted">Bazı testler eksik soruyla kurulduğu için puan, netlerin tam teste oranlanmasıyla tahmin edildi.</p> }
+            @if (r.score) { <p class="muted">Puan ve sıralama son yılların katsayılarıyla yapılan kaba bir tahmindir.</p> }
+            @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+
+            <table class="sec-table">
+              <thead><tr><th>Test</th><th>Soru</th><th>D</th><th>Y</th><th>B</th><th>Net</th><th class="w">Başarı</th></tr></thead>
+              <tbody>
+                @for (x of r.sections; track x.id) {
+                  <tr>
+                    <td>{{ x.name }}</td><td>{{ x.total }}</td><td>{{ x.correct }}</td><td>{{ x.wrong }}</td><td>{{ x.empty }}</td><td><b>{{ x.net }}</b></td>
+                    <td class="w"><span class="meter"><span [style.width.%]="pct(x)"></span></span><small>%{{ pct(x) }}</small></td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+            <div class="actions">
+              <a routerLink="/tekrar" class="btn outline">🧠 Yanlışlarımı tekrar et</a>
+              <a routerLink="/deneme" class="btn primary">Yeni deneme</a>
+            </div>
+          </section>
+
+          <div class="two">
+            <section class="card">
+              <h2>🎯 Çalışman gereken konular</h2>
+              @if (weakTopics().length) {
+                <ul class="topics">
+                  @for (t of weakTopics(); track t.categoryId) {
+                    <li>
+                      <div class="grow"><b>{{ t.topic }}</b><small>{{ t.section }} · {{ t.correct }}/{{ t.total }} doğru</small></div>
+                      <span class="meter sm"><span [class.bad]="pct(t) < 50" [style.width.%]="pct(t)"></span></span>
+                      <a class="btn ghost sm" [routerLink]="['/test', t.categoryId]">Konu testi</a>
+                    </li>
+                  }
+                </ul>
+              } @else {
+                <p class="muted">Tüm konularda tam isabet. Harika! 🎉</p>
+              }
+            </section>
+            <section class="card">
+              <h2>💪 Güçlü olduğun konular</h2>
+              @if (strongTopics().length) {
+                <ul class="topics">
+                  @for (t of strongTopics(); track t.categoryId) {
+                    <li><div class="grow"><b>{{ t.topic }}</b><small>{{ t.section }} · {{ t.correct }}/{{ t.total }}</small></div><span class="ok">✓</span></li>
+                  }
+                </ul>
+              } @else {
+                <p class="muted">Bir konudan en az iki soruyu doğru yapınca burada görünür.</p>
+              }
+              @if (weakOutcomes().length) {
+                <h2 class="mt">Zorlandığın kazanımlar</h2>
+                <ul class="outcomes">
+                  @for (o of weakOutcomes(); track o.code) {
+                    <li><code>{{ o.code }}</code><span>{{ o.correct }}/{{ o.total }}</span></li>
+                  }
+                </ul>
+              }
+            </section>
+          </div>
+
+          <section class="card">
+            <h2>Soruları incele</h2>
+            <div class="filters">
+              <div class="seg">
+                <button type="button" [class.on]="reviewFilter() === 'wrong'" (click)="reviewFilter.set('wrong')">Yanlışlar ({{ r.wrong }})</button>
+                <button type="button" [class.on]="reviewFilter() === 'empty'" (click)="reviewFilter.set('empty')">Boşlar ({{ r.empty }})</button>
+                <button type="button" [class.on]="reviewFilter() === 'flag'" (click)="reviewFilter.set('flag')">⚑ İşaretlediklerim</button>
+                <button type="button" [class.on]="reviewFilter() === 'all'" (click)="reviewFilter.set('all')">Tümü</button>
+              </div>
+              <select [value]="reviewSection()" (change)="reviewSection.set($any($event.target).value)">
+                <option value="">Bütün testler</option>
+                @for (x of reviewSections(); track x.id) { <option [value]="x.id">{{ x.name }}</option> }
+              </select>
+            </div>
+            @if (!questions().size) {
+              <p class="muted">Sorular yükleniyor…</p>
+            }
+            @for (m of review(); track m.q.id) {
+              <article class="mistake">
+                <small>{{ m.section }} · {{ m.no }}. soru {{ m.flagged ? '· ⚑' : '' }}</small>
+                <p>{{ m.q.prompt }}</p>
+                <ol class="ropts">
+                  @for (o of m.q.options; track o.id; let k = $index) {
+                    <li [class.good]="o.id === m.q.correctOptionId" [class.bad]="o.id === m.given && o.id !== m.q.correctOptionId">
+                      <b>{{ letters[k] }})</b> {{ o.text }}
+                    </li>
+                  }
+                </ol>
+                <p class="ans">Senin cevabın: <b>{{ letterOf(m.q, m.given) }}</b> · Doğru cevap: <b class="good">{{ letterOf(m.q, m.q.correctOptionId) }}</b></p>
+                @if (m.q.explanation) { <p class="exp">💡 {{ m.q.explanation }}</p> }
+              </article>
+            } @empty {
+              @if (questions().size) { <p class="muted">Bu filtrede soru yok.</p> }
+            }
+          </section>
+        }
+      }
+    }
+  }
+</div>

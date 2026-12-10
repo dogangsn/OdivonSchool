@@ -8,4 +8,13 @@ export interface Env {
   PAYTR_MERCHANT_SALT?: string;
   /** Google service account key JSON (Firestore writes that rules forbid to clients). */
   FIREBASE_SERVICE_ACCOUNT?: string;
+  /** Yönetim paneli adresi (Telegram bildirimindeki bağlantı). */
+  ADMIN_URL?: string;
+  /** Canlı destek: Cloudflare Turnstile gizli anahtarı (yoksa robot kontrolü atlanır). */
+  TURNSTILE_SECRET?: string;
+  /** Canlı destek: yeni mesajları Telegram'a bildirmek için (ikisi de girilirse). */
+  TELEGRAM_BOT_TOKEN?: string;
+  TELEGRAM_CHAT_ID?: string;
+  /** Canlı destek: IP başına dakikada 6 mesaj (wrangler.jsonc ratelimits). */
+  SUPPORT_LIMITER?: RateLimit;
 }

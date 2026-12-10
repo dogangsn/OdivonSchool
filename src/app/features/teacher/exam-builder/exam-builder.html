@@ -28,6 +28,7 @@
           🗂️ Soru bankam <span class="count">{{ bankQuestions().length }}</span>
         </button>
         <button type="button" [class.active]="source() === 'pool'" (click)="chooseSource('pool')">🌐 Ortak havuz</button>
+        <button type="button" [class.active]="source() === 'auto'" (click)="chooseSource('auto')">⚡ Otomatik deneme</button>
       </div>
 
       <div class="form-group">
@@ -38,6 +39,23 @@
           }
         </div>
       </div>
+      @if (source() === 'auto') {
+        <p class="hint">Seçtiğiniz sınıfın deneme düzenine göre ortak havuzdan soruları otomatik seçer: dersler gerçek sınavdaki oranla, her ders konulara eşit dağıtılır. Sonra listeden soru çıkarıp ekleyebilirsiniz.</p>
+        <div class="eb-auto">
+          @for (t of autoTemplates(); track t.id) {
+            <div class="cand">
+              <div class="cand-text">
+                <span class="cand-prompt">{{ t.icon }} {{ t.title }}</span>
+                <small>{{ t.summary }}</small>
+              </div>
+              <button type="button" class="btn sm" [disabled]="!!autoBusy()" (click)="autoFill(t)">
+                {{ autoBusy() === t.id ? 'Seçiliyor…' : 'Doldur' }}
+              </button>
+            </div>
+          }
+        </div>
+        @if (autoInfo()) { <p class="hint">{{ autoInfo() }}</p> }
+      } @else {
       <div class="form-group">
         <label>Ders</label>
         <div class="t-chip-row">
@@ -104,6 +122,7 @@
       </div>
       @if ((source() === 'bank' && bankFiltered().length > 1) || (source() === 'pool' && (poolItems()?.length ?? 0) > 1)) {
         <button type="button" class="link-btn" (click)="addAllVisible()">+ Listedekilerin hepsini ekle</button>
+      }
       }
     </section>
 

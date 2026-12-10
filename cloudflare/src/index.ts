@@ -7,10 +7,12 @@ import type { Env } from './env';
 import { HttpsError, errorResponse, runCallable, type CallableHandler } from './callable';
 import { paytrCallback, paytrStart } from './paytr';
 import { kitapPdf } from './bookProxy';
+import { destekMesaj } from './support';
 
 /** Callable endpoints: the client calls them with httpsCallableFromURL(`/api/<name>`). */
 const CALLABLES: Record<string, CallableHandler> = {
   paytrStart,
+  destekMesaj,
 };
 
 export default {

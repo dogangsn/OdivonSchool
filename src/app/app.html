@@ -80,6 +80,7 @@
 <app-update-modal />
 <app-grade-promotion-modal />
 <app-consent-banner />
+<app-support-chat [user]="appUser()" [raised]="!!appUser() && aiEnabled && appUser()?.role !== 'parent'" />
 @if (appUser(); as u) {
   <app-install-banner />
   @if (aiEnabled && u.role !== 'parent') {

@@ -5,6 +5,8 @@ import { Auth } from '@angular/fire/auth';
 import { App } from './app';
 import { AuthService } from './core/services/auth';
 import { FirestoreService } from './core/services/firestore';
+import { SupportService } from './core/services/support';
+import { signal } from '@angular/core';
 
 describe('App', () => {
   beforeEach(async () => {
@@ -17,6 +19,8 @@ describe('App', () => {
         { provide: AuthService, useValue: { appUser$: of(null), logout: () => Promise.resolve() } },
         // Yeni ders yılı modalı writes the chosen grade through FirestoreService.
         { provide: FirestoreService, useValue: { updateUserProfile: () => Promise.resolve() } },
+        // Canlı destek balonu: kapalı balon yalnızca bu sinyalleri okur.
+        { provide: SupportService, useValue: { isOpen: signal(false), unread: signal(false), chat: signal(null), open: () => {} } },
       ],
     }).compileComponents();
   });

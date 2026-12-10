@@ -44,6 +44,21 @@ Worker → Settings → Variables and Secrets (veya `npx wrangler secret put AD`
 PayTR paneli → Bildirim URL: `https://school.odivon.com/api/paytrCallback`.
 Test bitince `wrangler.jsonc` içinde `PAYTR_TEST_MODE` değerini `"0"` yapın.
 
+## Canlı destek (sohbet balonu)
+
+`/api/destekMesaj` sitedeki balondan gelen mesajları `supportChats` koleksiyonuna yazar
+(`src/support.ts`); yönetim paneli (OdivonSchoolAdmin → Canlı Destek) canlı dinleyip cevaplar.
+`FIREBASE_SERVICE_ACCOUNT` yeterlidir; aşağıdakiler isteğe bağlıdır:
+
+- **Robot kontrolü (Turnstile):** Cloudflare panel → Turnstile → Add widget (alan adı
+  `school.odivon.com`, mod "Managed"). Site anahtarını `src/environments/environment*.ts`
+  içindeki `turnstileSiteKey`'e yazın, gizli anahtarı secret olarak ekleyin:
+  `npx wrangler secret put TURNSTILE_SECRET`. İkisi birlikte girilmeli; ikisi de boşsa kontrol atlanır.
+- **Telegram bildirimi (panel kapalıyken):** @BotFather ile bot açın, bota bir mesaj yazın,
+  `https://api.telegram.org/bot<TOKEN>/getUpdates` adresinden `chat.id` değerini alın, sonra
+  `npx wrangler secret put TELEGRAM_BOT_TOKEN` ve `npx wrangler secret put TELEGRAM_CHAT_ID`.
+- **Hız sınırı:** `wrangler.jsonc` → `ratelimits` (IP başına dakikada 6 mesaj).
+
 ## Geliştirme
 
 ```
