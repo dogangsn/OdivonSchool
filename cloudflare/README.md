@@ -69,7 +69,7 @@ Cloudflare IP'lerine TCP soketi açamaz ("Stream was cancelled"). OdivonMainApi 
 Secret'lar (Worker → Settings → Variables and Secrets, tür **Secret**):
 
 - `HOSTINGER_MAIL_API_TOKEN`: Hostinger → Agentic Mail → API, "Selected mailboxes: info@odivon.com"
-- `HOSTINGER_MAILBOX_RESOURCE_ID`: `GET https://api.mail.hostinger.com/api/v1/me` cevabındaki info@odivon.com kutusunun resourceId'si (AC...)
+- `HOSTINGER_MAILBOX_RESOURCE_ID` (isteğe bağlı): yoksa Worker token ile `GET /api/v1/me` çağırıp info@odivon.com kutusunu kendisi bulur
 
 MainApi'deki değerlerin aynısı kullanılabilir. Görünen ad `MAIL_FROM_NAME` (wrangler.jsonc, "Odivon").
 Secret'lar yoksa uygulama Firebase'in kendi (Türkçe) e-postasına geri düşer.

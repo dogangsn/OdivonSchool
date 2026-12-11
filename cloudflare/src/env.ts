@@ -19,7 +19,10 @@ export interface Env {
   SUPPORT_LIMITER?: RateLimit;
   /** Doğrulama e-postası (info@odivon.com): Hostinger Mail API (Workers SMTP'ye bağlanamaz). */
   HOSTINGER_MAIL_API_TOKEN?: string;
+  /** İsteğe bağlı: yoksa token'dan bulunur. */
   HOSTINGER_MAILBOX_RESOURCE_ID?: string;
+  /** Gönderen kutu; varsayılan info@odivon.com. */
+  MAIL_FROM_ADDRESS?: string;
   /** Gelen kutusunda görünen ad; varsayılan "Odivon". */
   MAIL_FROM_NAME?: string;
   /** Kullanıcı başına dakikada 3 doğrulama e-postası. */

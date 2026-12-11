@@ -14,10 +14,12 @@ import { verificationMail } from './mailTemplates';
 import { sendMail, type MailConfig, type Sender } from './mailer';
 
 export function mailConfig(env: Env): MailConfig | null {
-  if (!env.HOSTINGER_MAIL_API_TOKEN || !env.HOSTINGER_MAILBOX_RESOURCE_ID) return null;
+  const token = env.HOSTINGER_MAIL_API_TOKEN?.trim();
+  if (!token) return null;
   return {
-    token: env.HOSTINGER_MAIL_API_TOKEN,
-    mailboxId: env.HOSTINGER_MAILBOX_RESOURCE_ID,
+    token,
+    mailboxId: env.HOSTINGER_MAILBOX_RESOURCE_ID?.trim() ?? '',
+    fromAddress: env.MAIL_FROM_ADDRESS || 'info@odivon.com',
     displayName: env.MAIL_FROM_NAME || 'Odivon',
   };
 }
@@ -64,7 +66,7 @@ export async function dogrulamaMaili({ auth }: CallableRequest, env: Env): Promi
   if (auth.email_verified) return { sent: false, alreadyVerified: true };
   const cfg = mailConfig(env);
   if (!cfg) {
-    const missing = (['HOSTINGER_MAIL_API_TOKEN', 'HOSTINGER_MAILBOX_RESOURCE_ID'] as const).filter((k) => !env[k]);
+    const missing = (['HOSTINGER_MAIL_API_TOKEN'] as const).filter((k) => !env[k]);
     console.warn('dogrulamaMaili mail-not-configured, eksik:', missing.join(','));
     throw new HttpsError('failed-precondition', 'mail-not-configured');
   }

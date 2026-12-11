@@ -1,7 +1,7 @@
 // Doğrulama e-postası: şablon, MIME, SMTP konuşması (sahte soket), callable akışı.
 import { dogrulamaMaili, actionLink, setSmtpSender } from '../src/verifyEmail';
 import { verificationMail } from '../src/mailTemplates';
-import { sendMail } from '../src/mailer';
+import { sendMail, findMailboxId } from '../src/mailer';
 import { generateKeyPairSync } from 'node:crypto';
 import assert from 'node:assert';
 
@@ -25,7 +25,7 @@ function fakeSender(fail = false) {
   const sender = async (cfg: any, msg: any) => { if (fail) throw new Error('Hostinger Mail API HTTP 401'); sent.push({ cfg, msg }); };
   return { sent, sender };
 }
-const cfg465 = { token: 't', mailboxId: 'AC1', displayName: 'Odivon' };
+const cfg465 = { token: 't', mailboxId: 'AC1', fromAddress: 'info@odivon.com', displayName: 'Odivon' };
 {
   const f = fakeSender();
   await sendMail(cfg465, { ...m, to: 'a@b.com' }, f.sender);
@@ -65,7 +65,7 @@ setSmtpSender(srv.sender);
 assert.deepEqual(await call(smtpEnv, user), { sent: true });
 assert.deepEqual(oobBody, { requestType: 'VERIFY_EMAIL', email: 'a@b.com', returnOobLink: true });
 assert.equal(srv.sent[0].msg.to, 'a@b.com');
-assert.deepEqual(srv.sent[0].cfg, { token: 't', mailboxId: 'AC1', displayName: 'Odivon' });
+assert.deepEqual(srv.sent[0].cfg, { token: 't', mailboxId: 'AC1', fromAddress: 'info@odivon.com', displayName: 'Odivon' });
 assert.ok(srv.sent[0].msg.html.includes('/hesap-islem?mode=verifyEmail&amp;oobCode=CODE1'));
 
 assert.equal(await code(call({ ...smtpEnv, EMAIL_LIMITER: { limit: async () => ({ success: false }) } }, user)), 'resource-exhausted');
@@ -89,5 +89,22 @@ assert.equal(apiBody.displayName, 'Odivon');
 assert.equal(apiBody.subject, 'Odivon hesabını doğrula');
 apiStatus = 401;
 assert.equal(await code(call(smtpEnv, user)), 'unavailable');
+
+// --- resource ID token'dan bulunur
+assert.equal(findMailboxId({ data: { mailboxes: [{ resourceId: 'AC9', address: 'x@odivon.com' }, { resourceId: 'AC7', address: 'INFO@odivon.com' }] } }, 'info@odivon.com'), 'AC7');
+assert.equal(findMailboxId({ data: [{ resourceId: 'AC5', mailbox: 'info' }] }, 'info@odivon.com'), 'AC5');
+assert.equal(findMailboxId({ data: [{ resourceId: 'AC5' }, { resourceId: 'AC6' }] }, 'info@odivon.com'), null);
+apiStatus = 204; let meCalls = 0;
+(globalThis as any).fetch = async (url: string, init: any = {}) => {
+  url = String(url);
+  if (url.endsWith('/api/v1/me')) { meCalls++; return Response.json({ data: { mailboxes: [{ resourceId: 'ACX', address: 'info@odivon.com' }] } }); }
+  if (url.startsWith('https://api.mail.hostinger.com/')) { apiCall = { url, init }; return new Response(null, { status: 204 }); }
+  return prevFetch(url, init);
+};
+const tokenOnly = { ...baseEnv, HOSTINGER_MAIL_API_TOKEN: 't2' };
+assert.deepEqual(await call(tokenOnly, user), { sent: true });
+assert.deepEqual(await call(tokenOnly, user), { sent: true });
+assert.equal(apiCall.url, 'https://api.mail.hostinger.com/api/v1/mailboxes/ACX/send');
+assert.equal(meCalls, 1, 'resource ID önbelleğe alınır');
 
 console.log('verifyEmail tests ok');
