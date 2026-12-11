@@ -11,7 +11,7 @@ import type { Env } from './env';
 import { HttpsError, type CallableRequest } from './callable';
 import { googleAccessToken } from './google';
 import { verificationMail } from './mailTemplates';
-import { sendMail, type Connector, type SmtpConfig } from './smtp';
+import { sendMail, type Sender, type SmtpConfig } from './smtp';
 
 export function smtpConfig(env: Env): SmtpConfig | null {
   if (!env.SMTP_HOST || !env.SMTP_USER || !env.SMTP_PASS) return null;
@@ -54,10 +54,10 @@ async function generateVerifyLink(env: Env, email: string): Promise<string> {
   return out.oobLink;
 }
 
-/** Testler SMTP bağlantısını taklit edebilsin diye. */
-let connectorOverride: Connector | undefined;
-export function setSmtpConnector(c: Connector | undefined): void {
-  connectorOverride = c;
+/** Testler SMTP gönderimini taklit edebilsin diye. */
+let senderOverride: Sender | undefined;
+export function setSmtpSender(s: Sender | undefined): void {
+  senderOverride = s;
 }
 
 export async function dogrulamaMaili({ auth }: CallableRequest, env: Env): Promise<{ sent: boolean; alreadyVerified?: boolean }> {
@@ -80,7 +80,7 @@ export async function dogrulamaMaili({ auth }: CallableRequest, env: Env): Promi
   const link = actionLink(env.APP_URL, await generateVerifyLink(env, auth.email));
   const mail = verificationMail({ name: auth.name, email: auth.email, link, appUrl: env.APP_URL });
   try {
-    await sendMail(cfg, { ...mail, to: auth.email }, connectorOverride);
+    await sendMail(cfg, { ...mail, to: auth.email }, senderOverride);
   } catch (err) {
     console.error('dogrulamaMaili smtp', String((err as Error)?.message ?? err));
     throw new HttpsError('unavailable', 'smtp-failed');

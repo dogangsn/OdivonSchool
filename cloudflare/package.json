@@ -3,15 +3,19 @@
   "private": true,
   "scripts": {
     "check": "tsc --noEmit",
-    "test": "esbuild test/api.test.ts test/support.test.ts test/verifyEmail.test.ts --bundle --external:cloudflare:sockets --platform=node --format=esm --outdir=.test --out-extension:.js=.mjs --log-level=warning && node .test/api.test.mjs && node .test/support.test.mjs && node .test/verifyEmail.test.mjs",
+    "test": "esbuild test/api.test.ts test/support.test.ts test/verifyEmail.test.ts --bundle --external:nodemailer --platform=node --format=esm --outdir=.test --out-extension:.js=.mjs --log-level=warning && node .test/api.test.mjs && node .test/support.test.mjs && node .test/verifyEmail.test.mjs",
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261201.1",
     "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
     "typescript": "^5.6.0",
     "wrangler": "^4.171.0",
-    "esbuild": "^0.25.0"
+    "@types/nodemailer": "^8.0.2"
+  },
+  "dependencies": {
+    "nodemailer": "^10.6.6"
   }
 }
