@@ -2,26 +2,23 @@
  * Odivon markalı doğrulama e-postası: Firebase'in sade İngilizce şablonu
  * yerine. Bağlantıyı servis hesabıyla Identity Toolkit'ten üretir
  * (Admin SDK generateEmailVerificationLink ile aynı çağrı), kodu kendi
- * sayfamıza (/hesap-islem) yönlendirir ve info@odivon.com SMTP'si ile yollar.
+ * sayfamıza (/hesap-islem) yönlendirir ve info@odivon.com'dan Hostinger Mail API ile yollar.
  *
- * SMTP secret'ları girilmemişse 'failed-precondition' döner; istemci o zaman
+ * Mail secret'ları girilmemişse 'failed-precondition' döner; istemci o zaman
  * Firebase'in kendi e-postasına (Türkçe) geri düşer.
  */
 import type { Env } from './env';
 import { HttpsError, type CallableRequest } from './callable';
 import { googleAccessToken } from './google';
 import { verificationMail } from './mailTemplates';
-import { sendMail, type Sender, type SmtpConfig } from './smtp';
+import { sendMail, type MailConfig, type Sender } from './mailer';
 
-export function smtpConfig(env: Env): SmtpConfig | null {
-  if (!env.SMTP_HOST || !env.SMTP_USER || !env.SMTP_PASS) return null;
-  const port = Number(env.SMTP_PORT || 465);
+export function mailConfig(env: Env): MailConfig | null {
+  if (!env.HOSTINGER_MAIL_API_TOKEN || !env.HOSTINGER_MAILBOX_RESOURCE_ID) return null;
   return {
-    host: env.SMTP_HOST,
-    port: Number.isFinite(port) && port > 0 ? port : 465,
-    user: env.SMTP_USER,
-    pass: env.SMTP_PASS,
-    from: env.MAIL_FROM || `Odivon <${env.SMTP_USER}>`,
+    token: env.HOSTINGER_MAIL_API_TOKEN,
+    mailboxId: env.HOSTINGER_MAILBOX_RESOURCE_ID,
+    displayName: env.MAIL_FROM_NAME || 'Odivon',
   };
 }
 
@@ -54,7 +51,7 @@ async function generateVerifyLink(env: Env, email: string): Promise<string> {
   return out.oobLink;
 }
 
-/** Testler SMTP gönderimini taklit edebilsin diye. */
+/** Testler e-posta gönderimini taklit edebilsin diye. */
 let senderOverride: Sender | undefined;
 export function setSmtpSender(s: Sender | undefined): void {
   senderOverride = s;
@@ -65,11 +62,11 @@ export async function dogrulamaMaili({ auth }: CallableRequest, env: Env): Promi
   if (!auth.email) console.warn('dogrulamaMaili: token e-postasız', auth.uid);
   if (!auth.email) throw new HttpsError('failed-precondition', 'Hesapta e-posta adresi yok.');
   if (auth.email_verified) return { sent: false, alreadyVerified: true };
-  const cfg = smtpConfig(env);
+  const cfg = mailConfig(env);
   if (!cfg) {
-    const missing = (['SMTP_HOST', 'SMTP_USER', 'SMTP_PASS'] as const).filter((k) => !env[k]);
-    console.warn('dogrulamaMaili smtp-not-configured, eksik:', missing.join(','));
-    throw new HttpsError('failed-precondition', 'smtp-not-configured');
+    const missing = (['HOSTINGER_MAIL_API_TOKEN', 'HOSTINGER_MAILBOX_RESOURCE_ID'] as const).filter((k) => !env[k]);
+    console.warn('dogrulamaMaili mail-not-configured, eksik:', missing.join(','));
+    throw new HttpsError('failed-precondition', 'mail-not-configured');
   }
 
   if (env.EMAIL_LIMITER) {
@@ -82,8 +79,8 @@ export async function dogrulamaMaili({ auth }: CallableRequest, env: Env): Promi
   try {
     await sendMail(cfg, { ...mail, to: auth.email }, senderOverride);
   } catch (err) {
-    console.error('dogrulamaMaili smtp', String((err as Error)?.message ?? err));
-    throw new HttpsError('unavailable', 'smtp-failed');
+    console.error('dogrulamaMaili gönderim', String((err as Error)?.message ?? err));
+    throw new HttpsError('unavailable', 'mail-failed');
   }
   return { sent: true };
 }

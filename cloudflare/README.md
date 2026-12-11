@@ -61,17 +61,19 @@ Test bitince `wrangler.jsonc` içinde `PAYTR_TEST_MODE` değerini `"0"` yapın.
 
 ## Doğrulama e-postası (info@odivon.com, Odivon tasarımı)
 
-`/api/dogrulamaMaili` Türkçe, markalı HTML doğrulama e-postasını SMTP ile yollar;
-bağlantı `https://school.odivon.com/hesap-islem` sayfasına gelir. Secret'lar
-(Worker → Settings → Variables and Secrets):
+`/api/dogrulamaMaili` Türkçe, markalı HTML doğrulama e-postasını **Hostinger Mail API**
+ile yollar; bağlantı `https://school.odivon.com/hesap-islem` sayfasına gelir.
+SMTP kullanılamaz: `smtp.hostinger.com` Cloudflare adresine çözülür ve Workers
+Cloudflare IP'lerine TCP soketi açamaz ("Stream was cancelled"). OdivonMainApi de bu API'yi kullanır.
 
-- `SMTP_HOST` (ör. mail sağlayıcının SMTP sunucusu), `SMTP_PORT` (465 = SSL/TLS, 587 = STARTTLS; 25 Workers'ta kapalı)
-- `SMTP_USER` = `info@odivon.com`, `SMTP_PASS` = posta kutusu / uygulama şifresi
-- İsteğe bağlı `MAIL_FROM` (varsayılan `Odivon <SMTP_USER>`)
+Secret'lar (Worker → Settings → Variables and Secrets, tür **Secret**):
 
-Bunlar yoksa uygulama Firebase'in kendi (Türkçe) e-postasına geri düşer.
-Bağlantı `FIREBASE_SERVICE_ACCOUNT` ile Identity Toolkit'ten üretilir (ek IAM gerekmez,
-firebase-adminsdk hesabında yetki var). Kullanıcı başına dakikada 3 e-posta (`EMAIL_LIMITER`).
+- `HOSTINGER_MAIL_API_TOKEN`: Hostinger → Agentic Mail → API, "Selected mailboxes: info@odivon.com"
+- `HOSTINGER_MAILBOX_RESOURCE_ID`: `GET https://api.mail.hostinger.com/api/v1/me` cevabındaki info@odivon.com kutusunun resourceId'si (AC...)
+
+MainApi'deki değerlerin aynısı kullanılabilir. Görünen ad `MAIL_FROM_NAME` (wrangler.jsonc, "Odivon").
+Secret'lar yoksa uygulama Firebase'in kendi (Türkçe) e-postasına geri düşer.
+Bağlantı `FIREBASE_SERVICE_ACCOUNT` ile Identity Toolkit'ten üretilir. Kullanıcı başına dakikada 3 e-posta (`EMAIL_LIMITER`).
 
 ## Geliştirme
 

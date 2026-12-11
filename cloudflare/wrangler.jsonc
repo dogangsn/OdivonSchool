@@ -22,10 +22,8 @@
     // "1" while testing PayTR, "0" when taking real payments.
     "PAYTR_TEST_MODE": "1",
     "ADMIN_URL": "https://adminschool.odivon.com",
-    // Doğrulama e-postası (Hostinger, info@odivon.com). Şifre SMTP_PASS secret'ında.
-    "SMTP_HOST": "smtp.hostinger.com",
-    "SMTP_PORT": "465",
-    "SMTP_USER": "info@odivon.com"
+    // Doğrulama e-postasında görünen gönderen adı (adres: info@odivon.com, Hostinger Mail API).
+    "MAIL_FROM_NAME": "Odivon"
   },
   // Canlı destek hız sınırı: IP başına dakikada 6 mesaj (cloudflare/src/support.ts).
   // Doğrulama e-postası: kullanıcı başına dakikada 3 (cloudflare/src/verifyEmail.ts).
@@ -35,7 +33,6 @@
   ],
   // Secrets (wrangler secret put / CI): PAYTR_MERCHANT_ID, PAYTR_MERCHANT_KEY,
   // PAYTR_MERCHANT_SALT, FIREBASE_SERVICE_ACCOUNT (service account JSON),
-  // SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS (doğrulama e-postası, info@odivon.com).
-  // İsteğe bağlı var: MAIL_FROM (varsayılan "Odivon <SMTP_USER>").
+  // HOSTINGER_MAIL_API_TOKEN, HOSTINGER_MAILBOX_RESOURCE_ID (doğrulama e-postası, info@odivon.com).
   "observability": { "enabled": true }
 }

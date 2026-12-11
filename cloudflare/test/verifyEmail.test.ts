@@ -1,7 +1,7 @@
 // Doğrulama e-postası: şablon, MIME, SMTP konuşması (sahte soket), callable akışı.
 import { dogrulamaMaili, actionLink, setSmtpSender } from '../src/verifyEmail';
 import { verificationMail } from '../src/mailTemplates';
-import { parseFrom, sendMail } from '../src/smtp';
+import { sendMail } from '../src/mailer';
 import { generateKeyPairSync } from 'node:crypto';
 import assert from 'node:assert';
 
@@ -13,11 +13,6 @@ assert.ok(m.html.includes('href="https://s/hesap-islem?mode=verifyEmail&amp;oobC
 assert.ok(m.text.includes('https://s/hesap-islem?mode=verifyEmail&oobCode=X'));
 assert.ok(verificationMail({ email: 'a', link: 'l', appUrl: 'u' }).text.startsWith('Merhaba,'));
 
-// --- gönderen
-assert.deepEqual(parseFrom('Odivon <info@odivon.com>'), { name: 'Odivon', address: 'info@odivon.com' });
-assert.deepEqual(parseFrom('"OdivonGYM" <info@odivon.com>'), { name: 'OdivonGYM', address: 'info@odivon.com' });
-assert.deepEqual(parseFrom('info@odivon.com'), { name: 'Odivon', address: 'info@odivon.com' });
-
 // --- actionLink
 assert.equal(
   actionLink('https://school.odivon.com', 'https://odivonschool.firebaseapp.com/__/auth/action?mode=verifyEmail&oobCode=AbC-1&apiKey=k&lang=en'),
@@ -27,10 +22,10 @@ assert.equal(
 // --- sahte gönderici
 function fakeSender(fail = false) {
   const sent: any[] = [];
-  const sender = async (cfg: any, msg: any) => { if (fail) throw new Error('Invalid login: 535 bad'); sent.push({ cfg, msg }); };
+  const sender = async (cfg: any, msg: any) => { if (fail) throw new Error('Hostinger Mail API HTTP 401'); sent.push({ cfg, msg }); };
   return { sent, sender };
 }
-const cfg465 = { host: 'h', port: 465, user: 'info@odivon.com', pass: 'p', from: 'Odivon <info@odivon.com>' };
+const cfg465 = { token: 't', mailboxId: 'AC1', displayName: 'Odivon' };
 {
   const f = fakeSender();
   await sendMail(cfg465, { ...m, to: 'a@b.com' }, f.sender);
@@ -56,13 +51,13 @@ const baseEnv: any = {
   FIREBASE_PROJECT_ID: 'odivonschool', APP_URL: 'https://school.odivon.com',
   FIREBASE_SERVICE_ACCOUNT: JSON.stringify({ client_email: 'sa@x', private_key: saPem }),
 };
-const smtpEnv = { ...baseEnv, SMTP_HOST: 'h', SMTP_PORT: '465', SMTP_USER: 'info@odivon.com', SMTP_PASS: 'p' };
+const smtpEnv = { ...baseEnv, HOSTINGER_MAIL_API_TOKEN: 't', HOSTINGER_MAILBOX_RESOURCE_ID: 'AC1' };
 const code = async (p: Promise<unknown>) => { try { await p; return 'ok'; } catch (e: any) { return e.code ?? e.message; } };
 const call = (env: any, auth: any) => dogrulamaMaili({ data: null, auth, request: new Request('https://x') }, env);
 const user = { uid: 'u1', email: 'a@b.com', email_verified: false, name: 'Ayşe' };
 
 assert.equal(await code(call(smtpEnv, null)), 'unauthenticated');
-assert.equal(await code(call(baseEnv, user)), 'failed-precondition', 'SMTP yoksa istemci Firebase e-postasına düşer');
+assert.equal(await code(call(baseEnv, user)), 'failed-precondition', 'Mail secret yoksa istemci Firebase e-postasına düşer');
 assert.deepEqual(await call(smtpEnv, { ...user, email_verified: true }), { sent: false, alreadyVerified: true });
 
 const srv = fakeSender();
@@ -70,11 +65,29 @@ setSmtpSender(srv.sender);
 assert.deepEqual(await call(smtpEnv, user), { sent: true });
 assert.deepEqual(oobBody, { requestType: 'VERIFY_EMAIL', email: 'a@b.com', returnOobLink: true });
 assert.equal(srv.sent[0].msg.to, 'a@b.com');
-assert.equal(srv.sent[0].cfg.from, 'Odivon <info@odivon.com>');
+assert.deepEqual(srv.sent[0].cfg, { token: 't', mailboxId: 'AC1', displayName: 'Odivon' });
 assert.ok(srv.sent[0].msg.html.includes('/hesap-islem?mode=verifyEmail&amp;oobCode=CODE1'));
 
 assert.equal(await code(call({ ...smtpEnv, EMAIL_LIMITER: { limit: async () => ({ success: false }) } }, user)), 'resource-exhausted');
 setSmtpSender(fakeSender(true).sender);
+assert.equal(await code(call(smtpEnv, user)), 'unavailable');
+
+// --- gerçek Hostinger göndericisi (fetch taklidi)
+setSmtpSender(undefined);
+let apiCall: any = null; let apiStatus = 204;
+const prevFetch = (globalThis as any).fetch;
+(globalThis as any).fetch = async (url: string, init: any = {}) => {
+  if (String(url).startsWith('https://api.mail.hostinger.com/')) { apiCall = { url: String(url), init }; return new Response(apiStatus === 204 ? null : 'err', { status: apiStatus }); }
+  return prevFetch(url, init);
+};
+assert.deepEqual(await call(smtpEnv, user), { sent: true });
+assert.equal(apiCall.url, 'https://api.mail.hostinger.com/api/v1/mailboxes/AC1/send');
+assert.equal(apiCall.init.headers.Authorization, 'Bearer t');
+const apiBody = JSON.parse(apiCall.init.body);
+assert.deepEqual(apiBody.to, ['a@b.com']);
+assert.equal(apiBody.displayName, 'Odivon');
+assert.equal(apiBody.subject, 'Odivon hesabını doğrula');
+apiStatus = 401;
 assert.equal(await code(call(smtpEnv, user)), 'unavailable');
 
 console.log('verifyEmail tests ok');
