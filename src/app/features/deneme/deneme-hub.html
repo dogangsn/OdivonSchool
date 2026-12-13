@@ -18,6 +18,12 @@
     }
   </header>
 
+  @if (user(); as u) {
+    @if (grade() !== null && grade()! >= 0) {
+      <div class="card place"><app-rank-place [user]="u" /><small>Tam denemelerde sınıf, okul, ilçe, il ve Odivon geneli sıralamanı gösteririz.</small></div>
+    }
+  }
+
   @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
 
   @if (active().length) {

@@ -127,7 +127,9 @@ service cloud.firestore {
         resultId == request.resource.data.examId + '_' + request.auth.uid &&
         request.resource.data.uid == request.auth.uid &&
         request.resource.data.keys().hasOnly(['examId', 'uid', 'name', 'grade', 'week', 'net', 'correct', 'wrong',
-                                              'empty', 'total', 'sections', 'durationSec', 'createdAt']) &&
+                                              'empty', 'total', 'sections', 'durationSec', 'createdAt',
+                                              'city', 'district', 'schoolId', 'classId']) &&
+        validRankPlace(request.resource.data) &&
         exists(/databases/$(database)/documents/mockExams/$(request.resource.data.examId)) &&
         request.resource.data.name is string && request.resource.data.name.size() <= 40 &&
         request.resource.data.total is int && request.resource.data.total > 0 && request.resource.data.total <= 100 &&
@@ -137,6 +139,32 @@ service cloud.firestore {
         request.resource.data.net is number && request.resource.data.net <= request.resource.data.correct &&
         request.resource.data.sections is list && request.resource.data.sections.size() <= 6;
       allow update, delete: if isAdmin();
+    }
+
+    // Sıralama yeri (core/deneme.ts RankPlace): il, "İl/İlçe", okul, ilk sınıf.
+    function validRankPlace(d) {
+      return (!('city' in d) || d.city == null || (d.city is string && d.city.size() <= 40)) &&
+        (!('district' in d) || d.district == null || (d.district is string && d.district.size() <= 82)) &&
+        (!('schoolId' in d) || d.schoolId == null || (d.schoolId is string && d.schoolId.size() <= 80)) &&
+        (!('classId' in d) || d.classId == null || (d.classId is string && d.classId.size() <= 80));
+    }
+
+    // Deneme Merkezi sıralaması: denemeScores/{templateId}_{uid}, öğrencinin o
+    // deneme türündeki (tam deneme) son sonucu. Ad yok; yalnızca sayım sorguları.
+    match /denemeScores/{scoreId} {
+      allow read: if isSignedIn();
+      allow create, update: if isSignedIn() &&
+        scoreId == request.resource.data.templateId + '_' + request.auth.uid &&
+        request.resource.data.uid == request.auth.uid &&
+        request.resource.data.keys().hasOnly(['uid', 'templateId', 'grade', 'net', 'score', 'total', 'createdAt',
+                                              'city', 'district', 'schoolId', 'classId']) &&
+        request.resource.data.templateId is string && request.resource.data.templateId.size() <= 40 &&
+        request.resource.data.grade is int && request.resource.data.grade >= 0 && request.resource.data.grade <= 12 &&
+        request.resource.data.total is int && request.resource.data.total > 0 && request.resource.data.total <= 200 &&
+        request.resource.data.net is number && request.resource.data.net <= request.resource.data.total &&
+        request.resource.data.createdAt is int &&
+        validRankPlace(request.resource.data);
+      allow delete: if (isSignedIn() && resource.data.uid == request.auth.uid) || isAdmin();
     }
 
     // Yapay zekâ günlük kullanım sayacı: yalnızca Cloud Functions yazar.
@@ -169,7 +197,11 @@ service cloud.firestore {
                       'lastNotifSeenAt', 'xp', 'streakDays', 'lastPlayedDate', 'badges',
                       'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt',
                       'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar', 'schoolId', 'emailVerified',
-                      'homeItems']) &&
+                      'homeItems', 'city', 'district']) &&
+          (!('city' in request.resource.data) || request.resource.data.city == null ||
+            (request.resource.data.city is string && request.resource.data.city.size() <= 40)) &&
+          (!('district' in request.resource.data) || request.resource.data.district == null ||
+            (request.resource.data.district is string && request.resource.data.district.size() <= 40)) &&
           // emailVerified only mirrors a real Auth verification (emailConfirmed stays admin-only).
           (!request.resource.data.diff(resource.data).affectedKeys().hasAny(['emailVerified']) ||
             (request.resource.data.emailVerified == true && request.auth.token.email_verified == true)) &&
@@ -249,11 +281,12 @@ service cloud.firestore {
 
       // Kişisel deneme sınavları (Deneme Merkezi, core/deneme.ts): yalnızca sahibi.
       match /denemeler/{denemeId} {
-        allow read, delete: if isOwner(userId);
+        allow read: if isOwner(userId) || isParentOf(userId);
+        allow delete: if isOwner(userId);
         allow create: if isOwner(userId) &&
           request.resource.data.keys().hasOnly(['templateId', 'kind', 'title', 'icon', 'grade', 'wrongPerCorrect', 'scoreKind',
                                                  'sessions', 'topicNames', 'status', 'current', 'startedAt', 'usedSec',
-                                                 'answers', 'flags', 'createdAt', 'finishedAt', 'result']) &&
+                                                 'answers', 'flags', 'times', 'createdAt', 'finishedAt', 'result']) &&
           request.resource.data.status == 'ready' &&
           request.resource.data.title is string && request.resource.data.title.size() <= 80 &&
           request.resource.data.grade is int && request.resource.data.grade >= 0 && request.resource.data.grade <= 12 &&
@@ -261,7 +294,8 @@ service cloud.firestore {
           request.resource.data.answers is map && request.resource.data.answers.size() == 0;
         allow update: if isOwner(userId) &&
           request.resource.data.diff(resource.data).affectedKeys()
-            .hasOnly(['status', 'current', 'startedAt', 'usedSec', 'answers', 'flags', 'finishedAt', 'result']) &&
+            .hasOnly(['status', 'current', 'startedAt', 'usedSec', 'answers', 'flags', 'times', 'finishedAt', 'result']) &&
+          (!('times' in request.resource.data) || (request.resource.data.times is map && request.resource.data.times.size() <= 200)) &&
           resource.data.status != 'done' &&
           request.resource.data.status in ['active', 'break', 'done'] &&
           request.resource.data.answers is map && request.resource.data.answers.size() <= 200;

@@ -20,6 +20,8 @@ import { AppUser } from '../../models/user';
 import { ChildLink, ParentInvite, ParentLink } from '../../models/parent';
 import { TestAttempt } from '../../models/test-attempt';
 import { OutcomeStatsDoc, ReviewCard } from '../../models/learning';
+import type { DenemeDoc } from '../deneme';
+import type { MockResult } from '../mock-exam';
 import { GameLite, PARENT_INVITE_TTL_MS, makeParentCode, normalizeParentCode } from '../parent-summary';
 
 const DAY = 24 * 60 * 60 * 1000;
@@ -30,6 +32,10 @@ export interface ChildData {
   games: GameLite[];
   outcomes: OutcomeStatsDoc | null;
   cards: ReviewCard[];
+  /** Kişisel denemeler (Deneme Merkezi), newest first. */
+  denemeler: (DenemeDoc & { id: string })[];
+  /** Haftalık ortak deneme sonuçları. */
+  weekly: MockResult[];
 }
 
 /** Veli hesabı: linking codes (student side) and read-only child data (parent side). */
@@ -131,7 +137,7 @@ export class ParentService {
         return fallback;
       }
     };
-    const [userDoc, attempts, games, outcomes, cards, seat] = await Promise.all([
+    const [userDoc, attempts, games, outcomes, cards, seat, denemeler, weekly] = await Promise.all([
       safe(
         getDoc(doc(this.firestore, `users/${childUid}`)).then((s) =>
           s.exists() ? ({ ...(s.data() as AppUser), uid: childUid }) : null
@@ -180,8 +186,20 @@ export class ParentService {
         ),
         null
       ),
+      safe(
+        getDocs(query(collection(this.firestore, `users/${childUid}/denemeler`), orderBy('createdAt', 'desc'), limit(20))).then((s) =>
+          s.docs.map((d) => ({ ...(d.data() as DenemeDoc), id: d.id }))
+        ),
+        [] as (DenemeDoc & { id: string })[]
+      ),
+      safe(
+        getDocs(query(collection(this.firestore, 'mockResults'), where('uid', '==', childUid), orderBy('createdAt', 'desc'), limit(5))).then((s) =>
+          s.docs.map((d) => d.data() as MockResult)
+        ),
+        [] as MockResult[]
+      ),
     ]);
     const user = userDoc && seat ? { ...userDoc, schoolLicense: { schoolId: seat.schoolId, schoolName: seat.schoolName, expiresAt: seat.expiresAt } } : userDoc;
-    return { user, attempts, games, outcomes, cards };
+    return { user, attempts, games, outcomes, cards, denemeler, weekly };
   }
 }

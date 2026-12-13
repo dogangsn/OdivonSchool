@@ -57,3 +57,11 @@ h2 { font-size: 1.1rem; margin: 0 0 10px; }
 .ans .bad { color: #dc2626; font-weight: 600; }
 .ans .good { color: #16a34a; font-weight: 600; }
 .exp { color: var(--text-secondary, #64748b); font-size: 0.9rem; }
+
+.ranks { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 12px 0; }
+.rk { display: grid; min-width: 110px; padding: 10px 12px; border-radius: 12px; background: var(--bg-alt, #f8fafc); border: 1px solid var(--border, #e2e8f0); }
+.rk strong { font-size: 1.4rem; color: var(--primary); }
+.rk span { font-weight: 600; font-size: 0.85rem; }
+.rk small { color: var(--text-secondary, #64748b); font-size: 0.75rem; }
+.place { display: grid; gap: 6px; justify-items: center; margin: 8px 0; }
+.place small { color: var(--text-secondary, #64748b); }

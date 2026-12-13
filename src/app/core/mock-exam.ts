@@ -53,6 +53,11 @@ export interface MockResult {
   sections: SectionScore[];
   durationSec: number;
   createdAt: number;
+  /** Sıralama yeri (core/deneme.ts RankPlace); eski sonuçlarda yok. */
+  city?: string | null;
+  district?: string | null;
+  schoolId?: string | null;
+  classId?: string | null;
 }
 
 /** LGS ağırlıkları (gerçek sınavın yarısı); diğer sınıflarda her derse eşit. */

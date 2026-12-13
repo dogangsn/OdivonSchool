@@ -15,6 +15,7 @@ import { dueCards, outcomeKey } from '../../core/learning';
 import type { ReviewCard } from '../../models/learning';
 import { levelForXp } from '../../games/scoring';
 import { ChildSchool } from './child-school/child-school';
+import { DenemeSummaryRow, denemeSummaries } from '../../core/deneme';
 
 const DAY_LABELS = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
 
@@ -31,6 +32,7 @@ interface ChildView {
   weak: { code: string; text: string; pct: number; topic: string }[];
   tips: string[];
   minik: MinikView | null;
+  denemeler: DenemeSummaryRow[];
 }
 
 interface MinikView {
@@ -86,7 +88,7 @@ export class ParentHome {
   }
 
   private emptyView(link: ChildLink): ChildView {
-    return { link, loading: true, error: null, data: null, week: null, premium: false, level: 1, streak: 0, due: 0, weak: [], tips: [], minik: null };
+    return { link, loading: true, error: null, data: null, week: null, premium: false, level: 1, streak: 0, due: 0, weak: [], tips: [], minik: null, denemeler: [] };
   }
 
   private setView(uid: string, v: ChildView) {
@@ -139,6 +141,7 @@ export class ParentHome {
         weak,
         tips: parentTips(week, weakStats, due, radarForParent(data.cards)),
         minik: null,
+        denemeler: denemeSummaries(data.denemeler, Date.now()),
       });
     } catch (err) {
       console.error('[ParentHome] load failed:', err);
@@ -207,6 +210,14 @@ export class ParentHome {
 
   lastTests(c: ChildView) {
     return (c.data?.attempts ?? []).slice(0, 5);
+  }
+
+  newDenemeCount(c: ChildView): number {
+    return c.denemeler.filter((d) => d.isNew).length;
+  }
+
+  scoreName(d: DenemeSummaryRow): string {
+    return d.scoreKind === 'lgs' ? 'LGS puanı' : d.scoreKind === 'kpss' ? 'KPSS P3' : 'TYT puanı';
   }
 
   dateLabel(at: number): string {

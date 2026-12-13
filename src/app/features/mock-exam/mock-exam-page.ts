@@ -9,6 +9,8 @@ import { LearningService, answeredPool } from '../../core/services/learning';
 import { GameProgressService } from '../../core/services/game-progress';
 import { MockExam, MockResult, penaltyFor, scoreSections, weekEndsAt } from '../../core/mock-exam';
 import { hasVip } from '../../core/entitlements';
+import { RankRow, rankPlaceOf } from '../../core/deneme';
+import { RankPlacePicker } from '../deneme/rank-place';
 import { Question } from '../../models/question';
 import { AppUser } from '../../models/user';
 
@@ -24,7 +26,7 @@ function publicName(name: string): string {
 /** /deneme — haftalık deneme sınavı, net ve sıralama. */
 @Component({
   selector: 'app-mock-exam-page',
-  imports: [RouterLink, SpeakButton],
+  imports: [RouterLink, SpeakButton, RankPlacePicker],
   templateUrl: './mock-exam-page.html',
   styleUrl: './mock-exam-page.scss',
 })
@@ -47,6 +49,7 @@ export class MockExamPage implements OnDestroy {
   remainingSec = signal(0);
   result = signal<MockResult | null>(null);
   rank = signal<{ rank: number; of: number } | null>(null);
+  ranks = signal<RankRow[]>([]);
   board = signal<MockResult[]>([]);
   history = signal<MockResult[]>([]);
   reviewOpen = signal(false);
@@ -218,6 +221,7 @@ export class MockExamPage implements OnDestroy {
       sections: score.sections,
       durationSec: Math.round((Date.now() - this.startedAt) / 1000),
       createdAt: Date.now(),
+      ...rankPlaceOf(user),
     };
     try {
       await this.svc.save(result);
@@ -238,7 +242,12 @@ export class MockExamPage implements OnDestroy {
 
   private async loadRanking(r: MockResult) {
     try {
-      this.rank.set(await this.svc.rank(r.examId, r.net));
+      // Old results have no place: use the student's current one.
+      const place = r.city !== undefined ? { city: r.city ?? null, district: r.district ?? null, schoolId: r.schoolId ?? null, classId: r.classId ?? null } : rankPlaceOf(this.user() ?? {});
+      const rows = await this.svc.ranks(r.examId, r.net, place);
+      this.ranks.set(rows);
+      const all = rows.find((x) => x.scope.id === 'all');
+      if (all) this.rank.set({ rank: all.rank, of: all.of });
       if (this.vip()) this.board.set(await this.svc.leaderboard(r.examId));
     } catch (err) {
       console.warn('[MockExam] ranking failed:', err);

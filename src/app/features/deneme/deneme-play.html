@@ -170,6 +170,92 @@
             </div>
           </section>
 
+          @if (weakTopics().length) {
+            <section class="card next">
+              <h2>🚀 Şimdi ne yapmalısın?</h2>
+              <div class="next-grid">
+                <div class="next-item">
+                  <b>🩹 Telafi denemesi</b>
+                  <p>En zayıf {{ weakTopics().length > 5 ? 5 : weakTopics().length }} konundan, daha önce görmediğin sorularla kısa bir deneme.</p>
+                  <button type="button" class="btn primary sm" [disabled]="telafiBusy()" (click)="startTelafi()">{{ telafiBusy() ? 'Hazırlanıyor…' : 'Telafi denemesini başlat' }}</button>
+                  @if (telafiError()) { <small class="err">{{ telafiError() }}</small> }
+                </div>
+                <div class="next-item">
+                  <b>📅 Çalışma programına ekle</b>
+                  <p>Zayıf konuların konu testleri önümüzdeki günlere birer birer yerleşsin. Testi çözünce görev kendiliğinden işaretlenir.</p>
+                  <button type="button" class="btn outline sm" [disabled]="planBusy()" (click)="addToPlan()">{{ planBusy() ? 'Ekleniyor…' : 'Programa ekle' }}</button>
+                  @if (planInfo()) { <small>{{ planInfo() }} <a routerLink="/program">Programı aç →</a></small> }
+                </div>
+                <div class="next-item">
+                  <b>📘 En zayıf konu</b>
+                  <p>{{ weakTopics()[0].topic }} ({{ weakTopics()[0].correct }}/{{ weakTopics()[0].total }}). Hemen bir konu testi çöz.</p>
+                  <a class="btn outline sm" [routerLink]="['/test', weakTopics()[0].categoryId]">Konu testi çöz</a>
+                </div>
+              </div>
+            </section>
+          }
+
+          @if (ranks(); as rows) {
+            <section class="card">
+              <h2>🏅 Sıralaman</h2>
+              <p class="muted">{{ d.title }} çözen öğrencilerin son sonuçları arasında, netine göre.</p>
+              <div class="ranks">
+                @for (x of rows; track x.scope.id) {
+                  <div class="rk"><strong>{{ x.rank }}.</strong><span>{{ x.scope.label }}</span><small>{{ x.of }} öğrenci</small></div>
+                }
+              </div>
+              @if (user(); as u) {
+                @if (!u.city || !u.district) {
+                  <div class="place"><app-rank-place [user]="u" (changed)="placeChanged()" /><small>İl ve ilçeni seçersen il ve ilçe sıralaman da çıkar.</small></div>
+                }
+              }
+            </section>
+          }
+
+          @if (r.timing?.measured) {
+            <section class="card">
+              <h2>⏱ Süre analizi</h2>
+              <p class="muted">Soru başına ortalama {{ sec(r.timing!.avgSec) }}. Hedef tempo, oturum süresinin soru sayısına bölümüdür.</p>
+              <table class="sec-table">
+                <thead><tr><th>Test</th><th>Ortalama</th><th>Hedef tempo</th><th></th></tr></thead>
+                <tbody>
+                  @for (x of r.sections; track x.id) {
+                    <tr>
+                      <td>{{ x.name }}</td><td>{{ sec(x.avgSec ?? 0) }}</td><td>{{ sec(x.paceSec ?? 0) }}</td>
+                      <td>@if ((x.avgSec ?? 0) > (x.paceSec ?? 0) && (x.paceSec ?? 0) > 0) { <span class="tag slow">Yavaş</span> } @else { <span class="tag okt">Tempoda</span> }</td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+              <div class="two inner">
+                <div>
+                  <b>En uzun düşündüğün sorular</b>
+                  <ul class="tq">
+                    @for (t of r.timing!.slowest; track t.id) {
+                      <li><button type="button" class="link" (click)="showQuestion(t)">{{ t.section }} {{ t.no }}. soru</button><span>{{ sec(t.sec) }}</span><span class="st" [class]="t.state">{{ stateText(t) }}</span></li>
+                    }
+                  </ul>
+                </div>
+                <div>
+                  @if (r.timing!.rushed.length) {
+                    <p class="warn">⚡ <b>Hızlı ama yanlış: {{ r.timing!.rushed.length }} soru.</b> 20 saniyeden kısa sürede cevaplayıp yanlış yaptın. Soru kökünü sonuna kadar okumadan işaretliyor olabilirsin.</p>
+                    <ul class="tq">
+                      @for (t of r.timing!.rushed.slice(0, 5); track t.id) {
+                        <li><button type="button" class="link" (click)="showQuestion(t)">{{ t.section }} {{ t.no }}. soru</button><span>{{ sec(t.sec) }}</span></li>
+                      }
+                    </ul>
+                  }
+                  @if (r.timing!.stuck.length) {
+                    <p class="warn">🧱 <b>Takıldığın sorular: {{ r.timing!.stuck.length }}.</b> Hedef temponun iki katından fazla süre harcayıp yine de yapamadın. Sınavda böyle sorulara işaret koyup sona bırakmak süre kazandırır.</p>
+                  }
+                  @if (!r.timing!.rushed.length && !r.timing!.stuck.length) {
+                    <p class="muted">Süreyi dengeli kullandın: aceleyle yanlış yaptığın ya da çok uzun takıldığın soru yok. 👏</p>
+                  }
+                </div>
+              </div>
+            </section>
+          }
+
           <div class="two">
             <section class="card">
               <h2>🎯 Çalışman gereken konular</h2>
@@ -227,8 +313,8 @@
               <p class="muted">Sorular yükleniyor…</p>
             }
             @for (m of review(); track m.q.id) {
-              <article class="mistake">
-                <small>{{ m.section }} · {{ m.no }}. soru {{ m.flagged ? '· ⚑' : '' }}</small>
+              <article class="mistake" [id]="'rv-' + m.q.id" [class.focus]="focusId() === m.q.id">
+                <small>{{ m.section }} · {{ m.no }}. soru {{ m.flagged ? '· ⚑' : '' }} {{ m.sec ? '· ⏱ ' + sec(m.sec) : '' }}</small>
                 <p>{{ m.q.prompt }}</p>
                 <ol class="ropts">
                   @for (o of m.q.options; track o.id; let k = $index) {

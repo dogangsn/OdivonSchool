@@ -76,6 +76,10 @@ export class StudyPlanService {
     return saved;
   }
 
+  async save(uid: string, plan: SavedPlan) {
+    await setDoc(this.ref(uid), plan);
+  }
+
   async setDone(uid: string, done: string[]) {
     await updateDoc(this.ref(uid), { done: done.slice(-200) });
   }

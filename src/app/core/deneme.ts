@@ -46,7 +46,7 @@ export interface SessionSpec {
 }
 
 export type ScoreKind = 'lgs' | 'tyt' | 'kpss' | null;
-export type TemplateKind = 'tam' | 'yarim' | 'mini' | 'brans';
+export type TemplateKind = 'tam' | 'yarim' | 'mini' | 'brans' | 'telafi';
 
 export interface DenemeTemplate {
   id: string;
@@ -510,6 +510,8 @@ export interface DenemeDoc {
   usedSec: number[];
   answers: Record<string, string>;
   flags: string[];
+  /** Seconds spent on each question (counted while it is on screen). */
+  times?: Record<string, number>;
   createdAt: number;
   finishedAt: number | null;
   result: DenemeResult | null;
@@ -532,6 +534,7 @@ export function newDenemeDoc(t: DenemeTemplate, a: Assembled, now: number): Dene
     usedSec: [],
     answers: {},
     flags: [],
+    times: {},
     createdAt: now,
     finishedAt: null,
     result: null,
@@ -575,7 +578,36 @@ export interface SectionResult extends Tally {
   id: string;
   name: string;
   expected: number;
+  /** Average seconds per question in this test (0 when not measured). */
+  avgSec?: number;
+  /** Seconds per question the oturum allows (süre / soru). */
+  paceSec?: number;
 }
+
+export type AnswerState = 'c' | 'w' | 'e';
+
+export interface TimedQuestion {
+  id: string;
+  sec: number;
+  state: AnswerState;
+  section: string;
+  no: number;
+}
+
+/** Soru başına süre analizi. */
+export interface Timing {
+  measured: boolean;
+  avgSec: number;
+  /** En uzun süre harcanan sorular. */
+  slowest: TimedQuestion[];
+  /** Çok kısa sürede (RUSH_SEC altı) cevaplanıp yanlış yapılan sorular. */
+  rushed: TimedQuestion[];
+  /** Uzun düşünülüp (oturum temposunun 2 katı) yine de boş/yanlış kalan sorular. */
+  stuck: TimedQuestion[];
+}
+
+/** Bu kadar saniyeden kısa sürede verilen yanlış cevap "acele" sayılır. */
+export const RUSH_SEC = 20;
 
 export interface TopicResult extends Tally {
   categoryId: string;
@@ -601,6 +633,7 @@ export interface DenemeResult extends Tally {
   /** Havuz yetmediği için eksik testler varsa puan, netler tam teste ölçeklenerek tahmin edildi. */
   scaled: boolean;
   durationSec: number;
+  timing?: Timing;
 }
 
 export function roundNet(n: number): number {
@@ -618,25 +651,33 @@ function tally(wpc: number, c: number, w: number, e: number): Tally {
 export function scoreDeneme(
   d: Pick<DenemeDoc, 'sessions' | 'wrongPerCorrect' | 'scoreKind' | 'topicNames' | 'usedSec'>,
   answers: Record<string, string | null | undefined>,
-  questions: Map<string, ScoredQuestion>
+  questions: Map<string, ScoredQuestion>,
+  times: Record<string, number> = {}
 ): DenemeResult {
+  const timed: (TimedQuestion & { pace: number })[] = [];
   const wpc = d.wrongPerCorrect;
   const sections: SectionResult[] = [];
   const topics = new Map<string, { c: number; w: number; e: number; section: string }>();
   const outcomes = new Map<string, { c: number; t: number }>();
   for (const s of d.sessions) {
+    const sessionCount = s.sections.reduce((n, x) => n + x.questionIds.length, 0);
+    const pace = sessionCount ? Math.round((s.minutes * 60) / sessionCount) : 0;
     for (const x of s.sections) {
       let c = 0;
       let w = 0;
       let e = 0;
-      for (const id of x.questionIds) {
+      let secSum = 0;
+      x.questionIds.forEach((id, i) => {
         const q = questions.get(id);
         const a = answers[id];
-        const state = !a ? 'e' : q && a === q.correctOptionId ? 'c' : 'w';
+        const state: AnswerState = !a ? 'e' : q && a === q.correctOptionId ? 'c' : 'w';
+        const sec = Math.max(0, Math.round(times[id] ?? 0));
+        secSum += sec;
+        if (sec > 0) timed.push({ id, sec, state, section: x.name, no: i + 1, pace });
         if (state === 'c') c++;
         else if (state === 'w') w++;
         else e++;
-        if (!q) continue;
+        if (!q) return;
         const t = topics.get(q.categoryId) ?? { c: 0, w: 0, e: 0, section: x.name };
         t[state]++;
         topics.set(q.categoryId, t);
@@ -647,8 +688,9 @@ export function scoreDeneme(
           if (state === 'c') o.c++;
           outcomes.set(code, o);
         }
-      }
-      sections.push({ id: x.id, name: x.name, expected: x.expected, ...tally(wpc, c, w, e) });
+      });
+      const avgSec = x.questionIds.length ? Math.round(secSum / x.questionIds.length) : 0;
+      sections.push({ id: x.id, name: x.name, expected: x.expected, ...tally(wpc, c, w, e), avgSec, paceSec: pace });
     }
   }
   const c = sections.reduce((n, s) => n + s.correct, 0);
@@ -672,7 +714,181 @@ export function scoreDeneme(
     outcomes: outcomeList,
     ...est,
     durationSec: (d.usedSec ?? []).reduce((a, b) => a + b, 0),
+    timing: timingOf(timed, c + w + e),
   };
+}
+
+function timingOf(timed: (TimedQuestion & { pace: number })[], total: number): Timing {
+  const strip = ({ pace: _p, ...t }: TimedQuestion & { pace: number }): TimedQuestion => t;
+  const sum = timed.reduce((n, t) => n + t.sec, 0);
+  return {
+    measured: timed.length > 0,
+    avgSec: total ? Math.round(sum / total) : 0,
+    slowest: [...timed].sort((a, b) => b.sec - a.sec).slice(0, 5).map(strip),
+    rushed: timed.filter((t) => t.state === 'w' && t.sec < RUSH_SEC).map(strip),
+    stuck: timed.filter((t) => t.state !== 'c' && t.pace > 0 && t.sec >= t.pace * 2).map(strip),
+  };
+}
+
+/** "45 sn" / "2 dk 10 sn" */
+export function secLabel(sec: number): string {
+  if (sec < 60) return `${sec} sn`;
+  const m = Math.floor(sec / 60);
+  const r = sec % 60;
+  return r ? `${m} dk ${r} sn` : `${m} dk`;
+}
+
+// ---------------------------------------------------------------------------
+// Denemeden sonra: telafi denemesi ve çalışma programı
+// ---------------------------------------------------------------------------
+
+/** Zayıf konular (en düşük başarı önce, en az bir yanlış/boş). */
+export function weakTopicsOf(r: Pick<DenemeResult, 'topics'>, n = 5): TopicResult[] {
+  return r.topics.filter((t) => t.correct < t.total).slice(0, n);
+}
+
+/**
+ * Telafi denemesi: denemedeki en zayıf (en fazla 5) konudan 10-15 soruluk
+ * kısa deneme. Soru rotasyonu sayesinde öğrenci aynı soruları değil, o
+ * konuların görmediği sorularını çözer.
+ */
+export function telafiTemplate(d: Pick<DenemeDoc, 'title' | 'grade' | 'wrongPerCorrect'>, r: Pick<DenemeResult, 'topics'>): DenemeTemplate | null {
+  const weak = weakTopicsOf(r, 5);
+  if (!weak.length) return null;
+  const per = weak.length >= 5 ? 2 : weak.length >= 3 ? 4 : 5;
+  const bySection = new Map<string, TopicResult[]>();
+  for (const t of weak) bySection.set(t.section, [...(bySection.get(t.section) ?? []), t]);
+  const sections: SectionSpec[] = [...bySection].map(([name, list], i) => ({
+    id: `t${i}`,
+    name,
+    parts: list.map((t) => ({ label: t.topic, subjects: [], categoryIds: [t.categoryId], count: per })),
+  }));
+  const total = weak.length * per;
+  return {
+    id: 'telafi',
+    kind: 'telafi',
+    title: 'Telafi Denemesi',
+    desc: `${d.title} sonrası zayıf ${weak.length} konudan ${total} soru`,
+    icon: '🩹',
+    grade: d.grade,
+    wrongPerCorrect: d.wrongPerCorrect,
+    scoreKind: null,
+    sessions: [{ id: 'telafi', name: 'Telafi', minutes: Math.max(10, Math.round((total * 1.5) / 5) * 5), sections }],
+  };
+}
+
+/** Çalışma programına eklenecek görev: zayıf konu için konu testi (testi bitirince program kendiliğinden işaretler). */
+export interface DenemePlanTask {
+  id: string;
+  type: 'weak';
+  title: string;
+  detail: string;
+  link: string;
+  categoryId: string;
+  minutes: number;
+}
+
+export function denemePlanTasks(denemeId: string, d: Pick<DenemeDoc, 'title'>, r: Pick<DenemeResult, 'topics'>, n = 5): DenemePlanTask[] {
+  return weakTopicsOf(r, n).map((t) => ({
+    id: `dn-${denemeId}-${t.categoryId}`.slice(0, 120),
+    type: 'weak',
+    title: `${t.topic} konu testi`,
+    detail: `${d.title}: ${t.correct}/${t.total} doğru (${t.section})`,
+    link: `/test/${t.categoryId}`,
+    categoryId: t.categoryId,
+    minutes: 15,
+  }));
+}
+
+/**
+ * Puts the tasks into the plan days from `today` on, `perDay` a day per
+ * round, skipping tasks the plan already has. Returns how many were added.
+ */
+export function addTasksToPlan<T extends { id: string }>(
+  days: { date: string; tasks: T[] }[],
+  tasks: T[],
+  today: string,
+  perDay = 1
+): number {
+  const have = new Set(days.flatMap((d) => d.tasks.map((t) => t.id)));
+  const queue = tasks.filter((t) => !have.has(t.id));
+  const open = days.filter((d) => d.date >= today);
+  let added = 0;
+  for (let round = 0; queue.length && open.length && round < 4; round++) {
+    for (const day of open) {
+      for (let k = 0; k < perDay && queue.length; k++) {
+        day.tasks.push(queue.shift()!);
+        added++;
+      }
+    }
+  }
+  return added;
+}
+
+// ---------------------------------------------------------------------------
+// Sıralama (sınıf, okul, ilçe, il, Odivon geneli)
+// ---------------------------------------------------------------------------
+
+export type RankScopeId = 'all' | 'city' | 'district' | 'school' | 'class';
+
+export interface RankScope {
+  id: RankScopeId;
+  label: string;
+  /** Field on the score doc and its value; null for Odivon geneli. */
+  field: 'city' | 'district' | 'schoolId' | 'classId' | null;
+  value: string | null;
+}
+
+/** Where the student stands; stored on every score doc. */
+export interface RankPlace {
+  city: string | null;
+  /** "İl/İlçe" so the same ilçe name in two iller does not mix. */
+  district: string | null;
+  schoolId: string | null;
+  classId: string | null;
+}
+
+export function rankPlaceOf(u: {
+  city?: string | null;
+  district?: string | null;
+  schoolLicense?: { schoolId: string } | null;
+  classIds?: string[] | null;
+}): RankPlace {
+  const city = u.city?.trim() || null;
+  const district = city && u.district?.trim() ? `${city}/${u.district.trim()}` : null;
+  return { city, district, schoolId: u.schoolLicense?.schoolId ?? null, classId: u.classIds?.[0] ?? null };
+}
+
+export function rankScopes(p: RankPlace): RankScope[] {
+  const out: RankScope[] = [];
+  if (p.classId) out.push({ id: 'class', label: 'Sınıfında', field: 'classId', value: p.classId });
+  if (p.schoolId) out.push({ id: 'school', label: 'Okulunda', field: 'schoolId', value: p.schoolId });
+  if (p.district) out.push({ id: 'district', label: `${p.district.split('/')[1]} ilçesinde`, field: 'district', value: p.district });
+  if (p.city) out.push({ id: 'city', label: `${p.city} ilinde`, field: 'city', value: p.city });
+  out.push({ id: 'all', label: 'Odivon genelinde', field: null, value: null });
+  return out;
+}
+
+/** Deneme türleri sıralamaya girer (aynı biçim: tam deneme). */
+export function isRanked(d: Pick<DenemeDoc, 'kind'>): boolean {
+  return d.kind === 'tam';
+}
+
+/** denemeScores/{templateId}_{uid}: öğrencinin o deneme türündeki son sonucu. */
+export interface DenemeScore extends RankPlace {
+  uid: string;
+  templateId: string;
+  grade: number;
+  net: number;
+  score: number | null;
+  total: number;
+  createdAt: number;
+}
+
+export interface RankRow {
+  scope: RankScope;
+  rank: number;
+  of: number;
 }
 
 /** LGS/TYT puan tahmini; eksik testlerin neti tam teste ölçeklenir. */
@@ -702,4 +918,57 @@ export function estimateScore(
 /** Success share 0-100 for a tally (empty counts as not correct). */
 export function successPct(t: { correct: number; total: number }): number {
   return t.total ? Math.round((t.correct / t.total) * 100) : 0;
+}
+
+// ---------------------------------------------------------------------------
+// Veli paneli özeti
+// ---------------------------------------------------------------------------
+
+export interface DenemeSummaryRow {
+  id: string;
+  title: string;
+  icon: string;
+  finishedAt: number;
+  net: number;
+  total: number;
+  correct: number;
+  wrong: number;
+  empty: number;
+  score: number | null;
+  scoreKind: ScoreKind;
+  /** Net change from the previous deneme of the same type (null when first). */
+  delta: number | null;
+  weak: string[];
+  rushed: number;
+  /** Finished in the last 3 days. */
+  isNew: boolean;
+}
+
+/** Finished denemeler, newest first, with the net change against the previous one of the same type. */
+export function denemeSummaries(list: (DenemeDoc & { id: string })[], now: number, max = 6): DenemeSummaryRow[] {
+  const done = list
+    .filter((d) => d.status === 'done' && d.result)
+    .sort((a, b) => (b.finishedAt ?? b.createdAt) - (a.finishedAt ?? a.createdAt));
+  return done.slice(0, max).map((d, i) => {
+    const r = d.result!;
+    const prev = done.slice(i + 1).find((p) => p.templateId === d.templateId && p.grade === d.grade);
+    const at = d.finishedAt ?? d.createdAt;
+    return {
+      id: d.id,
+      title: d.title,
+      icon: d.icon,
+      finishedAt: at,
+      net: r.net,
+      total: r.total,
+      correct: r.correct,
+      wrong: r.wrong,
+      empty: r.empty,
+      score: r.score,
+      scoreKind: d.scoreKind,
+      delta: prev?.result ? roundNet(r.net - prev.result.net) : null,
+      weak: weakTopicsOf(r, 3).map((t) => t.topic),
+      rushed: r.timing?.rushed.length ?? 0,
+      isNew: now - at < 3 * 24 * 60 * 60 * 1000,
+    };
+  });
 }
