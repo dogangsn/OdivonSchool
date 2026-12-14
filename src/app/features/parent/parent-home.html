@@ -143,6 +143,36 @@
             </div>
           </div>
 
+          @if (c.denemeler.length || c.data?.weekly?.length) {
+            <h3>📝 Deneme sonuçları @if (newDenemeCount(c)) { <span class="new-badge">{{ newDenemeCount(c) }} yeni</span> }</h3>
+            <ul class="denemeler">
+              @for (d of c.denemeler; track d.id) {
+                <li [class.is-new]="d.isNew">
+                  <div class="dn-head">
+                    <span>{{ d.icon }} <b>{{ d.title }}</b></span>
+                    <small>{{ dateLabel(d.finishedAt) }}</small>
+                  </div>
+                  <div class="dn-nums">
+                    <span class="dn-net">{{ d.net }} net</span>
+                    <small>{{ d.correct }}D {{ d.wrong }}Y {{ d.empty }}B / {{ d.total }}</small>
+                    @if (d.score) { <small>· {{ scoreName(d) }} {{ d.score }}</small> }
+                    @if (d.delta !== null) {
+                      <span class="dn-delta" [class.up]="d.delta > 0" [class.down]="d.delta < 0">{{ d.delta > 0 ? '▲ +' : d.delta < 0 ? '▼ ' : '' }}{{ d.delta }} net</span>
+                    }
+                  </div>
+                  @if (d.weak.length) { <small class="dn-weak">Çalışması gereken: {{ d.weak.join(', ') }}</small> }
+                  @if (d.rushed >= 3) { <small class="dn-weak">⚡ {{ d.rushed }} soruyu acele edip yanlış yapmış; soruyu sonuna kadar okumasını hatırlatabilirsiniz.</small> }
+                </li>
+              }
+              @for (w of c.data?.weekly ?? []; track w.examId) {
+                <li>
+                  <div class="dn-head"><span>🏆 <b>Haftalık deneme</b> · {{ w.week }}</span><small>{{ dateLabel(w.createdAt) }}</small></div>
+                  <div class="dn-nums"><span class="dn-net">{{ w.net }} net</span><small>{{ w.correct }}D {{ w.wrong }}Y {{ w.empty }}B</small></div>
+                </li>
+              }
+            </ul>
+          }
+
           <app-child-school [childUid]="c.link.childUid" [childName]="c.link.name" [classIds]="c.data?.user?.classIds ?? []" />
 
           @if (lastTests(c).length) {

@@ -3,6 +3,7 @@ import { Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { filter, firstValueFrom, take } from 'rxjs';
 import { AuthService } from '../../core/services/auth';
+import { RankPlacePicker } from './rank-place';
 import { DenemeService } from '../../core/services/deneme';
 import { DenemeDoc, DenemeTemplate, MIN_FILL, SectionSpec, questionTotal, templatesFor } from '../../core/deneme';
 
@@ -11,7 +12,7 @@ type Row = DenemeDoc & { id: string };
 /** /deneme — Deneme Merkezi: haftalık ortak deneme, kişisel denemeler ve geçmiş. */
 @Component({
   selector: 'app-deneme-hub',
-  imports: [RouterLink],
+  imports: [RouterLink, RankPlacePicker],
   templateUrl: './deneme-hub.html',
   styleUrl: './deneme-hub.scss',
 })

@@ -7,10 +7,14 @@ import {
   doc,
   getDoc,
   getDocs,
+  getCountFromServer,
   limit,
   orderBy,
   query,
+  setDoc,
   updateDoc,
+  where,
+  QueryConstraint,
 } from '@angular/fire/firestore';
 import { firstValueFrom } from 'rxjs';
 import { FirestoreService } from './firestore';
@@ -19,15 +23,24 @@ import { LearningService } from './learning';
 import { Question } from '../../models/question';
 import { TestCategory } from '../../models/test-category';
 import { categoriesForGrade } from '../question-criteria';
+import { AppUser } from '../../models/user';
+import { StudyPlanService } from './study-plan';
+import { localDay } from '../../games/scoring';
 import {
   Assembled,
   DenemeDoc,
   DenemeTemplate,
   PoolCategory,
   SessionSpec,
+  DenemeScore,
+  RankPlace,
+  RankRow,
+  addTasksToPlan,
   assemble,
+  denemePlanTasks,
   matchesSubjects,
   newDenemeDoc,
+  rankScopes,
 } from '../deneme';
 
 /** Categories a deneme for this grade draws from (lise: 9. sınıftan bu sınıfa kadar, TYT gibi). */
@@ -44,12 +57,14 @@ export class DenemeService {
   private firestoreSvc = inject(FirestoreService);
   private seenSvc = inject(SeenQuestionsService);
   private learning = inject(LearningService);
+  private plans = inject(StudyPlanService);
 
   /** Loads the konular a template needs with their approved questions (and the student's seen map). */
   async pool(sessions: SessionSpec[], grade: number, uid: string | null): Promise<{ pool: PoolCategory[]; questions: Map<string, Question> }> {
     const all = await firstValueFrom(this.firestoreSvc.allCategories());
     const subjects = sessions.flatMap((s) => s.sections.flatMap((x) => x.parts.flatMap((p) => p.subjects)));
-    const cats = denemeCategories(all, grade).filter((c) => matchesSubjects(c.subject, subjects));
+    const ids = new Set(sessions.flatMap((s) => s.sections.flatMap((x) => x.parts.flatMap((p) => p.categoryIds ?? []))));
+    const cats = denemeCategories(all, grade).filter((c) => ids.has(c.id) || matchesSubjects(c.subject, subjects));
     const questions = new Map<string, Question>();
     const pool = await Promise.all(
       cats.map(async (c): Promise<PoolCategory> => {
@@ -96,4 +111,53 @@ export class DenemeService {
   questions(ids: string[]): Promise<Question[]> {
     return this.learning.questions(ids);
   }
+
+  /** Zayıf konuların konu testlerini çalışma programına ekler. Returns how many were added. */
+  async addToPlan(user: AppUser, denemeId: string, d: DenemeDoc): Promise<number> {
+    if (!d.result) return 0;
+    const plan = await this.plans.current(user);
+    if (!plan) return 0;
+    const added = addTasksToPlan(plan.days, denemePlanTasks(denemeId, d, d.result), localDay(new Date()));
+    if (added) await this.plans.save(user.uid, plan);
+    return added;
+  }
+
+  /** Writes the student's latest result for this deneme türü (tam denemeler) for the rankings. */
+  async publishScore(score: DenemeScore): Promise<void> {
+    await setDoc(doc(this.firestore, `denemeScores/${score.templateId}_${score.uid}`), score);
+  }
+
+  /** Rank among the latest results of the same deneme türü, per scope. */
+  async ranks(templateId: string, net: number, place: RankPlace): Promise<RankRow[]> {
+    return rankCounts(this.firestore, 'denemeScores', 'templateId', templateId, net, place);
+  }
+}
+
+/** Shared by Deneme Merkezi (denemeScores) and Haftalık Deneme (mockResults). */
+export async function rankCounts(
+  firestore: Firestore,
+  path: string,
+  keyField: string,
+  key: string,
+  net: number,
+  place: RankPlace
+): Promise<RankRow[]> {
+  const col = collection(firestore, path);
+  const rows = await Promise.all(
+    rankScopes(place).map(async (scope) => {
+      const base: QueryConstraint[] = [where(keyField, '==', key)];
+      if (scope.field && scope.value) base.push(where(scope.field, '==', scope.value));
+      try {
+        const [above, all] = await Promise.all([
+          getCountFromServer(query(col, ...base, where('net', '>', net))),
+          getCountFromServer(query(col, ...base)),
+        ]);
+        return { scope, rank: above.data().count + 1, of: Math.max(1, all.data().count) } as RankRow;
+      } catch (err) {
+        console.warn('[Rank] count failed:', scope.id, err);
+        return null;
+      }
+    })
+  );
+  return rows.filter((r): r is RankRow => !!r);
 }

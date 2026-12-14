@@ -1,5 +1,11 @@
 import {
   PoolCategory,
+  addTasksToPlan,
+  denemePlanTasks,
+  denemeSummaries,
+  rankPlaceOf,
+  rankScopes,
+  telafiTemplate,
   assemble,
   denemeNet,
   fullTemplate,
@@ -122,5 +128,76 @@ describe('deneme', () => {
     expect(remainingSec(d, 1_000 + 60_000)).toBe(540);
     expect(remainingSec(d, 1_000 + 999_000)).toBe(0);
     expect(remainingSec({ ...d, startedAt: null }, 0)).toBe(600);
+  });
+
+  it('measures time per question: slowest, rushed and stuck', () => {
+    const sessions = [{ id: 's', name: 'S', minutes: 10, sections: [{ id: 'x', name: 'Mat', questionIds: ['a', 'b', 'c', 'd'], expected: 4 }] }];
+    const qs = new Map(['a', 'b', 'c', 'd'].map((id) => [id, { correctOptionId: 'a', categoryId: 'k' }] as const));
+    // pace = 600 / 4 = 150 sn
+    const r = scoreDeneme(
+      { sessions, wrongPerCorrect: 0, scoreKind: null, topicNames: {}, usedSec: [] },
+      { a: 'a', b: 'b', c: 'b' },
+      qs,
+      { a: 60, b: 10, c: 400, d: 5 }
+    );
+    expect(r.timing!.measured).toBeTrue();
+    expect(r.timing!.slowest[0].id).toBe('c');
+    expect(r.timing!.rushed.map((t) => t.id)).toEqual(['b']);
+    expect(r.timing!.stuck.map((t) => t.id)).toEqual(['c']);
+    expect(r.sections[0].avgSec).toBe(119);
+    expect(r.sections[0].paceSec).toBe(150);
+    const none = scoreDeneme({ sessions, wrongPerCorrect: 0, scoreKind: null, topicNames: {}, usedSec: [] }, {}, qs);
+    expect(none.timing!.measured).toBeFalse();
+  });
+
+  it('builds a telafi deneme and plan tasks from the weak konular', () => {
+    const topics = [
+      { categoryId: 'k1', topic: 'Kesirler', section: 'Matematik', correct: 0, wrong: 2, empty: 0, total: 2, net: 0 },
+      { categoryId: 'k2', topic: 'Paragraf', section: 'Türkçe', correct: 1, wrong: 1, empty: 0, total: 2, net: 1 },
+      { categoryId: 'k3', topic: 'Tam', section: 'Türkçe', correct: 2, wrong: 0, empty: 0, total: 2, net: 2 },
+    ];
+    const t = telafiTemplate({ title: 'LGS', grade: 8, wrongPerCorrect: 3 }, { topics })!;
+    expect(t.kind).toBe('telafi');
+    expect(questionTotal(t.sessions)).toBe(10);
+    expect(t.sessions[0].sections.flatMap((x) => x.parts.flatMap((p) => p.categoryIds))).toEqual(['k1', 'k2']);
+    const a = assemble(t.sessions, [cat('k1', 'Matematik', 8), cat('k2', 'Türkçe', 8), cat('k3', 'Türkçe', 8)]);
+    expect(a.total).toBe(10);
+    expect(a.sessions[0].sections.flatMap((x) => x.questionIds).some((id) => id.startsWith('k3'))).toBeFalse();
+    expect(telafiTemplate({ title: 'x', grade: 8, wrongPerCorrect: 3 }, { topics: [topics[2]] })).toBeNull();
+
+    const tasks = denemePlanTasks('d1', { title: 'LGS' }, { topics });
+    expect(tasks.length).toBe(2);
+    const days = [
+      { date: '2026-12-12', tasks: [] as { id: string }[] },
+      { date: '2026-12-13', tasks: [] as { id: string }[] },
+      { date: '2026-12-14', tasks: [{ id: tasks[1].id }] },
+    ];
+    expect(addTasksToPlan(days, tasks, '2026-12-13')).toBe(1);
+    expect(days[0].tasks.length).toBe(0);
+    expect(days[1].tasks[0].id).toBe(tasks[0].id);
+    expect(addTasksToPlan(days, tasks, '2026-12-13')).toBe(0);
+  });
+
+  it('ranks in class, school, district, city and Odivon', () => {
+    const p = rankPlaceOf({ city: 'Ankara', district: 'Çankaya', schoolLicense: { schoolId: 's1' }, classIds: ['c1', 'c2'] });
+    expect(p).toEqual({ city: 'Ankara', district: 'Ankara/Çankaya', schoolId: 's1', classId: 'c1' });
+    expect(rankScopes(p).map((s) => s.id)).toEqual(['class', 'school', 'district', 'city', 'all']);
+    expect(rankScopes(p)[2].label).toBe('Çankaya ilçesinde');
+    expect(rankScopes(rankPlaceOf({})).map((s) => s.id)).toEqual(['all']);
+    expect(rankPlaceOf({ district: 'Çankaya' }).district).toBeNull();
+  });
+
+  it('summarises denemeler for the parent with the net change', () => {
+    const mk = (id: string, templateId: string, net: number, at: number): any => ({
+      id, templateId, grade: 8, title: id, icon: '🎯', status: 'done', createdAt: at, finishedAt: at, scoreKind: 'lgs',
+      result: { net, total: 90, correct: 0, wrong: 0, empty: 0, score: 300, topics: [], timing: { rushed: [1, 2, 3] } },
+    });
+    const now = 10 * 86400000;
+    const rows = denemeSummaries([mk('old', 'lgs', 40, now - 9 * 86400000), mk('mini', 'mini', 10, now - 5 * 86400000), mk('new', 'lgs', 52.5, now - 86400000)], now);
+    expect(rows.map((r) => r.id)).toEqual(['new', 'mini', 'old']);
+    expect(rows[0].delta).toBe(12.5);
+    expect(rows[0].isNew).toBeTrue();
+    expect(rows[1].delta).toBeNull();
+    expect(rows[0].rushed).toBe(3);
   });
 });

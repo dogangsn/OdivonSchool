@@ -18,6 +18,8 @@ import { FirestoreService } from './firestore';
 import { LearningService } from './learning';
 import { AppUser } from '../../models/user';
 import { Question } from '../../models/question';
+import { RankPlace, RankRow } from '../deneme';
+import { rankCounts } from './deneme';
 import { categoriesForGrade, subjectsOf } from '../question-criteria';
 import {
   MockExam,
@@ -110,6 +112,11 @@ export class MockExamService {
   async leaderboard(examId: string, n = 20): Promise<MockResult[]> {
     const q = query(collection(this.firestore, 'mockResults'), where('examId', '==', examId), orderBy('net', 'desc'), limit(n));
     return (await getDocs(q)).docs.map((d) => d.data() as MockResult);
+  }
+
+  /** Rank per scope (sınıf, okul, ilçe, il, Odivon geneli). */
+  ranks(examId: string, net: number, place: RankPlace): Promise<RankRow[]> {
+    return rankCounts(this.firestore, 'mockResults', 'examId', examId, net, place);
   }
 
   /** Rank and participant count. */

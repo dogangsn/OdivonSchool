@@ -40,6 +40,10 @@ export interface AppUser {
   /** Last time the app was opened (epoch ms, written at most every few hours). */
   lastSeenAt?: number;
 
+  /** İl ve ilçe: deneme sıralamaları (il/ilçe) için, öğrenci Deneme Merkezi'nden seçer. */
+  city?: string | null;
+  district?: string | null;
+
   // Teacher profile
   school?: string;
   branch?: string;

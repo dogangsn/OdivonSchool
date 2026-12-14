@@ -38,3 +38,6 @@ h2 { font-size: 1.1rem; margin: 0 0 10px; }
 .bar .fill { width: 100%; max-width: 48px; background: var(--primary); border-radius: 8px 8px 0 0; min-height: 4px; }
 .bar .v { font-weight: 700; font-size: 0.8rem; }
 .bar small { font-size: 0.7rem; color: var(--text-secondary, #64748b); white-space: nowrap; }
+
+.place { display: grid; gap: 6px; padding: 12px 16px; }
+.place small { color: var(--text-secondary, #64748b); }

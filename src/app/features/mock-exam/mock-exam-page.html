@@ -103,8 +103,19 @@
           <span class="badge">🏆 {{ exam()?.title }} · {{ r.week }}</span>
           <div class="net"><strong>{{ r.net }}</strong><span>net</span></div>
           <p class="dyb">{{ r.correct }} doğru · {{ r.wrong }} yanlış · {{ r.empty }} boş</p>
-          @if (rank(); as rk) {
+          @if (ranks().length) {
+            <div class="ranks">
+              @for (x of ranks(); track x.scope.id) {
+                <div class="rk"><strong>{{ x.rank }}.</strong><span>{{ x.scope.label }}</span><small>{{ x.of }} öğrenci</small></div>
+              }
+            </div>
+          } @else if (rank(); as rk) {
             <p class="rank">Odivon geneli sıralaman: <b>{{ rk.rank }}.</b> / {{ rk.of }} öğrenci</p>
+          }
+          @if (user(); as u) {
+            @if (!u.city || !u.district) {
+              <div class="place"><app-rank-place [user]="u" /><small>İl ve ilçeni seçersen sonraki denemelerde il ve ilçe sıralaman da çıkar.</small></div>
+            }
           }
           @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
           <table class="sec-table">
