@@ -30,9 +30,59 @@ export function priceKurus(plan: PaidPlan, period: Period): number {
   return Math.round(priceTl(plan, period) * 100);
 }
 
-export function basketFor(plan: PaidPlan, period: Period): string {
+export function basketFor(plan: PaidPlan, period: Period, finalTl = priceTl(plan, period)): string {
   const name = `${PRICES[plan].label} - ${period === 'yearly' ? '1 yıllık' : '1 aylık'} üyelik`;
-  return Buffer.from(JSON.stringify([[name, priceTl(plan, period).toFixed(2), 1]])).toString('base64');
+  return Buffer.from(JSON.stringify([[name, finalTl.toFixed(2), 1]])).toString('base64');
+}
+
+export interface CouponDoc {
+  active?: boolean;
+  /** Yüzde indirim (1–90). */
+  percentOff?: number;
+  /** Sabit TL indirim. */
+  amountOffTl?: number;
+  /** Yalnızca belirli paketlerde geçerliyse (boşsa tüm paketler). */
+  plans?: string[];
+  expiresAt?: number;
+  maxUses?: number;
+  usedCount?: number;
+}
+
+export function normalizeCouponCode(raw: unknown): string {
+  if (typeof raw !== 'string') return '';
+  return raw.trim().toUpperCase().replace(/[^A-Z0-9_-]/g, '').slice(0, 32);
+}
+
+/** Geçerli kupon için uygulanacak indirim (kuruş); geçersizse null. */
+export function evaluateCouponKurus(
+  baseKurus: number,
+  plan: PaidPlan,
+  coupon: CouponDoc | null | undefined,
+  now = Date.now()
+): { finalKurus: number; discountKurus: number } | null {
+  if (!coupon || coupon.active === false) return null;
+  if (typeof coupon.expiresAt === 'number' && coupon.expiresAt > 0 && coupon.expiresAt < now) return null;
+  if (typeof coupon.maxUses === 'number' && coupon.maxUses > 0 && (coupon.usedCount ?? 0) >= coupon.maxUses) return null;
+  if (Array.isArray(coupon.plans) && coupon.plans.length > 0 && !coupon.plans.includes(plan)) return null;
+
+  let discount = 0;
+  if (typeof coupon.percentOff === 'number' && coupon.percentOff > 0) {
+    const pct = Math.min(90, Math.max(0, coupon.percentOff));
+    discount = Math.round((baseKurus * pct) / 100);
+  } else if (typeof coupon.amountOffTl === 'number' && coupon.amountOffTl > 0) {
+    discount = Math.round(coupon.amountOffTl * 100);
+  }
+  if (discount <= 0) return null;
+  // PayTR en az 1 TL (100 kuruş) kabul eder.
+  const finalKurus = Math.max(100, baseKurus - discount);
+  return { finalKurus, discountKurus: baseKurus - finalKurus };
+}
+
+/** Yıllık paketlerde 6 taksite kadar izin ver; aylık paket tek çekim. */
+export function installmentFields(period: Period): { no_installment: string; max_installment: string } {
+  return period === 'yearly'
+    ? { no_installment: '0', max_installment: '6' }
+    : { no_installment: '1', max_installment: '0' };
 }
 
 /** merchant_oid must be letters/digits only (no dashes), at most 64 chars. */

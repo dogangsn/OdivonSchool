@@ -62,6 +62,132 @@
                 <input type="range" min="1" max="20" step="1" [value]="z()" (input)="z.set(num($event)); set('z', z())" />
               </label>
             }
+            @case ('dna-sarmali') {
+              <label>Sarmalı Aç (Helikaz Eşlenme): %{{ dnaUnzip() }}
+                <input type="range" min="0" max="100" step="2" [value]="dnaUnzip()" (input)="dnaUnzip.set(num($event)); set('unzip', dnaUnzip())" />
+              </label>
+              <label>Dönüş hızı: {{ dnaSpeed().toFixed(2) }}
+                <input type="range" min="0" max="1.5" step="0.05" [value]="dnaSpeed()" (input)="dnaSpeed.set(num($event)); set('rotSpeed', dnaSpeed())" />
+              </label>
+            }
+            @case ('dalga-laboratuvari') {
+              <div class="btns">
+                @for (m of waveModes; track m.id) {
+                  <button type="button" class="btn sm" [class.primary]="waveMode() === m.id" [class.outline]="waveMode() !== m.id"
+                          (click)="waveMode.set(m.id); set('mode', m.id)">{{ m.label }}</button>
+                }
+              </div>
+              <label>Frekans: {{ waveFreq().toFixed(1) }} Hz
+                <input type="range" min="0.5" max="3.5" step="0.1" [value]="waveFreq()" (input)="waveFreq.set(num($event)); set('freq', waveFreq())" />
+              </label>
+              <label>Genlik: {{ waveAmp().toFixed(1) }}
+                <input type="range" min="0.3" max="2.2" step="0.1" [value]="waveAmp()" (input)="waveAmp.set(num($event)); set('amp', waveAmp())" />
+              </label>
+            }
+            @case ('3b-fonksiyon-yuzeyi') {
+              <div class="btns">
+                @for (s of surfaces; track s.id) {
+                  <button type="button" class="btn sm" [class.primary]="surface() === s.id" [class.outline]="surface() !== s.id"
+                          (click)="surface.set(s.id); set('surface', s.id)">{{ s.name }}</button>
+                }
+              </div>
+              <label>Parametre (a): {{ paramA().toFixed(1) }}
+                <input type="range" min="0.4" max="2.5" step="0.1" [value]="paramA()" (input)="paramA.set(num($event)); set('paramA', paramA())" />
+              </label>
+              <label class="chk"><input type="checkbox" [checked]="wire()" (change)="wire.set(checked($event)); set('wire', wire())" /> Kafes görünümü (wireframe)</label>
+              <label class="chk"><input type="checkbox" [checked]="autoRotate()" (change)="autoRotate.set(checked($event)); set('autoRotate', autoRotate())" /> Otomatik döndür</label>
+            }
+            @case ('manyetik-alan') {
+              <label>Pusula Konumu: {{ compassDeg() }}°
+                <input type="range" min="0" max="360" step="5" [value]="compassDeg()" (input)="compassDeg.set(num($event)); set('compassDeg', compassDeg())" />
+              </label>
+              <label>Mıknatıs Gücü: {{ magStrength().toFixed(1) }}×
+                <input type="range" min="0.4" max="2.2" step="0.1" [value]="magStrength()" (input)="magStrength.set(num($event)); set('strength', magStrength())" />
+              </label>
+              <div class="btns">
+                <button type="button" class="btn sm primary" (click)="set('flip', true)">⇄ Kutupları Ters Çevir (N ↔ S)</button>
+              </div>
+            }
+            @case ('kimyasal-molekuller') {
+              <div class="btns">
+                @for (m of molecules; track m.id) {
+                  <button type="button" class="btn sm" [class.primary]="molecule() === m.id" [class.outline]="molecule() !== m.id"
+                          (click)="molecule.set(m.id); set('molecule', m.id)">{{ m.name }} ({{ m.formula }})</button>
+                }
+              </div>
+              <label class="chk"><input type="checkbox" [checked]="electronCloud()" (change)="electronCloud.set(checked($event)); set('cloud', electronCloud())" /> Elektron bulutunu göster</label>
+            }
+            @case ('dunya-katmanlari') {
+              <label>Katmanları Ayır (Kesit): %{{ earthExplode() }}
+                <input type="range" min="0" max="100" step="2" [value]="earthExplode()" (input)="earthExplode.set(num($event)); set('explode', earthExplode())" />
+              </label>
+              <label class="chk"><input type="checkbox" [checked]="earthAtmo()" (change)="earthAtmo.set(checked($event)); set('atmo', earthAtmo())" /> Atmosfer halesini göster</label>
+            }
+            @case ('fraktal-agac') {
+              <div class="btns">
+                <button type="button" class="btn sm" [class.primary]="fractalMode() === 'tree'" [class.outline]="fractalMode() !== 'tree'"
+                        (click)="fractalMode.set('tree'); set('mode', 'tree')">🌿 3B Fraktal Ağaç</button>
+                <button type="button" class="btn sm" [class.primary]="fractalMode() === 'spiral'" [class.outline]="fractalMode() !== 'spiral'"
+                        (click)="fractalMode.set('spiral'); set('mode', 'spiral')">🌻 Altın Oran Spirali</button>
+              </div>
+              <label>Derinlik / Yoğunluk: {{ fractalDepth() }}
+                <input type="range" min="2" max="5" step="1" [value]="fractalDepth()" (input)="fractalDepth.set(num($event)); set('depth', fractalDepth())" />
+              </label>
+              @if (fractalMode() === 'tree') {
+                <label>Dallanma Açısı: {{ fractalAngle() }}°
+                  <input type="range" min="15" max="55" step="1" [value]="fractalAngle()" (input)="fractalAngle.set(num($event)); set('angle', fractalAngle())" />
+                </label>
+              }
+            }
+            @case ('kalp-dolasim') {
+              <label>Nabız (BPM): {{ bpm() }} atım/dk
+                <input type="range" min="50" max="160" step="5" [value]="bpm()" (input)="bpm.set(num($event)); set('bpm', bpm())" />
+              </label>
+              <div class="btns">
+                <button type="button" class="btn sm outline" (click)="bpm.set(65); set('bpm', 65)">🧘 Dinlenme (65)</button>
+                <button type="button" class="btn sm outline" (click)="bpm.set(100); set('bpm', 100)">🚶 Yürüyüş (100)</button>
+                <button type="button" class="btn sm outline" (click)="bpm.set(145); set('bpm', 145)">🏃 Koşu (145)</button>
+              </div>
+            }
+            @case ('elektrik-devresi') {
+              <div class="btns">
+                <button type="button" class="btn sm" [class.primary]="circuitMode() === 'series'" [class.outline]="circuitMode() !== 'series'"
+                        (click)="circuitMode.set('series'); set('mode', 'series')">Seri Devre</button>
+                <button type="button" class="btn sm" [class.primary]="circuitMode() === 'parallel'" [class.outline]="circuitMode() !== 'parallel'"
+                        (click)="circuitMode.set('parallel'); set('mode', 'parallel')">Paralel Devre</button>
+              </div>
+              <label>Pil Voltajı (V): {{ voltage() }} V
+                <input type="range" min="3" max="24" step="1" [value]="voltage()" (input)="voltage.set(num($event)); set('voltage', voltage())" />
+              </label>
+              <label>Ampul Direnci (R): {{ resistance() }} Ω
+                <input type="range" min="1" max="12" step="1" [value]="resistance()" (input)="resistance.set(num($event)); set('resistance', resistance())" />
+              </label>
+            }
+            @case ('optik-prizma') {
+              <div class="btns">
+                <button type="button" class="btn sm" [class.primary]="prismIor() === 1.33" [class.outline]="prismIor() !== 1.33"
+                        (click)="prismIor.set(1.33); set('ior', 1.33)">💧 Su (1,33)</button>
+                <button type="button" class="btn sm" [class.primary]="prismIor() === 1.52" [class.outline]="prismIor() !== 1.52"
+                        (click)="prismIor.set(1.52); set('ior', 1.52)">🪟 Cam (1,52)</button>
+                <button type="button" class="btn sm" [class.primary]="prismIor() === 2.42" [class.outline]="prismIor() !== 2.42"
+                        (click)="prismIor.set(2.42); set('ior', 2.42)">💎 Elmas (2,42)</button>
+              </div>
+              <label>Işık Geliş Açısı: {{ prismAngle() }}°
+                <input type="range" min="5" max="45" step="1" [value]="prismAngle()" (input)="prismAngle.set(num($event)); set('angle', prismAngle())" />
+              </label>
+            }
+            @case ('ay-evreleri') {
+              <label>Ay’ın Yörünge Açısı: {{ moonAngle() }}°
+                <input type="range" min="0" max="360" step="5" [value]="moonAngle()" (input)="moonAngle.set(num($event)); moonPlaying.set(false); set('angle', moonAngle())" />
+              </label>
+              <div class="btns">
+                <button type="button" class="btn sm outline" (click)="moonPlaying.set(!moonPlaying()); set('play', moonPlaying())">{{ moonPlaying() ? '⏸ Durdur' : '▶ Döndür' }}</button>
+                <button type="button" class="btn sm outline" (click)="moonAngle.set(0); moonPlaying.set(false); set('angle', 0)">🌑 Yeni Ay / Güneş Tutulması</button>
+                <button type="button" class="btn sm outline" (click)="moonAngle.set(90); moonPlaying.set(false); set('angle', 90)">🌓 İlk Dördün</button>
+                <button type="button" class="btn sm outline" (click)="moonAngle.set(180); moonPlaying.set(false); set('angle', 180)">🌕 Dolunay / Ay Tutulması</button>
+                <button type="button" class="btn sm outline" (click)="moonAngle.set(270); moonPlaying.set(false); set('angle', 270)">🌗 Son Dördün</button>
+              </div>
+            }
           }
         </div>
       </div>

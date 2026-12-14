@@ -17,13 +17,17 @@ import {
   PRICES,
   basketFor,
   callbackHash,
+  evaluateCouponKurus,
+  installmentFields,
   isPaidPlan,
   isPeriod,
   makeMerchantOid,
   newExpiry,
+  normalizeCouponCode,
   priceKurus,
   safeEqual,
   tokenHash,
+  type CouponDoc,
 } from '../../functions/src/paytrLogic';
 
 const GET_TOKEN_URL = 'https://www.paytr.com/odeme/api/get-token';
@@ -47,7 +51,7 @@ export async function paytrStart({ data, auth, request }: CallableRequest, env: 
     throw new HttpsError('failed-precondition', 'PayTR mağaza bilgileri henüz girilmedi.');
   }
 
-  const { plan, period, phone, address } = (data ?? {}) as Record<string, unknown>;
+  const { plan, period, phone, address, couponCode } = (data ?? {}) as Record<string, unknown>;
   if (!isPaidPlan(plan) || !isPeriod(period)) throw new HttpsError('invalid-argument', 'Geçersiz paket.');
   const phoneClean = cleanText(phone, 20).replace(/[^\d+]/g, '');
   if (phoneClean.replace(/\D/g, '').length < 10) {
@@ -62,16 +66,33 @@ export async function paytrStart({ data, auth, request }: CallableRequest, env: 
   }
   if (user.suspended) throw new HttpsError('permission-denied', 'Hesabın askıya alınmış.');
 
+  const baseKurus = priceKurus(plan, period);
+  let finalKurus = baseKurus;
+  let appliedCoupon = '';
+  let discountTl = 0;
+  const code = normalizeCouponCode(couponCode);
+  if (code) {
+    const cSnap = await db.get(`coupons/${code}`);
+    const evaluated = cSnap.exists ? evaluateCouponKurus(baseKurus, plan, cSnap.data as CouponDoc) : null;
+    if (!evaluated) {
+      throw new HttpsError('invalid-argument', 'İndirim kodu geçersiz veya süresi dolmuş.');
+    }
+    finalKurus = evaluated.finalKurus;
+    discountTl = evaluated.discountKurus / 100;
+    appliedCoupon = code;
+  }
+
   const ip = (request.headers.get('CF-Connecting-IP') ?? '127.0.0.1').replace(/^::ffff:/, '').slice(0, 39);
+  const inst = installmentFields(period);
   const fields = {
     merchant_id: m.id,
     user_ip: ip,
     merchant_oid: makeMerchantOid(),
     email: email.slice(0, 100),
-    payment_amount: String(priceKurus(plan, period)),
-    user_basket: basketFor(plan, period),
-    no_installment: '1',
-    max_installment: '0',
+    payment_amount: String(finalKurus),
+    user_basket: basketFor(plan, period, finalKurus / 100),
+    no_installment: inst.no_installment,
+    max_installment: inst.max_installment,
     currency: 'TL',
     test_mode: env.PAYTR_TEST_MODE === '0' ? '0' : '1',
   };
@@ -95,7 +116,10 @@ export async function paytrStart({ data, auth, request }: CallableRequest, env: 
     email,
     plan,
     period,
-    amount: priceKurus(plan, period) / 100,
+    amount: finalKurus / 100,
+    expectedKurus: finalKurus,
+    couponCode: appliedCoupon,
+    discountTl,
     currency: 'TRY',
     provider: 'paytr',
     status: 'pending',
@@ -178,11 +202,12 @@ export async function paytrCallback(request: Request, env: Env): Promise<Respons
       console.error('PayTR payment doc has bad plan', oid);
       return text('OK');
     }
-    const paid = Number(b.payment_amount ?? totalAmount);
-    if (Number.isFinite(paid) && paid < priceKurus(plan, period)) {
+    const expectedKurus = typeof pay.expectedKurus === 'number' && pay.expectedKurus >= 100 ? pay.expectedKurus : priceKurus(plan, period);
+    const paid = Number(totalAmount);
+    if (!Number.isFinite(paid) || paid < expectedKurus) {
       console.error('PayTR paid amount lower than price', oid, paid);
       const ok = await db.commit([
-        { merge: payPath, ifUpdateTime: paySnap.updateTime, data: { status: 'amount_mismatch', totalAmount: Number(totalAmount), updatedAt: now } },
+        { merge: payPath, ifUpdateTime: paySnap.updateTime, data: { status: 'amount_mismatch', totalAmount: Number.isFinite(paid) ? paid : 0, updatedAt: now } },
       ]);
       if (ok) return text('OK');
       continue;

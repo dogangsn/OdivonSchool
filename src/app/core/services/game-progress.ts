@@ -3,6 +3,7 @@ import { Firestore, addDoc, collection, doc, updateDoc } from '@angular/fire/fir
 import { firstValueFrom, take } from 'rxjs';
 import { AuthService } from './auth';
 import { ClassroomService } from './classroom';
+import { WeeklyLeagueService } from './weekly-league';
 import { AssignmentRef } from '../../models/classroom';
 import { GameOutcome, GameResultDoc, GameReward } from '../../games/game-models';
 import { entryFromOutcome } from '../tracking';
@@ -38,6 +39,7 @@ export class GameProgressService {
   private firestore = inject(Firestore);
   private auth = inject(AuthService);
   private classroom = inject(ClassroomService);
+  private weeklyLeague = inject(WeeklyLeagueService);
 
   /** `assignment` is set when the game was played as a teacher's ödev. */
   async complete(
@@ -96,6 +98,7 @@ export class GameProgressService {
     await Promise.all([
       this.classroom.recordProgress(user, entryFromOutcome(outcome), streakDays),
       reward.saved ? this.classroom.recordLeague(user, xpGained) : Promise.resolve(),
+      reward.saved ? this.weeklyLeague.recordXp(user, xpGained, xpTotal).catch(() => undefined) : Promise.resolve(),
     ]);
     if (assignment) {
       try {
@@ -117,8 +120,10 @@ export class GameProgressService {
     const daily = applyStudy(user, answered, new Date(), maxFreezesFor(user));
     const xpGained = xpForTest(correct);
     try {
-      await updateDoc(doc(this.firestore, `users/${user.uid}`), { xp: (user.xp ?? 0) + xpGained, ...daily.update });
+      const nextXp = (user.xp ?? 0) + xpGained;
+      await updateDoc(doc(this.firestore, `users/${user.uid}`), { xp: nextXp, ...daily.update });
       void this.classroom.recordLeague(user, xpGained).catch(() => undefined);
+      void this.weeklyLeague.recordXp(user, xpGained, nextXp).catch(() => undefined);
       return { daily, xpGained };
     } catch (err) {
       console.error('[GameProgress] saving study failed:', err);

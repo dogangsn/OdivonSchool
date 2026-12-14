@@ -8,9 +8,9 @@ export interface ToolDef {
 }
 
 export const TOOL_CATEGORIES: { id: ToolDef['category']; title: string }[] = [
-  { id: 'matematik', title: 'Matematik' },
+  { id: 'matematik', title: 'Matematik, Fen & Hesaplama' },
   { id: 'yonetim', title: 'Sınıf Yönetimi' },
-  { id: 'zaman', title: 'Zaman' },
+  { id: 'zaman', title: 'Zaman ve Odaklanma' },
   { id: 'okuma', title: 'Okuma, Dikkat ve Mola' },
   { id: 'etkinlik', title: 'Etkinlik Üreticileri' },
 ];
@@ -22,6 +22,30 @@ export const TOOLS: ToolDef[] = [
     title: 'Grafik Hesap Makinesi',
     description: 'Fonksiyonu yaz, grafiği anında çizilsin; kaydırıcılar, kökler, kesişimler ve hesaplama.',
     link: '/araclar/grafik-hesap-makinesi',
+    category: 'matematik',
+  },
+  {
+    id: 'periyodik-tablo',
+    emoji: '⚗️',
+    title: 'İnteraktif Periyodik Tablo',
+    description: '118 element, katman dizilimi, kategori filtresi ve mini element bulma oyunu.',
+    link: '/araclar/periyodik-tablo',
+    category: 'matematik',
+  },
+  {
+    id: 'birim-cevirici',
+    emoji: '📐',
+    title: 'Birim Çevirici',
+    description: 'Uzunluk, alan, hacim, kütle, zaman, sıcaklık, hız ve veri dönüşümleri; formülüyle.',
+    link: '/araclar/birim-cevirici',
+    category: 'matematik',
+  },
+  {
+    id: 'takdir-tesekkur',
+    emoji: '🏅',
+    title: 'Takdir – Teşekkür Hesaplayıcı',
+    description: 'Ortaokul ve lise şablonlarıyla ağırlıklı ortalama ve belge durumu hesapla.',
+    link: '/araclar/takdir-tesekkur',
     category: 'matematik',
   },
   {
@@ -105,6 +129,14 @@ export const TOOLS: ToolDef[] = [
     category: 'zaman',
   },
   {
+    id: 'pomodoro',
+    emoji: '🍅',
+    title: 'Pomodoro & Odaklanma Sayacı',
+    description: '25+5 / 40+10 çalışma-mola döngüsü ve sakinleştirici ortam sesleriyle odaklan.',
+    link: '/araclar/pomodoro',
+    category: 'zaman',
+  },
+  {
     id: 'kac-ders-kaldi',
     emoji: '🔔',
     title: 'Öğretmenim Kaç Ders Kaldı?',
@@ -151,6 +183,14 @@ export const TOOLS: ToolDef[] = [
     description: 'Kelimelerini yaz, bulmacayı oluştur, cevap anahtarıyla yazdır veya PDF kaydet.',
     link: '/araclar/kelime-avi',
     category: 'etkinlik',
+  },
+  {
+    id: 'kelime-bulutu',
+    emoji: '☁️',
+    title: 'Kelime Bulutu & Çıkış Bileti',
+    description: 'Ders sonunda sınıfın yanıtlarından canlı büyüyen kelime bulutu oluştur ve yazdır.',
+    link: '/araclar/kelime-bulutu',
+    category: 'yonetim',
   },
   {
     id: 'islem-kagidi',

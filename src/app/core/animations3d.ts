@@ -57,6 +57,105 @@ export const ANIMATIONS_3D: Anim3dInfo[] = [
     summary: 'İlk 20 elementin çekirdeğini ve katmanlardaki elektronlarını 3B incele.',
     tasks: ['Karbonun kaç elektron katmanı var?', 'Son katmanında 8 elektron olan elementleri bul.', 'Proton sayısı artınca ne değişiyor?'],
   },
+  {
+    slug: 'dna-sarmali',
+    title: 'DNA Çift Sarmalı & Eşlenme',
+    emoji: '🧬',
+    subject: 'Fen Bilimleri',
+    grades: '8-12',
+    summary: 'Işıltılı 3B DNA çift sarmalını döndür, baz çiftlerine dokun ve helikaz sürgüsüyle sarmalı fermuar gibi aç.',
+    tasks: ['Adenin (A) hangi bazla eşleşir ve aralarında kaç hidrojen bağı vardır?', 'Sarmalı aç sürgüsünü %100 yapıp iki zincirin ayrılışını izle.', 'Guanin (G) – Sitozin (C) çiftine dokunup bağ sayısını kontrol et.'],
+  },
+  {
+    slug: 'dalga-laboratuvari',
+    title: '3B Dalga & Girişim Laboratuvarı',
+    emoji: '🌊',
+    subject: 'Fen Bilimleri',
+    grades: '7-12',
+    summary: 'Tek kaynak, çift kaynak Young girişimi ve duran dalgaları canlı 3B renk haritasıyla gözlemle.',
+    tasks: ['Çift Kaynak Girişimi modunda yapıcı (parlak tepe) ve yıkıcı (düğüm) çizgilerini incele.', 'Frekansı artırdıkça dalga boyu nasıl değişiyor?', 'Duran dalga modunda sabit kalan düğüm noktalarını bul.'],
+  },
+  {
+    slug: '3b-fonksiyon-yuzeyi',
+    title: '3B Matematik Yüzeyleri',
+    emoji: '🌌',
+    subject: 'Matematik',
+    grades: '9-12',
+    summary: 'Eyer yüzeyi, paraboloid, 3B sinc dalgası ve Möbius şeridi gibi ileri yüzeyleri canlı parametrelerle keşfet.',
+    tasks: ['Eyer yüzeyinde (z = x² − y²) bir yönde yukarı, dik yönde aşağı bükülmeyi incele.', '3B Dalga Tepesi (sinc) yüzeyinde ölçek parametresini artır.', 'Möbius şeridini çevirip kaç yüzü olduğunu takip et.'],
+  },
+  {
+    slug: 'manyetik-alan',
+    title: '3B Manyetik Alan & Pusula',
+    emoji: '🧲',
+    subject: 'Fen Bilimleri',
+    grades: '6-11',
+    summary: 'Çubuk mıknatısın 3B alan çizgilerini, N→S akış parçacıklarını ve çevresinde dönen pusula iğnesini gözlemle.',
+    tasks: ['Alan çizgileri hangi kutuptan çıkıp hangi kutba giriyor?', 'Kutupları ters çevirince pusula iğnesi nasıl yön değiştiriyor?', 'Pusula açısını kaydırıp ekvator ve kutup noktalarındaki yönelimi karşılaştır.'],
+  },
+  {
+    slug: 'kimyasal-molekuller',
+    title: '3B Molekül Geometrisi (VSEPR)',
+    emoji: '🧪',
+    subject: 'Fen Bilimleri',
+    grades: '8-12',
+    summary: 'Su, karbondioksit, metan, amonyak ve benzen halkasının 3B bağ açılarını ve elektron bulutlarını incele.',
+    tasks: ['Su (H₂O) neden doğrusal değil de 104,5° kırık doğrudur?', 'Metan (CH₄) molekülünü çevirip düzgün dörtyüzlü simetrisini gör.', 'Benzen (C₆H₆) halkasındaki karbon sayısını say.'],
+  },
+  {
+    slug: 'dunya-katmanlari',
+    title: 'Dünya’nın Katmanları (3B Kesit)',
+    emoji: '🌋',
+    subject: 'Fen Bilimleri',
+    grades: '5-10',
+    summary: 'Yer kabuğu, manto, dış çekirdek ve iç çekirdeği patlatılmış 3B kesit modeliyle katman katman keşfet.',
+    tasks: ['Katmanları Ayır sürgüsünü artırıp iç çekirdeğe dokun.', 'Dünya’nın manyetik alanını hangi sıvı katman oluşturur?', 'En sıcak ve en ince katmanları karşılaştır.'],
+  },
+  {
+    slug: 'fraktal-agac',
+    title: '3B Fraktal & Altın Oran Bahçesi',
+    emoji: '🌿',
+    subject: 'Matematik',
+    grades: '6-12',
+    summary: 'Özyinelemeli 3B fraktal ağaç dallanmasını ve doğadaki 137,5° Altın Açı (Fibonacci) ayçiçeği spiralini keşfet.',
+    tasks: ['Fraktal derinliğini artırırken dal sayısının nasıl üssel büyüdüğünü izle.', 'Dallanma açısını 20° ile 45° arasında değiştir.', 'Altın Oran Spirali moduna geçip doğadaki Fibonacci dizilimini incele.'],
+  },
+  {
+    slug: 'kalp-dolasim',
+    title: '3B Atan Kalp & Kan Dolaşımı',
+    emoji: '❤️',
+    subject: 'Fen Bilimleri',
+    grades: '6-11',
+    summary: 'Gerçek zamanlı atan 3B kalbi, temiz (kırmızı) ve kirli (mavi) kan hücrelerinin büyük-küçük dolaşımını incele.',
+    tasks: ['Nabzı 140 BPM’e çıkarıp (koşu hâli) kan akış hızını gözlemle.', 'Kalbin sol ve sağ odacıklarına dokunup görevlerini oku.', 'Mavi (oksijensiz) kanın akciğerlerde nasıl kırmızıya döndüğünü takip et.'],
+  },
+  {
+    slug: 'elektrik-devresi',
+    title: '3B Elektrik Devresi & Elektron Akışı',
+    emoji: '⚡',
+    subject: 'Fen Bilimleri',
+    grades: '5-10',
+    summary: 'Seri ve paralel devrelerde voltaj ve direnci değiştir; ampul parlaklığı ile 3B elektron akış hızını canlı izle.',
+    tasks: ['Voltajı artırıp akımın (I = V/R) ve ampul parlaklığının nasıl arttığını gör.', 'Seri devreden paralel devreye geç: ampullerin parlaklığı neden artıyor?', 'Direnci yükseltince elektronların hızı nasıl değişiyor?'],
+  },
+  {
+    slug: 'optik-prizma',
+    title: '3B Optik Prizma & Işık Kırılması',
+    emoji: '🌈',
+    subject: 'Fen Bilimleri',
+    grades: '7-10',
+    summary: 'Beyaz ışığın cam prizmada 7 gökkuşağı rengine ayrılışını (dispersiyon) geliş açısı ve ortam indisiyle keşfet.',
+    tasks: ['Hangi renk ışık en az, hangisi en çok kırılıyor?', 'Ortamı Su’dan Elmas’a geçirip renklerin yayılma açısını karşılaştır.', 'Geliş açısını değiştirerek kırılma yönünü incele.'],
+  },
+  {
+    slug: 'ay-evreleri',
+    title: '3B Ay’ın Evreleri & Tutulmalar',
+    emoji: '🌙',
+    subject: 'Fen Bilimleri',
+    grades: '5-8',
+    summary: 'Ay’ı Dünya çevresinde döndür; Yeni Ay, İlk Dördün, Dolunay, Son Dördün evreleri ile Güneş ve Ay tutulmasını gör.',
+    tasks: ['Dolunay evresinde Güneş, Dünya ve Ay nasıl sıralanır?', 'Güneş Tutulması düğmesine basıp Ay’ın gölgesinin nereye düştüğünü gör.', 'Yeni Ay ile Dolunay arasındaki açı kaç derecedir?'],
+  },
 ];
 
 export function anim3d(slug: string): Anim3dInfo | undefined {
@@ -227,4 +326,163 @@ export function periodAndGroup(z: number): { period: number; group: number } {
   // 1A-8A grup (He is 8A).
   const group = z === 2 ? 8 : last;
   return { period, group };
+}
+
+// ------------------------------------------------------------ DNA Çift Sarmalı
+export type DnaBaseCode = 'A' | 'T' | 'G' | 'C';
+
+export interface DnaBaseInfo {
+  code: DnaBaseCode;
+  name: string;
+  pair: DnaBaseCode;
+  bonds: 2 | 3;
+  color: number;
+  note: string;
+}
+
+export const DNA_BASES: Record<DnaBaseCode, DnaBaseInfo> = {
+  A: { code: 'A', name: 'Adenin', pair: 'T', bonds: 2, color: 0x10b981, note: 'Pürin bazıdır; her zaman Timin (T) ile 2 zayıf hidrojen bağı kurar.' },
+  T: { code: 'T', name: 'Timin', pair: 'A', bonds: 2, color: 0xf59e0b, note: 'Pirimidin bazıdır; yalnızca DNA’da bulunur ve Adenin (A) ile 2 bağ kurar.' },
+  G: { code: 'G', name: 'Guanin', pair: 'C', bonds: 3, color: 0x38bdf8, note: 'Pürin bazıdır; Sitozin (C) ile 3 hidrojen bağı kurarak sarmalı güçlendirir.' },
+  C: { code: 'C', name: 'Sitozin', pair: 'G', bonds: 3, color: 0xf43f5e, note: 'Pirimidin bazıdır; Guanin (G) ile 3 zayıf hidrojen bağı kurar.' },
+};
+
+export function dnaComplement(seq: readonly DnaBaseCode[]): DnaBaseCode[] {
+  return seq.map((b) => DNA_BASES[b].pair);
+}
+
+// ------------------------------------------------------------ 3B Dalga Laboratuvarı
+export type WaveMode = 'single' | 'interference' | 'standing';
+
+export const WAVE_MODES: readonly { id: WaveMode; label: string }[] = [
+  { id: 'single', label: 'Tek Kaynak' },
+  { id: 'interference', label: 'Çift Kaynak Girişimi' },
+  { id: 'standing', label: 'Duran Dalga' },
+];
+
+export function waveHeight(x: number, z: number, t: number, freq: number, amp: number, mode: WaveMode): number {
+  const k = freq * 1.1;
+  const w = freq * 2.6;
+  if (mode === 'single') {
+    const r = Math.hypot(x, z);
+    return Math.sin(k * r - w * t) * amp * Math.exp(-r * 0.045);
+  }
+  if (mode === 'interference') {
+    const r1 = Math.hypot(x - 3.2, z);
+    const r2 = Math.hypot(x + 3.2, z);
+    const w1 = Math.sin(k * r1 - w * t) * Math.exp(-r1 * 0.035);
+    const w2 = Math.sin(k * r2 - w * t) * Math.exp(-r2 * 0.035);
+    return (w1 + w2) * amp * 0.65;
+  }
+  // standing wave
+  return Math.sin(x * freq * 0.55) * Math.sin(z * freq * 0.55) * Math.cos(w * t) * amp;
+}
+
+// ------------------------------------------------------------ 3B Matematik Yüzeyleri
+export type Surface3dId = 'saddle' | 'paraboloid' | 'sinc' | 'mobius';
+
+export interface Surface3dSpec {
+  id: Surface3dId;
+  name: string;
+  formula: string;
+  desc: string;
+}
+
+export const SURFACES_3D: readonly Surface3dSpec[] = [
+  { id: 'saddle', name: 'Eyer Yüzeyi', formula: 'z = a · (x² − y²) / 4', desc: 'Hiperbolik paraboloid: bir eksende çukur, dik eksende tümsek; mimaride ince kabuk çatılarda kullanılır.' },
+  { id: 'paraboloid', name: 'Paraboloid Çanak', formula: 'z = a · (x² + y²) / 6 − 2', desc: 'Uydu antenleri ve güneş ocakları gelen paralel ışınları bu yüzeyin odağında toplar.' },
+  { id: 'sinc', name: '3B Dalga Tepesi', formula: 'z = 3 · sin(a·r) / (a·r)', desc: 'Sinyal işleme ve optik kırınımda ortaya çıkan radyal sinc yüzeyi.' },
+  { id: 'mobius', name: 'Möbius Şeridi', formula: 'Tek yüzlü topolojik yüzey', desc: 'Bir şeridi 180° büküp uçlarını birleştirince tek yüzü ve tek kenarı olan şaşırtıcı bir yüzey oluşur.' },
+];
+
+export function surfaceHeight(id: Exclude<Surface3dId, 'mobius'>, x: number, z: number, a: number): number {
+  if (id === 'saddle') return (a * (x * x - z * z)) / 6;
+  if (id === 'paraboloid') return (a * (x * x + z * z)) / 8 - 2.2;
+  const r = Math.hypot(x, z) * Math.max(0.4, a);
+  return r < 0.001 ? 3 : (3 * Math.sin(r)) / r;
+}
+
+// ------------------------------------------------------------ 3B Moleküller (VSEPR)
+export type MoleculeId = 'h2o' | 'co2' | 'ch4' | 'nh3' | 'c6h6';
+
+export interface MoleculeSpec {
+  id: MoleculeId;
+  name: string;
+  formula: string;
+  geometry: string;
+  angle: string;
+  polarity: 'Polar' | 'Apolar';
+  desc: string;
+}
+
+export const MOLECULES_3D: readonly MoleculeSpec[] = [
+  { id: 'h2o', name: 'Su', formula: 'H₂O', geometry: 'Kırık Doğru', angle: '104,5°', polarity: 'Polar', desc: 'Oksijen üzerindeki 2 ortaklanmamış elektron çifti bağları iterek 104,5° açı oluşturur.' },
+  { id: 'co2', name: 'Karbondioksit', formula: 'CO₂', geometry: 'Doğrusal', angle: '180°', polarity: 'Apolar', desc: 'Karbon iki oksijenle çift bağ (O=C=O) yapar; simetrik olduğu için apolardır.' },
+  { id: 'ch4', name: 'Metan', formula: 'CH₄', geometry: 'Düzgün Dörtyüzlü', angle: '109,5°', polarity: 'Apolar', desc: 'Doğal gazın ana bileşeni; 4 hidrojen uzayda birbirinden en uzak 109,5° açıyla yerleşir.' },
+  { id: 'nh3', name: 'Amonyak', formula: 'NH₃', geometry: 'Üçgen Piramit', angle: '107°', polarity: 'Polar', desc: 'Azot üzerindeki 1 elektron çifti üç hidrojeni aşağı iterek piramit şekli verir.' },
+  { id: 'c6h6', name: 'Benzen', formula: 'C₆H₆', geometry: 'Düzlemsel Altıgen', angle: '120°', polarity: 'Apolar', desc: '6 karbonun oluşturduğu aromatik halka; organik kimyanın en temel yapılarından biridir.' },
+];
+
+// ------------------------------------------------------------ Dünya'nın Katmanları
+export interface EarthLayerSpec {
+  id: string;
+  name: string;
+  depth: string;
+  temp: string;
+  state: string;
+  color: number;
+  radius: number;
+  desc: string;
+}
+
+export const EARTH_LAYERS: readonly EarthLayerSpec[] = [
+  { id: 'ic-cekirdek', name: 'İç Çekirdek', depth: '5.150 – 6.371 km', temp: '~5.500 °C', state: 'Katı (Demir-Nikel)', color: 0xfef08a, radius: 1.5, desc: 'Aşırı yüksek basınç nedeniyle Güneş yüzeyi kadar sıcak olmasına rağmen katı hâldedir.' },
+  { id: 'dis-cekirdek', name: 'Dış Çekirdek', depth: '2.900 – 5.150 km', temp: '4.000 – 5.000 °C', state: 'Sıvı (Erimiş Demir)', color: 0xf97316, radius: 2.7, desc: 'Sıvı metalin dönme hareketi Dünya’yı güneş rüzgârlarından koruyan manyetik alanı üretir.' },
+  { id: 'manto', name: 'Manto', depth: '35 – 2.900 km', temp: '1.000 – 3.700 °C', state: 'Yarı Akışkan (Magma)', color: 0xdc2626, radius: 4.3, desc: 'Dünya hacminin %84’ünü oluşturur; konveksiyon akımları kıtaları ve depremleri hareket ettirir.' },
+  { id: 'kabuk', name: 'Yer Kabuğu (Litosfer)', depth: '0 – 35 km', temp: 'Ortalama 15 °C', state: 'Katı Kayaç', color: 0x2563eb, radius: 4.75, desc: 'Üzerinde yaşadığımız en ince katman; okyanus tabanlarında ince, dağların altında kalındır.' },
+];
+
+// ------------------------------------------------------------ 3B Fraktal & Altın Oran
+export const GOLDEN_ANGLE_RAD = Math.PI * (3 - Math.sqrt(5)); // ~137.5077°
+
+export function fibonacciSpiralPoint(index: number, scale = 0.28): { x: number; y: number; z: number } {
+  const r = scale * Math.sqrt(index);
+  const theta = index * GOLDEN_ANGLE_RAD;
+  const y = -2.2 + Math.sqrt(index) * 0.24;
+  return { x: r * Math.cos(theta), y, z: r * Math.sin(theta) };
+}
+
+// ------------------------------------------------------------ Elektrik Devresi (Ohm Kanunu)
+export type CircuitMode = 'series' | 'parallel';
+
+export function circuitMetrics(voltage: number, resistance: number, mode: CircuitMode): {
+  totalR: number;
+  totalI: number;
+  bulbPower: number;
+} {
+  const v = Math.max(1, voltage);
+  const r = Math.max(0.5, resistance);
+  // 2 özdeş ampul
+  const totalR = mode === 'series' ? r * 2 : r / 2;
+  const totalI = v / totalR;
+  const bulbI = mode === 'series' ? totalI : totalI / 2;
+  const bulbPower = bulbI * bulbI * r;
+  return {
+    totalR: Math.round(totalR * 100) / 100,
+    totalI: Math.round(totalI * 100) / 100,
+    bulbPower: Math.round(bulbPower * 100) / 100,
+  };
+}
+
+// ------------------------------------------------------------ Ay'ın Evreleri
+export function moonPhaseName(angleDeg: number): string {
+  const a = ((angleDeg % 360) + 360) % 360;
+  if (a < 22.5 || a >= 337.5) return 'Yeni Ay (Güneş Tutulması hizası)';
+  if (a < 67.5) return 'Hilal (Büyüyen)';
+  if (a < 112.5) return 'İlk Dördün';
+  if (a < 157.5) return 'Şişkin Ay (Büyüyen)';
+  if (a < 202.5) return 'Dolunay (Ay Tutulması hizası)';
+  if (a < 247.5) return 'Şişkin Ay (Küçülen)';
+  if (a < 292.5) return 'Son Dördün';
+  return 'Hilal (Küçülen)';
 }

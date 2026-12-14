@@ -1,4 +1,4 @@
-import { ANIMATIONS_3D, NEUTRONS, PLANETS, SOLIDS, ELEMENTS, eulerValue, keyDate, northSeason, orbitAngle, periodAndGroup, sceneDistance, shells } from './animations3d';
+import { ANIMATIONS_3D, DNA_BASES, EARTH_LAYERS, MOLECULES_3D, NEUTRONS, PLANETS, SOLIDS, ELEMENTS, circuitMetrics, dnaComplement, eulerValue, fibonacciSpiralPoint, keyDate, moonPhaseName, northSeason, orbitAngle, periodAndGroup, sceneDistance, shells, surfaceHeight, waveHeight } from './animations3d';
 
 describe('animations3d', () => {
   it('her sahnenin benzersiz adı ve görevleri var', () => {
@@ -39,5 +39,35 @@ describe('animations3d', () => {
     expect(NEUTRONS.length).toBe(20);
     expect(periodAndGroup(17)).toEqual({ period: 3, group: 7 });
     expect(periodAndGroup(2)).toEqual({ period: 1, group: 8 });
+  });
+
+  it('DNA baz eşleşmesi ve hidrojen bağ sayıları doğru', () => {
+    expect(dnaComplement(['A', 'T', 'G', 'C'])).toEqual(['T', 'A', 'C', 'G']);
+    expect(DNA_BASES.A.bonds).toBe(2);
+    expect(DNA_BASES.G.bonds).toBe(3);
+  });
+
+  it('3B dalga ve matematik yüzeyi hesapları sonlu değer üretir', () => {
+    expect(Number.isFinite(waveHeight(1, 2, 0.5, 1.6, 1.1, 'interference'))).toBeTrue();
+    expect(Number.isFinite(waveHeight(0, 0, 1, 2, 1, 'standing'))).toBeTrue();
+    expect(surfaceHeight('sinc', 0, 0, 1)).toBe(3);
+    expect(surfaceHeight('saddle', 2, 2, 1)).toBe(0);
+  });
+
+  it('moleküller, Dünya katmanları ve Fibonacci spirali verileri geçerli', () => {
+    expect(MOLECULES_3D.length).toBe(5);
+    expect(EARTH_LAYERS.length).toBe(4);
+    const p = fibonacciSpiralPoint(10);
+    expect(Number.isFinite(p.x) && Number.isFinite(p.y) && Number.isFinite(p.z)).toBeTrue();
+  });
+
+  it('elektrik devresi Ohm kanunu ve Ay evreleri doğru', () => {
+    const ser = circuitMetrics(12, 4, 'series');
+    const par = circuitMetrics(12, 4, 'parallel');
+    expect(ser.totalR).toBe(8);
+    expect(par.totalR).toBe(2);
+    expect(par.bulbPower).toBeGreaterThan(ser.bulbPower);
+    expect(moonPhaseName(0)).toContain('Yeni Ay');
+    expect(moonPhaseName(180)).toContain('Dolunay');
   });
 });

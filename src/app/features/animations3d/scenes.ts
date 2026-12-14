@@ -1,5 +1,8 @@
 import * as THREE from 'three';
 import { Stage, label } from './stage';
+import { dnaHelix, mathSurfaces, waveLab } from './scenes-extra';
+import { earthLayers, fractalGarden, magneticField, molecules3d } from './scenes-more';
+import { electricCircuit, heartCirculation, moonPhases, opticPrism } from './scenes-studio';
 import {
   ELEMENTS,
   NEUTRONS,
@@ -483,4 +486,15 @@ export const SCENES: Record<string, Factory> = {
   hucre: cell,
   'geometrik-cisimler': solids,
   'atom-modeli': atom,
+  'dna-sarmali': dnaHelix,
+  'dalga-laboratuvari': waveLab,
+  '3b-fonksiyon-yuzeyi': mathSurfaces,
+  'manyetik-alan': magneticField,
+  'kimyasal-molekuller': molecules3d,
+  'dunya-katmanlari': earthLayers,
+  'fraktal-agac': fractalGarden,
+  'kalp-dolasim': heartCirculation,
+  'elektrik-devresi': electricCircuit,
+  'optik-prizma': opticPrism,
+  'ay-evreleri': moonPhases,
 };

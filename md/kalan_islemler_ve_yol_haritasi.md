@@ -1,107 +1,45 @@
-# OdivonSchool — Kalan & Yapılabilecek İşlemler Yol Haritası
+# OdivonSchool — Mevcut Durum & Kalan İşlemler Yol Haritası
 
-Bu belge; OdivonSchool projesinin mevcut durumunu, tamamlanmış bileşenlerini ve bir sonraki çalışma oturumunda ele alınabilecek **kalan / geliştirilebilir tüm işlemleri** detaylı olarak listeler.
-
----
-
-## 📊 Mevcut Durum Özeti
-
-- **Canlı Dağıtım URL'i:** [https://school.odivon.com](https://school.odivon.com) (Cloudflare Workers üzerinde canlıda)
-- **Firebase Konsolu:** [https://console.firebase.google.com/project/odivonschool/overview](https://console.firebase.google.com/project/odivonschool/overview)
-- **Kategori Sayısı:** Firestore'da **88 Kategori** (İlkokul, Ortaokul, Lise, KPSS) tanımlı.
-- **Soru Sayısı:** Firestore'da şu an **77 Onaylı Soru** bulunuyor.
-- **Tamamlanan Sayfalar:**
-  - ✅ **Ana Sayfa (Landing Page):** İnteraktif demo sorulu, animasyonlu, 4 kademe tanıtımlı modern karşılama sayfası (`/`).
-  - ✅ **Öğrenci Paneli & İstatistikler:** Dashboard, başarı oranları, test geçmişi (`/panel/anasayfa`, `/panel/gecmis`).
-  - ✅ **Öğrenci Profil & Ayarlar:** İsim, sınıf seviyesi güncelleme, şifre sıfırlama e-postası (`/panel/profil`).
-  - ✅ **Test Çözme Motoru:** Zamanlayıcı, 4 seçenek, "Pas Geç / Boş Bırak", "Çözümü İncele" ve detaylı çözüm açıklamaları (`/coz/:id`).
-  - ✅ **Fiyatlandırma & Ödeme:** Pro/VIP paketler, 256-bit SSL ödeme modalı ve anında üyelik aktivasyonu (`/fiyatlandirma`).
-  - ✅ **Admin Yönetim Paneli:** Kullanıcı yetkilendirme (Admin/User), üyelik statüsü tanımlama (Pro/Trial/Expired), Gemini 2.0 Flash soru üretim ve onay masası (`/yonetim`).
+Bu belge; OdivonSchool projesinin güncel mimarisini, tamamlanan ana bileşenleri ve yayın öncesi / sonraki geliştirme adımlarını özetler.
 
 ---
 
-## 📌 Kalan ve Yapılabilecek İşlemler Listesi
+## Mevcut Durum Özeti
+
+- **Canlı Site:** https://school.odivon.com (Cloudflare Workers static assets + `/api/*` Worker)
+- **Yönetim Paneli:** https://adminschool.odivon.com (ayrı repo: `OdivonSchoolAdmin`, aynı Firebase projesi)
+- **Firebase Projesi:** `odivonschool` (Authentication, Firestore, `firestore.rules` 1.398 satır)
+- **Soru Bankası:** 42 JSON dosyası, 343 tema, **3.554 çözümlü soru** (`node scripts/soru-bankasi.js --check` ile derleme öncesi doğrulanır)
+- **Tamamlanan Ana Alanlar:**
+  - Öğrenci paneli, test motoru, Yanlış Tespit Radarı (`/radar`), Akıllı Tekrar (`/tekrar`), Deneme Merkezi (`/deneme`), Okul Yazılısı (`/yazili`), LGS/YKS/KPSS sınavları, Düello.
+  - 3D oyunlar & canlandırmalar (Three.js), Minik (okul öncesi), Sesli Okuma Koçu, Defter Notları, Akıllı Kütüphane (MEB PDF proxy + WebP sayfa sunumu).
+  - 17 Akıllı Tahta sınıf aracı (`/araclar`), kapsamlı Öğretmen & Okul paneli (`/ogretmen`, `/okul`), Veli paneli (`/veli`).
+  - PayTR iFrame ödeme akışı (`cloudflare/src/paytr.ts`), canlı destek (`cloudflare/src/support.ts`), Hostinger Mail API ile Odivon markalı doğrulama e-postası (`cloudflare/src/verifyEmail.ts`).
+  - Capacitor 8 mobil kabuk (`mobile/`), mağaza kurallarına uygun `native-shell` tespiti.
 
 ---
 
-### 1. 🎯 Soru Havuzunu Büyütmek (En Öncelikli İçerik Adımı)
+## Yayın Öncesi & Öncelikli Kalan İşlemler
 
-- **Mevcut Durum:** 
-  Veritabanında 88 kategori bulunmasına rağmen toplamda 77 soru var. Dolayısıyla birçok ders/konuda henüz soru bulunmuyor (öğrenci girdiğinde *"Bu kategoride henüz soru yok"* uyarısı alıyor).
-- **Yapılacak İşlem:**
-  Hazırladığımız `batch-generate-all.js` scripti ile Google Gemini 2.0 Flash'a her kategori için 3'er veya 5'er soru ürettirip doğrudan Firestore'a yazdırmak.
-- **Çalıştırma Komutu:**
-  ```bash
-  # Kategori başına 3 soru (Toplam ~264 yeni soru ekler):
-  node scripts/batch-generate-all.js --apiKey=YOUR_GEMINI_API_KEY --count=3 --delay=4000
+### 1. PayTR Canlı Moda Geçiş
+- **Mevcut Durum:** `cloudflare/wrangler.jsonc` içinde `"PAYTR_TEST_MODE": "1"` ayarlı.
+- **Yapılacak:** PayTR mağaza onayı ve test ödemeleri tamamlandığında `"PAYTR_TEST_MODE": "0"` yapılıp deploy edilmeli.
 
-  # Veya önce taslak olarak onay masasına düşürmek için:
-  node scripts/batch-generate-all.js --apiKey=YOUR_GEMINI_API_KEY --count=3 --delay=4000 --draft
-  ```
-- **Kazanım:** Bütün dersler dolu hale gelir, hiçbir öğrenci boş kategoriyle karşılaşmaz.
+### 2. Canlı Destek Turnstile & Web Push (VAPID) Anahtarları
+- **Mevcut Durum:** `src/environments/environment.production.ts` içinde `turnstileSiteKey` ve `vapidKey` boş.
+- **Yapılacak:**
+  - Misafir destek spam koruması için Cloudflare Turnstile site anahtarı (`environment.production.ts`) ve `TURNSTILE_SECRET` (Worker secret) tanımlanmalı.
+  - Tarayıcı bildirimleri için Firebase Cloud Messaging VAPID anahtarı girilmeli.
 
----
+### 3. Yapay Zekâ Özelliklerini Etkinleştirme (Blaze + Gemini)
+- **Mevcut Durum:** `functions/src/aiTools.ts` hazır (`askOdi`, `solvePhoto`, `teacherAiQuestions`, `summarizeBookPage`, `teacherAssistant`), ancak `aiEnabled: false` ve `DEPLOY_FUNCTIONS` kapalı.
+- **Yapılacak:** Firebase Blaze planı aktif edildiğinde `GEMINI_API_KEY` secret tanımlanmalı, GitHub repo variable `DEPLOY_FUNCTIONS=true` yapılmalı ve `environment.production.ts` içinde `aiEnabled: true` açılmalı.
 
-### 2. 💳 Gerçek Sanal POS / Ödeme Sağlayıcısı Entegrasyonu (Ticari Satış)
+### 4. Mobil Mağaza Yayın Hazırlığı (App Store / Google Play)
+- **Mevcut Durum:** Capacitor 8 projesi (`mobile/`) hazır; uygulama içinde PayTR web ödemesi gizleniyor.
+- **Yapılacak:** Mağaza içi abonelik satışı isteniyorsa Apple In-App Purchase / Google Play Billing entegrasyonu eklenmeli; uygulama ikonları, splash ekranları ve mağaza gizlilik formları tamamlanmalı.
 
-- **Mevcut Durum:**
-  Şu anda `/fiyatlandirma` sayfasında çalışan ödeme modalı simüle kart yetkilendirmesi yaparak kullanıcının üyeliğini veritabanında anında **"🌟 Aktif Pro"** statüsüne geçiriyor.
-- **Yapılacak İşlem:**
-  Gerçek kredi kartı tahsilatı ve abonelik faturalandırması için yerli/yabancı bir ödeme kuruluşu ile sözleşme yapılıp API entegrasyonunun tamamlanması:
-  - **Iyzico:** Türkiye içi kredi/banka kartı ve abonelik (subscription) API'si.
-  - **PayTR:** Sanal POS ve iFrame API entegrasyonu.
-  - **Stripe:** Uluslararası ödemeler ve abonelik yönetimi.
-- **Teknik Detay:**
-  Ödeme sağlayıcısının webhook bildirimlerini dinlemek için Firebase projesinin **Blaze planına** geçirilmesi ve bir HTTP Cloud Function (`functions/src/paymentWebhook.ts`) yazılması.
-
----
-
-### 3. 🌐 Özel Alan Adı (Custom Domain) Bağlama
-
-- **Durum: TAMAMLANDI (2026-12-05).** Site `https://school.odivon.com`, yönetim paneli
-  `https://adminschool.odivon.com` adresinde Cloudflare Workers üzerinde yayında (DNS Cloudflare'de).
-
----
-
-### 4. ✉️ Firebase Kurumsal E-posta Şablonlarının Özelleştirilmesi
-
-- **Mevcut Durum:**
-  Öğrencilerin profil sayfasından talep ettiği şifre sıfırlama e-postaları Firebase'in varsayılan şablonuyla iletiliyor.
-- **Yapılacak İşlem:**
-  1. Firebase Console > Authentication > **Templates** sekmesine gidilir.
-  2. **Password Reset (Şifre Sıfırlama)** ve **Email Verification (E-posta Doğrulama)** şablonları açılır.
-  3. Gönderici adı `OdivonSchool`, yanıt e-postası `destek@odivon.com` ve e-posta içeriği kurumsal Türkçe karşılama metinleriyle güncellenir.
-
----
-
-### 5. 🚩 Test Çözme Ekranı İnce Geliştirmeleri
-
-- **A. Hatalı Soru Bildir (Report Question) Butonu:**
-  - Soru kartının sağ üst köşesine küçük bir bayrak ikonu (🚩) eklenir.
-  - Öğrenci bir yazım yanlışı, mantık hatası veya yanlış şık gördüğünde tek tıkla *"Soru Hatalı"* bildirimi bırakır. Bildirim doğrudan Firestore `questionReports` koleksiyonuna düşer ve admin panelinde listelenir.
-- **B. Soru Kaydetme / Favorilere Ekleme (Bookmarks):**
-  - Öğrencinin zorlandığı veya beğendiği soruları favorilerine kaydedip daha sonra `/panel/favorilerim` sayfasından tekrar çözebilmesi.
-- **C. PDF Test Çıktısı Alma:**
-  - Öğretmenlerin veya öğrencilerin seçtikleri 10 soruluk testi yazdırılabilir PDF formatında indirebilmesi.
-
----
-
-### 6. ⚡ Güvenlik ve Performans İyileştirmeleri (İleri Düzey)
-
-- **Admin Custom Claims:**
-  - Şu an Firestore kurallarındaki `isAdmin()` kontrolü `users/{uid}` dokümanını okuyarak yapılıyor.
-  - Firebase Admin SDK ile `setCustomUserClaims(uid, { admin: true })` tanımlanırsa, güvenlik kuralı `request.auth.token.admin == true` şeklinde sıfır veritabanı okuma maliyetiyle ve daha hızlı çalışır.
-- **Gece Görevi (Cloud Scheduler & Cron Job):**
-  - Her gece otomatik olarak en çok çözülen derslere yeni Gemini soruları üreten arka plan görevi kurgulanabilir.
-
----
-
-## 🚀 Önerilen Başlangıç Sırası (Sonraki Oturum İçin)
-
-| Öncelik | Başlık | Neden Yapılmalı? | Tahmini Süre |
-| :---: | :--- | :--- | :---: |
-| **1** | **Soru Havuzunu Doldurmak (`batch-generate-all.js`)** | Sitede boş konu kalmaması ve test deneyiminin zenginleşmesi için. | ~15-20 dk (API hızına bağlı) |
-| **2** | **Hatalı Soru Bildir (🚩) Butonu** | Soru kalitesini canlı tutmak ve öğrenci geri bildirimini almak için. | ~20 dk |
-| **3** | **Soru Favorileme (Bookmark) Sistemi** | Öğrencinin zorlandığı soruları tekrar çözebilmesi için. | ~30 dk |
-| **4** | **Özel Domain & E-posta Şablonları** | Markalaşma ve kurumsal görünüm için. | ~15 dk |
-| **5** | **Canlı Sanal POS / Iyzico Entegrasyonu** | Ticari üyelik satışlarına başlamak için. | Gerekli sözleşme sonrası |
+### 5. Mimari & Performans İyileştirmeleri (Orta Vade)
+- **Admin Custom Claims:** `firestore.rules` içindeki `isAdmin()` / `isTeacherOrAdmin()` kontrollerini `users/{uid}` okumasından çıkarıp Firebase Auth Custom Claims (`request.auth.token.admin`) yapısına taşımak (Firestore okuma maliyetini azaltır).
+- **Büyük Dosyaların Modülerleştirilmesi:** `worlds3d.ts` (~2.085 satır), `graphing-calc.ts` (~1.289 satır) ve `lesson-world3d.ts` (~1.198 satır) dosyalarını alt modüllere ayırmak.
+- **Çift Backend Temizliği:** Cloudflare Worker'a taşınan `paytr` ve `bookProxy` uçlarının `functions/src/index.ts` içindeki eski kopyalarını Blaze açılmadan önce kaldırmak veya tek kaynakta toplamak.

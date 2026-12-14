@@ -15,6 +15,8 @@ import { SeenQuestionsService } from '../../../core/services/seen-questions';
 import { rotationNote } from '../../../core/question-rotation';
 import { filter, firstValueFrom, take, timeout } from 'rxjs';
 import { FREE_DAILY_TESTS, isUnlimited, startOfToday } from '../../../core/entitlements';
+import { FormsModule } from '@angular/forms';
+import { QuestionFeedbackService, QuestionReportReason, REPORT_REASONS } from '../../../core/services/question-feedback';
 import { UpgradeWall } from '../../shared/upgrade-wall/upgrade-wall';
 
 const QUESTIONS_PER_TEST = 10;
@@ -23,7 +25,7 @@ export const LGS_SECONDS_PER_QUESTION = 90;
 
 @Component({
   selector: 'app-solve',
-  imports: [RouterLink, UpgradeWall, SpeakButton],
+  imports: [RouterLink, FormsModule, UpgradeWall, SpeakButton],
   providers: [TestSessionService], // fresh session state per attempt
   templateUrl: './solve.html',
   styleUrl: './solve.scss',
@@ -38,7 +40,15 @@ export class Solve implements OnInit, OnDestroy {
   private progress = inject(GameProgressService);
   private odi = inject(OdiService);
   private seen = inject(SeenQuestionsService);
+  private feedback = inject(QuestionFeedbackService);
   readonly odiEnabled = this.odi.enabled;
+  readonly reportReasons = REPORT_REASONS;
+  bookmarkedIds = signal<Set<string>>(new Set());
+  reportOpen = signal(false);
+  reportReason = signal<QuestionReportReason>('wrong_answer');
+  reportNote = signal('');
+  reportSent = signal(false);
+  reportBusy = signal(false);
   guestQuota = inject(GuestQuotaService);
   session = inject(TestSessionService);
 
@@ -198,12 +208,50 @@ export class Solve implements OnInit, OnDestroy {
     this.selectedOptionId.set(null);
     this.lastAnswerCorrect.set(null);
     this.isAnswerChecked.set(false);
+    this.reportOpen.set(false);
+    this.reportSent.set(false);
+    this.reportNote.set('');
     this.questionStartedAt = Date.now();
 
     if (this.session.isLastQuestion()) {
       this.finishTest();
     } else {
       this.session.next();
+    }
+  }
+
+  isBookmarked(qId: string): boolean {
+    return this.bookmarkedIds().has(qId);
+  }
+
+  async toggleBookmark() {
+    const user = this.appUser();
+    const q = this.session.currentQuestion();
+    if (!user || !q) return;
+    const next = new Set(this.bookmarkedIds());
+    if (next.has(q.id)) {
+      next.delete(q.id);
+      this.bookmarkedIds.set(next);
+      await this.feedback.removeBookmark(user.uid, q.id).catch(() => {});
+    } else {
+      next.add(q.id);
+      this.bookmarkedIds.set(next);
+      await this.feedback.saveBookmark(user.uid, q).catch(() => {});
+    }
+  }
+
+  async submitReport() {
+    const user = this.appUser();
+    const q = this.session.currentQuestion();
+    if (!user || !q || this.reportBusy()) return;
+    this.reportBusy.set(true);
+    try {
+      await this.feedback.reportQuestion(user.uid, q, this.reportReason(), this.reportNote());
+      this.reportSent.set(true);
+      this.reportOpen.set(false);
+      this.reportNote.set('');
+    } finally {
+      this.reportBusy.set(false);
     }
   }
 

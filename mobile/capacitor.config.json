@@ -5,7 +5,7 @@
   "server": {
     "url": "https://school.odivon.com",
     "cleartext": false,
-    "allowNavigation": ["school.odivon.com", "*.firebaseapp.com", "*.googleapis.com", "www.paytr.com"]
+    "allowNavigation": ["school.odivon.com", "*.firebaseapp.com", "*.googleapis.com"]
   },
   "appendUserAgent": "OdivonApp",
   "backgroundColor": "#4f46e5",

@@ -1,4 +1,5 @@
 import { SPEED_PRESETS, generateMathPairs, shuffled } from './math-generator';
+import { markSeen, orderUnseenFirst } from './anti-repeat';
 
 /** A set of term ↔ match pairs for the Eşleştir (hafıza kartları) game. */
 export interface MatchSet {
@@ -35,6 +36,16 @@ export const MATCH_SETS: MatchSet[] = [
       ['okul', 'mektep'],
       ['beyaz', 'ak'],
       ['kırmızı', 'al'],
+      ['öğretmen', 'muallim'],
+      ['öğrenci', 'talebe'],
+      ['rüzgâr', 'yel'],
+      ['kalp', 'yürek'],
+      ['zaman', 'vakit'],
+      ['hikâye', 'öykü'],
+      ['soru', 'sual'],
+      ['ihtiyar', 'yaşlı'],
+      ['vatan', 'yurt'],
+      ['neşe', 'sevinç'],
     ],
   },
   {
@@ -56,6 +67,14 @@ export const MATCH_SETS: MatchSet[] = [
       ['temiz', 'kirli'],
       ['ileri', 'geri'],
       ['yaşlı', 'genç'],
+      ['tatlı', 'acı'],
+      ['sert', 'yumuşak'],
+      ['kalın', 'ince'],
+      ['kolay', 'zor'],
+      ['zengin', 'fakir'],
+      ['doğru', 'yanlış'],
+      ['taze', 'bayat'],
+      ['aydınlık', 'karanlık'],
     ],
   },
   {
@@ -254,5 +273,9 @@ export function pairsForGame(set: MatchSet, rng: () => number = Math.random): [s
     const preset = SPEED_PRESETS.find((p) => p.id === set.mathPresetId);
     return preset ? generateMathPairs(preset, PAIRS_PER_GAME, rng) : [];
   }
-  return shuffled(rng, set.pairs ?? []).slice(0, PAIRS_PER_GAME);
+  const all = set.pairs ?? [];
+  const poolKey = rng === Math.random ? `match_${set.id}` : undefined;
+  const picked = orderUnseenFirst(poolKey, all, (p) => p[0], rng).slice(0, PAIRS_PER_GAME);
+  markSeen(poolKey, picked, all.length, (p) => p[0]);
+  return picked;
 }

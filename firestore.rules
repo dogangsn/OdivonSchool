@@ -400,6 +400,21 @@ service cloud.firestore {
         allow update: if false;
       }
 
+      // Öğrencinin favori soruları (test ekranından yıldızlananlar).
+      match /bookmarks/{questionId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if isOwner(userId) &&
+          request.resource.data.keys().hasOnly(['questionId', 'categoryId', 'subject', 'prompt', 'options', 'correctOptionId', 'explanation', 'savedAt']) &&
+          request.resource.data.questionId == questionId &&
+          request.resource.data.categoryId is string && request.resource.data.categoryId.size() <= 120 &&
+          request.resource.data.subject is string && request.resource.data.subject.size() <= 80 &&
+          request.resource.data.prompt is string && request.resource.data.prompt.size() <= 1000 &&
+          request.resource.data.options is list && request.resource.data.options.size() <= 5 &&
+          request.resource.data.correctOptionId is string && request.resource.data.correctOptionId.size() <= 10 &&
+          request.resource.data.explanation is string && request.resource.data.explanation.size() <= 1000 &&
+          request.resource.data.savedAt is int;
+      }
+
       // Browser/phone push tokens (FCM). Only the owner manages them; the
       // daily digest function reads them with the Admin SDK.
       match /fcmTokens/{tokenId} {
@@ -1393,6 +1408,42 @@ service cloud.firestore {
       // Subscriptions are only ever written by Cloud Functions (payment
       // webhooks) using the Admin SDK, which bypasses these rules entirely.
       allow write: if false;
+    }
+
+    // Hatalı soru bildirimleri: giriş yapan kullanıcı bildirir, yönetici inceler.
+    match /questionReports/{reportId} {
+      allow read, update, delete: if isAdmin();
+      allow create: if isSignedIn() &&
+        request.resource.data.keys().hasOnly(['uid', 'questionId', 'categoryId', 'prompt', 'reason', 'note', 'status', 'createdAt']) &&
+        request.resource.data.uid == request.auth.uid &&
+        request.resource.data.questionId is string && request.resource.data.questionId.size() <= 120 &&
+        request.resource.data.categoryId is string && request.resource.data.categoryId.size() <= 120 &&
+        request.resource.data.prompt is string && request.resource.data.prompt.size() <= 300 &&
+        request.resource.data.reason in ['wrong_answer', 'typo', 'unclear', 'other'] &&
+        request.resource.data.note is string && request.resource.data.note.size() <= 400 &&
+        request.resource.data.status == 'open' &&
+        request.resource.data.createdAt is int;
+    }
+
+    // İndirim / kupon kodları: yalnızca yönetici yazar; Worker servis hesabıyla okur.
+    match /coupons/{code} {
+      allow read, write: if isAdmin();
+    }
+
+    // Bireysel haftalık XP ligleri (Bronz → Gümüş → Altın → Elmas).
+    match /weeklyLeagues/{weekId}/entries/{uid} {
+      allow read: if isSignedIn();
+      allow create, update: if isOwner(uid) &&
+        weekId.matches('^[0-9]{4}-W[0-9]{2}$') &&
+        request.resource.data.keys().hasOnly(['uid', 'name', 'grade', 'tier', 'weeklyXp', 'totalXp', 'updatedAt']) &&
+        request.resource.data.uid == uid &&
+        request.resource.data.name is string && request.resource.data.name.size() <= 40 &&
+        (request.resource.data.grade == null || (request.resource.data.grade is int && request.resource.data.grade >= 1 && request.resource.data.grade <= 12)) &&
+        request.resource.data.tier in ['bronze', 'silver', 'gold', 'diamond'] &&
+        request.resource.data.weeklyXp is int && request.resource.data.weeklyXp >= 0 && request.resource.data.weeklyXp <= 50000 &&
+        request.resource.data.totalXp is int && request.resource.data.totalXp >= 0 &&
+        request.resource.data.updatedAt is int;
+      allow delete: if isAdmin();
     }
   }
 }

@@ -95,7 +95,52 @@
         @if (q.difficulty) {
           <span class="difficulty-tag">Zorluk: {{ q.difficulty }}/5</span>
         }
+        @if (appUser()) {
+          <div class="q-tools">
+            <button
+              type="button"
+              class="q-tool-btn"
+              [class.active]="isBookmarked(q.id)"
+              (click)="toggleBookmark()"
+              title="Soruyu favorilere ekle / çıkar"
+            >
+              {{ isBookmarked(q.id) ? '★ Favoride' : '☆ Favorile' }}
+            </button>
+            <button
+              type="button"
+              class="q-tool-btn"
+              (click)="reportOpen.set(!reportOpen())"
+              title="Hatalı soru bildir"
+            >
+              🚩 {{ reportSent() ? 'Bildirildi' : 'Bildir' }}
+            </button>
+          </div>
+        }
       </div>
+
+      @if (reportOpen()) {
+        <div class="report-box">
+          <strong>Hatalı Soru Bildir</strong>
+          <select [ngModel]="reportReason()" (ngModelChange)="reportReason.set($event)">
+            @for (r of reportReasons; track r.id) {
+              <option [value]="r.id">{{ r.label }}</option>
+            }
+          </select>
+          <input
+            type="text"
+            maxlength="400"
+            placeholder="Kısa açıklama (isteğe bağlı)"
+            [ngModel]="reportNote()"
+            (ngModelChange)="reportNote.set($event)"
+          />
+          <div class="report-actions">
+            <button type="button" class="btn sm outline" (click)="reportOpen.set(false)">Vazgeç</button>
+            <button type="button" class="btn sm primary" [disabled]="reportBusy()" (click)="submitReport()">
+              {{ reportBusy() ? 'Gönderiliyor...' : 'Gönder' }}
+            </button>
+          </div>
+        </div>
+      }
 
       <h2 class="question-prompt">{{ q.prompt }} <app-speak [text]="q.prompt" [options]="q.options" /></h2>
 

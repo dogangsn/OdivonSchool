@@ -176,10 +176,10 @@ export const paytrCallback = onRequest({ secrets: SECRETS, maxInstances: 10 }, a
       logger.error('PayTR payment doc has bad plan', { oid });
       return;
     }
-    const paid = Number(b.payment_amount ?? totalAmount);
-    if (Number.isFinite(paid) && paid < priceKurus(plan, period)) {
+    const paid = Number(totalAmount);
+    if (!Number.isFinite(paid) || paid < priceKurus(plan, period)) {
       logger.error('PayTR paid amount lower than price', { oid, paid });
-      tx.update(payRef, { status: 'amount_mismatch', totalAmount: Number(totalAmount), updatedAt: now });
+      tx.update(payRef, { status: 'amount_mismatch', totalAmount: Number.isFinite(paid) ? paid : 0, updatedAt: now });
       return;
     }
 

@@ -53,4 +53,42 @@ assert.equal(docs[`payments/${oid}`].fields.status.stringValue, 'success');
 const n = commits.length; assert.equal(await (await send('success')).text(), 'OK'); assert.equal(commits.length, n, 'idempotent');
 const bad = await paytrCallback(new Request('https://x', { method: 'POST', body: new URLSearchParams({ merchant_oid: oid, status: 'success', total_amount: '1', hash: 'x' }) }), env);
 assert.equal(bad.status, 400);
+
+// Eksik veya sayısal olmayan tutar (geçerli hash ile bile) aboneliği açmamalı.
+docs['users/u2'] = { fields: { email: { stringValue: 'b@b.com' }, subscriptionStatus: { stringValue: 'free' } }, updateTime: 't1' };
+const r2: any = await paytrStart({ data: { plan: 'pro', period: 'monthly', phone: '05551112233' }, auth: { uid: 'u2' }, request: new Request('https://x', { headers: { 'CF-Connecting-IP': '1.2.3.4' } }) }, env);
+const badAmtRes = await paytrCallback(new Request('https://x/api/paytrCallback', {
+  method: 'POST',
+  body: new URLSearchParams({
+    merchant_oid: r2.merchantOid,
+    status: 'success',
+    total_amount: 'not-a-number',
+    payment_amount: '9900',
+    hash: callbackHash({ merchant_oid: r2.merchantOid, status: 'success', total_amount: 'not-a-number' }, 'K', 'S'),
+  }),
+}), env);
+assert.equal(await badAmtRes.text(), 'OK');
+assert.equal(docs[`payments/${r2.merchantOid}`].fields.status.stringValue, 'amount_mismatch');
+assert.equal(docs['users/u2'].fields.subscriptionStatus.stringValue, 'free');
+
+// Kupon kodu: %20 indirimli yıllık Pro (790 TL -> 632 TL = 63200 kuruş).
+docs['coupons/OKUL20'] = { fields: { active: { booleanValue: true }, percentOff: { integerValue: '20' } }, updateTime: 't1' };
+const r3: any = await paytrStart({
+  data: { plan: 'pro', period: 'yearly', phone: '05551112233', couponCode: 'okul20' },
+  auth: { uid: 'u2' },
+  request: new Request('https://x', { headers: { 'CF-Connecting-IP': '1.2.3.4' } }),
+}, env);
+assert.equal(docs[`payments/${r3.merchantOid}`].fields.expectedKurus.integerValue, '63200');
+const okCouponRes = await paytrCallback(new Request('https://x/api/paytrCallback', {
+  method: 'POST',
+  body: new URLSearchParams({
+    merchant_oid: r3.merchantOid,
+    status: 'success',
+    total_amount: '63200',
+    hash: callbackHash({ merchant_oid: r3.merchantOid, status: 'success', total_amount: '63200' }, 'K', 'S'),
+  }),
+}), env);
+assert.equal(await okCouponRes.text(), 'OK');
+assert.equal(docs['users/u2'].fields.subscriptionStatus.stringValue, 'active');
+
 console.log('ALL OK', JSON.stringify(commits[1].writes.map((w: any) => [w.update.name.split('/documents/')[1], w.updateMask, w.currentDocument])));

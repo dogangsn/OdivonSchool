@@ -107,9 +107,14 @@ export function buildNav(user: Viewer): NavGroup[] {
       { label: 'LGS çıkmış sorular', desc: 'Gerçek süreyle, optik formla', path: '/lgs', icon: 'target' },
       { label: 'YKS simülasyonu', desc: 'TYT/AYT oturumları, net ve puan', path: '/yks', icon: 'clipboard' },
       { label: 'KPSS hazırlık', desc: 'Konu testi, deneme, çıkmış sorular', path: '/kpss', icon: 'clipboard' },
+      { label: 'Puan hesaplama', desc: 'LGS, YKS (OBP) ve KPSS puan & sıralama', path: '/puan-hesaplama', icon: 'chart', badge: 'Yeni' },
     );
     if (student) {
-      learn.push({ label: 'Geçmişim', desc: 'Çözdüğün testler ve sonuçlar', path: '/panel/gecmis', icon: 'clock' });
+      learn.push(
+        { label: 'Haftalık lig', desc: 'Bronz’dan Elmas’a haftalık XP yarışı', path: '/lig', icon: 'trophy', badge: 'Yeni' },
+        { label: 'Favori sorularım', desc: 'Yıldızladığın soruları tekrar incele', path: '/panel/favorilerim', icon: 'sparkles' },
+        { label: 'Geçmişim', desc: 'Çözdüğün testler ve sonuçlar', path: '/panel/gecmis', icon: 'clock' },
+      );
     }
     groups.push({ id: 'ogren', label: 'Ders & Sınav', icon: 'checklist', items: learn });
   }

@@ -112,6 +112,11 @@
           <span class="rd-badge">🎯 Yanlış Tespit Radarı</span>
           <h1>Her yanlışın izini sür</h1>
           <p>Yanlışlarını tek tek incele, neden yanlış yaptığını işaretle. Anlamadığın sorularda geriye doğru iz sürüp asıl eksiğin hangi basamakta başladığını bul.</p>
+          @if (cards()?.length) {
+            <button type="button" class="btn sm outline no-print" style="margin-top:10px;" (click)="printSheet()">
+              📄 Kişisel Telafi Föyü Yazdır / PDF
+            </button>
+          }
         </div>
         <div class="rd-stats">
           <button type="button" class="rd-stat bad" [class.on]="filter() === 'notYet'" (click)="setFilter('notYet')">

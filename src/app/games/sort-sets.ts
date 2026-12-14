@@ -1,4 +1,5 @@
 import { shuffled } from './math-generator';
+import { markSeen, orderUnseenFirst } from './anti-repeat';
 
 /** A labelled box items are sorted into. */
 export interface SortBin {
@@ -54,6 +55,10 @@ export const SORT_SETS: SortSet[] = [
       item('canli', 'çocuk', '🧒'),
       item('canli', 'kaplumbağa', '🐢'),
       item('canli', 'tırtıl', '🐛'),
+      item('canli', 'kedi', '🐱'),
+      item('canli', 'papatya', '🌼'),
+      item('canli', 'kuş', '🐦'),
+      item('canli', 'mantar', '🍄'),
       item('cansiz', 'taş', '🪨'),
       item('cansiz', 'araba', '🚗'),
       item('cansiz', 'kalem', '✏️'),
@@ -62,6 +67,10 @@ export const SORT_SETS: SortSet[] = [
       item('cansiz', 'oyuncak ayı', '🧸'),
       item('cansiz', 'sandalye', '🪑'),
       item('cansiz', 'Güneş', '☀️'),
+      item('cansiz', 'kitap', '📖'),
+      item('cansiz', 'bulut', '☁️'),
+      item('cansiz', 'masa', '🪵'),
+      item('cansiz', 'telefon', '📱'),
     ],
   },
   {
@@ -418,11 +427,13 @@ export function binLabel(set: Pick<SortSet, 'bins'>, binId: string): string {
  * (round-robin from each bin's shuffled items), then shuffled.
  */
 export function itemsForGame(
-  set: Pick<SortSet, 'bins' | 'items'>,
+  set: Pick<SortSet, 'bins' | 'items'> & { id?: string },
   rng: () => number = Math.random,
   count = ITEMS_PER_GAME
 ): SortItem[] {
-  const queues = shuffled(rng, set.bins).map((b) => shuffled(rng, set.items.filter((i) => i.bin === b.id)));
+  const poolKey = rng === Math.random && set.id ? `sort_${set.id}` : undefined;
+  const ordered = orderUnseenFirst(poolKey, set.items, (i) => `${i.bin}:${i.text}`, rng);
+  const queues = shuffled(rng, set.bins).map((b) => ordered.filter((i) => i.bin === b.id));
   const picked: SortItem[] = [];
   while (picked.length < count && queues.some((q) => q.length)) {
     for (const q of queues) {
@@ -430,6 +441,7 @@ export function itemsForGame(
       if (next && picked.length < count) picked.push(next);
     }
   }
+  markSeen(poolKey, picked, set.items.length, (i) => `${i.bin}:${i.text}`);
   return shuffled(rng, picked);
 }
 

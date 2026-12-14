@@ -1,6 +1,6 @@
 import { AfterViewInit, Component, ElementRef, NgZone, OnDestroy, inject, signal, viewChild } from '@angular/core';
 import { ActivatedRoute, RouterLink } from '@angular/router';
-import { ELEMENTS, SOLIDS, anim3d } from '../../core/animations3d';
+import { CircuitMode, ELEMENTS, MOLECULES_3D, MoleculeId, SOLIDS, SURFACES_3D, Surface3dId, WAVE_MODES, WaveMode, anim3d } from '../../core/animations3d';
 import { Stage, webglAvailable } from './stage';
 import { SCENES, SceneController } from './scenes';
 
@@ -21,6 +21,9 @@ export class AnimPage implements AfterViewInit, OnDestroy {
   readonly info = anim3d(this.slug);
   readonly solids = SOLIDS;
   readonly elements = ELEMENTS;
+  readonly waveModes = WAVE_MODES;
+  readonly surfaces = SURFACES_3D;
+  readonly molecules = MOLECULES_3D;
   readonly supported = webglAvailable();
 
   title = signal('');
@@ -38,6 +41,34 @@ export class AnimPage implements AfterViewInit, OnDestroy {
   solid = signal('kup');
   wire = signal(false);
   z = signal(6);
+  // DNA / Dalga / 3B Yüzey kontrolleri
+  dnaSpeed = signal(0.45);
+  dnaUnzip = signal(0);
+  waveMode = signal<WaveMode>('interference');
+  waveFreq = signal(1.6);
+  waveAmp = signal(1.1);
+  surface = signal<Surface3dId>('saddle');
+  paramA = signal(1.2);
+  autoRotate = signal(true);
+  // Manyetik Alan / Molekül / Dünya / Fraktal kontrolleri
+  magStrength = signal(1.0);
+  compassDeg = signal(60);
+  molecule = signal<MoleculeId>('h2o');
+  electronCloud = signal(true);
+  earthExplode = signal(0);
+  earthAtmo = signal(true);
+  fractalMode = signal<'tree' | 'spiral'>('tree');
+  fractalDepth = signal(4);
+  fractalAngle = signal(28);
+  // Kalp / Devre / Prizma / Ay kontrolleri
+  bpm = signal(75);
+  circuitMode = signal<CircuitMode>('series');
+  voltage = signal(12);
+  resistance = signal(4);
+  prismAngle = signal(22);
+  prismIor = signal(1.52);
+  moonAngle = signal(90);
+  moonPlaying = signal(true);
 
   private stage: Stage | null = null;
   private ctrl: SceneController | null = null;

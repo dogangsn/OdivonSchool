@@ -201,7 +201,9 @@
               <span class="plan-label">{{ plan.name }} ({{ isYearly() ? 'Yıllık' : 'Aylık' }})</span>
               <span class="plan-price">₺{{ isYearly() ? plan.yearlyPrice : plan.monthlyPrice }}</span>
             </div>
-            <div class="summary-sub">KDV Dahildir &bull; 14 Gün İade Garantisi &bull; Tek seferlik ödeme, otomatik yenileme yok</div>
+            <div class="summary-sub">
+              KDV Dahildir &bull; 14 Gün İade Garantisi &bull; {{ isYearly() ? '6 taksite kadar seçenek &bull; ' : '' }}Tek seferlik ödeme, otomatik yenileme yok
+            </div>
           </div>
 
           @if (checkoutError()) {
@@ -228,6 +230,20 @@
                 placeholder="05xx xxx xx xx"
                 maxlength="20"
                 required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="couponField">İndirim / Kupon Kodu (isteğe bağlı)</label>
+              <input
+                id="couponField"
+                type="text"
+                [ngModel]="couponCode()"
+                (ngModelChange)="couponCode.set($event)"
+                name="couponCode"
+                placeholder="Örn. OKUL20"
+                maxlength="32"
+                style="text-transform: uppercase;"
               />
             </div>
 

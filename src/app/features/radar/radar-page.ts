@@ -74,6 +74,10 @@ export class RadarPage {
   readonly reasonLabels = REASON_LABELS;
   readonly sourceLabels = SOURCE_LABELS;
 
+  printSheet() {
+    window.print();
+  }
+
   user = toSignal(this.auth.appUser$, { initialValue: null });
   cards = toSignal<ReviewCard[] | null, null>(
     this.auth.appUser$.pipe(switchMap((u) => (u ? this.learning.cards(u.uid) : of([] as ReviewCard[])))),

@@ -47,6 +47,7 @@ export class Pricing {
   readonly native = isNativeShell();
   checkoutStep = signal<'form' | 'processing' | 'paytr' | 'success'>('form');
   phone = signal('');
+  couponCode = signal('');
   checkoutError = signal<string | null>(null);
   paytrUrl = signal<SafeResourceUrl | null>(null);
   private merchantOid: string | null = null;
@@ -194,10 +195,15 @@ export class Pricing {
     try {
       // Cloudflare Worker (cloudflare/src/paytr.ts), Firebase callable protokolüyle.
       const start = httpsCallableFromURL<
-        { plan: string; period: string; phone: string },
+        { plan: string; period: string; phone: string; couponCode?: string },
         { token: string; merchantOid: string }
       >(this.functions, apiUrl('paytrStart'));
-      const res = await start({ plan: plan.id, period: this.isYearly() ? 'yearly' : 'monthly', phone });
+      const res = await start({
+        plan: plan.id,
+        period: this.isYearly() ? 'yearly' : 'monthly',
+        phone,
+        couponCode: this.couponCode().trim() || undefined,
+      });
       this.merchantOid = res.data.merchantOid;
       this.paytrUrl.set(
         this.sanitizer.bypassSecurityTrustResourceUrl(

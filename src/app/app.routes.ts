@@ -140,6 +140,11 @@ export const routes: Routes = [
   { path: 'araclar/nefes-molasi', loadComponent: () => import('./features/tools/breathing/breathing').then(m => m.Breathing) },
   { path: 'araclar/grafik-hesap-makinesi', loadComponent: () => import('./features/tools/graphing-calc/graphing-calc').then(m => m.GraphingCalc) },
   { path: 'araclar/islem-kagidi', loadComponent: () => import('./features/tools/worksheet-maker/worksheet-maker').then(m => m.WorksheetMaker) },
+  { path: 'araclar/takdir-tesekkur', title: 'Takdir – Teşekkür ve Ortalama Hesaplayıcı', loadComponent: () => import('./features/tools/grade-average/grade-average-tool').then(m => m.GradeAverageTool) },
+  { path: 'araclar/periyodik-tablo', title: 'İnteraktif Periyodik Tablo', loadComponent: () => import('./features/tools/periodic-table/periodic-table-tool').then(m => m.PeriodicTableTool) },
+  { path: 'araclar/pomodoro', title: 'Pomodoro ve Odaklanma Sayacı', loadComponent: () => import('./features/tools/pomodoro/pomodoro-tool').then(m => m.PomodoroTool) },
+  { path: 'araclar/birim-cevirici', title: 'Birim Çevirici', loadComponent: () => import('./features/tools/unit-converter/unit-converter-tool').then(m => m.UnitConverterTool) },
+  { path: 'araclar/kelime-bulutu', title: 'Kelime Bulutu ve Çıkış Bileti', loadComponent: () => import('./features/tools/word-cloud/word-cloud-tool').then(m => m.WordCloudTool) },
   {
     path: 'okuma-kurdu',
     loadComponent: () => import('./features/bookworm/bookworm-page').then(m => m.BookwormPage),
@@ -221,6 +226,8 @@ export const routes: Routes = [
   { path: 'lgs/:year', redirectTo: 'sinav/lgs/:year' },
   { path: 'yks', loadComponent: () => import('./features/exam-sim/yks-page').then(m => m.YksPage) },
   { path: 'kpss', loadComponent: () => import('./features/kpss/kpss-page').then(m => m.KpssPage) },
+  { path: 'puan-hesaplama', title: 'LGS, YKS ve KPSS Puan Hesaplama', loadComponent: () => import('./features/score-calculator/score-calculator').then(m => m.ScoreCalculatorPage) },
+  { path: 'lig', canActivate: [authGuard], title: 'Haftalık XP Ligleri', loadComponent: () => import('./features/league/league-page').then(m => m.LeaguePage) },
   { path: 'sinav/:exam/:paper', canActivate: [authGuard], loadComponent: () => import('./features/exam-sim/exam-sim').then(m => m.ExamSim) },
   {
     path: 'simulasyonlar',
@@ -438,6 +445,12 @@ export const routes: Routes = [
         path: 'gecmis',
         loadComponent: () =>
           import('./features/user-panel/test-history/test-history').then(m => m.TestHistory),
+      },
+      {
+        path: 'favorilerim',
+        title: 'Favori Sorularım',
+        loadComponent: () =>
+          import('./features/user-panel/bookmarks/bookmarks').then(m => m.BookmarksPage),
       },
       {
         path: 'profil',

@@ -1,4 +1,5 @@
 import { shuffled } from './math-generator';
+import { markSeen, orderUnseenFirst } from './anti-repeat';
 
 /** One statement of the Doğru mu Yanlış mı? game. */
 export interface TrueFalseStatement {
@@ -50,6 +51,13 @@ export const TRUEFALSE_SETS: TrueFalseSet[] = [
       d('Tırnaklarımızı düzenli olarak kesmeliyiz.', 'Uzun tırnakların altında kir ve mikrop birikir.'),
       y('Bir ilacı, doktora sormadan kendi kendimize içebiliriz.', 'İlaçları yalnızca doktorun önerisiyle ve bir büyüğümüzün yardımıyla kullanırız.'),
       d('Dengeli beslenmek için her gün farklı besinler yemeliyiz.', 'Süt, sebze, meyve, tahıl ve et gibi farklı besinler vücudumuzu güçlü tutar.'),
+      d('Günde en az 6-8 bardak temiz su içmek vücudumuz için faydalıdır.', 'Su, vücudumuzdaki tüm organların düzenli çalışmasını sağlar.'),
+      y('Gece geç saatlere kadar ekran başında kalmak uykumuzu olumlu etkiler.', 'Ekran ışığı uykuya dalmayı zorlaştırır; uyumadan önce ekranları kapatmalıyız.'),
+      d('Mevsimine uygun giyinmek hastalanmamızı önler.', 'Soğukta kalın, sıcakta ince ve pamuklu giysiler seçmeliyiz.'),
+      y('Açıkta satılan ve üzeri kapalı olmayan yiyecekler her zaman güvenlidir.', 'Açıkta satılan yiyeceklere toz ve mikrop bulaşabilir.'),
+      d('Yemeklerden sonra ağzımızı suyla çalkalamak diş sağlığına yardımcı olur.', 'Ağızda kalan yemek artıkları temizlenir.'),
+      y('Hastalandığımızda ellerimizi yıkamamıza gerek yoktur.', 'Hastayken mikropların yayılmasını önlemek için ellerimizi daha sık yıkamalıyız.'),
+      d('Odamızı her gün havalandırmak temiz hava solumamızı sağlar.', 'Temiz hava dikkatimizi ve sağlığımızı korur.'),
     ],
   },
   {
@@ -362,11 +370,12 @@ export function trueFalseSetById(id: string): TrueFalseSet | undefined {
  * false ones (when the set has them) so "always tap Doğru" never wins.
  */
 export function statementsForGame(
-  set: Pick<TrueFalseSet, 'statements'>,
+  set: Pick<TrueFalseSet, 'statements'> & { id?: string },
   rng: () => number = Math.random,
   count = STATEMENTS_PER_GAME
 ): TrueFalseStatement[] {
-  const all = shuffled(rng, set.statements);
+  const poolKey = rng === Math.random && set.id ? `tf_${set.id}` : undefined;
+  const all = orderUnseenFirst(poolKey, set.statements, (s) => s.text, rng);
   const n = Math.min(count, all.length);
   const picked = all.slice(0, n);
   const rest = all.slice(n);
@@ -382,6 +391,7 @@ export function statementsForGame(
       picked[outIdx] = incoming;
     }
   }
+  markSeen(poolKey, picked, set.statements.length, (s) => s.text);
   return shuffled(rng, picked);
 }
 

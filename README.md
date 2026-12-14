@@ -1,57 +1,58 @@
 # OdivonSchool
 
-Angular + Firebase ile İlkokul / Ortaokul / Lise / KPSS test çözme platformu.
+Angular 20 + Firebase + Cloudflare Workers tabanlı; Okul Öncesi, İlkokul, Ortaokul, Lise, LGS, YKS ve KPSS kapsayan kapsamlı eğitim, test, oyunlaştırma ve öğretmen çalışma platformu.
 
-> 📖 **Detaylı İşlemler & Operasyon Rehberi:** Projenin tüm kurulum, AI soru üretimi, CLI araçları, admin paneli ve veritabanı işlemlerinin adım adım anlatımı için [md/proje_islemleri_rehberi.md](md/proje_islemleri_rehberi.md) dosyasını inceleyin.
+- **Canlı Site:** https://school.odivon.com
+- **Yönetim Paneli (ayrı repo — `OdivonSchoolAdmin`):** https://adminschool.odivon.com
+- **Detaylı İşlemler & Operasyon Rehberi:** [md/proje_islemleri_rehberi.md](md/proje_islemleri_rehberi.md)
+- **Kalan İşlemler & Yol Haritası:** [md/kalan_islemler_ve_yol_haritasi.md](md/kalan_islemler_ve_yol_haritasi.md)
 
-## Bu iskelette neler var
+## Mimari Genel Bakış
 
-- **Auth**: E-posta/şifre ile giriş-kayıt (`src/app/features/auth`)
-- **Kullanıcı Paneli** (`/panel`): Dashboard (özet istatistik), test geçmişi, kategori seçimi, test çözme ve sonuç ekranı
-- **Admin Paneli**: `/yonetim` adresinde (yalnızca admin rolü; diğerleri 404 görür) — tüm aboneler, genel istatistikler, abone detayı
-- **Veri modeli**: `src/app/models/*.ts` — `AppUser`, `Subscription`, `TestCategory`, `Question`, `TestAttempt`
-- **Firestore erişim katmanı**: `src/app/core/services/firestore.ts`
-- **Auth servisi**: `src/app/core/services/auth.ts`
-- **Test oturumu (signals ile)**: `src/app/core/services/test-session.ts`
-- **Route guard'ları**: `src/app/core/guards/auth-guard.ts`, `admin-guard.ts`
-- **Firestore güvenlik kuralları**: `firestore.rules` (proje köküne kopyalayıp `firebase deploy --only firestore:rules` ile yayınlayın)
-- **Cloud Functions** (`functions/`):
-  - `generateQuestions` — admin çağırır, Gemini API ile taslak (`reviewStatus: 'draft'`) soru üretir
-  - `reviewQuestion` — admin taslağı onaylar/reddeder
-  - `setUserRole` — admin başka bir kullanıcıyı admin yapabilir (ilk admin'i Firestore konsolundan elle atayın)
-  - Admin panelinde `/yonetim/sorular` sayfası bu fonksiyonları çağırıyor
-- **Seed script** (`scripts/`): `categories.js` (İlkokul/Orta/Lise/KPSS ders-konu kataloğu) ve `questions.js` (birkaç kategori için elle yazılmış örnek soru) içerir; `seed.js` bunları Firestore'a yazar
+- **Frontend (`src/`):** Angular 20 standalone bileşenler, lazy-loaded rotalar (`src/app/app.routes.ts`), Signals, Three.js (3D oyun ve canlandırmalar), `pdfjs-dist` (Akıllı Kütüphane).
+- **Cloudflare Worker (`cloudflare/`):**
+  - Angular üretim çıktısını (`dist/odivon-school/browser`) SPA fallback ile sunar (`school.odivon.com`).
+  - `/api/*` uç noktalarını çalıştırır: `paytrStart`, `paytrCallback`, `kitapPdf` (MEB CORS proxy), `destekMesaj` (canlı destek), `dogrulamaMaili` (Hostinger Mail API ile Odivon markalı doğrulama e-postası) ve `health`.
+- **Firebase (`firestore.rules`, `firestore.indexes.json`, `functions/`):**
+  - Authentication (E-posta/Şifre) ve Firestore veritabanı (1.398 satırlık rol ve alan bazlı güvenlik kuralları).
+  - `functions/`: Yapay zekâ (Odi, fotoğraf soru çözümü, öğretmen asistanı, AI soru üretimi) ve zamanlanmış e-posta/özet görevleri. Firebase Blaze + `DEPLOY_FUNCTIONS=true` etkinleştirildiğinde CI tarafından yayınlanır.
+- **Mobil Kabuk (`mobile/`):** Capacitor 8 (`com.odivon.school`) Android ve iOS mağaza kabuğu; uygulama içi ödeme kurallarına uyum için `OdivonApp` user-agent'ı ile web ödeme akışını gizler (`src/app/core/native-shell.ts`).
+- **Soru Bankası ve İçerik Pipeline (`scripts/`):**
+  - `scripts/soru-bankasi/`: 42 dosya, 343 tema, 3.554 çözümlü soru (`node scripts/soru-bankasi.js --check`).
+  - `scripts/build-defter.js`, `scripts/build-sitemap.js`, `scripts/write-version.js`: Build öncesi otomatik çalışır.
 
-## Kurulum
+## Başlıca Modüller
 
-1. Firebase Console'da yeni proje oluşturun, Authentication (Email/Password) ve Firestore'u etkinleştirin.
-2. `src/environments/environment.ts` ve `environment.production.ts` dosyalarındaki `firebase` config bilgilerini kendi projenizle değiştirin.
-3. `npm install`
-4. `npm start` (dev sunucusu) veya `npx ng build` (production build)
-5. İlk admin kullanıcınızı Firestore konsolunda `users/{uid}` dokümanında `role: "admin"` yaparak elle atayın.
-6. Cloud Functions için: `cd functions && npm install`, ardından Gemini API anahtarınızı ayarlayın:
-   `firebase functions:secrets:set GEMINI_API_KEY`
-   (anahtarı https://aistudio.google.com/apikey adresinden ücretsiz alabilirsiniz)
-7. `firebase deploy --only functions,firestore:rules,firestore:indexes`
-8. Kategori ve örnek soru verisi için:
-   - Firebase Console > Project settings > Service accounts'tan yeni bir private key indirip `scripts/serviceAccountKey.json` olarak kaydedin (bu dosya `.gitignore`'da, asla commit etmeyin)
-   - `cd scripts && npm install && node seed.js`
-   - Bu, 17 kategori (4 seviye × birkaç ders/konu) ve birkaç kategoriye örnek onaylı soru ekler; script tekrar çalıştırılırsa kategorileri günceller, aynı soruyu tekrar eklemez
+- **Öğrenci:** Dashboard (`/panel`), kategori & test çözme (`/kategoriler`, `/test/:categoryId`), Yanlış Tespit Radarı (`/radar`), Akıllı Tekrar (`/tekrar`), Deneme Merkezi & Haftalık Deneme (`/deneme`), Okul Yazılısı (`/yazili`), LGS/YKS/KPSS sınav simülasyonu (`/lgs`, `/yks`, `/kpss`), çalışma programı (`/program`), 1'e 1 düello (`/duello/yeni`).
+- **Oyunlar & 3D:** Hız Turu, Bilgi Yarışması, Eşleştir, Doğru/Yanlış, Sınıflandır, Saat, Sayı Doğrusu, Kesir Pizzası, Dikkat Radarı, Dinle-Uygula, Kahraman Evi ve Macera Adası (`/oyunlar`), Okul Öncesi Minik (`/minik`), 3D Canlandırmalar (`/canlandirmalar`) ve Simülasyonlar (`/simulasyonlar`).
+- **Okuma & İçerik:** Defter Notları (`/defter-notlari`), Akıllı Kütüphane (`/kutuphane`), Sesli Okuma Koçu (`/okuma`), Okuma Kurdu (`/okuma-kurdu`).
+- **Akıllı Tahta Sınıf Araçları (`/araclar`):** Şans çarkı, geri sayım, grup oluşturucu, ses ölçer, beyaz tahta, oturma planı, grafik hesap makinesi, işlem kâğıdı vb. 17 araç.
+- **Öğretmen & Okul (`/ogretmen`, `/okul`):** Sınıf ve ödev yönetimi, soru bankası, yazılı/sınav hazırlama, optik form okuma (OMR), cevap kartı tarama, sunum/canlı yarışma, karne görüşleri, rubrikler, ders programı, evrak paketi.
+- **Veli (`/veli`):** Tek kullanımlık 6 haneli davet koduyla öğrenciye salt-okunur bağlanma ve ilerleme takibi.
 
-## Tamamlanan Özellikler & Altyapı
+## Yerel Kurulum ve Komutlar
 
-- **Ana Sayfa (Landing Page):** İnteraktif soru önizlemeli, 4 kademe tanıtımlı ve dönüşüm odaklı karşılama sayfası (`src/app/features/home`).
-- **Öğrenci Profili & Ayarlar:** Sınıf seviyesi, isim ve şifre yönetimi (`src/app/features/user-panel/profile`).
-- **Admin Panelinde Yetki & Abonelik Yönetimi:** Tek tıkla Admin yetkisi verme veya Pro/VIP abonelik tanımlama (`/yonetim/aboneler/:userId`).
-- **İnteraktif Ödeme & Aktivasyon Modalı:** `/fiyatlandirma` sayfasından anında Pro üyeliği aktive eden güvenli ödeme penceresi.
-- **Pedagojik Test Çözümü:** "Pas Geç / Boş Bırak" ve doğru yanıtlarda da "Çözüm Açıklamasını Gör" kontrolleri.
-- **Yapay Zekâ ile Otomatik Soru Üretimi:** Admin panelinden veya `scripts/batch-generate-all.js` CLI aracıyla 77 kategorinin tamamına Google Gemini 3.8 Flash ile soru üretimi.
+```bash
+# Kök (Angular) bağımlılıkları
+npm ci
+npm start        # Geliştirme sunucusu (http://localhost:4200)
+npm run build    # Üretim derlemesi + sürüm/defter/sitemap/soru-bankası kontrolleri
+npx ng test --watch=false --browsers=ChromeHeadless
 
+# Cloudflare Worker
+cd cloudflare
+npm ci
+npx tsc --noEmit
+npm test
 
-## Oyunlar ve roller (Faz 1–2)
+# Firebase Cloud Functions
+cd functions
+npm ci
+npx tsc --noEmit
+```
 
-- **Roller:** kayıtta `student` (öğrenci) veya `teacher` (öğretmen) seçilir; eski `user` rolü öğrenci sayılır. Öğrenci kayıtta sınıfını seçer, sınıfı olmayan eski hesaplara panelde sorulur. Öğretmen paneli `/ogretmen` (sınıf yönetimi Faz 3).
-- **Oyunlar** `/oyunlar`: Hız Turu (`src/app/games/math-generator.ts`, sorular otomatik üretilir), Bilgi Yarışması (onaylı soru havuzu), Eşleştir (`src/app/games/match-sets.ts`). Sonuçlar `gameResults` koleksiyonuna, XP / seri / rozetler kullanıcı dokümanına yazılır.
-- **Bildirim zili:** admin soru onaylayınca kategori başına bir `poolUpdates` kaydı yazılır; öğrenciler kendi sınıflarınınkini zilde görür.
-- Yeni kurallar ve indeksler için: `firebase deploy --only firestore:rules,firestore:indexes`.
-- Plan: `/mnt/project-files/planlama/oyunlastirma-ve-ogretmen-plani.md` (proje dosyaları).
+## CI/CD
+
+Her `master` push'unda [.github/workflows/ci.yml](.github/workflows/ci.yml) sırasıyla:
+1. Web build + birim testleri, Functions `tsc`, Worker `tsc` + testlerini çalıştırır.
+2. Başarılı olursa site + `/api/*` Worker'ını Cloudflare'e (`wrangler deploy`), `firestore.rules` ve `firestore.indexes.json` dosyalarını GitHub OIDC ile Firebase'e yayınlar.
