@@ -826,7 +826,10 @@ service cloud.firestore {
       match /accounts/{studentId} {
         allow read, delete: if isClassTeacher(classId);
         allow create: if isClassTeacher(classId) &&
-          request.resource.data.keys().hasOnly(['uid', 'name', 'username', 'createdAt']) &&
+          request.resource.data.keys().hasOnly(['uid', 'name', 'username', 'createdAt', 'details']) &&
+          (!('details' in request.resource.data) ||
+            (request.resource.data.details is map &&
+             request.resource.data.details.keys().hasOnly(['firstName', 'lastName', 'studentNo', 'gender', 'birthDate', 'parentName', 'parentPhone']))) &&
           request.resource.data.uid == studentId &&
           exists(/databases/$(database)/documents/classes/$(classId)/members/$(studentId));
         allow update: if false;

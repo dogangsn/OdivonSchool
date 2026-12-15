@@ -14,7 +14,15 @@ import { environment } from '../../../environments/environment';
 import { Classroom, ClassMember } from '../../models/classroom';
 import { levelForGrade } from '../../models/test-category';
 import { newUserDoc } from './auth';
-import { MAX_ACCOUNTS_PER_BATCH, makePassword, makeUsername, usernameToEmail } from '../student-accounts';
+import {
+  MAX_ACCOUNTS_PER_BATCH,
+  StudentDetails,
+  StudentInput,
+  cleanDetails,
+  makePassword,
+  makeUsername,
+  usernameToEmail,
+} from '../student-accounts';
 
 /** classes/{classId}/accounts/{uid}: the username of an account the teacher opened. */
 export interface StudentAccount {
@@ -22,6 +30,8 @@ export interface StudentAccount {
   name: string;
   username: string;
   createdAt: number;
+  /** Okul no, cinsiyet, doğum tarihi, veli: visible to the class teacher only. */
+  details?: StudentDetails;
 }
 
 /**
@@ -55,7 +65,7 @@ export class StudentAccountService {
   /** Opens any number of accounts in batches of MAX_ACCOUNTS_PER_BATCH (okul toplu yükleme). */
   async createMany(
     classroom: Classroom,
-    names: string[],
+    names: (string | StudentInput)[],
     onProgress?: (done: number, total: number) => void
   ): Promise<AccountResult[]> {
     const all: AccountResult[] = [];
@@ -81,7 +91,7 @@ export class StudentAccountService {
 
   async createAccounts(
     classroom: Classroom,
-    names: string[],
+    names: (string | StudentInput)[],
     onProgress?: (done: number, total: number) => void
   ): Promise<AccountResult[]> {
     const list = names.slice(0, MAX_ACCOUNTS_PER_BATCH);
@@ -99,7 +109,9 @@ export class StudentAccountService {
     return results;
   }
 
-  private async createOne(app: FirebaseApp, classroom: Classroom, name: string): Promise<AccountResult> {
+  private async createOne(app: FirebaseApp, classroom: Classroom, input: string | StudentInput): Promise<AccountResult> {
+    const name = typeof input === 'string' ? input : input.name;
+    const details = typeof input === 'string' ? undefined : cleanDetails(input.details);
     const auth = initializeAuthOnce(app);
     const db = getFirestore(app);
     // A clash on the random suffix is rare; try a few usernames.
@@ -134,7 +146,7 @@ export class StudentAccountService {
         await rawSetDoc(rawDoc(db, `classes/${classroom.id}/members/${uid}`), member);
         await signOut(auth);
 
-        const account: StudentAccount = { uid, name, username, createdAt: Date.now() };
+        const account: StudentAccount = { uid, name, username, createdAt: Date.now(), ...(details ? { details } : {}) };
         // Back in the teacher's own session: remember the username (not the password).
         await setDoc(doc(this.firestore, `classes/${classroom.id}/accounts/${uid}`), account);
         return { name, account, password };

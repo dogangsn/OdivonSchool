@@ -248,6 +248,10 @@
                   <small>
                     {{ m.grade ? m.grade + '. sınıf · ' : '' }}Katıldı: {{ m.joinedAt | date: 'd MMM y' }}
                     @if (usernameByUid().get(m.uid); as un) { · kullanıcı adı: <b>{{ un }}</b> }
+                    @if (detailsByUid().get(m.uid); as d) {
+                      @if (d.studentNo) { · No {{ d.studentNo }} }
+                      @if (d.parentName || d.parentPhone) { · Veli: {{ d.parentName }} {{ d.parentPhone }} }
+                    }
                   </small>
                 </span>
                 <button type="button" class="btn sm outline" (click)="messageStudent(m.uid)" title="Mesaj gönder">✉️</button>
@@ -453,30 +457,69 @@
 
 @if (accountsOpen()) {
   <div class="t-drawer-backdrop" (click)="accountProgress() || accountsOpen.set(false)"></div>
-  <aside class="t-drawer" role="dialog" aria-label="Öğrenci hesabı aç">
-    <div class="t-drawer-head">
-      <div>
-        <h3>👤 Öğrenci hesabı aç</h3>
-        <p>E-postası olmayan öğrencilere kullanıcı adı ve şifre verin. Hesaplar doğrudan bu sınıfa eklenir.</p>
+  <aside class="t-drawer sa-drawer" role="dialog" aria-modal="true" aria-labelledby="sa-title">
+    <header class="sa-head">
+      <div class="sa-head-top">
+        <div class="sa-head-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+        </div>
+        <div class="sa-head-text">
+          <h3 id="sa-title">Öğrenci hesabı aç</h3>
+          <p>{{ classroom()?.name }}{{ classroom()?.grade ? ' · ' + classroom()?.grade + '. sınıf' : '' }} · e-postası olmayan öğrencilere kullanıcı adı ve şifre verin</p>
+        </div>
+        <button type="button" class="t-close" aria-label="Kapat" [disabled]="!!accountProgress()" (click)="accountsOpen.set(false)">✕</button>
       </div>
-      <button type="button" class="t-close" [disabled]="!!accountProgress()" (click)="accountsOpen.set(false)">✕</button>
-    </div>
-    <div class="t-drawer-body">
+      <ol class="sa-steps" aria-label="Adımlar">
+        <li [class.active]="accountStep() === 1" [class.done]="accountStep() > 1"><span>1</span> Öğrenci bilgileri</li>
+        <li [class.active]="accountStep() === 2" [class.done]="accountStep() > 2"><span>2</span> Hesaplar açılıyor</li>
+        <li [class.active]="accountStep() === 3"><span>3</span> Giriş bilgileri</li>
+      </ol>
+    </header>
+
+    <div class="t-drawer-body sa-body">
       @if (accountError()) {
         <div class="t-alert danger">{{ accountError() }}</div>
       }
 
       @if (accountResults()) {
         @if (okResults().length) {
-          <div class="t-alert success">{{ okResults().length }} hesap açıldı ve sınıfa eklendi.</div>
-          <div class="t-alert danger">
-            Şifreler güvenlik için kaydedilmez. Bu pencereyi kapatmadan <b>kartları yazdırın</b> ya da not alın.
+          <div class="sa-success">
+            <div class="sa-success-icon" aria-hidden="true">✓</div>
+            <div>
+              <strong>{{ okResults().length }} hesap açıldı ve sınıfa eklendi</strong>
+              <p>Şifreler güvenlik için hiçbir yerde saklanmaz. Bu pencereyi kapatmadan kartları yazdırın, listeyi indirin ya da kopyalayın.</p>
+            </div>
           </div>
-          <ul class="acc-list">
+          <div class="sa-result-tools">
+            <button type="button" class="btn sm outline" (click)="copyAll()">{{ accCopied() === 'all' ? '✓ Kopyalandı' : '📋 Tümünü kopyala' }}</button>
+            <button type="button" class="btn sm outline" (click)="downloadCsv()">⬇️ Excel (CSV) indir</button>
+          </div>
+          <div class="sa-results">
             @for (r of okResults(); track r.account!.uid) {
-              <li><strong>{{ r.name }}</strong><span><code>{{ r.account!.username }}</code> · <code>{{ r.password }}</code></span></li>
+              <div class="sa-result">
+                <span class="sa-avatar" [attr.data-g]="r.account!.details?.gender || ''">{{ initials(r.account!.details?.firstName || r.name, r.account!.details?.lastName || '') }}</span>
+                <div class="sa-result-name">
+                  <strong>{{ r.name }}</strong>
+                  <small>
+                    @if (r.account!.details?.studentNo) { No {{ r.account!.details?.studentNo }} }
+                    @if (r.account!.details?.parentName) { · Veli: {{ r.account!.details?.parentName }} }
+                  </small>
+                </div>
+                <div class="sa-cred">
+                  <span class="sa-cred-label">Kullanıcı adı</span>
+                  <code>{{ r.account!.username }}</code>
+                </div>
+                <div class="sa-cred">
+                  <span class="sa-cred-label">Şifre</span>
+                  <code>{{ r.password }}</code>
+                </div>
+                <button type="button" class="sa-icon-btn" [title]="'Kopyala: ' + r.name"
+                  (click)="copyText(r.name + ' · Kullanıcı adı: ' + r.account!.username + ' · Şifre: ' + r.password, r.account!.uid)">
+                  {{ accCopied() === r.account!.uid ? '✓' : '📋' }}
+                </button>
+              </div>
             }
-          </ul>
+          </div>
         }
         @if (failedResults().length) {
           <div class="t-alert danger">
@@ -486,35 +529,141 @@
             </ul>
           </div>
         }
-      } @else {
-        <div class="form-group">
-          <label for="names">Öğrenci adları (her satıra bir öğrenci)</label>
-          <textarea id="names" rows="10" [ngModel]="nameList" (ngModelChange)="onNamesChange($event)" placeholder="Ayşe Yılmaz&#10;Can Demir&#10;Elif Kaya" [disabled]="!!accountProgress()"></textarea>
-          <small class="acc-count">{{ parsedNames().length }} öğrenci · bir seferde en fazla {{ maxAccounts }}</small>
-        </div>
-        <div class="acc-privacy">
-          <b>Gizlilik:</b> Öğrencinin e-postası istenmez; yalnızca adı, kullanıcı adı ve sınıfı saklanır. Şifre hiçbir yerde saklanmaz, yalnızca şimdi yazdıracağınız kartta görünür.
-          13 yaşından küçük öğrenciler için velilere bilgi verilmesi önerilir; kartta kısa bir veli notu bulunur.
-        </div>
-        @if (accountProgress(); as p) {
+      } @else if (accountProgress(); as p) {
+        <div class="sa-working">
+          <div class="sa-ring" [style.--p]="(p.done / p.total) * 100"><span>{{ p.done }}/{{ p.total }}</span></div>
+          <strong>Hesaplar açılıyor…</strong>
+          <p>Her öğrenci için kullanıcı adı ve şifre oluşturulup sınıfa ekleniyor. Bu pencereyi kapatmayın.</p>
           <div class="acc-progress"><span [style.width.%]="(p.done / p.total) * 100"></span></div>
-          <p class="acc-note">{{ p.done }}/{{ p.total }} hesap açılıyor… Bu pencereyi kapatmayın.</p>
+        </div>
+      } @else {
+        <div class="sa-tabs" role="tablist">
+          <button type="button" role="tab" [class.selected]="accountMode() === 'form'" [attr.aria-selected]="accountMode() === 'form'" (click)="accountMode.set('form')">
+            <strong>✍️ Tek tek ekle</strong><small>Ad, okul no, veli bilgisi</small>
+          </button>
+          <button type="button" role="tab" [class.selected]="accountMode() === 'paste'" [attr.aria-selected]="accountMode() === 'paste'" (click)="accountMode.set('paste')">
+            <strong>📄 Listeden yapıştır</strong><small>Excel / e-Okul listesi</small>
+          </button>
+        </div>
+
+        @if (accountMode() === 'form') {
+          <div class="sa-rows">
+            @for (r of rows(); track r.id; let i = $index) {
+              <div class="sa-row" [class.filled]="r.firstName.trim()">
+                <div class="sa-row-main">
+                  <span class="sa-avatar" [attr.data-g]="r.gender">{{ r.firstName.trim() ? initials(r.firstName, r.lastName) : i + 1 }}</span>
+                  <label class="sa-field grow">
+                    <span>Ad <em>*</em></span>
+                    <input type="text" maxlength="40" autocomplete="off" placeholder="Ayşe" [ngModel]="r.firstName"
+                      (ngModelChange)="patchRow(r.id, { firstName: $event })" (blur)="tidyRow(r)" (keydown.enter)="onRowEnter($event, r)" />
+                  </label>
+                  <label class="sa-field grow">
+                    <span>Soyad</span>
+                    <input type="text" maxlength="40" autocomplete="off" placeholder="Yılmaz" [ngModel]="r.lastName"
+                      (ngModelChange)="patchRow(r.id, { lastName: $event })" (blur)="tidyRow(r)" (keydown.enter)="onRowEnter($event, r)" />
+                  </label>
+                  <label class="sa-field no">
+                    <span>Okul no</span>
+                    <input type="text" inputmode="numeric" maxlength="12" autocomplete="off" placeholder="123" [ngModel]="r.studentNo"
+                      (ngModelChange)="patchRow(r.id, { studentNo: $event })" />
+                  </label>
+                  <button type="button" class="sa-icon-btn danger" title="Satırı sil" aria-label="Satırı sil" (click)="removeRow(r.id)">✕</button>
+                </div>
+                <div class="sa-row-sub">
+                  <div class="sa-seg" role="radiogroup" aria-label="Cinsiyet">
+                    <button type="button" [class.on]="r.gender === 'kiz'" (click)="patchRow(r.id, { gender: r.gender === 'kiz' ? '' : 'kiz' })">Kız</button>
+                    <button type="button" [class.on]="r.gender === 'erkek'" (click)="patchRow(r.id, { gender: r.gender === 'erkek' ? '' : 'erkek' })">Erkek</button>
+                  </div>
+                  <label class="sa-field inline">
+                    <span>Doğum tarihi</span>
+                    <input type="date" [ngModel]="r.birthDate" (ngModelChange)="patchRow(r.id, { birthDate: $event })" />
+                  </label>
+                  <button type="button" class="sa-link" (click)="patchRow(r.id, { open: !r.open })">
+                    {{ r.open ? '− Veli bilgisini gizle' : (r.parentName || r.parentPhone ? '✓ Veli: ' + (r.parentName || r.parentPhone) : '+ Veli bilgisi') }}
+                  </button>
+                  @if (usernamePreview(r); as un) {
+                    <span class="sa-un" title="Son 4 karakter hesap açılırken oluşur">👤 {{ un }}</span>
+                  }
+                </div>
+                @if (r.open) {
+                  <div class="sa-row-parent">
+                    <label class="sa-field grow">
+                      <span>Veli adı soyadı</span>
+                      <input type="text" maxlength="60" autocomplete="off" placeholder="Fatma Yılmaz" [ngModel]="r.parentName"
+                        (ngModelChange)="patchRow(r.id, { parentName: $event })" (blur)="tidyRow(r)" />
+                    </label>
+                    <label class="sa-field grow">
+                      <span>Veli telefonu</span>
+                      <input type="tel" maxlength="16" autocomplete="off" placeholder="05xx xxx xx xx" [ngModel]="r.parentPhone"
+                        (ngModelChange)="patchRow(r.id, { parentPhone: $event })" (blur)="tidyRow(r)" />
+                    </label>
+                  </div>
+                }
+              </div>
+            }
+          </div>
+          <button type="button" class="sa-add" [disabled]="rows().length >= maxAccounts" (click)="addRow()">
+            + Öğrenci ekle <small>(Ad kutusunda Enter da yeni satır açar)</small>
+          </button>
+        } @else {
+          <label class="sa-field" for="sa-paste">
+            <span>Excel ya da e-Okul listesinden kopyalayıp yapıştırın</span>
+          </label>
+          <textarea id="sa-paste" class="sa-paste" rows="8" [ngModel]="pasteText" (ngModelChange)="onPasteChange($event)"
+            placeholder="Ayşe Yılmaz&#9;12&#9;Kız&#9;05.09.2016&#9;Fatma Yılmaz&#9;0532 123 45 67&#10;Can Demir&#9;13&#9;Erkek&#10;Elif Kaya"></textarea>
+          <div class="sa-cols">
+            <span>Sütun sırası:</span>
+            <b>Ad Soyad</b><b>Okul no</b><b>Cinsiyet</b><b>Doğum tarihi</b><b>Veli adı</b><b>Veli telefonu</b>
+            <small>Yalnızca ad listesi de olur; boş sütunlar sorun değil.</small>
+          </div>
+          @if (pastePreview().length) {
+            <div class="sa-preview">
+              <div class="sa-preview-head">
+                <strong>{{ pastePreview().length }} öğrenci bulundu</strong>
+                <button type="button" class="btn sm outline" (click)="pasteToForm()">✍️ Forma aktar ve düzenle</button>
+              </div>
+              <table>
+                <thead><tr><th>Ad Soyad</th><th>No</th><th>Cinsiyet</th><th>Doğum</th><th>Veli</th></tr></thead>
+                <tbody>
+                  @for (p of pastePreview().slice(0, 8); track p.name) {
+                    <tr>
+                      <td>{{ p.name }}</td>
+                      <td>{{ p.details?.studentNo || '—' }}</td>
+                      <td>{{ p.details?.gender === 'kiz' ? 'Kız' : p.details?.gender === 'erkek' ? 'Erkek' : '—' }}</td>
+                      <td>{{ p.details?.birthDate ? (p.details?.birthDate | date: 'dd.MM.y') : '—' }}</td>
+                      <td>{{ p.details?.parentName || p.details?.parentPhone || '—' }}</td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+              @if (pastePreview().length > 8) { <small class="acc-note">… ve {{ pastePreview().length - 8 }} öğrenci daha</small> }
+            </div>
+          }
         }
+
+        <details class="sa-privacy">
+          <summary>🔒 Gizlilik ve veli bilgilendirmesi</summary>
+          <p>Öğrencinin e-postası istenmez. Okul no, cinsiyet, doğum tarihi ve veli bilgileri yalnızca sizin görebileceğiniz sınıf kaydında tutulur; öğrenci ve diğer öğrenciler göremez. Şifre hiçbir yerde saklanmaz, yalnızca şimdi yazdıracağınız kartta görünür. 13 yaşından küçük öğrenciler için velilere bilgi verilmesi önerilir; kartta kısa bir veli notu bulunur.</p>
+        </details>
       }
     </div>
-    <div class="t-drawer-foot">
+
+    <footer class="t-drawer-foot sa-foot">
       @if (accountResults()) {
         <button type="button" class="btn outline" (click)="accountsOpen.set(false)">Kapat</button>
         @if (okResults().length) {
-          <a class="btn primary" [routerLink]="['/ogretmen/sinif', classId, 'kartlar']">🖨️ Kartları yazdır</a>
+          <a class="btn primary" [routerLink]="['/ogretmen/sinif', classId, 'kartlar']">🖨️ Giriş kartlarını yazdır</a>
         }
       } @else {
+        <span class="sa-foot-count">
+          <b>{{ pendingStudents().length }}</b> öğrenci hazır <small>· en fazla {{ maxAccounts }}</small>
+        </span>
         <button type="button" class="btn outline" [disabled]="!!accountProgress()" (click)="accountsOpen.set(false)">Vazgeç</button>
-        <button type="button" class="btn primary" [disabled]="!!accountProgress() || !parsedNames().length" (click)="createAccounts()">
-          {{ accountProgress() ? 'Açılıyor…' : parsedNames().length + ' hesap aç' }}
+        <button type="button" class="btn primary" [disabled]="!!accountProgress() || !pendingStudents().length || pendingStudents().length > maxAccounts" (click)="createAccounts()">
+          {{ accountProgress() ? 'Açılıyor…' : pendingStudents().length ? pendingStudents().length + ' hesap aç →' : 'Hesap aç' }}
         </button>
       }
-    </div>
+    </footer>
   </aside>
 }
 

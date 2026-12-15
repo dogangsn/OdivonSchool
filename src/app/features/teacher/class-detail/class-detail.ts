@@ -29,7 +29,28 @@ import { LiveService } from '../../../core/services/live';
 import { poolToLive, quizItemToLive } from '../../../core/live-scoring';
 import { LiveQuestion } from '../../../models/live';
 import { AccountResult, StudentAccountService } from '../../../core/services/student-accounts';
-import { MAX_ACCOUNTS_PER_BATCH, parseNameList } from '../../../core/student-accounts';
+import {
+  MAX_ACCOUNTS_PER_BATCH,
+  StudentGender,
+  StudentInput,
+  formatPhone,
+  parseStudentTable,
+  titleCaseTr,
+  usernameBase,
+} from '../../../core/student-accounts';
+
+/** One editable row in the "Öğrenci hesabı aç" form. */
+interface StudentRow {
+  id: number;
+  firstName: string;
+  lastName: string;
+  studentNo: string;
+  gender: StudentGender;
+  birthDate: string;
+  parentName: string;
+  parentPhone: string;
+  open: boolean; // veli bilgileri açık mı
+}
 import { DuelService } from '../../../core/services/duel';
 import { DuelQuestionService, DuelSource } from '../../../core/services/duel-questions';
 import { ClassMessageService, MESSAGE_MAX_LENGTH } from '../../../core/services/class-messages';
@@ -185,11 +206,21 @@ export class ClassDetail {
   accounts = toSignal(this.accountSvc.accounts(this.classId), { initialValue: [] });
   usernameByUid = computed(() => new Map(this.accounts().map((a) => [a.uid, a.username])));
   accountsOpen = signal(false);
-  nameList = '';
-  parsedNames = signal<string[]>([]);
+  accountMode = signal<'form' | 'paste'>('form');
+  rows = signal<StudentRow[]>([]);
+  pasteText = '';
+  pastePreview = signal<StudentInput[]>([]);
   accountProgress = signal<{ done: number; total: number } | null>(null);
   accountResults = signal<AccountResult[] | null>(null);
   accountError = signal<string | null>(null);
+  accCopied = signal<string | null>(null);
+  detailsByUid = computed(() => new Map(this.accounts().map((a) => [a.uid, a.details])));
+  /** Students the current mode would create. */
+  pendingStudents = computed<StudentInput[]>(() =>
+    this.accountMode() === 'paste' ? this.pastePreview() : this.rows().filter((r) => r.firstName.trim()).map(rowToInput)
+  );
+  accountStep = computed(() => (this.accountResults() ? 3 : this.accountProgress() ? 2 : 1));
+  private rowSeq = 0;
   okResults = computed(() => (this.accountResults() ?? []).filter((r) => r.account));
   failedResults = computed(() => (this.accountResults() ?? []).filter((r) => r.error));
 
@@ -430,22 +461,117 @@ export class ClassDetail {
   }
 
   openAccounts() {
-    this.nameList = '';
-    this.parsedNames.set([]);
+    this.rows.set([this.newRow(), this.newRow(), this.newRow()]);
+    this.pasteText = '';
+    this.pastePreview.set([]);
+    this.accountMode.set('form');
     this.accountResults.set(null);
     this.accountError.set(null);
     this.accountProgress.set(null);
+    this.accCopied.set(null);
     this.accountsOpen.set(true);
   }
 
-  onNamesChange(text: string) {
-    this.nameList = text;
-    this.parsedNames.set(parseNameList(text));
+  private newRow(): StudentRow {
+    return { id: ++this.rowSeq, firstName: '', lastName: '', studentNo: '', gender: '', birthDate: '', parentName: '', parentPhone: '', open: false };
+  }
+
+  addRow() {
+    if (this.rows().length >= MAX_ACCOUNTS_PER_BATCH) return;
+    this.rows.update((list) => [...list, this.newRow()]);
+    setTimeout(() => (document.querySelector('.sa-row:last-child input') as HTMLInputElement | null)?.focus());
+  }
+
+  removeRow(id: number) {
+    this.rows.update((list) => (list.length > 1 ? list.filter((r) => r.id !== id) : [this.newRow()]));
+  }
+
+  patchRow(id: number, patch: Partial<StudentRow>) {
+    this.rows.update((list) => list.map((r) => (r.id === id ? { ...r, ...patch } : r)));
+  }
+
+  tidyRow(r: StudentRow) {
+    this.patchRow(r.id, {
+      firstName: titleCaseTr(r.firstName),
+      lastName: titleCaseTr(r.lastName),
+      parentName: titleCaseTr(r.parentName),
+      parentPhone: formatPhone(r.parentPhone),
+    });
+  }
+
+  /** Enter on the last row's name adds a new row (fast typing from a class list). */
+  onRowEnter(event: Event, r: StudentRow) {
+    event.preventDefault();
+    const list = this.rows();
+    if (list[list.length - 1]?.id === r.id && r.firstName.trim()) this.addRow();
+  }
+
+  usernamePreview(r: StudentRow): string {
+    return r.firstName.trim() ? `${usernameBase(r.firstName)}.····` : '';
+  }
+
+  initials(first: string, last = ''): string {
+    const a = first.trim().charAt(0);
+    const b = last.trim().charAt(0);
+    return (a + b).toLocaleUpperCase('tr') || '?';
+  }
+
+  onPasteChange(text: string) {
+    this.pasteText = text;
+    this.pastePreview.set(parseStudentTable(text));
+  }
+
+  /** Moves pasted rows into the editable form so the teacher can complete them. */
+  pasteToForm() {
+    const rows = this.pastePreview().slice(0, MAX_ACCOUNTS_PER_BATCH).map((p) => ({
+      ...this.newRow(),
+      firstName: p.details?.firstName ?? p.name,
+      lastName: p.details?.lastName ?? '',
+      studentNo: p.details?.studentNo ?? '',
+      gender: p.details?.gender ?? '',
+      birthDate: p.details?.birthDate ?? '',
+      parentName: p.details?.parentName ?? '',
+      parentPhone: p.details?.parentPhone ?? '',
+    }));
+    if (rows.length) this.rows.set(rows);
+    this.accountMode.set('form');
+  }
+
+  async copyText(text: string, key: string) {
+    try {
+      await navigator.clipboard.writeText(text);
+      this.accCopied.set(key);
+      setTimeout(() => this.accCopied() === key && this.accCopied.set(null), 1600);
+    } catch {
+      /* clipboard blocked: nothing to do */
+    }
+  }
+
+  copyAll() {
+    const site = location.origin.replace(/^https?:\/\//, '');
+    const lines = this.okResults().map((r) => `${r.name}\tKullanıcı adı: ${r.account!.username}\tŞifre: ${r.password}`);
+    this.copyText(`Giriş: ${site}\n` + lines.join('\n'), 'all');
+  }
+
+  downloadCsv() {
+    const esc = (v: string) => `"${(v ?? '').replace(/"/g, '""')}"`;
+    const head = ['Ad Soyad', 'Okul No', 'Kullanıcı adı', 'Şifre', 'Veli', 'Veli telefonu'];
+    const lines = this.okResults().map((r) =>
+      [r.name, r.account!.details?.studentNo ?? '', r.account!.username, r.password ?? '', r.account!.details?.parentName ?? '', r.account!.details?.parentPhone ?? '']
+        .map(esc)
+        .join(';')
+    );
+    const blob = new Blob(['\ufeff' + [head.map(esc).join(';'), ...lines].join('\r\n')], { type: 'text/csv;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = `${this.classroom()?.name ?? 'sinif'}-ogrenci-hesaplari.csv`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }
 
   async createAccounts() {
     const c = this.classroom();
-    const names = this.parsedNames();
+    const names = this.pendingStudents();
     if (!c || names.length === 0 || this.accountProgress()) return;
     if (names.length > MAX_ACCOUNTS_PER_BATCH) {
       this.accountError.set(`Bir seferde en fazla ${MAX_ACCOUNTS_PER_BATCH} hesap açılabilir.`);
@@ -629,4 +755,20 @@ export class ClassDetail {
     );
     this.counts.set(Object.fromEntries(entries));
   }
+}
+
+function rowToInput(r: StudentRow): StudentInput {
+  const name = [titleCaseTr(r.firstName), titleCaseTr(r.lastName)].filter(Boolean).join(' ');
+  return {
+    name,
+    details: {
+      firstName: titleCaseTr(r.firstName),
+      lastName: titleCaseTr(r.lastName),
+      studentNo: r.studentNo,
+      gender: r.gender,
+      birthDate: r.birthDate,
+      parentName: r.parentName,
+      parentPhone: r.parentPhone,
+    },
+  };
 }

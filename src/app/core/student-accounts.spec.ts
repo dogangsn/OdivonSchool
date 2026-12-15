@@ -5,6 +5,10 @@ import {
   makeUsername,
   parseNameList,
   usernameBase,
+  cleanDetails,
+  parseBirthDate,
+  parseGender,
+  parseStudentTable,
 } from './student-accounts';
 
 function seq(...values: number[]) {
@@ -50,5 +54,35 @@ describe('student accounts', () => {
       'Can Demir',
       'Elif',
     ]);
+  });
+
+  it('parses a pasted student table with details', () => {
+    const rows = parseStudentTable(
+      'Ad Soyad\tNo\tCinsiyet\tDoğum\tVeli\tTelefon\n' +
+        'ayşe nur YILMAZ\t12\tK\t05.09.2016\tfatma yılmaz\t5321234567\n' +
+        '7;Can Demir;Erkek;2016-01-31;;\n' +
+        'Elif Kaya\n'
+    );
+    expect(rows.length).toBe(3);
+    expect(rows[0]).toEqual({
+      name: 'Ayşe Nur Yılmaz',
+      details: {
+        firstName: 'Ayşe Nur',
+        lastName: 'Yılmaz',
+        studentNo: '12',
+        gender: 'kiz',
+        birthDate: '2016-09-05',
+        parentName: 'Fatma Yılmaz',
+        parentPhone: '0532 123 45 67',
+      },
+    });
+    expect(rows[1].details).toEqual({ firstName: 'Can', lastName: 'Demir', studentNo: '7', gender: 'erkek', birthDate: '2016-01-31' });
+    expect(rows[2]).toEqual({ name: 'Elif Kaya', details: { firstName: 'Elif', lastName: 'Kaya' } });
+  });
+
+  it('cleans details and rejects bad dates', () => {
+    expect(parseBirthDate('31.13.2016')).toBe('');
+    expect(parseGender('kız')).toBe('kiz');
+    expect(cleanDetails({ firstName: ' ', studentNo: '' })).toBeUndefined();
   });
 });
