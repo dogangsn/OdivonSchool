@@ -1,0 +1,257 @@
+<div class="container t-page af ar">
+  <div class="print-toolbar">
+    <div>
+      <a class="t-crumb" [routerLink]="['/ogretmen/sinif', classId, 'analiz']">← Bireysel analiz · {{ cls()?.name }}</a>
+      <h1>🖨️ Bireysel analiz formları</h1>
+      <p class="t-sub muted">
+        {{ only() ? 'Tek öğrenci' : sheets().length + ' öğrenci, her biri tek A4 sayfa' }}. Yazdırırken
+        <b>“Arka plan grafikleri”</b> seçeneğini açın; PDF için hedef olarak “PDF olarak kaydet”i seçin.
+      </p>
+    </div>
+    <div class="pt-actions">
+      <select [ngModel]="only()" (ngModelChange)="setOnly($event)" aria-label="Öğrenci">
+        <option value="">Tüm sınıf ({{ members().length }})</option>
+        @for (m of members(); track m.uid) { <option [value]="m.uid">{{ m.displayName }}</option> }
+      </select>
+      <button type="button" class="btn outline" (click)="showSettings.set(!showSettings())">⚙️ {{ showSettings() ? 'Ayarları gizle' : 'Ayarlar' }}</button>
+      <button type="button" class="btn outline" (click)="save()" [disabled]="busy() || !dirty()">{{ dirty() ? '💾 Kaydet' : '✓ Kayıtlı' }}</button>
+      <button type="button" class="btn primary" (click)="print()" [disabled]="!sheets().length">🖨️ Yazdır / PDF</button>
+    </div>
+  </div>
+
+  @if (notice(); as n) {
+    <div class="t-alert no-print" [class.success]="n.type === 'success'" [class.danger]="n.type === 'danger'" [class.warn]="n.type === 'warn'">{{ n.text }}</div>
+  }
+
+  @if (report(); as r) {
+    @if (showSettings()) {
+      <section class="card ar-settings no-print">
+        <div class="ar-row">
+          <label class="f grow">Form başlığı
+            <input type="text" maxlength="120" [ngModel]="r.title" (ngModelChange)="patch({ title: $event })" />
+          </label>
+          <label class="f">Dönem
+            <select [ngModel]="r.term" (ngModelChange)="patch({ term: $event })">
+              @for (t of terms; track t) { <option [value]="t">{{ termLabel(t) }}</option> }
+            </select>
+          </label>
+        </div>
+        <div class="ar-row">
+          <label class="f grow">Okul adı
+            <input type="text" maxlength="120" [ngModel]="r.schoolName" (ngModelChange)="patch({ schoolName: $event })" placeholder="ör. Atatürk İlkokulu" />
+          </label>
+          <label class="f grow">Sınıf öğretmeni
+            <input type="text" maxlength="80" [ngModel]="r.teacherName" (ngModelChange)="patch({ teacherName: $event })" />
+          </label>
+          <div class="f">
+            <span class="muted small"><b>Okul logosu</b></span>
+            <div class="ar-logo-pick">
+              @if (r.logo) { <img [src]="r.logo" alt="Logo" /> }
+              <label class="btn sm outline">📁 {{ r.logo ? 'Değiştir' : 'Yükle' }}<input type="file" accept="image/*" hidden (change)="onLogo($event)" /></label>
+              @if (r.logo) { <button type="button" class="btn sm ghost" (click)="patch({ logo: '' })">Kaldır</button> }
+            </div>
+          </div>
+        </div>
+
+        <div class="f">
+          <span class="muted small"><b>Bölümler</b> · rapora hangi değerlendirmelerin gireceğini seçin. Sıra, sayfadaki sıradır.</span>
+          @for (s of r.sections; track s.id; let i = $index, first = $first, last = $last) {
+            <div class="ar-sec">
+              <div class="ar-sec-head">
+                <span class="t-pill">{{ kindIcon[s.kind] }} {{ kindShort[s.kind] }}</span>
+                <input type="text" maxlength="80" class="grow" [ngModel]="s.title" (ngModelChange)="patchSection(i, { title: $event })" />
+                <button type="button" class="btn sm ghost" (click)="moveSection(i, -1)" [disabled]="first">↑</button>
+                <button type="button" class="btn sm ghost" (click)="moveSection(i, 1)" [disabled]="last">↓</button>
+                <button type="button" class="btn sm ghost" (click)="removeSection(i)" title="Bölümü kaldır">✕</button>
+              </div>
+              <div class="ar-recs">
+                @for (rec of recordsOf(s.kind); track rec.id) {
+                  <label class="chk" [attr.data-color]="rec.color">
+                    <input type="checkbox" [checked]="s.recordIds.includes(rec.id)" (change)="toggleRecord(i, rec.id)" />
+                    <span class="tag">{{ rec.title }}</span>
+                  </label>
+                } @empty {
+                  <span class="muted small">Bu türde girilmiş sonuç yok.</span>
+                }
+              </div>
+            </div>
+          }
+          <div class="ar-row">
+            <span class="muted small">Bölüm ekle:</span>
+            @for (k of kinds; track k) {
+              <button type="button" class="btn sm outline" (click)="addSection(k)" [disabled]="r.sections.length >= 8">+ {{ kindIcon[k] }} {{ kindShort[k] }}</button>
+            }
+          </div>
+          @if (estimate() > budget) {
+            <p class="t-alert warn small">
+              Seçtiğiniz bölümler tek A4 sayfaya sığmayabilir. Haftalık tabloda en fazla 5, deneme ve kitap setlerinde en fazla 2 değerlendirme
+              seçmeniz önerilir.
+            </p>
+          }
+        </div>
+
+        <div class="ar-row">
+          <button type="button" class="btn sm outline" (click)="fillEmpty()">✨ Boş görüşlere taslak yaz</button>
+          <button type="button" class="btn sm ghost" (click)="fillEmpty(true)">↻ Tüm görüşleri yeniden yaz</button>
+          <span class="muted small">Taslak; ortalama, gelişim, güçlü ve zayıf ders, deneme neti, dilim ve kitap puanından yazılır. Her öğrencide düzenleyebilirsiniz.</span>
+        </div>
+      </section>
+    }
+
+    @for (st of sheets(); track st.uid) {
+      <div class="ar-edit no-print">
+        <b>{{ st.name }}</b>
+        <label>Hitap adı
+          <input type="text" maxlength="40" [ngModel]="st.nick" (ngModelChange)="setNick(st.uid, $event)" />
+        </label>
+        <button type="button" class="btn sm outline" (click)="draftOne(st.uid, st.name)">✨ Görüş taslağı</button>
+        <span class="muted small">{{ comment(st.uid).length }} / {{ commentMax }}</span>
+      </div>
+
+      <article class="print-sheet af-sheet">
+        <header class="sh-head">
+          <div class="logo">
+            @if (r.logo) { <img [src]="r.logo" alt="" /> } @else { <span>LOGO</span> }
+          </div>
+          <div class="sh-title">
+            <span class="year">{{ schoolYear() }} Eğitim-Öğretim Yılı · {{ termNo() }}</span>
+            <h2>{{ r.title }}</h2>
+          </div>
+        </header>
+        <dl class="sh-id">
+          <div><dt>Öğrenci Adı Soyadı</dt><dd>{{ st.name }}</dd></div>
+          <div><dt>Sınıf / Şube</dt><dd>{{ cls()?.name }}</dd></div>
+          <div><dt>Okul</dt><dd>{{ r.schoolName || '—' }}</dd></div>
+          <div><dt>Sınıf Öğretmeni</dt><dd>{{ r.teacherName || '—' }}</dd></div>
+        </dl>
+
+        @for (sec of st.sections; track sec.r.s.id) {
+          @if (sec.r.records.length) {
+            @if (sec.dy; as dy) {
+              <section class="blk" [attr.data-color]="sec.r.color">
+                <div class="blk-head">
+                  <h3>{{ sec.r.s.title }}</h3>
+                  <span class="avg">Ortalama Başarı: <b>{{ dy.average === null ? '—' : '%' + dy.average }}</b></span>
+                </div>
+                <table class="dy">
+                  <thead>
+                    <tr>
+                      <th class="t">Değerlendirme</th>
+                      @for (n of sec.r.subjects; track n) { <th>{{ n }}</th> }
+                      <th>Toplam</th>
+                      <th class="bar-h">Başarı</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    @for (row of dy.rows; track $index) {
+                      <tr>
+                        <td class="t">{{ row.title }}</td>
+                        @if (row.pct === null) {
+                          <td [attr.colspan]="sec.r.subjects.length + 1" class="none">— Sonuç girilmedi</td>
+                          <td class="bar-c"><span class="muted">—</span></td>
+                        } @else {
+                          @for (c of row.cells; track $index) {
+                            <td>@if (c) { {{ c.d }}D / {{ c.y }}Y } @else { – }</td>
+                          }
+                          <td class="tot">{{ row.total }}</td>
+                          <td class="bar-c">
+                            <span class="bar" [attr.data-level]="level(row.pct)"><i [style.width.%]="row.pct"></i></span>
+                            <b [attr.data-level]="level(row.pct)">%{{ row.pct }}</b>
+                          </td>
+                        }
+                      </tr>
+                    }
+                  </tbody>
+                </table>
+              </section>
+            }
+
+            @if (sec.exams; as exams) {
+              <section class="blk-wrap">
+                <h3 class="wrap-title">{{ sec.r.s.title }}</h3>
+                <div class="cards">
+                  @for (ex of exams; track ex.rec.id) {
+                    <div class="card2" [class.solo]="exams.length === 1" [attr.data-color]="ex.rec.color">
+                      <div class="c-head">
+                        <h4>{{ ex.rec.title }}</h4>
+                        @if (!ex.absent && ex.rec.score && ex.score !== null) { <span class="score">Puan <b>{{ fmt(ex.score) }}</b></span> }
+                      </div>
+                      @if (ex.absent) {
+                        <p class="absent">Öğrenci bu sınava katılmamıştır.</p>
+                      } @else {
+                        <div class="strip">
+                          <div><span>Doğru</span><b>{{ ex.d }}</b></div>
+                          <div><span>Yanlış</span><b>{{ ex.y }}</b></div>
+                          <div class="net"><span>Net</span><b>{{ fmt(ex.net) }}</b></div>
+                        </div>
+                        <table class="subj">
+                          <tbody>
+                            @for (s of ex.subjects; track s.name) {
+                              <tr><td>{{ s.name }}</td><td class="n"><b>{{ fmt(s.net) }}</b> net</td><td class="dy">{{ s.d }}D {{ s.y }}Y</td></tr>
+                            }
+                          </tbody>
+                        </table>
+                        @if (ex.ranks.length) {
+                          <div class="ranks">
+                            @for (k of ex.ranks; track k.key) {
+                              <div><span>{{ k.label }}</span><b>{{ k.value ?? '—' }}</b>@if (k.of) {<small>/ {{ k.of }}</small>}</div>
+                            }
+                            @if (ex.percentile !== null) { <div class="pct"><span>Dilim</span><b>%{{ fmt(ex.percentile) }}</b></div> }
+                          </div>
+                        }
+                      }
+                    </div>
+                  }
+                </div>
+              </section>
+            }
+
+            @if (sec.sets; as sets) {
+              <section class="blk-wrap">
+                <h3 class="wrap-title">{{ sec.r.s.title }}</h3>
+                <div class="cards">
+                  @for (set of sets; track set.rec.id) {
+                    <div class="card2" [class.solo]="sets.length === 1" [attr.data-color]="set.rec.color">
+                      <div class="c-head">
+                        <h4>{{ set.rec.title }}</h4>
+                        <span class="score">Ortalama <b>{{ set.average === null ? '—' : set.average }}</b></span>
+                      </div>
+                      <div class="books" [class.wide]="sets.length === 1">
+                        @for (b of set.boxes; track $index; let i = $index) {
+                          <div class="book" [attr.data-st]="b.status" [title]="b.title">
+                            <span class="bt">{{ i + 1 }}. {{ b.title }}</span>
+                            @switch (b.status) {
+                              @case ('puan') { <b [attr.data-level]="readingLevel(b.value, set.rec.maxScore)">{{ fmt(b.value) }}</b> }
+                              @case ('okunmadi') { <em>Okunmadı</em> }
+                              @case ('sirada') { <em>Sırada</em> }
+                            }
+                          </div>
+                        }
+                      </div>
+                    </div>
+                  }
+                </div>
+              </section>
+            }
+          }
+        }
+
+        <section class="blk opinion" data-color="mavi">
+          <div class="op-body">
+            <h3>Öğretmen Görüşü</h3>
+            <textarea class="no-print" rows="4" [maxlength]="commentMax" [ngModel]="comment(st.uid)" (ngModelChange)="setComment(st.uid, $event)" placeholder="Görüş yazın ya da “Görüş taslağı” düğmesini kullanın…"></textarea>
+            <p class="print-only">{{ comment(st.uid) }}</p>
+          </div>
+          <div class="sign">
+            <span>Sınıf Öğretmeni</span>
+            <b>{{ r.teacherName }}</b>
+            <i></i>
+            <small>İmza</small>
+          </div>
+        </section>
+      </article>
+    }
+  } @else {
+    <p class="card t-empty">Rapor yükleniyor…</p>
+  }
+</div>

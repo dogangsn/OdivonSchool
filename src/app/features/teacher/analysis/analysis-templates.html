@@ -1,0 +1,172 @@
+<div class="container t-page af">
+  <div class="t-page-head">
+    <div>
+      @if (backClass) {
+        <a class="t-crumb" [routerLink]="['/ogretmen/sinif', backClass, 'analiz']">← Bireysel analiz</a>
+      } @else {
+        <a class="t-crumb" routerLink="/ogretmen">← Öğretmen paneli</a>
+      }
+      <h1>🧩 Analiz şablonları</h1>
+      <p class="t-sub muted">
+        Şablon, bir değerlendirmenin biçimidir: hangi dersler, kaçar soru, hangi kitaplar. Bir kez kurarsınız, her sınıfta ve her hafta
+        bu şablondan yeni sonuç girişi açarsınız.
+      </p>
+    </div>
+    <div class="t-head-actions">
+      <button type="button" class="btn primary" (click)="start()">+ Boş şablon</button>
+    </div>
+  </div>
+
+  @if (notice(); as n) {
+    <div class="t-alert" [class.success]="n.type === 'success'" [class.danger]="n.type === 'danger'">{{ n.text }}</div>
+  }
+
+  <h2 class="af-h2">Şablonlarım <span class="t-pill">{{ templates().length }}</span></h2>
+  @if (!templates().length) {
+    <p class="card t-empty small">Henüz şablonunuz yok. Aşağıdaki hazır şablonlardan birini kopyalayın ya da boş bir şablon oluşturun.</p>
+  }
+  <div class="tp-grid">
+    @for (t of templates(); track t.id) {
+      <article class="card tp-card" [attr.data-color]="t.color">
+        <div class="tp-head">
+          <span class="tag">{{ kindIcon[t.kind] }} {{ kindLabel[t.kind] }}</span>
+        </div>
+        <h3>{{ t.name }}</h3>
+        <p class="muted small">{{ summary(t) }}</p>
+        <div class="tp-actions">
+          <button type="button" class="btn sm outline" (click)="start(t, false)">✏️ Düzenle</button>
+          <button type="button" class="btn sm ghost" (click)="start(t)">⧉ Çoğalt</button>
+          <button type="button" class="btn sm ghost" (click)="remove(t)">🗑️</button>
+        </div>
+      </article>
+    }
+  </div>
+
+  <h2 class="af-h2">Hazır şablonlar</h2>
+  <div class="tp-grid">
+    @for (t of presets; track t.id) {
+      <article class="card tp-card preset" [attr.data-color]="t.color">
+        <div class="tp-head"><span class="tag">{{ kindIcon[t.kind] }} {{ kindLabel[t.kind] }}</span></div>
+        <h3>{{ t.name }}</h3>
+        <p class="muted small">{{ summary(t) }}</p>
+        <div class="tp-actions">
+          <button type="button" class="btn sm outline" (click)="start(t)">⧉ Kopyala ve düzenle</button>
+        </div>
+      </article>
+    }
+  </div>
+
+  @if (edit(); as t) {
+    <section class="card tp-editor" id="af-editor">
+      <h2 class="af-h2">{{ isOwn(t) ? 'Şablonu düzenle' : 'Yeni şablon' }}</h2>
+
+      <label class="f">Şablon adı
+        <input type="text" maxlength="100" [ngModel]="t.name" (ngModelChange)="patch({ name: $event })" placeholder="ör. Haftalık kazanım değerlendirmesi" />
+      </label>
+
+      <div class="f">
+        <span class="muted small"><b>Tür</b></span>
+        <div class="t-choice-grid kinds">
+          @for (k of kinds; track k) {
+            <button type="button" [class.selected]="t.kind === k" (click)="setKind(k)">
+              <strong>{{ kindIcon[k] }} {{ kindLabel[k] }}</strong>
+              <small>
+                @switch (k) {
+                  @case ('dy') { Sınıf içi haftalık değerlendirme: her ders için doğru ve yanlış sayısı. }
+                  @case ('deneme') { Yayınevi / okul geneli deneme: D/Y/net, puan, Sınıf-Okul-İlçe-İl-Genel derece. }
+                  @case ('puan') { Kitap seti ya da ölçütler: her madde için puan, okunmayan “x”. }
+                }
+              </small>
+            </button>
+          }
+        </div>
+      </div>
+
+      <div class="f">
+        <span class="muted small"><b>Renk</b> (raporda kartın rengi)</span>
+        <div class="swatches">
+          @for (c of colors; track c) {
+            <button type="button" class="swatch" [attr.data-color]="c" [class.selected]="t.color === c" [title]="colorLabel[c]" (click)="setColor(c)"></button>
+          }
+        </div>
+      </div>
+
+      @if (t.kind !== 'puan') {
+        <div class="f">
+          <span class="muted small"><b>Dersler ve soru sayıları</b> · toplam {{ totalQuestions() }} soru</span>
+          <table class="tp-table">
+            <thead><tr><th>Ders</th><th>Soru</th><th></th></tr></thead>
+            <tbody>
+              @for (s of t.subjects; track $index; let i = $index, first = $first, last = $last) {
+                <tr>
+                  <td><input type="text" maxlength="40" [ngModel]="s.name" (ngModelChange)="setSubjectName(i, $event)" /></td>
+                  <td><input type="number" min="1" max="100" class="num" [ngModel]="s.questions" (ngModelChange)="setSubjectQ(i, $event)" /></td>
+                  <td class="row-actions">
+                    <button type="button" class="btn sm ghost" (click)="moveSubject(i, -1)" [disabled]="first" title="Yukarı">↑</button>
+                    <button type="button" class="btn sm ghost" (click)="moveSubject(i, 1)" [disabled]="last" title="Aşağı">↓</button>
+                    <button type="button" class="btn sm ghost" (click)="removeSubject(i)" title="Sil">✕</button>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+          <button type="button" class="btn sm outline" (click)="addSubject()" [disabled]="t.subjects.length >= maxSubjects">+ Ders ekle</button>
+          <small class="muted">Ders sırası rapordaki sütun sırasıdır. Bir sınavda soru sayısı değişirse sonuç girerken o kayda özel değiştirebilirsiniz.</small>
+        </div>
+      }
+
+      @if (t.kind === 'deneme') {
+        <div class="tp-row">
+          <label class="f">Net hesabı
+            <select [ngModel]="t.netRule" (ngModelChange)="patch({ netRule: $event })">
+              @for (r of netRules; track r) { <option [value]="r">{{ netRuleLabel[r] }}</option> }
+            </select>
+          </label>
+          <label class="chk"><input type="checkbox" [ngModel]="t.score" (ngModelChange)="patch({ score: $event })" /> Sınav puanı alanı</label>
+          <label class="chk"><input type="checkbox" [ngModel]="t.ranks" (ngModelChange)="patch({ ranks: $event })" /> Derece ve yüzdelik dilim alanları</label>
+        </div>
+      }
+
+      @if (t.kind === 'puan') {
+        <div class="f">
+          <span class="muted small"><b>Maddeler</b> (kitap adları ya da ölçütler) · {{ t.items.length }} / {{ maxItems }}</span>
+          <ol class="tp-items">
+            @for (it of t.items; track $index; let i = $index) {
+              <li>
+                <input type="text" maxlength="80" [ngModel]="it" (ngModelChange)="setItem(i, $event)" />
+                <button type="button" class="btn sm ghost" (click)="removeItem(i)" title="Sil">✕</button>
+              </li>
+            }
+          </ol>
+          <div class="tp-row">
+            <button type="button" class="btn sm outline" (click)="addItem()" [disabled]="t.items.length >= maxItems">+ Madde ekle</button>
+            <details>
+              <summary class="small">📋 Kitap listesini yapıştır</summary>
+              <textarea rows="4" #paste placeholder="Her satıra bir kitap adı"></textarea>
+              <button type="button" class="btn sm outline" (click)="pasteItems(paste.value)">Listeyi uygula</button>
+            </details>
+          </div>
+        </div>
+        <div class="tp-row">
+          <label class="f">Madde başına en yüksek puan
+            <input type="number" min="1" max="1000" class="num" [ngModel]="t.maxScore" (ngModelChange)="patch({ maxScore: $event })" />
+          </label>
+          <label class="f grow">Puanlama açıklaması (isteğe bağlı)
+            <input type="text" maxlength="200" [ngModel]="t.scoringNote" (ngModelChange)="patch({ scoringNote: $event })" placeholder="12 test × 5 + 5 açık uçlu × 8" />
+          </label>
+        </div>
+      }
+
+      @if (errors().length) {
+        <ul class="t-alert danger errs">
+          @for (e of errors(); track e) { <li>{{ e }}</li> }
+        </ul>
+      }
+      <div class="tp-row">
+        <span class="spacer"></span>
+        <button type="button" class="btn ghost" (click)="edit.set(null)">Vazgeç</button>
+        <button type="button" class="btn primary" (click)="save()" [disabled]="busy() || errors().length">💾 Şablonu kaydet</button>
+      </div>
+    </section>
+  }
+</div>

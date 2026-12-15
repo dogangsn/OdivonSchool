@@ -1,0 +1,207 @@
+<div class="container t-page af">
+  <div class="t-page-head">
+    <div>
+      <a class="t-crumb" [routerLink]="['/ogretmen/sinif', classId, 'analiz']">← Bireysel analiz · {{ cls()?.name }}</a>
+      <h1>{{ rec()?.title || 'Sonuç girişi' }}</h1>
+      @if (rec(); as r) {
+        <p class="t-sub muted" [attr.data-color]="r.color">
+          <span class="tag">{{ kindIcon[r.kind] }} {{ kindLabel[r.kind] }}</span>
+          {{ r.templateName }}
+          @if (r.kind !== 'puan') { · {{ totalQuestions() }} soru }
+          @if (r.kind === 'deneme') { · {{ netRuleLabel[r.netRule] }} }
+        </p>
+      }
+    </div>
+    <div class="t-head-actions">
+      <button type="button" class="btn outline" (click)="showSettings.set(!showSettings())">⚙️ Ayarlar</button>
+      <button type="button" class="btn primary" (click)="save()" [disabled]="busy() || !dirty()">{{ dirty() ? '💾 Kaydet' : '✓ Kayıtlı' }}</button>
+    </div>
+  </div>
+
+  @if (!loaded()) {
+    <p class="card t-empty">Yükleniyor…</p>
+  }
+
+  @if (rec(); as r) {
+    @if (showSettings() || r.kind === 'puan' || (r.kind === 'deneme' && r.ranks)) {
+      <section class="card en-settings">
+        <div class="en-row">
+          <label class="f grow">Başlık (raporda görünür)
+            <input type="text" maxlength="80" [ngModel]="r.title" (ngModelChange)="patch({ title: $event })" />
+          </label>
+          @if (r.kind === 'dy') {
+            <label class="f">Hafta no
+              <input type="number" min="1" max="60" class="num" [ngModel]="r.week" (ngModelChange)="patch({ week: $event })" />
+            </label>
+          }
+          <label class="f">Tarih
+            <input type="date" [ngModel]="r.date" (ngModelChange)="patch({ date: $event || '' })" />
+          </label>
+        </div>
+
+        @if (showSettings()) {
+          @if (r.kind !== 'puan') {
+            <div class="f">
+              <span class="muted small"><b>Bu değerlendirmedeki soru sayıları</b> (kâğıtta değiştiyse düzeltin; şablon değişmez)</span>
+              <div class="en-row">
+                @for (s of r.subjects; track s.key) {
+                  <label class="f">{{ s.name }}
+                    <input type="number" min="1" max="100" class="num" [ngModel]="s.questions" (ngModelChange)="setQuestions(s.key, $event)" />
+                  </label>
+                }
+              </div>
+            </div>
+          }
+          <div class="f">
+            <span class="muted small"><b>Renk</b></span>
+            <div class="swatches">
+              @for (c of colors; track c) {
+                <button type="button" class="swatch" [attr.data-color]="c" [class.selected]="r.color === c" [title]="colorLabel[c]" (click)="patch({ color: c })"></button>
+              }
+            </div>
+          </div>
+          <label class="f">Öğretmen notu (yalnız sizin için; ör. “6. soruda olumlu-olumsuz cümleler karıştırıldı”)
+            <textarea rows="2" maxlength="500" [ngModel]="r.notes" (ngModelChange)="patch({ notes: $event })"></textarea>
+          </label>
+        }
+
+        @if (r.kind === 'deneme' && r.ranks) {
+          <div class="f">
+            <span class="muted small"><b>Katılım sayıları</b> (net listesinin başlığında yazar; derecelerin yanında “/ 17” olarak basılır)</span>
+            <div class="en-row">
+              @for (k of rankKeys; track k) {
+                <label class="f">{{ rankLabel[k] }}
+                  <input type="number" min="1" class="num" [ngModel]="r.participation[k] ?? null" (ngModelChange)="setParticipation(k, $event)" />
+                </label>
+              }
+            </div>
+          </div>
+        }
+
+        @if (r.kind === 'puan') {
+          <div class="f">
+            <span class="muted small"><b>Kitaplar</b> · henüz dağıtılmayan kitabı “Sırada” yapın; raporda “okunmadı” yerine “Sırada” yazar.</span>
+            <div class="en-items">
+              @for (it of r.items; track $index; let i = $index) {
+                <div class="en-item" [class.pending]="it.status === 'sirada'">
+                  <span class="muted small">{{ i + 1 }}.</span>
+                  <input type="text" maxlength="80" [ngModel]="it.title" (ngModelChange)="setItemTitle(i, $event)" />
+                  <button type="button" class="btn sm" [class.outline]="it.status === 'okundu'" [class.ghost]="it.status === 'sirada'" (click)="toggleItem(i)">
+                    {{ it.status === 'okundu' ? '✓ Dağıtıldı' : '⏳ Sırada' }}
+                  </button>
+                </div>
+              }
+            </div>
+          </div>
+        }
+      </section>
+    }
+
+    @if (notice(); as n) {
+      <div class="t-alert" [class.success]="n.type === 'success'" [class.danger]="n.type === 'danger'" [class.warn]="n.type === 'warn'">{{ n.text }}</div>
+    }
+
+    <section class="card en-grid-card">
+      <div class="en-legend">
+        <span class="tag st-tam">{{ counts().tam }} tam</span>
+        @if (counts().eksik) { <span class="tag st-eksik">{{ counts().eksik }} eksik</span> }
+        @if (counts().girmedi) { <span class="tag st-girmedi">{{ counts().girmedi }} katılmadı</span> }
+        @if (counts().bos) { <span class="tag st-bos">{{ counts().bos }} boş</span> }
+        @if (counts().hata) { <span class="tag st-hata">{{ counts().hata }} hatalı</span> }
+        @if (classAverage() !== null) { <span class="muted small">Sınıf ortalaması: <b>%{{ classAverage() }}</b></span> }
+        <span class="spacer"></span>
+        <small class="muted">
+          @if (r.kind === 'puan') { Okumadıysa <b>x</b> ya da <b>-</b> yazın. }
+          @else { D yazınca imleç Y'ye geçer; yalnız D yazarsanız Y = 0 sayılır. }
+          Enter: alt satır. Excel'den bir bloğu kopyalayıp ilk hücreye yapıştırabilirsiniz.
+        </small>
+      </div>
+
+      <div class="en-scroll">
+        <table class="en-grid" [class.puan]="r.kind === 'puan'">
+          <thead>
+            @let rs = r.kind === 'puan' ? 1 : 2;
+            <tr>
+              <th [attr.rowspan]="rs" class="sticky n">#</th>
+              <th [attr.rowspan]="rs" class="sticky name">Öğrenci</th>
+              @if (r.kind === 'puan') {
+                @for (c of cols(); track c.key) {
+                  <th class="sub" [title]="c.group"><span class="it-title">{{ c.label }}. {{ c.group }}</span></th>
+                }
+              } @else {
+                @for (g of groups(); track g.key) {
+                  <th [attr.colspan]="g.span" class="grp" [title]="g.group">{{ g.group }}</th>
+                }
+              }
+              <th [attr.rowspan]="rs">{{ r.kind === 'puan' ? 'Okunan' : 'Toplam' }}</th>
+              @if (r.kind === 'deneme') { <th [attr.rowspan]="rs">Net</th> }
+              <th [attr.rowspan]="rs">{{ r.kind === 'puan' ? 'Ort.' : 'Başarı' }}</th>
+              <th [attr.rowspan]="rs">Durum</th>
+            </tr>
+            @if (r.kind !== 'puan') {
+              <tr>
+                @for (c of cols(); track c.key) {
+                  <th class="sub" [title]="c.group">
+                    @if (c.group === 'Derece') { {{ c.label }}@if (partOf(c); as p) {<small> /{{ p }}</small>} }
+                    @else { {{ c.label }} }
+                  </th>
+                }
+              </tr>
+            }
+          </thead>
+          <tbody>
+            @for (row of rows(); track row.uid; let ri = $index) {
+              <tr [attr.data-state]="row.state">
+                <td class="sticky n">{{ ri + 1 }}</td>
+                <td class="sticky name" [title]="row.name">{{ row.name }}</td>
+                @for (c of cols(); track c.key; let ci = $index) {
+                  <td [class.err]="row.errors[c.key]" [class.dis]="c.disabled" [class.y]="c.label === 'Y'" [class.wide]="c.type === 'num' || c.group === 'Derece'" [title]="row.errors[c.key] || ''">
+                    @if (!row.absent && !c.disabled) {
+                      <input
+                        type="text"
+                        [attr.inputmode]="c.type === 'item' ? 'text' : 'decimal'"
+                        autocomplete="off"
+                        [attr.data-r]="ri"
+                        [attr.data-c]="ci"
+                        [attr.aria-label]="row.name + ' ' + c.group + ' ' + c.label"
+                        [value]="row.cells[c.key] || ''"
+                        (input)="onInput(row.uid, c, ri, ci, $any($event.target).value)"
+                        (keydown)="onKey($event, ri, ci)"
+                        (paste)="onPaste($event, ri, ci)"
+                        (focus)="$any($event.target).select()"
+                      />
+                    } @else if (c.disabled) {
+                      <span class="muted">⏳</span>
+                    }
+                  </td>
+                }
+                @if (row.absent) {
+                  <td [attr.colspan]="r.kind === 'deneme' ? 3 : 2" class="absent-note">Sınava katılmadı</td>
+                } @else {
+                  <td class="tot">{{ row.total }}</td>
+                  @if (r.kind === 'deneme') { <td class="tot">{{ row.net ?? '' }}</td> }
+                  <td class="pct"><span [attr.data-level]="level(row.pct)">{{ row.pct === null ? '' : '%' + row.pct }}</span></td>
+                }
+                <td class="st">
+                  <button type="button" class="btn sm ghost" (click)="toggleAbsent(row.uid)" [title]="row.absent ? 'Katıldı olarak işaretle' : 'Katılmadı olarak işaretle'">
+                    {{ row.absent ? '↩︎' : '🚫' }}
+                  </button>
+                  <span class="tag st-{{ row.state }}" [title]="row.state === 'hata' ? firstError(row) : ''">{{ stateLabel(row.state) }}</span>
+                </td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+      @if (!rows().length) {
+        <p class="t-empty small">Bu sınıfta öğrenci yok. Önce sınıfa öğrenci ekleyin.</p>
+      }
+    </section>
+
+    <div class="en-foot">
+      <a class="btn ghost" [routerLink]="['/ogretmen/sinif', classId, 'analiz']">← Analiz sayfası</a>
+      <span class="spacer"></span>
+      <button type="button" class="btn primary" (click)="save()" [disabled]="busy() || !dirty()">{{ dirty() ? '💾 Kaydet' : '✓ Kayıtlı' }}</button>
+    </div>
+  }
+</div>
