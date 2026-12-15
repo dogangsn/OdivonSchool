@@ -254,6 +254,9 @@
                     }
                   </small>
                 </span>
+                @if (usernameByUid().has(m.uid)) {
+                  <button type="button" class="btn sm outline" (click)="openCred(m.uid, m.displayName)" title="Şifre sıfırla / veliye gönder">🔑</button>
+                }
                 <button type="button" class="btn sm outline" (click)="messageStudent(m.uid)" title="Mesaj gönder">✉️</button>
                 <a class="btn sm outline" [routerLink]="['/ogretmen/sinif', classId, 'rapor']" [queryParams]="{ ogrenci: m.uid }" title="Veli raporu">📄</a>
                 <button type="button" class="btn sm outline" (click)="removeMember(m.uid, m.displayName)">Çıkar</button>
@@ -517,6 +520,12 @@
                   (click)="copyText(r.name + ' · Kullanıcı adı: ' + r.account!.username + ' · Şifre: ' + r.password, r.account!.uid)">
                   {{ accCopied() === r.account!.uid ? '✓' : '📋' }}
                 </button>
+                <div class="sa-result-send">
+                  <span class="sa-send-label">Veliye gönder:</span>
+                  <app-parent-send [classId]="classId" [studentUid]="r.account!.uid" [studentName]="r.name" [username]="r.account!.username"
+                    [password]="r.password" [details]="r.account!.details" [teacherName]="classroom()?.teacherName ?? ''" [autoCreate]="createParentAccounts()" />
+                  @if (parentStatus()[r.account!.uid]; as st) { <span class="sa-auto-status">{{ st }}</span> }
+                </div>
               </div>
             }
           </div>
@@ -597,6 +606,11 @@
                       <input type="tel" maxlength="16" autocomplete="off" placeholder="05xx xxx xx xx" [ngModel]="r.parentPhone"
                         (ngModelChange)="patchRow(r.id, { parentPhone: $event })" (blur)="tidyRow(r)" />
                     </label>
+                    <label class="sa-field grow">
+                      <span>Veli e-postası</span>
+                      <input type="email" maxlength="120" autocomplete="off" placeholder="veli@ornek.com" [ngModel]="r.parentEmail"
+                        (ngModelChange)="patchRow(r.id, { parentEmail: $event })" (blur)="tidyRow(r)" />
+                    </label>
                   </div>
                 }
               </div>
@@ -613,7 +627,7 @@
             placeholder="Ayşe Yılmaz&#9;12&#9;Kız&#9;05.09.2016&#9;Fatma Yılmaz&#9;0532 123 45 67&#10;Can Demir&#9;13&#9;Erkek&#10;Elif Kaya"></textarea>
           <div class="sa-cols">
             <span>Sütun sırası:</span>
-            <b>Ad Soyad</b><b>Okul no</b><b>Cinsiyet</b><b>Doğum tarihi</b><b>Veli adı</b><b>Veli telefonu</b>
+            <b>Ad Soyad</b><b>Okul no</b><b>Cinsiyet</b><b>Doğum tarihi</b><b>Veli adı</b><b>Veli telefonu</b><b>Veli e-postası</b>
             <small>Yalnızca ad listesi de olur; boş sütunlar sorun değil.</small>
           </div>
           @if (pastePreview().length) {
@@ -631,7 +645,7 @@
                       <td>{{ p.details?.studentNo || '—' }}</td>
                       <td>{{ p.details?.gender === 'kiz' ? 'Kız' : p.details?.gender === 'erkek' ? 'Erkek' : '—' }}</td>
                       <td>{{ p.details?.birthDate ? (p.details?.birthDate | date: 'dd.MM.y') : '—' }}</td>
-                      <td>{{ p.details?.parentName || p.details?.parentPhone || '—' }}</td>
+                      <td>{{ p.details?.parentName || p.details?.parentPhone || p.details?.parentEmail || '—' }}</td>
                     </tr>
                   }
                 </tbody>
@@ -640,6 +654,21 @@
             </div>
           }
         }
+
+        <div class="sa-options">
+          <label class="sa-switch">
+            <input type="checkbox" [ngModel]="notifyParents()" (ngModelChange)="notifyParents.set($event)" />
+            <span class="sa-switch-ui"></span>
+            <span><b>Giriş bilgilerini veliye e-postayla gönder</b>
+              <small>Veli e-postası girilen {{ parentEmailCount() }} öğrenci için, info&#64;odivon.com adresinden otomatik</small></span>
+          </label>
+          <label class="sa-switch" [class.off]="!notifyParents()">
+            <input type="checkbox" [disabled]="!notifyParents()" [ngModel]="createParentAccounts()" (ngModelChange)="createParentAccounts.set($event)" />
+            <span class="sa-switch-ui"></span>
+            <span><b>Veli hesabı da oluştur</b>
+              <small>Veli kendi şifresini e-postadaki bağlantıyla belirler; çocuğunun ödev, sonuç ve mesajlarını panelinden takip eder</small></span>
+          </label>
+        </div>
 
         <details class="sa-privacy">
           <summary>🔒 Gizlilik ve veli bilgilendirmesi</summary>
@@ -663,6 +692,72 @@
           {{ accountProgress() ? 'Açılıyor…' : pendingStudents().length ? pendingStudents().length + ' hesap aç →' : 'Hesap aç' }}
         </button>
       }
+    </footer>
+  </aside>
+}
+
+@if (cred(); as c) {
+  <div class="t-drawer-backdrop" (click)="credBusy() || cred.set(null)"></div>
+  <aside class="t-drawer sa-drawer cred" role="dialog" aria-modal="true" aria-labelledby="cred-title">
+    <header class="sa-head">
+      <div class="sa-head-top">
+        <span class="sa-avatar big" [attr.data-g]="detailsByUid().get(c.uid)?.gender || ''">{{ initials(detailsByUid().get(c.uid)?.firstName || c.name, detailsByUid().get(c.uid)?.lastName || '') }}</span>
+        <div class="sa-head-text">
+          <h3 id="cred-title">{{ c.name }}</h3>
+          <p>
+            @if (detailsByUid().get(c.uid)?.studentNo; as no) { No {{ no }} · }
+            Giriş bilgileri ve veli bilgilendirme
+          </p>
+        </div>
+        <button type="button" class="t-close" aria-label="Kapat" [disabled]="credBusy()" (click)="cred.set(null)">✕</button>
+      </div>
+    </header>
+    <div class="t-drawer-body sa-body">
+      @if (credError()) { <div class="t-alert danger">{{ credError() }}</div> }
+      <div class="cred-card">
+        <div class="sa-cred"><span class="sa-cred-label">Kullanıcı adı</span><code>{{ c.username }}</code></div>
+        <div class="sa-cred">
+          <span class="sa-cred-label">Şifre</span>
+          @if (c.password) { <code class="new">{{ c.password }}</code> } @else { <span class="cred-hidden">•••••• (saklanmaz)</span> }
+        </div>
+        @if (c.password) {
+          <button type="button" class="sa-icon-btn" title="Kopyala" (click)="copyText(c.name + ' · Kullanıcı adı: ' + c.username + ' · Şifre: ' + c.password, 'cred')">{{ accCopied() === 'cred' ? '✓' : '📋' }}</button>
+        }
+      </div>
+
+      @if (!c.password) {
+        <div class="cred-reset">
+          <div>
+            <strong>🔑 Şifre sıfırla</strong>
+            <p>Öğrenci şifresini unuttuysa yeni, kolay bir şifre oluşturun. Eski şifre hemen geçersiz olur ve açık oturumları kapanır.</p>
+          </div>
+          <button type="button" class="btn primary" [disabled]="credBusy()" (click)="resetPassword()">{{ credBusy() ? 'Sıfırlanıyor…' : 'Yeni şifre oluştur' }}</button>
+        </div>
+      } @else {
+        <div class="t-alert success">Yeni şifre oluşturuldu. Bu pencereyi kapatınca bir daha görünmez; veliye gönderin ya da not alın.</div>
+      }
+
+      <div class="cred-send">
+        <strong>👪 Veliye gönder</strong>
+        <p>WhatsApp mesajı hazır açılır; e-posta info&#64;odivon.com adresinden gider.
+          @if (!c.password) { Şifre sıfırlamadan gönderirseniz mesajda yalnızca kullanıcı adı yer alır. }
+        </p>
+        @if (detailsByUid().get(c.uid); as d) {
+          @if (d.parentName || d.parentPhone || d.parentEmail) {
+            <p class="cred-parent">Veli: <b>{{ d.parentName || '—' }}</b> {{ d.parentPhone }} {{ d.parentEmail }}</p>
+          }
+        }
+        @if (c.password) {
+          <app-parent-send [classId]="classId" [studentUid]="c.uid" [studentName]="c.name" [username]="c.username" [password]="c.password"
+            [details]="detailsByUid().get(c.uid)" [teacherName]="classroom()?.teacherName ?? ''" />
+        } @else {
+          <app-parent-send [classId]="classId" [studentUid]="c.uid" [studentName]="c.name" [username]="c.username" [password]="null"
+            [details]="detailsByUid().get(c.uid)" [teacherName]="classroom()?.teacherName ?? ''" />
+        }
+      </div>
+    </div>
+    <footer class="t-drawer-foot">
+      <button type="button" class="btn outline" [disabled]="credBusy()" (click)="cred.set(null)">Kapat</button>
     </footer>
   </aside>
 }

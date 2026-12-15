@@ -29,6 +29,7 @@ import { LiveService } from '../../../core/services/live';
 import { poolToLive, quizItemToLive } from '../../../core/live-scoring';
 import { LiveQuestion } from '../../../models/live';
 import { AccountResult, StudentAccountService } from '../../../core/services/student-accounts';
+import { ParentSendComponent } from './parent-send/parent-send';
 import {
   MAX_ACCOUNTS_PER_BATCH,
   StudentGender,
@@ -49,6 +50,7 @@ interface StudentRow {
   birthDate: string;
   parentName: string;
   parentPhone: string;
+  parentEmail: string;
   open: boolean; // veli bilgileri açık mı
 }
 import { DuelService } from '../../../core/services/duel';
@@ -68,7 +70,7 @@ interface KindChoice {
 /** /ogretmen/sinif/:classId — join code, tracking, students, assignments and results. */
 @Component({
   selector: 'app-class-detail',
-  imports: [FormsModule, RouterLink, DatePipe, ClassTrackingComponent, ClassFamily, ClassGrades, ClassAttendance, ClassCalendar],
+  imports: [FormsModule, RouterLink, DatePipe, ParentSendComponent, ClassTrackingComponent, ClassFamily, ClassGrades, ClassAttendance, ClassCalendar],
   templateUrl: './class-detail.html',
   styleUrl: './class-detail.scss',
 })
@@ -219,6 +221,11 @@ export class ClassDetail {
   pendingStudents = computed<StudentInput[]>(() =>
     this.accountMode() === 'paste' ? this.pastePreview() : this.rows().filter((r) => r.firstName.trim()).map(rowToInput)
   );
+  /** After opening: e-mail the login info to parents with an e-posta (and optionally open veli hesabı). */
+  notifyParents = signal(true);
+  createParentAccounts = signal(false);
+  parentStatus = signal<Record<string, string>>({});
+  parentEmailCount = computed(() => this.pendingStudents().filter((p) => /@/.test(p.details?.parentEmail ?? '')).length);
   accountStep = computed(() => (this.accountResults() ? 3 : this.accountProgress() ? 2 : 1));
   private rowSeq = 0;
   okResults = computed(() => (this.accountResults() ?? []).filter((r) => r.account));
@@ -469,11 +476,12 @@ export class ClassDetail {
     this.accountError.set(null);
     this.accountProgress.set(null);
     this.accCopied.set(null);
+    this.parentStatus.set({});
     this.accountsOpen.set(true);
   }
 
   private newRow(): StudentRow {
-    return { id: ++this.rowSeq, firstName: '', lastName: '', studentNo: '', gender: '', birthDate: '', parentName: '', parentPhone: '', open: false };
+    return { id: ++this.rowSeq, firstName: '', lastName: '', studentNo: '', gender: '', birthDate: '', parentName: '', parentPhone: '', parentEmail: '', open: false };
   }
 
   addRow() {
@@ -496,6 +504,7 @@ export class ClassDetail {
       lastName: titleCaseTr(r.lastName),
       parentName: titleCaseTr(r.parentName),
       parentPhone: formatPhone(r.parentPhone),
+      parentEmail: r.parentEmail.trim().toLowerCase(),
     });
   }
 
@@ -532,6 +541,7 @@ export class ClassDetail {
       birthDate: p.details?.birthDate ?? '',
       parentName: p.details?.parentName ?? '',
       parentPhone: p.details?.parentPhone ?? '',
+      parentEmail: p.details?.parentEmail ?? '',
     }));
     if (rows.length) this.rows.set(rows);
     this.accountMode.set('form');
@@ -584,10 +594,64 @@ export class ClassDetail {
         this.accountProgress.set({ done, total })
       );
       this.accountResults.set(results);
+      if (this.notifyParents()) void this.mailParents(results);
     } catch (err: any) {
       this.accountError.set(`Hesaplar açılamadı: ${err?.message ?? err}`);
     } finally {
       this.accountProgress.set(null);
+    }
+  }
+
+  /** E-posta to every parent with an address, one by one (rate limit friendly). */
+  private async mailParents(results: AccountResult[]) {
+    const c = this.classroom();
+    if (!c) return;
+    for (const r of results) {
+      const email = r.account?.details?.parentEmail;
+      if (!r.account || !email) continue;
+      const set = (text: string) => this.parentStatus.update((m) => ({ ...m, [r.account!.uid]: text }));
+      set('Veliye gönderiliyor…');
+      try {
+        const res = await this.accountSvc.sendToParent({
+          classId: c.id,
+          studentUid: r.account.uid,
+          parentEmail: email,
+          parentName: r.account.details?.parentName,
+          password: r.password,
+          createAccount: this.createParentAccounts(),
+        });
+        const acc = res.parentAccount === 'created' ? ' · veli hesabı açıldı' : res.parentAccount === 'linked' ? ' · veli hesabına bağlandı' : '';
+        set(res.mailed ? `✓ Veliye e-posta gitti${acc}` : `E-posta gitmedi (WhatsApp/E-posta düğmesini kullanın)${acc}`);
+      } catch (err: any) {
+        set(`Veliye gönderilemedi: ${err?.message ?? err}`);
+      }
+    }
+  }
+
+  // --- Şifre sıfırla & veliye gönder (existing teacher-made account) ---
+  cred = signal<{ uid: string; name: string; username: string; password: string | null } | null>(null);
+  credBusy = signal(false);
+  credError = signal<string | null>(null);
+
+  openCred(uid: string, name: string) {
+    const username = this.usernameByUid().get(uid);
+    if (!username) return;
+    this.credError.set(null);
+    this.cred.set({ uid, name, username, password: null });
+  }
+
+  async resetPassword() {
+    const c = this.cred();
+    if (!c || this.credBusy()) return;
+    this.credBusy.set(true);
+    this.credError.set(null);
+    try {
+      const res = await this.accountSvc.resetPassword(this.classId, c.uid);
+      this.cred.set({ ...c, username: res.username || c.username, password: res.password });
+    } catch (err: any) {
+      this.credError.set(err?.message || 'Şifre sıfırlanamadı.');
+    } finally {
+      this.credBusy.set(false);
     }
   }
 
@@ -769,6 +833,7 @@ function rowToInput(r: StudentRow): StudentInput {
       birthDate: r.birthDate,
       parentName: r.parentName,
       parentPhone: r.parentPhone,
+      parentEmail: r.parentEmail,
     },
   };
 }

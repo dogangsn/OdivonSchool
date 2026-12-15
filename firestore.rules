@@ -829,10 +829,14 @@ service cloud.firestore {
           request.resource.data.keys().hasOnly(['uid', 'name', 'username', 'createdAt', 'details']) &&
           (!('details' in request.resource.data) ||
             (request.resource.data.details is map &&
-             request.resource.data.details.keys().hasOnly(['firstName', 'lastName', 'studentNo', 'gender', 'birthDate', 'parentName', 'parentPhone']))) &&
+             request.resource.data.details.keys().hasOnly(['firstName', 'lastName', 'studentNo', 'gender', 'birthDate', 'parentName', 'parentPhone', 'parentEmail']))) &&
           request.resource.data.uid == studentId &&
           exists(/databases/$(database)/documents/classes/$(classId)/members/$(studentId));
-        allow update: if false;
+        // Teacher edits okul no / veli details later; nothing else changes.
+        allow update: if isClassTeacher(classId) &&
+          request.resource.data.diff(resource.data).affectedKeys().hasOnly(['details']) &&
+          request.resource.data.details is map &&
+          request.resource.data.details.keys().hasOnly(['firstName', 'lastName', 'studentNo', 'gender', 'birthDate', 'parentName', 'parentPhone', 'parentEmail']);
       }
 
       // Weekly XP league inside the class; classmates see each other's XP only.

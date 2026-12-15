@@ -9,6 +9,8 @@ import {
   parseBirthDate,
   parseGender,
   parseStudentTable,
+  whatsappNumber,
+  credentialsMessage,
 } from './student-accounts';
 
 function seq(...values: number[]) {
@@ -89,5 +91,15 @@ describe('student accounts', () => {
   it('keeps two students with the same name when their rows differ', () => {
     const rows = parseStudentTable('Ayşe Yılmaz\t12\nAyşe Yılmaz\t31\nAyşe Yılmaz\t12\n');
     expect(rows.map((r) => r.details?.studentNo)).toEqual(['12', '31']);
+  });
+
+  it('builds WhatsApp numbers and messages', () => {
+    expect(whatsappNumber('0532 123 45 67')).toBe('905321234567');
+    expect(whatsappNumber('5321234567')).toBe('905321234567');
+    expect(whatsappNumber('0212 123 45 67')).toBe('');
+    expect(whatsappNumber('123')).toBe('');
+    const m = credentialsMessage({ site: 's.com', studentName: 'Ayşe', username: 'ayse.k7m2', password: 'kedi47' });
+    expect(m).toContain('Kullanıcı adı: ayse.k7m2');
+    expect(m).toContain('Şifre: kedi47');
   });
 });

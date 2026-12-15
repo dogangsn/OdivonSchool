@@ -79,6 +79,7 @@ export interface StudentDetails {
   birthDate?: string; // yyyy-mm-dd
   parentName?: string;
   parentPhone?: string;
+  parentEmail?: string;
 }
 
 export interface StudentInput {
@@ -139,6 +140,7 @@ export function cleanDetails(d: StudentDetails | undefined): StudentDetails | un
   const birthDate = parseBirthDate(d.birthDate);
   const parentName = clip(d.parentName, 60);
   const parentPhone = formatPhone(d.parentPhone);
+  const parentEmail = clip(d.parentEmail, 120).toLowerCase();
   if (firstName) out.firstName = firstName;
   if (lastName) out.lastName = lastName;
   if (studentNo) out.studentNo = studentNo;
@@ -146,12 +148,13 @@ export function cleanDetails(d: StudentDetails | undefined): StudentDetails | un
   if (birthDate) out.birthDate = birthDate;
   if (parentName) out.parentName = parentName;
   if (parentPhone) out.parentPhone = parentPhone;
+  if (/^[^\s@<>,;]+@[^\s@<>,;]+\.[^\s@<>,;]+$/.test(parentEmail)) out.parentEmail = parentEmail;
   return Object.keys(out).length ? out : undefined;
 }
 
 /**
  * Rows pasted from Excel / e-Okul: one student per line, columns split by tab,
- * ";" or "," in the order Ad Soyad · Okul no · Cinsiyet · Doğum tarihi · Veli adı · Veli telefonu.
+ * ";" or "," in the order Ad Soyad · Okul no · Cinsiyet · Doğum tarihi · Veli adı · Veli telefonu · Veli e-postası.
  * A plain list of names still works. A header row is skipped; duplicates are dropped.
  */
 const HEADER_NAMES = new Set(['ad', 'adı', 'ad soyad', 'adı soyadı', 'ad-soyad', 'öğrenci', 'öğrenci adı', 'öğrenci adı soyadı', 'isim', 'isim soyisim', 'name']);
@@ -180,8 +183,41 @@ export function parseStudentTable(text: string): StudentInput[] {
       birthDate: cols[3],
       parentName: titleCaseTr(cols[4] ?? ''),
       parentPhone: cols[5],
+      parentEmail: cols[6],
     });
     out.push({ name, details });
   }
   return out;
+}
+
+/** "0532 123 45 67" → "905321234567" for wa.me links; "" when not a Turkish mobile. */
+export function whatsappNumber(phone: string | undefined | null): string {
+  const d = (phone ?? '').replace(/\D/g, '');
+  if (d.length === 11 && d.startsWith('05')) return '9' + d;
+  if (d.length === 10 && d.startsWith('5')) return '90' + d;
+  if (d.length === 12 && d.startsWith('905')) return d;
+  return '';
+}
+
+/** The message a teacher sends to a parent (WhatsApp / e-posta). */
+export function credentialsMessage(o: {
+  site: string;
+  studentName: string;
+  username: string;
+  password?: string | null;
+  parentName?: string;
+  teacherName?: string;
+}): string {
+  const lines = [
+    o.parentName ? `Sayın ${o.parentName},` : 'Sayın Veli,',
+    `${o.studentName} için Odivon öğrenci hesabı bilgileri:`,
+    '',
+    `🌐 Giriş: ${o.site}`,
+    `👤 Kullanıcı adı: ${o.username}`,
+    o.password ? `🔑 Şifre: ${o.password}` : '🔑 Şifre: size verilen kartta',
+    '',
+    'Lütfen bu bilgileri kimseyle paylaşmayın.',
+  ];
+  if (o.teacherName) lines.push(o.teacherName);
+  return lines.join('\n');
 }

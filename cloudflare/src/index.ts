@@ -9,12 +9,15 @@ import { paytrCallback, paytrStart } from './paytr';
 import { kitapPdf } from './bookProxy';
 import { destekMesaj } from './support';
 import { dogrulamaMaili } from './verifyEmail';
+import { ogrenciSifre, veliBilgi } from './studentAccounts';
 
 /** Callable endpoints: the client calls them with httpsCallableFromURL(`/api/<name>`). */
 const CALLABLES: Record<string, CallableHandler> = {
   paytrStart,
   destekMesaj,
   dogrulamaMaili,
+  ogrenciSifre,
+  veliBilgi,
 };
 
 export default {

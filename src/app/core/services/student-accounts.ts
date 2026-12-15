@@ -8,7 +8,9 @@ import {
   updateProfile,
 } from 'firebase/auth';
 import { doc as rawDoc, getFirestore, setDoc as rawSetDoc } from 'firebase/firestore';
-import { Firestore, collection, collectionData, deleteDoc, doc, orderBy, query, setDoc } from '@angular/fire/firestore';
+import { Firestore, collection, collectionData, deleteDoc, doc, orderBy, query, setDoc, updateDoc } from '@angular/fire/firestore';
+import { Functions, httpsCallableFromURL } from '@angular/fire/functions';
+import { apiUrl } from '../utils/api-url';
 import { Observable, catchError, of } from 'rxjs';
 import { environment } from '../../../environments/environment';
 import { Classroom, ClassMember } from '../../models/classroom';
@@ -45,6 +47,21 @@ export interface AccountResult {
   error?: string;
 }
 
+export interface ParentSendRequest {
+  classId: string;
+  studentUid: string;
+  parentEmail: string;
+  parentName?: string;
+  password?: string;
+  createAccount?: boolean;
+}
+
+export interface ParentSendResult {
+  mailed: boolean;
+  parentAccount: 'created' | 'linked' | 'other-role' | 'skipped';
+  mailError?: 'mail-not-configured' | 'mail-failed';
+}
+
 /**
  * Lets a teacher open accounts for students who have no e-mail. Each account
  * is created in a separate, in-memory Firebase instance that signs in as the
@@ -54,6 +71,7 @@ export interface AccountResult {
 @Injectable({ providedIn: 'root' })
 export class StudentAccountService {
   private firestore = inject(Firestore);
+  private functions = inject(Functions);
 
   /** Last batch per class, kept in memory for the print page. */
   private lastBatch = new Map<string, AccountResult[]>();
@@ -83,6 +101,26 @@ export class StudentAccountService {
         query(collection(this.firestore, `classes/${classId}/accounts`), orderBy('createdAt', 'asc'))
       ) as Observable<StudentAccount[]>
     ).pipe(catchError(() => of([])));
+  }
+
+  /** Teacher sets a new easy password (Worker /api/ogrenciSifre); shown once, never stored. */
+  async resetPassword(classId: string, studentUid: string): Promise<{ password: string; username: string }> {
+    const call = httpsCallableFromURL<{ classId: string; studentUid: string }, { password: string; username: string }>(
+      this.functions,
+      apiUrl('ogrenciSifre')
+    );
+    return (await call({ classId, studentUid })).data;
+  }
+
+  /** Login info to the parent's e-mail from info@odivon.com; optionally opens and links a veli hesabı. */
+  async sendToParent(req: ParentSendRequest): Promise<ParentSendResult> {
+    const call = httpsCallableFromURL<ParentSendRequest, ParentSendResult>(this.functions, apiUrl('veliBilgi'));
+    return (await call(req)).data;
+  }
+
+  /** Teacher edits okul no / veli details of an account they opened. */
+  updateDetails(classId: string, uid: string, details: StudentDetails) {
+    return updateDoc(doc(this.firestore, `classes/${classId}/accounts/${uid}`), { details });
   }
 
   async forget(classId: string, uid: string): Promise<void> {

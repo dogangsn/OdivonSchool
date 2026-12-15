@@ -29,7 +29,8 @@
   // Doğrulama e-postası: kullanıcı başına dakikada 3 (cloudflare/src/verifyEmail.ts).
   "ratelimits": [
     { "name": "SUPPORT_LIMITER", "namespace_id": "1701", "simple": { "limit": 6, "period": 60 } },
-    { "name": "EMAIL_LIMITER", "namespace_id": "1702", "simple": { "limit": 3, "period": 60 } }
+    { "name": "EMAIL_LIMITER", "namespace_id": "1702", "simple": { "limit": 3, "period": 60 } },
+    { "name": "TEACHER_LIMITER", "namespace_id": "1703", "simple": { "limit": 30, "period": 60 } }
   ],
   // Secrets (wrangler secret put / CI): PAYTR_MERCHANT_ID, PAYTR_MERCHANT_KEY,
   // PAYTR_MERCHANT_SALT, FIREBASE_SERVICE_ACCOUNT (service account JSON),

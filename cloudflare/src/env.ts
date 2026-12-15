@@ -27,4 +27,6 @@ export interface Env {
   MAIL_FROM_NAME?: string;
   /** Kullanıcı başına dakikada 3 doğrulama e-postası. */
   EMAIL_LIMITER?: RateLimit;
+  /** Öğretmen başına dakikada 30 şifre sıfırlama / veli e-postası. */
+  TEACHER_LIMITER?: RateLimit;
 }
