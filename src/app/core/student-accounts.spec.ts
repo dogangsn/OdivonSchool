@@ -85,4 +85,9 @@ describe('student accounts', () => {
     expect(parseGender('kız')).toBe('kiz');
     expect(cleanDetails({ firstName: ' ', studentNo: '' })).toBeUndefined();
   });
+
+  it('keeps two students with the same name when their rows differ', () => {
+    const rows = parseStudentTable('Ayşe Yılmaz\t12\nAyşe Yılmaz\t31\nAyşe Yılmaz\t12\n');
+    expect(rows.map((r) => r.details?.studentNo)).toEqual(['12', '31']);
+  });
 });

@@ -526,7 +526,7 @@
           <div class="t-alert danger">
             {{ failedResults().length }} hesap açılamadı:
             <ul>
-              @for (r of failedResults(); track r.name) { <li><b>{{ r.name }}</b>: {{ r.error }}</li> }
+              @for (r of failedResults(); track $index) { <li><b>{{ r.name }}</b>: {{ r.error }}</li> }
             </ul>
           </div>
         }
@@ -626,7 +626,7 @@
               <table>
                 <thead><tr><th>Ad Soyad</th><th>No</th><th>Cinsiyet</th><th>Doğum</th><th>Veli</th></tr></thead>
                 <tbody>
-                  @for (p of pastePreview().slice(0, 8); track p.name) {
+                  @for (p of pastePreview().slice(0, 8); track $index) {
                     <tr>
                       <td>{{ p.name }}</td>
                       <td>{{ p.details?.studentNo || '—' }}</td>
