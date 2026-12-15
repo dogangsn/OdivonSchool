@@ -167,8 +167,10 @@ export function parseStudentTable(text: string): StudentInput[] {
     if (cols.length > 1 && /^\d+$/.test(cols[0]) && !/^\d+$/.test(cols[1])) [cols[0], cols[1]] = [cols[1], cols[0]];
     const name = titleCaseTr(cols[0] ?? '');
     const key = name.toLocaleLowerCase('tr');
-    if (!name || HEADER_NAMES.has(key) || seen.has(key)) continue;
-    seen.add(key);
+    // Same name twice is allowed (two "Ayşe Yılmaz" in one class); only an identical row is a duplicate.
+    const rowKey = cols.join('|').toLocaleLowerCase('tr').replace(/\s+/g, ' ');
+    if (!name || HEADER_NAMES.has(key) || seen.has(rowKey)) continue;
+    seen.add(rowKey);
     const parts = name.split(' ');
     const details = cleanDetails({
       firstName: parts.length > 1 ? parts.slice(0, -1).join(' ') : name,
