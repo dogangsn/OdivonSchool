@@ -362,6 +362,26 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/report-comments/report-comments').then(m => m.ReportCommentsPage),
   },
   {
+    path: 'ogretmen/sinif/:classId/analiz',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/analysis/analysis-hub').then(m => m.AnalysisHub),
+  },
+  {
+    path: 'ogretmen/sinif/:classId/analiz/kayit/:recordId',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/analysis/analysis-entry').then(m => m.AnalysisEntryPage),
+  },
+  {
+    path: 'ogretmen/sinif/:classId/analiz/rapor/:reportId',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/print/analysis-report/analysis-report').then(m => m.AnalysisReportPage),
+  },
+  {
+    path: 'ogretmen/analiz-sablonlari',
+    canActivate: [teacherGuard],
+    loadComponent: () => import('./features/teacher/analysis/analysis-templates').then(m => m.AnalysisTemplates),
+  },
+  {
     path: 'ogretmen/evrak-paketi',
     canActivate: [teacherGuard],
     loadComponent: () => import('./features/teacher/documents/doc-pack').then(m => m.DocPack),

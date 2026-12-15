@@ -1,0 +1,135 @@
+<div class="container t-page af">
+  <div class="t-page-head">
+    <div>
+      <a class="t-crumb" [routerLink]="['/ogretmen/sinif', classId]">← {{ cls()?.name || 'Sınıf' }}</a>
+      <h1>📊 Bireysel analiz formu</h1>
+      <p class="t-sub muted">
+        Kâğıtta yaptığınız değerlendirmelerin sonuçlarını buraya bir kez girin; her öğrenci için tek sayfalık gelişim raporu, öğretmen
+        görüşü taslağıyla birlikte hazırlanır.
+      </p>
+    </div>
+  </div>
+
+  <ol class="hub-steps">
+    <li>
+      <span class="n">1</span>
+      <div>
+        <b>Şablon</b>
+        <small class="muted">Değerlendirmenin biçimi: dersler, soru sayıları, kitaplar.</small>
+        <a class="btn sm outline" routerLink="/ogretmen/analiz-sablonlari" [queryParams]="{ sinif: classId }">🧩 Şablonları yönet ({{ own().length }})</a>
+      </div>
+    </li>
+    <li>
+      <span class="n">2</span>
+      <div>
+        <b>Sonuç girişi</b>
+        <small class="muted">Her değerlendirme için öğrenci öğrenci D/Y ya da puan.</small>
+        <span class="t-pill">{{ records().length }} kayıt</span>
+      </div>
+    </li>
+    <li>
+      <span class="n">3</span>
+      <div>
+        <b>Rapor</b>
+        <small class="muted">Hangi sonuçların rapora gireceğini seçin, görüşleri yazın, yazdırın.</small>
+        <span class="t-pill">{{ reports().length }} rapor</span>
+      </div>
+    </li>
+  </ol>
+
+  @if (error()) { <div class="t-alert danger">{{ error() }}</div> }
+
+  <section class="card hub-new">
+    <h2 class="af-h2">➕ Yeni sonuç girişi</h2>
+    <div class="hub-form">
+      <label class="f grow">Şablon
+        <select [ngModel]="templateId()" (ngModelChange)="pickTemplate($event)">
+          <option value="" disabled>Şablon seçin…</option>
+          @if (own().length) {
+            <optgroup label="Şablonlarım">
+              @for (t of own(); track t.id) { <option [value]="t.id">{{ kindIcon[t.kind] }} {{ t.name }}</option> }
+            </optgroup>
+          }
+          <optgroup label="Hazır şablonlar">
+            @for (t of presets; track t.id) { <option [value]="t.id">{{ kindIcon[t.kind] }} {{ t.name }}</option> }
+          </optgroup>
+        </select>
+      </label>
+      <label class="f grow">Başlık (raporda görünür)
+        <input type="text" maxlength="80" [ngModel]="title()" (ngModelChange)="title.set($event)" placeholder="ör. 3. Hafta Değerlendirmesi" />
+      </label>
+      @if (chosen()?.kind === 'dy') {
+        <label class="f">Hafta no
+          <input type="number" min="1" max="60" class="num" [ngModel]="week()" (ngModelChange)="week.set($event)" />
+        </label>
+      }
+      <button type="button" class="btn primary" (click)="createRecord()" [disabled]="!chosen() || busy()">Oluştur ve sonuçları gir →</button>
+    </div>
+    @if (chosen(); as t) {
+      <p class="muted small" [attr.data-color]="t.color"><span class="tag">{{ kindLabel[t.kind] }}</span> {{ summary(t) }}</p>
+    }
+  </section>
+
+  @if (!records().length) {
+    <div class="card t-empty">
+      <span class="t-empty-emoji">📝</span>
+      <h3>Henüz sonuç girilmedi</h3>
+      <p>Bir şablon seçip ilk değerlendirmenizin sonuçlarını girin. Haftalık kazanım, deneme ve kitap seti için hazır şablonlar var.</p>
+    </div>
+  }
+
+  @for (g of grouped(); track g.kind) {
+    <section class="card hub-list">
+      <h2 class="af-h2">{{ kindIcon[g.kind] }} {{ kindLabel[g.kind] }} <span class="t-pill">{{ g.list.length }}</span></h2>
+      <table class="hub-table">
+        <tbody>
+          @for (r of g.list; track r.id) {
+            @let f = filled(r);
+            <tr [attr.data-color]="r.color">
+              <td>
+                <a [routerLink]="['/ogretmen/sinif', classId, 'analiz', 'kayit', r.id]"><b>{{ r.title }}</b></a>
+                <div class="muted small">{{ r.templateName }}@if (r.week) { · {{ r.week }}. hafta }@if (r.date) { · {{ r.date }} }</div>
+              </td>
+              <td class="prog">
+                <span class="tag">{{ f.n }} / {{ members().length }} girildi</span>
+                @if (f.absent) { <span class="muted small">· {{ f.absent }} katılmadı</span> }
+              </td>
+              <td class="acts">
+                <a class="btn sm outline" [routerLink]="['/ogretmen/sinif', classId, 'analiz', 'kayit', r.id]">✏️ Sonuçlar</a>
+                <button type="button" class="btn sm ghost" (click)="duplicate(r)" title="Aynı biçimde boş bir kopya">⧉</button>
+                <button type="button" class="btn sm ghost" (click)="removeRecord(r)" title="Sil">🗑️</button>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </section>
+  }
+
+  <section class="card hub-list">
+    <div class="hub-rep-head">
+      <h2 class="af-h2">🖨️ Raporlar</h2>
+      <span class="spacer"></span>
+      <button type="button" class="btn primary" (click)="createReport()" [disabled]="busy() || !records().length">Bireysel analiz formlarını oluştur</button>
+    </div>
+    @if (!reports().length) {
+      <p class="muted small">Sonuçları girdikten sonra rapor oluşturun. Raporda hangi değerlendirmelerin görüneceğini seçer, öğretmen görüşlerini yazar ve tüm sınıfı tek seferde yazdırırsınız.</p>
+    }
+    <table class="hub-table">
+      <tbody>
+        @for (r of reports(); track r.id) {
+          <tr>
+            <td>
+              <a [routerLink]="['/ogretmen/sinif', classId, 'analiz', 'rapor', r.id]"><b>{{ r.title }}</b></a>
+              <div class="muted small">{{ termLabel(r.term) }} · {{ r.sections.length }} bölüm · {{ commentCount(r) }} görüş</div>
+            </td>
+            <td class="acts">
+              <a class="btn sm outline" [routerLink]="['/ogretmen/sinif', classId, 'analiz', 'rapor', r.id]">🖨️ Aç / yazdır</a>
+              <button type="button" class="btn sm ghost" (click)="removeReport(r)" title="Sil">🗑️</button>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  </section>
+</div>

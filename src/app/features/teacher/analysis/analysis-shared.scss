@@ -1,0 +1,55 @@
+// Bireysel Analiz Formu ekranlarının ortak parçaları (merkez, şablonlar, veri girişi).
+
+.af { display: flex; flex-direction: column; gap: 14px; }
+.af-bar { padding: 12px 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.af label.f { display: flex; flex-direction: column; gap: 4px; font-weight: 700; font-size: 0.82rem; color: var(--text-muted); }
+.af input[type='text'],
+.af input[type='number'],
+.af input[type='date'],
+.af select,
+.af textarea {
+  padding: 7px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-main);
+  font: inherit;
+  font-size: 0.9rem;
+}
+.af textarea { resize: vertical; width: 100%; }
+.spacer { flex: 1; }
+.muted { color: var(--text-muted); }
+.small { font-size: 0.82rem; }
+.af-h2 { font-size: 1.05rem; font-weight: 800; margin: 4px 0 0; display: flex; align-items: center; gap: 8px; }
+
+// Renk paleti (şablon / kayıt rengi). Rapor sayfası aynı renkleri kullanır.
+[data-color='yesil'] { --c-bg: #ecfdf5; --c-bd: #a7f3d0; --c-tx: #047857; }
+[data-color='pembe'] { --c-bg: #fdf2f8; --c-bd: #fbcfe8; --c-tx: #be185d; }
+[data-color='amber'] { --c-bg: #fffbeb; --c-bd: #fde68a; --c-tx: #b45309; }
+[data-color='mor'] { --c-bg: #f5f3ff; --c-bd: #ddd6fe; --c-tx: #6d28d9; }
+[data-color='turuncu'] { --c-bg: #fff7ed; --c-bd: #fed7aa; --c-tx: #c2410c; }
+[data-color='mavi'] { --c-bg: #f0f9ff; --c-bd: #bae6fd; --c-tx: #0369a1; }
+[data-color='gri'] { --c-bg: #f8fafc; --c-bd: #e2e8f0; --c-tx: #334155; }
+
+.swatch {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 2px solid var(--c-bd);
+  background: var(--c-bg);
+  cursor: pointer;
+  &.selected { outline: 3px solid var(--c-tx); outline-offset: 1px; }
+}
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 9px;
+  border-radius: 9999px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  background: var(--c-bg, var(--bg-alt));
+  color: var(--c-tx, var(--text-muted));
+  border: 1px solid var(--c-bd, var(--border));
+}
+.t-alert.warn { background: var(--warning-light); color: var(--warning-text); }

@@ -1113,6 +1113,45 @@ service cloud.firestore {
           request.resource.data.updatedAt is int;
       }
 
+      // Bireysel Analiz Formu: elle girilen sonuçlar ve rapor ayarları. Yalnız sınıf öğretmeni.
+      match /analysisRecords/{recordId} {
+        allow read, delete: if isClassTeacher(classId) || isAdmin();
+        allow create, update: if isClassTeacher(classId) &&
+          request.resource.data.keys().hasOnly(['id', 'templateId', 'templateName', 'kind', 'title', 'week', 'date',
+            'subjects', 'netRule', 'score', 'ranks', 'items', 'maxScore', 'scoringNote', 'color', 'participation',
+            'results', 'notes', 'createdAt', 'updatedAt']) &&
+          request.resource.data.id == recordId &&
+          request.resource.data.kind in ['dy', 'deneme', 'puan'] &&
+          request.resource.data.netRule in ['none', '4y1d', '3y1d'] &&
+          request.resource.data.title is string && request.resource.data.title.size() > 0 &&
+          request.resource.data.title.size() <= 80 &&
+          request.resource.data.templateName is string && request.resource.data.templateName.size() <= 100 &&
+          request.resource.data.subjects is list && request.resource.data.subjects.size() <= 8 &&
+          request.resource.data.items is list && request.resource.data.items.size() <= 15 &&
+          request.resource.data.maxScore is number && request.resource.data.maxScore > 0 && request.resource.data.maxScore <= 1000 &&
+          request.resource.data.participation is map && request.resource.data.participation.size() <= 5 &&
+          request.resource.data.results is map && request.resource.data.results.size() <= 100 &&
+          request.resource.data.notes is string && request.resource.data.notes.size() <= 500 &&
+          request.resource.data.createdAt is int && request.resource.data.updatedAt is int;
+      }
+
+      match /analysisReports/{reportId} {
+        allow read, delete: if isClassTeacher(classId) || isAdmin();
+        allow create, update: if isClassTeacher(classId) &&
+          request.resource.data.keys().hasOnly(['id', 'title', 'term', 'schoolName', 'teacherName', 'logo', 'sections',
+            'comments', 'nicknames', 'createdAt', 'updatedAt']) &&
+          request.resource.data.id == reportId &&
+          request.resource.data.title is string && request.resource.data.title.size() > 0 &&
+          request.resource.data.title.size() <= 120 &&
+          request.resource.data.schoolName is string && request.resource.data.schoolName.size() <= 120 &&
+          request.resource.data.teacherName is string && request.resource.data.teacherName.size() <= 80 &&
+          request.resource.data.logo is string && request.resource.data.logo.size() <= 170000 &&
+          request.resource.data.sections is list && request.resource.data.sections.size() <= 8 &&
+          request.resource.data.comments is map && request.resource.data.comments.size() <= 100 &&
+          request.resource.data.nicknames is map && request.resource.data.nicknames.size() <= 100 &&
+          request.resource.data.createdAt is int && request.resource.data.updatedAt is int;
+      }
+
       match /grades/{columnId} {
         allow read, delete: if isClassTeacher(classId) || isAdmin();
         allow create, update: if isClassTeacher(classId) &&
@@ -1344,6 +1383,26 @@ service cloud.firestore {
 
     // Etkileşimli ders sunumları: only the owner reads or writes the deck.
     // Dereceli puanlama anahtarları (rubrik): the teacher's own library.
+    // Bireysel Analiz Formu şablonları: öğretmenin kendi değerlendirme biçimleri.
+    match /teacherAnalysisTemplates/{templateId} {
+      allow read, delete: if isSignedIn() && resource.data.ownerId == request.auth.uid;
+      allow create, update: if isSignedIn() && isTeacherOrAdmin() &&
+        request.resource.data.ownerId == request.auth.uid &&
+        (resource == null || resource.data.ownerId == request.auth.uid) &&
+        request.resource.data.keys().hasOnly(['id', 'ownerId', 'name', 'kind', 'subjects', 'netRule', 'score', 'ranks',
+          'items', 'maxScore', 'scoringNote', 'color', 'createdAt', 'updatedAt']) &&
+        request.resource.data.id == templateId &&
+        request.resource.data.name is string && request.resource.data.name.size() > 0 &&
+        request.resource.data.name.size() <= 100 &&
+        request.resource.data.kind in ['dy', 'deneme', 'puan'] &&
+        request.resource.data.netRule in ['none', '4y1d', '3y1d'] &&
+        request.resource.data.subjects is list && request.resource.data.subjects.size() <= 8 &&
+        request.resource.data.items is list && request.resource.data.items.size() <= 15 &&
+        request.resource.data.maxScore is number && request.resource.data.maxScore > 0 && request.resource.data.maxScore <= 1000 &&
+        request.resource.data.scoringNote is string && request.resource.data.scoringNote.size() <= 200 &&
+        request.resource.data.createdAt is int && request.resource.data.updatedAt is int;
+    }
+
     match /teacherRubrics/{rubricId} {
       allow read, delete: if isSignedIn() && resource.data.ownerId == request.auth.uid;
       allow create, update: if isSignedIn() && isTeacherOrAdmin() &&
