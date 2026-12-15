@@ -2,11 +2,9 @@ import { schoolYearOf } from '../grade-promotion';
 import { Injectable, inject } from '@angular/core';
 import {
   Auth,
-  GoogleAuthProvider,
   authState,
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
-  signInWithPopup,
   signOut,
   sendPasswordResetEmail,
   sendEmailVerification,
@@ -196,28 +194,6 @@ export class AuthService {
       console.warn('[AuthService] Ensure user doc exists on login failed:', err);
     }
 
-    return cred;
-  }
-
-  /** Tek tıkla Google ile giriş (ilk girişte users/{uid} belgesini oluşturur). */
-  async loginWithGoogle() {
-    const provider = new GoogleAuthProvider();
-    provider.setCustomParameters({ prompt: 'select_account' });
-    const cred = await signInWithPopup(this.auth, provider);
-    try {
-      const userDocRef = doc(this.firestore, `users/${cred.user.uid}`);
-      const snap = await getDoc(userDocRef);
-      if (!snap.exists()) {
-        const newUser = newUserDoc(
-          cred.user.uid,
-          cred.user.email ?? '',
-          cred.user.displayName || 'Öğrenci'
-        );
-        await setDoc(userDocRef, newUser);
-      }
-    } catch (err) {
-      console.warn('[AuthService] Ensure user doc exists on Google login failed:', err);
-    }
     return cred;
   }
 

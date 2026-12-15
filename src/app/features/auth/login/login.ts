@@ -48,25 +48,6 @@ export class Login {
     }
   }
 
-  async loginWithGoogle() {
-    this.errorMessage.set(null);
-    this.infoMessage.set(null);
-    this.loading.set(true);
-    try {
-      await this.auth.loginWithGoogle();
-      const back = this.returnUrl();
-      this.router.navigateByUrl(back ?? (await this.auth.homeUrl()));
-    } catch (err: any) {
-      const code = String(err?.code ?? '');
-      if (code !== 'auth/popup-closed-by-user' && code !== 'auth/cancelled-popup-request') {
-        console.error('[Login] Google login error:', err);
-        this.errorMessage.set(getAuthErrorMessage(err));
-      }
-    } finally {
-      this.loading.set(false);
-    }
-  }
-
   async forgotPassword() {
     this.errorMessage.set(null);
     this.infoMessage.set(null);
