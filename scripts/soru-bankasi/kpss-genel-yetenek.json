@@ -1890,6 +1890,201 @@
    ],
    "a": 0,
    "e": "a₁₀ = 4 + 9 · 7 = 67."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 3,
+   "q": "1, 3, 7, 13, 21, ? dizisinde soru işareti yerine hangi sayı gelir?",
+   "s": [
+    "31",
+    "29",
+    "33",
+    "27"
+   ],
+   "a": 0,
+   "e": "Farklar 2, 4, 6, 8, 10; 21 + 10 = 31."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 3,
+   "q": "81, 27, 9, 3, ? dizisinde soru işareti yerine hangi sayı gelir?",
+   "s": [
+    "1",
+    "0",
+    "1/3",
+    "2"
+   ],
+   "a": 0,
+   "e": "Her terim bir öncekinin 1/3'üdür; 3 / 3 = 1."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 4,
+   "q": "2, 3, 5, 8, 13, 21, ? dizisinde soru işareti yerine hangi sayı gelir?",
+   "s": [
+    "34",
+    "29",
+    "32",
+    "42"
+   ],
+   "a": 0,
+   "e": "Her terim kendinden önceki iki terimin toplamıdır: 13 + 21 = 34."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 3,
+   "q": "a ◊ b = (a + b) / 2 olarak tanımlanıyor. (4 ◊ 8) ◊ 10 kaçtır?",
+   "s": [
+    "8",
+    "6",
+    "7",
+    "11"
+   ],
+   "a": 0,
+   "e": "4 ◊ 8 = 6; 6 ◊ 10 = 8."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 4,
+   "q": "Bugün perşembe ise 250 gün sonra hangi gündür?",
+   "s": [
+    "Salı",
+    "Pazartesi",
+    "Çarşamba",
+    "Cuma"
+   ],
+   "a": 0,
+   "e": "250 = 35 · 7 + 5. Perşembeden 5 gün sonra: Cuma, Cumartesi, Pazar, Pazartesi, Salı. Cevap salıdır."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 3,
+   "q": "Bir zar atıldığında üst yüze çift sayı gelme olasılığı kaçtır?",
+   "s": [
+    "1/2",
+    "1/3",
+    "1/6",
+    "2/3"
+   ],
+   "a": 0,
+   "e": "Çift sayılar 2, 4, 6; 3/6 = 1/2."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 3,
+   "q": "5 kişi arasından 2 kişilik bir temsilci grubu kaç farklı biçimde seçilir?",
+   "s": [
+    "10",
+    "20",
+    "25",
+    "5"
+   ],
+   "a": 0,
+   "e": "C(5,2) = 5 · 4 / 2 = 10."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 4,
+   "q": "4 farklı kitap bir rafa kaç farklı biçimde dizilebilir?",
+   "s": [
+    "24",
+    "16",
+    "12",
+    "8"
+   ],
+   "a": 0,
+   "e": "İşlem adım adım yapılır: 4! = 24."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 3,
+   "q": "Bir grafikte bir şirketin yıllık kârları verilmiştir: 2021: 40, 2022: 50, 2023: 45, 2024: 60 (milyon TL). Dört yılın ortalama kârı kaç milyon TL'dir?",
+   "s": [
+    "48,75",
+    "50",
+    "47,5",
+    "45"
+   ],
+   "a": 0,
+   "e": "(40 + 50 + 45 + 60) / 4 = 195 / 4 = 48,75."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 4,
+   "q": "Bir sayı 6'ya bölündüğünde kalan 4 ise aynı sayının 3'e bölümünden kalan kaçtır?",
+   "s": [
+    "1",
+    "2",
+    "0",
+    "4"
+   ],
+   "a": 0,
+   "e": "Sayı 6k + 4 = 3(2k + 1) + 1; kalan 1."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 3,
+   "q": "100, 95, 85, 70, 50, ? dizisinde soru işareti yerine hangi sayı gelir?",
+   "s": [
+    "25",
+    "30",
+    "20",
+    "35"
+   ],
+   "a": 0,
+   "e": "Farklar 5, 10, 15, 20, 25; 50 − 25 = 25."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 4,
+   "q": "Bir torbada 4 mavi, 6 kırmızı bilye vardır. Geri koymadan art arda çekilen iki bilyenin ikisinin de mavi olma olasılığı kaçtır?",
+   "s": [
+    "2/15",
+    "4/25",
+    "1/5",
+    "2/5"
+   ],
+   "a": 0,
+   "e": "(4/10) · (3/9) = 12/90 = 2/15."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 3,
+   "q": "Bir saatin yelkovanı 45 dakikada kaç derece döner?",
+   "s": [
+    "270",
+    "180",
+    "225",
+    "315"
+   ],
+   "a": 0,
+   "e": "Yelkovan 60 dakikada 360° döner; 45 dakikada 270°."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 4,
+   "q": "2⁵⁰ sayısının birler basamağındaki rakam kaçtır?",
+   "s": [
+    "4",
+    "2",
+    "8",
+    "6"
+   ],
+   "a": 0,
+   "e": "2'nin kuvvetleri 2, 4, 8, 6 diye döner. 50 = 4 · 12 + 2; birler basamağı ikinci terim olan 4'tür."
+  },
+  {
+   "o": "KPSS.GY.SAYISAL",
+   "d": 3,
+   "q": "Bir tabloda A ürününün ocak satışı 200, şubat satışı 250'dir. Şubattaki artış yüzde kaçtır?",
+   "s": [
+    "%25",
+    "%20",
+    "%50",
+    "%15"
+   ],
+   "a": 0,
+   "e": "Artış 50; 50 / 200 = %25."
   }
  ],
  "kpss-genel-yetenek-temel-matematik": [
@@ -2217,6 +2412,201 @@
    ],
    "a": 0,
    "e": "a = 3m, b = 3n, m ve n aralarında asal; 9mn = 36 ise mn = 4, (m,n) = (1,4). a = 3, b = 12, toplam 15."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 2,
+   "q": "(3/4) · (8/9) işleminin sonucu kaçtır?",
+   "s": [
+    "2/3",
+    "3/2",
+    "24/36",
+    "1/2"
+   ],
+   "a": 0,
+   "e": "(3 · 8)/(4 · 9) = 24/36 = 2/3."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "2x + 3 = 5x − 9 denkleminin çözümü kaçtır?",
+   "s": [
+    "4",
+    "−4",
+    "3",
+    "2"
+   ],
+   "a": 0,
+   "e": "3 + 9 = 5x − 2x ise 12 = 3x, x = 4."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "1,2 : 0,04 işleminin sonucu kaçtır?",
+   "s": [
+    "30",
+    "3",
+    "0,3",
+    "300"
+   ],
+   "a": 0,
+   "e": "1,2 / 0,04 = 120 / 4 = 30."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "EKOK(12, 18, 30) kaçtır?",
+   "s": [
+    "180",
+    "90",
+    "360",
+    "60"
+   ],
+   "a": 0,
+   "e": "12 = 2²·3, 18 = 2·3², 30 = 2·3·5. EKOK = 2²·3²·5 = 180."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "Rakamları toplamı 9 olan iki basamaklı kaç doğal sayı vardır?",
+   "s": [
+    "9",
+    "8",
+    "10",
+    "7"
+   ],
+   "a": 0,
+   "e": "18, 27, 36, 45, 54, 63, 72, 81, 90: 9 sayı."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "5⁰ + 5¹ + 5² işleminin sonucu kaçtır?",
+   "s": [
+    "31",
+    "30",
+    "26",
+    "25"
+   ],
+   "a": 0,
+   "e": "İşlem adım adım yapılır: 1 + 5 + 25 = 31."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 4,
+   "q": "√12 + √27 − √3 ifadesinin eşiti hangisidir?",
+   "s": [
+    "4√3",
+    "5√3",
+    "6√3",
+    "3√3"
+   ],
+   "a": 0,
+   "e": "√12 = 2√3, √27 = 3√3; 2√3 + 3√3 − √3 = 4√3."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "4 ile tam bölünebilen 3 basamaklı en küçük sayı kaçtır?",
+   "s": [
+    "100",
+    "104",
+    "108",
+    "112"
+   ],
+   "a": 0,
+   "e": "100'ün son iki basamağı 00, 4'e bölünür; 100 en küçük üç basamaklı sayıdır."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "x/3 + x/6 = 5 ise x kaçtır?",
+   "s": [
+    "10",
+    "15",
+    "6",
+    "12"
+   ],
+   "a": 0,
+   "e": "(2x + x)/6 = 5 ise 3x = 30, x = 10."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "−2² + (−2)² işleminin sonucu kaçtır?",
+   "s": [
+    "0",
+    "8",
+    "−8",
+    "4"
+   ],
+   "a": 0,
+   "e": "−2² = −4, (−2)² = 4; toplam 0."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 4,
+   "q": "a = 2³, b = 3² ve c = 2⁴ ise a, b, c'nin büyükten küçüğe sıralanışı hangisidir?",
+   "s": [
+    "c > b > a",
+    "b > c > a",
+    "c > a > b",
+    "a > b > c"
+   ],
+   "a": 0,
+   "e": "a = 8, b = 9, c = 16; c > b > a."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "Bir sayının 3/5'i 24 ise bu sayının 1/4'ü kaçtır?",
+   "s": [
+    "10",
+    "8",
+    "12",
+    "16"
+   ],
+   "a": 0,
+   "e": "Sayı 24 · 5/3 = 40; 40 / 4 = 10."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "7 ile bölümünden kalan 3 olan iki basamaklı en büyük sayı kaçtır?",
+   "s": [
+    "94",
+    "98",
+    "97",
+    "91"
+   ],
+   "a": 0,
+   "e": "98 = 7 · 14; 98 − 7 + 3 = 94 (94 = 7 · 13 + 3)."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 4,
+   "q": "0,3̅ (0,333...) + 0,6̅ (0,666...) toplamı kaçtır?",
+   "s": [
+    "1",
+    "0,9",
+    "0,99",
+    "1,1"
+   ],
+   "a": 0,
+   "e": "0,3̅ = 1/3 ve 0,6̅ = 2/3; toplamları 1'dir."
+  },
+  {
+   "o": "KPSS.GY.TEMELMAT",
+   "d": 3,
+   "q": "|x − 4| = 3 denkleminin köklerinin toplamı kaçtır?",
+   "s": [
+    "8",
+    "7",
+    "1",
+    "6"
+   ],
+   "a": 0,
+   "e": "x − 4 = 3 ise x = 7; x − 4 = −3 ise x = 1. Toplam 8."
   }
  ],
  "kpss-genel-yetenek-problemler": [
@@ -2544,6 +2934,201 @@
    ],
    "a": 0,
    "e": "Birinci işçi işin tamamını 12 günde yapar. Kalan 2/3'ü birlikte 4 günde bitirdiklerine göre günde 1/6 iş yaparlar: 1/12 + 1/y = 1/6 ise 1/y = 1/12, y = 12."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Bir kalem ile bir defterin toplam fiyatı 50 TL'dir. Defter, kalemden 20 TL pahalıdır. Kalem kaç TL'dir?",
+   "s": [
+    "15",
+    "20",
+    "25",
+    "35"
+   ],
+   "a": 0,
+   "e": "k + (k + 20) = 50 ise 2k = 30, k = 15."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Bir öğrenci 40 soruluk bir testte her doğruya 3 puan alıyor, her yanlış için 1 puan kaybediyor. Bütün soruları cevaplayıp 80 puan aldığına göre kaç doğrusu vardır?",
+   "s": [
+    "30",
+    "25",
+    "20",
+    "35"
+   ],
+   "a": 0,
+   "e": "d doğru, 40 − d yanlış: 3d − (40 − d) = 80 ise 4d = 120, d = 30."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Bir tren 120 km'lik yolu 1,5 saatte alıyor. Treninin ortalama hızı saatte kaç km'dir?",
+   "s": [
+    "80",
+    "90",
+    "60",
+    "100"
+   ],
+   "a": 0,
+   "e": "120 / 1,5 = 80 km/sa."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Bir babanın yaşı oğlunun yaşının 3 katıdır. 12 yıl sonra babanın yaşı oğlunun yaşının 2 katı olacaktır. Babanın bugünkü yaşı kaçtır?",
+   "s": [
+    "36",
+    "48",
+    "42",
+    "30"
+   ],
+   "a": 0,
+   "e": "Oğul x, baba 3x. 3x + 12 = 2(x + 12) ise x = 12; baba 36."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Bir ürünün fiyatı %25 zamlanınca 500 TL oluyor. Zamdan önceki fiyatı kaç TL'dir?",
+   "s": [
+    "400",
+    "375",
+    "425",
+    "450"
+   ],
+   "a": 0,
+   "e": "1,25 · x = 500 ise x = 400."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Bir işi A 10 günde, B 15 günde bitirir. İkisi birlikte kaç günde bitirir?",
+   "s": [
+    "6",
+    "12,5",
+    "5",
+    "8"
+   ],
+   "a": 0,
+   "e": "1/10 + 1/15 = 1/6; 6 gün."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Bir sınıfta erkek öğrencilerin sayısı kız öğrencilerin sayısının 5/4'üdür. Sınıf mevcudu 36 ise kaç erkek öğrenci vardır?",
+   "s": [
+    "20",
+    "16",
+    "18",
+    "24"
+   ],
+   "a": 0,
+   "e": "Kız 4k, erkek 5k: 9k = 36, k = 4; erkek 20."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 4,
+   "q": "Aynı noktadan zıt yönlere doğru saatte 45 km ve 55 km hızla hareket eden iki araç kaç saat sonra birbirinden 250 km uzaklaşır?",
+   "s": [
+    "2,5",
+    "2",
+    "3",
+    "5"
+   ],
+   "a": 0,
+   "e": "Uzaklaşma hızı 100 km/sa; 250 / 100 = 2,5 saat."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Bir manav 1 kg'ını 20 TL'ye aldığı domatesin 1 kg'ını 26 TL'ye satıyor. Kâr oranı yüzde kaçtır?",
+   "s": [
+    "%30",
+    "%26",
+    "%6",
+    "%25"
+   ],
+   "a": 0,
+   "e": "Kâr 6 TL; 6 / 20 = %30."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Ardışık üç doğal sayının toplamı 75'tir. En büyüğü kaçtır?",
+   "s": [
+    "26",
+    "25",
+    "27",
+    "24"
+   ],
+   "a": 0,
+   "e": "x − 1 + x + x + 1 = 75 ise x = 25; en büyük 26."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 4,
+   "q": "%20'si alkol olan 40 litre karışımdan 10 litre dökülüp yerine 10 litre su ekleniyor. Yeni karışımın alkol oranı yüzde kaçtır?",
+   "s": [
+    "%15",
+    "%10",
+    "%20",
+    "%12"
+   ],
+   "a": 0,
+   "e": "Dökülen 10 litrede 2 litre alkol gider; kalan alkol 8 − 2 = 6 litre. 6 / 40 = %15."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Bir otoparkta otomobil ve motosikletlerin toplam tekerlek sayısı 100, toplam araç sayısı 30'dur. Kaç otomobil vardır?",
+   "s": [
+    "20",
+    "10",
+    "15",
+    "25"
+   ],
+   "a": 0,
+   "e": "o otomobil: 4o + 2(30 − o) = 100 ise 2o = 40, o = 20."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "Yıllık %20 basit faizle bankaya yatırılan para 3 yılda 4 800 TL faiz getiriyor. Yatırılan para kaç TL'dir?",
+   "s": [
+    "8 000",
+    "9 600",
+    "6 000",
+    "12 000"
+   ],
+   "a": 0,
+   "e": "x · 0,20 · 3 = 4 800 ise 0,6x = 4 800, x = 8 000."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 4,
+   "q": "Bir tankın 2/5'i doludur. Tanka 36 litre su eklenince tankın 4/5'i doluyor. Tankın tamamı kaç litredir?",
+   "s": [
+    "90",
+    "72",
+    "60",
+    "120"
+   ],
+   "a": 0,
+   "e": "Eklenen 36 litre tankın 2/5'idir; tamamı 36 · 5/2 = 90 litre."
+  },
+  {
+   "o": "KPSS.GY.PROBLEM",
+   "d": 3,
+   "q": "3 kg elma 72 TL ise 5 kg elma kaç TL'dir?",
+   "s": [
+    "120",
+    "100",
+    "144",
+    "110"
+   ],
+   "a": 0,
+   "e": "1 kg 24 TL; 5 kg 120 TL."
   }
  ],
  "kpss-genel-yetenek-geometri": [
@@ -2871,6 +3456,201 @@
    ],
    "a": 0,
    "e": "İkizkenar üçgende taban açıları eşittir: 180 − 2 · 70 = 40°."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Bir dik üçgenin dik kenarları 9 cm ve 12 cm'dir. Hipotenüs kaç cm'dir?",
+   "s": [
+    "15",
+    "13",
+    "17",
+    "21"
+   ],
+   "a": 0,
+   "e": "√(81 + 144) = √225 = 15."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Düzgün beşgenin bir iç açısı kaç derecedir?",
+   "s": [
+    "108",
+    "120",
+    "72",
+    "100"
+   ],
+   "a": 0,
+   "e": "(5 − 2) · 180 / 5 = 540 / 5 = 108°."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Bir üçgende bir dış açı 120°, ona komşu olmayan iç açılardan biri 50° ise diğeri kaç derecedir?",
+   "s": [
+    "70",
+    "60",
+    "50",
+    "80"
+   ],
+   "a": 0,
+   "e": "Dış açı, komşu olmayan iki iç açının toplamıdır: 120 − 50 = 70."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Bir dikdörtgenin kenarları 5 cm ve 12 cm'dir. Köşegeni kaç cm'dir?",
+   "s": [
+    "13",
+    "17",
+    "15",
+    "11"
+   ],
+   "a": 0,
+   "e": "√(25 + 144) = √169 = 13."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Bir paralelkenarın taban uzunluğu 8 cm, bu tabana ait yüksekliği 5 cm'dir. Alanı kaç cm²'dir?",
+   "s": [
+    "40",
+    "20",
+    "26",
+    "80"
+   ],
+   "a": 0,
+   "e": "Alan = taban · yükseklik = 40 cm²."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 4,
+   "q": "Yarıçapı 6 cm olan bir dairede 60°'lik merkez açının gördüğü daire diliminin alanı kaç cm²'dir? (π = 3)",
+   "s": [
+    "18",
+    "36",
+    "12",
+    "108"
+   ],
+   "a": 0,
+   "e": "Daire alanı 3 · 36 = 108; 60/360 = 1/6; 108 / 6 = 18."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Bir açının bütünleri 130° ise bu açının tümleri kaç derecedir?",
+   "s": [
+    "40",
+    "50",
+    "130",
+    "90"
+   ],
+   "a": 0,
+   "e": "Açı 180 − 130 = 50°; tümleri 90 − 50 = 40°."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Yarıçapı 2 cm, yüksekliği 5 cm olan silindirin hacmi kaç cm³'tür? (π = 3)",
+   "s": [
+    "60",
+    "30",
+    "20",
+    "120"
+   ],
+   "a": 0,
+   "e": "V = πr²h = 3 · 4 · 5 = 60 cm³."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 4,
+   "q": "Bir eşkenar üçgenin çevresi 18 cm'dir. Alanı kaç cm²'dir?",
+   "s": [
+    "9√3",
+    "6√3",
+    "18√3",
+    "36"
+   ],
+   "a": 0,
+   "e": "Kenar 6 cm; alan a²√3/4 = 36√3/4 = 9√3."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Bir karenin köşegeni 10 cm ise alanı kaç cm²'dir?",
+   "s": [
+    "50",
+    "100",
+    "25",
+    "40"
+   ],
+   "a": 0,
+   "e": "Karenin alanı köşegen² / 2 = 100 / 2 = 50 cm²."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Bir çokgenin iç açıları toplamı 1080° ise bu çokgen kaç kenarlıdır?",
+   "s": [
+    "8",
+    "6",
+    "7",
+    "9"
+   ],
+   "a": 0,
+   "e": "(n − 2) · 180 = 1080 ise n − 2 = 6, n = 8."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 4,
+   "q": "Benzer iki üçgenin benzerlik oranı 2/3'tür. Küçük üçgenin alanı 20 cm² ise büyük üçgenin alanı kaç cm²'dir?",
+   "s": [
+    "45",
+    "30",
+    "40",
+    "60"
+   ],
+   "a": 0,
+   "e": "Alanlar oranı benzerlik oranının karesidir: 4/9. 20 · 9/4 = 45."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Kenar uzunlukları 3, 4 ve 5 cm olan üçgenin alanı kaç cm²'dir?",
+   "s": [
+    "6",
+    "12",
+    "10",
+    "7,5"
+   ],
+   "a": 0,
+   "e": "3-4-5 dik üçgendir; alan 3 · 4 / 2 = 6."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 3,
+   "q": "Paralel iki doğruyu kesen bir doğrunun oluşturduğu iç ters açılardan biri 65° ise diğeri kaç derecedir?",
+   "s": [
+    "65",
+    "115",
+    "25",
+    "130"
+   ],
+   "a": 0,
+   "e": "Paralel doğrularda iç ters açılar eşittir: 65°."
+  },
+  {
+   "o": "KPSS.GY.GEOMETRI",
+   "d": 4,
+   "q": "Bir küpün bir ayrıtı 2 katına çıkarılırsa hacmi kaç katına çıkar?",
+   "s": [
+    "8",
+    "4",
+    "2",
+    "6"
+   ],
+   "a": 0,
+   "e": "Hacim ayrıtın küpüyle orantılıdır: 2³ = 8 katı."
   }
  ],
  "kpss-genel-yetenek-sozcuk-cumle-anlam": [
