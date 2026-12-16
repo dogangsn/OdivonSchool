@@ -1,95 +1,144 @@
 <div class="t-page container animate-fade-in">
-  <section class="t-hero">
-    <div>
-      <span class="t-badge">🧑‍🏫 Öğretmen Paneli</span>
-      <h1>Hoş geldiniz, {{ appUser()?.displayName || 'Öğretmenim' }}!</h1>
-      <p>Sınıf kurun, kodu öğrencilerinizle paylaşın, kendi sorularınızla sınav yapın, ödevleri oyun olarak verin ve sonuçları buradan izleyin.</p>
+  <!-- Karşılama: selam + bugün kartı -->
+  <section class="th-hero">
+    <div class="th-hero-main">
+      <span class="th-date">{{ today }}</span>
+      <h1>{{ greeting() }}, {{ firstName() }}</h1>
+      <p>Sınıflarınız, ödevleriniz ve bütün öğretmen araçlarınız tek yerde.</p>
+      <div class="th-hero-actions">
+        <button type="button" class="th-btn th-btn-main" (click)="openDrawer()">＋ Yeni sınıf</button>
+        <a routerLink="/ogretmen/sinav/yeni" class="th-btn">📝 Sınav oluştur</a>
+        <a routerLink="/ogretmen/sorular" class="th-btn">🗂️ Soru bankam</a>
+      </div>
     </div>
-    <div class="t-hero-actions">
-      <button type="button" class="btn-play small" (click)="openDrawer()">+ Yeni sınıf</button>
-      <a routerLink="/ogretmen/ders-programi" class="t-hero-link">📅 Ders programım</a>
-      <a routerLink="/ogretmen/sorular" class="t-hero-link">🗂️ Soru bankam</a>
-      <a routerLink="/ogretmen/sinav/yeni" class="t-hero-link">📝 Sınav / yazılı oluştur</a>
-      <a routerLink="/ogretmen/icerik" class="t-hero-link">✍️ İçeriklerim</a>
-      <a routerLink="/ogretmen/sunumlar" class="t-hero-link">🖥️ Ders sunumları</a>
-      <a routerLink="/ogretmen/optik" class="t-hero-link">📷 Optik form</a>
-      <a routerLink="/ogretmen/rubrikler" class="t-hero-link">📐 Dereceli puanlama</a>
-      <a routerLink="/ogretmen/evrak-paketi" class="t-hero-link">🗂️ Evrak paketi</a>
-      <a routerLink="/ogretmen/kutuphane" class="t-hero-link">📚 Öğretmen kütüphanesi</a>
-      <a routerLink="/ogretmen/asistan" class="t-hero-link">🤖 Öğretmen asistanı</a>
-      <a routerLink="/okul" class="t-hero-link">🏫 Okulum</a>
-    </div>
+
+    <a class="th-today" routerLink="/ogretmen/ders-programi" [class.live]="now()?.state === 'ders'">
+      <span class="th-today-label">{{ now()?.state === 'ders' ? '● Şu an derstesiniz' : 'Bugün' }}</span>
+      @if (now(); as n) {
+        @switch (n.state) {
+          @case ('ders') {
+            <strong>{{ n.slot! + 1 }}. ders · {{ n.lesson ? n.lesson.label : 'Boş saat' }}</strong>
+            <span class="th-today-sub">{{ n.lesson?.subject || '' }}</span>
+            <span class="th-today-big"><b>{{ n.minutesLeft }}</b> dk kaldı</span>
+            @if (n.next?.lesson) { <span class="th-today-sub">Sonra: {{ n.next!.lesson!.label }}</span> }
+          }
+          @case ('teneffus') {
+            <strong>☕ Teneffüs</strong>
+            <span class="th-today-sub">Sıradaki: {{ n.next?.lesson ? n.next!.lesson!.label : 'boş ders' }}</span>
+            <span class="th-today-big"><b>{{ n.minutesLeft }}</b> dk sonra zil</span>
+          }
+          @case ('once') {
+            <strong>🌅 İlk ders: {{ n.next?.lesson ? n.next!.lesson!.label : 'boş' }}</strong>
+            <span class="th-today-big"><b>{{ n.minutesLeft }}</b> dk sonra</span>
+          }
+          @case ('bitti') {
+            <strong>🌙 Bugünkü dersler bitti</strong>
+            <span class="th-today-sub">Yarının planına göz atın</span>
+          }
+          @case ('tatil') {
+            <strong>☀️ Bugün dersiniz yok</strong>
+            <span class="th-today-sub">İyi dinlenmeler</span>
+          }
+        }
+      } @else {
+        <strong>📅 Ders programınızı ekleyin</strong>
+        <span class="th-today-sub">Eklediğinizde şu anki dersiniz ve kalan süre burada görünür.</span>
+      }
+      <span class="th-today-cta">Ders programım →</span>
+    </a>
   </section>
 
-  @if (now(); as n) {
-    <a class="card th-now" routerLink="/ogretmen/ders-programi" [class.live]="n.state === 'ders'">
-      @switch (n.state) {
-        @case ('ders') {
-          <span>⏱️ Şu an <b>{{ n.slot! + 1 }}. ders</b>: {{ n.lesson ? n.lesson.label + (n.lesson.subject ? ' · ' + n.lesson.subject : '') : 'boş' }}</span>
-          <span class="th-left"><b>{{ n.minutesLeft }}</b> dk kaldı{{ n.next?.lesson ? ' · sonra ' + n.next!.lesson!.label : '' }}</span>
-        }
-        @case ('teneffus') {
-          <span>☕ Teneffüs · sıradaki: <b>{{ n.next?.lesson ? n.next!.lesson!.label : 'boş ders' }}</b></span>
-          <span class="th-left"><b>{{ n.minutesLeft }}</b> dk sonra zil</span>
-        }
-        @case ('once') {
-          <span>🌅 İlk ders: <b>{{ n.next?.lesson ? n.next!.lesson!.label : 'boş' }}</b></span>
-          <span class="th-left"><b>{{ n.minutesLeft }}</b> dk sonra</span>
-        }
-        @case ('bitti') { <span>🌙 Bugünkü dersleriniz bitti. Yarının planına göz atın →</span> }
-        @case ('tatil') { <span>☀️ Bugün dersiniz yok. Ders programım →</span> }
-      }
-    </a>
+  <!-- Kısa sayılar -->
+  @if (classes(); as list) {
+    <div class="th-stats">
+      <div class="th-stat"><span class="th-stat-ico">🏫</span><div><b>{{ activeClasses().length }}</b><span>Aktif sınıf</span></div></div>
+      <div class="th-stat"><span class="th-stat-ico">🎓</span><div><b>{{ gradeCount() }}</b><span>Farklı seviye</span></div></div>
+      <div class="th-stat"><span class="th-stat-ico">🗄️</span><div><b>{{ archivedClasses().length }}</b><span>Arşivde</span></div></div>
+      <a class="th-stat th-stat-link" routerLink="/ogretmen/sinav-analizi"><span class="th-stat-ico">📈</span><div><b>Sınav analizi</b><span>Sonuçları incele →</span></div></a>
+    </div>
   }
 
-  <div class="t-page-head">
-    <div>
-      <h1>Sınıflarım</h1>
+  <!-- Sınıflarım -->
+  <section class="th-section">
+    <div class="th-section-head">
+      <h2>Sınıflarım</h2>
+      @if (archivedClasses().length) {
+        <button type="button" class="th-link-btn" (click)="showArchived.set(!showArchived())">
+          {{ showArchived() ? 'Arşivi gizle' : 'Arşivdekileri göster (' + archivedClasses().length + ')' }}
+        </button>
+      }
     </div>
-  </div>
 
-  @if (classes() === undefined) {
-    <p class="t-sub">Yükleniyor…</p>
-  } @else {
-    <div class="class-grid">
-      @for (c of classes(); track c.id) {
-        <a class="class-card card" [class.archived]="c.archived" [routerLink]="['/ogretmen/sinif', c.id]">
-          <div class="cc-top">
-            <span class="cc-grade">{{ c.preschool ? 'Okul öncesi' : c.grade ? c.grade + '. sınıf' : 'Karma' }}</span>
-            @if (c.archived) {
-              <span class="t-pill">Arşivde</span>
+    @if (classes() === undefined) {
+      <div class="th-class-grid">
+        <div class="th-skel"></div><div class="th-skel"></div><div class="th-skel"></div>
+      </div>
+    } @else if (!classes()!.length) {
+      <div class="th-empty card">
+        <span class="th-empty-emoji">🏫</span>
+        <div>
+          <h3>Henüz sınıfınız yok</h3>
+          <p>İlk sınıfınızı oluşturun; size 6 haneli bir katılım kodu verelim. Öğrencileriniz panellerinden bu kodla katılır ya da hesaplarını siz açarsınız.</p>
+        </div>
+        <button type="button" class="btn primary" (click)="openDrawer()">＋ İlk sınıfımı oluştur</button>
+      </div>
+    } @else {
+      <div class="th-class-grid">
+        @for (c of visibleClasses(); track c.id) {
+          <article class="th-class" [class.archived]="c.archived" [style.--tone]="tone(c)">
+            <a class="th-class-main" [routerLink]="['/ogretmen/sinif', c.id]">
+              <span class="th-class-avatar">{{ c.preschool ? '🧸' : c.grade || '★' }}</span>
+              <div class="th-class-info">
+                <strong>{{ c.name }}</strong>
+                <span>{{ c.preschool ? 'Okul öncesi' : c.grade ? c.grade + '. sınıf' : 'Karma' }}{{ c.archived ? ' · Arşivde' : '' }}</span>
+              </div>
+              <span class="th-class-arrow">→</span>
+            </a>
+            <div class="th-class-code">
+              <span>Kod</span>
+              <b>{{ c.joinCode }}</b>
+              <button type="button" (click)="copyCode(c.joinCode)" [attr.aria-label]="'Kodu kopyala: ' + c.joinCode">
+                {{ copied() === c.joinCode ? '✓ Kopyalandı' : 'Kopyala' }}
+              </button>
+            </div>
+            <nav class="th-class-links">
+              <a [routerLink]="['/ogretmen/sinif', c.id]" [queryParams]="{ sekme: 'takip' }">Takip</a>
+              <a [routerLink]="['/ogretmen/sinif', c.id]" [queryParams]="{ sekme: 'odevler' }">Ödevler</a>
+              <a [routerLink]="['/ogretmen/sinif', c.id]" [queryParams]="{ sekme: 'yoklama' }">Yoklama</a>
+              <a [routerLink]="['/ogretmen/sinif', c.id, 'analiz']">Analiz</a>
+            </nav>
+          </article>
+        }
+        <button type="button" class="th-class-add" (click)="openDrawer()">
+          <span>＋</span>
+          Yeni sınıf oluştur
+        </button>
+      </div>
+    }
+  </section>
+
+  <!-- Araçlar, gruplu -->
+  <section class="th-section">
+    <div class="th-section-head">
+      <h2>Araçlarım</h2>
+    </div>
+    <div class="th-tool-groups">
+      @for (g of toolGroups; track g.title) {
+        <div class="th-tool-group card">
+          <h3>{{ g.title }}</h3>
+          <div class="th-tools">
+            @for (t of g.tools; track t.link) {
+              <a class="th-tool" [routerLink]="t.link">
+                <span class="th-tool-ico" [style.background]="t.bg">{{ t.icon }}</span>
+                <span class="th-tool-text">
+                  <strong>{{ t.title }}</strong>
+                  <small>{{ t.desc }}</small>
+                </span>
+              </a>
             }
           </div>
-          <strong class="cc-name">{{ c.name }}</strong>
-          <span class="cc-code">Kod: <b>{{ c.joinCode }}</b></span>
-          <span class="cc-cta">Sınıfı aç →</span>
-        </a>
-      } @empty {
-        <div class="t-empty card">
-          <span class="t-empty-emoji">🏫</span>
-          <h3>Henüz sınıfınız yok</h3>
-          <p>İlk sınıfınızı oluşturun; size 6 haneli bir katılım kodu verelim. Öğrencileriniz panellerinden bu kodla katılır.</p>
-          <button type="button" class="btn primary" (click)="openDrawer()">+ İlk sınıfımı oluştur</button>
         </div>
       }
-    </div>
-  }
-
-  <section class="t-upcoming">
-    <h2>Sırada</h2>
-    <div class="t-grid">
-      <div class="t-card card">
-        <span class="t-emoji">🏁</span>
-        <strong>Canlı yarışma</strong>
-        <p>Sınıfta öğrencilerinizi projeksiyonda birbiriyle yarıştırın.</p>
-        <span class="badge badge-warning">Yakında</span>
-      </div>
-      <div class="t-card card">
-        <span class="t-emoji">📊</span>
-        <strong>Kazanım takibi</strong>
-        <p>Öğrenci bazında MEB kazanımı ısı haritası ve uyarılar.</p>
-        <span class="badge badge-warning">Yakında</span>
-      </div>
     </div>
   </section>
 </div>
