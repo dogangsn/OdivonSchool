@@ -298,6 +298,227 @@
    ],
    "a": 0,
    "e": "Beyaz 1, siyah 2 (beyazın yanında). Kırmızı-mavi bitişik ve kırmızı solda: 3 ve 4."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 3,
+   "q": "Beş katlı bir binada her katta bir aile oturur: A, B, C, D, E. A en üst kattadır, C zemin kattadır (1. kat), B ise D'nin hemen üstündedir ve E 4. kattadır. B kaçıncı kattadır?",
+   "s": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "a": 0,
+   "e": "A 5, E 4, C 1. Geriye 2 ve 3 kalır; B, D'nin hemen üstünde olduğundan D 2, B 3. kattadır."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 3,
+   "q": "\"Bütün sanatçılar duyarlıdır. Bazı duyarlı insanlar öğretmendir.\" önermelerine göre hangisi kesinlikle doğrudur?",
+   "s": [
+    "Bütün sanatçılar duyarlı insanlar kümesindedir.",
+    "Bazı sanatçılar öğretmendir.",
+    "Bütün öğretmenler sanatçıdır.",
+    "Hiçbir öğretmen sanatçı değildir."
+   ],
+   "a": 0,
+   "e": "Yalnızca ilk önermeden çıkan sonuç kesindir; sanatçı-öğretmen ilişkisi hakkında kesin yargıya varılamaz."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 4,
+   "q": "Dört kişi (K, L, M, N) yuvarlak bir masada eşit aralıklarla oturuyor. K'nin tam karşısında M oturuyor. L, K'nin sağında oturuyor. N kimin tam karşısındadır?",
+   "s": [
+    "L",
+    "K",
+    "M",
+    "Kimsenin"
+   ],
+   "a": 0,
+   "e": "Dört kişilik yuvarlak masada K-M karşılıklıysa kalan iki koltuk da karşılıklıdır; L ile N karşı karşıyadır."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 3,
+   "q": "Bir yarışmada altın, gümüş ve bronz madalyaları Aslı, Berk ve Ceyda kazanmıştır. Aslı altın almamıştır. Ceyda bronz almamıştır. Berk gümüş almıştır. Altın madalyayı kim kazanmıştır?",
+   "s": [
+    "Ceyda",
+    "Aslı",
+    "Berk",
+    "Belirlenemez"
+   ],
+   "a": 0,
+   "e": "Berk gümüş; Aslı altın değil, o hâlde Aslı bronz, Ceyda altındır."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 4,
+   "q": "\"Sınava çalışan herkes başarılı olur.\" önermesi doğruysa aşağıdakilerden hangisi kesinlikle doğrudur?",
+   "s": [
+    "Başarılı olamayan biri sınava çalışmamıştır.",
+    "Başarılı olan herkes sınava çalışmıştır.",
+    "Sınava çalışmayan biri başarılı olamaz.",
+    "Herkes başarılı olur."
+   ],
+   "a": 0,
+   "e": "\"P ise Q\" doğruysa \"Q değilse P değil\" de doğrudur (karşıt ters). Diğerleri çıkarılamaz."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 3,
+   "q": "Bir sırada 6 kitap vardır. Tarih kitabı soldan 2., Fizik kitabı sağdan 2. sıradadır. Aralarında kaç kitap vardır?",
+   "s": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "a": 0,
+   "e": "Sağdan 2. kitap soldan 5. sıradadır. 2 ile 5 arasında 3. ve 4. kitaplar vardır: 2 kitap."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 4,
+   "q": "Bir grup arkadaştan Selin'in yaşı Tuna'dan büyük, Ufuk'tan küçüktür. Veli, Ufuk'tan büyüktür. Zeynep ise Tuna'dan küçüktür. En büyük ve en küçük kimlerdir?",
+   "s": [
+    "Veli ve Zeynep",
+    "Ufuk ve Tuna",
+    "Veli ve Tuna",
+    "Selin ve Zeynep"
+   ],
+   "a": 0,
+   "e": "Sıralama: Veli > Ufuk > Selin > Tuna > Zeynep."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 3,
+   "q": "Bir haftada pazartesiden başlayarak her gün farklı bir meyve yeniyor: elma, armut, muz, kiraz, erik, incir, üzüm. Muz çarşamba, kiraz muzdan iki gün sonra yeniyor. Kiraz hangi gün yenir?",
+   "s": [
+    "Cuma",
+    "Perşembe",
+    "Cumartesi",
+    "Salı"
+   ],
+   "a": 0,
+   "e": "Çarşambadan iki gün sonra cumadır."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 4,
+   "q": "Üç kutu vardır ve üzerlerindeki etiketlerin hepsi yanlıştır: \"Elma\", \"Armut\", \"Karışık\". \"Karışık\" etiketli kutudan bir meyve çekiliyor ve elma çıkıyor. \"Armut\" etiketli kutuda ne vardır?",
+   "s": [
+    "Karışık",
+    "Elma",
+    "Armut",
+    "Belirlenemez"
+   ],
+   "a": 0,
+   "e": "\"Karışık\" etiketli kutu karışık olamaz, elma çıktığı için elmadır. \"Armut\" etiketli kutu armut olamaz, elma da değil; karışıktır."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 3,
+   "q": "Bir otobüste 1'den 4'e numaralı koltuklarda Ali, Banu, Cem ve Duru oturuyor. Ali 1 numarada değildir. Banu 4 numaradadır. Cem, Ali'nin bir küçük numarasında oturur. Duru 1 numarada değildir. Duru kaç numaradadır?",
+   "s": [
+    "3",
+    "1",
+    "2",
+    "4"
+   ],
+   "a": 0,
+   "e": "Banu 4. Ali 3 olsaydı Cem 2, Duru 1 olurdu; bu yasak. O hâlde Ali 2, Cem 1, Duru 3 numaradadır."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 4,
+   "q": "\"Hiçbir kuş sürüngen değildir. Bazı uçan hayvanlar kuştur.\" önermelerine göre hangisi kesinlikle doğrudur?",
+   "s": [
+    "Bazı uçan hayvanlar sürüngen değildir.",
+    "Hiçbir uçan hayvan sürüngen değildir.",
+    "Bütün uçan hayvanlar kuştur.",
+    "Bazı sürüngenler uçar."
+   ],
+   "a": 0,
+   "e": "Kuş olan uçan hayvanlar sürüngen olamaz; dolayısıyla bazı uçan hayvanlar sürüngen değildir."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 3,
+   "q": "Bir alfabe dizisinde her harf, kendinden önceki harften iki sonraki harftir (Türk alfabesi kullanılmamış, İngilizce alfabe: A B C D E F G H...). \"A, C, E, G, ?\" dizisinde soru işareti yerine hangi harf gelir?",
+   "s": [
+    "I",
+    "H",
+    "J",
+    "K"
+   ],
+   "a": 0,
+   "e": "İngilizce alfabede G'den iki harf sonrası I'dır (G, H, I)."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 4,
+   "q": "Bir toplantıya Ayla, Bora, Ceren ve Deniz katılacaktır. Ayla katılırsa Bora da katılır. Ceren katılırsa Deniz katılmaz. Bora katılmamıştır. Buna göre hangisi kesinlikle doğrudur?",
+   "s": [
+    "Ayla katılmamıştır.",
+    "Ceren katılmamıştır.",
+    "Deniz katılmıştır.",
+    "Ceren ve Deniz katılmıştır."
+   ],
+   "a": 0,
+   "e": "Ayla katılsaydı Bora da katılırdı; Bora katılmadığına göre Ayla katılmamıştır. Ceren ve Deniz hakkında kesin bilgi yoktur."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 3,
+   "q": "Dört şehir arasındaki uzaklıklar: A-B 100 km, B-C 150 km, A ve C ise B'nin zıt yönlerinde aynı doğru üzerindedir. A ile C arası kaç km'dir?",
+   "s": [
+    "250",
+    "50",
+    "150",
+    "100"
+   ],
+   "a": 0,
+   "e": "A ve C, B'nin iki zıt yanında olduğuna göre uzaklık 100 + 150 = 250 km'dir."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 4,
+   "q": "Bir sınıfta en az bir öğrenci hem satranç hem müzik kulübündedir. Müzik kulübündeki herkes resim kulübündedir. Buna göre hangisi kesinlikle doğrudur?",
+   "s": [
+    "En az bir satranç kulübü üyesi resim kulübündedir.",
+    "Bütün satranççılar müzik kulübündedir.",
+    "Resim kulübündeki herkes müzik kulübündedir.",
+    "Hiçbir satranççı resim kulübünde değildir."
+   ],
+   "a": 0,
+   "e": "Hem satranç hem müzikte olan öğrenci, müzikte olduğu için resim kulübündedir."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 3,
+   "q": "Bir kuyrukta Emre'nin önünde 4, arkasında 6 kişi vardır. Kuyrukta toplam kaç kişi vardır?",
+   "s": [
+    "11",
+    "10",
+    "12",
+    "9"
+   ],
+   "a": 0,
+   "e": "4 + 1 (Emre) + 6 = 11 kişi."
+  },
+  {
+   "o": "KPSS.GY.SOZEL",
+   "d": 4,
+   "q": "P, R, S, T ve U adlı beş kişiden ikisi doktor, üçü mühendistir. P ve R aynı meslektendir. S ile T farklı meslektendir. U doktordur. P'nin mesleği nedir?",
+   "s": [
+    "Mühendis",
+    "Doktor",
+    "Belirlenemez",
+    "Öğretmen"
+   ],
+   "a": 0,
+   "e": "U doktor; bir doktor daha var. S ve T farklı meslekte, biri doktordur. Böylece iki doktor U ve (S ya da T) olur; P ve R mühendistir."
   }
  ],
  "kpss-genel-yetenek-paragraf": [
@@ -625,6 +846,201 @@
    ],
    "a": 0,
    "e": "Parçada yürüyüşün süresiyle ilgili bilgi yoktur."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 3,
+   "q": "\"Bir şehrin ruhunu anlamak için müzelerini değil, pazar yerlerini gezmek gerekir. Çünkü orada insanlar rol yapmaz; pazarlık eder, şakalaşır, dertleşir.\" Bu parçada asıl anlatılmak istenen nedir?",
+   "s": [
+    "Bir şehrin gerçek yaşamı gündelik ortamlarda görülür.",
+    "Müzeler gereksiz yerlerdir.",
+    "Pazarlarda fiyatlar daha uygundur.",
+    "Şehirlerin çoğu birbirine benzer."
+   ],
+   "a": 0,
+   "e": "Parça, şehrin ruhunun gündelik yaşamın aktığı pazarlarda anlaşılacağını vurgular."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 3,
+   "q": "(I) Uyku, beynin gün içinde öğrendiklerini düzenlediği bir süreçtir. (II) Yeterince uyumayan öğrencilerin dikkat süresi kısalır. (III) Kahve, dünyada en çok tüketilen içeceklerden biridir. (IV) Bu yüzden sınav öncesi uykusuz kalmak başarıyı düşürebilir. Numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+   "s": [
+    "III",
+    "I",
+    "II",
+    "IV"
+   ],
+   "a": 0,
+   "e": "Parça uyku ve öğrenmeyi anlatır; kahvenin tüketimi konu dışıdır."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 4,
+   "q": "\"Çevirmen, iki dil arasında yalnızca sözcükleri değil, iki kültürü de taşır. Bir şakayı, bir deyimi ya da bir gönderme yapan cümleyi aynen çevirmek çoğu zaman anlamı öldürür.\" Bu parçadan hangisi çıkarılabilir?",
+   "s": [
+    "İyi bir çeviri, kültürel bağlamı da göz önünde bulundurmalıdır.",
+    "Çeviri yapmak kolay bir iştir.",
+    "Deyimler hiçbir dile çevrilemez.",
+    "Çevirmenler yalnızca sözlük kullanmalıdır."
+   ],
+   "a": 0,
+   "e": "Parça çevirinin kültürü de taşıması gerektiğini söyler."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 3,
+   "q": "\"Dağın zirvesine vardığımızda güneş yeni doğuyordu. Bulutlar ayaklarımızın altında pamuk bir deniz gibi uzanıyor, uzaktaki köyler bu denizin içinde küçük adalara benziyordu.\" Bu parçada hangi anlatım biçimi ağır basmaktadır?",
+   "s": [
+    "Betimleme",
+    "Tartışma",
+    "Açıklama",
+    "Karşılaştırma"
+   ],
+   "a": 0,
+   "e": "Parça, görülenleri benzetmelerle canlandırdığı için betimleyicidir."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 4,
+   "q": "\"Sosyal medyada her şeyi bilen biri olmak çok kolay. Birkaç başlık okuyup kesin yargılar dağıtmak, bir konuyu gerçekten öğrenmekten çok daha az emek ister. ----.\" Boş bırakılan yere hangisi getirilmelidir?",
+   "s": [
+    "Ne yazık ki yüzeysel bilgi, derin bilginin yerini giderek daha çok alıyor",
+    "Bu yüzden herkes sosyal medyayı bırakmalı",
+    "Sosyal medya bilgiye erişimi zorlaştırıyor",
+    "Başlıklar her zaman doğru bilgi verir"
+   ],
+   "a": 0,
+   "e": "Parça az emekle edinilen yüzeysel bilginin yaygınlaşmasını eleştirir; bu sonuç cümlesi akışa uyar."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 3,
+   "q": "\"Yaşlı ağaçlar ormanın hafızasıdır. Gövdelerindeki halkalar kurak yılları, yangınları, bereketli mevsimleri kaydeder. Bilim insanları bu halkalara bakarak yüzyıllar önceki iklimi okuyabilir.\" Bu parçanın konusu nedir?",
+   "s": [
+    "Ağaç halkalarının geçmişe ait bilgi taşıması",
+    "Orman yangınlarının nedenleri",
+    "Ağaçların yaşam süresi",
+    "Kuraklıkla mücadele"
+   ],
+   "a": 0,
+   "e": "Parça, ağaç halkalarının geçmiş iklimi kaydettiğini anlatır."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 4,
+   "q": "(I) Eskiden kitaplar, okurların ellerinde yıllarca dolaşırdı. (II) Bir kitabın kenarına düşülen notlar sonraki okura da seslenirdi. (III) Şimdi ise ekranlarda okuduğumuz metinler iz bırakmadan kayboluyor. (IV) Dijital okuma, metinlere her yerden erişmeyi kolaylaştırmıştır. Hangi cümle parçada savunulan görüşe karşıt bir düşünce içerir?",
+   "s": [
+    "IV",
+    "I",
+    "II",
+    "III"
+   ],
+   "a": 0,
+   "e": "Parça kâğıt kitabın kalıcılığını över; IV. cümle dijital okumanın bir üstünlüğünü dile getirir."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 3,
+   "q": "\"Hızlı moda, giysileri ucuzlatırken doğaya ağır bir bedel ödetiyor. Bir kot pantolonun üretimi için binlerce litre su harcanıyor; birkaç kez giyilen giysiler çöplüklere gidiyor.\" Bu parçada eleştirilen nedir?",
+   "s": [
+    "Giyim üretiminin çevreye verdiği zarar",
+    "Giysilerin pahalı olması",
+    "Kot pantolonun modasının geçmesi",
+    "Suyun ücretsiz olması"
+   ],
+   "a": 0,
+   "e": "Parça hızlı modanın su tüketimi ve atık yoluyla doğaya verdiği zararı eleştirir."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerden hangisi bir paragrafın sonuç cümlesi olmaya en uygundur?",
+   "s": [
+    "Kısacası, düzenli okuma alışkanlığı hem dili hem düşünceyi zenginleştirir.",
+    "Okuma alışkanlığı küçük yaşta kazanılır.",
+    "Örneğin her gün yirmi sayfa okunabilir.",
+    "Bunun için önce ilgi çekici kitaplar seçilmelidir."
+   ],
+   "a": 0,
+   "e": "\"Kısacası\" ile başlayan ve düşünceyi özetleyen cümle sonuç cümlesidir."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 4,
+   "q": "\"Ressam, tabloda gökyüzünü bilerek gri bırakmıştı. Renkli bir gökyüzü, ön plandaki çocuğun kırmızı balonunu sıradanlaştırırdı. Gri, balonu bağırtıyordu.\" Bu parçaya göre ressamın gökyüzünü gri bırakma nedeni nedir?",
+   "s": [
+    "Balonun öne çıkmasını sağlamak",
+    "Hava durumunu doğru yansıtmak",
+    "Boya tasarrufu yapmak",
+    "Tabloyu hüzünlü göstermek"
+   ],
+   "a": 0,
+   "e": "Gri gökyüzü kırmızı balonu belirgin kılmak için seçilmiştir."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 3,
+   "q": "\"Çocuklara para biriktirmeyi öğretmenin en iyi yolu, onlara küçük bir harçlık verip yönetmelerine izin vermektir. Hata yapacaklar, harçlıklarını bir günde harcayacaklar; ama bu küçük hatalar, büyüyünce yapacakları büyük hatalardan onları koruyacak.\" Yazarın bu parçadaki görüşü nedir?",
+   "s": [
+    "Çocuklar parayı yöneterek ve hata yaparak öğrenmelidir.",
+    "Çocuklara harçlık verilmemelidir.",
+    "Çocukların harcamaları sıkı denetlenmelidir.",
+    "Para biriktirmek yetişkinlere özgüdür."
+   ],
+   "a": 0,
+   "e": "Yazar, çocukların küçük hatalarla para yönetimini öğrenmesini savunur."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 4,
+   "q": "\"Bir konuşmacının başarısı, ne kadar çok şey bildiğinden çok, bildiklerini dinleyicinin anlayacağı dille anlatabilmesine bağlıdır. ----\" Bu parçanın sonuna hangisi getirilebilir?",
+   "s": [
+    "Ağır terimlerle dolu bir konuşma, en değerli bilgiyi bile ulaşılmaz kılar.",
+    "Konuşmacılar her zaman uzman olmalıdır.",
+    "Dinleyiciler konuşmaları genellikle unutur.",
+    "Konuşmalar kısa tutulmalıdır."
+   ],
+   "a": 0,
+   "e": "Parça anlaşılır dilin önemini vurgular; ağır terimlerin bilgiyi ulaşılmaz kıldığını söyleyen cümle bunu destekler."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 3,
+   "q": "\"Bisiklet, şehir içi ulaşımda hem ekonomik hem çevreci bir seçenektir. Yakıt gerektirmez, park sorunu yaratmaz, kullananın sağlığını da korur. Ne var ki güvenli bisiklet yolları olmadan insanların bu araca yönelmesini beklemek gerçekçi değildir.\" Bu parçadan hangisi çıkarılamaz?",
+   "s": [
+    "Bisiklet yolları her şehirde yeterlidir.",
+    "Bisiklet çevreye zarar vermez.",
+    "Bisiklet kullanmak sağlığa yararlıdır.",
+    "Bisiklet kullanımının yaygınlaşması altyapıya bağlıdır."
+   ],
+   "a": 0,
+   "e": "Parça bisiklet yollarının yetersiz olduğunu ima eder; yeterli olduğu çıkarılamaz."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 3,
+   "q": "\"İnsan, merak ettiği sürece yaşlanmaz. Yetmiş yaşında yeni bir dil öğrenmeye başlayan da, ilk kez resim yapmayı deneyen de aslında gençliğini sürdürmektedir.\" Bu parçada vurgulanan düşünce hangisidir?",
+   "s": [
+    "Merak ve öğrenme isteği insanı genç tutar.",
+    "Yaşlılar yeni bir dil öğrenemez.",
+    "Resim yapmak yalnızca gençlere özgüdür.",
+    "Yaşlanmak kaçınılmaz bir süreçtir."
+   ],
+   "a": 0,
+   "e": "Parça gençliğin yaşla değil merakla ilgili olduğunu anlatır."
+  },
+  {
+   "o": "KPSS.GY.PARAGRAF",
+   "d": 4,
+   "q": "\"Romanın ilk cümlesi bir davettir. Okur o cümlede ya kapıdan içeri adım atar ya da kitabı rafa geri koyar. Bu yüzden usta romancılar ilk cümle üzerinde günlerce düşünür.\" Bu parçada aşağıdakilerden hangisine değinilmiştir?",
+   "s": [
+    "Romanın ilk cümlesinin okuru etkileme gücüne",
+    "Romanların ortalama uzunluğuna",
+    "Romancıların günlük çalışma saatlerine",
+    "Okurların en çok sevdiği türlere"
+   ],
+   "a": 0,
+   "e": "Parça ilk cümlenin okuru kitaba bağlama ya da uzaklaştırma gücünü anlatır."
   }
  ],
  "kpss-genel-yetenek-dil-bilgisi": [
@@ -952,6 +1368,201 @@
    ],
    "a": 0,
    "e": "Sayılar ayrı yazılır: \"on beş\". \"Onbeş\" yanlıştır."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "\"Bahçedeki yaşlı çınar, fırtınada devrildi.\" cümlesinin öznesi hangisidir?",
+   "s": [
+    "Bahçedeki yaşlı çınar",
+    "Fırtınada",
+    "Devrildi",
+    "Yaşlı"
+   ],
+   "a": 0,
+   "e": "Devrilen nedir? sorusunun cevabı \"bahçedeki yaşlı çınar\"dır; öznedir."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde dolaylı tümleç vardır?",
+   "s": [
+    "Kitabı arkadaşına verdi.",
+    "Kitabı dikkatle okudu.",
+    "Kitap çok ilginçti.",
+    "Kitabı okuyup bitirdi."
+   ],
+   "a": 0,
+   "e": "\"Arkadaşına\" yönelme ekli, kime? sorusunun cevabı olan dolaylı tümleçtir."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "Aşağıdaki sözcüklerin hangisinde ünlü daralması vardır?",
+   "s": [
+    "başlıyor",
+    "başladı",
+    "başlamak",
+    "başlangıç"
+   ],
+   "a": 0,
+   "e": "\"Başla-\" fiili \"-yor\" ekini alınca \"a\" ünlüsü \"ı\"ya daralır: başlıyor."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde iki nokta (:) yanlış kullanılmıştır?",
+   "s": [
+    "Annem: markete gidip geldi.",
+    "Pazardan şunları aldık: elma, armut, kiraz.",
+    "Atatürk şöyle der: \"Yurtta sulh, cihanda sulh.\"",
+    "Sözün özü şu: Çalışan kazanır."
+   ],
+   "a": 0,
+   "e": "İki nokta açıklama ya da aktarma öncesi kullanılır; ilk cümlede böyle bir durum yoktur."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 4,
+   "q": "Aşağıdaki cümlelerin hangisi yapı bakımından birleşik cümledir?",
+   "s": [
+    "Yarın geleceğini söyledi.",
+    "Yarın gelecek ve bizi görecek.",
+    "Yarın erkenden gelecek.",
+    "Yarın gel."
+   ],
+   "a": 0,
+   "e": "\"Geleceğini\" isim-fiil içeren bir yan cümle olduğu için birleşik cümledir. B sıralı cümledir."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "Aşağıdakilerin hangisinde \"ki\"nin yazımı yanlıştır?",
+   "s": [
+    "Öyleki herkes şaşırdı.",
+    "Duydum ki yarın geliyormuş.",
+    "Evdeki kitapları topla.",
+    "Seninki daha güzel olmuş."
+   ],
+   "a": 0,
+   "e": "Bağlaç olan \"ki\" ayrı yazılır: \"Öyle ki herkes şaşırdı.\" \"Evdeki\" ve \"seninki\"deki -ki ise ektir, bitişik yazılır."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "\"Yeşil gözlü kız, pencereden dışarı baktı.\" cümlesinde sıfat tamlaması hangisidir?",
+   "s": [
+    "Yeşil gözlü kız",
+    "Pencereden dışarı",
+    "Dışarı baktı",
+    "Kız baktı"
+   ],
+   "a": 0,
+   "e": "\"Yeşil gözlü\" sıfatı \"kız\" ismini niteler; sıfat tamlamasıdır."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 4,
+   "q": "Aşağıdaki cümlelerin hangisinde özne-yüklem uyumsuzluğundan kaynaklanan anlatım bozukluğu vardır?",
+   "s": [
+    "Biz bu konuyu yarın konuşacaklar.",
+    "Onlar yarın gelecekler.",
+    "Ben de seninle geleceğim.",
+    "Sen bu kitabı okudun mu?"
+   ],
+   "a": 0,
+   "e": "Özne \"biz\" birinci çoğul kişi, yüklem üçüncü çoğul kişidir; uyumsuzluk vardır."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "Aşağıdaki sözcüklerin hangisi birleşik fiildir?",
+   "s": [
+    "yardım etmek",
+    "koşmak",
+    "okumak",
+    "sevinmek"
+   ],
+   "a": 0,
+   "e": "\"Yardım etmek\" isim ile yardımcı fiilin birleşmesiyle oluşan birleşik fiildir."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde zarf (belirteç) yüklemin zamanını bildirmektedir?",
+   "s": [
+    "Akşam bize gelecekler.",
+    "Hızlı hızlı yürüdü.",
+    "Çok güzel konuştu.",
+    "İçeri girdi."
+   ],
+   "a": 0,
+   "e": "\"Akşam\" ne zaman? sorusunun cevabıdır; zaman zarfıdır."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 4,
+   "q": "Aşağıdaki cümlelerin hangisinde ek fiil (ek eylem) kullanılmıştır?",
+   "s": [
+    "O, sınıfın en çalışkan öğrencisiydi.",
+    "Dün akşam erken uyudu.",
+    "Yarın tatile çıkacağız.",
+    "Kitabı masaya bıraktı."
+   ],
+   "a": 0,
+   "e": "\"Öğrenci-y-di\" isim soylu sözcüğe getirilen ek fiildir (hikâye kipi)."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde soru işareti yanlış kullanılmıştır?",
+   "s": [
+    "Neden geldiğini bilmiyorum?",
+    "Ne zaman geleceksin?",
+    "Bu kitabı okudun mu?",
+    "Kim aradı?"
+   ],
+   "a": 0,
+   "e": "İlk cümle soru sormaz, bilgi verir; sonuna nokta konmalıdır."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "Aşağıdaki sözcüklerden hangisinde küçük ünlü uyumu bozulmuştur?",
+   "s": [
+    "yağmur",
+    "kitaplar",
+    "okulumuz",
+    "evdeki"
+   ],
+   "a": 0,
+   "e": "Küçük ünlü uyumuna göre a'dan sonra u gelmez; \"yağmur\" kuralın istisnasıdır."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 4,
+   "q": "\"Sınavı kazanan öğrenciler törene çağrıldı.\" cümlesinin yüklemi hangi çatıdadır?",
+   "s": [
+    "Edilgen",
+    "Etken",
+    "Dönüşlü",
+    "İşteş"
+   ],
+   "a": 0,
+   "e": "\"Çağrıldı\" fiilinin öznesi işi yapan değil, işten etkilenendir; edilgen çatıdır."
+  },
+  {
+   "o": "KPSS.GY.DILBILGISI",
+   "d": 3,
+   "q": "Aşağıdaki kısaltmalardan hangisine getirilen ekin yazımı yanlıştır?",
+   "s": [
+    "TDK'ya",
+    "TBMM'ye",
+    "THY'nin",
+    "PTT'ye"
+   ],
+   "a": 0,
+   "e": "Kısaltmaya gelen ek, kısaltmanın son harfinin okunuşuna uyar. TDK \"te-de-ka\" diye okunur; doğrusu \"TDK'ye\"dir."
   }
  ],
  "kpss-genel-yetenek-sayisal-mantik": [
@@ -2522,6 +3133,266 @@
    ],
    "a": 0,
    "e": "Sokağa \"kapı aralamak\" gibi insana özgü bir eylem yüklenmiştir; ifade mecazdır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 2,
+   "q": "Aşağıdaki cümlelerin hangisinde \"tatlı\" sözcüğü mecaz anlamda kullanılmıştır?",
+   "s": [
+    "Tatlı bir sesle bize şarkı söyledi.",
+    "Annem akşam için tatlı yaptı.",
+    "Bu elma çok tatlıymış.",
+    "Tatlıyı yemekten sonra yedik."
+   ],
+   "a": 0,
+   "e": "\"Tatlı ses\" hoşa giden, yumuşak ses anlamında mecazdır; diğerlerinde tat bildiren gerçek anlam vardır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 2,
+   "q": "\"Ayağını yorganına göre uzat.\" atasözünün anlamı hangisidir?",
+   "s": [
+    "Harcamalarını gelirine göre ayarla.",
+    "Uyurken rahat etmeye bak.",
+    "Başkalarından yardım iste.",
+    "Her işi zamanında yap."
+   ],
+   "a": 0,
+   "e": "Atasözü, kişinin olanaklarını aşmadan yaşaması gerektiğini anlatır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde \"sonuç\" bir \"amaca\" değil, bir \"nedene\" bağlanmıştır?",
+   "s": [
+    "Sis yüzünden uçak kalkamadı.",
+    "Uçağa yetişmek için erken çıktı.",
+    "Bilet almak üzere gişeye gitti.",
+    "Tatile gitmek amacıyla izin aldı."
+   ],
+   "a": 0,
+   "e": "Sis, uçağın kalkamamasının nedenidir. Diğerlerinde \"için, üzere, amacıyla\" amaç bildirir."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde ad aktarması (mecaz-ı mürsel) vardır?",
+   "s": [
+    "Bütün salon onu ayakta alkışladı.",
+    "Salonun duvarları maviye boyanmıştı.",
+    "Salonda yüz kişilik yer vardı.",
+    "Salonun kapısı açık kalmış."
+   ],
+   "a": 0,
+   "e": "\"Salon\" sözcüğü salondaki insanlar yerine kullanılmıştır; bu ad aktarmasıdır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "\"Şimdiye kadar okuduğum en etkileyici kitap budur.\" cümlesiyle ilgili hangisi söylenebilir?",
+   "s": [
+    "Öznel bir yargı bildirir.",
+    "Nesnel bir yargı bildirir.",
+    "Koşul bildirir.",
+    "Tahmin bildirir."
+   ],
+   "a": 0,
+   "e": "\"En etkileyici\" kişisel bir değerlendirmedir; öznel yargıdır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 2,
+   "q": "Aşağıdaki sözcük çiftlerinden hangisi zıt anlamlıdır?",
+   "s": [
+    "cimri - cömert",
+    "yoksul - fakir",
+    "hekim - doktor",
+    "yanıt - cevap"
+   ],
+   "a": 0,
+   "e": "Cimri ve cömert karşıt anlamlıdır; diğerleri eş anlamlıdır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde \"dolaylı anlatım\" vardır?",
+   "s": [
+    "Öğretmen yarın sınav yapacağını söyledi.",
+    "Öğretmen: \"Yarın sınav var.\" dedi.",
+    "\"Sınav yarın,\" diye bağırdı.",
+    "\"Hazır mısınız?\" diye sordu."
+   ],
+   "a": 0,
+   "e": "Başkasının sözü tırnak içine alınmadan aktarıldığı için dolaylı anlatımdır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "\"Eli kulağında\" deyimi hangi cümlede doğru kullanılmıştır?",
+   "s": [
+    "Kış eli kulağında, odunları hazırlamalıyız.",
+    "Eli kulağında müzik dinliyordu.",
+    "Kulağı ağrıdığı için eli kulağındaydı.",
+    "Eli kulağında telefonla konuşuyordu."
+   ],
+   "a": 0,
+   "e": "\"Eli kulağında\" bir şeyin olmak üzere, yakın olduğunu anlatır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde \"benzetme\" yapılmıştır?",
+   "s": [
+    "Gözleri deniz gibi maviydi.",
+    "Gözleri maviydi.",
+    "Gözlerini kırpmadan baktı.",
+    "Gözlüğünü takıp okumaya başladı."
+   ],
+   "a": 0,
+   "e": "\"Deniz gibi\" ifadesi gözlerin rengini denize benzetir."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 4,
+   "q": "\"Yazar, bu öyküsünde de çocukluğunun geçtiği kasabaya döner.\" cümlesinden hangisi çıkarılabilir?",
+   "s": [
+    "Yazarın başka öykülerinde de bu kasaba vardır.",
+    "Yazar kasabada hiç yaşamamıştır.",
+    "Bu yazarın ilk öyküsüdür.",
+    "Kasaba artık yoktur."
+   ],
+   "a": 0,
+   "e": "\"de\" bağlacı, aynı kasabanın yazarın başka öykülerinde de işlendiğini gösterir."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde \"küçümseme\" anlamı vardır?",
+   "s": [
+    "Bu kadarcık işi de yapamadın mı?",
+    "Bu işi çok iyi yaptın.",
+    "Bu işi yarın bitirelim.",
+    "Bu iş beklediğimden uzun sürdü."
+   ],
+   "a": 0,
+   "e": "\"Bu kadarcık\" ifadesi işin önemsizliğini vurgulayarak küçümseme bildirir."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 2,
+   "q": "\"Dili tutulmak\" deyiminin anlamı nedir?",
+   "s": [
+    "Şaşkınlık ya da heyecandan konuşamaz olmak",
+    "Çok konuşmak",
+    "Yabancı dil öğrenmek",
+    "Birini kırmak"
+   ],
+   "a": 0,
+   "e": "\"Dili tutulmak\", heyecan, korku ya da şaşkınlıktan konuşamamak anlamındadır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 4,
+   "q": "Aşağıdaki cümlelerin hangisinde \"ön yargı\" vardır?",
+   "s": [
+    "Bu yazarın kitabını okumadım ama sıkıcı olduğu belli.",
+    "Bu kitabı okudum ve sonunu beğenmedim.",
+    "Kitabın ilk baskısı geçen yıl çıktı.",
+    "Kitabı okumadan önce özetine baktım."
+   ],
+   "a": 0,
+   "e": "Kişi kitabı okumadan hakkında olumsuz bir yargıya varmıştır; bu ön yargıdır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde \"yakınma\" (şikâyet) anlamı vardır?",
+   "s": [
+    "Bu kalabalıkta bir türlü huzur bulamıyorum.",
+    "Yarın denize gideceğiz.",
+    "Bu şehir çok güzel bir yer.",
+    "Kalabalık yerlerde dikkatli olmalısın."
+   ],
+   "a": 0,
+   "e": "Konuşan, kalabalıktan duyduğu rahatsızlığı dile getirmektedir."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "\"Ağzı kulaklarına varmak\" deyimi hangi duyguyu anlatır?",
+   "s": [
+    "Çok sevinmek",
+    "Çok korkmak",
+    "Çok kızmak",
+    "Çok üzülmek"
+   ],
+   "a": 0,
+   "e": "Deyim, sevinçten yüzün gülmesi anlamındadır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 4,
+   "q": "Aşağıdaki cümlelerin hangisinde \"olasılık\" anlamı vardır?",
+   "s": [
+    "Yağmur yağarsa maç ertelenebilir.",
+    "Yağmur yağdığı için maç ertelendi.",
+    "Maç yarın saat beşte başlayacak.",
+    "Maç çok heyecanlı geçti."
+   ],
+   "a": 0,
+   "e": "\"-ebilir\" eki olasılık bildirir; cümle kesinlik taşımaz."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "Aşağıdaki cümlelerin hangisinde \"kişileştirme\" yapılmıştır?",
+   "s": [
+    "Rüzgâr pencerelerde ağlıyordu.",
+    "Rüzgâr sabaha kadar esti.",
+    "Rüzgâr yüzünden ağaçlar devrildi.",
+    "Rüzgârın hızı saatte 60 km'ye ulaştı."
+   ],
+   "a": 0,
+   "e": "Ağlamak insana özgü bir eylemdir; rüzgâra yüklenerek kişileştirme yapılmıştır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "\"Damlaya damlaya göl olur.\" atasözü hangi düşünceyi anlatır?",
+   "s": [
+    "Küçük birikimler zamanla büyük sonuçlar doğurur.",
+    "Su kaynakları korunmalıdır.",
+    "Aceleyle yapılan iş bozuk olur.",
+    "Yağmur toprağa bereket getirir."
+   ],
+   "a": 0,
+   "e": "Atasözü az az biriktirerek büyük bir birikime ulaşılabileceğini anlatır."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 4,
+   "q": "Aşağıdaki cümlelerin hangisinde birden fazla yargı vardır?",
+   "s": [
+    "Kapıyı açtı, içeri girdi ve ışığı yaktı.",
+    "Kapıyı açarak içeri girdi.",
+    "Açık kapıdan içeri girdi.",
+    "İçeri girmek için kapıyı açtı."
+   ],
+   "a": 0,
+   "e": "İlk cümlede üç çekimli fiil (açtı, girdi, yaktı) vardır; üç yargı bulunur."
+  },
+  {
+   "o": "KPSS.GY.ANLAM",
+   "d": 3,
+   "q": "\"Göz göre göre\" ikilemesi hangi cümlede doğru kullanılmıştır?",
+   "s": [
+    "Göz göre göre fırsatı kaçırdık.",
+    "Göz göre göre gözlüğünü taktı.",
+    "Göz göre göre doktora gitti.",
+    "Göz göre göre kitabı okudu."
+   ],
+   "a": 0,
+   "e": "\"Göz göre göre\", bile bile, apaçık olduğu hâlde anlamındadır."
   }
  ]
 }
