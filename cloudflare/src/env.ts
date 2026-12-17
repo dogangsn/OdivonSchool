@@ -2,10 +2,10 @@ export interface Env {
   ASSETS: Fetcher;
   FIREBASE_PROJECT_ID: string;
   APP_URL: string;
-  PAYTR_TEST_MODE?: string;
-  PAYTR_MERCHANT_ID?: string;
-  PAYTR_MERCHANT_KEY?: string;
-  PAYTR_MERCHANT_SALT?: string;
+  /** OdivonMainApi (PayTR mağazası orada); varsayılan https://mainapi.odivon.com. */
+  MAINAPI_URL?: string;
+  /** MainApi'nin SCHOOL_PAYMENT_KEY secret'ı ile aynı (32+ karakter). */
+  MAINAPI_SCHOOL_KEY?: string;
   /** Google service account key JSON (Firestore writes that rules forbid to clients). */
   FIREBASE_SERVICE_ACCOUNT?: string;
   /** Yönetim paneli adresi (Telegram bildirimindeki bağlantı). */

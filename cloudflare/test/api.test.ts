@@ -1,8 +1,7 @@
 // Uçtan uca: ID token doğrulama + PayTR başlat/bildirim akışı (fetch taklit edilir).
 // npm test: esbuild ile paketlenir ve node ile çalıştırılır.
 import { verifyIdToken } from '../src/auth';
-import { paytrCallback, paytrStart } from '../src/paytr';
-import { callbackHash } from '../../functions/src/paytrLogic';
+import { paytrResult, paytrStart } from '../src/paytr';
 import { bytesToB64url, strToB64url } from '../src/base64';
 import { generateKeyPairSync } from 'node:crypto';
 import assert from 'node:assert';
@@ -13,11 +12,16 @@ const { privateKey: saPem } = generateKeyPairSync('rsa', { modulusLength: 2048, 
 
 const docs: Record<string, any> = { 'users/u1': { fields: { email: { stringValue: 'a@b.com' }, subscriptionStatus: { stringValue: 'free' } }, updateTime: 't1' } };
 const commits: any[] = [];
+const tokenCalls: any[] = [];
+const KEY = 'k'.repeat(40);
 (globalThis as any).fetch = async (url: string, init: any = {}) => {
   url = String(url);
   if (url.includes('jwk')) return new Response(JSON.stringify({ keys: [jwk] }), { headers: { 'cache-control': 'max-age=100' } });
   if (url.includes('oauth2')) return Response.json({ access_token: 'AT', expires_in: 3600 });
-  if (url.includes('get-token')) return Response.json({ status: 'success', token: 'TOK' });
+  if (url.includes('/school-payments/paytr-token')) {
+    tokenCalls.push({ key: init.headers['x-odivon-school-key'], body: JSON.parse(init.body) });
+    return Response.json({ success: true, data: { token: 'TOK', testMode: true } });
+  }
   if (url.endsWith(':commit')) {
     const body = JSON.parse(init.body); commits.push(body);
     for (const w of body.writes) { const p = w.update.name.split('/documents/')[1]; docs[p] = { fields: { ...(docs[p]?.fields ?? {}), ...w.update.fields }, updateTime: 't' + commits.length }; }
@@ -40,33 +44,33 @@ assert.equal(await verifyIdToken(await token({ ...good, aud: 'x' }), 'p'), null)
 assert.equal(await verifyIdToken(await token({ ...good, exp: now-3600 }), 'p'), null);
 const t = await token(good); assert.equal(await verifyIdToken(t.slice(0,-4)+'AAAA', 'p'), null);
 
-const env: any = { FIREBASE_PROJECT_ID: 'p', APP_URL: 'https://x', PAYTR_MERCHANT_ID: 'M', PAYTR_MERCHANT_KEY: 'K', PAYTR_MERCHANT_SALT: 'S', FIREBASE_SERVICE_ACCOUNT: JSON.stringify({ client_email: 'sa@x', private_key: saPem }) };
+const env: any = { FIREBASE_PROJECT_ID: 'p', APP_URL: 'https://x', MAINAPI_URL: 'https://api', MAINAPI_SCHOOL_KEY: KEY, FIREBASE_SERVICE_ACCOUNT: JSON.stringify({ client_email: 'sa@x', private_key: saPem }) };
 const r: any = await paytrStart({ data: { plan: 'pro', period: 'monthly', phone: '05551112233' }, auth: { uid: 'u1' }, request: new Request('https://x', { headers: { 'CF-Connecting-IP': '1.2.3.4' } }) }, env);
 assert.equal(r.token, 'TOK');
+assert.equal(tokenCalls[0].key, KEY);
+assert.equal(tokenCalls[0].body.payment_amount, '9900');
+assert.equal(tokenCalls[0].body.merchant_ok_url, 'https://x/odeme/sonuc?durum=basarili');
 const oid = r.merchantOid;
 assert.equal(docs[`payments/${oid}`].fields.status.stringValue, 'pending');
-const send = (status: string, amt = '9900') => paytrCallback(new Request('https://x/api/paytrCallback', { method: 'POST', body: new URLSearchParams({ merchant_oid: oid, status, total_amount: amt, payment_amount: amt, hash: callbackHash({ merchant_oid: oid, status, total_amount: amt }, 'K', 'S') }) }), env);
+const result = (fields: Record<string, string>, key = KEY) => paytrResult(new Request('https://x/api/paytrResult', { method: 'POST', headers: { 'x-odivon-school-key': key }, body: new URLSearchParams(fields) }), env);
+const send = (status: string, amt = '9900') => result({ merchant_oid: oid, status, total_amount: amt, payment_amount: amt });
 const res = await send('success'); assert.equal(await res.text(), 'OK');
 const u = docs['users/u1'].fields;
 assert.equal(u.subscriptionStatus.stringValue, 'active'); assert.equal(u.subscriptionPlan.stringValue, 'pro'); assert.equal(u.email.stringValue, 'a@b.com');
 assert.equal(docs[`payments/${oid}`].fields.status.stringValue, 'success');
 const n = commits.length; assert.equal(await (await send('success')).text(), 'OK'); assert.equal(commits.length, n, 'idempotent');
-const bad = await paytrCallback(new Request('https://x', { method: 'POST', body: new URLSearchParams({ merchant_oid: oid, status: 'success', total_amount: '1', hash: 'x' }) }), env);
-assert.equal(bad.status, 400);
+const bad = await result({ merchant_oid: oid, status: 'success', total_amount: '1' }, 'x'.repeat(40));
+assert.equal(bad.status, 401);
 
 // Eksik veya sayısal olmayan tutar (geçerli hash ile bile) aboneliği açmamalı.
 docs['users/u2'] = { fields: { email: { stringValue: 'b@b.com' }, subscriptionStatus: { stringValue: 'free' } }, updateTime: 't1' };
 const r2: any = await paytrStart({ data: { plan: 'pro', period: 'monthly', phone: '05551112233' }, auth: { uid: 'u2' }, request: new Request('https://x', { headers: { 'CF-Connecting-IP': '1.2.3.4' } }) }, env);
-const badAmtRes = await paytrCallback(new Request('https://x/api/paytrCallback', {
-  method: 'POST',
-  body: new URLSearchParams({
+const badAmtRes = await result({
     merchant_oid: r2.merchantOid,
     status: 'success',
     total_amount: 'not-a-number',
     payment_amount: '9900',
-    hash: callbackHash({ merchant_oid: r2.merchantOid, status: 'success', total_amount: 'not-a-number' }, 'K', 'S'),
-  }),
-}), env);
+});
 assert.equal(await badAmtRes.text(), 'OK');
 assert.equal(docs[`payments/${r2.merchantOid}`].fields.status.stringValue, 'amount_mismatch');
 assert.equal(docs['users/u2'].fields.subscriptionStatus.stringValue, 'free');
@@ -79,15 +83,11 @@ const r3: any = await paytrStart({
   request: new Request('https://x', { headers: { 'CF-Connecting-IP': '1.2.3.4' } }),
 }, env);
 assert.equal(docs[`payments/${r3.merchantOid}`].fields.expectedKurus.integerValue, '63200');
-const okCouponRes = await paytrCallback(new Request('https://x/api/paytrCallback', {
-  method: 'POST',
-  body: new URLSearchParams({
+const okCouponRes = await result({
     merchant_oid: r3.merchantOid,
     status: 'success',
     total_amount: '63200',
-    hash: callbackHash({ merchant_oid: r3.merchantOid, status: 'success', total_amount: '63200' }, 'K', 'S'),
-  }),
-}), env);
+});
 assert.equal(await okCouponRes.text(), 'OK');
 assert.equal(docs['users/u2'].fields.subscriptionStatus.stringValue, 'active');
 

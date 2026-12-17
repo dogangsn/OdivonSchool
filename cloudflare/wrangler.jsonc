@@ -19,8 +19,8 @@
   "vars": {
     "FIREBASE_PROJECT_ID": "odivonschool",
     "APP_URL": "https://school.odivon.com",
-    // "1" while testing PayTR, "0" when taking real payments.
-    "PAYTR_TEST_MODE": "1",
+    // PayTR mağazası OdivonMainApi'de; TEST/CANLI orada (SCHOOL_PAYTR_MODE).
+    "MAINAPI_URL": "https://mainapi.odivon.com",
     "ADMIN_URL": "https://adminschool.odivon.com",
     // Doğrulama e-postasında görünen gönderen adı (adres: info@odivon.com, Hostinger Mail API).
     "MAIL_FROM_NAME": "Odivon"
@@ -32,8 +32,8 @@
     { "name": "EMAIL_LIMITER", "namespace_id": "1702", "simple": { "limit": 3, "period": 60 } },
     { "name": "TEACHER_LIMITER", "namespace_id": "1703", "simple": { "limit": 30, "period": 60 } }
   ],
-  // Secrets (wrangler secret put / CI): PAYTR_MERCHANT_ID, PAYTR_MERCHANT_KEY,
-  // PAYTR_MERCHANT_SALT, FIREBASE_SERVICE_ACCOUNT (service account JSON),
+  // Secrets (wrangler secret put / CI): MAINAPI_SCHOOL_KEY (= MainApi SCHOOL_PAYMENT_KEY),
+  // FIREBASE_SERVICE_ACCOUNT (service account JSON),
   // HOSTINGER_MAIL_API_TOKEN, HOSTINGER_MAILBOX_RESOURCE_ID (doğrulama e-postası, info@odivon.com).
   "observability": { "enabled": true }
 }

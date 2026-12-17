@@ -5,7 +5,7 @@
  */
 import type { Env } from './env';
 import { HttpsError, errorResponse, runCallable, type CallableHandler } from './callable';
-import { paytrCallback, paytrStart } from './paytr';
+import { paytrResult, paytrStart } from './paytr';
 import { kitapPdf } from './bookProxy';
 import { destekMesaj } from './support';
 import { dogrulamaMaili } from './verifyEmail';
@@ -27,7 +27,7 @@ export default {
     const name = url.pathname.slice(5).replace(/\/$/, '');
 
     if (name === 'health') return new Response('ok', { headers: { 'Cache-Control': 'no-store' } });
-    if (name === 'paytrCallback') return paytrCallback(request, env);
+    if (name === 'paytrResult') return paytrResult(request, env);
     if (name === 'kitapPdf') return kitapPdf(request);
 
     const handler = CALLABLES[name];

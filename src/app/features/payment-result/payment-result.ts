@@ -7,7 +7,7 @@ import { PLANS, effectivePlan, hasPremium } from '../../models/subscription';
 /**
  * PayTR sends the shopper here after the iframe (merchant_ok_url /
  * merchant_fail_url). The real result comes from PayTR's server call to
- * paytrCallback; "basarili" here only means the card step finished, so the
+ * paytrResult (via MainApi); "basarili" here only means the card step finished, so the
  * page waits for the live user doc to show the active subscription.
  */
 @Component({

@@ -1,14 +1,16 @@
 /**
- * PayTR iFrame API on the Worker (was functions/src/paytr.ts).
+ * PayTR iFrame API on the Worker. The PayTR store (merchant keys, TEST/CANLI)
+ * lives only in OdivonMainApi (mainapi.odivon.com); this Worker never sees the keys.
  *
- * POST /api/paytrStart     callable: signed-in user picks a plan; price comes
- *                          from the server table, payments/{merchantOid} is
- *                          written and a PayTR iframe token is returned.
- * POST /api/paytrCallback  PayTR "Bildirim URL": hash-verified, idempotent;
- *                          on success users/{uid} gets the subscription fields.
+ * POST /api/paytrStart   callable: signed-in user picks a plan; price comes from the
+ *                        server table, payments/{merchantOid} is written, MainApi
+ *                        (/api/v1/school-payments/paytr-token) returns the iframe token.
+ * POST /api/paytrResult  MainApi forwards PayTR's hash-verified notification here
+ *                        (header x-odivon-school-key); idempotent; on success
+ *                        users/{uid} gets the subscription fields. Answers "OK".
  *
- * Secrets: PAYTR_MERCHANT_ID / _KEY / _SALT (wrangler secret put or CI).
- * PAYTR_TEST_MODE var in wrangler.jsonc: '1' while testing, '0' when live.
+ * Secret MAINAPI_SCHOOL_KEY = MainApi's SCHOOL_PAYMENT_KEY. Var MAINAPI_URL.
+ * PayTR Bildirim URL stays MainApi's: https://mainapi.odivon.com/api/v1/payments/callback/paytr
  */
 import type { Env } from './env';
 import { HttpsError, type CallableRequest } from './callable';
@@ -16,7 +18,6 @@ import { Firestore, autoId } from './firestore';
 import {
   PRICES,
   basketFor,
-  callbackHash,
   evaluateCouponKurus,
   installmentFields,
   isPaidPlan,
@@ -26,29 +27,27 @@ import {
   normalizeCouponCode,
   priceKurus,
   safeEqual,
-  tokenHash,
   type CouponDoc,
 } from '../../functions/src/paytrLogic';
 
-const GET_TOKEN_URL = 'https://www.paytr.com/odeme/api/get-token';
+export const SCHOOL_KEY_HEADER = 'x-odivon-school-key';
 
 function cleanText(v: unknown, max: number): string {
   return typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, max) : '';
 }
 
-function merchant(env: Env) {
-  const id = env.PAYTR_MERCHANT_ID ?? '';
-  const key = env.PAYTR_MERCHANT_KEY ?? '';
-  const salt = env.PAYTR_MERCHANT_SALT ?? '';
-  return id && key && salt ? { id, key, salt } : null;
+function mainApi(env: Env) {
+  const url = (env.MAINAPI_URL || 'https://mainapi.odivon.com').replace(/\/+$/, '');
+  const key = env.MAINAPI_SCHOOL_KEY ?? '';
+  return key.length >= 32 ? { url, key } : null;
 }
 
 export async function paytrStart({ data, auth, request }: CallableRequest, env: Env) {
   const uid = auth?.uid;
   if (!uid) throw new HttpsError('unauthenticated', 'Ödeme için giriş yapmalısın.');
-  const m = merchant(env);
-  if (!m || !env.FIREBASE_SERVICE_ACCOUNT) {
-    throw new HttpsError('failed-precondition', 'PayTR mağaza bilgileri henüz girilmedi.');
+  const api = mainApi(env);
+  if (!api || !env.FIREBASE_SERVICE_ACCOUNT) {
+    throw new HttpsError('failed-precondition', 'Ödeme bağlantısı henüz ayarlanmadı (MAINAPI_SCHOOL_KEY).');
   }
 
   const { plan, period, phone, address, couponCode } = (data ?? {}) as Record<string, unknown>;
@@ -84,33 +83,23 @@ export async function paytrStart({ data, auth, request }: CallableRequest, env: 
 
   const ip = (request.headers.get('CF-Connecting-IP') ?? '127.0.0.1').replace(/^::ffff:/, '').slice(0, 39);
   const inst = installmentFields(period);
-  const fields = {
-    merchant_id: m.id,
-    user_ip: ip,
-    merchant_oid: makeMerchantOid(),
+  const merchantOid = makeMerchantOid();
+  const appUrl = env.APP_URL.replace(/\/$/, '');
+  const body = {
+    merchant_oid: merchantOid,
     email: email.slice(0, 100),
     payment_amount: String(finalKurus),
     user_basket: basketFor(plan, period, finalKurus / 100),
-    no_installment: inst.no_installment,
-    max_installment: inst.max_installment,
-    currency: 'TL',
-    test_mode: env.PAYTR_TEST_MODE === '0' ? '0' : '1',
-  };
-  const appUrl = env.APP_URL.replace(/\/$/, '');
-  const body = new URLSearchParams({
-    ...fields,
-    paytr_token: tokenHash(fields, m.key, m.salt),
-    debug_on: fields.test_mode,
+    ...inst,
+    user_ip: ip,
     user_name: (cleanText(user.displayName, 60) || email).slice(0, 60),
     user_address: cleanText(address, 400) || 'Türkiye',
     user_phone: phoneClean,
     merchant_ok_url: `${appUrl}/odeme/sonuc?durum=basarili`,
     merchant_fail_url: `${appUrl}/odeme/sonuc?durum=basarisiz`,
-    timeout_limit: '30',
-    lang: 'tr',
-  });
+  };
 
-  const payPath = `payments/${fields.merchant_oid}`;
+  const payPath = `payments/${merchantOid}`;
   const payment = {
     uid,
     email,
@@ -123,33 +112,47 @@ export async function paytrStart({ data, auth, request }: CallableRequest, env: 
     currency: 'TRY',
     provider: 'paytr',
     status: 'pending',
-    testMode: fields.test_mode === '1',
     createdAt: Date.now(),
   };
   await db.commit([{ set: payPath, data: payment }]);
 
-  const res = await fetch(GET_TOKEN_URL, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body,
-  });
-  const json = (await res.json().catch(() => ({}))) as { status?: string; token?: string; reason?: string };
-  if (json.status !== 'success' || !json.token) {
-    console.error('PayTR get-token failed', res.status, json.reason);
-    await db.commit([{ merge: payPath, data: { status: 'failed', failedReason: json.reason ?? 'token' } }]);
-    throw new HttpsError('unavailable', `Ödeme sayfası açılamadı: ${json.reason ?? 'PayTR yanıt vermedi'}`);
+  let res: Response | null = null;
+  try {
+    res = await fetch(`${api.url}/api/v1/school-payments/paytr-token`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', [SCHOOL_KEY_HEADER]: api.key },
+      body: JSON.stringify(body),
+    });
+  } catch (e) {
+    console.error('MainApi unreachable', e);
   }
-  return { token: json.token, merchantOid: fields.merchant_oid };
+  // MainApi wraps answers as { success, data } (errors: { success: false, error: { message } }).
+  const json = (res ? await res.json().catch(() => ({})) : {}) as {
+    data?: { token?: string; testMode?: boolean };
+    token?: string;
+    testMode?: boolean;
+    error?: { message?: string };
+  };
+  const out = json.data ?? json;
+  if (!res?.ok || !out.token) {
+    const reason = json.error?.message ?? (res ? `HTTP ${res.status}` : 'bağlantı yok');
+    console.error('MainApi paytr-token failed', reason);
+    await db.commit([{ merge: payPath, data: { status: 'failed', failedReason: reason.slice(0, 300) } }]);
+    throw new HttpsError('unavailable', `Ödeme sayfası açılamadı: ${reason}`);
+  }
+  await db.commit([{ merge: payPath, data: { testMode: out.testMode !== false } }]);
+  return { token: out.token, merchantOid };
 }
 
 function text(body: string, status = 200): Response {
   return new Response(body, { status, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }
 
-export async function paytrCallback(request: Request, env: Env): Promise<Response> {
+export async function paytrResult(request: Request, env: Env): Promise<Response> {
   if (request.method !== 'POST') return text('POST', 405);
-  const m = merchant(env);
-  if (!m) return text('PAYTR notification failed: not configured', 503);
+  const api = mainApi(env);
+  if (!api) return text('PAYTR result failed: not configured', 503);
+  if (!safeEqual(request.headers.get(SCHOOL_KEY_HEADER) ?? '', api.key)) return text('PAYTR result failed: bad key', 401);
 
   const form = await request.formData().catch(() => null);
   const b: Record<string, string> = {};
@@ -159,11 +162,7 @@ export async function paytrCallback(request: Request, env: Env): Promise<Respons
   const oid = b.merchant_oid ?? '';
   const status = b.status ?? '';
   const totalAmount = b.total_amount ?? '';
-  const expected = callbackHash({ merchant_oid: oid, status, total_amount: totalAmount }, m.key, m.salt);
-  if (!oid || !safeEqual(b.hash ?? '', expected)) {
-    console.warn('PayTR callback with bad hash', oid);
-    return text('PAYTR notification failed: bad hash', 400);
-  }
+  if (!/^OS\d{10,16}[A-Z0-9]{6}$/.test(oid)) return text('PAYTR result failed: bad order', 400);
 
   const db = new Firestore(env);
   const payPath = `payments/${oid}`;

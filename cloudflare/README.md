@@ -6,7 +6,7 @@ Tek bir Worker (`odivon-school`) hem siteyi hem küçük API'yi sunar:
 | --- | --- | --- |
 | `/*` | Angular build'i (`dist/odivon-school/browser`), SPA yönlendirmesi, `public/_headers` | Firebase Hosting |
 | `POST /api/paytrStart` | PayTR iframe token'ı (callable protokolü) | Cloud Function `paytrStart` |
-| `POST /api/paytrCallback` | PayTR Bildirim URL'si | Cloud Function `paytrCallback` |
+| `POST /api/paytrResult` | MainApi'nin ilettiği PayTR sonucu | Cloud Function `paytrCallback` |
 | `GET /api/kitapPdf?url=` | MEB PDF CORS vekili | Cloud Function `kitapPdf` |
 | `GET /api/health` | `ok` döner | – |
 
@@ -32,17 +32,22 @@ Statik dosya istekleri Worker kodunu çalıştırmaz (ücretsiz ve sınırsız).
 6. Firebase Hosting artık kullanılmıyor (2026-12-05); yalnızca kütüphane sayfa
    resimleri sitesi `odivon-kitap` orada duruyor.
 
-## Ödeme (PayTR) için secret'lar
+## Ödeme (PayTR): mağaza OdivonMainApi'de
+
+PayTR anahtarları ve TEST/CANLI modu yalnızca OdivonMainApi'de (mainapi.odivon.com) durur.
+`/api/paytrStart` fiyatı ve `payments/{oid}` kaydını burada yapar, iframe token'ını
+MainApi'den (`POST /api/v1/school-payments/paytr-token`) alır. PayTR bildirimi MainApi'ye
+gelir (`/api/v1/payments/callback/paytr`); MainApi hash'i doğrular ve School siparişlerini
+(`OS…` merchant_oid) `https://school.odivon.com/api/paytrResult` adresine iletir.
 
 Worker → Settings → Variables and Secrets (veya `npx wrangler secret put AD`):
 
-- `PAYTR_MERCHANT_ID`, `PAYTR_MERCHANT_KEY`, `PAYTR_MERCHANT_SALT` (PayTR paneli → Bilgi)
+- `MAINAPI_SCHOOL_KEY`: MainApi'deki `SCHOOL_PAYMENT_KEY` secret'ı ile aynı, en az 32 karakter.
 - `FIREBASE_SERVICE_ACCOUNT`: Google Cloud konsolu → IAM → Service Accounts →
   odivonschool projesinde "Cloud Datastore User" rolü olan bir hesap → Keys → JSON
   anahtarı; dosyanın tamamı secret değeri olur.
 
-PayTR paneli → Bildirim URL: `https://school.odivon.com/api/paytrCallback`.
-Test bitince `wrangler.jsonc` içinde `PAYTR_TEST_MODE` değerini `"0"` yapın.
+Canlıya geçiş MainApi `wrangler.jsonc` içinde `SCHOOL_PAYTR_MODE: "live"`.
 
 ## Canlı destek (sohbet balonu)
 
