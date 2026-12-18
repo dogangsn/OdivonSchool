@@ -14,6 +14,8 @@ export interface Classroom {
   archived?: boolean;
   /** Okul öncesi (anaokulu / ana sınıfı) class; grade stays 0. */
   preschool?: boolean;
+  /** Düello 2.0: öğrenciler yalnız sınıf arkadaşlarıyla arkadaş olabilir. */
+  friendsClassOnly?: boolean;
 }
 
 /** classes/{classId}/members/{uid} */
@@ -186,6 +188,8 @@ export interface ClassProgress {
   topics: Record<string, TopicStat>;
   /** Kazanım totals from pool questions, keyed by outcomeKey(code). */
   outcomes?: Record<string, { code: string; correct: number; total: number }>;
+  /** Düello 2.0 sayaçları (sunucu yazar, cloudflare/src/duel/results.ts). */
+  duel?: { played: number; wins: number; answered: number; correct: number };
 }
 
 /** A finished game or test, reduced to what the teacher tracks. */

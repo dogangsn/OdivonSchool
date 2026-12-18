@@ -139,6 +139,11 @@ const BADGE_RULES: BadgeRule[] = [
     description: 'Bir 3B Macera oyununu hiç hata yapmadan bitirdin',
     earned: (c) => c.outcome.gameType === 'adventure' && c.outcome.total > 0 && c.outcome.correct === c.outcome.total,
   },
+  // Düello 2.0 rozetleri: sunucu verir (cloudflare/src/duel/results.ts), burada sadece tanım.
+  { id: 'duello-ilk', emoji: '⚔️', title: 'İlk Düello', description: 'İlk canlı düellonu oynadın', earned: () => false },
+  { id: 'duello-seri-5', emoji: '🔥', title: 'Düello Serisi', description: 'Üst üste 5 düello kazandın', earned: () => false },
+  { id: 'duello-kapis-ustasi', emoji: '⚡', title: 'Kapış Ustası', description: 'Bir Kapış maçında 8 soruyu ilk sen bildin', earned: () => false },
+  { id: 'duello-25-galibiyet', emoji: '🏆', title: 'Düello Şampiyonu', description: '25 düello kazandın', earned: () => false },
   // Davet rozetleri: oyunla değil, arkadaş davetiyle sunucu verir (cloudflare/src/referral.ts).
   { id: 'davetci', emoji: '💌', title: 'Davetçi', description: 'İlk arkadaşın davetinle üye oldu', earned: () => false },
   { id: 'elci', emoji: '🤝', title: 'Odivon Elçisi', description: '5 arkadaşın davetinle üye oldu', earned: () => false },

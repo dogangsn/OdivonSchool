@@ -23,6 +23,7 @@ export const SOURCE_LABELS: Record<WrongSource, string> = {
   ders: 'Mini ders',
   odev: 'Ödev',
   sinav: 'Sınav',
+  duello: 'Düello',
 };
 
 export type RadarFilter = 'all' | 'open' | 'notYet' | 'understood';

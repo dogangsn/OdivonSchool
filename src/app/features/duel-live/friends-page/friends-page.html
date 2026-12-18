@@ -1,0 +1,103 @@
+<div class="fp container animate-fade-in">
+  <a routerLink="/duello" class="fp-back">← Düello</a>
+  <h1>👫 Arkadaşlarım</h1>
+  <p class="fp-sub">Arkadaşlarını düelloya tek dokunuşla çağır. Burada mesajlaşma yok, sadece adın ve avatarın görünür.</p>
+
+  @if (message(); as m) {
+    <p class="fp-msg" [class.ok]="m.ok">{{ m.text }}</p>
+  }
+
+  <div class="fp-grid">
+    <section class="card fp-code">
+      <h2>Senin arkadaş kodun</h2>
+      @if (myCode(); as c) {
+        <button type="button" class="fp-code-big" (click)="copyCode()" title="Kopyala">{{ c }}</button>
+        <p class="fp-muted">{{ copied() ? '✓ Kopyalandı' : 'Bu kodu sadece tanıdığın arkadaşlarına ver.' }}</p>
+      } @else {
+        <p class="fp-muted">Kod hazırlanıyor…</p>
+      }
+    </section>
+
+    <section class="card">
+      <h2>Kodla arkadaş ekle</h2>
+      <form class="fp-row" (ngSubmit)="addByCode()">
+        <input name="code" [ngModel]="codeInput()" (ngModelChange)="codeInput.set($event)" placeholder="ODI-7K3P" maxlength="9" autocomplete="off" aria-label="Arkadaş kodu" />
+        <button type="submit" class="btn primary" [disabled]="busy() === 'code'">Ekle</button>
+      </form>
+    </section>
+  </div>
+
+  @if (incoming().length) {
+    <section class="card fp-requests">
+      <h2>📩 Gelen istekler</h2>
+      <ul class="fp-list">
+        @for (r of incoming(); track r.id) {
+          <li>
+            <app-avatar [choice]="r.fromAvatar" [trusted]="true" [size]="34" />
+            <span class="fp-name">{{ r.fromName }}</span>
+            <button type="button" class="btn primary sm" [disabled]="!!busy()" (click)="respond(r.from, true)">Kabul et</button>
+            <button type="button" class="btn outline sm" [disabled]="!!busy()" (click)="respond(r.from, false)">Reddet</button>
+          </li>
+        }
+      </ul>
+    </section>
+  }
+
+  <section class="card">
+    <h2>Arkadaşlar ({{ friends().length }})</h2>
+    <ul class="fp-list">
+      @for (f of friends(); track f.uid) {
+        <li>
+          <app-avatar [choice]="f.avatar" [trusted]="true" [size]="34" />
+          <span class="fp-name">{{ f.name }}<small>{{ record(f) }}</small></span>
+          <button type="button" class="fp-link" [disabled]="!!busy()" (click)="remove(f, false)">Çıkar</button>
+          <button type="button" class="fp-link danger" [disabled]="!!busy()" (click)="remove(f, true)">Engelle</button>
+        </li>
+      } @empty {
+        <li class="fp-muted">Henüz arkadaşın yok. Kodunu paylaş ya da sınıf arkadaşlarını ekle.</li>
+      }
+    </ul>
+    @if (friends().length) {
+      <a routerLink="/duello" class="btn primary">⚔️ Düello kur ve çağır</a>
+    }
+  </section>
+
+  @if (outgoing().length) {
+    <section class="card">
+      <h2>Bekleyen isteklerin</h2>
+      <ul class="fp-list">
+        @for (r of outgoing(); track r.id) {
+          <li><span class="fp-name">{{ r.toName }}<small>cevap bekleniyor</small></span></li>
+        }
+      </ul>
+    </section>
+  }
+
+  @if (addableClassmates().length) {
+    <section class="card">
+      <h2>🏫 Sınıf arkadaşların</h2>
+      <ul class="fp-list">
+        @for (c of addableClassmates(); track c.uid) {
+          <li>
+            <span class="fp-name">{{ c.name }}<small>{{ c.className }}</small></span>
+            <button type="button" class="btn outline sm" [disabled]="!!busy()" (click)="addClassmate(c)">Arkadaş ekle</button>
+          </li>
+        }
+      </ul>
+    </section>
+  }
+
+  @if (blocks().length) {
+    <section class="card">
+      <h2>Engellenenler</h2>
+      <ul class="fp-list">
+        @for (b of blocks(); track b.uid) {
+          <li>
+            <span class="fp-name">Engellenen kişi</span>
+            <button type="button" class="fp-link" [disabled]="!!busy()" (click)="unblock(b.uid)">Engeli kaldır</button>
+          </li>
+        }
+      </ul>
+    </section>
+  }
+</div>

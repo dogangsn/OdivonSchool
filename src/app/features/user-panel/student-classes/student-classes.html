@@ -6,7 +6,7 @@
     </div>
     <div class="sc-head-actions">
       @if (classes().length > 0 && canDuel()) {
-        <a class="btn sm duel" routerLink="/duello/yeni">⚔️ Arkadaşına meydan oku</a>
+        <a class="btn sm duel" routerLink="/duello">⚔️ Arkadaşına meydan oku</a>
       }
       @if (classes().length > 0 && !showJoin()) {
         <button type="button" class="btn sm outline" (click)="showJoin.set(true)">+ Sınıfa katıl</button>

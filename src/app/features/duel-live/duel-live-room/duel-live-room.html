@@ -1,0 +1,269 @@
+<div class="lv-stage">
+  <div class="lv-wrap dl">
+    <div class="lv-top">
+      <a routerLink="/duello">← Düello</a>
+      @if (room(); as r) {
+        <span class="lv-badge" [class.live]="r.phase === 'question'">⚔️ {{ r.config.title }}</span>
+      }
+      <span class="dl-net" [attr.data-q]="quality()" [title]="'Bağlantı: ' + (conn?.rtt() ?? 0) + ' ms'">
+        @switch (status()) {
+          @case ('open') { ● {{ conn?.rtt() ?? 0 }} ms }
+          @case ('reconnecting') { ↻ yeniden bağlanıyor }
+          @case ('connecting') { … bağlanıyor }
+          @default { ○ bağlı değil }
+        }
+      </span>
+    </div>
+
+    @if (!code) {
+      <div class="lv-panel lv-center">
+        <span class="lv-big-emoji">🔑</span>
+        <h2>Bu kod geçerli değil</h2>
+        <a class="lv-btn" routerLink="/duello">Düello sayfasına dön</a>
+      </div>
+    } @else if (error(); as e) {
+      @if (!room() || e.code === 'not-found' || e.code === 'auth' || e.code === 'full' || e.code === 'started') {
+        <div class="lv-panel lv-center">
+          <span class="lv-big-emoji">{{ e.code === 'full' ? '🚪' : e.code === 'started' ? '⏱️' : '🔍' }}</span>
+          <h2>{{ e.message }}</h2>
+          <a class="lv-btn" routerLink="/duello">Yeni düello kur</a>
+        </div>
+      } @else {
+        <p class="dl-error">{{ e.message }}</p>
+      }
+    }
+
+    @if (localError()) { <p class="dl-error">{{ localError() }}</p> }
+
+    @if (room(); as r) {
+      @switch (r.phase) {
+        <!-- ===================== LOBİ ===================== -->
+        @case ('lobby') {
+          <div class="dl-lobby">
+            <div class="lv-panel lv-center dl-code-panel">
+              <p class="dl-label">Oda kodu</p>
+              <div class="dl-code" aria-label="Oda kodu">
+                @for (ch of code.split(''); track $index) { <span>{{ ch }}</span> }
+              </div>
+              <p class="dl-sub">{{ r.config.levelLabel }} · {{ r.total }} soru · {{ r.config.secPerQ }} sn ·
+                {{ r.config.mode === 'kapis' ? '⚡ İlk bilen alır' : '🙋 Herkes cevaplar' }}</p>
+              <div class="dl-share">
+                <button type="button" class="lv-btn ghost" (click)="copyLink()">{{ copied() ? '✓ Kopyalandı' : '🔗 Linki kopyala' }}</button>
+                <a class="lv-btn wa" [href]="whatsapp()" target="_blank" rel="noopener">WhatsApp</a>
+              </div>
+
+              @if (isHost()) {
+                <button type="button" class="lv-btn big" [disabled]="connectedCount() < 2" (click)="start()">
+                  {{ connectedCount() < 2 ? 'Rakip bekleniyor…' : '▶ Başlat' }}
+                </button>
+              } @else {
+                <p class="dl-wait"><span class="bounce">⏳</span> {{ nameOf(r.hostUid) || 'Odayı kuran' }} başlatınca soru gelecek…</p>
+              }
+            </div>
+
+            <div class="dl-side">
+              <div class="lv-panel">
+                <h3>Oyuncular {{ r.players.length }}/{{ r.config.maxPlayers }}</h3>
+                <ul class="dl-players">
+                  @for (p of r.players; track p.uid) {
+                    <li>
+                      <app-avatar [choice]="p.avatar" [trusted]="true" [size]="34" />
+                      <span class="dl-pname">{{ p.name }}{{ p.uid === myUid() ? ' (sen)' : '' }}{{ p.uid === r.hostUid ? ' 👑' : '' }}
+                        @if (p.limitReached) { <small class="dl-warn">bugünkü ücretsiz hakkı bitti</small> }
+                        @if (r.config.grade && p.grade && p.grade !== r.config.grade) {
+                          <small class="dl-warn">{{ p.grade }}. sınıf (sorular {{ r.config.grade }}. sınıf)</small>
+                        }
+                      </span>
+                      @if (isHost() && p.uid !== myUid()) {
+                        <button type="button" class="dl-x" (click)="kick(p.uid)" title="Odadan çıkar">✕</button>
+                      }
+                    </li>
+                  } @empty {
+                    <li class="dl-muted">Henüz kimse yok.</li>
+                  }
+                </ul>
+              </div>
+
+              @if (inviteTargets().length) {
+                <div class="lv-panel">
+                  <h3>Çağır</h3>
+                  <ul class="dl-invite">
+                    @for (t of inviteTargets(); track t.uid) {
+                      <li>
+                        <span>{{ t.name }} <small>{{ t.note }}</small></span>
+                        @switch (invited()[t.uid]) {
+                          @case ('sent') { <span class="dl-sent">✓ Çağrıldı</span> }
+                          @case ('sending') { <span class="dl-sent">…</span> }
+                          @default { <button type="button" class="lv-btn ghost sm" (click)="invite(t)">Çağır</button> }
+                        }
+                      </li>
+                    }
+                  </ul>
+                </div>
+              } @else {
+                <p class="dl-muted dl-tip">İpucu: <a routerLink="/arkadaslar">arkadaş ekle</a>, sonraki düellolarda buradan tek dokunuşla çağır.</p>
+              }
+
+              <button type="button" class="lv-btn ghost" (click)="leave()">{{ isHost() ? 'Odayı kapat' : 'Odadan çık' }}</button>
+            </div>
+          </div>
+        }
+
+        <!-- ===================== SORU + AÇIKLAMA ===================== -->
+        @case ('question') {
+          <ng-container *ngTemplateOutlet="play" />
+        }
+        @case ('reveal') {
+          <ng-container *ngTemplateOutlet="play" />
+        }
+
+        <!-- ===================== SONUÇ ===================== -->
+        @case ('finished') {
+          <div class="lv-panel lv-center dl-result">
+            @let top = ranking()[0];
+            @if (myRank(); as m) {
+              <span class="lv-big-emoji">{{ m.place === 1 ? (ranking()[1]?.place === 1 ? '🤝' : '🏆') : '💪' }}</span>
+              <h2>
+                @if (m.place === 1 && ranking()[1]?.place === 1) { Berabere! }
+                @else if (m.place === 1) { Kazandın! }
+                @else { {{ top?.name }} kazandı }
+              </h2>
+            } @else {
+              <span class="lv-big-emoji">🏆</span>
+              <h2>{{ top?.name }} kazandı!</h2>
+            }
+            @if (r.forfeit) { <p class="dl-muted">Rakip ayrıldığı için maç hükmen bitti.</p> }
+            @if (reward(); as rw) {
+              <p class="dl-gain">+{{ rw.xpGained }} XP @if (rw.streakDays > 1) { · 🔥 {{ rw.streakDays }} gün seri }</p>
+            }
+            @if (myBadges().length) {
+              <div class="dl-badges">
+                @for (b of myBadges(); track b!.id) {
+                  <span class="dl-badge-new">{{ b!.emoji }} <b>{{ b!.title }}</b> rozeti kazandın!</span>
+                }
+              </div>
+            }
+
+            <ol class="lv-board dl-board">
+              @for (p of ranking(); track p.uid) {
+                <li [class.me]="p.uid === myUid()">
+                  <span class="lv-rank">{{ medal(p.place) }}</span>
+                  <app-avatar [choice]="p.avatar" [trusted]="true" [size]="30" />
+                  <span class="lv-name">{{ p.name }}{{ p.uid === myUid() ? ' (sen)' : '' }}
+                    <small>{{ p.correct }} doğru{{ p.left ? ' · ayrıldı' : '' }}{{ p.tabAway ? ' · ' + p.tabAway + ' kez sekme değiştirdi' : '' }}</small>
+                  </span>
+                  <span class="lv-score">{{ p.score }}</span>
+                </li>
+              }
+            </ol>
+
+            <div class="dl-actions">
+              @if (isHost()) {
+                <button type="button" class="lv-btn big" (click)="rematch()">🔁 Rövanş</button>
+              } @else {
+                <p class="dl-muted">Odayı kuran rövanş isterse buradan devam edersiniz.</p>
+              }
+              <a class="lv-btn ghost" routerLink="/duello">Yeni düello</a>
+            </div>
+            <ng-container *ngTemplateOutlet="reactions" />
+          </div>
+        }
+
+        @case ('closed') {
+          <div class="lv-panel lv-center">
+            <span class="lv-big-emoji">🚪</span>
+            <h2>{{ r.message || 'Oda kapandı.' }}</h2>
+            <a class="lv-btn" routerLink="/duello">Yeni düello kur</a>
+          </div>
+        }
+      }
+    } @else if (!error() && code) {
+      <div class="lv-panel lv-center"><span class="lv-big-emoji bounce">⚔️</span><p>Odaya bağlanıyor…</p></div>
+    }
+
+    <div class="dl-floating" aria-hidden="true">
+      @for (f of floating(); track f.id) {
+        <span class="dl-float" [style.left.%]="(f.id * 37) % 80 + 10">{{ reactionsList[f.e] }}<small>{{ nameOf(f.uid) }}</small></span>
+      }
+    </div>
+  </div>
+</div>
+
+<ng-template #play>
+  @if (room(); as r) {
+    <div class="dl-score">
+      @for (p of players(); track p.uid) {
+        <div class="dl-chip" [class.me]="p.uid === myUid()" [class.won]="reveal()?.winnerUid === p.uid" [class.off]="p.left || !p.connected">
+          <app-avatar [choice]="p.avatar" [trusted]="true" [size]="28" />
+          <span class="dl-chip-main">
+            <b>{{ p.name }}</b>
+            <small>{{ playerState(p) }}</small>
+          </span>
+          <span class="dl-chip-score">{{ p.score }}</span>
+          @if (r.phase === 'reveal' && pointsOf(p.uid)) { <span class="dl-plus">+{{ pointsOf(p.uid) }}</span> }
+        </div>
+      }
+    </div>
+
+    @if (r.phase === 'question' && !showing()) {
+      <div class="lv-panel lv-center dl-count">
+        <p>{{ r.question?.golden ? '🌟 Altın soru! Berabere kaldınız' : 'Soru ' + (r.qIndex + 1) + ' / ' + r.total }}</p>
+        <span class="dl-count-n">{{ countdown() || '!' }}</span>
+      </div>
+    } @else if (r.question; as q) {
+      <div class="dl-play">
+        <div class="dl-q-head">
+          <span class="lv-badge" [class.gold]="q.golden">{{ q.golden ? '🌟 Altın soru' : 'Soru ' + (q.index + 1) + ' / ' + r.total }}</span>
+          @if (r.phase === 'question') {
+            <div class="lv-timer" [class.low]="timeLeft() <= 5" [style.--p]="timerPct()">{{ timeLeft() }}</div>
+          }
+        </div>
+        <h2 class="lv-prompt">{{ q.prompt }}</h2>
+        <div class="lv-options">
+          @for (o of q.options; track $index) {
+            <button type="button" class="lv-opt" [class.right]="optionClass($index)['right']"
+              [class.dim]="optionClass($index)['dim']" [class.picked]="optionClass($index)['picked']"
+              [class.wrong]="optionClass($index)['wrong']" [disabled]="!canAnswer()" (click)="choose($index)">
+              <span class="lv-shape">{{ shapes[$index] }}</span>{{ o }}
+            </button>
+          }
+        </div>
+
+        @if (r.phase === 'question') {
+          @if (spectator()) {
+            <p class="dl-flash">👀 Öğrenciler cevaplıyor…</p>
+          } @else if (mine(); as m) {
+            <p class="dl-flash" [class.good]="m.correct">
+              {{ m.correct ? '✅ Doğru! Rakiplerden önce mi geldin?' : (r.config.mode === 'kapis' ? '🔒 Yanlış, bu soruda kilitlendin.' : '❌ Yanlış. Sonuç birazdan…') }}
+            </p>
+          }
+        } @else if (reveal(); as rv) {
+          <div class="dl-reveal" [class.mine]="rv.winnerUid === myUid()">
+            @if (r.config.mode === 'kapis') {
+              @if (winner(); as w) {
+                <b>⚡ {{ w.uid === myUid() ? 'Sen kaptın!' : w.name + ' kaptı!' }}</b> {{ seconds(rv.winnerMs) }} sn
+              } @else {
+                <b>😶 Kimse bilemedi</b>
+              }
+            } @else {
+              <b>{{ myReveal()?.correct ? '✅ Doğru bildin' : myReveal() ? '❌ Bu sefer olmadı' : '⏱️ Süre doldu' }}</b>
+              @if (myReveal()?.points) { · +{{ myReveal()?.points }} puan }
+            }
+            @if (rv.explanation) { <p class="dl-expl">💡 {{ rv.explanation }}</p> }
+          </div>
+        }
+      </div>
+      <ng-container *ngTemplateOutlet="reactions" />
+    }
+  }
+</ng-template>
+
+<ng-template #reactions>
+  @if (amPlayer()) {
+    <div class="dl-react" role="group" aria-label="Tepki gönder">
+      @for (e of reactionsList; track $index) {
+        <button type="button" (click)="react($index)" [attr.aria-label]="'Tepki ' + e">{{ e }}</button>
+      }
+    </div>
+  }
+</ng-template>

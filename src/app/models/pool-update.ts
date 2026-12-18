@@ -11,4 +11,6 @@ export interface PoolUpdate {
   topic: string;
   count: number;
   createdAt: number;
+  /** Tarayıcı bildirimi: 'pending' → Worker gönderir → 'done'. */
+  pushStatus?: 'pending' | 'sending' | 'done';
 }

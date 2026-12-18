@@ -436,9 +436,24 @@ export const routes: Routes = [
     loadComponent: () => import('./features/review/smart-review/smart-review').then(m => m.SmartReview),
   },
   {
-    path: 'duello/yeni',
+    path: 'duello',
     canActivate: [authGuard],
-    loadComponent: () => import('./features/duel/duel-create/duel-create').then(m => m.DuelCreate),
+    title: 'Düello',
+    loadComponent: () => import('./features/duel-live/duel-hub/duel-hub').then(m => m.DuelHub),
+  },
+  // Eski (sınıf içi, link ile) düello kurma sayfası yeni merkeze yönlenir; açık eski düellolar aşağıdaki rotada sürer.
+  { path: 'duello/yeni', redirectTo: 'duello' },
+  {
+    path: 'duello/:code',
+    canActivate: [authGuard],
+    title: 'Canlı düello',
+    loadComponent: () => import('./features/duel-live/duel-live-room/duel-live-room').then(m => m.DuelLiveRoom),
+  },
+  {
+    path: 'arkadaslar',
+    canActivate: [authGuard],
+    title: 'Arkadaşlarım',
+    loadComponent: () => import('./features/duel-live/friends-page/friends-page').then(m => m.FriendsPage),
   },
   {
     path: 'duello/:classId/:duelId',

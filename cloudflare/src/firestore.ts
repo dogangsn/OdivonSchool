@@ -67,7 +67,46 @@ export type Write =
   /** Full replace (set without merge). */
   | { set: string; data: Record<string, unknown>; ifUpdateTime?: string | null }
   /** Only the given top-level fields (set with merge / update). */
-  | { merge: string; data: Record<string, unknown>; ifUpdateTime?: string | null; mustExist?: boolean };
+  | { merge: string; data: Record<string, unknown>; ifUpdateTime?: string | null; mustExist?: boolean; transforms?: Transform[] }
+  /** Delete (no error when the doc is already gone). */
+  | { remove: string };
+
+/** Server-side field transforms (applied after the write's data). */
+export type Transform =
+  | { field: string; increment: number }
+  | { field: string; arrayUnion: unknown[] }
+  | { field: string; serverTime: true };
+
+export interface QueryFilter {
+  field: string;
+  op: 'EQUAL' | 'GREATER_THAN_OR_EQUAL' | 'LESS_THAN' | 'IN' | 'ARRAY_CONTAINS';
+  value: unknown;
+}
+
+export interface FindDoc {
+  id: string;
+  path: string;
+  data: Record<string, any>;
+}
+
+export interface QueryDoc {
+  /** Path under /documents, e.g. users/u1/fcmTokens/abc. */
+  path: string;
+  data: Record<string, any>;
+  updateTime: string;
+}
+
+export interface QueryOptions {
+  /** Search every collection with this id (collection group query). */
+  allDescendants?: boolean;
+  /** Equality filters (field == value), combined with AND. */
+  where?: [string, unknown][];
+  limit?: number;
+  /** Only these fields (fewer bytes; still one read per document). */
+  select?: string[];
+  /** Continue after this document path (ordering is by document name). */
+  startAfter?: string;
+}
 
 /** Random 20-char id, like Firestore's auto ids. */
 export function autoId(): string {
@@ -106,11 +145,20 @@ export class Firestore {
   async commit(writes: Write[]): Promise<boolean> {
     const body = {
       writes: writes.map((w) => {
+        if ('remove' in w) return { delete: `${this.root}/${w.remove}` };
         const docPath = 'set' in w ? w.set : w.merge;
         const out: Record<string, unknown> = {
           update: { name: `${this.root}/${docPath}`, fields: toFields(w.data) },
         };
         if ('merge' in w) out.updateMask = { fieldPaths: Object.keys(w.data).map(quoteField) };
+        if ('merge' in w && w.transforms?.length) {
+          out.updateTransforms = w.transforms.map((t) => {
+            const fieldPath = t.field.split('.').map(quoteField).join('.');
+            if ('increment' in t) return { fieldPath, increment: toValue(t.increment) };
+            if ('arrayUnion' in t) return { fieldPath, appendMissingElements: { values: t.arrayUnion.map(toValue) } };
+            return { fieldPath, setToServerValue: 'REQUEST_TIME' };
+          });
+        }
         if (w.ifUpdateTime) out.currentDocument = { updateTime: w.ifUpdateTime };
         else if (w.ifUpdateTime === null) out.currentDocument = { exists: false };
         else if ('merge' in w && w.mustExist) out.currentDocument = { exists: true };
@@ -123,6 +171,78 @@ export class Firestore {
     if (res.status === 409 || /FAILED_PRECONDITION|ABORTED/.test(text)) return false;
     throw new Error(`Firestore commit: ${res.status} ${text}`);
   }
+
+  /** Runs a structured query (each returned document counts as one read). */
+  async find(o: FindOptions): Promise<FindDoc[]> {
+    const parent = o.parent ? `${this.root}/${o.parent}` : this.root;
+    const filters = (o.where ?? []).map((f) => ({
+      fieldFilter: { field: { fieldPath: f.field }, op: f.op, value: toValue(f.value) },
+    }));
+    const structuredQuery: Record<string, unknown> = { from: [{ collectionId: o.collection }] };
+    if (filters.length === 1) structuredQuery.where = filters[0];
+    else if (filters.length > 1) structuredQuery.where = { compositeFilter: { op: 'AND', filters } };
+    if (o.orderBy?.length) {
+      structuredQuery.orderBy = o.orderBy.map((x) => ({ field: { fieldPath: x.field }, direction: x.direction ?? 'ASCENDING' }));
+    }
+    if (o.startAtId) {
+      structuredQuery.orderBy = [{ field: { fieldPath: '__name__' }, direction: 'ASCENDING' }];
+      structuredQuery.startAt = { values: [{ referenceValue: `${parent}/${o.collection}/${o.startAtId}` }], before: true };
+    }
+    if (o.limit) structuredQuery.limit = o.limit;
+    const res: Response = await this.call(`${parent}:runQuery`, { method: 'POST', body: JSON.stringify({ structuredQuery }) });
+    if (!res.ok) throw new Error(`Firestore query ${o.collection}: ${res.status} ${await res.text()}`);
+    const rows = (await res.json()) as { document?: { name: string; fields?: Record<string, any> } }[];
+    return rows
+      .filter((r) => r.document)
+      .map((r) => {
+        const name = r.document!.name;
+        const path = name.split('/documents/')[1] ?? name;
+        return { id: path.split('/').pop()!, path, data: fromFields(r.document!.fields ?? {}) };
+      });
+  }
+
+  /**
+   * Structured query on a collection (or collection group). Results come in
+   * document-name order, so `startAfter` pages through a large set.
+   */
+  async query(collectionId: string, opts: QueryOptions = {}): Promise<QueryDoc[]> {
+    const structuredQuery: Record<string, unknown> = {
+      from: [{ collectionId, allDescendants: !!opts.allDescendants }],
+      orderBy: [{ field: { fieldPath: '__name__' }, direction: 'ASCENDING' }],
+    };
+    const filters = (opts.where ?? []).map(([field, value]) => ({
+      fieldFilter: { field: { fieldPath: quoteField(field) }, op: 'EQUAL', value: toValue(value) },
+    }));
+    if (filters.length === 1) structuredQuery.where = filters[0];
+    else if (filters.length > 1) structuredQuery.where = { compositeFilter: { op: 'AND', filters } };
+    if (opts.select) structuredQuery.select = { fields: opts.select.map((f) => ({ fieldPath: quoteField(f) })) };
+    if (opts.limit) structuredQuery.limit = opts.limit;
+    if (opts.startAfter) {
+      structuredQuery.startAt = { values: [{ referenceValue: `${this.root}/${opts.startAfter}` }], before: false };
+    }
+    const res = await this.call(`${this.root}:runQuery`, { method: 'POST', body: JSON.stringify({ structuredQuery }) });
+    if (!res.ok) throw new Error(`Firestore query ${collectionId}: ${res.status} ${await res.text()}`);
+    const rows = (await res.json()) as { document?: { name: string; fields?: Record<string, any>; updateTime: string } }[];
+    const prefix = `${this.root}/`;
+    return rows
+      .filter((r) => r.document)
+      .map((r) => ({
+        path: r.document!.name.startsWith(prefix) ? r.document!.name.slice(prefix.length) : r.document!.name,
+        data: fromFields(r.document!.fields ?? {}),
+        updateTime: r.document!.updateTime,
+      }));
+  }
+}
+
+export interface FindOptions {
+  /** Parent document path for a subcollection query ('' = root). */
+  parent?: string;
+  collection: string;
+  where?: QueryFilter[];
+  orderBy?: { field: string; direction?: 'ASCENDING' | 'DESCENDING' }[];
+  /** Start at this document id (with orderBy __name__). */
+  startAtId?: string;
+  limit?: number;
 }
 
 /** Field paths with characters outside [A-Za-z_0-9] must be back-quoted. */

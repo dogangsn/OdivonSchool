@@ -12,6 +12,7 @@
  *                                                 soruları Firestore'a yaz (onaylı), dosyadan silinen banka sorularını kaldır.
  *   node scripts/soru-bankasi.js --seed --dry-run Ne yazılacağını göster, yazma.
  *   node scripts/soru-bankasi.js --seed --draft   Yeni soruları onaylı değil taslak olarak yaz (yönetim panelinden onaylanır).
+ *   node scripts/soru-bankasi.js --seed --no-notify  Öğrencilere "yeni soru" bildirimi gönderme.
  *
  * Belge kimliği soru kökünün özetinden türetilir (`<categoryId>_ob_<hash>`), bu yüzden betik
  * tekrar tekrar güvenle çalıştırılabilir. Yalnızca `bank == "odivon"` olan belgelere dokunur;
@@ -207,6 +208,48 @@ async function seed(questions) {
     console.log(`  ${Math.min(i + 400, writes.length)}/${writes.length} işlem tamam`);
   }
   console.log(`Bitti: ${toWrite.length} soru yazıldı, ${toDelete.length} soru kaldırıldı.`);
+  if (!has('--draft') && !has('--no-notify')) await announceNewQuestions(rest, token, toWrite, now);
+}
+
+/**
+ * Yeni onaylı sorular için konu başına bir "Havuza yeni soru eklendi" kaydı
+ * (zil + tarayıcı bildirimi). Bildirimi Worker gönderir (cloudflare/src/push.ts);
+ * öğrenci başına tek mesajda toplanır. --no-notify ile atlanır.
+ */
+async function announceNewQuestions(rest, token, written, now) {
+  if (!written.length) return;
+  const perCat = new Map();
+  for (const q of written) {
+    const e = perCat.get(q.categoryId) || { cat: q.cat, count: 0 };
+    e.count++;
+    perCat.set(q.categoryId, e);
+  }
+  const base = `projects/${rest.PROJECT_ID}/databases/(default)/documents/poolUpdates/`;
+  const writes = [...perCat].map(([categoryId, { cat, count }]) => ({
+    update: {
+      name: base + crypto.randomBytes(10).toString('hex'),
+      fields: rest.firestoreValue({
+        level: cat.level,
+        grades: cat.grades || [],
+        categoryId,
+        subject: cat.subject,
+        topic: cat.topic,
+        count,
+        createdAt: now,
+        pushStatus: 'pending',
+      }).mapValue.fields,
+    },
+  }));
+  for (let i = 0; i < writes.length; i += 400) {
+    await rest.firestoreRequest(token, 'POST', ':commit', { writes: writes.slice(i, i + 400) });
+  }
+  console.log(`Bildirim: ${writes.length} konu için "yeni soru" kaydı yazıldı.`);
+  try {
+    const res = await fetch('https://school.odivon.com/api/bildirimTetikle', { method: 'POST' });
+    console.log(res.ok ? 'Tarayıcı bildirimleri gönderiliyor.' : `Tetikleme ${res.status}; Worker 15 dk içinde gönderecek.`);
+  } catch {
+    console.log('Tetikleme yapılamadı; Worker 15 dk içinde gönderecek.');
+  }
 }
 
 async function main() {

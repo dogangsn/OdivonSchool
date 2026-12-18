@@ -145,6 +145,10 @@ export class ClassroomService {
     throw new Error('Yeni kod oluşturulamadı.');
   }
 
+  async setFriendsClassOnly(c: Classroom, on: boolean): Promise<void> {
+    await updateDoc(doc(this.firestore, `classes/${c.id}`), { friendsClassOnly: on });
+  }
+
   async archiveClass(c: Classroom, archived: boolean): Promise<void> {
     await updateDoc(doc(this.firestore, `classes/${c.id}`), { archived });
   }

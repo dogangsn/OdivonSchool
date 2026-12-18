@@ -284,7 +284,7 @@ service cloud.firestore {
           (!('chosen' in request.resource.data) || request.resource.data.chosen == null ||
            (request.resource.data.chosen is string && request.resource.data.chosen.size() <= 40)) &&
           (!('source' in request.resource.data) ||
-           request.resource.data.source in ['test', 'deneme', 'tekrar', 'quiz', 'ders', 'odev', 'sinav']) &&
+           request.resource.data.source in ['test', 'deneme', 'tekrar', 'quiz', 'ders', 'odev', 'sinav', 'duello']) &&
           (!('status' in request.resource.data) || request.resource.data.status in ['understood', 'notYet']) &&
           (!('reason' in request.resource.data) || request.resource.data.reason in ['bilgi', 'dikkat', 'sure', 'okuma']) &&
           (!('root' in request.resource.data) || request.resource.data.root == null ||
@@ -343,6 +343,26 @@ service cloud.firestore {
           request.resource.data.status in ['active', 'done', 'graded'] &&
           request.resource.data.answers is map && request.resource.data.answers.size() <= 30 &&
           request.resource.data.marks is map && request.resource.data.marks.size() <= 30;
+      }
+
+      // Düello 2.0 (cloudflare/src/duel): arkadaşlar, engeller, geçmiş ve
+      // davetleri yalnız sunucu (Worker, servis hesabı) yazar.
+      match /friends/{friendId} {
+        allow read: if isOwner(userId) || isParentOf(userId) || isAdmin();
+        allow write: if false;
+      }
+      match /blocks/{blockedId} {
+        allow read: if isOwner(userId);
+        allow write: if false;
+      }
+      match /duelHistory/{matchId} {
+        allow read: if isOwner(userId) || isParentOf(userId) || isAdmin();
+        allow write: if false;
+      }
+      // Davet: sahibi okur ve kapatır (siler); oluşturmayı sunucu yapar.
+      match /duelInvites/{inviteId} {
+        allow read, delete: if isOwner(userId);
+        allow create, update: if false;
       }
 
       // Soru rotasyonu: konu başına çözülen sorular (son görülme + doğru mu).
@@ -471,14 +491,19 @@ service cloud.firestore {
       }
 
       // Browser/phone push tokens (FCM). Only the owner manages them; the
-      // daily digest function reads them with the Admin SDK.
+      // Worker (cloudflare/src/push.ts) reads them with the service account.
+      // role/gradeLevel/grade are copies from the user doc, used only to pick
+      // who gets which notification (no extra user reads when sending).
       match /fcmTokens/{tokenId} {
         allow read, delete: if isOwner(userId);
         allow create, update: if isOwner(userId) &&
-          request.resource.data.keys().hasOnly(['token', 'createdAt', 'userAgent']) &&
+          request.resource.data.keys().hasOnly(['token', 'createdAt', 'userAgent', 'role', 'gradeLevel', 'grade']) &&
           request.resource.data.token is string &&
           request.resource.data.token.size() < 4096 &&
-          request.resource.data.createdAt is int;
+          request.resource.data.createdAt is int &&
+          (!('role' in request.resource.data) || (request.resource.data.role is string && request.resource.data.role.size() <= 20)) &&
+          (!('gradeLevel' in request.resource.data) || request.resource.data.gradeLevel == null || (request.resource.data.gradeLevel is string && request.resource.data.gradeLevel.size() <= 20)) &&
+          (!('grade' in request.resource.data) || request.resource.data.grade == null || request.resource.data.grade is int);
       }
     }
 
@@ -574,6 +599,13 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // Yöneticinin yayınladığı duyurular (yönetim paneli → Bildirimler).
+    // Zil herkese gösterir; tarayıcı bildirimini Worker gönderir (push.ts).
+    match /announcements/{announcementId} {
+      allow read: if isSignedIn();
+      allow write: if isAdmin();
+    }
+
     // ---------------------------------------------------------------------
     // Öğretmen sınıfları
     // ---------------------------------------------------------------------
@@ -640,8 +672,10 @@ service cloud.firestore {
     }
 
     function isValidClassProgress(p) {
+      // 'duel': Düello 2.0 sayaçları, yalnız sunucu (Worker) yazar; istemci dokunamaz.
       return p.keys().hasOnly(['uid', 'displayName', 'lastActiveAt', 'streakDays',
-                               'activities', 'answered', 'correct', 'topics', 'outcomes']) &&
+                               'activities', 'answered', 'correct', 'topics', 'outcomes', 'duel']) &&
+        (!('duel' in p) || (resource != null && 'duel' in resource.data && p.duel == resource.data.duel)) &&
         (!('outcomes' in p) || (p.outcomes is map && p.outcomes.size() <= 600)) &&
         p.uid == request.auth.uid &&
         p.displayName is string && p.displayName.size() <= 80 &&
@@ -808,6 +842,21 @@ service cloud.firestore {
         (resource == null || resource.data.schoolId == request.resource.data.schoolId ||
          resource.data.expiresAt < request.time.toMillis());
       allow delete: if isAdmin() || (isSignedIn() && isSchoolStaff(resource.data.schoolId));
+    }
+
+    // Düello 2.0: istatistikler (arkadaş ligi için giriş yapan herkes okur),
+    // arkadaşlık istekleri (iki taraf okur) ve arkadaş kodları (yalnız sunucu).
+    match /duelStats/{uid} {
+      allow read: if isSignedIn();
+      allow write: if false;
+    }
+    match /friendRequests/{requestId} {
+      allow read: if isSignedIn() &&
+        (resource.data.from == request.auth.uid || resource.data.to == request.auth.uid);
+      allow write: if false;
+    }
+    match /friendCodes/{code} {
+      allow read, write: if false;
     }
 
     match /classes/{classId} {

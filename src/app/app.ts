@@ -10,6 +10,7 @@ import { ConsentBanner } from './features/shared/consent-banner/consent-banner';
 import { InstallBanner } from './features/shared/install-banner/install-banner';
 import { OdiChat } from './features/shared/odi-chat/odi-chat';
 import { SupportChat } from './features/shared/support-chat/support-chat';
+import { DuelInviteToast } from './features/duel-live/duel-invite-toast/duel-invite-toast';
 import { SiteHeader } from './features/shared/site-header/site-header';
 import { AppVersionService } from './core/services/app-version';
 import { ReferralService } from './core/services/referral';
@@ -18,7 +19,7 @@ import { ReferralRewardModal } from './features/referral/referral-reward-modal';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, SiteHeader, UpdateModal, GradePromotionModal, ConsentBanner, InstallBanner, OdiChat, SupportChat, ReferralRewardModal],
+  imports: [RouterOutlet, RouterLink, SiteHeader, UpdateModal, GradePromotionModal, ConsentBanner, InstallBanner, OdiChat, SupportChat, DuelInviteToast, ReferralRewardModal],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })

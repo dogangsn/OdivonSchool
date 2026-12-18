@@ -69,6 +69,7 @@ export function buildNav(user: Viewer): NavGroup[] {
         { label: 'Sınav / yazılı oluştur', desc: 'Sorulardan sınav hazırla', path: '/ogretmen/sinav/yeni', icon: 'clipboard' },
         { label: 'Yazılılar', desc: 'Kâğıt sınavları ve okuma', path: '/ogretmen/yazili', icon: 'pen' },
         { label: 'Ders sunumları', desc: 'Tahtaya yansıt, canlı ders', path: '/ogretmen/sunumlar', icon: 'presentation' },
+        { label: 'Canlı düello odası', desc: 'Sınıfına kodla katılınan yarış', path: '/duello', icon: 'trophy' },
         { label: 'İçeriklerim', desc: 'Kendi ders içeriklerin', path: '/ogretmen/icerik', icon: 'file' },
         { label: 'Sınav analizi', desc: 'Kazanım bazlı sonuçlar', path: '/ogretmen/sinav-analizi', icon: 'chart' },
         { label: 'Optik form', desc: 'Telefonla optik okut', path: '/ogretmen/optik', icon: 'scan' },
@@ -111,6 +112,8 @@ export function buildNav(user: Viewer): NavGroup[] {
     );
     if (student) {
       learn.push(
+        { label: 'Düello', desc: 'Arkadaşınla canlı yarış: ilk bilen alır', path: '/duello', icon: 'trophy', badge: 'Yeni' },
+        { label: 'Arkadaşlarım', desc: 'Arkadaş kodu, istekler, düello skoru', path: '/arkadaslar', icon: 'users' },
         { label: 'Haftalık lig', desc: 'Bronz’dan Elmas’a haftalık XP yarışı', path: '/lig', icon: 'trophy', badge: 'Yeni' },
         { label: 'Favori sorularım', desc: 'Yıldızladığın soruları tekrar incele', path: '/panel/favorilerim', icon: 'sparkles' },
         { label: 'Geçmişim', desc: 'Çözdüğün testler ve sonuçlar', path: '/panel/gecmis', icon: 'clock' },

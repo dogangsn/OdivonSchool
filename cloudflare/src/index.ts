@@ -10,6 +10,11 @@ import { kitapPdf } from './bookProxy';
 import { destekMesaj } from './support';
 import { dogrulamaMaili } from './verifyEmail';
 import { ogrenciSifre, veliBilgi } from './studentAccounts';
+import { bildirimTetikle, processPendingPush } from './push';
+import { duelCreate, duelInvite, duelSocket } from './duel/api';
+import { arkadasEkle, arkadasKodum, arkadasSil, arkadasYanit, engelKaldir, sinifArkadaslari } from './duel/friends';
+
+export { DuelRoom } from './duel/room';
 import { davetKodum, davetKullan } from './referral';
 
 /** Callable endpoints: the client calls them with httpsCallableFromURL(`/api/<name>`). */
@@ -19,6 +24,14 @@ const CALLABLES: Record<string, CallableHandler> = {
   dogrulamaMaili,
   ogrenciSifre,
   veliBilgi,
+  duelCreate,
+  duelInvite,
+  arkadasKodum,
+  arkadasEkle,
+  arkadasYanit,
+  arkadasSil,
+  engelKaldir,
+  sinifArkadaslari,
   davetKodum,
   davetKullan,
 };
@@ -32,9 +45,16 @@ export default {
     if (name === 'health') return new Response('ok', { headers: { 'Cache-Control': 'no-store' } });
     if (name === 'paytrResult') return paytrResult(request, env);
     if (name === 'kitapPdf') return kitapPdf(request);
+    if (name === 'bildirimTetikle') return bildirimTetikle(request, env, ctx);
+    if (name === 'duel/ws') return duelSocket(request, env);
 
     const handler = CALLABLES[name];
     if (handler) return runCallable(handler, request, env, ctx);
     return errorResponse(new HttpsError('not-found', 'Böyle bir servis yok.'));
+  },
+
+  /** Cron (wrangler.jsonc triggers): tetiklenmemiş bekleyen bildirimleri gönderir. */
+  async scheduled(_controller, env, ctx): Promise<void> {
+    ctx.waitUntil(processPendingPush(env).then(() => undefined));
   },
 } satisfies ExportedHandler<Env>;

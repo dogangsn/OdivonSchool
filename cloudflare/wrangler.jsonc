@@ -30,10 +30,17 @@
   "ratelimits": [
     { "name": "SUPPORT_LIMITER", "namespace_id": "1701", "simple": { "limit": 6, "period": 60 } },
     { "name": "EMAIL_LIMITER", "namespace_id": "1702", "simple": { "limit": 3, "period": 60 } },
-    { "name": "TEACHER_LIMITER", "namespace_id": "1703", "simple": { "limit": 30, "period": 60 } }
+    { "name": "TEACHER_LIMITER", "namespace_id": "1703", "simple": { "limit": 30, "period": 60 } },
+    // Bildirim tetikleme (cloudflare/src/push.ts): dakikada 10.
+    { "name": "PUSH_LIMITER", "namespace_id": "1704", "simple": { "limit": 10, "period": 60 } }
   ],
+  // Bekleyen bildirimleri 15 dakikada bir toplar (panel ayrıca anında tetikler).
+  "triggers": { "crons": ["*/15 * * * *"] },
   // Secrets (wrangler secret put / CI): MAINAPI_SCHOOL_KEY (= MainApi SCHOOL_PAYMENT_KEY),
   // FIREBASE_SERVICE_ACCOUNT (service account JSON),
   // HOSTINGER_MAIL_API_TOKEN, HOSTINGER_MAILBOX_RESOURCE_ID (doğrulama e-postası, info@odivon.com).
+  // Düello 2.0: oda başına bir Durable Object (SQLite depolu, WebSocket Hibernation).
+  "durable_objects": { "bindings": [{ "name": "DUEL_ROOM", "class_name": "DuelRoom" }] },
+  "migrations": [{ "tag": "v1-duel-room", "new_sqlite_classes": ["DuelRoom"] }],
   "observability": { "enabled": true }
 }

@@ -8,7 +8,8 @@
       </div>
       <div class="t-head-actions">
         <button type="button" class="btn live-btn" (click)="openLive()">⚡ Canlı yarışma</button>
-        <button type="button" class="btn duel-btn" (click)="openDuel()">⚔️ Karşılaşma kur</button>
+        <a class="btn duel-btn" routerLink="/duello" [queryParams]="{ sinif: classId }">⚔️ Canlı düello odası</a>
+        <button type="button" class="btn outline" (click)="openDuel()">Linkle karşılaşma</button>
         <a class="btn outline" [routerLink]="['/ogretmen/sinif', classId, 'kart-tara']">🃏 Kartla cevap</a>
         <a class="btn outline" [routerLink]="['/ogretmen/sinif', classId, 'analiz']">📊 Bireysel analiz</a>
         <a class="btn outline" [routerLink]="['/ogretmen/sinif', classId, 'karne-gorusu']">📝 Karne görüşü</a>
@@ -237,6 +238,10 @@
         @if (members().length) {
           <a class="btn sm outline" [routerLink]="['/ogretmen/sinif', classId, 'rapor']">📄 Veli raporları</a>
         }
+        <label class="friends-only" title="Açıkken bu sınıfın öğrencileri yalnız sınıf arkadaşlarıyla arkadaş olabilir (düello).">
+          <input type="checkbox" [checked]="!!c.friendsClassOnly" (change)="setFriendsClassOnly(c, $any($event.target).checked)" />
+          Sınıf dışından arkadaşlık kapalı
+        </label>
       </div>
       <div class="card member-card">
         @if (members().length) {

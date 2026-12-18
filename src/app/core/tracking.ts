@@ -36,6 +36,8 @@ export interface StudentRow {
   pending: number;
   flags: StudentFlag[];
   topics: Record<string, TopicCell>;
+  /** Düello 2.0 (sunucu yazar): oynanan, kazanılan, doğru oranı. */
+  duel: { played: number; wins: number; pct: number | null } | null;
 }
 
 export interface TopicColumn {
@@ -226,6 +228,9 @@ export function buildTracking(input: TrackingInput): ClassTracking {
       pending,
       flags,
       topics,
+      duel: p?.duel?.played
+        ? { played: p.duel.played, wins: p.duel.wins ?? 0, pct: percent(p.duel.correct ?? 0, p.duel.answered ?? 0) }
+        : null,
     };
   });
   rows.sort((a, b) => collator.compare(a.name, b.name));
