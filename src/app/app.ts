@@ -12,10 +12,13 @@ import { OdiChat } from './features/shared/odi-chat/odi-chat';
 import { SupportChat } from './features/shared/support-chat/support-chat';
 import { SiteHeader } from './features/shared/site-header/site-header';
 import { AppVersionService } from './core/services/app-version';
+import { ReferralService } from './core/services/referral';
+import { captureInviteFromUrl } from './core/referral';
+import { ReferralRewardModal } from './features/referral/referral-reward-modal';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, RouterLink, SiteHeader, UpdateModal, GradePromotionModal, ConsentBanner, InstallBanner, OdiChat, SupportChat],
+  imports: [RouterOutlet, RouterLink, SiteHeader, UpdateModal, GradePromotionModal, ConsentBanner, InstallBanner, OdiChat, SupportChat, ReferralRewardModal],
   templateUrl: './app.html',
   styleUrl: './app.scss',
 })
@@ -26,6 +29,13 @@ export class App {
   appVersion = inject(AppVersionService).version;
 
   appUser = toSignal(this.auth.appUser$, { initialValue: null });
+
+  constructor() {
+    // Davet linki (?davet=KOD) hangi sayfaya gelirse gelsin hatırlanır.
+    captureInviteFromUrl(globalThis.location?.search ?? '');
+    // Davetle gelen kişinin ödülünü e-postası doğrulanınca ister.
+    inject(ReferralService);
+  }
   readonly aiEnabled = environment.aiEnabled;
 
   /** An admin can suspend an account from the admin console; admins themselves are never locked out. */

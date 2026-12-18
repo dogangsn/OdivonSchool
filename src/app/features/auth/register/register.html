@@ -35,6 +35,12 @@
         <h2 class="form-title">Yeni Hesap Oluştur</h2>
         <p class="form-subtitle">Birkaç adımda OdivonSchool dünyasına adım at.</p>
       </div>
+      @if (invite(); as inv) {
+        <div class="invite-banner" role="note">
+          🎁 <strong>{{ inv.name || 'Bir arkadaşın' }}</strong> seni davet etti! Üye olup e-postanı doğrulayınca
+          <strong>+{{ inviteXp }} XP</strong> ve <strong>{{ inviteDays }} gün Pro</strong> hediye.
+        </div>
+      }
 
       @if (errorMessage()) {
         <div class="alert-box danger">

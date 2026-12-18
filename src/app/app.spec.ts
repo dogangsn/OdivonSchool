@@ -7,6 +7,7 @@ import { AuthService } from './core/services/auth';
 import { FirestoreService } from './core/services/firestore';
 import { SupportService } from './core/services/support';
 import { signal } from '@angular/core';
+import { ReferralService } from './core/services/referral';
 
 describe('App', () => {
   beforeEach(async () => {
@@ -20,6 +21,8 @@ describe('App', () => {
         // Yeni ders yılı modalı writes the chosen grade through FirestoreService.
         { provide: FirestoreService, useValue: { updateUserProfile: () => Promise.resolve() } },
         // Canlı destek balonu: kapalı balon yalnızca bu sinyalleri okur.
+        // Davet ödülü: kutlama penceresi yalnızca bu sinyali okur.
+        { provide: ReferralService, useValue: { reward: signal(null) } },
         { provide: SupportService, useValue: { isOpen: signal(false), unread: signal(false), chat: signal(null), open: () => {} } },
       ],
     }).compileComponents();

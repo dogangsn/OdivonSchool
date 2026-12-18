@@ -6,6 +6,8 @@ import { GuestQuotaService } from '../../../core/services/guest-quota';
 import { EducationLevel, SIGNUP_GRADES, levelForGrade } from '../../../models/test-category';
 import { SignupProfile, SignupRole } from '../../../models/user';
 import { getAuthErrorMessage } from '../../../core/utils/auth-error';
+import { ReferralService } from '../../../core/services/referral';
+import { INVITEE_PRO_DAYS, INVITEE_XP, captureInviteFromUrl, storedInvite } from '../../../core/referral';
 
 
 @Component({
@@ -28,6 +30,22 @@ export class Register {
     { level: 'lise', title: 'Lise', icon: '🏛️' },
     { level: 'kpss', title: 'KPSS', icon: '💼' },
   ];
+
+  private referral = inject(ReferralService);
+  readonly inviteXp = INVITEE_XP;
+  readonly inviteDays = INVITEE_PRO_DAYS;
+  /** Davet linkiyle gelindiyse davet edenin ilk adı. */
+  invite = signal<{ code: string; name: string | null } | null>(null);
+
+  constructor() {
+    const code = captureInviteFromUrl(globalThis.location?.search ?? '') ?? storedInvite();
+    if (code) {
+      this.invite.set({ code, name: null });
+      void this.referral.inviterName(code).then((name) => {
+        if (name) this.invite.set({ code, name });
+      });
+    }
+  }
 
   email = '';
   password = '';

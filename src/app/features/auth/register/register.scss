@@ -431,3 +431,14 @@
   margin: 4px 0 12px;
   a { color: var(--primary, #4f46e5); }
 }
+
+.invite-banner {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #eef2ff, #fdf2f8);
+  border: 1px solid #c7d2fe;
+  color: #1e293b;
+  line-height: 1.5;
+  font-size: 0.92rem;
+}

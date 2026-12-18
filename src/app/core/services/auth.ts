@@ -18,6 +18,7 @@ import { Observable, switchMap, of, firstValueFrom, filter, take, tap, combineLa
 import type { SchoolSeat } from '../../models/school';
 import { AppUser, SignupProfile } from '../../models/user';
 import { isStudentAccountEmail } from '../student-accounts';
+import { storedInvite } from '../referral';
 
 /**
  * Accounts created before e-mail verification was introduced keep working
@@ -164,6 +165,9 @@ export class AuthService {
 
     const fallbackName = profile.role === 'teacher' ? 'Öğretmen' : profile.role === 'parent' ? 'Veli' : 'Öğrenci';
     const newUser = newUserDoc(cred.user.uid, cleanEmail, cleanName || fallbackName, profile);
+    // Davet linkiyle geldiyse: ödül e-posta doğrulanınca sunucuda yazılır (ReferralService).
+    const invite = storedInvite();
+    if (invite) newUser.pendingInvite = invite;
     await setDoc(doc(this.firestore, `users/${cred.user.uid}`), newUser);
     try {
       await this.sendVerificationEmail();

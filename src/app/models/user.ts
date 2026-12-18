@@ -79,6 +79,17 @@ export interface AppUser {
   notifyPush?: boolean;
   notifyEmail?: boolean;
 
+  // Arkadaşını davet et (core/referral.ts). referral* / referred* alanlarını yalnızca sunucu yazar.
+  /** Kayıtta davet linkinden gelen kod; e-posta doğrulanınca ödül alınır. */
+  pendingInvite?: string | null;
+  referralCode?: string;
+  referralCount?: number;
+  referralXp?: number;
+  referralProDays?: number;
+  referredBy?: string;
+  referredCode?: string;
+  lastReferralAt?: number;
+
   /** Set when a teacher created this account (kullanıcı adı + şifre, no real e-mail). */
   createdByTeacher?: string;
   username?: string;

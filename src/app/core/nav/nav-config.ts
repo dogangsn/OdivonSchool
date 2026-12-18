@@ -173,6 +173,7 @@ export function buildNav(user: Viewer): NavGroup[] {
 export function buildAccountLinks(user: AppUser): NavItem[] {
   const links: NavItem[] = [{ label: 'Profilim', path: '/panel/profil', icon: 'user' }];
   if (isStudent(user)) links.push({ label: 'Geçmişim', path: '/panel/gecmis', icon: 'clock' });
+  if (!isParent(user)) links.push({ label: 'Arkadaşını davet et', path: '/davet', icon: 'users', badge: 'XP' });
   links.push({ label: 'Paketler & abonelik', path: '/fiyatlandirma', icon: 'star' });
   return links;
 }

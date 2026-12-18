@@ -10,6 +10,7 @@ import { kitapPdf } from './bookProxy';
 import { destekMesaj } from './support';
 import { dogrulamaMaili } from './verifyEmail';
 import { ogrenciSifre, veliBilgi } from './studentAccounts';
+import { davetKodum, davetKullan } from './referral';
 
 /** Callable endpoints: the client calls them with httpsCallableFromURL(`/api/<name>`). */
 const CALLABLES: Record<string, CallableHandler> = {
@@ -18,6 +19,8 @@ const CALLABLES: Record<string, CallableHandler> = {
   dogrulamaMaili,
   ogrenciSifre,
   veliBilgi,
+  davetKodum,
+  davetKullan,
 };
 
 export default {

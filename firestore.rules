@@ -173,6 +173,19 @@ service cloud.firestore {
       allow write: if false;
     }
 
+    // Arkadaşını davet et: kişisel davet kodları ve gerçekleşen davetler.
+    // Yalnızca Worker (cloudflare/src/referral.ts) yazar. Kayıt sayfası
+    // "X seni davet etti" yazabilsin diye kod belgesi (uid + ilk isim) tek tek okunabilir.
+    match /referralCodes/{code} {
+      allow get: if true;
+      allow list, write: if false;
+    }
+    match /referrals/{inviteeUid} {
+      allow read: if isAdmin() || (isSignedIn() &&
+        (resource.data.inviterUid == request.auth.uid || resource.data.inviteeUid == request.auth.uid));
+      allow write: if false;
+    }
+
     match /users/{userId} {
       allow read: if isOwner(userId) || isAdmin() || isParentOf(userId);
       // People pick student or teacher for themselves ('user' = legacy
@@ -187,7 +200,13 @@ service cloud.firestore {
         !request.resource.data.keys().hasAny(['subscriptionPlan', 'subscriptionPeriod',
                                               'subscriptionStartedAt', 'subscriptionSource',
                                               'suspended', 'suspendedReason', 'schoolId',
-                                              'emailConfirmed', 'emailVerified']) &&
+                                              'emailConfirmed', 'emailVerified',
+                                              'referralCode', 'referralCount', 'referralXp',
+                                              'referralProDays', 'referredBy', 'referredCode',
+                                              'lastReferralAt']) &&
+        // Davet linkiyle gelen kod; ödülü Worker (/api/davetKullan) yazar.
+        (!('pendingInvite' in request.resource.data) ||
+          (request.resource.data.pendingInvite is string && request.resource.data.pendingInvite.size() <= 12)) &&
         request.resource.data.get('xp', 0) == 0 &&
         request.resource.data.get('badges', []).size() == 0;
       allow update: if isAdmin() ||
@@ -197,7 +216,9 @@ service cloud.firestore {
                       'lastNotifSeenAt', 'xp', 'streakDays', 'lastPlayedDate', 'badges',
                       'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt',
                       'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar', 'schoolId', 'emailVerified',
-                      'homeItems', 'city', 'district']) &&
+                      'homeItems', 'city', 'district', 'pendingInvite']) &&
+          (!('pendingInvite' in request.resource.data) || request.resource.data.pendingInvite == null ||
+            (request.resource.data.pendingInvite is string && request.resource.data.pendingInvite.size() <= 12)) &&
           (!('city' in request.resource.data) || request.resource.data.city == null ||
             (request.resource.data.city is string && request.resource.data.city.size() <= 40)) &&
           (!('district' in request.resource.data) || request.resource.data.district == null ||

@@ -217,6 +217,7 @@ export const routes: Routes = [
     loadComponent: () => import('./features/teacher/home/teacher-home').then(m => m.TeacherHome),
   },
   // Minik (okul öncesi): public, progress is saved for a signed-in child.
+  { path: 'davet', canActivate: [authGuard], title: 'Arkadaşını davet et', loadComponent: () => import('./features/referral/invite-page').then(m => m.InvitePage) },
   { path: 'minik', loadComponent: () => import('./features/minik/minik-home').then(m => m.MinikHome) },
   { path: 'minik/:id', loadComponent: () => import('./features/minik/minik-play').then(m => m.MinikPlay) },
   { path: 'konu/:slug', loadComponent: () => import('./features/hero-lesson/hero-lesson-page').then(m => m.HeroLessonPage) },

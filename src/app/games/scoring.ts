@@ -139,6 +139,10 @@ const BADGE_RULES: BadgeRule[] = [
     description: 'Bir 3B Macera oyununu hiç hata yapmadan bitirdin',
     earned: (c) => c.outcome.gameType === 'adventure' && c.outcome.total > 0 && c.outcome.correct === c.outcome.total,
   },
+  // Davet rozetleri: oyunla değil, arkadaş davetiyle sunucu verir (cloudflare/src/referral.ts).
+  { id: 'davetci', emoji: '💌', title: 'Davetçi', description: 'İlk arkadaşın davetinle üye oldu', earned: () => false },
+  { id: 'elci', emoji: '🤝', title: 'Odivon Elçisi', description: '5 arkadaşın davetinle üye oldu', earned: () => false },
+  { id: 'buyukelci', emoji: '🏆', title: 'Odivon Büyükelçisi', description: '10 arkadaşın davetinle üye oldu', earned: () => false },
 ];
 
 export const ALL_BADGES: BadgeDef[] = BADGE_RULES.map(({ earned, ...def }) => def);
