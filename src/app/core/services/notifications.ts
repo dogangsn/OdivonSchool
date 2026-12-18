@@ -15,7 +15,7 @@ import {
   where,
   writeBatch,
 } from '@angular/fire/firestore';
-import { Observable, map, of, switchMap } from 'rxjs';
+import { Observable, catchError, distinctUntilChanged, map, of, switchMap } from 'rxjs';
 import { AuthService } from './auth';
 import { AppUser, isStudent } from '../../models/user';
 import { PoolUpdate } from '../../models/pool-update';
@@ -24,6 +24,9 @@ import { TestCategory } from '../../models/test-category';
 import { ClassMessage } from '../../models/duel';
 import { ClassroomService } from './classroom';
 import { ClassMessageService } from './class-messages';
+import { Announcement, announcementForUser } from '../../models/announcement';
+
+const ANNOUNCEMENT_LIMIT = 10;
 
 const FEED_LIMIT = 30;
 /** Firestore `in` queries accept at most 30 values. */
@@ -73,12 +76,30 @@ export class NotificationService {
     map((list) => list.slice(0, FEED_LIMIT))
   );
 
+  /** Yönetici duyuruları: her rol görür, hedefe göre süzülür. */
+  private readonly announcements$: Observable<Announcement[]> = this.auth.appUser$.pipe(
+    // Kullanıcı belgesi her XP değişiminde yayar; yalnız hedeflemeyi etkileyen alanlar değişince yeniden dinle.
+    distinctUntilChanged(
+      (a, b) => a?.uid === b?.uid && a?.role === b?.role && a?.gradeLevel === b?.gradeLevel && a?.grade === b?.grade
+    ),
+    switchMap((user) => {
+      if (!user) return of([]);
+      const q = query(collection(this.firestore, 'announcements'), orderBy('createdAt', 'desc'), limit(ANNOUNCEMENT_LIMIT));
+      return (collectionData(q, { idField: 'id' }) as Observable<Announcement[]>).pipe(
+        map((list) => list.filter((a) => announcementForUser(a, user))),
+        catchError(() => of([] as Announcement[]))
+      );
+    })
+  );
+
   private readonly user = toSignal(this.auth.appUser$, { initialValue: null });
   readonly items = toSignal(this.feed$, { initialValue: [] as PoolUpdate[] });
+  readonly announcements = toSignal(this.announcements$, { initialValue: [] as Announcement[] });
   readonly messages = toSignal(this.messages$, { initialValue: [] as ClassMessage[] });
   readonly unreadCount = computed(() => {
     const seen = this.user()?.lastNotifSeenAt ?? 0;
     return (
+      this.announcements().filter((a) => a.createdAt > seen).length +
       this.items().filter((u) => u.createdAt > seen).length +
       this.messages().filter((m) => m.createdAt > seen).length
     );
@@ -127,9 +148,17 @@ export class NotificationService {
         topic: cat.topic,
         count,
         createdAt: now,
+        // Worker (cloudflare/src/push.ts) tarayıcı bildirimi gönderir.
+        pushStatus: 'pending',
       };
       batch.set(doc(collection(this.firestore, 'poolUpdates')), update);
     }
     await batch.commit();
+    kickPush();
   }
+}
+
+/** Bekleyen bildirimleri hemen göndert (yoksa Worker cron'u 15 dk içinde alır). */
+export function kickPush(base = ''): void {
+  fetch(`${base}/api/bildirimTetikle`, { method: 'POST' }).catch(() => undefined);
 }

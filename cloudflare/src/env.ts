@@ -29,4 +29,6 @@ export interface Env {
   EMAIL_LIMITER?: RateLimit;
   /** Öğretmen başına dakikada 30 şifre sıfırlama / veli e-postası. */
   TEACHER_LIMITER?: RateLimit;
+  /** /api/bildirimTetikle: dakikada 10 (herkese açık uç; yalnız bekleyenleri işler). */
+  PUSH_LIMITER?: RateLimit;
 }

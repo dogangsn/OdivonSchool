@@ -46,8 +46,8 @@ function writeStore(key: string, value: string | null): void {
 
 /**
  * Opt-in browser notifications (Firebase Cloud Messaging). The token of this
- * browser is stored in users/{uid}/fcmTokens/{sha256(token)}; the daily
- * digest function (functions/src/digest.ts) sends at most one message a day.
+ * browser is stored in users/{uid}/fcmTokens/{sha256(token)}; the Worker
+ * (cloudflare/src/push.ts) sends admin announcements and "yeni soru" notices.
  */
 @Injectable({ providedIn: 'root' })
 export class PushService {
@@ -234,10 +234,15 @@ export class PushService {
     const key = STORAGE_PREFIX + uid;
     const tokenId = await tokenDocId(token);
     const previous = readStore(key);
+    // Rol/kademe/sınıf kopyası: Worker kime hangi bildirimi göndereceğini bunlardan seçer (cloudflare/src/push.ts).
+    const user = this.user();
     await setDoc(doc(this.firestore, `users/${uid}/fcmTokens/${tokenId}`), {
       token,
       createdAt: Date.now(),
       userAgent: navigator.userAgent.slice(0, 300),
+      role: (user?.uid === uid ? user.role : null) ?? 'student',
+      gradeLevel: (user?.uid === uid ? user.gradeLevel : null) ?? null,
+      grade: (user?.uid === uid ? user.grade : null) ?? null,
     });
     if (previous && previous !== tokenId) {
       await deleteDoc(doc(this.firestore, `users/${uid}/fcmTokens/${previous}`)).catch(() => undefined);
