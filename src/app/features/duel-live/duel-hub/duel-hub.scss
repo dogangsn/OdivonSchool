@@ -79,11 +79,16 @@
 
 .dh-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
+  margin-bottom: 1rem;
+
+  > .card {
+    margin-bottom: 0;
+  }
 
   @media (max-width: 720px) {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -94,9 +99,10 @@
   input {
     flex: 1;
     min-width: 0;
-    font-size: 1.5rem;
+    width: 100%;
+    font-size: clamp(1.15rem, 5vw, 1.5rem);
     font-weight: 800;
-    letter-spacing: 0.3em;
+    letter-spacing: 0.25em;
     text-transform: uppercase;
     text-align: center;
     padding: 0.5rem;
@@ -123,6 +129,20 @@
 
   div {
     flex: 1;
+    min-width: 0;
+  }
+
+  @media (max-width: 480px) {
+    flex-wrap: wrap;
+    padding: 0.7rem 0.8rem;
+
+    div {
+      flex-basis: calc(100% - 2.5rem);
+    }
+
+    .btn {
+      flex: 1;
+    }
   }
 }
 
@@ -207,6 +227,10 @@
   flex-wrap: wrap;
   gap: 0 2rem;
 
+  @media (max-width: 480px) {
+    gap: 0 1.25rem;
+  }
+
   select {
     border: 2px solid #e2e8f0;
     border-radius: 999px;
@@ -218,11 +242,11 @@
 
 .dh-modes {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.6rem;
 
   @media (max-width: 560px) {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   button {
@@ -284,8 +308,40 @@
 
 .dh-hist-main {
   display: grid;
+  min-width: 0;
+  overflow-wrap: anywhere;
 
   small {
     color: var(--text-secondary, #64748b);
+  }
+}
+
+/* Telefon: daha dar kenar boşluğu, tam genişlik ana düğme, kaydırmasız sayfa. */
+@media (max-width: 560px) {
+  .dh {
+    padding: 1rem 0.75rem 2.5rem;
+    overflow-x: clip;
+
+    h1 {
+      font-size: 1.7rem;
+    }
+
+    .card {
+      padding: 1rem;
+    }
+  }
+
+  .dh-head {
+    gap: 0.6rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .dh-chips button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.88rem;
+  }
+
+  .dh-foot .btn {
+    width: 100%;
   }
 }
