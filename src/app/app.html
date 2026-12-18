@@ -2,6 +2,7 @@
   <!-- Top Navigation Header -->
   <a class="skip-link" href="#main">İçeriğe geç</a>
   <app-site-header [user]="appUser()" [guestRemaining]="guestQuota.remainingCount()" (logout)="logout()" />
+  @if (appUser()) { <app-duel-invite-toast /> }
 
   <!-- Main Content Route -->
 

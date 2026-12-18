@@ -35,5 +35,8 @@
   // Secrets (wrangler secret put / CI): MAINAPI_SCHOOL_KEY (= MainApi SCHOOL_PAYMENT_KEY),
   // FIREBASE_SERVICE_ACCOUNT (service account JSON),
   // HOSTINGER_MAIL_API_TOKEN, HOSTINGER_MAILBOX_RESOURCE_ID (doğrulama e-postası, info@odivon.com).
+  // Düello 2.0: oda başına bir Durable Object (SQLite depolu, WebSocket Hibernation).
+  "durable_objects": { "bindings": [{ "name": "DUEL_ROOM", "class_name": "DuelRoom" }] },
+  "migrations": [{ "tag": "v1-duel-room", "new_sqlite_classes": ["DuelRoom"] }],
   "observability": { "enabled": true }
 }

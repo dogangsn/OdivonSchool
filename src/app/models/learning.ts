@@ -29,7 +29,7 @@ export interface ReviewCard {
   rootText?: string | null;
 }
 
-export type WrongSource = 'test' | 'deneme' | 'tekrar' | 'quiz' | 'ders' | 'odev' | 'sinav';
+export type WrongSource = 'test' | 'deneme' | 'tekrar' | 'quiz' | 'ders' | 'odev' | 'sinav' | 'duello';
 export type RadarStatus = 'understood' | 'notYet';
 export type WrongReason = 'bilgi' | 'dikkat' | 'sure' | 'okuma';
 

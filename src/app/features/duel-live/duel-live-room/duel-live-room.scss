@@ -1,0 +1,411 @@
+.dl {
+  max-width: 960px;
+  position: relative;
+}
+
+.dl-net {
+  margin-left: auto;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #bbf7d0;
+
+  &[data-q='ok'] {
+    color: #fde68a;
+  }
+
+  &[data-q='bad'] {
+    color: #fecaca;
+  }
+}
+
+.dl-error {
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(239, 68, 68, 0.5);
+  border-radius: 12px;
+  padding: 0.6rem 1rem;
+}
+
+.dl-muted {
+  opacity: 0.75;
+}
+
+.dl-lobby {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 1rem;
+  align-items: start;
+
+  @media (max-width: 760px) {
+    grid-template-columns: 1fr;
+  }
+
+  h3 {
+    margin: 0 0 0.6rem;
+    font-size: 1rem;
+  }
+}
+
+.dl-side {
+  display: grid;
+  gap: 1rem;
+}
+
+.dl-label {
+  margin: 0;
+  opacity: 0.8;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.8rem;
+}
+
+.dl-code {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin: 0.5rem 0 0.75rem;
+
+  span {
+    display: grid;
+    place-items: center;
+    width: clamp(2.4rem, 9vw, 3.6rem);
+    height: clamp(3rem, 11vw, 4.4rem);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.12);
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 6vw, 2.6rem);
+    font-weight: 800;
+  }
+}
+
+.dl-sub {
+  opacity: 0.85;
+}
+
+.dl-share {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.lv-btn.wa {
+  background: #22c55e;
+  color: #fff;
+  box-shadow: 0 5px 0 #15803d;
+}
+
+.lv-btn.big {
+  font-size: 1.25rem;
+  padding: 0.9rem 2.2rem;
+  margin-top: 1rem;
+}
+
+.lv-btn.sm {
+  padding: 0.35rem 0.8rem;
+  font-size: 0.85rem;
+}
+
+.dl-wait {
+  margin-top: 1rem;
+  font-weight: 700;
+}
+
+.dl-players,
+.dl-invite {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+}
+
+.dl-pname {
+  flex: 1;
+  display: grid;
+  font-weight: 700;
+}
+
+.dl-warn {
+  color: #fde68a;
+  font-weight: 500;
+}
+
+.dl-x {
+  border: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  width: 1.8rem;
+  height: 1.8rem;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.dl-invite li {
+  justify-content: space-between;
+
+  small {
+    opacity: 0.6;
+  }
+}
+
+.dl-sent {
+  font-size: 0.85rem;
+  color: #bbf7d0;
+}
+
+.dl-tip a {
+  color: #fde68a;
+}
+
+/* --- oyun --- */
+.dl-score {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.dl-chip {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.75rem 0.4rem 0.45rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.1);
+  min-width: 150px;
+  transition: background 0.2s, transform 0.2s;
+
+  &.me {
+    outline: 2px solid rgba(250, 204, 21, 0.7);
+  }
+
+  &.won {
+    background: rgba(34, 197, 94, 0.35);
+    transform: scale(1.04);
+  }
+
+  &.off {
+    opacity: 0.5;
+  }
+}
+
+.dl-chip-main {
+  display: grid;
+  flex: 1;
+  line-height: 1.15;
+
+  small {
+    opacity: 0.75;
+    font-size: 0.75rem;
+  }
+}
+
+.dl-chip-score {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.dl-plus {
+  position: absolute;
+  top: -0.7rem;
+  right: 0.3rem;
+  background: #22c55e;
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.8rem;
+  border-radius: 999px;
+  padding: 0.05rem 0.45rem;
+  animation: dl-up 0.5s ease-out;
+}
+
+@keyframes dl-up {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+}
+
+.dl-count {
+  p {
+    font-weight: 700;
+    font-size: 1.2rem;
+  }
+}
+
+.dl-count-n {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 6rem;
+  font-weight: 800;
+  line-height: 1;
+  animation: dl-pulse 1s ease-in-out infinite;
+}
+
+@keyframes dl-pulse {
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+.dl-q-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.lv-badge.gold {
+  background: #facc15;
+  color: #1e1b4b;
+}
+
+.lv-opt.picked {
+  outline: 4px solid rgba(255, 255, 255, 0.8);
+  outline-offset: 2px;
+}
+
+.lv-opt.wrong {
+  outline: 4px dashed #fecaca;
+  outline-offset: 2px;
+}
+
+.dl-flash {
+  text-align: center;
+  font-weight: 800;
+  font-size: 1.15rem;
+  margin-top: 1rem;
+  color: #fecaca;
+
+  &.good {
+    color: #bbf7d0;
+  }
+}
+
+.dl-reveal {
+  margin-top: 1rem;
+  padding: 0.9rem 1.1rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.1);
+  text-align: center;
+  font-size: 1.15rem;
+  animation: dl-up 0.3s ease-out;
+
+  &.mine {
+    background: rgba(34, 197, 94, 0.3);
+  }
+}
+
+.dl-expl {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin: 0.5rem 0 0;
+  text-align: left;
+}
+
+.dl-react {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+
+  button {
+    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    width: 2.6rem;
+    height: 2.6rem;
+    font-size: 1.3rem;
+    cursor: pointer;
+
+    &:active {
+      transform: scale(0.9);
+    }
+  }
+}
+
+.dl-floating {
+  pointer-events: none;
+  position: fixed;
+  inset: auto 0 0 0;
+  height: 60vh;
+  z-index: 20;
+}
+
+.dl-float {
+  position: absolute;
+  bottom: 0;
+  display: grid;
+  justify-items: center;
+  font-size: 2.4rem;
+  animation: dl-fly 2.6s ease-out forwards;
+
+  small {
+    font-size: 0.7rem;
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 999px;
+    padding: 0 0.4rem;
+  }
+}
+
+@keyframes dl-fly {
+  to {
+    transform: translateY(-50vh);
+    opacity: 0;
+  }
+}
+
+/* --- sonuç --- */
+.dl-result h2 {
+  margin: 0.25rem 0;
+}
+
+.dl-gain {
+  font-weight: 800;
+  color: #fde68a;
+}
+
+.dl-badges {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0.5rem 0;
+}
+
+.dl-badge-new {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  border-radius: 12px;
+  background: rgba(250, 204, 21, 0.2);
+}
+
+.dl-board {
+  text-align: left;
+  margin: 1rem auto;
+  max-width: 520px;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+}
+
+.dl-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,192 @@
+<div class="dh container animate-fade-in">
+  <header class="dh-head">
+    <div>
+      <h1>⚔️ Düello</h1>
+      <p class="dh-sub">Aynı soru aynı anda iki ekranda açılır. <b>İlk doğru bilen soruyu alır!</b></p>
+    </div>
+    <a class="btn outline sm" routerLink="/arkadaslar">
+      👫 Arkadaşlarım ({{ friendCount() }})
+      @if (requests().length) { <span class="dh-dot">{{ requests().length }}</span> }
+    </a>
+  </header>
+
+  @if (blocked(); as b) {
+    <div class="card dh-empty"><p>{{ b }}</p></div>
+  } @else {
+    @if (liveInvites().length) {
+      <section class="dh-invites">
+        @for (i of liveInvites(); track i.id) {
+          <div class="dh-invite">
+            <span class="dh-invite-emoji">📨</span>
+            <div><b>{{ i.fromName }}</b> seni düelloya çağırıyor<br /><small>{{ i.title }}</small></div>
+            <button type="button" class="btn primary sm" (click)="acceptInvite(i.code, i.id)">Katıl</button>
+            <button type="button" class="btn outline sm" (click)="dismiss(i.id)">Reddet</button>
+          </div>
+        }
+      </section>
+    }
+
+    <div class="dh-grid">
+      <section class="card dh-join">
+        <h2>🔑 Kodla katıl</h2>
+        <p class="dh-muted">Arkadaşının ekranındaki 6 karakterlik kodu yaz.</p>
+        <form class="dh-join-row" (ngSubmit)="join()">
+          <input
+            name="code"
+            [ngModel]="joinCode()"
+            (ngModelChange)="joinCode.set($event)"
+            maxlength="8"
+            autocomplete="off"
+            autocapitalize="characters"
+            placeholder="K7M4PX"
+            aria-label="Oda kodu"
+          />
+          <button type="submit" class="btn primary">Katıl</button>
+        </form>
+        @if (joinError()) { <p class="dh-error">{{ joinError() }}</p> }
+        @if (dailyLeft() !== null) {
+          <p class="dh-muted dh-quota">Bugün {{ dailyLeft() }}/{{ freeDaily }} ücretsiz düello hakkın kaldı.</p>
+        }
+      </section>
+
+      <section class="card dh-league">
+        <h2>🏅 Arkadaş ligi <small>bu hafta</small></h2>
+        @if (league().length > 1) {
+          <ol>
+            @for (r of league(); track r.uid) {
+              <li [class.me]="r.me">
+                <span class="dh-place">{{ r.place }}.</span>
+                <app-avatar [choice]="r.avatar" [trusted]="true" [size]="26" />
+                <span class="dh-name">{{ r.name }}{{ r.me ? ' (sen)' : '' }}</span>
+                <span class="dh-wins">{{ r.weekWins }} 🏆</span>
+              </li>
+            }
+          </ol>
+        } @else {
+          <p class="dh-muted">Arkadaş ekle, haftalık galibiyetlerinizi burada karşılaştırın.</p>
+          <a routerLink="/arkadaslar" class="btn outline sm">Arkadaş ekle</a>
+        }
+      </section>
+    </div>
+
+    <section class="card dh-create">
+      <h2>{{ teacher() && !hostPlays() ? '🏟️ Sınıf için canlı oda kur' : '✨ Yeni düello kur' }}</h2>
+
+      @if (teacher()) {
+        <h3>Kim oynayacak?</h3>
+        <div class="dh-chips">
+          <button type="button" [class.selected]="!hostPlays()" (click)="setHostPlays(false)">🏟️ Öğrencilerim (ben yönetirim)</button>
+          <button type="button" [class.selected]="hostPlays()" (click)="setHostPlays(true)">⚔️ Ben de oynarım</button>
+        </div>
+        @if (!hostPlays() && teacherClassList().length) {
+          <h3>Sınıf</h3>
+          <div class="dh-chips">
+            @for (c of teacherClassList(); track c.id) {
+              <button type="button" [class.selected]="classId() === c.id" (click)="classId.set(c.id); pickGrade(c.grade || 1)">🏫 {{ c.name }}</button>
+            }
+          </div>
+        }
+      }
+
+      @if (gradeChoices().length > 1) {
+        <h3>Sınıf düzeyi</h3>
+        <div class="dh-chips">
+          @for (g of gradeChoices(); track g) {
+            <button type="button" [class.selected]="grade() === g" (click)="pickGrade(g)">{{ g }}. sınıf</button>
+          }
+        </div>
+      }
+
+      <h3>Ders</h3>
+      <div class="dh-chips">
+        <button type="button" class="mix" [class.selected]="subject() === MIX" (click)="pickSubject(MIX)">🎲 Karışık (tüm dersler)</button>
+        @for (s of subjects(); track s.subject) {
+          <button type="button" [class.selected]="subject() === s.subject" (click)="pickSubject(s.subject)">{{ s.subject }}</button>
+        }
+        @if (speedPresets().length) {
+          <button type="button" [class.selected]="!!speed()" (click)="pickSpeed(speedPresets()[0].id)">⚡ Hız Turu</button>
+        }
+      </div>
+      @if (subjects().length === 0 && !speedPresets().length) {
+        <p class="dh-muted">Bu düzey için henüz konu yok.</p>
+      }
+
+      @if (speed()) {
+        <h3>Hız Turu</h3>
+        <div class="dh-chips">
+          @for (p of speedPresets(); track p.id) {
+            <button type="button" [class.selected]="speed() === p.id" (click)="speed.set(p.id)">{{ p.emoji }} {{ p.title }} <small>{{ p.grade }}. sınıf</small></button>
+          }
+        </div>
+      } @else if (subject() && subject() !== MIX) {
+        <h3>Ünite / konu</h3>
+        <div class="dh-chips">
+          <button type="button" class="mix" [class.selected]="topic() === MIX" (click)="topic.set(MIX)">🎲 Karışık (tüm üniteler)</button>
+          @for (t of topicsOfSubject(); track t.id) {
+            <button type="button" [class.selected]="topic() === t.id" (click)="topic.set(t.id)">{{ t.topic }}</button>
+          }
+        </div>
+      }
+
+      <div class="dh-opts">
+        <div>
+          <h3>Soru</h3>
+          <div class="dh-chips">
+            @for (n of counts; track n) {
+              <button type="button" [class.selected]="count() === n" (click)="count.set(n)">{{ n }}</button>
+            }
+          </div>
+        </div>
+        <div>
+          <h3>Süre / soru</h3>
+          <div class="dh-chips">
+            @for (n of seconds; track n) {
+              <button type="button" [class.selected]="secPerQ() === n" (click)="secPerQ.set(n)">{{ n }} sn</button>
+            }
+          </div>
+        </div>
+        <div>
+          <h3>Kişi</h3>
+          <select [ngModel]="maxPlayers()" (ngModelChange)="maxPlayers.set(+$event)" aria-label="En çok oyuncu">
+            @for (n of playerChoices(); track n) { <option [value]="n">{{ n }} kişi</option> }
+          </select>
+        </div>
+      </div>
+
+      <h3>Kural</h3>
+      <div class="dh-modes">
+        <button type="button" [class.selected]="mode() === 'kapis'" (click)="mode.set('kapis')">
+          <b>⚡ Kapış</b><small>Soruyu ilk doğru bilen alır. Yanlış yapan o soruda kilitlenir.</small>
+        </button>
+        <button type="button" [class.selected]="mode() === 'herkes'" (click)="mode.set('herkes')">
+          <b>🙋 Herkes cevaplar</b><small>Doğru bilen herkes puan alır, hızlı olan daha çok.</small>
+        </button>
+      </div>
+
+      @if (error()) { <p class="dh-error">{{ error() }}</p> }
+
+      <div class="dh-foot">
+        <button type="button" class="btn primary lg" [disabled]="!config() || busy()" (click)="create()">
+          {{ busy() ? 'Oda hazırlanıyor…' : 'Odayı kur ve kodu al' }}
+        </button>
+      </div>
+    </section>
+
+    @if (history().length) {
+      <section class="card dh-history">
+        <h2>🕘 Son düellolar</h2>
+        <ul>
+          @for (h of history(); track h.matchId) {
+            <li>
+              <span class="dh-out" [class.win]="h.outcome === 'win'" [class.draw]="h.outcome === 'draw'">{{ outcomeText(h.outcome) }}</span>
+              <span class="dh-hist-main">
+                <b>{{ h.title }}</b>
+                <small>Rakip: {{ rivals(h) }} · {{ h.myCorrect }}/{{ h.total }} doğru · {{ h.myScore }} puan{{ h.forfeit ? ' · hükmen' : '' }}</small>
+              </span>
+            </li>
+          }
+        </ul>
+      </section>
+    }
+  }
+</div>

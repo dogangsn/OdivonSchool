@@ -2,6 +2,8 @@ import { Component, computed, input } from '@angular/core';
 import { AppUser } from '../../../models/user';
 import { AvatarChoice, resolveAvatar } from '../../../core/avatar';
 
+const TRUSTED = { xp: Number.MAX_SAFE_INTEGER, role: 'teacher' } as AppUser;
+
 /** Round avatar (animal on a background, optional frame). */
 @Component({
   selector: 'app-avatar',
@@ -14,5 +16,9 @@ export class Avatar {
   /** Preview a choice that is not saved yet. */
   choice = input<AvatarChoice | null>(null);
   size = input(36);
-  r = computed(() => resolveAvatar(this.choice() ?? this.user()?.avatar ?? null, this.user()));
+  /** Başka birinin seçimi (düello rakibi): kilit kontrolü yapılmaz, seçtiği gibi görünür. */
+  trusted = input(false);
+  r = computed(() =>
+    resolveAvatar(this.choice() ?? this.user()?.avatar ?? null, this.trusted() ? TRUSTED : this.user())
+  );
 }

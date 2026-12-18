@@ -10,6 +10,10 @@ import { kitapPdf } from './bookProxy';
 import { destekMesaj } from './support';
 import { dogrulamaMaili } from './verifyEmail';
 import { ogrenciSifre, veliBilgi } from './studentAccounts';
+import { duelCreate, duelInvite, duelSocket } from './duel/api';
+import { arkadasEkle, arkadasKodum, arkadasSil, arkadasYanit, engelKaldir, sinifArkadaslari } from './duel/friends';
+
+export { DuelRoom } from './duel/room';
 
 /** Callable endpoints: the client calls them with httpsCallableFromURL(`/api/<name>`). */
 const CALLABLES: Record<string, CallableHandler> = {
@@ -18,6 +22,14 @@ const CALLABLES: Record<string, CallableHandler> = {
   dogrulamaMaili,
   ogrenciSifre,
   veliBilgi,
+  duelCreate,
+  duelInvite,
+  arkadasKodum,
+  arkadasEkle,
+  arkadasYanit,
+  arkadasSil,
+  engelKaldir,
+  sinifArkadaslari,
 };
 
 export default {
@@ -29,6 +41,7 @@ export default {
     if (name === 'health') return new Response('ok', { headers: { 'Cache-Control': 'no-store' } });
     if (name === 'paytrResult') return paytrResult(request, env);
     if (name === 'kitapPdf') return kitapPdf(request);
+    if (name === 'duel/ws') return duelSocket(request, env);
 
     const handler = CALLABLES[name];
     if (handler) return runCallable(handler, request, env, ctx);

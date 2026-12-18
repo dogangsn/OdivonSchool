@@ -67,7 +67,27 @@ export type Write =
   /** Full replace (set without merge). */
   | { set: string; data: Record<string, unknown>; ifUpdateTime?: string | null }
   /** Only the given top-level fields (set with merge / update). */
-  | { merge: string; data: Record<string, unknown>; ifUpdateTime?: string | null; mustExist?: boolean };
+  | { merge: string; data: Record<string, unknown>; ifUpdateTime?: string | null; mustExist?: boolean; transforms?: Transform[] }
+  /** Delete a document. */
+  | { delete: string };
+
+/** Server-side field transforms (applied after the write's data). */
+export type Transform =
+  | { field: string; increment: number }
+  | { field: string; arrayUnion: unknown[] }
+  | { field: string; serverTime: true };
+
+export interface QueryFilter {
+  field: string;
+  op: 'EQUAL' | 'GREATER_THAN_OR_EQUAL' | 'LESS_THAN' | 'IN' | 'ARRAY_CONTAINS';
+  value: unknown;
+}
+
+export interface QueryDoc {
+  id: string;
+  path: string;
+  data: Record<string, any>;
+}
 
 /** Random 20-char id, like Firestore's auto ids. */
 export function autoId(): string {
@@ -106,11 +126,20 @@ export class Firestore {
   async commit(writes: Write[]): Promise<boolean> {
     const body = {
       writes: writes.map((w) => {
+        if ('delete' in w) return { delete: `${this.root}/${w.delete}` };
         const docPath = 'set' in w ? w.set : w.merge;
         const out: Record<string, unknown> = {
           update: { name: `${this.root}/${docPath}`, fields: toFields(w.data) },
         };
         if ('merge' in w) out.updateMask = { fieldPaths: Object.keys(w.data).map(quoteField) };
+        if ('merge' in w && w.transforms?.length) {
+          out.updateTransforms = w.transforms.map((t) => {
+            const fieldPath = t.field.split('.').map(quoteField).join('.');
+            if ('increment' in t) return { fieldPath, increment: toValue(t.increment) };
+            if ('arrayUnion' in t) return { fieldPath, appendMissingElements: { values: t.arrayUnion.map(toValue) } };
+            return { fieldPath, setToServerValue: 'REQUEST_TIME' };
+          });
+        }
         if (w.ifUpdateTime) out.currentDocument = { updateTime: w.ifUpdateTime };
         else if (w.ifUpdateTime === null) out.currentDocument = { exists: false };
         else if ('merge' in w && w.mustExist) out.currentDocument = { exists: true };
@@ -123,6 +152,46 @@ export class Firestore {
     if (res.status === 409 || /FAILED_PRECONDITION|ABORTED/.test(text)) return false;
     throw new Error(`Firestore commit: ${res.status} ${text}`);
   }
+
+  /** Runs a structured query (each returned document counts as one read). */
+  async query(o: QueryOptions): Promise<QueryDoc[]> {
+    const parent = o.parent ? `${this.root}/${o.parent}` : this.root;
+    const filters = (o.where ?? []).map((f) => ({
+      fieldFilter: { field: { fieldPath: f.field }, op: f.op, value: toValue(f.value) },
+    }));
+    const structuredQuery: Record<string, unknown> = { from: [{ collectionId: o.collection }] };
+    if (filters.length === 1) structuredQuery.where = filters[0];
+    else if (filters.length > 1) structuredQuery.where = { compositeFilter: { op: 'AND', filters } };
+    if (o.orderBy?.length) {
+      structuredQuery.orderBy = o.orderBy.map((x) => ({ field: { fieldPath: x.field }, direction: x.direction ?? 'ASCENDING' }));
+    }
+    if (o.startAtId) {
+      structuredQuery.orderBy = [{ field: { fieldPath: '__name__' }, direction: 'ASCENDING' }];
+      structuredQuery.startAt = { values: [{ referenceValue: `${parent}/${o.collection}/${o.startAtId}` }], before: true };
+    }
+    if (o.limit) structuredQuery.limit = o.limit;
+    const res: Response = await this.call(`${parent}:runQuery`, { method: 'POST', body: JSON.stringify({ structuredQuery }) });
+    if (!res.ok) throw new Error(`Firestore query ${o.collection}: ${res.status} ${await res.text()}`);
+    const rows = (await res.json()) as { document?: { name: string; fields?: Record<string, any> } }[];
+    return rows
+      .filter((r) => r.document)
+      .map((r) => {
+        const name = r.document!.name;
+        const path = name.split('/documents/')[1] ?? name;
+        return { id: path.split('/').pop()!, path, data: fromFields(r.document!.fields ?? {}) };
+      });
+  }
+}
+
+export interface QueryOptions {
+  /** Parent document path for a subcollection query ('' = root). */
+  parent?: string;
+  collection: string;
+  where?: QueryFilter[];
+  orderBy?: { field: string; direction?: 'ASCENDING' | 'DESCENDING' }[];
+  /** Start at this document id (with orderBy __name__). */
+  startAtId?: string;
+  limit?: number;
 }
 
 /** Field paths with characters outside [A-Za-z_0-9] must be back-quoted. */

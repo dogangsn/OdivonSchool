@@ -1,5 +1,7 @@
 export interface Env {
   ASSETS: Fetcher;
+  /** Düello 2.0: oda kodu başına bir Durable Object (src/duel/room.ts). */
+  DUEL_ROOM: DurableObjectNamespace;
   FIREBASE_PROJECT_ID: string;
   APP_URL: string;
   /** OdivonMainApi (PayTR mağazası orada); varsayılan https://mainapi.odivon.com. */

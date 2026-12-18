@@ -10,6 +10,7 @@ import { FirestoreService } from '../../../core/services/firestore';
 import {
   Assignment,
   AssignmentKind,
+  Classroom,
   KIND_LABELS,
   Submission,
   TeacherContent,
@@ -670,6 +671,15 @@ export class ClassDetail {
     { initialValue: [] as Duel[] }
   );
   openDuels = computed(() => this.myDuels().filter((d) => d.status !== 'finished').slice(0, 5));
+
+  async setFriendsClassOnly(c: Classroom, on: boolean) {
+    try {
+      await this.classroomSvc.setFriendsClassOnly(c, on);
+      this.notice.set({ type: 'success', text: on ? 'Öğrenciler artık yalnız sınıf arkadaşlarıyla arkadaş olabilir.' : 'Sınıf dışından arkadaşlık açıldı.' });
+    } catch (err: any) {
+      this.notice.set({ type: 'danger', text: `Kaydedilemedi: ${err?.message ?? err}` });
+    }
+  }
 
   openDuel(preselect: string[] = []) {
     this.duelPicked.set(new Set(preselect));
