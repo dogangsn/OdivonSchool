@@ -38,6 +38,7 @@ for (let i = 0; i < 6; i++) {
   };
 }
 const commits: any[] = [];
+const fcmSent: any[] = [];
 (globalThis as any).fetch = async (url: string, init: any = {}) => {
   url = String(url);
   if (url.includes('jwk')) return new Response(JSON.stringify({ keys: [jwk] }), { headers: { 'cache-control': 'max-age=100' } });
@@ -45,10 +46,16 @@ const commits: any[] = [];
   if (url.endsWith(':runQuery')) {
     const q = JSON.parse(init.body).structuredQuery;
     if (q.startAt) return Response.json([]);
+    const parent = (url.split('/documents')[1] ?? '').replace(/:runQuery$/, '').replace(/^\//, '');
+    const prefix = `${parent ? parent + '/' : ''}${q.from[0].collectionId}/`;
     const out = Object.entries(docs)
-      .filter(([p]) => p.startsWith('questions/'))
+      .filter(([p]) => p.startsWith(prefix) && !p.slice(prefix.length).includes('/'))
       .map(([p, d]) => ({ document: { name: `projects/x/databases/(default)/documents/${p}`, fields: d.fields } }));
     return Response.json(out);
+  }
+  if (url.includes('fcm.googleapis.com')) {
+    fcmSent.push(JSON.parse(init.body).message);
+    return Response.json({ name: 'm1' });
   }
   if (url.endsWith(':commit')) {
     const body = JSON.parse(init.body);
@@ -254,7 +261,12 @@ const created = await call(duelCreate, 'a', { ...cfg, count: 5, refs: ['cat1'] }
 assert.equal(created.count, 5);
 const host = new FakeWS(); host.serializeAttachment({ uid: null }); sockets.push(host);
 await room3.webSocketMessage(host as any, JSON.stringify({ t: 'hello', token: await token('a') }));
+docs['users/b/fcmTokens/t1'] = { fields: { token: str('TOKEN-B'), role: str('student') } };
 await call(duelInvite, 'a', { code: created.code, to: 'b' });
+assert.equal(fcmSent.length, 1, 'davet bildirimi gitti');
+assert.equal(fcmSent[0].token, 'TOKEN-B');
+assert.equal(fcmSent[0].data.link, `/duello/${created.code}`);
+assert.match(fcmSent[0].data.title, /düelloya çağırıyor/);
 const inv = Object.keys(docs).find((k) => k.startsWith('users/b/duelInvites/'));
 assert.ok(inv, 'davet yazıldı');
 assert.equal(docs[inv!].fields.code.stringValue, created.code);

@@ -15,6 +15,7 @@ import { dueCards, outcomeKey } from '../../core/learning';
 import type { ReviewCard } from '../../models/learning';
 import { levelForXp } from '../../games/scoring';
 import { ChildSchool } from './child-school/child-school';
+import { ChildFriends } from './child-friends/child-friends';
 import { DenemeSummaryRow, denemeSummaries } from '../../core/deneme';
 
 const DAY_LABELS = ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'];
@@ -46,7 +47,7 @@ interface MinikView {
 /** /veli — veli paneli: bağlı çocukların haftalık özeti. */
 @Component({
   selector: 'app-parent-home',
-  imports: [RouterLink, ChildSchool],
+  imports: [RouterLink, ChildSchool, ChildFriends],
   templateUrl: './parent-home.html',
   styleUrl: './parent-home.scss',
 })

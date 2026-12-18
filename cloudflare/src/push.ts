@@ -202,3 +202,20 @@ export async function bildirimTetikle(request: Request, env: Env, ctx: Execution
   return new Response('Bildirimler gönderiliyor', { status: 202, headers });
 }
 
+
+/**
+ * Tek kullanıcıya anlık bildirim (ör. düello daveti). Kullanıcının kayıtlı
+ * tarayıcı anahtarlarına gönderir, geçersizleri siler. Anahtar yoksa 1 okuma.
+ */
+export async function pushToUser(env: Env, uid: string, msg: PushMessage): Promise<number> {
+  const db = new Firestore(env);
+  const docs = await db.find({ parent: `users/${uid}`, collection: 'fcmTokens', limit: 10 });
+  const tokens: TokenLite[] = docs
+    .filter((d) => typeof d.data['token'] === 'string' && d.data['token'])
+    .map((d) => ({ path: d.path, token: d.data['token'], role: d.data['role'], gradeLevel: d.data['gradeLevel'], grade: null }));
+  if (!tokens.length) return 0;
+  const results = await sendAll(env, tokens.map((token) => ({ token, msg })));
+  const dead = tokens.filter((_, i) => results[i] === 'dead');
+  if (dead.length) await db.commit(dead.map((t) => ({ remove: t.path }) as Write));
+  return results.filter((r) => r === 'ok').length;
+}

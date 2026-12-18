@@ -7,6 +7,8 @@
 import type { Env } from '../env';
 import { HttpsError, type CallableRequest } from '../callable';
 import { Firestore } from '../firestore';
+import { pushToUser } from '../push';
+import type { PushMessage } from '../pushLogic';
 import { randomCode } from './logic';
 import { loadProfile } from './results';
 import type { InitBody, RoomInfo } from './room';
@@ -106,7 +108,17 @@ export function shareClass(a: string[], b: string[]): boolean {
   return a.some((x) => b.includes(x));
 }
 
-export async function duelInvite(req: CallableRequest, env: Env): Promise<{ ok: true }> {
+/** Düello daveti bildirimi; tag aynı oda için tek bildirim bırakır. */
+export function inviteMessage(fromName: string, title: string, code: string): PushMessage {
+  return {
+    title: `⚔️ ${fromName} seni düelloya çağırıyor`,
+    body: `${title} · Kod: ${code} · 2 dakika içinde katıl!`,
+    link: `/duello/${code}`,
+    tag: `duel-${code}`,
+  };
+}
+
+export async function duelInvite(req: CallableRequest, env: Env, ctx?: ExecutionContext): Promise<{ ok: true }> {
   if (!req.auth) throw new HttpsError('unauthenticated', 'Önce giriş yapmalısın.');
   const uid = req.auth.uid;
   const to = safeId(req.data?.to);
@@ -141,6 +153,13 @@ export async function duelInvite(req: CallableRequest, env: Env): Promise<{ ok: 
     expiresAt: now + DUEL_INVITE_TTL_MS,
   };
   await db.commit([{ set: `users/${to}/duelInvites/${id}`, data: invite as unknown as Record<string, unknown> }]);
+  // Site kapalıysa da haberi olsun: tarayıcı bildirimi (anahtarı yoksa sessizce geçer).
+  const push = pushToUser(env, to, inviteMessage(invite.fromName, invite.title, code)).catch((err) => {
+    console.warn('duel invite push', String(err));
+    return 0;
+  });
+  if (ctx) ctx.waitUntil(push);
+  else await push;
   return { ok: true };
 }
 
