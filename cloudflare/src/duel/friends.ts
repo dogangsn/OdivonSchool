@@ -75,7 +75,7 @@ export async function sinifArkadaslari(
     ids.map(async (cid) => {
       const [cls, members] = await Promise.all([
         db.get(`classes/${cid}`),
-        db.query({ parent: `classes/${cid}`, collection: 'members', limit: 60 }),
+        db.find({ parent: `classes/${cid}`, collection: 'members', limit: 60 }),
       ]);
       if (!cls.exists || !members.some((m) => m.id === uid)) return;
       for (const m of members) {
@@ -184,11 +184,11 @@ export async function arkadasSil(req: CallableRequest, env: Env): Promise<{ ok: 
   const other = safeId(req.data?.uid);
   if (!other) throw new HttpsError('invalid-argument', 'Kişi seçilmedi.');
   const db = new Firestore(env);
-  const writes: Write[] = [{ delete: `users/${uid}/friends/${other}` }, { delete: `users/${other}/friends/${uid}` }];
+  const writes: Write[] = [{ remove: `users/${uid}/friends/${other}` }, { remove: `users/${other}/friends/${uid}` }];
   if (req.data?.block === true) {
     writes.push({ set: `users/${uid}/blocks/${other}`, data: { uid: other, at: Date.now() } });
-    writes.push({ delete: `friendRequests/${uid}_${other}` });
-    writes.push({ delete: `friendRequests/${other}_${uid}` });
+    writes.push({ remove: `friendRequests/${uid}_${other}` });
+    writes.push({ remove: `friendRequests/${other}_${uid}` });
   }
   await db.commit(writes);
   return { ok: true };
@@ -198,7 +198,7 @@ export async function engelKaldir(req: CallableRequest, env: Env): Promise<{ ok:
   const uid = requireAuth(req);
   const other = safeId(req.data?.uid);
   if (!other) throw new HttpsError('invalid-argument', 'Kişi seçilmedi.');
-  await new Firestore(env).commit([{ delete: `users/${uid}/blocks/${other}` }]);
+  await new Firestore(env).commit([{ remove: `users/${uid}/blocks/${other}` }]);
   return { ok: true };
 }
 

@@ -222,9 +222,9 @@
               <div class="sec-text">
                 <strong>🔔 Tarayıcı bildirimleri</strong>
                 @if (isStudentUser()) {
-                  <span>Teslim tarihi yaklaşan ödevlerin, yeni ödevler ve sınıfına eklenen yeni sorular bu tarayıcıya bildirilir.</span>
+                  <span>Sınıfına eklenen yeni sorular ve Odivon duyuruları, site kapalıyken bile bu tarayıcıya bildirilir.</span>
                 } @else {
-                  <span>Süresi dolan ödevlerin teslim durumu ve sınıfınıza katılan yeni öğrenciler bu tarayıcıya bildirilir.</span>
+                  <span>Odivon duyuruları ve yenilikler, site kapalıyken bile bu tarayıcıya bildirilir.</span>
                 }
               </div>
               @switch (push.status()) {
@@ -260,7 +260,7 @@
               }
             }
             @if (isStudentUser()) {
-              <p class="notify-note">📬 Bildirimler tek tek gelmez: günde en fazla bir kez, akşam saatlerinde kısa bir özet olarak gelir.</p>
+              <p class="notify-note">📬 Aynı anda eklenen sorular tek bildirimde toplanır; seni rahatsız etmeyiz.</p>
             }
 
             @if (!isStudentUser() && hasRealEmail()) {

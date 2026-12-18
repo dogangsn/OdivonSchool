@@ -57,7 +57,8 @@ export class SiteHeader {
     return u ? buildAccountLinks(u) : [];
   });
   home = computed(() => homePath(this.user()));
-  showBell = computed(() => isStudent(this.user()));
+  /** Duyurular her role gider; öğrenciler ayrıca yeni soru ve öğretmen mesajlarını görür. */
+  showBell = computed(() => !!this.user());
   showAvatar = computed(() => isStudent(this.user()));
 
   private url = toSignal(

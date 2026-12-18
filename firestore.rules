@@ -470,14 +470,19 @@ service cloud.firestore {
       }
 
       // Browser/phone push tokens (FCM). Only the owner manages them; the
-      // daily digest function reads them with the Admin SDK.
+      // Worker (cloudflare/src/push.ts) reads them with the service account.
+      // role/gradeLevel/grade are copies from the user doc, used only to pick
+      // who gets which notification (no extra user reads when sending).
       match /fcmTokens/{tokenId} {
         allow read, delete: if isOwner(userId);
         allow create, update: if isOwner(userId) &&
-          request.resource.data.keys().hasOnly(['token', 'createdAt', 'userAgent']) &&
+          request.resource.data.keys().hasOnly(['token', 'createdAt', 'userAgent', 'role', 'gradeLevel', 'grade']) &&
           request.resource.data.token is string &&
           request.resource.data.token.size() < 4096 &&
-          request.resource.data.createdAt is int;
+          request.resource.data.createdAt is int &&
+          (!('role' in request.resource.data) || (request.resource.data.role is string && request.resource.data.role.size() <= 20)) &&
+          (!('gradeLevel' in request.resource.data) || request.resource.data.gradeLevel == null || (request.resource.data.gradeLevel is string && request.resource.data.gradeLevel.size() <= 20)) &&
+          (!('grade' in request.resource.data) || request.resource.data.grade == null || request.resource.data.grade is int);
       }
     }
 
@@ -570,6 +575,13 @@ service cloud.firestore {
     // screen, read by every student's notification bell.
     match /poolUpdates/{updateId} {
       allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Yöneticinin yayınladığı duyurular (yönetim paneli → Bildirimler).
+    // Zil herkese gösterir; tarayıcı bildirimini Worker gönderir (push.ts).
+    match /announcements/{announcementId} {
+      allow read: if isSignedIn();
       allow write: if isAdmin();
     }
 

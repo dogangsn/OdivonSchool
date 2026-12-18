@@ -19,9 +19,30 @@
   <div class="bell-panel">
     <div class="bell-head">
       <strong>Bildirimler</strong>
-      <span>Öğretmeninin mesajları ve sınıfına eklenen yeni sorular</span>
+      <span>{{ student() ? 'Duyurular, öğretmeninin mesajları ve sınıfına eklenen yeni sorular' : 'Odivon duyuruları ve yenilikler' }}</span>
     </div>
+    @if (push.status() === 'off') {
+      <button type="button" class="bell-push" (click)="enablePush()" [disabled]="push.busy()">
+        <span>🔔</span>
+        <span><strong>Tarayıcı bildirimlerini aç</strong><small>Site kapalıyken de haberin olsun.</small></span>
+      </button>
+    }
+    @if (pushError()) {
+      <div class="bell-push-error">{{ pushError() }}</div>
+    }
     <ul>
+      @for (a of notifications.announcements(); track a.id) {
+        <li [class.unread]="notifications.isUnread(a)">
+          <a [routerLink]="a.link || null" (click)="close()" [class.no-link]="!a.link">
+            <span class="n-icon">📣</span>
+            <span class="n-body">
+              <strong>{{ a.title }}</strong>
+              <span class="n-topic n-msg">{{ a.body }}</span>
+              <span class="n-time">{{ a.createdAt | date: 'd MMM, HH:mm' }}</span>
+            </span>
+          </a>
+        </li>
+      }
       @for (m of notifications.messages(); track m.id) {
         <li [class.unread]="notifications.isUnread(m)">
           <a [routerLink]="m.link || '/panel'" (click)="close()">
@@ -46,8 +67,8 @@
           </a>
         </li>
       } @empty {
-        @if (notifications.messages().length === 0) {
-        <li class="bell-empty">Henüz bildirim yok. Sınıfına yeni soru eklenince burada göreceksin.</li>
+        @if (notifications.messages().length === 0 && notifications.announcements().length === 0) {
+        <li class="bell-empty">{{ student() ? 'Henüz bildirim yok. Sınıfına yeni soru eklenince burada göreceksin.' : 'Henüz bildirim yok.' }}</li>
         }
       }
     </ul>

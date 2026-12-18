@@ -122,8 +122,8 @@ export class Profile {
         this.notifyMessage.set({
           type: 'success',
           text: this.isStudentUser()
-            ? 'Bildirimler açıldı. Yeni bir şey olduğunda günde en fazla bir özet alacaksın.'
-            : 'Bildirimler açıldı. Sınıflarınızla ilgili günlük kısa özet bu tarayıcıya gelecek.',
+            ? 'Bildirimler açıldı. Yeni sorular ve duyurular bu tarayıcıya gelecek.'
+            : 'Bildirimler açıldı. Odivon duyuruları bu tarayıcıya gelecek.',
         });
       }
     } catch (err: any) {

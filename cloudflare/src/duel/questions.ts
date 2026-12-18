@@ -61,9 +61,9 @@ export async function categoryPool(env: Env, categoryId: string): Promise<RoomQu
     { field: 'reviewStatus', op: 'EQUAL' as const, value: 'approved' },
   ];
   // Rastgele bir noktadan başla ki büyük konularda hep aynı 80 soru gelmesin.
-  let docs = await db.query({ collection: 'questions', where, startAtId: autoId(), limit: POOL_FETCH });
+  let docs = await db.find({ collection: 'questions', where, startAtId: autoId(), limit: POOL_FETCH });
   if (docs.length < POOL_FETCH) {
-    const head = await db.query({ collection: 'questions', where, startAtId: '', limit: POOL_FETCH - docs.length });
+    const head = await db.find({ collection: 'questions', where, startAtId: '', limit: POOL_FETCH - docs.length });
     const seen = new Set(docs.map((d) => d.id));
     docs = docs.concat(head.filter((d) => !seen.has(d.id)));
   }
