@@ -79,6 +79,8 @@ export class Solve implements OnInit, OnDestroy {
     // Wait for Firebase to restore the session before applying the guest quota;
     // appUser() is still null at this point even for signed-in users.
     this.auth.authState$.pipe(take(1)).subscribe(async (fbUser) => {
+      // Misafir: hak sunucuda da sayılır (çerez silmek sıfırlamasın).
+      if (!fbUser) await this.guestQuota.sync();
       if (!fbUser && !this.guestQuota.canSolve()) {
         this.isQuotaBlocked.set(true);
         this.isLoading.set(false);

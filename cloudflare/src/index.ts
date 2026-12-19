@@ -15,6 +15,8 @@ import { duelCreate, duelInvite, duelSocket } from './duel/api';
 import { arkadasEkle, arkadasKodum, arkadasSil, arkadasYanit, engelKaldir, sinifArkadaslari } from './duel/friends';
 
 export { DuelRoom } from './duel/room';
+export { GuestQuota } from './guestQuota';
+import { misafirHak } from './guestQuota';
 import { davetKodum, davetKullan } from './referral';
 import { mobilOturum } from './mobileSession';
 
@@ -36,6 +38,7 @@ const CALLABLES: Record<string, CallableHandler> = {
   davetKodum,
   davetKullan,
   mobilOturum,
+  misafirHak,
 };
 
 export default {

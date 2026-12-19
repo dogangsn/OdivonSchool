@@ -40,7 +40,16 @@
   // FIREBASE_SERVICE_ACCOUNT (service account JSON),
   // HOSTINGER_MAIL_API_TOKEN, HOSTINGER_MAILBOX_RESOURCE_ID (doğrulama e-postası, info@odivon.com).
   // Düello 2.0: oda başına bir Durable Object (SQLite depolu, WebSocket Hibernation).
-  "durable_objects": { "bindings": [{ "name": "DUEL_ROOM", "class_name": "DuelRoom" }] },
-  "migrations": [{ "tag": "v1-duel-room", "new_sqlite_classes": ["DuelRoom"] }],
+  // Misafir test hakkı: IP (önek) başına günlük sayaç (src/guestQuota.ts); çerez silinince sıfırlanmaz.
+  "durable_objects": {
+    "bindings": [
+      { "name": "DUEL_ROOM", "class_name": "DuelRoom" },
+      { "name": "GUEST_QUOTA", "class_name": "GuestQuota" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1-duel-room", "new_sqlite_classes": ["DuelRoom"] },
+    { "tag": "v2-guest-quota", "new_sqlite_classes": ["GuestQuota"] }
+  ],
   "observability": { "enabled": true }
 }
