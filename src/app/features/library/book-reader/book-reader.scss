@@ -698,14 +698,47 @@
 
 @media (max-width: 640px) {
   .br-shell {
-    height: 100vh;
-    height: 100dvh;
+    height: calc(100vh - 60px);
+    height: calc(100dvh - 60px);
     min-height: 460px;
+    /* scrollIntoView yapışkan site başlığının altına kaydırsın. */
+    scroll-margin-top: 60px;
   }
 
+  /* Mobil uygulamada sitenin başlığı yok: okuyucu tüm ekranı kullanır. */
+  :host-context(html.in-app) .br-shell {
+    height: 100vh;
+    height: 100dvh;
+  }
+
+  /* Telefonda: geri + kitap adı ilk satırda, araçlar ikinci satırda yatay kayar. */
   .br-top {
+    flex-wrap: wrap;
     padding: 8px 10px;
-    gap: 8px;
+    gap: 6px 8px;
+  }
+
+  .br-title {
+    flex: 1 1 calc(100% - 52px);
+
+    small {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  .br-tools {
+    flex: 1 1 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 4px 0 2px;
+  }
+
+  .br-tool {
+    flex-shrink: 0;
+    height: 36px;
+    min-width: 40px;
   }
 
   .br-tool.wide {

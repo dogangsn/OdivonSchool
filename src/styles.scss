@@ -552,3 +552,13 @@ html.a11y-reduce-motion *::after {
 body.nav-drawer-open {
   overflow: hidden;
 }
+
+/* Mobil uygulamanın WebView'ı: uygulamanın kendi başlığı var, sitenin başlığı ve alt bilgisi gizlenir. */
+html.in-app {
+  app-site-header,
+  .app-footer,
+  .skip-link,
+  app-install-banner {
+    display: none !important;
+  }
+}

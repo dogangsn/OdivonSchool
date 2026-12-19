@@ -25,3 +25,11 @@ export function isNativeShell(): boolean {
   }
   return yes;
 }
+
+/**
+ * React Native uygulamasının WebView'ı ("OdivonMobile"): uygulamanın kendi
+ * başlığı ve sekmeleri olduğu için sitenin başlığı ve alt bilgisi gizlenir.
+ */
+export function isEmbeddedApp(ua: string = typeof navigator === 'undefined' ? '' : navigator.userAgent): boolean {
+  return /OdivonMobile/i.test(ua);
+}

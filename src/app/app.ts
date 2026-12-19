@@ -1,3 +1,4 @@
+import { isEmbeddedApp } from './core/native-shell';
 import { environment } from '../environments/environment';
 import { Component, computed, inject } from '@angular/core';
 import { Router, RouterLink, RouterOutlet } from '@angular/router';
@@ -34,6 +35,8 @@ export class App {
   constructor() {
     // Davet linki (?davet=KOD) hangi sayfaya gelirse gelsin hatırlanır.
     captureInviteFromUrl(globalThis.location?.search ?? '');
+    // Mobil uygulamanın içinde sitenin kendi başlığı/alt bilgisi gizlenir (styles.scss html.in-app).
+    if (typeof document !== 'undefined' && isEmbeddedApp()) document.documentElement.classList.add('in-app');
     // Davetle gelen kişinin ödülünü e-postası doğrulanınca ister.
     inject(ReferralService);
   }
