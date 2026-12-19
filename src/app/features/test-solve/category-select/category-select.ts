@@ -1,7 +1,7 @@
 import { Component, inject, signal, computed } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { toSignal, toObservable } from '@angular/core/rxjs-interop';
-import { switchMap } from 'rxjs';
+import { switchMap, take } from 'rxjs';
 import { FirestoreService } from '../../../core/services/firestore';
 import { AuthService } from '../../../core/services/auth';
 import { GuestQuotaService } from '../../../core/services/guest-quota';
@@ -32,6 +32,10 @@ export class CategorySelect {
   appUser = toSignal(this.auth.appUser$, { initialValue: null });
 
   constructor() {
+    // Misafirin kalan hakkını sunucudan tazele (çerez silinse de doğru sayı görünsün).
+    this.auth.authState$.pipe(take(1)).subscribe((u) => {
+      if (!u) void this.guestQuota.sync();
+    });
     this.auth.appUser$.subscribe((user) => {
       if (user?.gradeLevel) {
         this.level.set(user.gradeLevel);
