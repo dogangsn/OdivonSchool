@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "check": "tsc --noEmit",
-    "test": "esbuild test/api.test.ts test/support.test.ts test/verifyEmail.test.ts test/studentAccounts.test.ts test/duel.test.ts test/duelRoom.test.ts test/push.test.ts test/referral.test.ts --bundle --alias:cloudflare:workers=./test/shims/cloudflare-workers.ts --platform=node --format=esm --outdir=.test --out-extension:.js=.mjs --log-level=warning && node .test/api.test.mjs && node .test/support.test.mjs && node .test/verifyEmail.test.mjs && node .test/studentAccounts.test.mjs && node .test/duel.test.mjs && node .test/duelRoom.test.mjs && node .test/push.test.mjs && node .test/referral.test.mjs",
+    "test": "esbuild test/api.test.ts test/support.test.ts test/verifyEmail.test.ts test/studentAccounts.test.ts test/duel.test.ts test/duelRoom.test.ts test/push.test.ts test/referral.test.ts test/mobileSession.test.ts --bundle --alias:cloudflare:workers=./test/shims/cloudflare-workers.ts --platform=node --format=esm --outdir=.test --out-extension:.js=.mjs --log-level=warning && node .test/api.test.mjs && node .test/support.test.mjs && node .test/verifyEmail.test.mjs && node .test/studentAccounts.test.mjs && node .test/duel.test.mjs && node .test/duelRoom.test.mjs && node .test/push.test.mjs && node .test/referral.test.mjs && node .test/mobileSession.test.mjs",
     "dev": "wrangler dev",
     "deploy": "wrangler deploy"
   },

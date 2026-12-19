@@ -16,6 +16,7 @@ import { arkadasEkle, arkadasKodum, arkadasSil, arkadasYanit, engelKaldir, sinif
 
 export { DuelRoom } from './duel/room';
 import { davetKodum, davetKullan } from './referral';
+import { mobilOturum } from './mobileSession';
 
 /** Callable endpoints: the client calls them with httpsCallableFromURL(`/api/<name>`). */
 const CALLABLES: Record<string, CallableHandler> = {
@@ -34,6 +35,7 @@ const CALLABLES: Record<string, CallableHandler> = {
   sinifArkadaslari,
   davetKodum,
   davetKullan,
+  mobilOturum,
 };
 
 export default {

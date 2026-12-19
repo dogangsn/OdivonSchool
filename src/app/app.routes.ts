@@ -11,6 +11,8 @@ export const routes: Routes = [
   { path: '', loadComponent: () => import('./features/home/home').then(m => m.Home) },
 
   { path: 'giris', loadComponent: () => import('./features/auth/login/login').then(m => m.Login) },
+  // Mobil uygulamadan oturum aktarımı (cloudflare/src/mobileSession.ts).
+  { path: 'mobil-giris', loadComponent: () => import('./features/auth/mobile-login/mobile-login').then(m => m.MobileLogin) },
   { path: 'kayit', loadComponent: () => import('./features/auth/register/register').then(m => m.Register) },
   // E-posta doğrulama / şifre sıfırlama bağlantılarının açıldığı Odivon sayfası (Firebase'in sade sayfası yerine).
   { path: 'hesap-islem', loadComponent: () => import('./features/auth/account-action/account-action').then(m => m.AccountAction) },
