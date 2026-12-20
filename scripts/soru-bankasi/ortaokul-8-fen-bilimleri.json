@@ -1,86 +1,1381 @@
 {
   "ortaokul-8-fen-bilimleri-t1": [
-    {"o": "FB.8.1.1", "d": 2, "q": "Mevsimlerin oluşmasının temel nedeni nedir?", "s": ["Dünya'nın eksen eğikliği ve Güneş etrafında dolanması", "Dünya'nın Güneş'e bazen yaklaşıp bazen uzaklaşması", "Ay'ın Dünya etrafında dolanması", "Dünya'nın kendi ekseni etrafında dönmesi"], "a": 0, "e": "Eksen eğikliği nedeniyle Dünya Güneş etrafında dolanırken yarım kürelere düşen ışınların açısı değişir ve mevsimler oluşur."},
-    {"o": "FB.8.1.1", "d": 2, "q": "21 Haziran'da Kuzey Yarım Küre'de hangi durum yaşanır?", "s": ["En uzun gündüz yaşanır ve yaz mevsimi başlar", "En uzun gece yaşanır", "Gece ve gündüz eşit olur", "Kış mevsimi başlar"], "a": 0, "e": "21 Haziran'da Güneş ışınları Kuzey Yarım Küre'ye en dik açıyla gelir; en uzun gündüz yaşanır ve yaz başlar."},
-    {"o": "FB.8.1.1", "d": 3, "q": "21 Aralık'ta Güney Yarım Küre'de hangi mevsim başlar?", "s": ["Yaz", "Kış", "İlkbahar", "Sonbahar"], "a": 0, "e": "21 Aralık'ta Güneş ışınları Güney Yarım Küre'ye daha dik geldiğinden orada yaz mevsimi başlar."},
-    {"o": "FB.8.1.1", "d": 2, "q": "Gece ile gündüzün bütün dünyada eşit olduğu tarihler hangileridir?", "s": ["21 Mart ve 23 Eylül", "21 Haziran ve 21 Aralık", "1 Ocak ve 1 Temmuz", "23 Nisan ve 19 Mayıs"], "a": 0, "e": "21 Mart ve 23 Eylül'de Güneş ışınları Ekvator'a dik gelir ve tüm dünyada gece ile gündüz eşit olur."},
-    {"o": "FB.8.1.1", "d": 3, "q": "Dünya'nın eksen eğikliği olmasaydı aşağıdakilerden hangisi yaşanırdı?", "s": ["Belirgin mevsimler oluşmazdı", "Gece ve gündüz oluşmazdı", "Dünya Güneş etrafında dönmezdi", "Ay evreleri oluşmazdı"], "a": 0, "e": "Eksen eğikliği olmasaydı yarım kürelere düşen ışınların açısı yıl boyunca değişmez ve belirgin mevsimler oluşmazdı."},
-    {"o": "FB.8.1.2", "d": 2, "q": "Kısa süreli atmosfer olaylarına ne ad verilir?", "s": ["Hava olayları", "İklim", "Mevsim", "Yer şekilleri"], "a": 0, "e": "Kısa süre içinde değişen yağış, rüzgâr ve sıcaklık gibi atmosfer olaylarına hava olayları denir."},
-    {"o": "FB.8.1.2", "d": 2, "q": "Geniş bir bölgede uzun yıllar boyunca görülen hava olaylarının ortalamasına ne ad verilir?", "s": ["İklim", "Hava durumu", "Meteoroloji", "Rüzgâr"], "a": 0, "e": "İklim, geniş bir alanda en az 30-35 yıllık gözlemlerle belirlenen ortalama hava koşullarıdır."},
-    {"o": "FB.8.1.2", "d": 3, "q": "\"Yarın İstanbul'da sağanak yağış bekleniyor.\" ifadesi hangi kavramla ilgilidir?", "s": ["Hava durumu", "İklim", "Klimatoloji", "Mevsim"], "a": 0, "e": "Kısa süreli ve belirli bir yerdeki atmosfer koşullarından söz edildiği için bu ifade hava durumuyla ilgilidir."},
-    {"o": "FB.8.1.2", "d": 2, "q": "İklim bilimi ile uğraşan bilim insanlarına ne ad verilir?", "s": ["Klimatolog", "Meteorolog", "Jeolog", "Astronom"], "a": 0, "e": "İklimi inceleyen bilim dalı klimatoloji, bu alanda çalışan bilim insanları klimatologdur."},
-    {"o": "FB.8.1.2", "d": 2, "q": "Hava olaylarını inceleyen ve hava durumu tahmini yapan bilim insanlarına ne ad verilir?", "s": ["Meteorolog", "Klimatolog", "Biyolog", "Kimyager"], "a": 0, "e": "Meteoroloji hava olaylarını inceler; bu alanda çalışan bilim insanlarına meteorolog denir."}
+    {
+      "o": "FB.8.1.1",
+      "d": 2,
+      "q": "Mevsimlerin oluşmasının temel nedeni nedir?",
+      "s": [
+        "Dünya'nın eksen eğikliği ve Güneş etrafında dolanması",
+        "Dünya'nın Güneş'e bazen yaklaşıp bazen uzaklaşması",
+        "Ay'ın Dünya etrafında dolanması",
+        "Dünya'nın kendi ekseni etrafında dönmesi"
+      ],
+      "a": 0,
+      "e": "Eksen eğikliği nedeniyle Dünya Güneş etrafında dolanırken yarım kürelere düşen ışınların açısı değişir ve mevsimler oluşur."
+    },
+    {
+      "o": "FB.8.1.1",
+      "d": 2,
+      "q": "21 Haziran'da Kuzey Yarım Küre'de hangi durum yaşanır?",
+      "s": [
+        "En uzun gündüz yaşanır ve yaz mevsimi başlar",
+        "En uzun gece yaşanır",
+        "Gece ve gündüz eşit olur",
+        "Kış mevsimi başlar"
+      ],
+      "a": 0,
+      "e": "21 Haziran'da Güneş ışınları Kuzey Yarım Küre'ye en dik açıyla gelir; en uzun gündüz yaşanır ve yaz başlar."
+    },
+    {
+      "o": "FB.8.1.1",
+      "d": 3,
+      "q": "21 Aralık'ta Güney Yarım Küre'de hangi mevsim başlar?",
+      "s": [
+        "Yaz",
+        "Kış",
+        "İlkbahar",
+        "Sonbahar"
+      ],
+      "a": 0,
+      "e": "21 Aralık'ta Güneş ışınları Güney Yarım Küre'ye daha dik geldiğinden orada yaz mevsimi başlar."
+    },
+    {
+      "o": "FB.8.1.1",
+      "d": 2,
+      "q": "Gece ile gündüzün bütün dünyada eşit olduğu tarihler hangileridir?",
+      "s": [
+        "21 Mart ve 23 Eylül",
+        "21 Haziran ve 21 Aralık",
+        "1 Ocak ve 1 Temmuz",
+        "23 Nisan ve 19 Mayıs"
+      ],
+      "a": 0,
+      "e": "21 Mart ve 23 Eylül'de Güneş ışınları Ekvator'a dik gelir ve tüm dünyada gece ile gündüz eşit olur."
+    },
+    {
+      "o": "FB.8.1.1",
+      "d": 3,
+      "q": "Dünya'nın eksen eğikliği olmasaydı aşağıdakilerden hangisi yaşanırdı?",
+      "s": [
+        "Belirgin mevsimler oluşmazdı",
+        "Gece ve gündüz oluşmazdı",
+        "Dünya Güneş etrafında dönmezdi",
+        "Ay evreleri oluşmazdı"
+      ],
+      "a": 0,
+      "e": "Eksen eğikliği olmasaydı yarım kürelere düşen ışınların açısı yıl boyunca değişmez ve belirgin mevsimler oluşmazdı."
+    },
+    {
+      "o": "FB.8.1.2",
+      "d": 2,
+      "q": "Kısa süreli atmosfer olaylarına ne ad verilir?",
+      "s": [
+        "Hava olayları",
+        "İklim",
+        "Mevsim",
+        "Yer şekilleri"
+      ],
+      "a": 0,
+      "e": "Kısa süre içinde değişen yağış, rüzgâr ve sıcaklık gibi atmosfer olaylarına hava olayları denir."
+    },
+    {
+      "o": "FB.8.1.2",
+      "d": 2,
+      "q": "Geniş bir bölgede uzun yıllar boyunca görülen hava olaylarının ortalamasına ne ad verilir?",
+      "s": [
+        "İklim",
+        "Hava durumu",
+        "Meteoroloji",
+        "Rüzgâr"
+      ],
+      "a": 0,
+      "e": "İklim, geniş bir alanda en az 30-35 yıllık gözlemlerle belirlenen ortalama hava koşullarıdır."
+    },
+    {
+      "o": "FB.8.1.2",
+      "d": 3,
+      "q": "\"Yarın İstanbul'da sağanak yağış bekleniyor.\" ifadesi hangi kavramla ilgilidir?",
+      "s": [
+        "Hava durumu",
+        "İklim",
+        "Klimatoloji",
+        "Mevsim"
+      ],
+      "a": 0,
+      "e": "Kısa süreli ve belirli bir yerdeki atmosfer koşullarından söz edildiği için bu ifade hava durumuyla ilgilidir."
+    },
+    {
+      "o": "FB.8.1.2",
+      "d": 2,
+      "q": "İklim bilimi ile uğraşan bilim insanlarına ne ad verilir?",
+      "s": [
+        "Klimatolog",
+        "Meteorolog",
+        "Jeolog",
+        "Astronom"
+      ],
+      "a": 0,
+      "e": "İklimi inceleyen bilim dalı klimatoloji, bu alanda çalışan bilim insanları klimatologdur."
+    },
+    {
+      "o": "FB.8.1.2",
+      "d": 2,
+      "q": "Hava olaylarını inceleyen ve hava durumu tahmini yapan bilim insanlarına ne ad verilir?",
+      "s": [
+        "Meteorolog",
+        "Klimatolog",
+        "Biyolog",
+        "Kimyager"
+      ],
+      "a": 0,
+      "e": "Meteoroloji hava olaylarını inceler; bu alanda çalışan bilim insanlarına meteorolog denir."
+    },
+    {
+      "o": "FB.8.1.1",
+      "d": 2,
+      "q": "Dünya’da mevsimlerin oluşmasının iki temel nedeni hangisidir?",
+      "s": [
+        "Eksen eğikliği ve Güneş etrafında dolanma",
+        "Kendi etrafında dönme ve Ay’ın çekimi",
+        "Güneş’e yaklaşma ve rüzgâr",
+        "Depremler ve bulutlar"
+      ],
+      "a": 0,
+      "e": "23°27' eksen eğikliği ile yıllık dolanma hareketi mevsimleri oluşturur."
+    },
+    {
+      "o": "FB.8.1.1",
+      "d": 2,
+      "q": "21 Mart tarihinde Kuzey Yarım Küre’de hangi mevsim başlar?",
+      "s": [
+        "İlkbahar",
+        "Sonbahar",
+        "Yaz",
+        "Kış"
+      ],
+      "a": 0,
+      "e": "21 Mart ekinoksunda Kuzey Yarım Küre'de ilkbahar, Güney Yarım Küre'de sonbahar başlar."
+    },
+    {
+      "o": "FB.8.1.2",
+      "d": 2,
+      "q": "Yüksek basınç alanından alçak basınç alanına doğru yatay hava hareketine ne denir?",
+      "s": [
+        "Rüzgâr",
+        "Yağmur",
+        "Sis",
+        "Kırağı"
+      ],
+      "a": 0,
+      "e": "Rüzgâr daima soğuk (yüksek basınç) bölgeden sıcak (alçak basınç) bölgeye eser."
+    },
+    {
+      "o": "FB.8.1.2",
+      "d": 2,
+      "q": "İklimi inceleyen bilim dalı ve bilim insanı hangisidir?",
+      "s": [
+        "Klimatoloji – Klimatolog",
+        "Meteoroloji – Meteorolog",
+        "Jeoloji – Jeolog",
+        "Biyoloji – Biyolog"
+      ],
+      "a": 0,
+      "e": "Uzun yılların hava ortalamasını klimatoloji, günlük hava olaylarını meteoroloji inceler."
+    },
+    {
+      "o": "FB.8.1.1",
+      "d": 2,
+      "q": "21 Haziran’da Türkiye’de (Kuzey Yarım Küre) hangi mevsim başlar?",
+      "s": [
+        "Yaz",
+        "Kış",
+        "Sonbahar",
+        "İlkbahar"
+      ],
+      "a": 0,
+      "e": "21 Haziran Kuzey Yarım Küre'de en uzun gündüz ve yaz başlangıcıdır."
+    }
   ],
   "ortaokul-8-fen-bilimleri-t2": [
-    {"o": "FB.8.2.1", "d": 2, "q": "Basit makineler ile ilgili aşağıdakilerden hangisi doğrudur?", "s": ["İşi kolaylaştırır ancak işten kazanç sağlamaz", "Yapılan işi azaltır", "Enerji üretir", "Her zaman yoldan kazanç sağlar"], "a": 0, "e": "Basit makineler kuvvetten veya yoldan kazanç sağlayarak işi kolaylaştırır; ancak yapılan iş azalmaz."},
-    {"o": "FB.8.2.1", "d": 2, "q": "Sabit makaralarda kuvvet ile ilgili hangisi doğrudur?", "s": ["Kuvvetten kazanç sağlanmaz, yalnızca kuvvetin yönü değişir", "Kuvvet yarıya iner", "Kuvvet iki katına çıkar", "Kuvvet sıfır olur"], "a": 0, "e": "Sabit makara kuvvetin yönünü değiştirerek işi kolaylaştırır; kuvvetten kazanç sağlamaz."},
-    {"o": "FB.8.2.1", "d": 3, "q": "Ağırlığı 100 N olan bir yük, ağırlığı önemsiz tek bir hareketli makarayla dengelenmek isteniyor. Uygulanması gereken kuvvet kaç N'dur?", "s": ["50", "100", "200", "25"], "a": 0, "e": "Tek hareketli makarada yük iki ip tarafından taşınır; bu yüzden gereken kuvvet yükün yarısı yani 50 N olur."},
-    {"o": "FB.8.2.1", "d": 2, "q": "Aşağıdakilerden hangisi kaldıraç örneğidir?", "s": ["Makas", "Vida", "Rampa", "Bayrak direğindeki makara"], "a": 0, "e": "Makas, destek noktası iki kol arasında bulunan çift kaldıraç örneğidir."},
-    {"o": "FB.8.2.1", "d": 3, "q": "Bir kaldıraçta destek noktası yüke yaklaştırılırsa (kuvvet kolu uzarsa) uygulanması gereken kuvvet nasıl değişir?", "s": ["Azalır", "Artar", "Değişmez", "Sıfır olur"], "a": 0, "e": "Kuvvet kolu uzadıkça ve yük kolu kısaldıkça yükü kaldırmak için gereken kuvvet azalır."},
-    {"o": "FB.8.2.1", "d": 2, "q": "Ağır bir yükü kamyona taşımak için kullanılan eğik düzlemin uzunluğu artırılırsa ne olur?", "s": ["Uygulanan kuvvet azalır ama alınan yol artar", "Uygulanan kuvvet artar", "Yapılan iş azalır", "Yük daha ağır olur"], "a": 0, "e": "Eğik düzlem uzadıkça eğim azalır; yükü çıkarmak daha az kuvvet gerektirir ancak daha uzun yol alınır."},
-    {"o": "FB.8.2.1", "d": 2, "q": "Vidanın yapısı hangi basit makineye benzer?", "s": ["Eğik düzlem", "Sabit makara", "Çıkrık", "Dişli çark"], "a": 0, "e": "Vida, bir silindirin etrafına sarılmış eğik düzlem gibidir."},
-    {"o": "FB.8.2.1", "d": 3, "q": "Kuyudan su çekmekte kullanılan ve kol ile silindirden oluşan basit makine hangisidir?", "s": ["Çıkrık", "Eğik düzlem", "Kama", "Makas"], "a": 0, "e": "Çıkrıkta kol, silindirden daha büyük bir çember çizdiği için kuvvetten kazanç sağlanır."},
-    {"o": "FB.8.2.2", "d": 2, "q": "Bisikletteki pedal ve zincir sistemi hangi basit makinelerden oluşur?", "s": ["Dişli çark ve çıkrık", "Eğik düzlem ve kama", "Makara ve vida", "Kaldıraç ve kama"], "a": 0, "e": "Bisiklette pedal bir çıkrık gibi çalışır; zincir ise dişli çarkları birbirine bağlar."},
-    {"o": "FB.8.2.2", "d": 2, "q": "Birden fazla basit makinenin bir araya gelmesiyle oluşan makinelere ne ad verilir?", "s": ["Bileşik makine", "Basit makine", "Hareketli makara", "Sabit makara"], "a": 0, "e": "Bisiklet, el matkabı ve kıyma makinesi gibi birden fazla basit makineden oluşan makinelere bileşik makine denir."}
+    {
+      "o": "FB.8.2.1",
+      "d": 2,
+      "q": "Basit makineler ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "s": [
+        "İşi kolaylaştırır ancak işten kazanç sağlamaz",
+        "Yapılan işi azaltır",
+        "Enerji üretir",
+        "Her zaman yoldan kazanç sağlar"
+      ],
+      "a": 0,
+      "e": "Basit makineler kuvvetten veya yoldan kazanç sağlayarak işi kolaylaştırır; ancak yapılan iş azalmaz."
+    },
+    {
+      "o": "FB.8.2.1",
+      "d": 2,
+      "q": "Sabit makaralarda kuvvet ile ilgili hangisi doğrudur?",
+      "s": [
+        "Kuvvetten kazanç sağlanmaz, yalnızca kuvvetin yönü değişir",
+        "Kuvvet yarıya iner",
+        "Kuvvet iki katına çıkar",
+        "Kuvvet sıfır olur"
+      ],
+      "a": 0,
+      "e": "Sabit makara kuvvetin yönünü değiştirerek işi kolaylaştırır; kuvvetten kazanç sağlamaz."
+    },
+    {
+      "o": "FB.8.2.1",
+      "d": 3,
+      "q": "Ağırlığı 100 N olan bir yük, ağırlığı önemsiz tek bir hareketli makarayla dengelenmek isteniyor. Uygulanması gereken kuvvet kaç N'dur?",
+      "s": [
+        "50",
+        "100",
+        "200",
+        "25"
+      ],
+      "a": 0,
+      "e": "Tek hareketli makarada yük iki ip tarafından taşınır; bu yüzden gereken kuvvet yükün yarısı yani 50 N olur."
+    },
+    {
+      "o": "FB.8.2.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi kaldıraç örneğidir?",
+      "s": [
+        "Makas",
+        "Vida",
+        "Rampa",
+        "Bayrak direğindeki makara"
+      ],
+      "a": 0,
+      "e": "Makas, destek noktası iki kol arasında bulunan çift kaldıraç örneğidir."
+    },
+    {
+      "o": "FB.8.2.1",
+      "d": 3,
+      "q": "Bir kaldıraçta destek noktası yüke yaklaştırılırsa (kuvvet kolu uzarsa) uygulanması gereken kuvvet nasıl değişir?",
+      "s": [
+        "Azalır",
+        "Artar",
+        "Değişmez",
+        "Sıfır olur"
+      ],
+      "a": 0,
+      "e": "Kuvvet kolu uzadıkça ve yük kolu kısaldıkça yükü kaldırmak için gereken kuvvet azalır."
+    },
+    {
+      "o": "FB.8.2.1",
+      "d": 2,
+      "q": "Ağır bir yükü kamyona taşımak için kullanılan eğik düzlemin uzunluğu artırılırsa ne olur?",
+      "s": [
+        "Uygulanan kuvvet azalır ama alınan yol artar",
+        "Uygulanan kuvvet artar",
+        "Yapılan iş azalır",
+        "Yük daha ağır olur"
+      ],
+      "a": 0,
+      "e": "Eğik düzlem uzadıkça eğim azalır; yükü çıkarmak daha az kuvvet gerektirir ancak daha uzun yol alınır."
+    },
+    {
+      "o": "FB.8.2.1",
+      "d": 2,
+      "q": "Vidanın yapısı hangi basit makineye benzer?",
+      "s": [
+        "Eğik düzlem",
+        "Sabit makara",
+        "Çıkrık",
+        "Dişli çark"
+      ],
+      "a": 0,
+      "e": "Vida, bir silindirin etrafına sarılmış eğik düzlem gibidir."
+    },
+    {
+      "o": "FB.8.2.1",
+      "d": 3,
+      "q": "Kuyudan su çekmekte kullanılan ve kol ile silindirden oluşan basit makine hangisidir?",
+      "s": [
+        "Çıkrık",
+        "Eğik düzlem",
+        "Kama",
+        "Makas"
+      ],
+      "a": 0,
+      "e": "Çıkrıkta kol, silindirden daha büyük bir çember çizdiği için kuvvetten kazanç sağlanır."
+    },
+    {
+      "o": "FB.8.2.2",
+      "d": 2,
+      "q": "Bisikletteki pedal ve zincir sistemi hangi basit makinelerden oluşur?",
+      "s": [
+        "Dişli çark ve çıkrık",
+        "Eğik düzlem ve kama",
+        "Makara ve vida",
+        "Kaldıraç ve kama"
+      ],
+      "a": 0,
+      "e": "Bisiklette pedal bir çıkrık gibi çalışır; zincir ise dişli çarkları birbirine bağlar."
+    },
+    {
+      "o": "FB.8.2.2",
+      "d": 2,
+      "q": "Birden fazla basit makinenin bir araya gelmesiyle oluşan makinelere ne ad verilir?",
+      "s": [
+        "Bileşik makine",
+        "Basit makine",
+        "Hareketli makara",
+        "Sabit makara"
+      ],
+      "a": 0,
+      "e": "Bisiklet, el matkabı ve kıyma makinesi gibi birden fazla basit makineden oluşan makinelere bileşik makine denir."
+    },
+    {
+      "o": "FB.8.2.1",
+      "d": 2,
+      "q": "Sabit makarada kuvvetten kazanç var mıdır?",
+      "s": [
+        "Hayır, yalnızca kuvvetin yönünü değiştirir.",
+        "Evet, 2 kat kazanç vardır.",
+        "Evet, 4 kat kazanç vardır.",
+        "Yoldan kazanç vardır."
+      ],
+      "a": 0,
+      "e": "Sabit makara iş kolaylığı sağlar ancak kuvvetten veya yoldan kazanç sağlamaz."
+    },
+    {
+      "o": "FB.8.2.1",
+      "d": 2,
+      "q": "Hareketli tek makarada 60 N’luk bir yükü dengelemek için kaç N kuvvet gerekir?",
+      "s": [
+        "30 N",
+        "60 N",
+        "120 N",
+        "15 N"
+      ],
+      "a": 0,
+      "e": "Hareketli makarada kuvvetten 2 kat kazanç vardır: F = P / 2 = 30 N."
+    },
+    {
+      "o": "FB.8.2.2",
+      "d": 2,
+      "q": "Basit makinelerde aşağıdakilerden hangisinden asla kazanç sağlanamaz?",
+      "s": [
+        "İşten ve enerjiden",
+        "Kuvvetten",
+        "Yoldan",
+        "Kuvvetin yönünden"
+      ],
+      "a": 0,
+      "e": "Hiçbir basit makine işten veya enerjiden kazanç sağlamaz; sadece iş kolaylığı sunar."
+    },
+    {
+      "o": "FB.8.2.2",
+      "d": 2,
+      "q": "Eğik düzlemin boyu uzatılıp yüksekliği sabit tutulursa kuvvet kazancı nasıl değişir?",
+      "s": [
+        "Artar",
+        "Azalır",
+        "Değişmez",
+        "Sıfır olur"
+      ],
+      "a": 0,
+      "e": "Eğik düzlemde kuvvet kazancı L / h oranına eşittir; boy (L) arttıkça kazanç artar."
+    },
+    {
+      "o": "FB.8.2.1",
+      "d": 2,
+      "q": "El arabası ve ceviz kıracağı hangi tür kaldıraca örnektir?",
+      "s": [
+        "Yükün ortada olduğu kaldıraç",
+        "Desteğin ortada olduğu kaldıraç",
+        "Kuvvetin ortada olduğu kaldıraç",
+        "Sabit makara"
+      ],
+      "a": 0,
+      "e": "Yük ortada olduğunda kuvvet kolu yük kolundan uzun olur ve her zaman kuvvetten kazanç sağlanır."
+    }
   ],
   "ortaokul-8-fen-bilimleri-t3": [
-    {"o": "FB.8.3.1", "d": 2, "q": "Nükleotid, gen, DNA ve kromozom kavramlarını küçükten büyüğe doğru sıralayan seçenek hangisidir?", "s": ["Nükleotid, gen, DNA, kromozom", "Gen, nükleotid, DNA, kromozom", "Kromozom, DNA, gen, nükleotid", "DNA, gen, kromozom, nükleotid"], "a": 0, "e": "Nükleotidler genleri, genler DNA'yı oluşturur; DNA ise proteinlerle birlikte kromozomları meydana getirir."},
-    {"o": "FB.8.3.2", "d": 2, "q": "DNA'daki adenin bazı hangi baz ile eşleşir?", "s": ["Timin", "Guanin", "Sitozin", "Adenin"], "a": 0, "e": "DNA'da adenin karşısında timin, guanin karşısında sitozin bulunur."},
-    {"o": "FB.8.3.2", "d": 3, "q": "Bir DNA molekülünde 300 adenin bulunuyorsa kaç tane timin bulunur?", "s": ["300", "150", "600", "Bilinemez"], "a": 0, "e": "Adenin her zaman timinle eşleştiği için DNA'da adenin sayısı timin sayısına eşittir."},
-    {"o": "FB.8.3.3", "d": 2, "q": "Mitoz bölünme ile ilgili hangisi doğrudur?", "s": ["Oluşan hücrelerin kromozom sayısı ana hücreyle aynıdır", "Üreme hücreleri oluşturur", "Kromozom sayısını yarıya indirir", "Dört farklı hücre oluşturur"], "a": 0, "e": "Mitozda bir hücreden kromozom sayısı ana hücreyle aynı olan iki yeni hücre oluşur."},
-    {"o": "FB.8.3.3", "d": 3, "q": "Mayoz bölünmenin canlılar için önemi nedir?", "s": ["Üreme hücrelerinde kromozom sayısını yarıya indirerek nesiller boyu sabit kalmasını sağlaması", "Yaraların iyileşmesini sağlaması", "Büyümeyi sağlaması", "Tek hücrelilerde üremeyi sağlaması"], "a": 0, "e": "Mayoz, üreme hücrelerinde kromozom sayısını yarıya indirir; döllenmeyle sayı tekrar tamamlanır ve türün kromozom sayısı sabit kalır."},
-    {"o": "FB.8.3.4", "d": 2, "q": "Ortaya çıkabilmesi için genin iki alelde de bulunması gereken özelliğe ne ad verilir?", "s": ["Çekinik özellik", "Baskın özellik", "Mutasyon", "Modifikasyon"], "a": 0, "e": "Çekinik özellik, ancak iki alel de çekinik olduğunda (homozigot çekinik) ortaya çıkar."},
-    {"o": "FB.8.3.5", "d": 3, "q": "Bezelyede sarı tohum (S) yeşile (s) baskındır. Ss genotipli iki bezelye çaprazlanırsa oluşacak bezelyelerin yaklaşık kaçta kaçı yeşil tohumlu olur?", "s": ["1/4", "1/2", "3/4", "Tamamı"], "a": 0, "e": "Ss ile Ss çaprazlamasında SS, Ss, Ss ve ss genotipleri oluşur; yalnızca ss yeşil olduğu için oran 1/4'tür."},
-    {"o": "FB.8.3.6", "d": 2, "q": "Akraba evliliklerinin çocuklarda kalıtsal hastalık görülme ihtimalini artırmasının nedeni nedir?", "s": ["Akrabaların aynı çekinik genleri taşıma olasılığının yüksek olması", "Akrabaların farklı kan gruplarında olması", "Akraba evliliğinde mutasyon olmaması", "Çevre koşullarının değişmesi"], "a": 0, "e": "Akrabalar benzer genler taşıdığından çekinik hastalık genlerinin çocukta bir araya gelme olasılığı artar."},
-    {"o": "FB.8.3.7", "d": 2, "q": "DNA'nın yapısında meydana gelen kalıcı değişikliklere ne ad verilir?", "s": ["Mutasyon", "Modifikasyon", "Adaptasyon", "Mitoz"], "a": 0, "e": "DNA'da meydana gelen ve kalıtsal olabilen kalıcı değişikliklere mutasyon denir."},
-    {"o": "FB.8.3.8", "d": 2, "q": "Kutup ayılarının beyaz kürklü olması ve kalın yağ tabakasına sahip olması neye örnektir?", "s": ["Adaptasyon", "Modifikasyon", "Mutasyon", "Mitoz"], "a": 0, "e": "Canlının yaşadığı ortamda hayatta kalma şansını artıran kalıtsal özelliklere adaptasyon denir."}
+    {
+      "o": "FB.8.3.1",
+      "d": 2,
+      "q": "Nükleotid, gen, DNA ve kromozom kavramlarını küçükten büyüğe doğru sıralayan seçenek hangisidir?",
+      "s": [
+        "Nükleotid, gen, DNA, kromozom",
+        "Gen, nükleotid, DNA, kromozom",
+        "Kromozom, DNA, gen, nükleotid",
+        "DNA, gen, kromozom, nükleotid"
+      ],
+      "a": 0,
+      "e": "Nükleotidler genleri, genler DNA'yı oluşturur; DNA ise proteinlerle birlikte kromozomları meydana getirir."
+    },
+    {
+      "o": "FB.8.3.2",
+      "d": 2,
+      "q": "DNA'daki adenin bazı hangi baz ile eşleşir?",
+      "s": [
+        "Timin",
+        "Guanin",
+        "Sitozin",
+        "Adenin"
+      ],
+      "a": 0,
+      "e": "DNA'da adenin karşısında timin, guanin karşısında sitozin bulunur."
+    },
+    {
+      "o": "FB.8.3.2",
+      "d": 3,
+      "q": "Bir DNA molekülünde 300 adenin bulunuyorsa kaç tane timin bulunur?",
+      "s": [
+        "300",
+        "150",
+        "600",
+        "Bilinemez"
+      ],
+      "a": 0,
+      "e": "Adenin her zaman timinle eşleştiği için DNA'da adenin sayısı timin sayısına eşittir."
+    },
+    {
+      "o": "FB.8.3.3",
+      "d": 2,
+      "q": "Mitoz bölünme ile ilgili hangisi doğrudur?",
+      "s": [
+        "Oluşan hücrelerin kromozom sayısı ana hücreyle aynıdır",
+        "Üreme hücreleri oluşturur",
+        "Kromozom sayısını yarıya indirir",
+        "Dört farklı hücre oluşturur"
+      ],
+      "a": 0,
+      "e": "Mitozda bir hücreden kromozom sayısı ana hücreyle aynı olan iki yeni hücre oluşur."
+    },
+    {
+      "o": "FB.8.3.3",
+      "d": 3,
+      "q": "Mayoz bölünmenin canlılar için önemi nedir?",
+      "s": [
+        "Üreme hücrelerinde kromozom sayısını yarıya indirerek nesiller boyu sabit kalmasını sağlaması",
+        "Yaraların iyileşmesini sağlaması",
+        "Büyümeyi sağlaması",
+        "Tek hücrelilerde üremeyi sağlaması"
+      ],
+      "a": 0,
+      "e": "Mayoz, üreme hücrelerinde kromozom sayısını yarıya indirir; döllenmeyle sayı tekrar tamamlanır ve türün kromozom sayısı sabit kalır."
+    },
+    {
+      "o": "FB.8.3.4",
+      "d": 2,
+      "q": "Ortaya çıkabilmesi için genin iki alelde de bulunması gereken özelliğe ne ad verilir?",
+      "s": [
+        "Çekinik özellik",
+        "Baskın özellik",
+        "Mutasyon",
+        "Modifikasyon"
+      ],
+      "a": 0,
+      "e": "Çekinik özellik, ancak iki alel de çekinik olduğunda (homozigot çekinik) ortaya çıkar."
+    },
+    {
+      "o": "FB.8.3.5",
+      "d": 3,
+      "q": "Bezelyede sarı tohum (S) yeşile (s) baskındır. Ss genotipli iki bezelye çaprazlanırsa oluşacak bezelyelerin yaklaşık kaçta kaçı yeşil tohumlu olur?",
+      "s": [
+        "1/4",
+        "1/2",
+        "3/4",
+        "Tamamı"
+      ],
+      "a": 0,
+      "e": "Ss ile Ss çaprazlamasında SS, Ss, Ss ve ss genotipleri oluşur; yalnızca ss yeşil olduğu için oran 1/4'tür."
+    },
+    {
+      "o": "FB.8.3.6",
+      "d": 2,
+      "q": "Akraba evliliklerinin çocuklarda kalıtsal hastalık görülme ihtimalini artırmasının nedeni nedir?",
+      "s": [
+        "Akrabaların aynı çekinik genleri taşıma olasılığının yüksek olması",
+        "Akrabaların farklı kan gruplarında olması",
+        "Akraba evliliğinde mutasyon olmaması",
+        "Çevre koşullarının değişmesi"
+      ],
+      "a": 0,
+      "e": "Akrabalar benzer genler taşıdığından çekinik hastalık genlerinin çocukta bir araya gelme olasılığı artar."
+    },
+    {
+      "o": "FB.8.3.7",
+      "d": 2,
+      "q": "DNA'nın yapısında meydana gelen kalıcı değişikliklere ne ad verilir?",
+      "s": [
+        "Mutasyon",
+        "Modifikasyon",
+        "Adaptasyon",
+        "Mitoz"
+      ],
+      "a": 0,
+      "e": "DNA'da meydana gelen ve kalıtsal olabilen kalıcı değişikliklere mutasyon denir."
+    },
+    {
+      "o": "FB.8.3.8",
+      "d": 2,
+      "q": "Kutup ayılarının beyaz kürklü olması ve kalın yağ tabakasına sahip olması neye örnektir?",
+      "s": [
+        "Adaptasyon",
+        "Modifikasyon",
+        "Mutasyon",
+        "Mitoz"
+      ],
+      "a": 0,
+      "e": "Canlının yaşadığı ortamda hayatta kalma şansını artıran kalıtsal özelliklere adaptasyon denir."
+    },
+    {
+      "o": "FB.8.3.1",
+      "d": 1,
+      "q": "DNA’nın en küçük yapı birimine ne ad verilir?",
+      "s": [
+        "Nükleotit",
+        "Gen",
+        "Kromozom",
+        "Hücre"
+      ],
+      "a": 0,
+      "e": "DNA'nın yapı birimi nükleotit, görev birimi gendir."
+    },
+    {
+      "o": "FB.8.3.1",
+      "d": 2,
+      "q": "Büyükten küçüğe doğru kalıtım birimleri sıralaması (KeDiGeN) hangisidir?",
+      "s": [
+        "Kromozom > DNA > Gen > Nükleotit",
+        "Nükleotit > Gen > DNA > Kromozom",
+        "DNA > Kromozom > Gen > Nükleotit",
+        "Gen > DNA > Kromozom > Nükleotit"
+      ],
+      "a": 0,
+      "e": "KeDiGeN kodlamasıyla: Kromozom > DNA > Gen > Nükleotit."
+    },
+    {
+      "o": "FB.8.3.2",
+      "d": 2,
+      "q": "Melez (Aa × Aa) iki bezelyenin çaprazlanmasında çekinik (aa) fenotip olasılığı yüzde kaçtır?",
+      "s": [
+        "%25",
+        "%50",
+        "%75",
+        "%100"
+      ],
+      "a": 0,
+      "e": "Aa × Aa → AA, Aa, Aa, aa (4 olasılıktan 1'i = %25)."
+    },
+    {
+      "o": "FB.8.3.3",
+      "d": 2,
+      "q": "Çevre etkisiyle genlerin işleyişinde meydana gelen, kalıtsal OLMAYAN değişimlere ne denir?",
+      "s": [
+        "Modifikasyon",
+        "Mutasyon",
+        "Adaptasyon",
+        "Doğal seçilim"
+      ],
+      "a": 0,
+      "e": "Çuha çiçeğinin sıcaklığa göre renk değiştirmesi ve bronzlaşma modifikasyondur."
+    },
+    {
+      "o": "FB.8.3.3",
+      "d": 2,
+      "q": "Kutup ayılarının beyaz kürklü ve kalın yağ tabakalı olması neye örnektir?",
+      "s": [
+        "Adaptasyon",
+        "Modifikasyon",
+        "Mutasyon",
+        "Klonlama"
+      ],
+      "a": 0,
+      "e": "Canlının yaşadığı ortama uyum sağlayarak hayatta kalma şansını artıran kalıtsal özellikler adaptasyondur."
+    }
   ],
   "ortaokul-8-fen-bilimleri-t4": [
-    {"o": "FB.8.4.1", "d": 2, "q": "Sesin oluşması için ne gereklidir?", "s": ["Bir cismin titreşmesi", "Bir cismin ışık yayması", "Bir cismin ısınması", "Bir cismin mıknatıslanması"], "a": 0, "e": "Ses, titreşen cisimlerin oluşturduğu titreşimlerin bir ortamda yayılmasıyla oluşur."},
-    {"o": "FB.8.4.2", "d": 2, "q": "Ses hangi ortamda yayılamaz?", "s": ["Boşluk", "Hava", "Su", "Demir"], "a": 0, "e": "Sesin yayılması için madde (ortam) gerekir; boşlukta tanecik olmadığından ses yayılamaz."},
-    {"o": "FB.8.4.2", "d": 3, "q": "Ses en hızlı hangi ortamda yayılır?", "s": ["Katı", "Sıvı", "Gaz", "Boşluk"], "a": 0, "e": "Tanecikleri birbirine en yakın olan katılarda ses en hızlı, gazlarda en yavaş yayılır."},
-    {"o": "FB.8.4.3", "d": 2, "q": "Sesin ince ya da kalın olmasını belirleyen özellik hangisidir?", "s": ["Frekans (perde)", "Şiddet", "Hız", "Yayılma ortamı"], "a": 0, "e": "Frekansı yüksek olan sesler ince, frekansı düşük olan sesler kalın duyulur."},
-    {"o": "FB.8.4.3", "d": 3, "q": "Gitarın teli gerginleştirildiğinde çıkan ses nasıl değişir?", "s": ["İncelir", "Kalınlaşır", "Şiddeti sıfıra iner", "Değişmez"], "a": 0, "e": "Tel gerginleştikçe daha hızlı titreşir, frekansı artar ve ses incelir."},
-    {"o": "FB.8.4.4", "d": 2, "q": "Ses kaynağından uzaklaştıkça duyulan sesin şiddeti nasıl değişir?", "s": ["Azalır", "Artar", "Değişmez", "Önce artar sonra azalır"], "a": 0, "e": "Ses enerjisi yayıldıkça dağılır; bu yüzden kaynaktan uzaklaştıkça sesin şiddeti azalır."},
-    {"o": "FB.8.4.4", "d": 2, "q": "Sesin şiddeti hangi birimle ölçülür?", "s": ["Desibel", "Hertz", "Newton", "Joule"], "a": 0, "e": "Sesin şiddeti desibel (dB) ile ölçülür; hertz ise frekans birimidir."},
-    {"o": "FB.8.4.5", "d": 2, "q": "Boş bir salonda konuşulduğunda yankı duyulmasının nedeni nedir?", "s": ["Sesin duvarlardan yansıması", "Sesin soğurulması", "Sesin kırılması", "Sesin boşlukta yayılması"], "a": 0, "e": "Ses sert ve düz yüzeylere çarpınca yansır ve tekrar duyulur; buna yankı denir."},
-    {"o": "FB.8.4.5", "d": 3, "q": "Konser salonlarının duvarlarının yumuşak ve pürüzlü malzemelerle kaplanmasının amacı nedir?", "s": ["Sesi soğurarak yankıyı azaltmak", "Sesi daha çok yansıtmak", "Sesin hızını artırmak", "Sesin frekansını değiştirmek"], "a": 0, "e": "Yumuşak ve gözenekli yüzeyler sesi soğurur; böylece yankı azalır ve ses daha net duyulur."},
-    {"o": "FB.8.4.6", "d": 2, "q": "Ses kirliliğini azaltmak için aşağıdakilerden hangisi yapılabilir?", "s": ["Yolların kenarına ağaç dikmek", "Gece yüksek sesle müzik dinlemek", "Gereksiz yere korna çalmak", "Pencereleri yalıtımsız yapmak"], "a": 0, "e": "Ağaçlar sesi soğurup dağıtarak yol kenarlarındaki gürültünün yerleşim alanlarına ulaşmasını azaltır."}
+    {
+      "o": "FB.8.4.1",
+      "d": 2,
+      "q": "Sesin oluşması için ne gereklidir?",
+      "s": [
+        "Bir cismin titreşmesi",
+        "Bir cismin ışık yayması",
+        "Bir cismin ısınması",
+        "Bir cismin mıknatıslanması"
+      ],
+      "a": 0,
+      "e": "Ses, titreşen cisimlerin oluşturduğu titreşimlerin bir ortamda yayılmasıyla oluşur."
+    },
+    {
+      "o": "FB.8.4.2",
+      "d": 2,
+      "q": "Ses hangi ortamda yayılamaz?",
+      "s": [
+        "Boşluk",
+        "Hava",
+        "Su",
+        "Demir"
+      ],
+      "a": 0,
+      "e": "Sesin yayılması için madde (ortam) gerekir; boşlukta tanecik olmadığından ses yayılamaz."
+    },
+    {
+      "o": "FB.8.4.2",
+      "d": 3,
+      "q": "Ses en hızlı hangi ortamda yayılır?",
+      "s": [
+        "Katı",
+        "Sıvı",
+        "Gaz",
+        "Boşluk"
+      ],
+      "a": 0,
+      "e": "Tanecikleri birbirine en yakın olan katılarda ses en hızlı, gazlarda en yavaş yayılır."
+    },
+    {
+      "o": "FB.8.4.3",
+      "d": 2,
+      "q": "Sesin ince ya da kalın olmasını belirleyen özellik hangisidir?",
+      "s": [
+        "Frekans (perde)",
+        "Şiddet",
+        "Hız",
+        "Yayılma ortamı"
+      ],
+      "a": 0,
+      "e": "Frekansı yüksek olan sesler ince, frekansı düşük olan sesler kalın duyulur."
+    },
+    {
+      "o": "FB.8.4.3",
+      "d": 3,
+      "q": "Gitarın teli gerginleştirildiğinde çıkan ses nasıl değişir?",
+      "s": [
+        "İncelir",
+        "Kalınlaşır",
+        "Şiddeti sıfıra iner",
+        "Değişmez"
+      ],
+      "a": 0,
+      "e": "Tel gerginleştikçe daha hızlı titreşir, frekansı artar ve ses incelir."
+    },
+    {
+      "o": "FB.8.4.4",
+      "d": 2,
+      "q": "Ses kaynağından uzaklaştıkça duyulan sesin şiddeti nasıl değişir?",
+      "s": [
+        "Azalır",
+        "Artar",
+        "Değişmez",
+        "Önce artar sonra azalır"
+      ],
+      "a": 0,
+      "e": "Ses enerjisi yayıldıkça dağılır; bu yüzden kaynaktan uzaklaştıkça sesin şiddeti azalır."
+    },
+    {
+      "o": "FB.8.4.4",
+      "d": 2,
+      "q": "Sesin şiddeti hangi birimle ölçülür?",
+      "s": [
+        "Desibel",
+        "Hertz",
+        "Newton",
+        "Joule"
+      ],
+      "a": 0,
+      "e": "Sesin şiddeti desibel (dB) ile ölçülür; hertz ise frekans birimidir."
+    },
+    {
+      "o": "FB.8.4.5",
+      "d": 2,
+      "q": "Boş bir salonda konuşulduğunda yankı duyulmasının nedeni nedir?",
+      "s": [
+        "Sesin duvarlardan yansıması",
+        "Sesin soğurulması",
+        "Sesin kırılması",
+        "Sesin boşlukta yayılması"
+      ],
+      "a": 0,
+      "e": "Ses sert ve düz yüzeylere çarpınca yansır ve tekrar duyulur; buna yankı denir."
+    },
+    {
+      "o": "FB.8.4.5",
+      "d": 3,
+      "q": "Konser salonlarının duvarlarının yumuşak ve pürüzlü malzemelerle kaplanmasının amacı nedir?",
+      "s": [
+        "Sesi soğurarak yankıyı azaltmak",
+        "Sesi daha çok yansıtmak",
+        "Sesin hızını artırmak",
+        "Sesin frekansını değiştirmek"
+      ],
+      "a": 0,
+      "e": "Yumuşak ve gözenekli yüzeyler sesi soğurur; böylece yankı azalır ve ses daha net duyulur."
+    },
+    {
+      "o": "FB.8.4.6",
+      "d": 2,
+      "q": "Ses kirliliğini azaltmak için aşağıdakilerden hangisi yapılabilir?",
+      "s": [
+        "Yolların kenarına ağaç dikmek",
+        "Gece yüksek sesle müzik dinlemek",
+        "Gereksiz yere korna çalmak",
+        "Pencereleri yalıtımsız yapmak"
+      ],
+      "a": 0,
+      "e": "Ağaçlar sesi soğurup dağıtarak yol kenarlarındaki gürültünün yerleşim alanlarına ulaşmasını azaltır."
+    },
+    {
+      "o": "FB.8.4.1",
+      "d": 1,
+      "q": "Ses dalgaları aşağıdaki ortamlardan hangisinde YAYILMAZ?",
+      "s": [
+        "Uzay boşluğunda",
+        "Katılarda",
+        "Sıvılarda",
+        "Havadaki gazlarda"
+      ],
+      "a": 0,
+      "e": "Ses mekanik bir dalgadır, yayılması için maddesel ortam gerekir; boşlukta yayılmaz."
+    },
+    {
+      "o": "FB.8.4.2",
+      "d": 2,
+      "q": "Sesin yayılma sürati en hızlı hangi fiziksel hâlde gerçekleşir?",
+      "s": [
+        "Katı",
+        "Sıvı",
+        "Gaz",
+        "Boşluk"
+      ],
+      "a": 0,
+      "e": "Tanecikler birbirine en yakın katılarda olduğu için ses en hızlı katılarda yayılır."
+    },
+    {
+      "o": "FB.8.4.3",
+      "d": 2,
+      "q": "Sesin bir engele çarpıp geri dönmesi olayına ne ad verilir?",
+      "s": [
+        "Yankı (yansıma)",
+        "Soğurulma",
+        "Kırılma",
+        "Çınlama"
+      ],
+      "a": 0,
+      "e": "Sert ve pürüzsüz yüzeylerden sesin yansıyarak tekrar duyulmasına yankı denir."
+    },
+    {
+      "o": "FB.8.4.3",
+      "d": 2,
+      "q": "Sinema ve konser salonlarının duvarlarının yumuşak gözenekli malzemeyle kaplanmasının amacı nedir?",
+      "s": [
+        "Sesi soğurarak yankıyı önlemek",
+        "Yankıyı artırmak",
+        "Sesi hızlandırmak",
+        "Işığı artırmak"
+      ],
+      "a": 0,
+      "e": "Gözenekli ve yumuşak malzemeler sesi soğurarak akustik kaliteyi artırır."
+    },
+    {
+      "o": "FB.8.4.1",
+      "d": 2,
+      "q": "Ses şiddetini (gürlüğünü) ifade etmek için kullanılan birim hangisidir?",
+      "s": [
+        "Desibel (dB)",
+        "Newton (N)",
+        "Joule (J)",
+        "Volt (V)"
+      ],
+      "a": 0,
+      "e": "Ses düzeyi desibel (dB) birimiyle ölçülür."
+    }
   ],
   "ortaokul-8-fen-bilimleri-t5": [
-    {"o": "FB.8.5.1", "d": 2, "q": "Aşağıdakilerden hangisi metallerin genel özelliklerinden biridir?", "s": ["Isı ve elektriği iyi iletirler", "Kırılgandırlar", "Mat görünürler", "Oda sıcaklığında hepsi gazdır"], "a": 0, "e": "Metaller parlak görünür, ısı ve elektriği iyi iletir, işlenebilir yapıdadır."},
-    {"o": "FB.8.5.1", "d": 2, "q": "Periyodik tablonun en son grubunda (8A) bulunan ve kolay tepkimeye girmeyen elementlere ne ad verilir?", "s": ["Soy gazlar", "Metaller", "Yarı metaller", "Halojenler"], "a": 0, "e": "8A grubundaki helyum, neon ve argon gibi elementler kararlı yapıda olduğu için soy gaz olarak adlandırılır."},
-    {"o": "FB.8.5.2", "d": 2, "q": "Aşağıdakilerden hangisi kimyasal değişimdir?", "s": ["Demirin paslanması", "Buzun erimesi", "Kâğıdın yırtılması", "Şekerin suda çözünmesi"], "a": 0, "e": "Demirin paslanmasında yeni bir madde oluşur; bu yüzden kimyasal değişimdir. Diğerleri fiziksel değişimdir."},
-    {"o": "FB.8.5.2", "d": 3, "q": "Fiziksel değişim ile ilgili hangisi doğrudur?", "s": ["Maddenin kimliği değişmez", "Yeni bir madde oluşur", "Atomların türü değişir", "Her zaman gaz çıkışı olur"], "a": 0, "e": "Fiziksel değişimlerde maddenin yalnızca dış görünüşü veya hâli değişir; kimliği ve iç yapısı aynı kalır."},
-    {"o": "FB.8.5.3", "d": 2, "q": "Kimyasal tepkimelerde aşağıdakilerden hangisi korunur?", "s": ["Toplam kütle", "Maddelerin rengi", "Moleküllerin türü", "Maddelerin hâli"], "a": 0, "e": "Kütlenin korunumu kanununa göre kimyasal tepkimelerde tepkimeye girenlerin toplam kütlesi oluşan ürünlerin toplam kütlesine eşittir."},
-    {"o": "FB.8.5.4", "d": 2, "q": "Ekmek hamurunun mayalanarak kabarması hangi tür değişime örnektir?", "s": ["Kimyasal değişim", "Fiziksel değişim", "Hâl değişimi", "Çözünme"], "a": 0, "e": "Mayalanmada maya hamurdaki şekeri parçalar ve karbondioksit gazı oluşur; yeni madde oluştuğu için kimyasal değişimdir."},
-    {"o": "FB.8.5.5", "d": 2, "q": "Asitlerin genel özelliklerinden biri hangisidir?", "s": ["Tatları ekşidir", "Tatları acıdır", "Ele kayganlık hissi verirler", "Kırmızı turnusol kâğıdını maviye çevirirler"], "a": 0, "e": "Asitlerin tadı ekşidir ve mavi turnusol kâğıdını kırmızıya çevirir; acı tat ve kayganlık bazların özelliğidir."},
-    {"o": "FB.8.5.6", "d": 2, "q": "Kırmızı turnusol kâğıdını maviye çeviren madde için ne söylenebilir?", "s": ["Bazdır", "Asittir", "Nötrdür", "Tuzdur"], "a": 0, "e": "Bazlar kırmızı turnusol kâğıdını maviye çevirir."},
-    {"o": "FB.8.5.7", "d": 3, "q": "pH değeri 2 olan bir çözelti için hangisi söylenebilir?", "s": ["Kuvvetli asittir", "Kuvvetli bazdır", "Nötrdür", "Zayıf bazdır"], "a": 0, "e": "pH değeri 7'den küçük olanlar asittir; değer 0'a yaklaştıkça asitlik kuvvetlenir."},
-    {"o": "FB.8.5.8", "d": 2, "q": "Asit yağmurlarının tarihî eserlere etkisi nedir?", "s": ["Mermer ve taş yapıları aşındırması", "Yapıları daha sağlam hâle getirmesi", "Hiçbir etkisinin olmaması", "Yapıların rengini parlatması"], "a": 0, "e": "Asit yağmurları mermer gibi kireç taşı içeren yapılarla tepkimeye girerek bunları aşındırır."}
+    {
+      "o": "FB.8.5.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi metallerin genel özelliklerinden biridir?",
+      "s": [
+        "Isı ve elektriği iyi iletirler",
+        "Kırılgandırlar",
+        "Mat görünürler",
+        "Oda sıcaklığında hepsi gazdır"
+      ],
+      "a": 0,
+      "e": "Metaller parlak görünür, ısı ve elektriği iyi iletir, işlenebilir yapıdadır."
+    },
+    {
+      "o": "FB.8.5.1",
+      "d": 2,
+      "q": "Periyodik tablonun en son grubunda (8A) bulunan ve kolay tepkimeye girmeyen elementlere ne ad verilir?",
+      "s": [
+        "Soy gazlar",
+        "Metaller",
+        "Yarı metaller",
+        "Halojenler"
+      ],
+      "a": 0,
+      "e": "8A grubundaki helyum, neon ve argon gibi elementler kararlı yapıda olduğu için soy gaz olarak adlandırılır."
+    },
+    {
+      "o": "FB.8.5.2",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi kimyasal değişimdir?",
+      "s": [
+        "Demirin paslanması",
+        "Buzun erimesi",
+        "Kâğıdın yırtılması",
+        "Şekerin suda çözünmesi"
+      ],
+      "a": 0,
+      "e": "Demirin paslanmasında yeni bir madde oluşur; bu yüzden kimyasal değişimdir. Diğerleri fiziksel değişimdir."
+    },
+    {
+      "o": "FB.8.5.2",
+      "d": 3,
+      "q": "Fiziksel değişim ile ilgili hangisi doğrudur?",
+      "s": [
+        "Maddenin kimliği değişmez",
+        "Yeni bir madde oluşur",
+        "Atomların türü değişir",
+        "Her zaman gaz çıkışı olur"
+      ],
+      "a": 0,
+      "e": "Fiziksel değişimlerde maddenin yalnızca dış görünüşü veya hâli değişir; kimliği ve iç yapısı aynı kalır."
+    },
+    {
+      "o": "FB.8.5.3",
+      "d": 2,
+      "q": "Kimyasal tepkimelerde aşağıdakilerden hangisi korunur?",
+      "s": [
+        "Toplam kütle",
+        "Maddelerin rengi",
+        "Moleküllerin türü",
+        "Maddelerin hâli"
+      ],
+      "a": 0,
+      "e": "Kütlenin korunumu kanununa göre kimyasal tepkimelerde tepkimeye girenlerin toplam kütlesi oluşan ürünlerin toplam kütlesine eşittir."
+    },
+    {
+      "o": "FB.8.5.4",
+      "d": 2,
+      "q": "Ekmek hamurunun mayalanarak kabarması hangi tür değişime örnektir?",
+      "s": [
+        "Kimyasal değişim",
+        "Fiziksel değişim",
+        "Hâl değişimi",
+        "Çözünme"
+      ],
+      "a": 0,
+      "e": "Mayalanmada maya hamurdaki şekeri parçalar ve karbondioksit gazı oluşur; yeni madde oluştuğu için kimyasal değişimdir."
+    },
+    {
+      "o": "FB.8.5.5",
+      "d": 2,
+      "q": "Asitlerin genel özelliklerinden biri hangisidir?",
+      "s": [
+        "Tatları ekşidir",
+        "Tatları acıdır",
+        "Ele kayganlık hissi verirler",
+        "Kırmızı turnusol kâğıdını maviye çevirirler"
+      ],
+      "a": 0,
+      "e": "Asitlerin tadı ekşidir ve mavi turnusol kâğıdını kırmızıya çevirir; acı tat ve kayganlık bazların özelliğidir."
+    },
+    {
+      "o": "FB.8.5.6",
+      "d": 2,
+      "q": "Kırmızı turnusol kâğıdını maviye çeviren madde için ne söylenebilir?",
+      "s": [
+        "Bazdır",
+        "Asittir",
+        "Nötrdür",
+        "Tuzdur"
+      ],
+      "a": 0,
+      "e": "Bazlar kırmızı turnusol kâğıdını maviye çevirir."
+    },
+    {
+      "o": "FB.8.5.7",
+      "d": 3,
+      "q": "pH değeri 2 olan bir çözelti için hangisi söylenebilir?",
+      "s": [
+        "Kuvvetli asittir",
+        "Kuvvetli bazdır",
+        "Nötrdür",
+        "Zayıf bazdır"
+      ],
+      "a": 0,
+      "e": "pH değeri 7'den küçük olanlar asittir; değer 0'a yaklaştıkça asitlik kuvvetlenir."
+    },
+    {
+      "o": "FB.8.5.8",
+      "d": 2,
+      "q": "Asit yağmurlarının tarihî eserlere etkisi nedir?",
+      "s": [
+        "Mermer ve taş yapıları aşındırması",
+        "Yapıları daha sağlam hâle getirmesi",
+        "Hiçbir etkisinin olmaması",
+        "Yapıların rengini parlatması"
+      ],
+      "a": 0,
+      "e": "Asit yağmurları mermer gibi kireç taşı içeren yapılarla tepkimeye girerek bunları aşındırır."
+    },
+    {
+      "o": "FB.8.5.1",
+      "d": 1,
+      "q": "Modern periyodik tabloda elementler hangi özelliğe göre sıralanmıştır?",
+      "s": [
+        "Artan atom numaralarına (proton sayısına)",
+        "Atom kütlelerine",
+        "Alfabetik sıraya",
+        "Renklerine"
+      ],
+      "a": 0,
+      "e": "Henry Moseley'in çalışmasıyla elementler artan proton sayısına göre dizilmiştir."
+    },
+    {
+      "o": "FB.8.5.1",
+      "d": 2,
+      "q": "Periyodik tabloda yatay sıralara ne ad verilir?",
+      "s": [
+        "Periyot",
+        "Grup",
+        "Sütun",
+        "Katman"
+      ],
+      "a": 0,
+      "e": "7 yatay sıra (periyot) ve 18 dikey sütun (grup) bulunur."
+    },
+    {
+      "o": "FB.8.5.2",
+      "d": 2,
+      "q": "Tel ve levha hâline getirilebilen, ısı ve elektriği iyi ileten element sınıfı hangisidir?",
+      "s": [
+        "Metaller",
+        "Ametaller",
+        "Soygazlar",
+        "Halojenler"
+      ],
+      "a": 0,
+      "e": "Metaller parlaktır, işlenebilir ve iyi iletkendir."
+    },
+    {
+      "o": "FB.8.5.3",
+      "d": 2,
+      "q": "pH ölçeğinde 0 ile 7 arasındaki değerler hangi madde türünü gösterir?",
+      "s": [
+        "Asit",
+        "Baz",
+        "Nötr tuz",
+        "Saf su"
+      ],
+      "a": 0,
+      "e": "pH < 7 asit, pH = 7 nötr, pH > 7 bazdır."
+    },
+    {
+      "o": "FB.8.5.3",
+      "d": 2,
+      "q": "Kırmızı turnusol kâğıdını maviye çeviren, ele kayganlık hissi veren maddeler hangileridir?",
+      "s": [
+        "Bazlar",
+        "Asitler",
+        "Nötr tuzlar",
+        "Metaller"
+      ],
+      "a": 0,
+      "e": "Sabun ve deterjan gibi bazlar kırmızı turnusolü maviye çevirir."
+    }
   ],
   "ortaokul-8-fen-bilimleri-t6": [
-    {"o": "FB.8.6.1", "d": 2, "q": "Seri bağlı iki ampulden biri çıkarılırsa diğer ampul için ne olur?", "s": ["Söner", "Daha parlak yanar", "Aynı parlaklıkta yanar", "Yanıp söner"], "a": 0, "e": "Seri bağlı devrede akımın izleyeceği tek yol vardır; ampullerden biri çıkarılınca devre açılır ve diğeri de söner."},
-    {"o": "FB.8.6.1", "d": 3, "q": "Paralel bağlı iki ampulden biri çıkarılırsa diğer ampul için ne olur?", "s": ["Yanmaya devam eder", "Söner", "Patlar", "Parlaklığı sıfıra iner"], "a": 0, "e": "Paralel bağlı devrede her ampul ayrı bir koldadır; biri çıkarılsa da diğer kolda akım geçmeye devam eder."},
-    {"o": "FB.8.6.2", "d": 2, "q": "Elektrik akımı hangi araçla ölçülür?", "s": ["Ampermetre", "Voltmetre", "Termometre", "Dinamometre"], "a": 0, "e": "Elektrik akımı ampermetre ile ölçülür ve birimi amperdir."},
-    {"o": "FB.8.6.3", "d": 2, "q": "Voltmetre devreye nasıl bağlanır?", "s": ["Ölçüm yapılacak elemana paralel", "Ölçüm yapılacak elemana seri", "Pilin yerine", "Devreye hiç bağlanmaz"], "a": 0, "e": "Voltmetre, gerilimi ölçülecek devre elemanının uçlarına paralel bağlanır."},
-    {"o": "FB.8.6.4", "d": 3, "q": "Bir direncin uçları arasındaki gerilim 12 V, direnç 4 Ω ise devreden geçen akım kaç amperdir?", "s": ["3", "48", "8", "16"], "a": 0, "e": "Ohm yasasına göre akım, gerilimin dirence bölümüdür: 12 bölü 4 eşittir 3 amper."},
-    {"o": "FB.8.6.4", "d": 2, "q": "Direnci sabit olan bir devre elemanının uçları arasındaki gerilim artırılırsa üzerinden geçen akım nasıl değişir?", "s": ["Artar", "Azalır", "Değişmez", "Sıfır olur"], "a": 0, "e": "Direnç sabitken gerilim ile akım doğru orantılıdır; gerilim artınca akım da artar."},
-    {"o": "FB.8.6.6", "d": 2, "q": "Elektrikli ısıtıcıda elektrik enerjisi en çok hangi enerjiye dönüşür?", "s": ["Isı enerjisi", "Ses enerjisi", "Hareket enerjisi", "Kimyasal enerji"], "a": 0, "e": "Elektrikli ısıtıcılar elektrik enerjisini büyük ölçüde ısı enerjisine dönüştürür."},
-    {"o": "FB.8.6.8", "d": 2, "q": "Aşağıdaki santrallerden hangisi yenilenebilir enerji kaynağı kullanır?", "s": ["Rüzgâr santrali", "Termik santral", "Doğal gaz santrali", "Nükleer santral"], "a": 0, "e": "Rüzgâr santralleri tükenmeyen rüzgâr enerjisini kullanır; termik ve doğal gaz santralleri fosil yakıt kullanır."},
-    {"o": "FB.8.6.9", "d": 3, "q": "Termik santrallerin en önemli dezavantajı hangisidir?", "s": ["Hava kirliliğine ve sera gazı salımına yol açması", "Her yere kurulamaması", "Rüzgâra bağlı olması", "Hiç enerji üretmemesi"], "a": 0, "e": "Termik santrallerde kömür yakıldığı için havaya zararlı gazlar ve karbondioksit salınır."},
-    {"o": "FB.8.6.10", "d": 2, "q": "Elektrik enerjisini tasarruflu kullanmak için aşağıdakilerden hangisi yapılmalıdır?", "s": ["LED ampul kullanmak", "Gün ışığında lambaları açık tutmak", "Şarj cihazlarını prizde takılı bırakmak", "Çamaşır makinesini yarı dolu çalıştırmak"], "a": 0, "e": "LED ampuller aynı aydınlatmayı çok daha az elektrik harcayarak sağlar."}
+    {
+      "o": "FB.8.6.1",
+      "d": 2,
+      "q": "Seri bağlı iki ampulden biri çıkarılırsa diğer ampul için ne olur?",
+      "s": [
+        "Söner",
+        "Daha parlak yanar",
+        "Aynı parlaklıkta yanar",
+        "Yanıp söner"
+      ],
+      "a": 0,
+      "e": "Seri bağlı devrede akımın izleyeceği tek yol vardır; ampullerden biri çıkarılınca devre açılır ve diğeri de söner."
+    },
+    {
+      "o": "FB.8.6.1",
+      "d": 3,
+      "q": "Paralel bağlı iki ampulden biri çıkarılırsa diğer ampul için ne olur?",
+      "s": [
+        "Yanmaya devam eder",
+        "Söner",
+        "Patlar",
+        "Parlaklığı sıfıra iner"
+      ],
+      "a": 0,
+      "e": "Paralel bağlı devrede her ampul ayrı bir koldadır; biri çıkarılsa da diğer kolda akım geçmeye devam eder."
+    },
+    {
+      "o": "FB.8.6.2",
+      "d": 2,
+      "q": "Elektrik akımı hangi araçla ölçülür?",
+      "s": [
+        "Ampermetre",
+        "Voltmetre",
+        "Termometre",
+        "Dinamometre"
+      ],
+      "a": 0,
+      "e": "Elektrik akımı ampermetre ile ölçülür ve birimi amperdir."
+    },
+    {
+      "o": "FB.8.6.3",
+      "d": 2,
+      "q": "Voltmetre devreye nasıl bağlanır?",
+      "s": [
+        "Ölçüm yapılacak elemana paralel",
+        "Ölçüm yapılacak elemana seri",
+        "Pilin yerine",
+        "Devreye hiç bağlanmaz"
+      ],
+      "a": 0,
+      "e": "Voltmetre, gerilimi ölçülecek devre elemanının uçlarına paralel bağlanır."
+    },
+    {
+      "o": "FB.8.6.4",
+      "d": 3,
+      "q": "Bir direncin uçları arasındaki gerilim 12 V, direnç 4 Ω ise devreden geçen akım kaç amperdir?",
+      "s": [
+        "3",
+        "48",
+        "8",
+        "16"
+      ],
+      "a": 0,
+      "e": "Ohm yasasına göre akım, gerilimin dirence bölümüdür: 12 bölü 4 eşittir 3 amper."
+    },
+    {
+      "o": "FB.8.6.4",
+      "d": 2,
+      "q": "Direnci sabit olan bir devre elemanının uçları arasındaki gerilim artırılırsa üzerinden geçen akım nasıl değişir?",
+      "s": [
+        "Artar",
+        "Azalır",
+        "Değişmez",
+        "Sıfır olur"
+      ],
+      "a": 0,
+      "e": "Direnç sabitken gerilim ile akım doğru orantılıdır; gerilim artınca akım da artar."
+    },
+    {
+      "o": "FB.8.6.6",
+      "d": 2,
+      "q": "Elektrikli ısıtıcıda elektrik enerjisi en çok hangi enerjiye dönüşür?",
+      "s": [
+        "Isı enerjisi",
+        "Ses enerjisi",
+        "Hareket enerjisi",
+        "Kimyasal enerji"
+      ],
+      "a": 0,
+      "e": "Elektrikli ısıtıcılar elektrik enerjisini büyük ölçüde ısı enerjisine dönüştürür."
+    },
+    {
+      "o": "FB.8.6.8",
+      "d": 2,
+      "q": "Aşağıdaki santrallerden hangisi yenilenebilir enerji kaynağı kullanır?",
+      "s": [
+        "Rüzgâr santrali",
+        "Termik santral",
+        "Doğal gaz santrali",
+        "Nükleer santral"
+      ],
+      "a": 0,
+      "e": "Rüzgâr santralleri tükenmeyen rüzgâr enerjisini kullanır; termik ve doğal gaz santralleri fosil yakıt kullanır."
+    },
+    {
+      "o": "FB.8.6.9",
+      "d": 3,
+      "q": "Termik santrallerin en önemli dezavantajı hangisidir?",
+      "s": [
+        "Hava kirliliğine ve sera gazı salımına yol açması",
+        "Her yere kurulamaması",
+        "Rüzgâra bağlı olması",
+        "Hiç enerji üretmemesi"
+      ],
+      "a": 0,
+      "e": "Termik santrallerde kömür yakıldığı için havaya zararlı gazlar ve karbondioksit salınır."
+    },
+    {
+      "o": "FB.8.6.10",
+      "d": 2,
+      "q": "Elektrik enerjisini tasarruflu kullanmak için aşağıdakilerden hangisi yapılmalıdır?",
+      "s": [
+        "LED ampul kullanmak",
+        "Gün ışığında lambaları açık tutmak",
+        "Şarj cihazlarını prizde takılı bırakmak",
+        "Çamaşır makinesini yarı dolu çalıştırmak"
+      ],
+      "a": 0,
+      "e": "LED ampuller aynı aydınlatmayı çok daha az elektrik harcayarak sağlar."
+    },
+    {
+      "o": "FB.8.6.1",
+      "d": 1,
+      "q": "Aynı cins elektrik yükleri (+ ile +) birbirine ne uygular?",
+      "s": [
+        "İtme kuvveti",
+        "Çekme kuvveti",
+        "Hiçbir kuvvet",
+        "Sürtünme"
+      ],
+      "a": 0,
+      "e": "Aynı yükler birbirini iter, zıt yükler (+ ve −) birbirini çeker."
+    },
+    {
+      "o": "FB.8.6.2",
+      "d": 2,
+      "q": "Bir cismin elektrikle yüklü olup olmadığını anlamaya yarayan alet hangisidir?",
+      "s": [
+        "Elektroskop",
+        "Dinamometre",
+        "Barometre",
+        "Mikroskop"
+      ],
+      "a": 0,
+      "e": "Yüklü cisim yaklaştırıldığında elektroskopun yaprakları açılır."
+    },
+    {
+      "o": "FB.8.6.3",
+      "d": 2,
+      "q": "Yüksek binaları yıldırımdan korumak için çatılara yerleştirilen topraklama düzeni hangisidir?",
+      "s": [
+        "Paratoner",
+        "Sigorta",
+        "Trafo",
+        "Akü"
+      ],
+      "a": 0,
+      "e": "Paratoner yıldırım yükünü güvenli biçimde toprağa aktarır."
+    },
+    {
+      "o": "FB.8.6.1",
+      "d": 2,
+      "q": "Nötr bir atom elektron kaybederse hangi yükle yüklenir?",
+      "s": [
+        "Pozitif (+)",
+        "Negatif (−)",
+        "Nötr kalır",
+        "Yüksüz olur"
+      ],
+      "a": 0,
+      "e": "Eksi yüklü elektron veren atomda proton sayısı fazla kalır ve pozitif (+) yüklenir."
+    },
+    {
+      "o": "FB.8.6.3",
+      "d": 2,
+      "q": "Elektrik enerjisini hareket enerjisine dönüştüren araç hangisidir?",
+      "s": [
+        "Elektrik motoru (ör. mikser)",
+        "Ampul",
+        "Ütü",
+        "Fırın"
+      ],
+      "a": 0,
+      "e": "Vantilatör, çamaşır makinesi ve mikser elektrik enerjisini hareket enerjisine çevirir."
+    }
   ],
   "ortaokul-8-fen-bilimleri-t7": [
-    {"o": "FB.8.7.1", "d": 2, "q": "Fotosentez için gerekli maddeler hangileridir?", "s": ["Karbondioksit ve su", "Oksijen ve besin", "Azot ve tuz", "Oksijen ve su"], "a": 0, "e": "Bitkiler ışık enerjisi kullanarak karbondioksit ve sudan besin ve oksijen üretir."},
-    {"o": "FB.8.7.1", "d": 2, "q": "Fotosentez sonucunda açığa çıkan gaz hangisidir?", "s": ["Oksijen", "Karbondioksit", "Azot", "Hidrojen"], "a": 0, "e": "Fotosentezde besin üretilirken yan ürün olarak oksijen gazı açığa çıkar."},
-    {"o": "FB.8.7.2", "d": 3, "q": "Bir öğrenci fotosentez hızının ışık şiddetine bağlı olup olmadığını araştırıyor. Deneyinde hangi değişkeni değiştirmelidir?", "s": ["Işık şiddetini", "Bitkinin türünü", "Suyun miktarını", "Ortam sıcaklığını"], "a": 0, "e": "Araştırılan etkenin etkisini görmek için yalnızca ışık şiddeti değiştirilmeli, diğer koşullar sabit tutulmalıdır."},
-    {"o": "FB.8.7.3", "d": 2, "q": "Oksijenli solunumun temel amacı nedir?", "s": ["Besinlerdeki enerjiyi açığa çıkarmak", "Besin üretmek", "Oksijen üretmek", "Suyu depolamak"], "a": 0, "e": "Oksijenli solunumda besinler oksijen yardımıyla parçalanarak canlıların kullanacağı enerji açığa çıkarılır."},
-    {"o": "FB.8.7.3", "d": 3, "q": "Hamurun oksijensiz ortamda mayalanması hangi olayla gerçekleşir?", "s": ["Fermantasyon (oksijensiz solunum)", "Fotosentez", "Oksijenli solunum", "Terleme"], "a": 0, "e": "Maya mantarları oksijensiz ortamda şekeri parçalayarak karbondioksit üretir; buna fermantasyon denir."},
-    {"o": "FB.8.7.4", "d": 2, "q": "Su döngüsünde denizlerden yükselen su buharının soğuyarak bulutları oluşturmasına ne ad verilir?", "s": ["Yoğuşma", "Buharlaşma", "Erime", "Süblimleşme"], "a": 0, "e": "Gaz hâlindeki su buharının soğuyarak su damlacıklarına dönüşmesine yoğuşma denir."},
-    {"o": "FB.8.7.4", "d": 3, "q": "Baklagillerin köklerinde yaşayan bakterilerin madde döngülerindeki rolü nedir?", "s": ["Havadaki azotu bitkilerin kullanabileceği hâle getirmeleri", "Oksijen üretmeleri", "Suyu buharlaştırmaları", "Karbondioksiti depolamaları"], "a": 0, "e": "Baklagillerin köklerindeki bakteriler havadaki azotu bağlayarak bitkilerin kullanabileceği azotlu bileşiklere dönüştürür."},
-    {"o": "FB.8.7.5", "d": 2, "q": "Karbon döngüsünde bitkiler havadaki karbondioksiti hangi olayla kullanır?", "s": ["Fotosentez", "Solunum", "Yanma", "Ayrışma"], "a": 0, "e": "Bitkiler fotosentez sırasında havadaki karbondioksiti alarak besin üretir."},
-    {"o": "FB.8.7.6", "d": 2, "q": "Küresel iklim değişikliğinin en önemli nedeni hangisidir?", "s": ["Fosil yakıt kullanımıyla atmosferdeki sera gazlarının artması", "Ağaçlandırma çalışmaları", "Yenilenebilir enerji kullanımı", "Geri dönüşüm"], "a": 0, "e": "Fosil yakıtların yakılmasıyla artan karbondioksit gibi sera gazları atmosferde ısıyı tutarak küresel ısınmaya yol açar."},
-    {"o": "FB.8.7.7", "d": 3, "q": "Küresel iklim değişikliği nedeniyle Türkiye'de sıklaşan kuraklık sorununa yönelik en uygun çözüm hangisidir?", "s": ["Tarımda damla sulama gibi su tasarrufu sağlayan yöntemler kullanmak", "Yer altı sularını kontrolsüz kullanmak", "Orman alanlarını azaltmak", "Fosil yakıt kullanımını artırmak"], "a": 0, "e": "Su tasarrufu sağlayan sulama yöntemleri, kuraklık döneminde sınırlı su kaynaklarının verimli kullanılmasını sağlar."}
+    {
+      "o": "FB.8.7.1",
+      "d": 2,
+      "q": "Fotosentez için gerekli maddeler hangileridir?",
+      "s": [
+        "Karbondioksit ve su",
+        "Oksijen ve besin",
+        "Azot ve tuz",
+        "Oksijen ve su"
+      ],
+      "a": 0,
+      "e": "Bitkiler ışık enerjisi kullanarak karbondioksit ve sudan besin ve oksijen üretir."
+    },
+    {
+      "o": "FB.8.7.1",
+      "d": 2,
+      "q": "Fotosentez sonucunda açığa çıkan gaz hangisidir?",
+      "s": [
+        "Oksijen",
+        "Karbondioksit",
+        "Azot",
+        "Hidrojen"
+      ],
+      "a": 0,
+      "e": "Fotosentezde besin üretilirken yan ürün olarak oksijen gazı açığa çıkar."
+    },
+    {
+      "o": "FB.8.7.2",
+      "d": 3,
+      "q": "Bir öğrenci fotosentez hızının ışık şiddetine bağlı olup olmadığını araştırıyor. Deneyinde hangi değişkeni değiştirmelidir?",
+      "s": [
+        "Işık şiddetini",
+        "Bitkinin türünü",
+        "Suyun miktarını",
+        "Ortam sıcaklığını"
+      ],
+      "a": 0,
+      "e": "Araştırılan etkenin etkisini görmek için yalnızca ışık şiddeti değiştirilmeli, diğer koşullar sabit tutulmalıdır."
+    },
+    {
+      "o": "FB.8.7.3",
+      "d": 2,
+      "q": "Oksijenli solunumun temel amacı nedir?",
+      "s": [
+        "Besinlerdeki enerjiyi açığa çıkarmak",
+        "Besin üretmek",
+        "Oksijen üretmek",
+        "Suyu depolamak"
+      ],
+      "a": 0,
+      "e": "Oksijenli solunumda besinler oksijen yardımıyla parçalanarak canlıların kullanacağı enerji açığa çıkarılır."
+    },
+    {
+      "o": "FB.8.7.3",
+      "d": 3,
+      "q": "Hamurun oksijensiz ortamda mayalanması hangi olayla gerçekleşir?",
+      "s": [
+        "Fermantasyon (oksijensiz solunum)",
+        "Fotosentez",
+        "Oksijenli solunum",
+        "Terleme"
+      ],
+      "a": 0,
+      "e": "Maya mantarları oksijensiz ortamda şekeri parçalayarak karbondioksit üretir; buna fermantasyon denir."
+    },
+    {
+      "o": "FB.8.7.4",
+      "d": 2,
+      "q": "Su döngüsünde denizlerden yükselen su buharının soğuyarak bulutları oluşturmasına ne ad verilir?",
+      "s": [
+        "Yoğuşma",
+        "Buharlaşma",
+        "Erime",
+        "Süblimleşme"
+      ],
+      "a": 0,
+      "e": "Gaz hâlindeki su buharının soğuyarak su damlacıklarına dönüşmesine yoğuşma denir."
+    },
+    {
+      "o": "FB.8.7.4",
+      "d": 3,
+      "q": "Baklagillerin köklerinde yaşayan bakterilerin madde döngülerindeki rolü nedir?",
+      "s": [
+        "Havadaki azotu bitkilerin kullanabileceği hâle getirmeleri",
+        "Oksijen üretmeleri",
+        "Suyu buharlaştırmaları",
+        "Karbondioksiti depolamaları"
+      ],
+      "a": 0,
+      "e": "Baklagillerin köklerindeki bakteriler havadaki azotu bağlayarak bitkilerin kullanabileceği azotlu bileşiklere dönüştürür."
+    },
+    {
+      "o": "FB.8.7.5",
+      "d": 2,
+      "q": "Karbon döngüsünde bitkiler havadaki karbondioksiti hangi olayla kullanır?",
+      "s": [
+        "Fotosentez",
+        "Solunum",
+        "Yanma",
+        "Ayrışma"
+      ],
+      "a": 0,
+      "e": "Bitkiler fotosentez sırasında havadaki karbondioksiti alarak besin üretir."
+    },
+    {
+      "o": "FB.8.7.6",
+      "d": 2,
+      "q": "Küresel iklim değişikliğinin en önemli nedeni hangisidir?",
+      "s": [
+        "Fosil yakıt kullanımıyla atmosferdeki sera gazlarının artması",
+        "Ağaçlandırma çalışmaları",
+        "Yenilenebilir enerji kullanımı",
+        "Geri dönüşüm"
+      ],
+      "a": 0,
+      "e": "Fosil yakıtların yakılmasıyla artan karbondioksit gibi sera gazları atmosferde ısıyı tutarak küresel ısınmaya yol açar."
+    },
+    {
+      "o": "FB.8.7.7",
+      "d": 3,
+      "q": "Küresel iklim değişikliği nedeniyle Türkiye'de sıklaşan kuraklık sorununa yönelik en uygun çözüm hangisidir?",
+      "s": [
+        "Tarımda damla sulama gibi su tasarrufu sağlayan yöntemler kullanmak",
+        "Yer altı sularını kontrolsüz kullanmak",
+        "Orman alanlarını azaltmak",
+        "Fosil yakıt kullanımını artırmak"
+      ],
+      "a": 0,
+      "e": "Su tasarrufu sağlayan sulama yöntemleri, kuraklık döneminde sınırlı su kaynaklarının verimli kullanılmasını sağlar."
+    },
+    {
+      "o": "FB.8.7.1",
+      "d": 2,
+      "q": "Bitkilerin ışık enerjisiyle su ve karbondioksitten besin ile oksijen üretmesine ne denir?",
+      "s": [
+        "Fotosentez",
+        "Solunum",
+        "Fermantasyon",
+        "Boşaltım"
+      ],
+      "a": 0,
+      "e": "Fotosentez güneş enerjisini kimyasal bağ enerjisine çevirir."
+    },
+    {
+      "o": "FB.8.7.2",
+      "d": 2,
+      "q": "Oksijenli solunum sonucunda hangi iki atık madde açığa çıkar?",
+      "s": [
+        "Karbondioksit ve su",
+        "Oksijen ve glikoz",
+        "Azot ve tuz",
+        "Nişasta ve yağ"
+      ],
+      "a": 0,
+      "e": "Glikoz + O₂ → CO₂ + H₂O + ATP."
+    },
+    {
+      "o": "FB.8.7.3",
+      "d": 2,
+      "q": "Su döngüsünde bulutlardaki su buharının soğuyarak yağmur veya kar olarak düşmesi hangisidir?",
+      "s": [
+        "Yoğuşma ve yağış",
+        "Buharlaşma",
+        "Terleme",
+        "Fotosentez"
+      ],
+      "a": 0,
+      "e": "Buharlaşan su gökyüzünde yoğuşur ve yağış olarak yeryüzüne döner."
+    },
+    {
+      "o": "FB.8.7.1",
+      "d": 2,
+      "q": "Besin zincirinin ilk basamağında her zaman hangi canlılar bulunur?",
+      "s": [
+        "Üreticiler",
+        "Etçiller",
+        "Ayrıştırıcılar",
+        "Hepçiller"
+      ],
+      "a": 0,
+      "e": "Enerji akışı güneşten üreticilere, oradan tüketicilere doğru ilerler."
+    },
+    {
+      "o": "FB.8.7.3",
+      "d": 2,
+      "q": "Ekolojik ayak izini küçültmek için hangisi yapılmalıdır?",
+      "s": [
+        "Geri dönüşüm yapmak ve toplu taşıma kullanmak",
+        "Suyu boşa akıtmak",
+        "Tek kullanımlık plastik almak",
+        "Işıkları açık bırakmak"
+      ],
+      "a": 0,
+      "e": "Tasarruf ve geri dönüşüm doğa üzerindeki kaynak yükünü azaltır."
+    }
   ]
 }

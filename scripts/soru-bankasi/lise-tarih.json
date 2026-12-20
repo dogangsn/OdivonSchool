@@ -1,155 +1,2360 @@
 {
   "lise-9-tarih-t1": [
-    {"o": "TAR.9.1.2", "d": 2, "q": "Tarih araştırmalarında olayın yaşandığı döneme ait, ilk elden bilgi veren kaynaklara ne ad verilir?", "s": ["Birinci el (ana) kaynak", "İkinci el kaynak", "Ansiklopedi maddesi", "Ders kitabı"], "a": 0, "e": "Olayla aynı dönemde üretilen yazıt, belge, fermana benzer kaynaklar birinci el kaynaklardır; sonradan bunlara dayanarak yazılan eserler ikinci el kaynaktır."},
-    {"o": "TAR.9.1.3", "d": 2, "q": "Bir tarihçinin kaynakları karşılaştırıp güvenilirliğini sorgulamasına tarih metodolojisinde ne denir?", "s": ["Tahlil ve tenkit (eleştiri)", "Terkip", "Tasnif", "Sadece kayıt etme"], "a": 0, "e": "Tarih yönteminde kaynaklar önce taranır ve sınıflandırılır, sonra tahlil ve tenkit ile güvenilirlikleri sınanır, en sonunda terkip ile yazıya dökülür."},
-    {"o": "TAR.9.1.2", "d": 3, "q": "Tarih biliminde deney ve gözlem yapılamamasının temel nedeni nedir?", "s": ["Olaylar geçmişte yaşanmıştır ve aynı koşullarda tekrarlanamaz.", "Tarihçilerin laboratuvarı yoktur.", "Tarihî olaylar sayısal olarak ifade edilemez.", "Tarih yalnızca savaşları inceler."], "a": 0, "e": "Tarihî olaylar belli bir zaman ve mekânda bir kez yaşanır; aynı şartlar yeniden oluşturulamadığı için deneyle sınanamaz, kaynaklara dayanılır."},
-    {"o": "TAR.9.1.1", "d": 2, "q": "Tarih öğrenmenin bireye sağladığı katkılardan biri aşağıdakilerden hangisidir?", "s": ["Bugünü geçmişle ilişkilendirerek anlamlandırma becerisi kazandırır.", "Geleceği kesin olarak tahmin etmeyi sağlar.", "Matematik problemlerini çözmeyi kolaylaştırır.", "Geçmişteki olayları değiştirme imkânı verir."], "a": 0, "e": "Tarih, toplumların geçmiş deneyimlerini inceleyerek bugünkü olayların nedenlerini anlamaya ve bilinçli bir bakış açısı kazanmaya yardım eder."},
-    {"o": "TAR.9.1.4", "d": 3, "q": "Osmanlı arşiv belgelerinin taranıp çevrim içi erişime açılmasının tarih araştırmalarına en önemli katkısı nedir?", "s": ["Belgelere daha hızlı ve geniş erişim sağlar.", "Belgelerin içeriğini kendiliğinden doğrular.", "Tarihçilerin kaynak eleştirisi yapmasını gereksiz kılar.", "Belgelerin yazıldığı tarihi değiştirir."], "a": 0, "e": "Dijitalleşme kaynaklara erişimi kolaylaştırır ve hızlandırır; ancak belgelerin güvenilirliğini sorgulamak yine tarihçinin görevidir."},
-    {"o": "TAR.9.1.1", "d": 2, "q": "Tarih öğrenmenin topluma sağladığı katkılardan biri hangisidir?", "s": ["Ortak hafıza oluşturarak millî bilinci güçlendirmesi", "Geleceği kesin olarak tahmin etmeyi sağlaması", "Bütün toplumların aynı kültürde olmasını sağlaması", "Doğa olaylarını açıklaması"], "a": 0, "e": "Tarih, toplumun ortak geçmişini ve değerlerini aktararak birlik ve aidiyet duygusunu güçlendirir."},
-    {"o": "TAR.9.1.2", "d": 2, "q": "Bir olayı sonradan, başka kaynaklara dayanarak anlatan eserlere ne ad verilir?", "s": ["İkinci el (ikincil) kaynak", "Birinci el kaynak", "Arkeolojik buluntu", "Arşiv belgesi"], "a": 0, "e": "Olayın tanığı olmayan kişilerin başka kaynaklara dayanarak yazdığı kitaplar ve araştırmalar ikincil kaynaktır."},
-    {"o": "TAR.9.1.2", "d": 2, "q": "Tarih biliminin yardımcı bilimlerinden epigrafi neyi inceler?", "s": ["Taş, maden gibi sert maddeler üzerindeki yazıtları", "Paraları", "Eski yazıları ve belgeleri okuma yöntemlerini", "Soy kütüklerini"], "a": 0, "e": "Epigrafi kitabe bilimidir; Orhun Yazıtları gibi sert yüzeylere yazılmış metinleri inceler. Paraları ise nümizmatik inceler."},
-    {"o": "TAR.9.1.3", "d": 3, "q": "Tarihsel bilginin üretim sürecinde ilk adım hangisidir?", "s": ["Kaynakların araştırılıp toplanması", "Sonuçların kesin hüküm olarak ilan edilmesi", "Olayların hayal gücüyle tamamlanması", "Kaynakların hiç sorgulanmadan kabul edilmesi"], "a": 0, "e": "Tarihçi önce konuyla ilgili kaynakları bulur; ardından bunları sınıflandırır, eleştirir ve yorumlayarak yazıya geçirir."},
-    {"o": "TAR.9.1.3", "d": 3, "q": "Bir tarihçinin olayları yorumlarken kendi duygu ve düşüncelerinden uzak durmaya çalışması hangi ilkeyle ilgilidir?", "s": ["Nesnellik", "Yerellik", "Kronoloji", "Ezbercilik"], "a": 0, "e": "Tarihçi, olayları kendi değer yargılarına göre değil kaynakların gösterdiğine göre açıklamaya çalışarak nesnel olmayı amaçlar."},
-    {"o": "TAR.9.1.3", "d": 2, "q": "Tarihte olayların meydana geldiği zaman sırasına göre düzenlenmesine ne ad verilir?", "s": ["Kronoloji", "Coğrafya", "Arkeoloji", "Antropoloji"], "a": 0, "e": "Kronoloji (takvim bilimi) olayları zaman sırasına koyarak tarihsel süreçlerin anlaşılmasını kolaylaştırır."},
-    {"o": "TAR.9.1.4", "d": 2, "q": "Dijitalleşmenin tarih araştırmalarına olumlu etkisi hangisidir?", "s": ["Kaynaklara uzaktan ve hızlı erişim sağlanması", "Bütün kaynakların güvenilir hâle gelmesi", "Kaynak eleştirisine gerek kalmaması", "Arşivlerin tamamen kapanması"], "a": 0, "e": "Taranmış belgeler ve dijital kütüphaneler araştırmacıların kaynaklara daha hızlı ulaşmasını sağlar."},
-    {"o": "TAR.9.1.4", "d": 3, "q": "İnternette yayılan bir tarihî fotoğrafı kullanmadan önce tarihçinin yapması gereken nedir?", "s": ["Fotoğrafın kaynağını ve doğruluğunu doğrulamak", "Paylaşım sayısına bakarak doğru kabul etmek", "Fotoğrafı istediği gibi değiştirmek", "Kaynak belirtmeden kullanmak"], "a": 0, "e": "Dijital ortamda değiştirilmiş veya yanlış tarihlendirilmiş görseller bulunabilir; bu yüzden kaynak doğrulaması gerekir."},
-    {"o": "TAR.9.1.1", "d": 1, "q": "Tarih biliminin konusu nedir?", "s": ["İnsan topluluklarının geçmişteki faaliyetleri", "Gök cisimlerinin hareketleri", "Canlıların yapısı", "Yer kabuğunun oluşumu"], "a": 0, "e": "Tarih, insan topluluklarının siyasi, sosyal, ekonomik ve kültürel faaliyetlerini yer ve zaman göstererek inceler."},
-    {"o": "TAR.9.1.2", "d": 3, "q": "Tarihin doğası için hangisi doğrudur?", "s": ["Yeni kaynaklar bulundukça tarihsel yorumlar değişebilir", "Tarihî olaylar laboratuvarda tekrarlanabilir", "Tarihsel bilgi asla değişmez", "Tarihte yalnızca savaşlar incelenir"], "a": 0, "e": "Tarihsel bilgi kaynaklara dayanır; yeni belge ve buluntular eski yorumların gözden geçirilmesine yol açabilir."}
+    {
+      "o": "TAR.9.1.2",
+      "d": 2,
+      "q": "Tarih araştırmalarında olayın yaşandığı döneme ait, ilk elden bilgi veren kaynaklara ne ad verilir?",
+      "s": [
+        "Birinci el (ana) kaynak",
+        "İkinci el kaynak",
+        "Ansiklopedi maddesi",
+        "Ders kitabı"
+      ],
+      "a": 0,
+      "e": "Olayla aynı dönemde üretilen yazıt, belge, fermana benzer kaynaklar birinci el kaynaklardır; sonradan bunlara dayanarak yazılan eserler ikinci el kaynaktır."
+    },
+    {
+      "o": "TAR.9.1.3",
+      "d": 2,
+      "q": "Bir tarihçinin kaynakları karşılaştırıp güvenilirliğini sorgulamasına tarih metodolojisinde ne denir?",
+      "s": [
+        "Tahlil ve tenkit (eleştiri)",
+        "Terkip",
+        "Tasnif",
+        "Sadece kayıt etme"
+      ],
+      "a": 0,
+      "e": "Tarih yönteminde kaynaklar önce taranır ve sınıflandırılır, sonra tahlil ve tenkit ile güvenilirlikleri sınanır, en sonunda terkip ile yazıya dökülür."
+    },
+    {
+      "o": "TAR.9.1.2",
+      "d": 3,
+      "q": "Tarih biliminde deney ve gözlem yapılamamasının temel nedeni nedir?",
+      "s": [
+        "Olaylar geçmişte yaşanmıştır ve aynı koşullarda tekrarlanamaz.",
+        "Tarihçilerin laboratuvarı yoktur.",
+        "Tarihî olaylar sayısal olarak ifade edilemez.",
+        "Tarih yalnızca savaşları inceler."
+      ],
+      "a": 0,
+      "e": "Tarihî olaylar belli bir zaman ve mekânda bir kez yaşanır; aynı şartlar yeniden oluşturulamadığı için deneyle sınanamaz, kaynaklara dayanılır."
+    },
+    {
+      "o": "TAR.9.1.1",
+      "d": 2,
+      "q": "Tarih öğrenmenin bireye sağladığı katkılardan biri aşağıdakilerden hangisidir?",
+      "s": [
+        "Bugünü geçmişle ilişkilendirerek anlamlandırma becerisi kazandırır.",
+        "Geleceği kesin olarak tahmin etmeyi sağlar.",
+        "Matematik problemlerini çözmeyi kolaylaştırır.",
+        "Geçmişteki olayları değiştirme imkânı verir."
+      ],
+      "a": 0,
+      "e": "Tarih, toplumların geçmiş deneyimlerini inceleyerek bugünkü olayların nedenlerini anlamaya ve bilinçli bir bakış açısı kazanmaya yardım eder."
+    },
+    {
+      "o": "TAR.9.1.4",
+      "d": 3,
+      "q": "Osmanlı arşiv belgelerinin taranıp çevrim içi erişime açılmasının tarih araştırmalarına en önemli katkısı nedir?",
+      "s": [
+        "Belgelere daha hızlı ve geniş erişim sağlar.",
+        "Belgelerin içeriğini kendiliğinden doğrular.",
+        "Tarihçilerin kaynak eleştirisi yapmasını gereksiz kılar.",
+        "Belgelerin yazıldığı tarihi değiştirir."
+      ],
+      "a": 0,
+      "e": "Dijitalleşme kaynaklara erişimi kolaylaştırır ve hızlandırır; ancak belgelerin güvenilirliğini sorgulamak yine tarihçinin görevidir."
+    },
+    {
+      "o": "TAR.9.1.1",
+      "d": 2,
+      "q": "Tarih öğrenmenin topluma sağladığı katkılardan biri hangisidir?",
+      "s": [
+        "Ortak hafıza oluşturarak millî bilinci güçlendirmesi",
+        "Geleceği kesin olarak tahmin etmeyi sağlaması",
+        "Bütün toplumların aynı kültürde olmasını sağlaması",
+        "Doğa olaylarını açıklaması"
+      ],
+      "a": 0,
+      "e": "Tarih, toplumun ortak geçmişini ve değerlerini aktararak birlik ve aidiyet duygusunu güçlendirir."
+    },
+    {
+      "o": "TAR.9.1.2",
+      "d": 2,
+      "q": "Bir olayı sonradan, başka kaynaklara dayanarak anlatan eserlere ne ad verilir?",
+      "s": [
+        "İkinci el (ikincil) kaynak",
+        "Birinci el kaynak",
+        "Arkeolojik buluntu",
+        "Arşiv belgesi"
+      ],
+      "a": 0,
+      "e": "Olayın tanığı olmayan kişilerin başka kaynaklara dayanarak yazdığı kitaplar ve araştırmalar ikincil kaynaktır."
+    },
+    {
+      "o": "TAR.9.1.2",
+      "d": 2,
+      "q": "Tarih biliminin yardımcı bilimlerinden epigrafi neyi inceler?",
+      "s": [
+        "Taş, maden gibi sert maddeler üzerindeki yazıtları",
+        "Paraları",
+        "Eski yazıları ve belgeleri okuma yöntemlerini",
+        "Soy kütüklerini"
+      ],
+      "a": 0,
+      "e": "Epigrafi kitabe bilimidir; Orhun Yazıtları gibi sert yüzeylere yazılmış metinleri inceler. Paraları ise nümizmatik inceler."
+    },
+    {
+      "o": "TAR.9.1.3",
+      "d": 3,
+      "q": "Tarihsel bilginin üretim sürecinde ilk adım hangisidir?",
+      "s": [
+        "Kaynakların araştırılıp toplanması",
+        "Sonuçların kesin hüküm olarak ilan edilmesi",
+        "Olayların hayal gücüyle tamamlanması",
+        "Kaynakların hiç sorgulanmadan kabul edilmesi"
+      ],
+      "a": 0,
+      "e": "Tarihçi önce konuyla ilgili kaynakları bulur; ardından bunları sınıflandırır, eleştirir ve yorumlayarak yazıya geçirir."
+    },
+    {
+      "o": "TAR.9.1.3",
+      "d": 3,
+      "q": "Bir tarihçinin olayları yorumlarken kendi duygu ve düşüncelerinden uzak durmaya çalışması hangi ilkeyle ilgilidir?",
+      "s": [
+        "Nesnellik",
+        "Yerellik",
+        "Kronoloji",
+        "Ezbercilik"
+      ],
+      "a": 0,
+      "e": "Tarihçi, olayları kendi değer yargılarına göre değil kaynakların gösterdiğine göre açıklamaya çalışarak nesnel olmayı amaçlar."
+    },
+    {
+      "o": "TAR.9.1.3",
+      "d": 2,
+      "q": "Tarihte olayların meydana geldiği zaman sırasına göre düzenlenmesine ne ad verilir?",
+      "s": [
+        "Kronoloji",
+        "Coğrafya",
+        "Arkeoloji",
+        "Antropoloji"
+      ],
+      "a": 0,
+      "e": "Kronoloji (takvim bilimi) olayları zaman sırasına koyarak tarihsel süreçlerin anlaşılmasını kolaylaştırır."
+    },
+    {
+      "o": "TAR.9.1.4",
+      "d": 2,
+      "q": "Dijitalleşmenin tarih araştırmalarına olumlu etkisi hangisidir?",
+      "s": [
+        "Kaynaklara uzaktan ve hızlı erişim sağlanması",
+        "Bütün kaynakların güvenilir hâle gelmesi",
+        "Kaynak eleştirisine gerek kalmaması",
+        "Arşivlerin tamamen kapanması"
+      ],
+      "a": 0,
+      "e": "Taranmış belgeler ve dijital kütüphaneler araştırmacıların kaynaklara daha hızlı ulaşmasını sağlar."
+    },
+    {
+      "o": "TAR.9.1.4",
+      "d": 3,
+      "q": "İnternette yayılan bir tarihî fotoğrafı kullanmadan önce tarihçinin yapması gereken nedir?",
+      "s": [
+        "Fotoğrafın kaynağını ve doğruluğunu doğrulamak",
+        "Paylaşım sayısına bakarak doğru kabul etmek",
+        "Fotoğrafı istediği gibi değiştirmek",
+        "Kaynak belirtmeden kullanmak"
+      ],
+      "a": 0,
+      "e": "Dijital ortamda değiştirilmiş veya yanlış tarihlendirilmiş görseller bulunabilir; bu yüzden kaynak doğrulaması gerekir."
+    },
+    {
+      "o": "TAR.9.1.1",
+      "d": 1,
+      "q": "Tarih biliminin konusu nedir?",
+      "s": [
+        "İnsan topluluklarının geçmişteki faaliyetleri",
+        "Gök cisimlerinin hareketleri",
+        "Canlıların yapısı",
+        "Yer kabuğunun oluşumu"
+      ],
+      "a": 0,
+      "e": "Tarih, insan topluluklarının siyasi, sosyal, ekonomik ve kültürel faaliyetlerini yer ve zaman göstererek inceler."
+    },
+    {
+      "o": "TAR.9.1.2",
+      "d": 3,
+      "q": "Tarihin doğası için hangisi doğrudur?",
+      "s": [
+        "Yeni kaynaklar bulundukça tarihsel yorumlar değişebilir",
+        "Tarihî olaylar laboratuvarda tekrarlanabilir",
+        "Tarihsel bilgi asla değişmez",
+        "Tarihte yalnızca savaşlar incelenir"
+      ],
+      "a": 0,
+      "e": "Tarihsel bilgi kaynaklara dayanır; yeni belge ve buluntular eski yorumların gözden geçirilmesine yol açabilir."
+    },
+    {
+      "o": "TAR.9.1.1",
+      "d": 2,
+      "q": "Tarih araştırmalarında olayın geçtiği döneme ait kitabe, sikke ve fermanlar hangi kaynak türüne girer?",
+      "s": [
+        "Birinci elden kaynak",
+        "İkinci elden kaynak",
+        "Sözlü kaynak",
+        "Ansiklopedik kaynak"
+      ],
+      "a": 0,
+      "e": "Olayın yaşandığı dönemde oluşturulan özgün belgeler birinci elden kaynaktır."
+    },
+    {
+      "o": "TAR.9.1.2",
+      "d": 2,
+      "q": "Eski paraları inceleyerek devletlerin ekonomik ve siyasi durumuna ışık tutan yardımcı bilim dalı hangisidir?",
+      "s": [
+        "Nümizmatik",
+        "Paleografya",
+        "Heraldik",
+        "Diplomatik"
+      ],
+      "a": 0,
+      "e": "Nümizmatik (meskûkat) paraları, paleografya eski yazıları, diplomatik resmî belgeleri inceler."
+    },
+    {
+      "o": "TAR.9.1.3",
+      "d": 2,
+      "q": "Tarih olaylarını incelerken günümüz değer yargılarıyla değil, olayın geçtiği dönemin şartlarıyla değerlendirme ilkesi hangisidir?",
+      "s": [
+        "Objektiflik (nesnellik)",
+        "Anakronizm",
+        "Dogmatizm",
+        "Tek taraflılık"
+      ],
+      "a": 0,
+      "e": "Tarihî olaylar yaşandığı dönemin koşullarına göre tarafsız değerlendirilmelidir."
+    },
+    {
+      "o": "TAR.9.1.4",
+      "d": 2,
+      "q": "Türklerin kullandığı takvimlerden hangisi Ay yılı esasına dayanır?",
+      "s": [
+        "Hicri takvim",
+        "Miladi takvim",
+        "Rumi takvim",
+        "Celali takvim"
+      ],
+      "a": 0,
+      "e": "Hicri takvim Ay yılı (354 gün), diğer üçü Güneş yılı esasına dayanır."
+    },
+    {
+      "o": "TAR.9.1.2",
+      "d": 3,
+      "q": "Kitabeleri ve anıtlar üzerindeki yazıtları inceleyen tarihe yardımcı bilim dalı hangisidir?",
+      "s": [
+        "Epigrafi",
+        "Antropoloji",
+        "Kronoloji",
+        "Etnografya"
+      ],
+      "a": 0,
+      "e": "Epigrafi yazıt bilimi, kronoloji zaman bilimi, etnografya kültür bilimidir."
+    }
   ],
   "lise-9-tarih-t2": [
-    {"o": "TAR.9.2.1", "d": 2, "q": "Tarım Devrimi'nin (Neolitik Çağ) insan yaşamındaki en önemli sonucu hangisidir?", "s": ["Yerleşik hayata geçilmesi", "Yazının icat edilmesi", "Demirin işlenmesi", "Paranın kullanılması"], "a": 0, "e": "Tarımla birlikte insanlar ürünlerini beklemek için bir yerde kalmaya başladı ve yerleşik hayata geçildi; yazı ve para daha sonraki gelişmelerdir."},
-    {"o": "TAR.9.2.3", "d": 2, "q": "Bilinen en eski yazılı kanunlardan biri sayılan Hammurabi Kanunları hangi medeniyete aittir?", "s": ["Babil", "Mısır", "Hitit", "Fenike"], "a": 0, "e": "Hammurabi Kanunları Mezopotamya'daki Babil Devleti'nin kralı Hammurabi döneminde yazılmıştır ve 'göze göz, dişe diş' ilkesiyle bilinir."},
-    {"o": "TAR.9.2.2", "d": 3, "q": "Hititlerde kralın yetkilerini sınırlayan ve önemli kararlara katılan meclis hangisidir?", "s": ["Pankuş", "Senato", "Kurultay", "Agora"], "a": 0, "e": "Hitit kralı Pankuş adlı soylular meclisiyle birlikte devleti yönetirdi; Kurultay ise Türk devletlerinde görülen meclistir."},
-    {"o": "TAR.9.2.4", "d": 2, "q": "Mısırlıların Nil Nehri'nin taşkın zamanlarını hesaplama ihtiyacı en çok hangi alanın gelişmesine katkı sağlamıştır?", "s": ["Takvim ve astronomi", "Felsefe", "Denizcilik", "Tiyatro"], "a": 0, "e": "Nil'in taşkınlarını önceden bilmek tarım için önemliydi; bu ihtiyaç Mısırlıların güneş yılına dayalı takvimi geliştirmesini sağladı."},
-    {"o": "TAR.9.2.5", "d": 2, "q": "Orta Asya'daki ilk Türk topluluklarında hayvancılığa bağlı olarak mevsimlere göre yaylak ve kışlak arasında yer değiştirerek yaşamaya ne ad verilir?", "s": ["Konargöçer yaşam", "Şehir devleti", "Feodal yaşam", "Kast sistemi"], "a": 0, "e": "Hayvanlarına otlak arayan Türk toplulukları yazın yaylağa, kışın kışlağa göç ederdi; bu yaşam biçimine konargöçer yaşam denir."},
-    {"o": "TAR.9.2.1", "d": 2, "q": "Yerleşik hayata geçişle birlikte ortaya çıkan ilk yerleşim yerlerinden biri olan Çatalhöyük hangi bölgemizdedir?", "s": ["İç Anadolu", "Karadeniz", "Doğu Anadolu", "Ege"], "a": 0, "e": "Çatalhöyük Konya yakınlarında, İç Anadolu'dadır ve Neolitik Çağ'ın önemli köy yerleşimlerindendir."},
-    {"o": "TAR.9.2.1", "d": 3, "q": "Tarım Devrimi'yle birlikte ortaya çıkan gelişmelerden biri hangisidir?", "s": ["Özel mülkiyet ve iş bölümünün başlaması", "Yazının bulunması", "Paranın icadı", "Matbaanın kullanılması"], "a": 0, "e": "Toprağın işlenmesi, ürün fazlası ve mülkiyet kavramını doğurdu; insanlar farklı işlerde uzmanlaşmaya başladı."},
-    {"o": "TAR.9.2.2", "d": 2, "q": "Sümerlerde yönetimi elinde bulunduran ve hem din adamı hem yönetici olan kişilere ne ad verilirdi?", "s": ["Patesi", "Firavun", "Tavananna", "Konsül"], "a": 0, "e": "Sümer şehir devletlerinde patesiler hem dinî hem siyasi yöneticiydi; bu teokratik yönetime örnektir."},
-    {"o": "TAR.9.2.2", "d": 2, "q": "Mısır'da firavunun tanrı-kral olarak kabul edilmesi hangi yönetim anlayışını gösterir?", "s": ["Teokrasi", "Demokrasi", "Cumhuriyet", "Federasyon"], "a": 0, "e": "Yöneticinin yetkisini dinden aldığı ve kutsal kabul edildiği yönetim biçimi teokrasidir."},
-    {"o": "TAR.9.2.3", "d": 3, "q": "Hammurabi Kanunları'ndaki 'göze göz, dişe diş' ilkesi hangi hukuk anlayışını yansıtır?", "s": ["Kısasa kısas (misilleme)", "Af ve hoşgörü", "Yalnızca para cezası", "Suçu yok sayma"], "a": 0, "e": "Bu ilkede verilen ceza, işlenen suçla aynı nitelikte olur; amaç caydırıcılıkla toplumsal düzeni korumaktır."},
-    {"o": "TAR.9.2.3", "d": 2, "q": "Hititlerde kanunların genellikle tazminata dayalı olması neyi gösterir?", "s": ["Daha insancıl ve uzlaşmacı bir hukuk anlayışını", "Hiç ceza verilmediğini", "Kanunların yazılı olmadığını", "Kralın her şeyi tek başına belirlediğini"], "a": 0, "e": "Hititler birçok suçta bedensel ceza yerine tazminat öngörmüştür; bu, Hammurabi'ye göre daha yumuşak bir anlayıştır."},
-    {"o": "TAR.9.2.4", "d": 2, "q": "Mısırlıların mumyalama yaparken tıp ve anatomi bilgisini geliştirmesinin temel nedeni nedir?", "s": ["Ölümden sonra yaşama inanmaları", "Ticareti geliştirmek istemeleri", "Savaş kazanmak istemeleri", "Yazıyı bulmak istemeleri"], "a": 0, "e": "Ruhun bedene döneceğine inandıkları için cesetleri korumaya çalışmışlar; bu da tıp bilgisinin gelişmesini sağlamıştır."},
-    {"o": "TAR.9.2.4", "d": 2, "q": "Fenikelilerin harf yazısını geliştirmesinde etkili olan temel faaliyet hangisidir?", "s": ["Deniz ticareti", "Tarım", "Hayvancılık", "Madencilik"], "a": 0, "e": "Ticaret kayıtlarını kolay tutma ihtiyacı, öğrenmesi kolay 22 harfli alfabenin geliştirilmesini sağlamıştır."},
-    {"o": "TAR.9.2.5", "d": 2, "q": "Türklerde konargöçer yaşamın temel ekonomik dayanağı hangisidir?", "s": ["Hayvancılık", "Deniz ticareti", "Madencilik", "Sanayi üretimi"], "a": 0, "e": "Konargöçer Türk toplulukları hayvanları için otlak ve su kaynaklarına göre yer değiştirerek yaşamıştır."},
-    {"o": "TAR.9.2.5", "d": 3, "q": "Konargöçer yaşamın Türklerin askerî özelliklerine etkisi hangisidir?", "s": ["Atlı ve hareketli savaş taktiklerinin gelişmesi", "Deniz kuvvetlerinin güçlenmesi", "Kale savunmasına dayalı savaşların yaygınlaşması", "Ordunun yalnızca piyadelerden oluşması"], "a": 0, "e": "Sürekli at üstünde yaşayan Türkler çok iyi binici ve okçu oldu; turan taktiği gibi hareketli savaş yöntemleri geliştirdi."}
+    {
+      "o": "TAR.9.2.1",
+      "d": 2,
+      "q": "Tarım Devrimi'nin (Neolitik Çağ) insan yaşamındaki en önemli sonucu hangisidir?",
+      "s": [
+        "Yerleşik hayata geçilmesi",
+        "Yazının icat edilmesi",
+        "Demirin işlenmesi",
+        "Paranın kullanılması"
+      ],
+      "a": 0,
+      "e": "Tarımla birlikte insanlar ürünlerini beklemek için bir yerde kalmaya başladı ve yerleşik hayata geçildi; yazı ve para daha sonraki gelişmelerdir."
+    },
+    {
+      "o": "TAR.9.2.3",
+      "d": 2,
+      "q": "Bilinen en eski yazılı kanunlardan biri sayılan Hammurabi Kanunları hangi medeniyete aittir?",
+      "s": [
+        "Babil",
+        "Mısır",
+        "Hitit",
+        "Fenike"
+      ],
+      "a": 0,
+      "e": "Hammurabi Kanunları Mezopotamya'daki Babil Devleti'nin kralı Hammurabi döneminde yazılmıştır ve 'göze göz, dişe diş' ilkesiyle bilinir."
+    },
+    {
+      "o": "TAR.9.2.2",
+      "d": 3,
+      "q": "Hititlerde kralın yetkilerini sınırlayan ve önemli kararlara katılan meclis hangisidir?",
+      "s": [
+        "Pankuş",
+        "Senato",
+        "Kurultay",
+        "Agora"
+      ],
+      "a": 0,
+      "e": "Hitit kralı Pankuş adlı soylular meclisiyle birlikte devleti yönetirdi; Kurultay ise Türk devletlerinde görülen meclistir."
+    },
+    {
+      "o": "TAR.9.2.4",
+      "d": 2,
+      "q": "Mısırlıların Nil Nehri'nin taşkın zamanlarını hesaplama ihtiyacı en çok hangi alanın gelişmesine katkı sağlamıştır?",
+      "s": [
+        "Takvim ve astronomi",
+        "Felsefe",
+        "Denizcilik",
+        "Tiyatro"
+      ],
+      "a": 0,
+      "e": "Nil'in taşkınlarını önceden bilmek tarım için önemliydi; bu ihtiyaç Mısırlıların güneş yılına dayalı takvimi geliştirmesini sağladı."
+    },
+    {
+      "o": "TAR.9.2.5",
+      "d": 2,
+      "q": "Orta Asya'daki ilk Türk topluluklarında hayvancılığa bağlı olarak mevsimlere göre yaylak ve kışlak arasında yer değiştirerek yaşamaya ne ad verilir?",
+      "s": [
+        "Konargöçer yaşam",
+        "Şehir devleti",
+        "Feodal yaşam",
+        "Kast sistemi"
+      ],
+      "a": 0,
+      "e": "Hayvanlarına otlak arayan Türk toplulukları yazın yaylağa, kışın kışlağa göç ederdi; bu yaşam biçimine konargöçer yaşam denir."
+    },
+    {
+      "o": "TAR.9.2.1",
+      "d": 2,
+      "q": "Yerleşik hayata geçişle birlikte ortaya çıkan ilk yerleşim yerlerinden biri olan Çatalhöyük hangi bölgemizdedir?",
+      "s": [
+        "İç Anadolu",
+        "Karadeniz",
+        "Doğu Anadolu",
+        "Ege"
+      ],
+      "a": 0,
+      "e": "Çatalhöyük Konya yakınlarında, İç Anadolu'dadır ve Neolitik Çağ'ın önemli köy yerleşimlerindendir."
+    },
+    {
+      "o": "TAR.9.2.1",
+      "d": 3,
+      "q": "Tarım Devrimi'yle birlikte ortaya çıkan gelişmelerden biri hangisidir?",
+      "s": [
+        "Özel mülkiyet ve iş bölümünün başlaması",
+        "Yazının bulunması",
+        "Paranın icadı",
+        "Matbaanın kullanılması"
+      ],
+      "a": 0,
+      "e": "Toprağın işlenmesi, ürün fazlası ve mülkiyet kavramını doğurdu; insanlar farklı işlerde uzmanlaşmaya başladı."
+    },
+    {
+      "o": "TAR.9.2.2",
+      "d": 2,
+      "q": "Sümerlerde yönetimi elinde bulunduran ve hem din adamı hem yönetici olan kişilere ne ad verilirdi?",
+      "s": [
+        "Patesi",
+        "Firavun",
+        "Tavananna",
+        "Konsül"
+      ],
+      "a": 0,
+      "e": "Sümer şehir devletlerinde patesiler hem dinî hem siyasi yöneticiydi; bu teokratik yönetime örnektir."
+    },
+    {
+      "o": "TAR.9.2.2",
+      "d": 2,
+      "q": "Mısır'da firavunun tanrı-kral olarak kabul edilmesi hangi yönetim anlayışını gösterir?",
+      "s": [
+        "Teokrasi",
+        "Demokrasi",
+        "Cumhuriyet",
+        "Federasyon"
+      ],
+      "a": 0,
+      "e": "Yöneticinin yetkisini dinden aldığı ve kutsal kabul edildiği yönetim biçimi teokrasidir."
+    },
+    {
+      "o": "TAR.9.2.3",
+      "d": 3,
+      "q": "Hammurabi Kanunları'ndaki 'göze göz, dişe diş' ilkesi hangi hukuk anlayışını yansıtır?",
+      "s": [
+        "Kısasa kısas (misilleme)",
+        "Af ve hoşgörü",
+        "Yalnızca para cezası",
+        "Suçu yok sayma"
+      ],
+      "a": 0,
+      "e": "Bu ilkede verilen ceza, işlenen suçla aynı nitelikte olur; amaç caydırıcılıkla toplumsal düzeni korumaktır."
+    },
+    {
+      "o": "TAR.9.2.3",
+      "d": 2,
+      "q": "Hititlerde kanunların genellikle tazminata dayalı olması neyi gösterir?",
+      "s": [
+        "Daha insancıl ve uzlaşmacı bir hukuk anlayışını",
+        "Hiç ceza verilmediğini",
+        "Kanunların yazılı olmadığını",
+        "Kralın her şeyi tek başına belirlediğini"
+      ],
+      "a": 0,
+      "e": "Hititler birçok suçta bedensel ceza yerine tazminat öngörmüştür; bu, Hammurabi'ye göre daha yumuşak bir anlayıştır."
+    },
+    {
+      "o": "TAR.9.2.4",
+      "d": 2,
+      "q": "Mısırlıların mumyalama yaparken tıp ve anatomi bilgisini geliştirmesinin temel nedeni nedir?",
+      "s": [
+        "Ölümden sonra yaşama inanmaları",
+        "Ticareti geliştirmek istemeleri",
+        "Savaş kazanmak istemeleri",
+        "Yazıyı bulmak istemeleri"
+      ],
+      "a": 0,
+      "e": "Ruhun bedene döneceğine inandıkları için cesetleri korumaya çalışmışlar; bu da tıp bilgisinin gelişmesini sağlamıştır."
+    },
+    {
+      "o": "TAR.9.2.4",
+      "d": 2,
+      "q": "Fenikelilerin harf yazısını geliştirmesinde etkili olan temel faaliyet hangisidir?",
+      "s": [
+        "Deniz ticareti",
+        "Tarım",
+        "Hayvancılık",
+        "Madencilik"
+      ],
+      "a": 0,
+      "e": "Ticaret kayıtlarını kolay tutma ihtiyacı, öğrenmesi kolay 22 harfli alfabenin geliştirilmesini sağlamıştır."
+    },
+    {
+      "o": "TAR.9.2.5",
+      "d": 2,
+      "q": "Türklerde konargöçer yaşamın temel ekonomik dayanağı hangisidir?",
+      "s": [
+        "Hayvancılık",
+        "Deniz ticareti",
+        "Madencilik",
+        "Sanayi üretimi"
+      ],
+      "a": 0,
+      "e": "Konargöçer Türk toplulukları hayvanları için otlak ve su kaynaklarına göre yer değiştirerek yaşamıştır."
+    },
+    {
+      "o": "TAR.9.2.5",
+      "d": 3,
+      "q": "Konargöçer yaşamın Türklerin askerî özelliklerine etkisi hangisidir?",
+      "s": [
+        "Atlı ve hareketli savaş taktiklerinin gelişmesi",
+        "Deniz kuvvetlerinin güçlenmesi",
+        "Kale savunmasına dayalı savaşların yaygınlaşması",
+        "Ordunun yalnızca piyadelerden oluşması"
+      ],
+      "a": 0,
+      "e": "Sürekli at üstünde yaşayan Türkler çok iyi binici ve okçu oldu; turan taktiği gibi hareketli savaş yöntemleri geliştirdi."
+    },
+    {
+      "o": "TAR.9.2.1",
+      "d": 2,
+      "q": "Tarihte çivi yazısını icat ederek tarihî çağları başlatan Mezopotamya uygarlığı hangisidir?",
+      "s": [
+        "Sümerler",
+        "Hititler",
+        "Urartular",
+        "Lidyalılar"
+      ],
+      "a": 0,
+      "e": "MÖ 3200 civarında Sümerlerin çivi yazısını bulmasıyla tarih öncesi dönem sona ermiştir."
+    },
+    {
+      "o": "TAR.9.2.2",
+      "d": 2,
+      "q": "Tarihte ilk kez parayı bularak takas usulüne son veren Anadolu uygarlığı hangisidir?",
+      "s": [
+        "Lidyalılar",
+        "Frigler",
+        "İyonlar",
+        "Babiller"
+      ],
+      "a": 0,
+      "e": "Lidyalılar Kral Yolu ticareti sırasında parayı icat ederek ticareti kolaylaştırmıştır."
+    },
+    {
+      "o": "TAR.9.2.3",
+      "d": 3,
+      "q": "Hititlerde kralların tanrılara hesap vermek amacıyla tuttukları yıllıklara (Anal) ne gözle bakılır?",
+      "s": [
+        "Objektif tarih yazıcılığının ilk örnekleri",
+        "Yalnızca dini ilahiler",
+        "Ticaret sözleşmeleri",
+        "Hukuk kanunları"
+      ],
+      "a": 0,
+      "e": "Hitit kralları başarılarının yanında yenilgilerini de yazdıkları için Anallar nesnel tarih yazıcılığının başlangıcı sayılır."
+    },
+    {
+      "o": "TAR.9.2.4",
+      "d": 2,
+      "q": "Tarihin bilinen ilk yazılı antlaşması olan Kadeş Antlaşması hangi iki devlet arasında imzalanmıştır?",
+      "s": [
+        "Hititler – Mısır",
+        "Sümerler – Babiller",
+        "Lidyalılar – Persler",
+        "Urartular – Asurlar"
+      ],
+      "a": 0,
+      "e": "MÖ 1280'de Hititler ile Mısır arasında Suriye hâkimiyeti için Kadeş Antlaşması imzalanmıştır."
+    },
+    {
+      "o": "TAR.9.2.1",
+      "d": 2,
+      "q": "Anadolu'ya yazıyı ticaret kolonileri aracılığıyla getiren Mezopotamya uygarlığı hangisidir?",
+      "s": [
+        "Asurlar",
+        "Mısırlılar",
+        "Fenikeliler",
+        "Çinliler"
+      ],
+      "a": 0,
+      "e": "Asurlu tüccarlar Kayseri Kültepe'de (Kaniş) kurdukları karumlarla yazıyı Anadolu'ya taşımıştır."
+    }
   ],
   "lise-9-tarih-t3": [
-    {"o": "TAR.9.3.1", "d": 2, "q": "375 yılında başlayan Kavimler Göçü'nün Avrupa'daki en önemli sonucu hangisidir?", "s": ["Batı Roma İmparatorluğu'nun yıkılması", "Haçlı Seferleri'nin başlaması", "Coğrafi Keşiflerin yapılması", "Matbaanın icadı"], "a": 0, "e": "Hunların batıya ilerlemesiyle başlayan göçler Germen kavimlerini harekete geçirdi; bu süreç 476'da Batı Roma'nın yıkılmasıyla sonuçlandı."},
-    {"o": "TAR.9.3.3", "d": 2, "q": "Çin'den başlayıp Orta Asya üzerinden Akdeniz'e uzanan tarihî ticaret yolu hangisidir?", "s": ["İpek Yolu", "Baharat Yolu", "Kral Yolu", "Kürk Yolu"], "a": 0, "e": "İpek Yolu Çin'den Orta Asya, İran ve Anadolu üzerinden Avrupa'ya ulaşırdı; bu yolun kontrolü Türk devletleri için büyük önem taşıdı."},
-    {"o": "TAR.9.3.2", "d": 3, "q": "Orta Çağ Avrupası'nda toprağın soylulara dağıtıldığı ve köylülerin toprağa bağlı yaşadığı sisteme ne ad verilir?", "s": ["Feodalite", "Mutlakiyet", "Cumhuriyet", "Merkantilizm"], "a": 0, "e": "Feodalitede kral toprakları senyörlere dağıtır, serfler bu topraklarda çalışır ve toprağa bağlıdır; merkezî otorite zayıftır."},
-    {"o": "TAR.9.3.2", "d": 2, "q": "Türk adıyla kurulan ilk devlet olarak kabul edilen ve Orhun Yazıtları'nı bırakan devlet hangisidir?", "s": ["Göktürk Devleti", "Uygur Devleti", "Asya Hun Devleti", "Karahanlı Devleti"], "a": 0, "e": "Göktürkler 'Türk' adını devlet adı olarak kullanan ilk Türk devletidir. Orhun Yazıtları da II. Göktürk (Kutluk) döneminde dikilmiştir."},
-    {"o": "TAR.9.3.4", "d": 3, "q": "Abbasiler döneminde Bağdat'ta kurulan ve eski Yunan eserlerinin Arapçaya çevrildiği bilim kurumu hangisidir?", "s": ["Beytü'l-Hikme", "Nizamiye Medresesi", "Enderun Mektebi", "Sahn-ı Seman"], "a": 0, "e": "Beytü'l-Hikme çeviri ve araştırma merkeziydi; Nizamiye Medreseleri Büyük Selçuklu'da, Enderun ve Sahn-ı Seman ise Osmanlı'da kurulmuştur."},
-    {"o": "TAR.9.3.1", "d": 2, "q": "Kavimler Göçü sonucunda Roma İmparatorluğu nasıl bir değişim yaşamıştır?", "s": ["Doğu ve Batı olarak ikiye ayrılmıştır", "Tüm Asya'ya yayılmıştır", "Cumhuriyete dönüşmüştür", "Hristiyanlığı yasaklamıştır"], "a": 0, "e": "395'te Roma ikiye ayrıldı; Batı Roma 476'da yıkıldı, Doğu Roma (Bizans) ise yaşamaya devam etti."},
-    {"o": "TAR.9.3.1", "d": 3, "q": "Kavimler Göçü'nün Avrupa'nın etnik yapısına etkisi hangisidir?", "s": ["Bugünkü Avrupa milletlerinin temeli atılmıştır", "Avrupa'da tek bir millet kalmıştır", "Avrupa nüfusu tamamen Asya'ya göç etmiştir", "Etnik yapı hiç değişmemiştir"], "a": 0, "e": "Germen kavimleri yeni yerlere yerleşti; Fransız, İngiliz, Alman gibi milletlerin temelleri bu dönemde oluştu."},
-    {"o": "TAR.9.3.2", "d": 2, "q": "Kök Türk Devleti'nde devletin hükümdar ailesinin ortak malı sayılması anlayışına ne ad verilir?", "s": ["Ülüş sistemi", "Feodalite", "Tımar sistemi", "Meşrutiyet"], "a": 0, "e": "Türklerde ülke hanedanın ortak malı sayılır ve hanedan üyeleri arasında paylaştırılırdı; bu durum ülüş sistemi olarak bilinir."},
-    {"o": "TAR.9.3.2", "d": 3, "q": "Orta Çağ Avrupası'nda feodal yapının güçlenmesinin sonucu hangisidir?", "s": ["Kralın merkezi otoritesinin zayıflaması", "Kralın gücünün sınırsız artması", "Köylülerin toprak sahibi olması", "Ticaretin hızla gelişmesi"], "a": 0, "e": "Feodal beyler kendi bölgelerinde ordu ve yargı yetkisine sahip olunca kralın otoritesi zayıfladı."},
-    {"o": "TAR.9.3.2", "d": 2, "q": "Uygurların yerleşik hayata geçmesinin Türk kültürüne katkısı hangisidir?", "s": ["Mimari, matbaacılık ve tarımda gelişme", "Konargöçer yaşamın yayılması", "Hayvancılığın tamamen terk edilmesi", "Yazının unutulması"], "a": 0, "e": "Uygurlar şehirler kurmuş, tapınaklar yapmış, matbaayı kullanmış ve tarımla uğraşmıştır."},
-    {"o": "TAR.9.3.3", "d": 2, "q": "İpek Yolu'nun doğu ile batı arasındaki etkileşime katkısı hangisidir?", "s": ["Ürünlerin yanında kültür ve bilginin de aktarılması", "Yalnızca askerî seferlerde kullanılması", "Dinlerin yayılmasını engellemesi", "Ticareti tamamen durdurması"], "a": 0, "e": "İpek Yolu ile ipek ve baharatın yanında kâğıt, pusula, dinler ve fikirler de yayılmıştır."},
-    {"o": "TAR.9.3.3", "d": 3, "q": "Ticaret yollarının geçtiği bölgelerde devletlerin bu yolları kontrol etmek istemesinin temel nedeni nedir?", "s": ["Gümrük ve vergi gelirlerinden yararlanmak", "Nüfusu azaltmak", "Tarımı yasaklamak", "Halkı göçe zorlamak"], "a": 0, "e": "Ticaret yolları büyük ekonomik gelir sağladığı için devletler bu yolları ele geçirmek için mücadele etmiştir."},
-    {"o": "TAR.9.3.4", "d": 2, "q": "Orta Çağ İslam dünyasında cebir alanındaki çalışmalarıyla tanınan bilim insanı kimdir?", "s": ["Harezmî", "Farabi", "İbn Haldun", "Biruni"], "a": 0, "e": "Harezmî'nin eseri cebirin temelini oluşturmuş, algoritma kavramı da onun adından türemiştir."},
-    {"o": "TAR.9.3.4", "d": 3, "q": "İbn Sina'nın tıp alanındaki eseri El-Kanun'un Avrupa'daki etkisi nedir?", "s": ["Yüzyıllarca Avrupa üniversitelerinde ders kitabı olarak okutulmuştur", "Avrupa'da yasaklanmıştır", "Yalnızca Çin'de okunmuştur", "Hiçbir dile çevrilmemiştir"], "a": 0, "e": "El-Kanun fi't-Tıb Latinceye çevrilmiş ve Avrupa'da uzun süre temel tıp kaynağı olmuştur."},
-    {"o": "TAR.9.3.1", "d": 2, "q": "Hunların Avrupa'ya gelişiyle başlayan Kavimler Göçü'nün temel nedenlerinden biri hangisidir?", "s": ["İklim değişiklikleri ve otlakların daralması", "Sanayi Devrimi", "Coğrafi Keşifler", "Matbaanın icadı"], "a": 0, "e": "Orta Asya'daki kuraklık, otlak sorunları ve siyasi baskılar Türk ve diğer toplulukların batıya göçmesine yol açmıştır."}
+    {
+      "o": "TAR.9.3.1",
+      "d": 2,
+      "q": "375 yılında başlayan Kavimler Göçü'nün Avrupa'daki en önemli sonucu hangisidir?",
+      "s": [
+        "Batı Roma İmparatorluğu'nun yıkılması",
+        "Haçlı Seferleri'nin başlaması",
+        "Coğrafi Keşiflerin yapılması",
+        "Matbaanın icadı"
+      ],
+      "a": 0,
+      "e": "Hunların batıya ilerlemesiyle başlayan göçler Germen kavimlerini harekete geçirdi; bu süreç 476'da Batı Roma'nın yıkılmasıyla sonuçlandı."
+    },
+    {
+      "o": "TAR.9.3.3",
+      "d": 2,
+      "q": "Çin'den başlayıp Orta Asya üzerinden Akdeniz'e uzanan tarihî ticaret yolu hangisidir?",
+      "s": [
+        "İpek Yolu",
+        "Baharat Yolu",
+        "Kral Yolu",
+        "Kürk Yolu"
+      ],
+      "a": 0,
+      "e": "İpek Yolu Çin'den Orta Asya, İran ve Anadolu üzerinden Avrupa'ya ulaşırdı; bu yolun kontrolü Türk devletleri için büyük önem taşıdı."
+    },
+    {
+      "o": "TAR.9.3.2",
+      "d": 3,
+      "q": "Orta Çağ Avrupası'nda toprağın soylulara dağıtıldığı ve köylülerin toprağa bağlı yaşadığı sisteme ne ad verilir?",
+      "s": [
+        "Feodalite",
+        "Mutlakiyet",
+        "Cumhuriyet",
+        "Merkantilizm"
+      ],
+      "a": 0,
+      "e": "Feodalitede kral toprakları senyörlere dağıtır, serfler bu topraklarda çalışır ve toprağa bağlıdır; merkezî otorite zayıftır."
+    },
+    {
+      "o": "TAR.9.3.2",
+      "d": 2,
+      "q": "Türk adıyla kurulan ilk devlet olarak kabul edilen ve Orhun Yazıtları'nı bırakan devlet hangisidir?",
+      "s": [
+        "Göktürk Devleti",
+        "Uygur Devleti",
+        "Asya Hun Devleti",
+        "Karahanlı Devleti"
+      ],
+      "a": 0,
+      "e": "Göktürkler 'Türk' adını devlet adı olarak kullanan ilk Türk devletidir. Orhun Yazıtları da II. Göktürk (Kutluk) döneminde dikilmiştir."
+    },
+    {
+      "o": "TAR.9.3.4",
+      "d": 3,
+      "q": "Abbasiler döneminde Bağdat'ta kurulan ve eski Yunan eserlerinin Arapçaya çevrildiği bilim kurumu hangisidir?",
+      "s": [
+        "Beytü'l-Hikme",
+        "Nizamiye Medresesi",
+        "Enderun Mektebi",
+        "Sahn-ı Seman"
+      ],
+      "a": 0,
+      "e": "Beytü'l-Hikme çeviri ve araştırma merkeziydi; Nizamiye Medreseleri Büyük Selçuklu'da, Enderun ve Sahn-ı Seman ise Osmanlı'da kurulmuştur."
+    },
+    {
+      "o": "TAR.9.3.1",
+      "d": 2,
+      "q": "Kavimler Göçü sonucunda Roma İmparatorluğu nasıl bir değişim yaşamıştır?",
+      "s": [
+        "Doğu ve Batı olarak ikiye ayrılmıştır",
+        "Tüm Asya'ya yayılmıştır",
+        "Cumhuriyete dönüşmüştür",
+        "Hristiyanlığı yasaklamıştır"
+      ],
+      "a": 0,
+      "e": "395'te Roma ikiye ayrıldı; Batı Roma 476'da yıkıldı, Doğu Roma (Bizans) ise yaşamaya devam etti."
+    },
+    {
+      "o": "TAR.9.3.1",
+      "d": 3,
+      "q": "Kavimler Göçü'nün Avrupa'nın etnik yapısına etkisi hangisidir?",
+      "s": [
+        "Bugünkü Avrupa milletlerinin temeli atılmıştır",
+        "Avrupa'da tek bir millet kalmıştır",
+        "Avrupa nüfusu tamamen Asya'ya göç etmiştir",
+        "Etnik yapı hiç değişmemiştir"
+      ],
+      "a": 0,
+      "e": "Germen kavimleri yeni yerlere yerleşti; Fransız, İngiliz, Alman gibi milletlerin temelleri bu dönemde oluştu."
+    },
+    {
+      "o": "TAR.9.3.2",
+      "d": 2,
+      "q": "Kök Türk Devleti'nde devletin hükümdar ailesinin ortak malı sayılması anlayışına ne ad verilir?",
+      "s": [
+        "Ülüş sistemi",
+        "Feodalite",
+        "Tımar sistemi",
+        "Meşrutiyet"
+      ],
+      "a": 0,
+      "e": "Türklerde ülke hanedanın ortak malı sayılır ve hanedan üyeleri arasında paylaştırılırdı; bu durum ülüş sistemi olarak bilinir."
+    },
+    {
+      "o": "TAR.9.3.2",
+      "d": 3,
+      "q": "Orta Çağ Avrupası'nda feodal yapının güçlenmesinin sonucu hangisidir?",
+      "s": [
+        "Kralın merkezi otoritesinin zayıflaması",
+        "Kralın gücünün sınırsız artması",
+        "Köylülerin toprak sahibi olması",
+        "Ticaretin hızla gelişmesi"
+      ],
+      "a": 0,
+      "e": "Feodal beyler kendi bölgelerinde ordu ve yargı yetkisine sahip olunca kralın otoritesi zayıfladı."
+    },
+    {
+      "o": "TAR.9.3.2",
+      "d": 2,
+      "q": "Uygurların yerleşik hayata geçmesinin Türk kültürüne katkısı hangisidir?",
+      "s": [
+        "Mimari, matbaacılık ve tarımda gelişme",
+        "Konargöçer yaşamın yayılması",
+        "Hayvancılığın tamamen terk edilmesi",
+        "Yazının unutulması"
+      ],
+      "a": 0,
+      "e": "Uygurlar şehirler kurmuş, tapınaklar yapmış, matbaayı kullanmış ve tarımla uğraşmıştır."
+    },
+    {
+      "o": "TAR.9.3.3",
+      "d": 2,
+      "q": "İpek Yolu'nun doğu ile batı arasındaki etkileşime katkısı hangisidir?",
+      "s": [
+        "Ürünlerin yanında kültür ve bilginin de aktarılması",
+        "Yalnızca askerî seferlerde kullanılması",
+        "Dinlerin yayılmasını engellemesi",
+        "Ticareti tamamen durdurması"
+      ],
+      "a": 0,
+      "e": "İpek Yolu ile ipek ve baharatın yanında kâğıt, pusula, dinler ve fikirler de yayılmıştır."
+    },
+    {
+      "o": "TAR.9.3.3",
+      "d": 3,
+      "q": "Ticaret yollarının geçtiği bölgelerde devletlerin bu yolları kontrol etmek istemesinin temel nedeni nedir?",
+      "s": [
+        "Gümrük ve vergi gelirlerinden yararlanmak",
+        "Nüfusu azaltmak",
+        "Tarımı yasaklamak",
+        "Halkı göçe zorlamak"
+      ],
+      "a": 0,
+      "e": "Ticaret yolları büyük ekonomik gelir sağladığı için devletler bu yolları ele geçirmek için mücadele etmiştir."
+    },
+    {
+      "o": "TAR.9.3.4",
+      "d": 2,
+      "q": "Orta Çağ İslam dünyasında cebir alanındaki çalışmalarıyla tanınan bilim insanı kimdir?",
+      "s": [
+        "Harezmî",
+        "Farabi",
+        "İbn Haldun",
+        "Biruni"
+      ],
+      "a": 0,
+      "e": "Harezmî'nin eseri cebirin temelini oluşturmuş, algoritma kavramı da onun adından türemiştir."
+    },
+    {
+      "o": "TAR.9.3.4",
+      "d": 3,
+      "q": "İbn Sina'nın tıp alanındaki eseri El-Kanun'un Avrupa'daki etkisi nedir?",
+      "s": [
+        "Yüzyıllarca Avrupa üniversitelerinde ders kitabı olarak okutulmuştur",
+        "Avrupa'da yasaklanmıştır",
+        "Yalnızca Çin'de okunmuştur",
+        "Hiçbir dile çevrilmemiştir"
+      ],
+      "a": 0,
+      "e": "El-Kanun fi't-Tıb Latinceye çevrilmiş ve Avrupa'da uzun süre temel tıp kaynağı olmuştur."
+    },
+    {
+      "o": "TAR.9.3.1",
+      "d": 2,
+      "q": "Hunların Avrupa'ya gelişiyle başlayan Kavimler Göçü'nün temel nedenlerinden biri hangisidir?",
+      "s": [
+        "İklim değişiklikleri ve otlakların daralması",
+        "Sanayi Devrimi",
+        "Coğrafi Keşifler",
+        "Matbaanın icadı"
+      ],
+      "a": 0,
+      "e": "Orta Asya'daki kuraklık, otlak sorunları ve siyasi baskılar Türk ve diğer toplulukların batıya göçmesine yol açmıştır."
+    },
+    {
+      "o": "TAR.9.3.1",
+      "d": 2,
+      "q": "375 yılında Kavimler Göçü'nü başlatarak Avrupa'nın siyasi yapısını değiştiren Türk topluluğu hangisidir?",
+      "s": [
+        "Hunlar (Balamir önderliğinde)",
+        "Uygurlar",
+        "Karahanlılar",
+        "Gazneliler"
+      ],
+      "a": 0,
+      "e": "Asya Hunlarının batıya ilerlemesiyle başlayan Kavimler Göçü Roma'nın ikiye ayrılmasına ve Orta Çağ'ın başlamasına yol açmıştır."
+    },
+    {
+      "o": "TAR.9.3.2",
+      "d": 2,
+      "q": "Orta Çağ Avrupa'sında toprak mülkiyetine dayalı siyasi ve toplumsal sisteme ne ad verilir?",
+      "s": [
+        "Feodalite (Derebeylik)",
+        "Meşrutiyet",
+        "Cumhuriyet",
+        "Merkantilizm"
+      ],
+      "a": 0,
+      "e": "Merkezî otoritenin zayıflamasıyla Avrupa'da senyörlerin yönettiği feodal düzen kurulmuştur."
+    },
+    {
+      "o": "TAR.9.3.3",
+      "d": 2,
+      "q": "Türk tarihinde yerleşik hayata geçen ilk Türk devleti hangisidir?",
+      "s": [
+        "Uygurlar",
+        "Asya Hunları",
+        "I. Kök Türkler",
+        "Avarlar"
+      ],
+      "a": 0,
+      "e": "Uygurlar Maniheizm'in etkisiyle tarım, mimari, kâğıt ve matbaacılıkla yerleşik kültüre geçmiştir."
+    },
+    {
+      "o": "TAR.9.3.4",
+      "d": 3,
+      "q": "İngiltere'de 1215 yılında kralın yetkilerini ilk kez kısıtlayan belge hangisidir?",
+      "s": [
+        "Magna Carta",
+        "Veda Hutbesi",
+        "Westphalia Antlaşması",
+        "Tanzimat Fermanı"
+      ],
+      "a": 0,
+      "e": "Magna Carta Libertatum, Avrupa'da anayasal monarşinin ve insan haklarının ilk adımı kabul edilir."
+    },
+    {
+      "o": "TAR.9.3.3",
+      "d": 2,
+      "q": "Orhun Yazıtları hangi Türk devleti dönemine aittir?",
+      "s": [
+        "II. Kök Türk (Kutluk) Devleti",
+        "Uygur Devleti",
+        "Karahanlı Devleti",
+        "Avrupa Hun Devleti"
+      ],
+      "a": 0,
+      "e": "Bilge Kağan, Kül Tigin ve Vezir Tonyukuk adına dikilen Orhun Yazıtları Türk tarihinin ilk yazılı belgeleridir."
+    }
   ],
   "lise-10-tarih-t1": [
-    {"o": "TAR.10.1.1", "d": 2, "q": "1040 yılında Gazneliler ile Selçuklular arasında yapılan ve Büyük Selçuklu Devleti'nin kuruluşunu sağlayan savaş hangisidir?", "s": ["Dandanakan Savaşı", "Malazgirt Savaşı", "Miryokefalon Savaşı", "Kösedağ Savaşı"], "a": 0, "e": "Dandanakan Savaşı'nda Gaznelileri yenen Selçuklular Büyük Selçuklu Devleti'ni resmen kurdu. Malazgirt 1071'de Bizans'a karşı kazanılmıştır."},
-    {"o": "TAR.10.1.1", "d": 2, "q": "1071 Malazgirt Savaşı'nın Türk tarihi açısından en önemli sonucu hangisidir?", "s": ["Anadolu'nun kapıları Türklere açıldı.", "İstanbul fethedildi.", "Haçlı Seferleri sona erdi.", "Moğol istilası durduruldu."], "a": 0, "e": "Sultan Alparslan'ın Bizans'ı yendiği Malazgirt Savaşı'ndan sonra Türkler Anadolu'ya yoğun biçimde yerleşmeye başladı."},
-    {"o": "TAR.10.1.1", "d": 3, "q": "1243 Kösedağ Savaşı'nın Anadolu Selçuklu Devleti açısından sonucu hangisidir?", "s": ["Devlet Moğol (İlhanlı) egemenliğine girdi.", "Devlet en geniş sınırlarına ulaştı.", "Bizans Anadolu'dan tamamen çıkarıldı.", "Haçlılar Anadolu'ya giremez oldu."], "a": 0, "e": "Kösedağ yenilgisiyle Anadolu Selçukluları Moğolların hâkimiyetine girdi ve zamanla dağılarak yerini beyliklere bıraktı."},
-    {"o": "TAR.10.1.2", "d": 3, "q": "Büyük Selçuklularda askerlere maaş yerine belirli bir toprağın vergi gelirinin verilmesine ne ad verilir?", "s": ["İkta sistemi", "Devşirme sistemi", "İltizam sistemi", "Vakıf sistemi"], "a": 0, "e": "İkta sisteminde askerlere vergi geliri bırakılan topraklar verilir; böylece hazineden para çıkmadan güçlü bir ordu beslenirdi. Osmanlı tımar sistemi bunun devamıdır."},
-    {"o": "TAR.10.1.4", "d": 2, "q": "Anadolu'ya gelen Türkmenlerin dinî ve kültürel yönden kaynaşmasında etkili olan, aynı zamanda konaklama ve eğitim yeri olan yapılardan biri hangisidir?", "s": ["Zaviye (tekke)", "Saray", "Kale", "Liman"], "a": 0, "e": "Dervişlerin kurduğu zaviye ve tekkeler hem yolculara barınak hem de halka dinî eğitim veren yerlerdi; Anadolu'nun Türkleşmesi ve İslamlaşmasına katkı sağladı."},
-    {"o": "TAR.10.1.1", "d": 2, "q": "1048 Pasinler Savaşı hangi devletler arasında yapılmıştır?", "s": ["Büyük Selçuklu ve Bizans", "Osmanlı ve Bizans", "Gazneliler ve Karahanlılar", "Anadolu Selçuklu ve Moğollar"], "a": 0, "e": "Pasinler Savaşı, Selçukluların Bizans'la yaptığı ilk büyük savaştır ve Selçuklu zaferiyle sonuçlanmıştır."},
-    {"o": "TAR.10.1.1", "d": 3, "q": "1176 Miryokefalon Savaşı'nın önemi nedir?", "s": ["Bizans'ın Türkleri Anadolu'dan çıkarma umudunu yitirmesi", "Anadolu Selçuklularının yıkılması", "Haçlı Seferlerinin başlaması", "Moğolların Anadolu'ya girmesi"], "a": 0, "e": "Bu zaferle Anadolu'nun Türk yurdu olduğu kesinleşti; Bizans artık savunmaya geçti."},
-    {"o": "TAR.10.1.2", "d": 2, "q": "Selçuklularda devlet işlerinin görüşüldüğü ve vezirin başkanlık ettiği kurul hangisidir?", "s": ["Büyük Divan", "Kurultay", "Pankuş", "Senato"], "a": 0, "e": "Büyük Selçuklularda Büyük Divan (Divan-ı Saltanat) devletin siyasi, askerî ve mali işlerini görüşürdü."},
-    {"o": "TAR.10.1.2", "d": 3, "q": "Selçuklularda şehzadelerin eğitiminden sorumlu kişilere ne ad verilirdi?", "s": ["Atabey", "Kadı", "Subaşı", "Muhtesip"], "a": 0, "e": "Şehzadeler yönetim tecrübesi kazanmak için atabeylerle birlikte eyaletlere gönderilirdi."},
-    {"o": "TAR.10.1.3", "d": 2, "q": "Selçuklularda ticareti geliştirmek için yollar üzerinde yapılan konaklama yapılarına ne ad verilir?", "s": ["Kervansaray", "Medrese", "Darüşşifa", "Kümbet"], "a": 0, "e": "Kervansaraylar tüccarların güvenle konaklamasını sağlayarak ticaretin gelişmesine katkı yapmıştır."},
-    {"o": "TAR.10.1.3", "d": 3, "q": "Anadolu Selçuklularının ticarette uyguladığı devlet sigortası uygulamasının amacı nedir?", "s": ["Zarara uğrayan tüccarın kaybını karşılayarak ticareti teşvik etmek", "Tüccarlardan fazla vergi almak", "Yabancı tüccarları ülkeden çıkarmak", "Tarımı yasaklamak"], "a": 0, "e": "Selçuklu topraklarında soyulan tüccarın zararı devlet tarafından karşılanır, bu da ticaret yollarını güvenli kılardı."},
-    {"o": "TAR.10.1.4", "d": 2, "q": "Ahilik teşkilatının Anadolu'daki temel görevi nedir?", "s": ["Esnaf ve zanaatkârları örgütleyip mesleki ve ahlaki eğitim vermek", "Orduya asker yetiştirmek", "Vergi toplamak", "Dış ilişkileri yürütmek"], "a": 0, "e": "Ahi Evran'ın öncülüğündeki Ahilik, esnafı düzenler, kaliteyi denetler ve ahlaki değerleri öğretirdi."},
-    {"o": "TAR.10.1.4", "d": 3, "q": "Anadolu'nun Türkleşmesinde 'Horasan erenleri' olarak bilinen dervişlerin rolü nedir?", "s": ["Kurdukları zaviyelerle Türkmenleri yerleştirip İslam'ı yaymak", "Bizans ordusunda görev almak", "Anadolu'dan göçü başlatmak", "Haçlı ordularını desteklemek"], "a": 0, "e": "Dervişler boş arazilerde zaviyeler kurarak hem yerleşmeyi kolaylaştırmış hem de halkı manevi yönden kaynaştırmıştır."},
-    {"o": "TAR.10.1.1", "d": 2, "q": "Haçlı Seferlerinin Avrupa'ya etkilerinden biri hangisidir?", "s": ["Doğu ile ticaretin gelişmesi ve feodalitenin zayıflaması", "Kilisenin gücünün sürekli artması", "Avrupa'nın Doğu'dan tamamen kopması", "Matbaanın icat edilmesi"], "a": 0, "e": "Seferler Doğu'yla ticareti canlandırdı; birçok feodal bey öldüğü veya borçlandığı için feodal yapı zayıfladı."},
-    {"o": "TAR.10.1.3", "d": 2, "q": "Malazgirt'ten sonra Anadolu'da kurulan ilk Türk beyliklerinden biri hangisidir?", "s": ["Danişmentliler", "Karamanoğulları", "Osmanlılar", "Germiyanoğulları"], "a": 0, "e": "Danişmentliler, Saltuklular, Artuklular ve Mengücekliler Malazgirt'ten sonra kurulan ilk beyliklerdir."}
+    {
+      "o": "TAR.10.1.1",
+      "d": 2,
+      "q": "1040 yılında Gazneliler ile Selçuklular arasında yapılan ve Büyük Selçuklu Devleti'nin kuruluşunu sağlayan savaş hangisidir?",
+      "s": [
+        "Dandanakan Savaşı",
+        "Malazgirt Savaşı",
+        "Miryokefalon Savaşı",
+        "Kösedağ Savaşı"
+      ],
+      "a": 0,
+      "e": "Dandanakan Savaşı'nda Gaznelileri yenen Selçuklular Büyük Selçuklu Devleti'ni resmen kurdu. Malazgirt 1071'de Bizans'a karşı kazanılmıştır."
+    },
+    {
+      "o": "TAR.10.1.1",
+      "d": 2,
+      "q": "1071 Malazgirt Savaşı'nın Türk tarihi açısından en önemli sonucu hangisidir?",
+      "s": [
+        "Anadolu'nun kapıları Türklere açıldı.",
+        "İstanbul fethedildi.",
+        "Haçlı Seferleri sona erdi.",
+        "Moğol istilası durduruldu."
+      ],
+      "a": 0,
+      "e": "Sultan Alparslan'ın Bizans'ı yendiği Malazgirt Savaşı'ndan sonra Türkler Anadolu'ya yoğun biçimde yerleşmeye başladı."
+    },
+    {
+      "o": "TAR.10.1.1",
+      "d": 3,
+      "q": "1243 Kösedağ Savaşı'nın Anadolu Selçuklu Devleti açısından sonucu hangisidir?",
+      "s": [
+        "Devlet Moğol (İlhanlı) egemenliğine girdi.",
+        "Devlet en geniş sınırlarına ulaştı.",
+        "Bizans Anadolu'dan tamamen çıkarıldı.",
+        "Haçlılar Anadolu'ya giremez oldu."
+      ],
+      "a": 0,
+      "e": "Kösedağ yenilgisiyle Anadolu Selçukluları Moğolların hâkimiyetine girdi ve zamanla dağılarak yerini beyliklere bıraktı."
+    },
+    {
+      "o": "TAR.10.1.2",
+      "d": 3,
+      "q": "Büyük Selçuklularda askerlere maaş yerine belirli bir toprağın vergi gelirinin verilmesine ne ad verilir?",
+      "s": [
+        "İkta sistemi",
+        "Devşirme sistemi",
+        "İltizam sistemi",
+        "Vakıf sistemi"
+      ],
+      "a": 0,
+      "e": "İkta sisteminde askerlere vergi geliri bırakılan topraklar verilir; böylece hazineden para çıkmadan güçlü bir ordu beslenirdi. Osmanlı tımar sistemi bunun devamıdır."
+    },
+    {
+      "o": "TAR.10.1.4",
+      "d": 2,
+      "q": "Anadolu'ya gelen Türkmenlerin dinî ve kültürel yönden kaynaşmasında etkili olan, aynı zamanda konaklama ve eğitim yeri olan yapılardan biri hangisidir?",
+      "s": [
+        "Zaviye (tekke)",
+        "Saray",
+        "Kale",
+        "Liman"
+      ],
+      "a": 0,
+      "e": "Dervişlerin kurduğu zaviye ve tekkeler hem yolculara barınak hem de halka dinî eğitim veren yerlerdi; Anadolu'nun Türkleşmesi ve İslamlaşmasına katkı sağladı."
+    },
+    {
+      "o": "TAR.10.1.1",
+      "d": 2,
+      "q": "1048 Pasinler Savaşı hangi devletler arasında yapılmıştır?",
+      "s": [
+        "Büyük Selçuklu ve Bizans",
+        "Osmanlı ve Bizans",
+        "Gazneliler ve Karahanlılar",
+        "Anadolu Selçuklu ve Moğollar"
+      ],
+      "a": 0,
+      "e": "Pasinler Savaşı, Selçukluların Bizans'la yaptığı ilk büyük savaştır ve Selçuklu zaferiyle sonuçlanmıştır."
+    },
+    {
+      "o": "TAR.10.1.1",
+      "d": 3,
+      "q": "1176 Miryokefalon Savaşı'nın önemi nedir?",
+      "s": [
+        "Bizans'ın Türkleri Anadolu'dan çıkarma umudunu yitirmesi",
+        "Anadolu Selçuklularının yıkılması",
+        "Haçlı Seferlerinin başlaması",
+        "Moğolların Anadolu'ya girmesi"
+      ],
+      "a": 0,
+      "e": "Bu zaferle Anadolu'nun Türk yurdu olduğu kesinleşti; Bizans artık savunmaya geçti."
+    },
+    {
+      "o": "TAR.10.1.2",
+      "d": 2,
+      "q": "Selçuklularda devlet işlerinin görüşüldüğü ve vezirin başkanlık ettiği kurul hangisidir?",
+      "s": [
+        "Büyük Divan",
+        "Kurultay",
+        "Pankuş",
+        "Senato"
+      ],
+      "a": 0,
+      "e": "Büyük Selçuklularda Büyük Divan (Divan-ı Saltanat) devletin siyasi, askerî ve mali işlerini görüşürdü."
+    },
+    {
+      "o": "TAR.10.1.2",
+      "d": 3,
+      "q": "Selçuklularda şehzadelerin eğitiminden sorumlu kişilere ne ad verilirdi?",
+      "s": [
+        "Atabey",
+        "Kadı",
+        "Subaşı",
+        "Muhtesip"
+      ],
+      "a": 0,
+      "e": "Şehzadeler yönetim tecrübesi kazanmak için atabeylerle birlikte eyaletlere gönderilirdi."
+    },
+    {
+      "o": "TAR.10.1.3",
+      "d": 2,
+      "q": "Selçuklularda ticareti geliştirmek için yollar üzerinde yapılan konaklama yapılarına ne ad verilir?",
+      "s": [
+        "Kervansaray",
+        "Medrese",
+        "Darüşşifa",
+        "Kümbet"
+      ],
+      "a": 0,
+      "e": "Kervansaraylar tüccarların güvenle konaklamasını sağlayarak ticaretin gelişmesine katkı yapmıştır."
+    },
+    {
+      "o": "TAR.10.1.3",
+      "d": 3,
+      "q": "Anadolu Selçuklularının ticarette uyguladığı devlet sigortası uygulamasının amacı nedir?",
+      "s": [
+        "Zarara uğrayan tüccarın kaybını karşılayarak ticareti teşvik etmek",
+        "Tüccarlardan fazla vergi almak",
+        "Yabancı tüccarları ülkeden çıkarmak",
+        "Tarımı yasaklamak"
+      ],
+      "a": 0,
+      "e": "Selçuklu topraklarında soyulan tüccarın zararı devlet tarafından karşılanır, bu da ticaret yollarını güvenli kılardı."
+    },
+    {
+      "o": "TAR.10.1.4",
+      "d": 2,
+      "q": "Ahilik teşkilatının Anadolu'daki temel görevi nedir?",
+      "s": [
+        "Esnaf ve zanaatkârları örgütleyip mesleki ve ahlaki eğitim vermek",
+        "Orduya asker yetiştirmek",
+        "Vergi toplamak",
+        "Dış ilişkileri yürütmek"
+      ],
+      "a": 0,
+      "e": "Ahi Evran'ın öncülüğündeki Ahilik, esnafı düzenler, kaliteyi denetler ve ahlaki değerleri öğretirdi."
+    },
+    {
+      "o": "TAR.10.1.4",
+      "d": 3,
+      "q": "Anadolu'nun Türkleşmesinde 'Horasan erenleri' olarak bilinen dervişlerin rolü nedir?",
+      "s": [
+        "Kurdukları zaviyelerle Türkmenleri yerleştirip İslam'ı yaymak",
+        "Bizans ordusunda görev almak",
+        "Anadolu'dan göçü başlatmak",
+        "Haçlı ordularını desteklemek"
+      ],
+      "a": 0,
+      "e": "Dervişler boş arazilerde zaviyeler kurarak hem yerleşmeyi kolaylaştırmış hem de halkı manevi yönden kaynaştırmıştır."
+    },
+    {
+      "o": "TAR.10.1.1",
+      "d": 2,
+      "q": "Haçlı Seferlerinin Avrupa'ya etkilerinden biri hangisidir?",
+      "s": [
+        "Doğu ile ticaretin gelişmesi ve feodalitenin zayıflaması",
+        "Kilisenin gücünün sürekli artması",
+        "Avrupa'nın Doğu'dan tamamen kopması",
+        "Matbaanın icat edilmesi"
+      ],
+      "a": 0,
+      "e": "Seferler Doğu'yla ticareti canlandırdı; birçok feodal bey öldüğü veya borçlandığı için feodal yapı zayıfladı."
+    },
+    {
+      "o": "TAR.10.1.3",
+      "d": 2,
+      "q": "Malazgirt'ten sonra Anadolu'da kurulan ilk Türk beyliklerinden biri hangisidir?",
+      "s": [
+        "Danişmentliler",
+        "Karamanoğulları",
+        "Osmanlılar",
+        "Germiyanoğulları"
+      ],
+      "a": 0,
+      "e": "Danişmentliler, Saltuklular, Artuklular ve Mengücekliler Malazgirt'ten sonra kurulan ilk beyliklerdir."
+    },
+    {
+      "o": "TAR.10.1.1",
+      "d": 2,
+      "q": "Anadolu'nun kapılarını Türklere açan 1071 Malazgirt Meydan Muharebesi hangi hükümdar döneminde kazanılmıştır?",
+      "s": [
+        "Sultan Alparslan",
+        "Tuğrul Bey",
+        "Melikşah",
+        "I. Kılıç Arslan"
+      ],
+      "a": 0,
+      "e": "Büyük Selçuklu Sultanı Alparslan, Bizans İmparatoru Romen Diyojen'i yenerek Anadolu'nun fethini başlatmıştır."
+    },
+    {
+      "o": "TAR.10.1.2",
+      "d": 2,
+      "q": "Anadolu'nun kesin olarak Türk yurdu hâline gelmesini sağlayan 1176 savaşı hangisidir?",
+      "s": [
+        "Miryokefalon Savaşı",
+        "Pasinler Savaşı",
+        "Dandanakan Savaşı",
+        "Kösedağ Savaşı"
+      ],
+      "a": 0,
+      "e": "II. Kılıç Arslan'ın kazandığı Miryokefalon Savaşı ile Bizans'ın Türkleri Anadolu'dan atma umudu sona ermiştir."
+    },
+    {
+      "o": "TAR.10.1.3",
+      "d": 2,
+      "q": "Anadolu Selçuklu Devleti'nin Moğollara yenilerek dağılma sürecine girdiği 1243 savaşı hangisidir?",
+      "s": [
+        "Kösedağ Savaşı",
+        "Malazgirt Savaşı",
+        "Yassıçemen Savaşı",
+        "Ankara Savaşı"
+      ],
+      "a": 0,
+      "e": "Kösedağ yenilgisinden sonra Anadolu'da II. Beylikler Dönemi başlamıştır."
+    },
+    {
+      "o": "TAR.10.1.4",
+      "d": 3,
+      "q": "Anadolu Selçuklularında ticareti canlandırmak amacıyla ticaret yolları üzerine yapılan konaklama yapılarına ne denir?",
+      "s": [
+        "Kervansaray",
+        "Medrese",
+        "Darüşşifa",
+        "İmarethane"
+      ],
+      "a": 0,
+      "e": "Kervansaraylarda tüccarlara 3 gün ücretsiz konaklama ve güvenlik sağlanırdı."
+    },
+    {
+      "o": "TAR.10.1.1",
+      "d": 2,
+      "q": "İlk Türk beyliklerinden olup Divriği Ulu Camii ve Darüşşifasını inşa eden beylik hangisidir?",
+      "s": [
+        "Mengücekliler",
+        "Saltuklular",
+        "Danişmentliler",
+        "Artuklular"
+      ],
+      "a": 0,
+      "e": "UNESCO Dünya Mirası Listesi'ndeki Divriği Ulu Camii Mengücekliler tarafından yapılmıştır."
+    }
   ],
   "lise-10-tarih-t2": [
-    {"o": "TAR.10.2.1", "d": 2, "q": "Osmanlı Beyliği hangi Türkmen boyuna dayandırılır?", "s": ["Kayı boyu", "Kınık boyu", "Avşar boyu", "Bayındır boyu"], "a": 0, "e": "Osmanlı Beyliği'ni kuranların Oğuzların Kayı boyuna mensup olduğu kabul edilir. Büyük Selçuklular ise Kınık boyundandır."},
-    {"o": "TAR.10.2.2", "d": 2, "q": "Osmanlıların Bizans'la yaptığı ilk savaş olarak bilinen savaş hangisidir?", "s": ["Koyunhisar (Bafeus) Savaşı", "Sırpsındığı Savaşı", "Niğbolu Savaşı", "Ankara Savaşı"], "a": 0, "e": "1302'deki Koyunhisar (Bafeus) Savaşı Osmanlı'nın Bizans'a karşı ilk büyük zaferidir. Sırpsındığı ve Niğbolu Haçlılara, Ankara ise Timur'a karşı yapılmıştır."},
-    {"o": "TAR.10.2.2", "d": 3, "q": "1402 Ankara Savaşı'ndan sonra Osmanlı Devleti'nde yaşanan şehzadeler arası taht mücadelesi dönemine ne ad verilir?", "s": ["Fetret Devri", "Lale Devri", "Tanzimat Dönemi", "Duraklama Dönemi"], "a": 0, "e": "Yıldırım Bayezid'in Timur'a yenilmesinin ardından şehzadeler arasında 11 yıl süren mücadeleye Fetret Devri denir; Çelebi Mehmet ile sona ermiştir."},
-    {"o": "TAR.10.2.3", "d": 2, "q": "Osmanlı Devleti'nde savaşta esir alınan gençlerden oluşturulan ilk düzenli ve sürekli piyade ordusu hangisidir?", "s": ["Yeniçeri Ocağı", "Tımarlı sipahiler", "Akıncılar", "Azaplar"], "a": 0, "e": "Yeniçeri Ocağı I. Murat döneminde pençik sistemiyle kuruldu ve maaşlı, sürekli bir ordu oldu. Tımarlı sipahiler eyalet askeridir."},
-    {"o": "TAR.10.2.4", "d": 3, "q": "Osmanlı'nın fethettiği yerlere Anadolu'dan Türkmen nüfus yerleştirmesine ne ad verilir ve amacı nedir?", "s": ["İskân politikası; bölgeyi Türkleştirip kalıcı kılmak", "Devşirme; ordu kurmak", "İltizam; vergi toplamak", "Müsadere; servete el koymak"], "a": 0, "e": "İskân politikasıyla Rumeli'ye Türkmenler yerleştirildi; böylece fethedilen topraklarda Türk nüfusu artırıldı ve kalıcılık sağlandı."},
-    {"o": "TAR.10.2.1", "d": 3, "q": "Osmanlı'nın kısa sürede büyümesini, uç beyliği olarak Bizans'a komşu olmasıyla açıklayan görüş neyi vurgular?", "s": ["Coğrafi konumun önemini", "Denizcilikteki üstünlüğü", "Sanayi gücünü", "Avrupa'nın desteğini"], "a": 0, "e": "Bizans sınırındaki konum, gaza ve fetih imkânı sunduğundan Anadolu'dan birçok Türkmen'i beyliğe çekmiştir."},
-    {"o": "TAR.10.2.2", "d": 2, "q": "Osmanlıların Rumeli'ye geçişini sağlayan ilk toprak kazanımı hangisidir?", "s": ["Çimpe Kalesi", "Edirne", "Kosova", "Varna"], "a": 0, "e": "Orhan Bey döneminde 1353'te alınan Çimpe Kalesi, Rumeli'deki ilk Osmanlı toprağıdır."},
-    {"o": "TAR.10.2.2", "d": 3, "q": "1389 I. Kosova Savaşı'nın sonucu hangisidir?", "s": ["Balkanlarda Osmanlı hâkimiyeti güçlenmiştir", "Osmanlı Rumeli'den çekilmiştir", "İstanbul fethedilmiştir", "Osmanlı Fetret Devri'ne girmiştir"], "a": 0, "e": "Balkan ittifakına karşı kazanılan bu zaferle Sırplar Osmanlı'ya bağlandı ve Balkanlardaki Türk varlığı pekişti."},
-    {"o": "TAR.10.2.2", "d": 2, "q": "Fetret Devri'ni sona erdirerek Osmanlı birliğini yeniden sağlayan padişah kimdir?", "s": ["Çelebi Mehmet", "Yıldırım Bayezid", "Murat Hüdavendigâr", "Fatih Sultan Mehmet"], "a": 0, "e": "Çelebi Mehmet 1413'te kardeşleri arasındaki taht mücadelesini kazanarak devleti yeniden birleştirmiştir."},
-    {"o": "TAR.10.2.3", "d": 2, "q": "Osmanlı'da tımar sisteminin temel amacı nedir?", "s": ["Devlete masrafsız atlı asker (tımarlı sipahi) yetiştirmek", "Ticareti yasaklamak", "Toprakları yabancılara satmak", "Halkı göçe zorlamak"], "a": 0, "e": "Tımar sahibi sipahi, topraktan topladığı vergiyle asker besler; böylece hazineden para çıkmadan güçlü bir ordu oluşur."},
-    {"o": "TAR.10.2.3", "d": 3, "q": "Osmanlı'da şer'i hukukun yanında padişahın çıkardığı kanunlara dayanan hukuka ne ad verilir?", "s": ["Örfi hukuk", "Roma hukuku", "Kilise hukuku", "Töre"], "a": 0, "e": "Örfi hukuk, şer'i hukukta düzenlenmemiş konularda padişahın ferman ve kanunnameleriyle oluşturulurdu."},
-    {"o": "TAR.10.2.4", "d": 3, "q": "Osmanlı'nın fethettiği yerlerdeki halka din ve vicdan özgürlüğü tanıması hangi politikanın parçasıdır?", "s": ["İstimalet politikası", "Asimilasyon politikası", "Sürgün politikası", "Sömürgecilik"], "a": 0, "e": "İstimalet, yerli halkın gönlünü kazanmayı amaçlayan hoşgörü politikasıdır; böylece fetihler kalıcı hâle gelmiştir."},
-    {"o": "TAR.10.2.5", "d": 2, "q": "Osmanlı'nın ilk medresesi Orhan Bey döneminde hangi şehirde açılmıştır?", "s": ["İznik", "Edirne", "İstanbul", "Konya"], "a": 0, "e": "1331'de İznik'te açılan Orhan Bey medresesi Osmanlı'nın ilk medresesidir; ilk müderrisi Davud-i Kayseri'dir."},
-    {"o": "TAR.10.2.5", "d": 2, "q": "Osmanlı'nın kuruluş döneminde Osman Bey'e manevi destek verdiği bilinen din adamı kimdir?", "s": ["Şeyh Edebali", "Mevlana", "Yunus Emre", "Hacı Bektaş-ı Veli"], "a": 0, "e": "Şeyh Edebali, Osman Bey'in kayınpederi ve manevi rehberidir; devletin kuruluşunda önemli bir rol oynamıştır."},
-    {"o": "TAR.10.2.3", "d": 2, "q": "Osmanlı'da devşirme sistemiyle alınan çocukların yetiştirildiği okul hangisidir?", "s": ["Enderun", "Medrese", "Sıbyan mektebi", "Darülfünun"], "a": 0, "e": "Devşirmelerin en yeteneklileri saraydaki Enderun'da yetiştirilerek devlet yöneticisi olurdu."}
+    {
+      "o": "TAR.10.2.1",
+      "d": 2,
+      "q": "Osmanlı Beyliği hangi Türkmen boyuna dayandırılır?",
+      "s": [
+        "Kayı boyu",
+        "Kınık boyu",
+        "Avşar boyu",
+        "Bayındır boyu"
+      ],
+      "a": 0,
+      "e": "Osmanlı Beyliği'ni kuranların Oğuzların Kayı boyuna mensup olduğu kabul edilir. Büyük Selçuklular ise Kınık boyundandır."
+    },
+    {
+      "o": "TAR.10.2.2",
+      "d": 2,
+      "q": "Osmanlıların Bizans'la yaptığı ilk savaş olarak bilinen savaş hangisidir?",
+      "s": [
+        "Koyunhisar (Bafeus) Savaşı",
+        "Sırpsındığı Savaşı",
+        "Niğbolu Savaşı",
+        "Ankara Savaşı"
+      ],
+      "a": 0,
+      "e": "1302'deki Koyunhisar (Bafeus) Savaşı Osmanlı'nın Bizans'a karşı ilk büyük zaferidir. Sırpsındığı ve Niğbolu Haçlılara, Ankara ise Timur'a karşı yapılmıştır."
+    },
+    {
+      "o": "TAR.10.2.2",
+      "d": 3,
+      "q": "1402 Ankara Savaşı'ndan sonra Osmanlı Devleti'nde yaşanan şehzadeler arası taht mücadelesi dönemine ne ad verilir?",
+      "s": [
+        "Fetret Devri",
+        "Lale Devri",
+        "Tanzimat Dönemi",
+        "Duraklama Dönemi"
+      ],
+      "a": 0,
+      "e": "Yıldırım Bayezid'in Timur'a yenilmesinin ardından şehzadeler arasında 11 yıl süren mücadeleye Fetret Devri denir; Çelebi Mehmet ile sona ermiştir."
+    },
+    {
+      "o": "TAR.10.2.3",
+      "d": 2,
+      "q": "Osmanlı Devleti'nde savaşta esir alınan gençlerden oluşturulan ilk düzenli ve sürekli piyade ordusu hangisidir?",
+      "s": [
+        "Yeniçeri Ocağı",
+        "Tımarlı sipahiler",
+        "Akıncılar",
+        "Azaplar"
+      ],
+      "a": 0,
+      "e": "Yeniçeri Ocağı I. Murat döneminde pençik sistemiyle kuruldu ve maaşlı, sürekli bir ordu oldu. Tımarlı sipahiler eyalet askeridir."
+    },
+    {
+      "o": "TAR.10.2.4",
+      "d": 3,
+      "q": "Osmanlı'nın fethettiği yerlere Anadolu'dan Türkmen nüfus yerleştirmesine ne ad verilir ve amacı nedir?",
+      "s": [
+        "İskân politikası; bölgeyi Türkleştirip kalıcı kılmak",
+        "Devşirme; ordu kurmak",
+        "İltizam; vergi toplamak",
+        "Müsadere; servete el koymak"
+      ],
+      "a": 0,
+      "e": "İskân politikasıyla Rumeli'ye Türkmenler yerleştirildi; böylece fethedilen topraklarda Türk nüfusu artırıldı ve kalıcılık sağlandı."
+    },
+    {
+      "o": "TAR.10.2.1",
+      "d": 3,
+      "q": "Osmanlı'nın kısa sürede büyümesini, uç beyliği olarak Bizans'a komşu olmasıyla açıklayan görüş neyi vurgular?",
+      "s": [
+        "Coğrafi konumun önemini",
+        "Denizcilikteki üstünlüğü",
+        "Sanayi gücünü",
+        "Avrupa'nın desteğini"
+      ],
+      "a": 0,
+      "e": "Bizans sınırındaki konum, gaza ve fetih imkânı sunduğundan Anadolu'dan birçok Türkmen'i beyliğe çekmiştir."
+    },
+    {
+      "o": "TAR.10.2.2",
+      "d": 2,
+      "q": "Osmanlıların Rumeli'ye geçişini sağlayan ilk toprak kazanımı hangisidir?",
+      "s": [
+        "Çimpe Kalesi",
+        "Edirne",
+        "Kosova",
+        "Varna"
+      ],
+      "a": 0,
+      "e": "Orhan Bey döneminde 1353'te alınan Çimpe Kalesi, Rumeli'deki ilk Osmanlı toprağıdır."
+    },
+    {
+      "o": "TAR.10.2.2",
+      "d": 3,
+      "q": "1389 I. Kosova Savaşı'nın sonucu hangisidir?",
+      "s": [
+        "Balkanlarda Osmanlı hâkimiyeti güçlenmiştir",
+        "Osmanlı Rumeli'den çekilmiştir",
+        "İstanbul fethedilmiştir",
+        "Osmanlı Fetret Devri'ne girmiştir"
+      ],
+      "a": 0,
+      "e": "Balkan ittifakına karşı kazanılan bu zaferle Sırplar Osmanlı'ya bağlandı ve Balkanlardaki Türk varlığı pekişti."
+    },
+    {
+      "o": "TAR.10.2.2",
+      "d": 2,
+      "q": "Fetret Devri'ni sona erdirerek Osmanlı birliğini yeniden sağlayan padişah kimdir?",
+      "s": [
+        "Çelebi Mehmet",
+        "Yıldırım Bayezid",
+        "Murat Hüdavendigâr",
+        "Fatih Sultan Mehmet"
+      ],
+      "a": 0,
+      "e": "Çelebi Mehmet 1413'te kardeşleri arasındaki taht mücadelesini kazanarak devleti yeniden birleştirmiştir."
+    },
+    {
+      "o": "TAR.10.2.3",
+      "d": 2,
+      "q": "Osmanlı'da tımar sisteminin temel amacı nedir?",
+      "s": [
+        "Devlete masrafsız atlı asker (tımarlı sipahi) yetiştirmek",
+        "Ticareti yasaklamak",
+        "Toprakları yabancılara satmak",
+        "Halkı göçe zorlamak"
+      ],
+      "a": 0,
+      "e": "Tımar sahibi sipahi, topraktan topladığı vergiyle asker besler; böylece hazineden para çıkmadan güçlü bir ordu oluşur."
+    },
+    {
+      "o": "TAR.10.2.3",
+      "d": 3,
+      "q": "Osmanlı'da şer'i hukukun yanında padişahın çıkardığı kanunlara dayanan hukuka ne ad verilir?",
+      "s": [
+        "Örfi hukuk",
+        "Roma hukuku",
+        "Kilise hukuku",
+        "Töre"
+      ],
+      "a": 0,
+      "e": "Örfi hukuk, şer'i hukukta düzenlenmemiş konularda padişahın ferman ve kanunnameleriyle oluşturulurdu."
+    },
+    {
+      "o": "TAR.10.2.4",
+      "d": 3,
+      "q": "Osmanlı'nın fethettiği yerlerdeki halka din ve vicdan özgürlüğü tanıması hangi politikanın parçasıdır?",
+      "s": [
+        "İstimalet politikası",
+        "Asimilasyon politikası",
+        "Sürgün politikası",
+        "Sömürgecilik"
+      ],
+      "a": 0,
+      "e": "İstimalet, yerli halkın gönlünü kazanmayı amaçlayan hoşgörü politikasıdır; böylece fetihler kalıcı hâle gelmiştir."
+    },
+    {
+      "o": "TAR.10.2.5",
+      "d": 2,
+      "q": "Osmanlı'nın ilk medresesi Orhan Bey döneminde hangi şehirde açılmıştır?",
+      "s": [
+        "İznik",
+        "Edirne",
+        "İstanbul",
+        "Konya"
+      ],
+      "a": 0,
+      "e": "1331'de İznik'te açılan Orhan Bey medresesi Osmanlı'nın ilk medresesidir; ilk müderrisi Davud-i Kayseri'dir."
+    },
+    {
+      "o": "TAR.10.2.5",
+      "d": 2,
+      "q": "Osmanlı'nın kuruluş döneminde Osman Bey'e manevi destek verdiği bilinen din adamı kimdir?",
+      "s": [
+        "Şeyh Edebali",
+        "Mevlana",
+        "Yunus Emre",
+        "Hacı Bektaş-ı Veli"
+      ],
+      "a": 0,
+      "e": "Şeyh Edebali, Osman Bey'in kayınpederi ve manevi rehberidir; devletin kuruluşunda önemli bir rol oynamıştır."
+    },
+    {
+      "o": "TAR.10.2.3",
+      "d": 2,
+      "q": "Osmanlı'da devşirme sistemiyle alınan çocukların yetiştirildiği okul hangisidir?",
+      "s": [
+        "Enderun",
+        "Medrese",
+        "Sıbyan mektebi",
+        "Darülfünun"
+      ],
+      "a": 0,
+      "e": "Devşirmelerin en yeteneklileri saraydaki Enderun'da yetiştirilerek devlet yöneticisi olurdu."
+    },
+    {
+      "o": "TAR.10.2.1",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin Rumeli'ye geçişini sağlayan ilk üs (kale) hangisidir?",
+      "s": [
+        "Çimpe Kalesi",
+        "Bursa Kalesi",
+        "İznik Kalesi",
+        "Belgrad Kalesi"
+      ],
+      "a": 0,
+      "e": "Orhan Bey döneminde 1353'te alınan Çimpe Kalesi Rumeli fetihlerinin başlangıç noktasıdır."
+    },
+    {
+      "o": "TAR.10.2.2",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin Balkanlar'da fethettiği topraklara Anadolu'dan Türkmen aileleri yerleştirmesi politikasına ne ad verilir?",
+      "s": [
+        "İskân politikası",
+        "Devşirme sistemi",
+        "İltizam sistemi",
+        "Müsaadere sistemi"
+      ],
+      "a": 0,
+      "e": "İskân politikası fethedilen yerlerin kalıcı olarak Türkleşmesini ve güvenliğini sağlamıştır."
+    },
+    {
+      "o": "TAR.10.2.3",
+      "d": 3,
+      "q": "1402 Ankara Savaşı sonrasında Osmanlı'da 11 yıl süren taht kavgaları dönemine ne ad verilir?",
+      "s": [
+        "Fetret Devri",
+        "Lale Devri",
+        "Tanzimat Dönemi",
+        "Meşrutiyet Dönemi"
+      ],
+      "a": 0,
+      "e": "Yıldırım Bayezid'in esir düşmesiyle başlayan Fetret Devri'ne Çelebi Mehmet son vermiştir."
+    },
+    {
+      "o": "TAR.10.2.4",
+      "d": 2,
+      "q": "1448 II. Kosova Savaşı'nın Türk tarihi açısından en önemli sonucu nedir?",
+      "s": [
+        "Balkanların kesin olarak Türk yurdu olması",
+        "İstanbul'un fethedilmesi",
+        "Mısır'ın alınması",
+        "Kırım'ın kaybedilmesi"
+      ],
+      "a": 0,
+      "e": "II. Murad'ın kazandığı II. Kosova Savaşı ile Haçlılar savunmaya, Osmanlı kesin taarruza geçmiştir."
+    },
+    {
+      "o": "TAR.10.2.2",
+      "d": 2,
+      "q": "Osmanlı'da tımar topraklarından elde edilen gelirle beslenen atlı askerlere ne ad verilir?",
+      "s": [
+        "Tımarlı sipahi",
+        "Yeniçeri",
+        "Azap",
+        "Akıncı"
+      ],
+      "a": 0,
+      "e": "Tımar sistemi hem tarımsal üretimin sürekliliğini hem de hazineye yük olmadan ordu beslenmesini sağlamıştır."
+    }
   ],
   "lise-10-tarih-t3": [
-    {"o": "TAR.10.3.1", "d": 2, "q": "İstanbul'un fethi hangi yıl ve hangi padişah döneminde gerçekleşmiştir?", "s": ["1453, II. Mehmet", "1402, I. Bayezid", "1517, Yavuz Sultan Selim", "1526, Kanuni Sultan Süleyman"], "a": 0, "e": "İstanbul 29 Mayıs 1453'te II. Mehmet (Fatih Sultan Mehmet) tarafından fethedildi; bu olay Orta Çağ'ın sonu olarak kabul edilir."},
-    {"o": "TAR.10.3.1", "d": 2, "q": "Yavuz Sultan Selim'in Memlüklere karşı kazandığı zaferlerden sonra Osmanlı padişahlarına geçen unvan hangisidir?", "s": ["Halifelik", "Kayser-i Rum", "Han", "İlhan"], "a": 0, "e": "1516 Mercidabık ve 1517 Ridaniye savaşlarıyla Mısır alındı ve halifelik Osmanlı padişahlarına geçti."},
-    {"o": "TAR.10.3.1", "d": 3, "q": "1538 Preveze Deniz Savaşı'nın sonucu aşağıdakilerden hangisidir?", "s": ["Akdeniz bir Türk gölü hâline geldi.", "Osmanlı donanması tamamen yakıldı.", "Kıbrıs Venediklilere bırakıldı.", "Osmanlı ilk kez Avrupa'ya geçti."], "a": 0, "e": "Barbaros Hayreddin Paşa komutasındaki Osmanlı donanması Haçlı donanmasını yendi ve Akdeniz'de Osmanlı üstünlüğü kuruldu."},
-    {"o": "TAR.10.3.3", "d": 3, "q": "Coğrafi Keşiflerin Osmanlı Devleti'ne ekonomik etkisi aşağıdakilerden hangisidir?", "s": ["Ticaret yollarının önemini yitirmesiyle gümrük gelirleri azaldı.", "Osmanlı Amerika'da sömürgeler kurdu.", "Akdeniz ticareti büyük ölçüde arttı.", "Osmanlı'nın deniz ticareti tekeli güçlendi."], "a": 0, "e": "Ümit Burnu'nun bulunmasıyla Doğu ticareti okyanus yollarına kaydı; İpek ve Baharat yollarından alınan gümrük gelirleri azaldı."},
-    {"o": "TAR.10.3.5", "d": 2, "q": "Süleymaniye ve Selimiye camilerinin mimarı kimdir?", "s": ["Mimar Sinan", "Mimar Kasım", "Sedefkâr Mehmet Ağa", "Mimar Hayreddin"], "a": 0, "e": "Mimar Sinan, Süleymaniye'yi 'kalfalık', Selimiye'yi ise 'ustalık' eseri olarak nitelendirmiştir. Sultanahmet Camii Sedefkâr Mehmet Ağa'nın eseridir."},
-    {"o": "TAR.10.3.1", "d": 2, "q": "1514 Çaldıran Savaşı hangi devletle yapılmıştır?", "s": ["Safeviler", "Memlükler", "Venedik", "Avusturya"], "a": 0, "e": "Yavuz Sultan Selim Safevi hükümdarı Şah İsmail'i yenmiş, Doğu Anadolu'da güvenlik sağlanmıştır."},
-    {"o": "TAR.10.3.1", "d": 3, "q": "1526 Mohaç Savaşı'nın sonucu hangisidir?", "s": ["Macaristan büyük ölçüde Osmanlı denetimine girmiştir", "Osmanlı Viyana'yı almıştır", "Osmanlı Mısır'ı kaybetmiştir", "Rusya ile sınır komşusu olunmuştur"], "a": 0, "e": "Kanuni döneminde kazanılan Mohaç zaferiyle Macar Krallığı çökmüş ve Macaristan Osmanlı etkisine girmiştir."},
-    {"o": "TAR.10.3.1", "d": 3, "q": "1683 II. Viyana Kuşatması'nın başarısız olmasının Osmanlı için önemi nedir?", "s": ["Avrupa'daki ilerleyişin durması ve geri çekilmenin başlaması", "Osmanlı'nın en geniş sınırlara ulaşması", "İstanbul'un başkent olması", "Sanayi Devrimi'nin başlaması"], "a": 0, "e": "Bu yenilgiden sonra Kutsal İttifak savaşları başladı ve Karlofça'yla ilk büyük toprak kayıpları yaşandı."},
-    {"o": "TAR.10.3.2", "d": 2, "q": "Fatih Sultan Mehmet'in hazırladığı Kanunname-i Ali Osman ile hangisi düzenlenmiştir?", "s": ["Devlet teşkilatı ve tahtın el değiştirmesi", "Yalnızca ticaret kuralları", "Avrupa'yla yapılan antlaşmalar", "Tarım ürünlerinin fiyatları"], "a": 0, "e": "Bu kanunname merkez teşkilatını, protokol kurallarını ve taht meselesini düzenleyen ilk kapsamlı teşkilat kanunudur."},
-    {"o": "TAR.10.3.2", "d": 3, "q": "Kanuni döneminde ülke yönetimini düzenleyen çok sayıda kanun çıkarılması neyi gösterir?", "s": ["Devletin merkezi yapısını güçlendirmek istediğini", "Hukukun önemsenmediğini", "Padişahın yetkisinin olmadığını", "Devletin dağılmak üzere olduğunu"], "a": 0, "e": "Kapsamlı kanunlar yönetimi düzenli ve merkeze bağlı hâle getirmiş, bu nedenle padişaha 'Kanuni' denmiştir."},
-    {"o": "TAR.10.3.3", "d": 2, "q": "Avrupalıların sömürgecilik faaliyetlerinin sömürülen bölgelere etkisi hangisidir?", "s": ["Yerli halkın kaynaklarının ve emeğinin sömürülmesi", "Bu bölgelerin hızla zenginleşmesi", "Yerli kültürlerin korunması", "Bölge halkının nüfusunun artması"], "a": 0, "e": "Sömürgeciler değerli maden ve hammaddeleri Avrupa'ya taşımış, yerli halkları zorla çalıştırmış ve kültürlerini yok etmiştir."},
-    {"o": "TAR.10.3.3", "d": 3, "q": "Ümit Burnu'nun keşfiyle Hindistan'a deniz yolu bulunmasının Akdeniz limanlarına etkisi hangisidir?", "s": ["Akdeniz limanlarının önemini yitirmesi", "Akdeniz ticaretinin çok canlanması", "İpek Yolu'nun en parlak dönemine girmesi", "Avrupa'nın Asya ile bağının kopması"], "a": 0, "e": "Ticaret Atlas Okyanusu'na kayınca Akdeniz ve Orta Doğu üzerinden geçen yollar ile limanlar gelir kaybetmiştir."},
-    {"o": "TAR.10.3.4", "d": 3, "q": "16-17. yüzyıllarda Anadolu'da görülen Celali İsyanlarının nedenlerinden biri hangisidir?", "s": ["Tımar sisteminin bozulması ve vergilerin artması", "Matbaanın kullanılması", "Coğrafi Keşiflerin Osmanlı'yı zenginleştirmesi", "Nüfusun hızla azalması"], "a": 0, "e": "Tımarların bozulması, ağır vergiler ve işsiz kalan gençler (levendler) Anadolu'da geniş çaplı isyanlara yol açmıştır."},
-    {"o": "TAR.10.3.5", "d": 2, "q": "Piri Reis'i dünyaca tanınır kılan çalışması hangisidir?", "s": ["Amerika kıyılarını da gösteren dünya haritası ve Kitab-ı Bahriye", "Süleymaniye Camii", "Seyahatname", "Divan-ı Lügati't-Türk"], "a": 0, "e": "Piri Reis'in 1513 tarihli dünya haritası ve denizcilik kitabı Kitab-ı Bahriye önemli eserlerdir."},
-    {"o": "TAR.10.3.5", "d": 2, "q": "17. yüzyılda Osmanlı coğrafyasını gezerek gözlemlerini on ciltlik Seyahatname'de toplayan kişi kimdir?", "s": ["Evliya Çelebi", "Katip Çelebi", "Naima", "Matrakçı Nasuh"], "a": 0, "e": "Evliya Çelebi, Osmanlı ülkesini ve komşu bölgeleri dolaşarak dönemin sosyal hayatını anlatan Seyahatname'yi yazmıştır."}
+    {
+      "o": "TAR.10.3.1",
+      "d": 2,
+      "q": "İstanbul'un fethi hangi yıl ve hangi padişah döneminde gerçekleşmiştir?",
+      "s": [
+        "1453, II. Mehmet",
+        "1402, I. Bayezid",
+        "1517, Yavuz Sultan Selim",
+        "1526, Kanuni Sultan Süleyman"
+      ],
+      "a": 0,
+      "e": "İstanbul 29 Mayıs 1453'te II. Mehmet (Fatih Sultan Mehmet) tarafından fethedildi; bu olay Orta Çağ'ın sonu olarak kabul edilir."
+    },
+    {
+      "o": "TAR.10.3.1",
+      "d": 2,
+      "q": "Yavuz Sultan Selim'in Memlüklere karşı kazandığı zaferlerden sonra Osmanlı padişahlarına geçen unvan hangisidir?",
+      "s": [
+        "Halifelik",
+        "Kayser-i Rum",
+        "Han",
+        "İlhan"
+      ],
+      "a": 0,
+      "e": "1516 Mercidabık ve 1517 Ridaniye savaşlarıyla Mısır alındı ve halifelik Osmanlı padişahlarına geçti."
+    },
+    {
+      "o": "TAR.10.3.1",
+      "d": 3,
+      "q": "1538 Preveze Deniz Savaşı'nın sonucu aşağıdakilerden hangisidir?",
+      "s": [
+        "Akdeniz bir Türk gölü hâline geldi.",
+        "Osmanlı donanması tamamen yakıldı.",
+        "Kıbrıs Venediklilere bırakıldı.",
+        "Osmanlı ilk kez Avrupa'ya geçti."
+      ],
+      "a": 0,
+      "e": "Barbaros Hayreddin Paşa komutasındaki Osmanlı donanması Haçlı donanmasını yendi ve Akdeniz'de Osmanlı üstünlüğü kuruldu."
+    },
+    {
+      "o": "TAR.10.3.3",
+      "d": 3,
+      "q": "Coğrafi Keşiflerin Osmanlı Devleti'ne ekonomik etkisi aşağıdakilerden hangisidir?",
+      "s": [
+        "Ticaret yollarının önemini yitirmesiyle gümrük gelirleri azaldı.",
+        "Osmanlı Amerika'da sömürgeler kurdu.",
+        "Akdeniz ticareti büyük ölçüde arttı.",
+        "Osmanlı'nın deniz ticareti tekeli güçlendi."
+      ],
+      "a": 0,
+      "e": "Ümit Burnu'nun bulunmasıyla Doğu ticareti okyanus yollarına kaydı; İpek ve Baharat yollarından alınan gümrük gelirleri azaldı."
+    },
+    {
+      "o": "TAR.10.3.5",
+      "d": 2,
+      "q": "Süleymaniye ve Selimiye camilerinin mimarı kimdir?",
+      "s": [
+        "Mimar Sinan",
+        "Mimar Kasım",
+        "Sedefkâr Mehmet Ağa",
+        "Mimar Hayreddin"
+      ],
+      "a": 0,
+      "e": "Mimar Sinan, Süleymaniye'yi 'kalfalık', Selimiye'yi ise 'ustalık' eseri olarak nitelendirmiştir. Sultanahmet Camii Sedefkâr Mehmet Ağa'nın eseridir."
+    },
+    {
+      "o": "TAR.10.3.1",
+      "d": 2,
+      "q": "1514 Çaldıran Savaşı hangi devletle yapılmıştır?",
+      "s": [
+        "Safeviler",
+        "Memlükler",
+        "Venedik",
+        "Avusturya"
+      ],
+      "a": 0,
+      "e": "Yavuz Sultan Selim Safevi hükümdarı Şah İsmail'i yenmiş, Doğu Anadolu'da güvenlik sağlanmıştır."
+    },
+    {
+      "o": "TAR.10.3.1",
+      "d": 3,
+      "q": "1526 Mohaç Savaşı'nın sonucu hangisidir?",
+      "s": [
+        "Macaristan büyük ölçüde Osmanlı denetimine girmiştir",
+        "Osmanlı Viyana'yı almıştır",
+        "Osmanlı Mısır'ı kaybetmiştir",
+        "Rusya ile sınır komşusu olunmuştur"
+      ],
+      "a": 0,
+      "e": "Kanuni döneminde kazanılan Mohaç zaferiyle Macar Krallığı çökmüş ve Macaristan Osmanlı etkisine girmiştir."
+    },
+    {
+      "o": "TAR.10.3.1",
+      "d": 3,
+      "q": "1683 II. Viyana Kuşatması'nın başarısız olmasının Osmanlı için önemi nedir?",
+      "s": [
+        "Avrupa'daki ilerleyişin durması ve geri çekilmenin başlaması",
+        "Osmanlı'nın en geniş sınırlara ulaşması",
+        "İstanbul'un başkent olması",
+        "Sanayi Devrimi'nin başlaması"
+      ],
+      "a": 0,
+      "e": "Bu yenilgiden sonra Kutsal İttifak savaşları başladı ve Karlofça'yla ilk büyük toprak kayıpları yaşandı."
+    },
+    {
+      "o": "TAR.10.3.2",
+      "d": 2,
+      "q": "Fatih Sultan Mehmet'in hazırladığı Kanunname-i Ali Osman ile hangisi düzenlenmiştir?",
+      "s": [
+        "Devlet teşkilatı ve tahtın el değiştirmesi",
+        "Yalnızca ticaret kuralları",
+        "Avrupa'yla yapılan antlaşmalar",
+        "Tarım ürünlerinin fiyatları"
+      ],
+      "a": 0,
+      "e": "Bu kanunname merkez teşkilatını, protokol kurallarını ve taht meselesini düzenleyen ilk kapsamlı teşkilat kanunudur."
+    },
+    {
+      "o": "TAR.10.3.2",
+      "d": 3,
+      "q": "Kanuni döneminde ülke yönetimini düzenleyen çok sayıda kanun çıkarılması neyi gösterir?",
+      "s": [
+        "Devletin merkezi yapısını güçlendirmek istediğini",
+        "Hukukun önemsenmediğini",
+        "Padişahın yetkisinin olmadığını",
+        "Devletin dağılmak üzere olduğunu"
+      ],
+      "a": 0,
+      "e": "Kapsamlı kanunlar yönetimi düzenli ve merkeze bağlı hâle getirmiş, bu nedenle padişaha 'Kanuni' denmiştir."
+    },
+    {
+      "o": "TAR.10.3.3",
+      "d": 2,
+      "q": "Avrupalıların sömürgecilik faaliyetlerinin sömürülen bölgelere etkisi hangisidir?",
+      "s": [
+        "Yerli halkın kaynaklarının ve emeğinin sömürülmesi",
+        "Bu bölgelerin hızla zenginleşmesi",
+        "Yerli kültürlerin korunması",
+        "Bölge halkının nüfusunun artması"
+      ],
+      "a": 0,
+      "e": "Sömürgeciler değerli maden ve hammaddeleri Avrupa'ya taşımış, yerli halkları zorla çalıştırmış ve kültürlerini yok etmiştir."
+    },
+    {
+      "o": "TAR.10.3.3",
+      "d": 3,
+      "q": "Ümit Burnu'nun keşfiyle Hindistan'a deniz yolu bulunmasının Akdeniz limanlarına etkisi hangisidir?",
+      "s": [
+        "Akdeniz limanlarının önemini yitirmesi",
+        "Akdeniz ticaretinin çok canlanması",
+        "İpek Yolu'nun en parlak dönemine girmesi",
+        "Avrupa'nın Asya ile bağının kopması"
+      ],
+      "a": 0,
+      "e": "Ticaret Atlas Okyanusu'na kayınca Akdeniz ve Orta Doğu üzerinden geçen yollar ile limanlar gelir kaybetmiştir."
+    },
+    {
+      "o": "TAR.10.3.4",
+      "d": 3,
+      "q": "16-17. yüzyıllarda Anadolu'da görülen Celali İsyanlarının nedenlerinden biri hangisidir?",
+      "s": [
+        "Tımar sisteminin bozulması ve vergilerin artması",
+        "Matbaanın kullanılması",
+        "Coğrafi Keşiflerin Osmanlı'yı zenginleştirmesi",
+        "Nüfusun hızla azalması"
+      ],
+      "a": 0,
+      "e": "Tımarların bozulması, ağır vergiler ve işsiz kalan gençler (levendler) Anadolu'da geniş çaplı isyanlara yol açmıştır."
+    },
+    {
+      "o": "TAR.10.3.5",
+      "d": 2,
+      "q": "Piri Reis'i dünyaca tanınır kılan çalışması hangisidir?",
+      "s": [
+        "Amerika kıyılarını da gösteren dünya haritası ve Kitab-ı Bahriye",
+        "Süleymaniye Camii",
+        "Seyahatname",
+        "Divan-ı Lügati't-Türk"
+      ],
+      "a": 0,
+      "e": "Piri Reis'in 1513 tarihli dünya haritası ve denizcilik kitabı Kitab-ı Bahriye önemli eserlerdir."
+    },
+    {
+      "o": "TAR.10.3.5",
+      "d": 2,
+      "q": "17. yüzyılda Osmanlı coğrafyasını gezerek gözlemlerini on ciltlik Seyahatname'de toplayan kişi kimdir?",
+      "s": [
+        "Evliya Çelebi",
+        "Katip Çelebi",
+        "Naima",
+        "Matrakçı Nasuh"
+      ],
+      "a": 0,
+      "e": "Evliya Çelebi, Osmanlı ülkesini ve komşu bölgeleri dolaşarak dönemin sosyal hayatını anlatan Seyahatname'yi yazmıştır."
+    },
+    {
+      "o": "TAR.10.3.1",
+      "d": 2,
+      "q": "1453 İstanbul'un Fethi'nin dünya tarihi açısından en önemli sonuçlarından biri hangisidir?",
+      "s": [
+        "Orta Çağ'ın kapanıp Yeni Çağ'ın açılması",
+        "Kavimler Göçü'nün başlaması",
+        "Fransız İhtilali'nin çıkması",
+        "I. Dünya Savaşı'nın başlaması"
+      ],
+      "a": 0,
+      "e": "Bizans'ın yıkılması ve İstanbul'un fethi dünya tarihinde çağ açıp çağ kapatan olaylardandır."
+    },
+    {
+      "o": "TAR.10.3.2",
+      "d": 2,
+      "q": "Yavuz Sultan Selim'in Mısır Seferi (1516–1517) sonucunda Osmanlı'ya geçen dinî makam hangisidir?",
+      "s": [
+        "Halifelik",
+        "Şeyhülislamlık",
+        "Kazaskerlik",
+        "Sadrazamlık"
+      ],
+      "a": 0,
+      "e": "Ridaniye Savaşı ile Memlük Devleti yıkılmış, halifelik ve Baharat Yolu Osmanlı'ya geçmiştir."
+    },
+    {
+      "o": "TAR.10.3.3",
+      "d": 2,
+      "q": "Akdeniz'in Türk gölü hâline gelmesini sağlayan 1538 deniz zaferi hangisidir?",
+      "s": [
+        "Preveze Deniz Zaferi",
+        "İnebahtı Savaşı",
+        "Navarin Baskını",
+        "Çeşme Baskını"
+      ],
+      "a": 0,
+      "e": "Barbaros Hayreddin Paşa komutasındaki Osmanlı donanması Haçlı donanmasını Preveze'de yenmiştir."
+    },
+    {
+      "o": "TAR.10.3.4",
+      "d": 3,
+      "q": "Osmanlı'nın 1533 İstanbul Antlaşması ile Avusturya arşidükünü Osmanlı sadrazamına denk sayması neyi gösterir?",
+      "s": [
+        "Osmanlı'nın Orta Avrupa'da siyasi üstünlük kurduğunu",
+        "Osmanlı'nın vergi ödediğini",
+        "Avusturya'nın üstünlüğünü",
+        "Savaşın kaybedildiğini"
+      ],
+      "a": 0,
+      "e": "Hükümdarın sadrazama denk sayılması Osmanlı'nın diplomatik üstünlüğünün kanıtıdır."
+    },
+    {
+      "o": "TAR.10.3.1",
+      "d": 2,
+      "q": "Osmanlı Devleti'nde devlet işlerinin görüşülüp karara bağlandığı en yüksek kurula ne ad verilir?",
+      "s": [
+        "Divan-ı Hümayun",
+        "Meclis-i Mebusan",
+        "Ayan Meclisi",
+        "Lonca"
+      ],
+      "a": 0,
+      "e": "Divan-ı Hümayun günümüz bakanlar kuruluna benzer biçimde devlet yönetiminin merkeziydi."
+    }
   ],
   "lise-11-tarih-t1": [
-    {"o": "TAR.11.1.1", "d": 2, "q": "1699 Karlofça Antlaşması'nın Osmanlı tarihindeki önemi nedir?", "s": ["Osmanlı'nın büyük çapta toprak kaybettiği ilk antlaşmadır.", "Osmanlı'nın en geniş sınırlara ulaştığı antlaşmadır.", "İstanbul'un fethini onaylayan antlaşmadır.", "Osmanlı'nın Kırım'ı aldığı antlaşmadır."], "a": 0, "e": "II. Viyana Kuşatması'nın ardından gelen savaşlar sonunda imzalanan Karlofça ile Macaristan ve Erdel başta olmak üzere geniş topraklar kaybedildi."},
-    {"o": "TAR.11.1.2", "d": 2, "q": "Lale Devri'nde İbrahim Müteferrika'nın açtığı kurum aşağıdakilerden hangisidir?", "s": ["İlk Türk matbaası", "İlk tıp fakültesi", "İlk gazete", "İlk demiryolu"], "a": 0, "e": "Lale Devri'nde (1718-1730) İbrahim Müteferrika ve Sait Efendi ilk Türk matbaasını kurdu ve ilk basılan kitap Vankulu Lügati oldu."},
-    {"o": "TAR.11.1.1", "d": 3, "q": "1774 Küçük Kaynarca Antlaşması ile Rusya'nın kazandığı haklardan biri hangisidir?", "s": ["Osmanlı'daki Ortodoksları koruma hakkı", "İstanbul'u yönetme hakkı", "Mısır'ı alma hakkı", "Kapitülasyonları kaldırma hakkı"], "a": 0, "e": "Küçük Kaynarca ile Kırım bağımsız oldu ve Rusya Ortodoksların koruyuculuğunu üstlendi; bu hak Rusya'ya Osmanlı'nın iç işlerine karışma fırsatı verdi."},
-    {"o": "TAR.11.1.4", "d": 2, "q": "Sanayi Devrimi ilk olarak hangi ülkede başlamıştır?", "s": ["İngiltere", "Fransa", "Rusya", "İtalya"], "a": 0, "e": "Sanayi Devrimi 18. yüzyılın ikinci yarısında buhar makinesinin üretimde kullanılmasıyla İngiltere'de başladı."},
-    {"o": "TAR.11.1.4", "d": 3, "q": "Sanayi Devrimi'nin sonuçlarından biri aşağıdakilerden hangisidir?", "s": ["Ham madde ve pazar arayışı sömürgeciliği artırdı.", "Tarım tamamen terk edildi.", "Şehir nüfusu hızla azaldı.", "El tezgâhları üretimde önem kazandı."], "a": 0, "e": "Fabrikalarda seri üretim arttıkça ham madde ve ürünlerin satılacağı pazar ihtiyacı doğdu; bu da sömürgecilik yarışını hızlandırdı ve şehirlere göçü artırdı."},
-    {"o": "TAR.11.1.1", "d": 2, "q": "1711 Prut Antlaşması hangi devletle yapılmıştır?", "s": ["Rusya", "Avusturya", "Venedik", "İran"], "a": 0, "e": "Baltacı Mehmet Paşa'nın Rus ordusunu Prut'ta kuşatmasıyla imzalanan antlaşmayla Azak geri alınmıştır."},
-    {"o": "TAR.11.1.1", "d": 3, "q": "1739 Belgrad Antlaşması'nın Osmanlı açısından önemi nedir?", "s": ["Belgrat geri alınmış ve Osmanlı uzun bir barış dönemine girmiştir", "Osmanlı ilk kez toprak kaybetmiştir", "Kırım bağımsız olmuştur", "Osmanlı Mısır'ı kaybetmiştir"], "a": 0, "e": "Fransa'nın arabuluculuğuyla imzalanan antlaşmayla Belgrat geri alındı; Osmanlı'nın son kazançlı antlaşmalarından biri sayılır."},
-    {"o": "TAR.11.1.2", "d": 2, "q": "Lale Devri'nde Avrupa'nın daha yakından tanınması için yapılan uygulama hangisidir?", "s": ["Avrupa başkentlerine geçici elçiler gönderilmesi", "Yeniçeri Ocağı'nın kaldırılması", "Kanun-i Esasi'nin ilan edilmesi", "Tımar sisteminin kurulması"], "a": 0, "e": "Yirmisekiz Mehmet Çelebi gibi elçiler Paris'e gönderilmiş, Avrupa'nın kültür ve kurumları gözlemlenmiştir."},
-    {"o": "TAR.11.1.2", "d": 3, "q": "Lale Devri'ni sona erdiren olay hangisidir?", "s": ["Patrona Halil İsyanı", "Kabakçı Mustafa İsyanı", "31 Mart Olayı", "Celali İsyanları"], "a": 0, "e": "1730'daki Patrona Halil İsyanı sonucunda III. Ahmet tahttan indirilmiş ve Nevşehirli İbrahim Paşa öldürülmüştür."},
-    {"o": "TAR.11.1.2", "d": 2, "q": "Lale Devri'nde ilk kez İstanbul'da kurulan itfaiye örgütü hangisidir?", "s": ["Tulumbacı Ocağı", "Sekbanlar", "Lağımcılar", "Humbaracılar"], "a": 0, "e": "Yangınlara karşı Tulumbacı Ocağı kurulmuştur; bu dönemin yenilik hareketlerinden biridir."},
-    {"o": "TAR.11.1.3", "d": 3, "q": "1755 Lizbon Depremi'nin Avrupa düşünce hayatına etkisi hangisidir?", "s": ["Doğa olaylarının bilimsel yorumlanmasına ilgiyi artırmıştır", "Bilime olan ilgiyi tamamen bitirmiştir", "Avrupa'da matbaayı yasaklatmıştır", "Coğrafi Keşifleri başlatmıştır"], "a": 0, "e": "Büyük yıkım, depremin nedenleri üzerine bilimsel tartışmaları başlatmış ve sismolojinin doğuşuna katkı sağlamıştır."},
-    {"o": "TAR.11.1.3", "d": 2, "q": "1766 İstanbul Depremi'nden sonra hangi yapı yıkılarak yeniden inşa edilmiştir?", "s": ["Fatih Camii", "Ayasofya", "Topkapı Sarayı", "Galata Kulesi"], "a": 0, "e": "1766 depreminde ağır hasar gören Fatih Camii, III. Mustafa döneminde yeniden yapılmıştır."},
-    {"o": "TAR.11.1.4", "d": 2, "q": "Sanayi Devrimi'nin gerçekleşmesinde etkili olan buluş hangisidir?", "s": ["Buhar makinesi", "Pusula", "Barut", "Kâğıt"], "a": 0, "e": "James Watt'ın geliştirdiği buhar makinesi fabrikalarda ve ulaşımda kullanılarak üretimi kökten değiştirmiştir."},
-    {"o": "TAR.11.1.4", "d": 3, "q": "Sanayi Devrimi'nden sonra Avrupalı devletlerin sömürgecilik faaliyetlerini artırmasının temel nedeni nedir?", "s": ["Hammadde ve pazar ihtiyacı", "Nüfusun azalması", "Fabrikaların kapanması", "Tarımsal üretimin artması"], "a": 0, "e": "Fabrikalar için ucuz hammadde ve üretilen mallar için yeni pazarlar gerekmiş, bu da sömürgeciliği hızlandırmıştır."},
-    {"o": "TAR.11.1.4", "d": 2, "q": "Sanayi Devrimi'nin toplumsal sonuçlarından biri hangisidir?", "s": ["İşçi sınıfının ortaya çıkması ve kentlerin hızla büyümesi", "Köy nüfusunun artması", "Ticaretin durması", "Soyluların güçlenmesi"], "a": 0, "e": "Fabrikalarda çalışmak için kente göç eden insanlar yeni bir işçi sınıfı oluşturdu ve şehirler hızla büyüdü."}
+    {
+      "o": "TAR.11.1.1",
+      "d": 2,
+      "q": "1699 Karlofça Antlaşması'nın Osmanlı tarihindeki önemi nedir?",
+      "s": [
+        "Osmanlı'nın büyük çapta toprak kaybettiği ilk antlaşmadır.",
+        "Osmanlı'nın en geniş sınırlara ulaştığı antlaşmadır.",
+        "İstanbul'un fethini onaylayan antlaşmadır.",
+        "Osmanlı'nın Kırım'ı aldığı antlaşmadır."
+      ],
+      "a": 0,
+      "e": "II. Viyana Kuşatması'nın ardından gelen savaşlar sonunda imzalanan Karlofça ile Macaristan ve Erdel başta olmak üzere geniş topraklar kaybedildi."
+    },
+    {
+      "o": "TAR.11.1.2",
+      "d": 2,
+      "q": "Lale Devri'nde İbrahim Müteferrika'nın açtığı kurum aşağıdakilerden hangisidir?",
+      "s": [
+        "İlk Türk matbaası",
+        "İlk tıp fakültesi",
+        "İlk gazete",
+        "İlk demiryolu"
+      ],
+      "a": 0,
+      "e": "Lale Devri'nde (1718-1730) İbrahim Müteferrika ve Sait Efendi ilk Türk matbaasını kurdu ve ilk basılan kitap Vankulu Lügati oldu."
+    },
+    {
+      "o": "TAR.11.1.1",
+      "d": 3,
+      "q": "1774 Küçük Kaynarca Antlaşması ile Rusya'nın kazandığı haklardan biri hangisidir?",
+      "s": [
+        "Osmanlı'daki Ortodoksları koruma hakkı",
+        "İstanbul'u yönetme hakkı",
+        "Mısır'ı alma hakkı",
+        "Kapitülasyonları kaldırma hakkı"
+      ],
+      "a": 0,
+      "e": "Küçük Kaynarca ile Kırım bağımsız oldu ve Rusya Ortodoksların koruyuculuğunu üstlendi; bu hak Rusya'ya Osmanlı'nın iç işlerine karışma fırsatı verdi."
+    },
+    {
+      "o": "TAR.11.1.4",
+      "d": 2,
+      "q": "Sanayi Devrimi ilk olarak hangi ülkede başlamıştır?",
+      "s": [
+        "İngiltere",
+        "Fransa",
+        "Rusya",
+        "İtalya"
+      ],
+      "a": 0,
+      "e": "Sanayi Devrimi 18. yüzyılın ikinci yarısında buhar makinesinin üretimde kullanılmasıyla İngiltere'de başladı."
+    },
+    {
+      "o": "TAR.11.1.4",
+      "d": 3,
+      "q": "Sanayi Devrimi'nin sonuçlarından biri aşağıdakilerden hangisidir?",
+      "s": [
+        "Ham madde ve pazar arayışı sömürgeciliği artırdı.",
+        "Tarım tamamen terk edildi.",
+        "Şehir nüfusu hızla azaldı.",
+        "El tezgâhları üretimde önem kazandı."
+      ],
+      "a": 0,
+      "e": "Fabrikalarda seri üretim arttıkça ham madde ve ürünlerin satılacağı pazar ihtiyacı doğdu; bu da sömürgecilik yarışını hızlandırdı ve şehirlere göçü artırdı."
+    },
+    {
+      "o": "TAR.11.1.1",
+      "d": 2,
+      "q": "1711 Prut Antlaşması hangi devletle yapılmıştır?",
+      "s": [
+        "Rusya",
+        "Avusturya",
+        "Venedik",
+        "İran"
+      ],
+      "a": 0,
+      "e": "Baltacı Mehmet Paşa'nın Rus ordusunu Prut'ta kuşatmasıyla imzalanan antlaşmayla Azak geri alınmıştır."
+    },
+    {
+      "o": "TAR.11.1.1",
+      "d": 3,
+      "q": "1739 Belgrad Antlaşması'nın Osmanlı açısından önemi nedir?",
+      "s": [
+        "Belgrat geri alınmış ve Osmanlı uzun bir barış dönemine girmiştir",
+        "Osmanlı ilk kez toprak kaybetmiştir",
+        "Kırım bağımsız olmuştur",
+        "Osmanlı Mısır'ı kaybetmiştir"
+      ],
+      "a": 0,
+      "e": "Fransa'nın arabuluculuğuyla imzalanan antlaşmayla Belgrat geri alındı; Osmanlı'nın son kazançlı antlaşmalarından biri sayılır."
+    },
+    {
+      "o": "TAR.11.1.2",
+      "d": 2,
+      "q": "Lale Devri'nde Avrupa'nın daha yakından tanınması için yapılan uygulama hangisidir?",
+      "s": [
+        "Avrupa başkentlerine geçici elçiler gönderilmesi",
+        "Yeniçeri Ocağı'nın kaldırılması",
+        "Kanun-i Esasi'nin ilan edilmesi",
+        "Tımar sisteminin kurulması"
+      ],
+      "a": 0,
+      "e": "Yirmisekiz Mehmet Çelebi gibi elçiler Paris'e gönderilmiş, Avrupa'nın kültür ve kurumları gözlemlenmiştir."
+    },
+    {
+      "o": "TAR.11.1.2",
+      "d": 3,
+      "q": "Lale Devri'ni sona erdiren olay hangisidir?",
+      "s": [
+        "Patrona Halil İsyanı",
+        "Kabakçı Mustafa İsyanı",
+        "31 Mart Olayı",
+        "Celali İsyanları"
+      ],
+      "a": 0,
+      "e": "1730'daki Patrona Halil İsyanı sonucunda III. Ahmet tahttan indirilmiş ve Nevşehirli İbrahim Paşa öldürülmüştür."
+    },
+    {
+      "o": "TAR.11.1.2",
+      "d": 2,
+      "q": "Lale Devri'nde ilk kez İstanbul'da kurulan itfaiye örgütü hangisidir?",
+      "s": [
+        "Tulumbacı Ocağı",
+        "Sekbanlar",
+        "Lağımcılar",
+        "Humbaracılar"
+      ],
+      "a": 0,
+      "e": "Yangınlara karşı Tulumbacı Ocağı kurulmuştur; bu dönemin yenilik hareketlerinden biridir."
+    },
+    {
+      "o": "TAR.11.1.3",
+      "d": 3,
+      "q": "1755 Lizbon Depremi'nin Avrupa düşünce hayatına etkisi hangisidir?",
+      "s": [
+        "Doğa olaylarının bilimsel yorumlanmasına ilgiyi artırmıştır",
+        "Bilime olan ilgiyi tamamen bitirmiştir",
+        "Avrupa'da matbaayı yasaklatmıştır",
+        "Coğrafi Keşifleri başlatmıştır"
+      ],
+      "a": 0,
+      "e": "Büyük yıkım, depremin nedenleri üzerine bilimsel tartışmaları başlatmış ve sismolojinin doğuşuna katkı sağlamıştır."
+    },
+    {
+      "o": "TAR.11.1.3",
+      "d": 2,
+      "q": "1766 İstanbul Depremi'nden sonra hangi yapı yıkılarak yeniden inşa edilmiştir?",
+      "s": [
+        "Fatih Camii",
+        "Ayasofya",
+        "Topkapı Sarayı",
+        "Galata Kulesi"
+      ],
+      "a": 0,
+      "e": "1766 depreminde ağır hasar gören Fatih Camii, III. Mustafa döneminde yeniden yapılmıştır."
+    },
+    {
+      "o": "TAR.11.1.4",
+      "d": 2,
+      "q": "Sanayi Devrimi'nin gerçekleşmesinde etkili olan buluş hangisidir?",
+      "s": [
+        "Buhar makinesi",
+        "Pusula",
+        "Barut",
+        "Kâğıt"
+      ],
+      "a": 0,
+      "e": "James Watt'ın geliştirdiği buhar makinesi fabrikalarda ve ulaşımda kullanılarak üretimi kökten değiştirmiştir."
+    },
+    {
+      "o": "TAR.11.1.4",
+      "d": 3,
+      "q": "Sanayi Devrimi'nden sonra Avrupalı devletlerin sömürgecilik faaliyetlerini artırmasının temel nedeni nedir?",
+      "s": [
+        "Hammadde ve pazar ihtiyacı",
+        "Nüfusun azalması",
+        "Fabrikaların kapanması",
+        "Tarımsal üretimin artması"
+      ],
+      "a": 0,
+      "e": "Fabrikalar için ucuz hammadde ve üretilen mallar için yeni pazarlar gerekmiş, bu da sömürgeciliği hızlandırmıştır."
+    },
+    {
+      "o": "TAR.11.1.4",
+      "d": 2,
+      "q": "Sanayi Devrimi'nin toplumsal sonuçlarından biri hangisidir?",
+      "s": [
+        "İşçi sınıfının ortaya çıkması ve kentlerin hızla büyümesi",
+        "Köy nüfusunun artması",
+        "Ticaretin durması",
+        "Soyluların güçlenmesi"
+      ],
+      "a": 0,
+      "e": "Fabrikalarda çalışmak için kente göç eden insanlar yeni bir işçi sınıfı oluşturdu ve şehirler hızla büyüdü."
+    },
+    {
+      "o": "TAR.11.1.1",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin batıda ilk kez büyük ölçekte toprak kaybettiği 1699 antlaşması hangisidir?",
+      "s": [
+        "Karlofça Antlaşması",
+        "Zitvatorok Antlaşması",
+        "Bucaş Antlaşması",
+        "Kasr-ı Şirin Antlaşması"
+      ],
+      "a": 0,
+      "e": "II. Viyana Kuşatması yenilgisi sonrası imzalanan Karlofça ile Osmanlı gerileme dönemine girmiştir."
+    },
+    {
+      "o": "TAR.11.1.2",
+      "d": 2,
+      "q": "1718 Pasarofça Antlaşması ile başlayıp Batı'nın üstünlüğünün kabul edildiği barış ve ıslahat dönemi hangisidir?",
+      "s": [
+        "Lale Devri",
+        "Fetret Devri",
+        "Tanzimat Dönemi",
+        "İstibdat Dönemi"
+      ],
+      "a": 0,
+      "e": "Lale Devri'nde ilk Türk matbaası kurulmuş, çiçek aşısı uygulanmış ve Avrupa'ya geçici elçilikler açılmıştır."
+    },
+    {
+      "o": "TAR.11.1.3",
+      "d": 3,
+      "q": "1774 Küçük Kaynarca Antlaşması ile Osmanlı'dan ayrılarak bağımsız olan ancak dinî yönden halifeye bağlı kalan yer neresidir?",
+      "s": [
+        "Kırım",
+        "Mısır",
+        "Belgrad",
+        "Girit"
+      ],
+      "a": 0,
+      "e": "Kırım'ın kaybedilmesiyle Osmanlı ilk kez halkı tamamen Müslüman-Türk olan bir toprağını yitirmiştir."
+    },
+    {
+      "o": "TAR.11.1.4",
+      "d": 2,
+      "q": "Avrupa'da 17. yüzyılda modern devletler hukukunun temeli kabul edilen 1648 antlaşması hangisidir?",
+      "s": [
+        "Westphalia Antlaşması",
+        "Utrecht Antlaşması",
+        "Versay Antlaşması",
+        "Viyana Kongresi"
+      ],
+      "a": 0,
+      "e": "Otuz Yıl Savaşları'nı bitiren Westphalia ile ulus-devlet egemenliği ilkesi yerleşmiştir."
+    },
+    {
+      "o": "TAR.11.1.2",
+      "d": 2,
+      "q": "Lale Devri'nde İbrahim Müteferrika ve Sait Efendi tarafından kurulan en önemli yenilik hangisidir?",
+      "s": [
+        "İlk özel Türk matbaası",
+        "İlk demiryolu",
+        "İlk telgraf hattı",
+        "İlk banka"
+      ],
+      "a": 0,
+      "e": "1727'de kurulan matbaa kültürel gelişimin önünü açmıştır (dinî kitaplar hattatların korunması için kapsam dışı bırakılmıştır)."
+    }
   ],
   "lise-11-tarih-t2": [
-    {"o": "TAR.11.2.1", "d": 2, "q": "1789 Fransız İhtilali'nin yaydığı fikirlerden hangisi çok uluslu devletleri en çok etkilemiştir?", "s": ["Milliyetçilik", "Feodalizm", "Mutlakiyetçilik", "Merkantilizm"], "a": 0, "e": "Fransız İhtilali milliyetçilik fikrini yaydı; Osmanlı gibi farklı milletleri barındıran devletlerde ayrılıkçı isyanlar başladı. İlk isyan eden Sırplar oldu."},
-    {"o": "TAR.11.2.2", "d": 2, "q": "1839'da Mustafa Reşit Paşa tarafından okunan ve kanun üstünlüğünü ilan eden ferman hangisidir?", "s": ["Tanzimat Fermanı", "Islahat Fermanı", "Sened-i İttifak", "Kanun-i Esasi"], "a": 0, "e": "Tanzimat Fermanı ile can, mal ve namus güvenliği güvenceye alındı ve kanun üstünlüğü ilk kez kabul edildi."},
-    {"o": "TAR.11.2.2", "d": 3, "q": "1876'da ilan edilen Kanun-i Esasi'nin Osmanlı tarihindeki önemi nedir?", "s": ["İlk anayasa ile meşruti yönetime geçilmiştir.", "Cumhuriyet ilan edilmiştir.", "Halifelik kaldırılmıştır.", "Yeniçeri Ocağı kurulmuştur."], "a": 0, "e": "Kanun-i Esasi Osmanlı'nın ilk anayasasıdır; I. Meşrutiyet ile Meclis-i Mebusan açılmış ve halk yönetime ilk kez katılmıştır."},
-    {"o": "TAR.11.2.3", "d": 2, "q": "II. Mahmut döneminde Yeniçeri Ocağı'nın kaldırılmasından sonra kurulan yeni ordunun adı nedir?", "s": ["Asakir-i Mansure-i Muhammediye", "Nizam-ı Cedit", "Kuva-yı Milliye", "Sekban-ı Cedit"], "a": 0, "e": "1826'da Yeniçeri Ocağı kaldırıldı (Vaka-i Hayriye) ve yerine Asakir-i Mansure-i Muhammediye kuruldu. Nizam-ı Cedit III. Selim'in ordusudur."},
-    {"o": "TAR.11.2.4", "d": 3, "q": "1838 Balta Limanı Antlaşması'nın Osmanlı sanayisine etkisi aşağıdakilerden hangisidir?", "s": ["Yabancı mallar ucuzlayınca yerli üretim zarar gördü.", "Yerli sanayi hızla gelişti.", "Kapitülasyonlar tamamen kaldırıldı.", "Osmanlı ihracatı yasaklandı."], "a": 0, "e": "Balta Limanı ile İngiliz tüccarlara düşük gümrük ve geniş ticaret hakları verildi; ucuz yabancı mallarla rekabet edemeyen yerli üretim geriledi."},
-    {"o": "TAR.11.2.1", "d": 2, "q": "Fransız İhtilali'nin yaydığı fikirler hangisinde birlikte verilmiştir?", "s": ["Eşitlik, özgürlük, adalet ve milliyetçilik", "Feodalite ve mutlakiyet", "Teokrasi ve kast sistemi", "Sömürgecilik ve köleci düzen"], "a": 0, "e": "İhtilal, insan hakları ve millî egemenlik düşüncelerini yaymış; milliyetçilik akımı tüm Avrupa'ya etki etmiştir."},
-    {"o": "TAR.11.2.1", "d": 3, "q": "Milliyetçilik akımından etkilenerek Osmanlı'dan ilk bağımsızlığını kazanan millet hangisidir?", "s": ["Yunanlılar", "Bulgarlar", "Arnavutlar", "Araplar"], "a": 0, "e": "1829 Edirne Antlaşması'yla Yunanistan bağımsız olmuş, Osmanlı'dan ayrılan ilk millet olmuştur."},
-    {"o": "TAR.11.2.2", "d": 3, "q": "1856 Islahat Fermanı'nın ilan edilmesinde etkili olan temel neden hangisidir?", "s": ["Avrupalı devletlerin azınlıklar üzerinden içişlerine karışmasını önlemek", "Yeniçeri Ocağı'nı kaldırmak", "Meşrutiyeti sona erdirmek", "Tımar sistemini yeniden kurmak"], "a": 0, "e": "Ferman gayrimüslimlere yeni haklar tanıyarak Avrupa'nın müdahalesine fırsat vermemeyi amaçlamıştır."},
-    {"o": "TAR.11.2.2", "d": 2, "q": "Osmanlı'da ilk anayasa olan Kanun-i Esasi hangi padişah döneminde ilan edilmiştir?", "s": ["II. Abdülhamit", "II. Mahmut", "III. Selim", "Abdülmecit"], "a": 0, "e": "Kanun-i Esasi 1876'da II. Abdülhamit döneminde ilan edilmiş ve I. Meşrutiyet başlamıştır."},
-    {"o": "TAR.11.2.2", "d": 2, "q": "III. Selim'in kurduğu Avrupa tarzındaki yeni ordu hangisidir?", "s": ["Nizam-ı Cedit", "Asakir-i Mansure-i Muhammediye", "Sekban-ı Cedit", "Kuva-yı Milliye"], "a": 0, "e": "III. Selim, Nizam-ı Cedit adlı reformlarının parçası olarak aynı adlı modern orduyu kurmuştur."},
-    {"o": "TAR.11.2.3", "d": 2, "q": "Osmanlı'da 1863'te kurulan ilk üniversite niteliğindeki kurum hangisidir?", "s": ["Darülfünun", "Enderun", "Mühendishane-i Bahri Hümayun", "Mekteb-i Harbiye"], "a": 0, "e": "Darülfünun, Batı tarzında eğitim veren ilk üniversite denemesidir ve bugünkü İstanbul Üniversitesi'nin temelidir."},
-    {"o": "TAR.11.2.3", "d": 3, "q": "II. Mahmut döneminde çıkarılan ve ilk resmî Osmanlı gazetesi olan yayın hangisidir?", "s": ["Takvim-i Vekayi", "Tercüman-ı Ahval", "Tasvir-i Efkâr", "Ceride-i Havadis"], "a": 0, "e": "1831'de yayımlanan Takvim-i Vekayi devletin resmî gazetesidir ve devlet kararlarını halka duyurmuştur."},
-    {"o": "TAR.11.2.3", "d": 2, "q": "Osmanlı'da ilk demir yolu hangi şehirler arasında yapılmıştır?", "s": ["İzmir-Aydın", "İstanbul-Ankara", "Bağdat-Basra", "Selanik-Manastır"], "a": 0, "e": "İngilizlerin 1856'da başladığı İzmir-Aydın hattı Anadolu'daki ilk demir yoludur."},
-    {"o": "TAR.11.2.4", "d": 3, "q": "Osmanlı'nın sanayileşmede geri kalmasının nedenlerinden biri hangisidir?", "s": ["Kapitülasyonlar nedeniyle yabancı malların ucuza girmesi", "Hammadde kaynaklarının hiç olmaması", "Nüfusun tamamen kentlerde yaşaması", "Avrupa'yla hiç ticaret yapılmaması"], "a": 0, "e": "Kapitülasyonlar ve düşük gümrük vergileri yerli üreticinin yabancı mallarla rekabet etmesini imkânsızlaştırmıştır."},
-    {"o": "TAR.11.2.4", "d": 2, "q": "Osmanlı'nın yerli sanayiyi desteklemek amacıyla kurduğu fabrikalardan biri hangisidir?", "s": ["Feshane", "Renault", "Krupp", "Ford"], "a": 0, "e": "Feshane, ordunun fes ve kumaş ihtiyacını karşılamak için II. Mahmut döneminde kurulmuştur."}
+    {
+      "o": "TAR.11.2.1",
+      "d": 2,
+      "q": "1789 Fransız İhtilali'nin yaydığı fikirlerden hangisi çok uluslu devletleri en çok etkilemiştir?",
+      "s": [
+        "Milliyetçilik",
+        "Feodalizm",
+        "Mutlakiyetçilik",
+        "Merkantilizm"
+      ],
+      "a": 0,
+      "e": "Fransız İhtilali milliyetçilik fikrini yaydı; Osmanlı gibi farklı milletleri barındıran devletlerde ayrılıkçı isyanlar başladı. İlk isyan eden Sırplar oldu."
+    },
+    {
+      "o": "TAR.11.2.2",
+      "d": 2,
+      "q": "1839'da Mustafa Reşit Paşa tarafından okunan ve kanun üstünlüğünü ilan eden ferman hangisidir?",
+      "s": [
+        "Tanzimat Fermanı",
+        "Islahat Fermanı",
+        "Sened-i İttifak",
+        "Kanun-i Esasi"
+      ],
+      "a": 0,
+      "e": "Tanzimat Fermanı ile can, mal ve namus güvenliği güvenceye alındı ve kanun üstünlüğü ilk kez kabul edildi."
+    },
+    {
+      "o": "TAR.11.2.2",
+      "d": 3,
+      "q": "1876'da ilan edilen Kanun-i Esasi'nin Osmanlı tarihindeki önemi nedir?",
+      "s": [
+        "İlk anayasa ile meşruti yönetime geçilmiştir.",
+        "Cumhuriyet ilan edilmiştir.",
+        "Halifelik kaldırılmıştır.",
+        "Yeniçeri Ocağı kurulmuştur."
+      ],
+      "a": 0,
+      "e": "Kanun-i Esasi Osmanlı'nın ilk anayasasıdır; I. Meşrutiyet ile Meclis-i Mebusan açılmış ve halk yönetime ilk kez katılmıştır."
+    },
+    {
+      "o": "TAR.11.2.3",
+      "d": 2,
+      "q": "II. Mahmut döneminde Yeniçeri Ocağı'nın kaldırılmasından sonra kurulan yeni ordunun adı nedir?",
+      "s": [
+        "Asakir-i Mansure-i Muhammediye",
+        "Nizam-ı Cedit",
+        "Kuva-yı Milliye",
+        "Sekban-ı Cedit"
+      ],
+      "a": 0,
+      "e": "1826'da Yeniçeri Ocağı kaldırıldı (Vaka-i Hayriye) ve yerine Asakir-i Mansure-i Muhammediye kuruldu. Nizam-ı Cedit III. Selim'in ordusudur."
+    },
+    {
+      "o": "TAR.11.2.4",
+      "d": 3,
+      "q": "1838 Balta Limanı Antlaşması'nın Osmanlı sanayisine etkisi aşağıdakilerden hangisidir?",
+      "s": [
+        "Yabancı mallar ucuzlayınca yerli üretim zarar gördü.",
+        "Yerli sanayi hızla gelişti.",
+        "Kapitülasyonlar tamamen kaldırıldı.",
+        "Osmanlı ihracatı yasaklandı."
+      ],
+      "a": 0,
+      "e": "Balta Limanı ile İngiliz tüccarlara düşük gümrük ve geniş ticaret hakları verildi; ucuz yabancı mallarla rekabet edemeyen yerli üretim geriledi."
+    },
+    {
+      "o": "TAR.11.2.1",
+      "d": 2,
+      "q": "Fransız İhtilali'nin yaydığı fikirler hangisinde birlikte verilmiştir?",
+      "s": [
+        "Eşitlik, özgürlük, adalet ve milliyetçilik",
+        "Feodalite ve mutlakiyet",
+        "Teokrasi ve kast sistemi",
+        "Sömürgecilik ve köleci düzen"
+      ],
+      "a": 0,
+      "e": "İhtilal, insan hakları ve millî egemenlik düşüncelerini yaymış; milliyetçilik akımı tüm Avrupa'ya etki etmiştir."
+    },
+    {
+      "o": "TAR.11.2.1",
+      "d": 3,
+      "q": "Milliyetçilik akımından etkilenerek Osmanlı'dan ilk bağımsızlığını kazanan millet hangisidir?",
+      "s": [
+        "Yunanlılar",
+        "Bulgarlar",
+        "Arnavutlar",
+        "Araplar"
+      ],
+      "a": 0,
+      "e": "1829 Edirne Antlaşması'yla Yunanistan bağımsız olmuş, Osmanlı'dan ayrılan ilk millet olmuştur."
+    },
+    {
+      "o": "TAR.11.2.2",
+      "d": 3,
+      "q": "1856 Islahat Fermanı'nın ilan edilmesinde etkili olan temel neden hangisidir?",
+      "s": [
+        "Avrupalı devletlerin azınlıklar üzerinden içişlerine karışmasını önlemek",
+        "Yeniçeri Ocağı'nı kaldırmak",
+        "Meşrutiyeti sona erdirmek",
+        "Tımar sistemini yeniden kurmak"
+      ],
+      "a": 0,
+      "e": "Ferman gayrimüslimlere yeni haklar tanıyarak Avrupa'nın müdahalesine fırsat vermemeyi amaçlamıştır."
+    },
+    {
+      "o": "TAR.11.2.2",
+      "d": 2,
+      "q": "Osmanlı'da ilk anayasa olan Kanun-i Esasi hangi padişah döneminde ilan edilmiştir?",
+      "s": [
+        "II. Abdülhamit",
+        "II. Mahmut",
+        "III. Selim",
+        "Abdülmecit"
+      ],
+      "a": 0,
+      "e": "Kanun-i Esasi 1876'da II. Abdülhamit döneminde ilan edilmiş ve I. Meşrutiyet başlamıştır."
+    },
+    {
+      "o": "TAR.11.2.2",
+      "d": 2,
+      "q": "III. Selim'in kurduğu Avrupa tarzındaki yeni ordu hangisidir?",
+      "s": [
+        "Nizam-ı Cedit",
+        "Asakir-i Mansure-i Muhammediye",
+        "Sekban-ı Cedit",
+        "Kuva-yı Milliye"
+      ],
+      "a": 0,
+      "e": "III. Selim, Nizam-ı Cedit adlı reformlarının parçası olarak aynı adlı modern orduyu kurmuştur."
+    },
+    {
+      "o": "TAR.11.2.3",
+      "d": 2,
+      "q": "Osmanlı'da 1863'te kurulan ilk üniversite niteliğindeki kurum hangisidir?",
+      "s": [
+        "Darülfünun",
+        "Enderun",
+        "Mühendishane-i Bahri Hümayun",
+        "Mekteb-i Harbiye"
+      ],
+      "a": 0,
+      "e": "Darülfünun, Batı tarzında eğitim veren ilk üniversite denemesidir ve bugünkü İstanbul Üniversitesi'nin temelidir."
+    },
+    {
+      "o": "TAR.11.2.3",
+      "d": 3,
+      "q": "II. Mahmut döneminde çıkarılan ve ilk resmî Osmanlı gazetesi olan yayın hangisidir?",
+      "s": [
+        "Takvim-i Vekayi",
+        "Tercüman-ı Ahval",
+        "Tasvir-i Efkâr",
+        "Ceride-i Havadis"
+      ],
+      "a": 0,
+      "e": "1831'de yayımlanan Takvim-i Vekayi devletin resmî gazetesidir ve devlet kararlarını halka duyurmuştur."
+    },
+    {
+      "o": "TAR.11.2.3",
+      "d": 2,
+      "q": "Osmanlı'da ilk demir yolu hangi şehirler arasında yapılmıştır?",
+      "s": [
+        "İzmir-Aydın",
+        "İstanbul-Ankara",
+        "Bağdat-Basra",
+        "Selanik-Manastır"
+      ],
+      "a": 0,
+      "e": "İngilizlerin 1856'da başladığı İzmir-Aydın hattı Anadolu'daki ilk demir yoludur."
+    },
+    {
+      "o": "TAR.11.2.4",
+      "d": 3,
+      "q": "Osmanlı'nın sanayileşmede geri kalmasının nedenlerinden biri hangisidir?",
+      "s": [
+        "Kapitülasyonlar nedeniyle yabancı malların ucuza girmesi",
+        "Hammadde kaynaklarının hiç olmaması",
+        "Nüfusun tamamen kentlerde yaşaması",
+        "Avrupa'yla hiç ticaret yapılmaması"
+      ],
+      "a": 0,
+      "e": "Kapitülasyonlar ve düşük gümrük vergileri yerli üreticinin yabancı mallarla rekabet etmesini imkânsızlaştırmıştır."
+    },
+    {
+      "o": "TAR.11.2.4",
+      "d": 2,
+      "q": "Osmanlı'nın yerli sanayiyi desteklemek amacıyla kurduğu fabrikalardan biri hangisidir?",
+      "s": [
+        "Feshane",
+        "Renault",
+        "Krupp",
+        "Ford"
+      ],
+      "a": 0,
+      "e": "Feshane, ordunun fes ve kumaş ihtiyacını karşılamak için II. Mahmut döneminde kurulmuştur."
+    },
+    {
+      "o": "TAR.11.2.1",
+      "d": 2,
+      "q": "1789 Fransız İhtilali'nin çok uluslu Osmanlı Devleti'ni en olumsuz etkileyen fikri hangisidir?",
+      "s": [
+        "Milliyetçilik",
+        "Merkantilizm",
+        "Feodalite",
+        "Skolastik düşünce"
+      ],
+      "a": 0,
+      "e": "Milliyetçilik akımı Balkanlardaki azınlıkların bağımsızlık isyanlarına yol açmıştır."
+    },
+    {
+      "o": "TAR.11.2.2",
+      "d": 2,
+      "q": "1839'da ilan edilen ve Osmanlı'da kanun üstünlüğünü ilk kez resmen kabul eden belge hangisidir?",
+      "s": [
+        "Tanzimat Fermanı",
+        "Sened-i İttifak",
+        "Kanun-i Esasi",
+        "Islahat Fermanı"
+      ],
+      "a": 0,
+      "e": "Gülhane Hatt-ı Hümayunu ile padişah da dâhil herkesin kanun önünde eşit olduğu ilan edilmiştir."
+    },
+    {
+      "o": "TAR.11.2.3",
+      "d": 2,
+      "q": "Türk tarihinin ilk yazılı anayasası olan ve 1876'da ilan edilen belge hangisidir?",
+      "s": [
+        "Kanun-i Esasi",
+        "Teşkilat-ı Esasiye",
+        "Tanzimat Fermanı",
+        "Sened-i İttifak"
+      ],
+      "a": 0,
+      "e": "Kanun-i Esasi'nin ilanıyla I. Meşrutiyet başlamış ve Mebusan Meclisi açılmıştır."
+    },
+    {
+      "o": "TAR.11.2.4",
+      "d": 3,
+      "q": "Osmanlı'nın 1838 Balta Limanı Ticaret Antlaşması ile İngiltere'ye geniş ticari ayrıcalıklar tanıması neye yol açmıştır?",
+      "s": [
+        "Osmanlı'nın Avrupa'nın açık pazarı hâline gelmesine ve yerli loncaların çökmesine",
+        "Osmanlı sanayisinin hızla büyümesine",
+        "Kapitülasyonların kaldırılmasına",
+        "İhracatın ithalatı geçmesine"
+      ],
+      "a": 0,
+      "e": "Düşük gümrük vergileri nedeniyle ucuz Avrupa malları Osmanlı pazarını kaplamıştır."
+    },
+    {
+      "o": "TAR.11.2.2",
+      "d": 2,
+      "q": "III. Selim döneminde Batı tarzında kurulan ve masrafları İrad-ı Cedit hazinesinden karşılanan ordu hangisidir?",
+      "s": [
+        "Nizam-ı Cedit",
+        "Asakir-i Mansure-i Muhammediye",
+        "Sekban-ı Cedit",
+        "Yeniçeri Ocağı"
+      ],
+      "a": 0,
+      "e": "Nizam-ı Cedit, III. Selim'in modernleşme programının askerî ayağıdır."
+    }
   ],
   "lise-11-tarih-t3": [
-    {"o": "TAR.11.3.1", "d": 2, "q": "Osmanlı Devleti'nin Kuzey Afrika'daki son toprağını kaybettiği savaş hangisidir?", "s": ["Trablusgarp Savaşı", "Balkan Savaşları", "Çanakkale Savaşı", "Kafkas Cephesi"], "a": 0, "e": "1911-1912 Trablusgarp Savaşı İtalya'ya karşı yapıldı ve Uşi Antlaşması ile Trablusgarp (Libya) kaybedildi."},
-    {"o": "TAR.11.3.1", "d": 3, "q": "I. Dünya Savaşı'nda Osmanlı Devleti'nin kazandığı ve İtilaf devletlerinin Rusya'ya yardım ulaştırmasını engelleyen cephe hangisidir?", "s": ["Çanakkale Cephesi", "Kanal Cephesi", "Irak Cephesi", "Kafkas Cephesi"], "a": 0, "e": "1915'te Çanakkale'de İtilaf devletleri boğazları geçemedi; Rusya'ya yardım gidemedi ve savaş uzadı."},
-    {"o": "TAR.11.3.1", "d": 2, "q": "Osmanlı Devleti'nin I. Dünya Savaşı'ndan çekilmesini sağlayan 30 Ekim 1918 tarihli antlaşma hangisidir?", "s": ["Mondros Ateşkes Antlaşması", "Sevr Antlaşması", "Lozan Antlaşması", "Mudanya Ateşkes Antlaşması"], "a": 0, "e": "Mondros Ateşkes Antlaşması ile Osmanlı savaştan yenik çekildi; 7. madde ile İtilaf devletlerine işgal yolu açıldı."},
-    {"o": "TAR.11.3.2", "d": 3, "q": "Balkan Savaşları sonrasında Anadolu'ya yoğun göç yaşanmasının devlet üzerindeki etkisi hangisidir?", "s": ["Göçmenlerin iskânı ve iaşesi ekonomik yük oluşturdu.", "Anadolu nüfusu azaldı.", "Osmanlı Balkanlarda yeni topraklar kazandı.", "Göçler hiçbir sosyal etki yaratmadı."], "a": 0, "e": "Balkanlarda kaybedilen topraklardan gelen yüz binlerce göçmenin barınma, beslenme ve yerleşme ihtiyacı devlet bütçesine büyük yük getirdi."},
-    {"o": "TAR.11.3.1", "d": 2, "q": "1908'de II. Meşrutiyet'in ilan edilmesinde etkili olan cemiyet hangisidir?", "s": ["İttihat ve Terakki Cemiyeti", "Genç Osmanlılar", "Müdafaa-i Hukuk Cemiyeti", "Hilal-i Ahmer Cemiyeti"], "a": 0, "e": "İttihat ve Terakki'nin baskısıyla II. Abdülhamit 1908'de Kanun-i Esasi'yi yeniden yürürlüğe koydu ve II. Meşrutiyet ilan edildi."},
-    {"o": "TAR.11.3.1", "d": 2, "q": "1911 Trablusgarp Savaşı'nda Osmanlı Devleti hangi devletle savaşmıştır?", "s": ["İtalya", "Yunanistan", "Bulgaristan", "İngiltere"], "a": 0, "e": "İtalya'nın Trablusgarp'a saldırısıyla başlayan savaş 1912 Uşi Antlaşması'yla sona ermiştir."},
-    {"o": "TAR.11.3.1", "d": 3, "q": "I. Balkan Savaşı'nın Osmanlı açısından sonucu hangisidir?", "s": ["Edirne dâhil Rumeli topraklarının büyük kısmı kaybedildi", "Osmanlı Balkanlarda yeni topraklar kazandı", "Osmanlı Kırım'ı geri aldı", "İstanbul işgal edildi"], "a": 0, "e": "1913 Londra Antlaşması'yla Midye-Enez hattının batısı kaybedildi; Edirne II. Balkan Savaşı'nda geri alındı."},
-    {"o": "TAR.11.3.1", "d": 2, "q": "Osmanlı Devleti I. Dünya Savaşı'na hangi grubun yanında katılmıştır?", "s": ["İttifak devletleri", "İtilaf devletleri", "Tarafsız devletler", "Balkan ittifakı"], "a": 0, "e": "Osmanlı Almanya ve Avusturya-Macaristan'ın bulunduğu İttifak devletleri safında savaşa girmiştir."},
-    {"o": "TAR.11.3.1", "d": 3, "q": "Kafkas Cephesi'nde Sarıkamış Harekâtı'nda Osmanlı askerlerinin büyük kayıp vermesinin temel nedeni nedir?", "s": ["Ağır kış şartları ve yetersiz donanım", "Denizden gelen saldırılar", "Çöl sıcağı", "Hava saldırıları"], "a": 0, "e": "1914-1915 kışında Allahuekber Dağları'nda donma ve salgın hastalıklar nedeniyle on binlerce asker kaybedildi."},
-    {"o": "TAR.11.3.1", "d": 2, "q": "Çanakkale Cephesi'nde Mustafa Kemal'in adını duyurduğu yer hangisidir?", "s": ["Anafartalar", "Sarıkamış", "Kut'ül Amare", "Kanal"], "a": 0, "e": "Mustafa Kemal Arıburnu ve Anafartalar'da kazanılan başarılarla tanınmış, 'Anafartalar Kahramanı' olarak anılmıştır."},
-    {"o": "TAR.11.3.2", "d": 3, "q": "I. Dünya Savaşı yıllarında Osmanlı ordusunu ve halkını en çok etkileyen salgın hastalıklardan biri hangisidir?", "s": ["Tifüs", "Kuduz", "Su çiçeği", "Kabakulak"], "a": 0, "e": "Kötü beslenme ve hijyen eksikliği tifüs, kolera ve dizanteri salgınlarına yol açmış, cephede savaştan çok kayıp verilmiştir."},
-    {"o": "TAR.11.3.2", "d": 2, "q": "Balkan Savaşları'ndan sonra Anadolu'ya gelen göçmenlerin Osmanlı'ya etkisi hangisidir?", "s": ["İskân ve iaşe sorunlarının artması", "Ordunun hızla büyümesi", "Ekonominin birden canlanması", "Nüfusun azalması"], "a": 0, "e": "Yüz binlerce muhacirin barınma ve beslenme ihtiyacı savaşlarla yıpranmış devleti zor durumda bırakmıştır."},
-    {"o": "TAR.11.3.3", "d": 2, "q": "Osmanlı'nın dünya mimarisine katkısını gösteren ve UNESCO Dünya Mirası Listesi'nde yer alan eser hangisidir?", "s": ["Edirne Selimiye Camii", "Eyfel Kulesi", "Kolezyum", "Tac Mahal"], "a": 0, "e": "Mimar Sinan'ın ustalık eseri Selimiye Camii ve külliyesi UNESCO Dünya Mirası Listesi'ndedir."},
-    {"o": "TAR.11.3.3", "d": 3, "q": "Osmanlı'nın farklı din ve milletleri bir arada yaşatan sistemine ne ad verilir?", "s": ["Millet sistemi", "Kast sistemi", "Feodal sistem", "Kapitülasyon sistemi"], "a": 0, "e": "Millet sistemi, toplulukları dinî kimliklerine göre örgütleyip kendi hukuk ve eğitim işlerini yürütmelerine izin vermiştir."},
-    {"o": "TAR.11.3.3", "d": 2, "q": "Osmanlı'nın insanlık tarihine katkıları içinde sağlık alanındaki kurumlara verilen ad hangisidir?", "s": ["Darüşşifa", "Darülfünun", "Darphane", "Divanhane"], "a": 0, "e": "Darüşşifalar hastaların ücretsiz tedavi edildiği hastanelerdir; Edirne'deki II. Bayezid Darüşşifası müzik ve su sesiyle tedaviyle ünlüdür."}
+    {
+      "o": "TAR.11.3.1",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin Kuzey Afrika'daki son toprağını kaybettiği savaş hangisidir?",
+      "s": [
+        "Trablusgarp Savaşı",
+        "Balkan Savaşları",
+        "Çanakkale Savaşı",
+        "Kafkas Cephesi"
+      ],
+      "a": 0,
+      "e": "1911-1912 Trablusgarp Savaşı İtalya'ya karşı yapıldı ve Uşi Antlaşması ile Trablusgarp (Libya) kaybedildi."
+    },
+    {
+      "o": "TAR.11.3.1",
+      "d": 3,
+      "q": "I. Dünya Savaşı'nda Osmanlı Devleti'nin kazandığı ve İtilaf devletlerinin Rusya'ya yardım ulaştırmasını engelleyen cephe hangisidir?",
+      "s": [
+        "Çanakkale Cephesi",
+        "Kanal Cephesi",
+        "Irak Cephesi",
+        "Kafkas Cephesi"
+      ],
+      "a": 0,
+      "e": "1915'te Çanakkale'de İtilaf devletleri boğazları geçemedi; Rusya'ya yardım gidemedi ve savaş uzadı."
+    },
+    {
+      "o": "TAR.11.3.1",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin I. Dünya Savaşı'ndan çekilmesini sağlayan 30 Ekim 1918 tarihli antlaşma hangisidir?",
+      "s": [
+        "Mondros Ateşkes Antlaşması",
+        "Sevr Antlaşması",
+        "Lozan Antlaşması",
+        "Mudanya Ateşkes Antlaşması"
+      ],
+      "a": 0,
+      "e": "Mondros Ateşkes Antlaşması ile Osmanlı savaştan yenik çekildi; 7. madde ile İtilaf devletlerine işgal yolu açıldı."
+    },
+    {
+      "o": "TAR.11.3.2",
+      "d": 3,
+      "q": "Balkan Savaşları sonrasında Anadolu'ya yoğun göç yaşanmasının devlet üzerindeki etkisi hangisidir?",
+      "s": [
+        "Göçmenlerin iskânı ve iaşesi ekonomik yük oluşturdu.",
+        "Anadolu nüfusu azaldı.",
+        "Osmanlı Balkanlarda yeni topraklar kazandı.",
+        "Göçler hiçbir sosyal etki yaratmadı."
+      ],
+      "a": 0,
+      "e": "Balkanlarda kaybedilen topraklardan gelen yüz binlerce göçmenin barınma, beslenme ve yerleşme ihtiyacı devlet bütçesine büyük yük getirdi."
+    },
+    {
+      "o": "TAR.11.3.1",
+      "d": 2,
+      "q": "1908'de II. Meşrutiyet'in ilan edilmesinde etkili olan cemiyet hangisidir?",
+      "s": [
+        "İttihat ve Terakki Cemiyeti",
+        "Genç Osmanlılar",
+        "Müdafaa-i Hukuk Cemiyeti",
+        "Hilal-i Ahmer Cemiyeti"
+      ],
+      "a": 0,
+      "e": "İttihat ve Terakki'nin baskısıyla II. Abdülhamit 1908'de Kanun-i Esasi'yi yeniden yürürlüğe koydu ve II. Meşrutiyet ilan edildi."
+    },
+    {
+      "o": "TAR.11.3.1",
+      "d": 2,
+      "q": "1911 Trablusgarp Savaşı'nda Osmanlı Devleti hangi devletle savaşmıştır?",
+      "s": [
+        "İtalya",
+        "Yunanistan",
+        "Bulgaristan",
+        "İngiltere"
+      ],
+      "a": 0,
+      "e": "İtalya'nın Trablusgarp'a saldırısıyla başlayan savaş 1912 Uşi Antlaşması'yla sona ermiştir."
+    },
+    {
+      "o": "TAR.11.3.1",
+      "d": 3,
+      "q": "I. Balkan Savaşı'nın Osmanlı açısından sonucu hangisidir?",
+      "s": [
+        "Edirne dâhil Rumeli topraklarının büyük kısmı kaybedildi",
+        "Osmanlı Balkanlarda yeni topraklar kazandı",
+        "Osmanlı Kırım'ı geri aldı",
+        "İstanbul işgal edildi"
+      ],
+      "a": 0,
+      "e": "1913 Londra Antlaşması'yla Midye-Enez hattının batısı kaybedildi; Edirne II. Balkan Savaşı'nda geri alındı."
+    },
+    {
+      "o": "TAR.11.3.1",
+      "d": 2,
+      "q": "Osmanlı Devleti I. Dünya Savaşı'na hangi grubun yanında katılmıştır?",
+      "s": [
+        "İttifak devletleri",
+        "İtilaf devletleri",
+        "Tarafsız devletler",
+        "Balkan ittifakı"
+      ],
+      "a": 0,
+      "e": "Osmanlı Almanya ve Avusturya-Macaristan'ın bulunduğu İttifak devletleri safında savaşa girmiştir."
+    },
+    {
+      "o": "TAR.11.3.1",
+      "d": 3,
+      "q": "Kafkas Cephesi'nde Sarıkamış Harekâtı'nda Osmanlı askerlerinin büyük kayıp vermesinin temel nedeni nedir?",
+      "s": [
+        "Ağır kış şartları ve yetersiz donanım",
+        "Denizden gelen saldırılar",
+        "Çöl sıcağı",
+        "Hava saldırıları"
+      ],
+      "a": 0,
+      "e": "1914-1915 kışında Allahuekber Dağları'nda donma ve salgın hastalıklar nedeniyle on binlerce asker kaybedildi."
+    },
+    {
+      "o": "TAR.11.3.1",
+      "d": 2,
+      "q": "Çanakkale Cephesi'nde Mustafa Kemal'in adını duyurduğu yer hangisidir?",
+      "s": [
+        "Anafartalar",
+        "Sarıkamış",
+        "Kut'ül Amare",
+        "Kanal"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal Arıburnu ve Anafartalar'da kazanılan başarılarla tanınmış, 'Anafartalar Kahramanı' olarak anılmıştır."
+    },
+    {
+      "o": "TAR.11.3.2",
+      "d": 3,
+      "q": "I. Dünya Savaşı yıllarında Osmanlı ordusunu ve halkını en çok etkileyen salgın hastalıklardan biri hangisidir?",
+      "s": [
+        "Tifüs",
+        "Kuduz",
+        "Su çiçeği",
+        "Kabakulak"
+      ],
+      "a": 0,
+      "e": "Kötü beslenme ve hijyen eksikliği tifüs, kolera ve dizanteri salgınlarına yol açmış, cephede savaştan çok kayıp verilmiştir."
+    },
+    {
+      "o": "TAR.11.3.2",
+      "d": 2,
+      "q": "Balkan Savaşları'ndan sonra Anadolu'ya gelen göçmenlerin Osmanlı'ya etkisi hangisidir?",
+      "s": [
+        "İskân ve iaşe sorunlarının artması",
+        "Ordunun hızla büyümesi",
+        "Ekonominin birden canlanması",
+        "Nüfusun azalması"
+      ],
+      "a": 0,
+      "e": "Yüz binlerce muhacirin barınma ve beslenme ihtiyacı savaşlarla yıpranmış devleti zor durumda bırakmıştır."
+    },
+    {
+      "o": "TAR.11.3.3",
+      "d": 2,
+      "q": "Osmanlı'nın dünya mimarisine katkısını gösteren ve UNESCO Dünya Mirası Listesi'nde yer alan eser hangisidir?",
+      "s": [
+        "Edirne Selimiye Camii",
+        "Eyfel Kulesi",
+        "Kolezyum",
+        "Tac Mahal"
+      ],
+      "a": 0,
+      "e": "Mimar Sinan'ın ustalık eseri Selimiye Camii ve külliyesi UNESCO Dünya Mirası Listesi'ndedir."
+    },
+    {
+      "o": "TAR.11.3.3",
+      "d": 3,
+      "q": "Osmanlı'nın farklı din ve milletleri bir arada yaşatan sistemine ne ad verilir?",
+      "s": [
+        "Millet sistemi",
+        "Kast sistemi",
+        "Feodal sistem",
+        "Kapitülasyon sistemi"
+      ],
+      "a": 0,
+      "e": "Millet sistemi, toplulukları dinî kimliklerine göre örgütleyip kendi hukuk ve eğitim işlerini yürütmelerine izin vermiştir."
+    },
+    {
+      "o": "TAR.11.3.3",
+      "d": 2,
+      "q": "Osmanlı'nın insanlık tarihine katkıları içinde sağlık alanındaki kurumlara verilen ad hangisidir?",
+      "s": [
+        "Darüşşifa",
+        "Darülfünun",
+        "Darphane",
+        "Divanhane"
+      ],
+      "a": 0,
+      "e": "Darüşşifalar hastaların ücretsiz tedavi edildiği hastanelerdir; Edirne'deki II. Bayezid Darüşşifası müzik ve su sesiyle tedaviyle ünlüdür."
+    },
+    {
+      "o": "TAR.11.3.1",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin Kuzey Afrika'daki son toprağı olan Trablusgarp'ı kaybettiği 1912 antlaşması hangisidir?",
+      "s": [
+        "Uşi Antlaşması",
+        "Londra Antlaşması",
+        "Bükreş Antlaşması",
+        "Mondros Ateşkesi"
+      ],
+      "a": 0,
+      "e": "İtalya ile imzalanan Uşi Antlaşması sonucunda Trablusgarp ve Bingazi İtalya'ya bırakılmıştır."
+    },
+    {
+      "o": "TAR.11.3.2",
+      "d": 2,
+      "q": "I. Dünya Savaşı'nda Osmanlı'nın İtilaf Devletleri'ne karşı kesin zafer kazandığı ve Mustafa Kemal'i dünyaya tanıtan cephe hangisidir?",
+      "s": [
+        "Çanakkale Cephesi",
+        "Kafkas Cephesi",
+        "Kanal Cephesi",
+        "Suriye-Filistin Cephesi"
+      ],
+      "a": 0,
+      "e": "Çanakkale Zaferi Rusya'ya yardım gitmesini engellemiş ve savaşın süresini uzatmıştır."
+    },
+    {
+      "o": "TAR.11.3.3",
+      "d": 3,
+      "q": "30 Ekim 1918'de imzalanan Mondros Ateşkes Antlaşması'nın Anadolu'nun işgaline hukuki zemin hazırlayan en tehlikeli maddesi hangisidir?",
+      "s": [
+        "7. madde (İtilaf Devletleri güvenliklerini tehdit eden herhangi bir stratejik noktayı işgal edebilir)",
+        "Boğazların kapatılması",
+        "Gümrük vergilerinin indirilmesi",
+        "Tarım reformu yapılması"
+      ],
+      "a": 0,
+      "e": "7. madde işgallere açık çek vermiş, 24. madde ise Doğu Anadolu'da Ermeni devleti zeminini hazırlamıştır."
+    },
+    {
+      "o": "TAR.11.3.2",
+      "d": 2,
+      "q": "I. Dünya Savaşı'nda Osmanlı Devleti'nin taarruz (saldırı) amaçlı açtığı iki cephe hangileridir?",
+      "s": [
+        "Kafkas ve Kanal Cepheleri",
+        "Çanakkale ve Irak Cepheleri",
+        "Hicaz-Yemen ve Galiçya",
+        "Makedonya ve Romanya"
+      ],
+      "a": 0,
+      "e": "Kafkas (Rusya'ya karşı) ve Kanal (İngiltere'ye karşı) Osmanlı'nın taarruz cepheleridir."
+    },
+    {
+      "o": "TAR.11.3.1",
+      "d": 2,
+      "q": "1908'de II. Meşrutiyet'in ilanında etkili olan siyasi cemiyet hangisidir?",
+      "s": [
+        "İttihat ve Terakki Cemiyeti",
+        "Hürriyet ve İtilaf Fırkası",
+        "Ahrar Fırkası",
+        "Kuvayımilliye"
+      ],
+      "a": 0,
+      "e": "İttihat ve Terakki Cemiyeti'nin baskısıyla II. Abdülhamit Kanun-i Esasi'yi yeniden yürürlüğe koymuştur."
+    }
   ]
 }

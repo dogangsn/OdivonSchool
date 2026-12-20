@@ -64,6 +64,71 @@
       ],
       "a": 0,
       "e": "Metne göre öğrenciler derslerden önce bahçede sıraya giriyor."
+    },
+    {
+      "o": "ENG.6.1.V1",
+      "d": 1,
+      "q": "Who teaches lessons to students at school?",
+      "s": [
+        "Teacher",
+        "Bus driver",
+        "Chef",
+        "Pilot"
+      ],
+      "a": 0,
+      "e": "Okulda öğrencilere ders anlatan kişi öğretmendir (teacher)."
+    },
+    {
+      "o": "ENG.6.1.G1",
+      "d": 2,
+      "q": "We ________ listen carefully when our teacher is speaking.",
+      "s": [
+        "must",
+        "mustn't",
+        "aren't",
+        "doesn't"
+      ],
+      "a": 0,
+      "e": "Öğretmen konuşurken dikkatle dinlemek zorunluluktur: \"must\"."
+    },
+    {
+      "o": "ENG.6.1.V1",
+      "d": 2,
+      "q": "Which one is a student responsibility at school?",
+      "s": [
+        "Doing homework on time",
+        "Breaking the desks",
+        "Coming late every day",
+        "Forgetting books at home"
+      ],
+      "a": 0,
+      "e": "Ödevleri zamanında yapmak öğrencinin temel sorumluluklarındandır."
+    },
+    {
+      "o": "ENG.6.1.S4",
+      "d": 2,
+      "q": "A: What is your duty in the classroom this week?\nB: ________",
+      "s": [
+        "I water the classroom plants.",
+        "I am twelve years old.",
+        "My favourite colour is green.",
+        "It is half past ten."
+      ],
+      "a": 0,
+      "e": "Sınıftaki görevi sorulduğunda \"Sınıf çiçeklerini suluyorum\" uygun yanıttır."
+    },
+    {
+      "o": "ENG.6.1.R3",
+      "d": 3,
+      "q": "\"Selin arrives at school at 8:20. She checks the notice board and prepares her books before the bell rings.\"\n\nWhat does Selin do before the bell rings?",
+      "s": [
+        "She checks the notice board and prepares her books.",
+        "She goes home early.",
+        "She plays video games.",
+        "She sleeps in class."
+      ],
+      "a": 0,
+      "e": "Metinde zil çalmadan önce panoya baktığı ve kitaplarını hazırladığı belirtiliyor."
     }
   ],
   "ortaokul-6-ingilizce-t2": [
@@ -131,6 +196,71 @@
       ],
       "a": 0,
       "e": "Grup çalışması sınıfta yapılan bir öğrenme etkinliğidir."
+    },
+    {
+      "o": "ENG.6.2.V1",
+      "d": 1,
+      "q": "How do we write \"420\" in words?",
+      "s": [
+        "Four hundred and twenty",
+        "Forty-two",
+        "Four thousand twenty",
+        "Two hundred and forty"
+      ],
+      "a": 0,
+      "e": "420 sayısı İngilizcede \"four hundred and twenty\" olarak yazılır."
+    },
+    {
+      "o": "ENG.6.2.V1",
+      "d": 2,
+      "q": "Which ordinal number is \"21st\"?",
+      "s": [
+        "Twenty-first",
+        "Twenty-one",
+        "Twelfth",
+        "Second"
+      ],
+      "a": 0,
+      "e": "21. sıra sayısı \"twenty-first\" şeklinde okunur."
+    },
+    {
+      "o": "ENG.6.2.G1",
+      "d": 2,
+      "q": "Mert ________ revises his notes before exams. He gets high marks.",
+      "s": [
+        "always",
+        "never",
+        "rarely",
+        "hardly ever"
+      ],
+      "a": 0,
+      "e": "Yüksek notlar aldığına göre sınavlardan önce notlarını her zaman (always) tekrar eder."
+    },
+    {
+      "o": "ENG.6.2.S4",
+      "d": 2,
+      "q": "A: How do you learn new English words?\nB: ________",
+      "s": [
+        "I make flashcards and read short stories.",
+        "I go to the cinema on Fridays.",
+        "My desk is brown.",
+        "There are thirty students."
+      ],
+      "a": 0,
+      "e": "Yeni İngilizce kelimeleri nasıl öğrendiği sorusuna çalışma yöntemiyle yanıt verilir."
+    },
+    {
+      "o": "ENG.6.2.R2",
+      "d": 3,
+      "q": "\"Ali studies Maths three times a week and reads English books twice a week.\"\n\nHow often does Ali study Maths?",
+      "s": [
+        "Three times a week",
+        "Twice a week",
+        "Once a month",
+        "Every morning"
+      ],
+      "a": 0,
+      "e": "Metinde Ali'nin haftada üç kez (\"three times a week\") Matematik çalıştığı yazıyor."
     }
   ],
   "ortaokul-6-ingilizce-t3": [
@@ -198,6 +328,71 @@
       ],
       "a": 0,
       "e": "Metinde Ela'nın mavi gözlü olduğu yazıyor."
+    },
+    {
+      "o": "ENG.6.3.V1",
+      "d": 1,
+      "q": "Kerem never tells lies. He is very ________.",
+      "s": [
+        "honest",
+        "lazy",
+        "rude",
+        "selfish"
+      ],
+      "a": 0,
+      "e": "Hiç yalan söylemeyen kişi dürüsttür (honest)."
+    },
+    {
+      "o": "ENG.6.3.G1",
+      "d": 2,
+      "q": "A: What is your best friend like?\nB: ________",
+      "s": [
+        "She is kind and cheerful.",
+        "She has got curly hair.",
+        "She likes swimming.",
+        "She is tall and slim."
+      ],
+      "a": 0,
+      "e": "\"What is ... like?\" kişilik özelliklerini sorar; \"kind and cheerful\" kişilik sıfatlarıdır."
+    },
+    {
+      "o": "ENG.6.3.V1",
+      "d": 2,
+      "q": "Which word describes physical appearance, NOT personality?",
+      "s": [
+        "Freckles",
+        "Generous",
+        "Patient",
+        "Shy"
+      ],
+      "a": 0,
+      "e": "Çiller (freckles) dış görünüşle ilgilidir; diğer üçü kişilik özelliğidir."
+    },
+    {
+      "o": "ENG.6.3.G1",
+      "d": 2,
+      "q": "Ece is ________ than her younger sister.",
+      "s": [
+        "taller",
+        "tall",
+        "tallest",
+        "more tall"
+      ],
+      "a": 0,
+      "e": "Tek heceli sıfatlarda karşılaştırma (comparative) yapılırken -er eklenir: taller."
+    },
+    {
+      "o": "ENG.6.3.R3",
+      "d": 3,
+      "q": "\"Ozan always shares his snacks and helps new students feel welcome.\"\n\nWhich adjective best describes Ozan?",
+      "s": [
+        "Generous and friendly",
+        "Stubborn and rude",
+        "Mean and angry",
+        "Lazy and careless"
+      ],
+      "a": 0,
+      "e": "Eşyalarını paylaşan ve yeni öğrencilere yardım eden biri cömert ve dost canlısıdır."
     }
   ],
   "ortaokul-6-ingilizce-t4": [
@@ -265,6 +460,71 @@
       ],
       "a": 0,
       "e": "Metne göre şehir merkezindeki dairede amca yaşıyor."
+    },
+    {
+      "o": "ENG.6.4.V1",
+      "d": 1,
+      "q": "An ________ designs buildings and bridges.",
+      "s": [
+        "architect",
+        "dentist",
+        "waiter",
+        "farmer"
+      ],
+      "a": 0,
+      "e": "Binaları ve yapıları tasarlayan meslek mimardır (architect)."
+    },
+    {
+      "o": "ENG.6.4.G1",
+      "d": 2,
+      "q": "My mother is a pilot. She ________ planes around the world.",
+      "s": [
+        "flies",
+        "fly",
+        "flying",
+        "flew"
+      ],
+      "a": 0,
+      "e": "Geniş zamanda \"she\" öznesiyle \"fly\" fiili \"flies\" şeklinde çekimlenir."
+    },
+    {
+      "o": "ENG.6.4.V1",
+      "d": 2,
+      "q": "A person who puts out fires and rescues people is a ________.",
+      "s": [
+        "firefighter",
+        "baker",
+        "hairdresser",
+        "mechanic"
+      ],
+      "a": 0,
+      "e": "Yangınları söndüren ve insanları kurtaran kişi itfaiyecidir (firefighter)."
+    },
+    {
+      "o": "ENG.6.4.S4",
+      "d": 2,
+      "q": "A: What does your uncle do?\nB: ________",
+      "s": [
+        "He is a dentist.",
+        "He is watching TV.",
+        "He lives in İzmir.",
+        "He has got two cars."
+      ],
+      "a": 0,
+      "e": "\"What does ... do?\" meslek sorar; \"He is a dentist.\" doğru yanıttır."
+    },
+    {
+      "o": "ENG.6.4.R2",
+      "d": 3,
+      "q": "\"My grandparents live in a cosy farmhouse in the countryside. They grow organic vegetables.\"\n\nWhere do the grandparents live?",
+      "s": [
+        "In a farmhouse in the countryside",
+        "In a flat in the city centre",
+        "On a houseboat",
+        "In a skyscraper"
+      ],
+      "a": 0,
+      "e": "Metinde kırsalda rahat bir çiftlik evinde (\"farmhouse in the countryside\") yaşadıkları yazıyor."
     }
   ],
   "ortaokul-6-ingilizce-t5": [
@@ -332,6 +592,71 @@
       ],
       "a": 0,
       "e": "Kız kardeşin okulu yakın, yürüyerek (on foot) gidiyor."
+    },
+    {
+      "o": "ENG.6.5.V1",
+      "d": 1,
+      "q": "You travel across the sea on a ________.",
+      "s": [
+        "ferry",
+        "bicycle",
+        "tram",
+        "scooter"
+      ],
+      "a": 0,
+      "e": "Denizde yolculuk için feribot (ferry) kullanılır."
+    },
+    {
+      "o": "ENG.6.5.G1",
+      "d": 2,
+      "q": "Why don't we ________ the science fair tomorrow?",
+      "s": [
+        "visit",
+        "visiting",
+        "visited",
+        "to visit"
+      ],
+      "a": 0,
+      "e": "\"Why don't we + fiil (yalın)\" öneri kalıbıdır: Why don't we visit...?"
+    },
+    {
+      "o": "ENG.6.5.V1",
+      "d": 2,
+      "q": "Which one is faster for travelling between two far cities?",
+      "s": [
+        "Aeroplane",
+        "Bicycle",
+        "On foot",
+        "Skateboard"
+      ],
+      "a": 0,
+      "e": "Uzak iki şehir arasında en hızlı ulaşım aracı uçaktır (aeroplane)."
+    },
+    {
+      "o": "ENG.6.5.S4",
+      "d": 2,
+      "q": "A: Let's go to the book festival this Saturday!\nB: ________ I love reading!",
+      "s": [
+        "That sounds great!",
+        "I'm sorry, I can't.",
+        "No, thank you.",
+        "It's very boring."
+      ],
+      "a": 0,
+      "e": "\"I love reading!\" (Okumayı severim) dediğine göre teklifi kabul etmelidir: \"That sounds great!\""
+    },
+    {
+      "o": "ENG.6.5.R3",
+      "d": 3,
+      "q": "\"In İstanbul, many people use the underground because it avoids heavy traffic.\"\n\nWhy do people prefer the underground?",
+      "s": [
+        "Because it avoids heavy traffic.",
+        "Because it is slower than walking.",
+        "Because it only works on Sundays.",
+        "Because it flies in the sky."
+      ],
+      "a": 0,
+      "e": "Metinde yoğun trafikten kaçınmak için metronun (underground) tercih edildiği belirtiliyor."
     }
   ],
   "ortaokul-6-ingilizce-t6": [
@@ -399,6 +724,71 @@
       ],
       "a": 0,
       "e": "Metne göre Hindistan'da köri (curry) popülerdir."
+    },
+    {
+      "o": "ENG.6.6.V1",
+      "d": 1,
+      "q": "People in Egypt are ________.",
+      "s": [
+        "Egyptian",
+        "French",
+        "Greek",
+        "Brazilian"
+      ],
+      "a": 0,
+      "e": "Mısır'da yaşayanların milliyeti \"Egyptian\" (Mısırlı) olarak adlandırılır."
+    },
+    {
+      "o": "ENG.6.6.V1",
+      "d": 2,
+      "q": "Baklava and kebab are traditional dishes from ________.",
+      "s": [
+        "Türkiye",
+        "Mexico",
+        "Japan",
+        "Norway"
+      ],
+      "a": 0,
+      "e": "Baklava ve kebap Türkiye'nin geleneksel yemeklerindendir."
+    },
+    {
+      "o": "ENG.6.6.G1",
+      "d": 2,
+      "q": "How many languages ________ your cousin speak?",
+      "s": [
+        "does",
+        "do",
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "e": "\"your cousin\" tekil olduğu için geniş zaman soru cümlesinde \"does\" kullanılır."
+    },
+    {
+      "o": "ENG.6.6.S4",
+      "d": 2,
+      "q": "A: Which world cuisine would you like to try?\nB: ________",
+      "s": [
+        "I'd like to try Italian pasta.",
+        "I speak two languages.",
+        "I am from Spain.",
+        "It is on the second floor."
+      ],
+      "a": 0,
+      "e": "Hangi dünya mutfağını denemek istediği sorusuna \"İtalyan makarnasını denemek isterim\" yanıtı uygundur."
+    },
+    {
+      "o": "ENG.6.6.R2",
+      "d": 3,
+      "q": "\"In France, croissants are popular for breakfast. People speak French there.\"\n\nWhat is popular for breakfast in France?",
+      "s": [
+        "Croissants",
+        "Sushi",
+        "Tacos",
+        "Curry"
+      ],
+      "a": 0,
+      "e": "Metinde Fransa'da kahvaltıda kruvasanın (croissants) popüler olduğu yazıyor."
     }
   ],
   "ortaokul-6-ingilizce-t7": [
@@ -466,6 +856,71 @@
       ],
       "a": 0,
       "e": "Metinde çözüm olarak bez çanta kullanmak öneriliyor."
+    },
+    {
+      "o": "ENG.6.7.V1",
+      "d": 1,
+      "q": "Turning off the lights when leaving a room saves ________.",
+      "s": [
+        "electricity",
+        "plastic",
+        "paper",
+        "glass"
+      ],
+      "a": 0,
+      "e": "Odadan çıkarken ışıkları kapatmak elektrik (electricity) tasarrufu sağlar."
+    },
+    {
+      "o": "ENG.6.7.G1",
+      "d": 2,
+      "q": "We ________ plant more trees to reduce air pollution.",
+      "s": [
+        "should",
+        "shouldn't",
+        "mustn't",
+        "aren't"
+      ],
+      "a": 0,
+      "e": "Hava kirliliğini azaltmak için daha fazla ağaç dikmeliyiz: \"should\"."
+    },
+    {
+      "o": "ENG.6.7.V1",
+      "d": 2,
+      "q": "Which one causes water pollution?",
+      "s": [
+        "Throwing factory waste into rivers",
+        "Using cloth bags",
+        "Riding a bicycle",
+        "Recycling glass bottles"
+      ],
+      "a": 0,
+      "e": "Fabrika atıklarını nehirlere dökmek su kirliliğine yol açar."
+    },
+    {
+      "o": "ENG.6.7.S4",
+      "d": 2,
+      "q": "A: What can we do to protect nature?\nB: ________",
+      "s": [
+        "We can recycle and save water.",
+        "We can leave taps open.",
+        "We can cut down trees.",
+        "We can drop litter in parks."
+      ],
+      "a": 0,
+      "e": "Doğayı korumak için geri dönüşüm yapabilir ve su tasarrufu sağlayabiliriz."
+    },
+    {
+      "o": "ENG.6.7.R3",
+      "d": 3,
+      "q": "\"Global warming melts ice in the Arctic, so polar bears are losing their homes.\"\n\nWhy are polar bears losing their homes?",
+      "s": [
+        "Because global warming melts the ice.",
+        "Because there are too many trees.",
+        "Because people recycle paper.",
+        "Because rivers are clean."
+      ],
+      "a": 0,
+      "e": "Metinde küresel ısınmanın buzları erittiği için kutup ayılarının yuvalarını kaybettiği anlatılıyor."
     }
   ],
   "ortaokul-6-ingilizce-t8": [
@@ -533,6 +988,71 @@
       ],
       "a": 0,
       "e": "B robotların çok akıllı olacağını söylüyor; tahmine katılıyor: \"Yes, I think so.\""
+    },
+    {
+      "o": "ENG.6.8.V1",
+      "d": 1,
+      "q": "Which planet is known as the \"Red Planet\"?",
+      "s": [
+        "Mars",
+        "Neptune",
+        "Venus",
+        "Saturn"
+      ],
+      "a": 0,
+      "e": "Yüzeyindeki demir oksit nedeniyle Mars \"Kızıl Gezegen\" (Red Planet) olarak bilinir."
+    },
+    {
+      "o": "ENG.6.8.V1",
+      "d": 2,
+      "q": "Which planet has bright, famous rings around it?",
+      "s": [
+        "Saturn",
+        "Mercury",
+        "Earth",
+        "Mars"
+      ],
+      "a": 0,
+      "e": "Belirgin halkalarıyla tanınan gezegen Satürn'dür (Saturn)."
+    },
+    {
+      "o": "ENG.6.8.G1",
+      "d": 2,
+      "q": "I think people ________ use flying cars in the future.",
+      "s": [
+        "will",
+        "did",
+        "were",
+        "was"
+      ],
+      "a": 0,
+      "e": "Gelecek tahminlerinde (\"I think... in the future\") \"will\" kullanılır."
+    },
+    {
+      "o": "ENG.6.8.G1",
+      "d": 2,
+      "q": "Neptune is ________ from the Sun than Earth.",
+      "s": [
+        "farther",
+        "far",
+        "farthest",
+        "more far"
+      ],
+      "a": 0,
+      "e": "\"far\" sıfatının karşılaştırma (comparative) hâli \"farther / further\" şeklindedir."
+    },
+    {
+      "o": "ENG.6.8.R3",
+      "d": 3,
+      "q": "\"Scientists believe future cities will use solar energy and green roofs to keep the Earth clean.\"\n\nHow will future cities stay clean?",
+      "s": [
+        "By using solar energy and green roofs",
+        "By burning more coal",
+        "By cutting down parks",
+        "By using plastic cars"
+      ],
+      "a": 0,
+      "e": "Metinde gelecekteki şehirlerin güneş enerjisi ve yeşil çatılar kullanacağı belirtiliyor."
     }
   ]
 }

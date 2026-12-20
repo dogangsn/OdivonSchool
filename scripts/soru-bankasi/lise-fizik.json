@@ -1,257 +1,3932 @@
 {
   "lise-9-fizik-t1": [
-    {"o": "FİZ.9.1.1", "d": 1, "q": "Fizik biliminin temel ilgi alanı hangisidir?", "s": ["Madde ve enerji ile bunlar arasındaki etkileşimler", "Canlıların yapısı ve yaşam süreçleri", "Toplumların tarihsel gelişimi", "Dillerin yapısı"], "a": 0, "e": "Fizik; madde, enerji ve bunların etkileşimlerini inceleyen temel bilimdir."},
-    {"o": "FİZ.9.1.2", "d": 2, "q": "Isı, sıcaklık ve enerji dönüşümlerini inceleyen fizik alt dalı hangisidir?", "s": ["Termodinamik", "Optik", "Mekanik", "Atom fiziği"], "a": 0, "e": "Termodinamik, ısı ve sıcaklık ile enerji dönüşümlerini inceler."},
-    {"o": "FİZ.9.1.2", "d": 2, "q": "Işık olaylarını ve ışığın maddeyle etkileşimini inceleyen fizik alt dalı hangisidir?", "s": ["Optik", "Elektromanyetizma", "Nükleer fizik", "Katıhal fiziği"], "a": 0, "e": "Optik, ışığın yansıma, kırılma gibi davranışlarını inceleyen fizik dalıdır."},
-    {"o": "FİZ.9.1.3", "d": 2, "q": "Yazdığı \"Kitab'ül Menazir\" adlı eserle optik biliminin gelişimine büyük katkı sağlayan bilim insanı kimdir?", "s": ["İbn-i Heysem", "Uluğ Bey", "Ali Kuşçu", "Cezeri"], "a": 0, "e": "İbn-i Heysem, görmenin cisimlerden gelen ışıkla gerçekleştiğini deneylerle açıklamış ve optiğin kurucularından sayılmıştır."},
-    {"o": "FİZ.9.1.4", "d": 2, "q": "Türkiye'de uzay ve havacılık alanında fizikle ilgili araştırmalar yapan kuruluş hangisidir?", "s": ["Türkiye Uzay Ajansı (TUA)", "Türk Dil Kurumu", "Türk Tarih Kurumu", "Diyanet İşleri Başkanlığı"], "a": 0, "e": "Türkiye Uzay Ajansı, uzay teknolojileri ve araştırmaları yürütür; fizikçiler ve mühendisler için kariyer olanakları sunar."},
-    {"o": "FİZ.9.1.1", "d": 1, "q": "Fizik biliminin temel amacı aşağıdakilerden hangisidir?", "s": ["Madde ve enerji arasındaki etkileşimleri inceleyip doğa olaylarını açıklamak", "Canlıların yapısını incelemek", "Toplumların tarihini araştırmak", "Dil kurallarını belirlemek"], "a": 0, "e": "Fizik, madde ile enerji arasındaki etkileşimleri inceleyerek doğa olaylarını açıklamaya çalışır."},
-    {"o": "FİZ.9.1.2", "d": 2, "q": "Elektrik yükleri, akım ve manyetik alanı inceleyen fizik alt dalı hangisidir?", "s": ["Elektromanyetizma", "Mekanik", "Termodinamik", "Optik"], "a": 0, "e": "Elektromanyetizma, elektrik ve manyetizma olaylarını ve aralarındaki ilişkiyi inceler."},
-    {"o": "FİZ.9.1.2", "d": 2, "q": "Cisimlerin hareketini ve hareketin nedenlerini inceleyen fizik alt dalı hangisidir?", "s": ["Mekanik", "Atom fiziği", "Optik", "Katıhal fiziği"], "a": 0, "e": "Mekanik, kuvvet ve hareket ilişkisini inceleyen fizik alt dalıdır."},
-    {"o": "FİZ.9.1.2", "d": 3, "q": "Güneş panellerinde kullanılan yarı iletken malzemelerin özelliklerini inceleyen fizik alt dalı hangisidir?", "s": ["Katıhal fiziği", "Nükleer fizik", "Mekanik", "Termodinamik"], "a": 0, "e": "Katıhal fiziği katı maddelerin yapısını ve yarı iletkenler gibi malzemelerin elektriksel özelliklerini inceler."},
-    {"o": "FİZ.9.1.2", "d": 2, "q": "Atom çekirdeğinin yapısını ve radyoaktiviteyi inceleyen fizik alt dalı hangisidir?", "s": ["Nükleer fizik", "Optik", "Mekanik", "Termodinamik"], "a": 0, "e": "Nükleer fizik, atom çekirdeğini, çekirdek tepkimelerini ve radyoaktiviteyi inceler."},
-    {"o": "FİZ.9.1.3", "d": 2, "q": "Hareket yasalarını ve evrensel çekim yasasını ortaya koyan bilim insanı kimdir?", "s": ["Isaac Newton", "Albert Einstein", "Marie Curie", "Galileo Galilei"], "a": 0, "e": "Newton, hareket yasaları ve evrensel çekim yasasıyla klasik mekaniğin temellerini atmıştır."},
-    {"o": "FİZ.9.1.3", "d": 2, "q": "Radyoaktivite alanındaki çalışmalarıyla iki farklı dalda Nobel ödülü alan bilim insanı kimdir?", "s": ["Marie Curie", "Isaac Newton", "Nikola Tesla", "Michael Faraday"], "a": 0, "e": "Marie Curie, radyoaktivite çalışmalarıyla fizik ve kimya dallarında Nobel ödülü almıştır."},
-    {"o": "FİZ.9.1.3", "d": 3, "q": "Bir fizik yasası ile teori arasındaki fark için hangisi doğrudur?", "s": ["Yasa bir olayın nasıl gerçekleştiğini tanımlar; teori neden gerçekleştiğini açıklar", "Teori zamanla yasaya dönüşür", "Yasa kanıtlanmamış bir tahmindir", "İkisi aynı anlama gelir"], "a": 0, "e": "Yasalar gözlenen düzenlilikleri tanımlar, teoriler ise bu düzenliliklerin nedenlerini açıklayan geniş çerçevelerdir."},
-    {"o": "FİZ.9.1.4", "d": 2, "q": "Türkiye'de bilimsel araştırmaları destekleyen ve burs veren kurum hangisidir?", "s": ["TÜBİTAK", "TÜİK", "SGK", "TCDD"], "a": 0, "e": "TÜBİTAK, Türkiye'de bilimsel ve teknolojik araştırmaları destekleyen başlıca kurumdur."},
-    {"o": "FİZ.9.1.4", "d": 2, "q": "Tıpta MR ve röntgen cihazlarının geliştirilmesi ve kullanılmasıyla ilgilenen meslek hangisidir?", "s": ["Medikal fizikçi", "Muhasebeci", "Avukat", "Tarihçi"], "a": 0, "e": "Medikal fizikçiler, fizik bilgisini tıbbi görüntüleme ve tedavi cihazlarında kullanır."}
+    {
+      "o": "FİZ.9.1.1",
+      "d": 1,
+      "q": "Fizik biliminin temel ilgi alanı hangisidir?",
+      "s": [
+        "Madde ve enerji ile bunlar arasındaki etkileşimler",
+        "Canlıların yapısı ve yaşam süreçleri",
+        "Toplumların tarihsel gelişimi",
+        "Dillerin yapısı"
+      ],
+      "a": 0,
+      "e": "Fizik; madde, enerji ve bunların etkileşimlerini inceleyen temel bilimdir."
+    },
+    {
+      "o": "FİZ.9.1.2",
+      "d": 2,
+      "q": "Isı, sıcaklık ve enerji dönüşümlerini inceleyen fizik alt dalı hangisidir?",
+      "s": [
+        "Termodinamik",
+        "Optik",
+        "Mekanik",
+        "Atom fiziği"
+      ],
+      "a": 0,
+      "e": "Termodinamik, ısı ve sıcaklık ile enerji dönüşümlerini inceler."
+    },
+    {
+      "o": "FİZ.9.1.2",
+      "d": 2,
+      "q": "Işık olaylarını ve ışığın maddeyle etkileşimini inceleyen fizik alt dalı hangisidir?",
+      "s": [
+        "Optik",
+        "Elektromanyetizma",
+        "Nükleer fizik",
+        "Katıhal fiziği"
+      ],
+      "a": 0,
+      "e": "Optik, ışığın yansıma, kırılma gibi davranışlarını inceleyen fizik dalıdır."
+    },
+    {
+      "o": "FİZ.9.1.3",
+      "d": 2,
+      "q": "Yazdığı \"Kitab'ül Menazir\" adlı eserle optik biliminin gelişimine büyük katkı sağlayan bilim insanı kimdir?",
+      "s": [
+        "İbn-i Heysem",
+        "Uluğ Bey",
+        "Ali Kuşçu",
+        "Cezeri"
+      ],
+      "a": 0,
+      "e": "İbn-i Heysem, görmenin cisimlerden gelen ışıkla gerçekleştiğini deneylerle açıklamış ve optiğin kurucularından sayılmıştır."
+    },
+    {
+      "o": "FİZ.9.1.4",
+      "d": 2,
+      "q": "Türkiye'de uzay ve havacılık alanında fizikle ilgili araştırmalar yapan kuruluş hangisidir?",
+      "s": [
+        "Türkiye Uzay Ajansı (TUA)",
+        "Türk Dil Kurumu",
+        "Türk Tarih Kurumu",
+        "Diyanet İşleri Başkanlığı"
+      ],
+      "a": 0,
+      "e": "Türkiye Uzay Ajansı, uzay teknolojileri ve araştırmaları yürütür; fizikçiler ve mühendisler için kariyer olanakları sunar."
+    },
+    {
+      "o": "FİZ.9.1.1",
+      "d": 1,
+      "q": "Fizik biliminin temel amacı aşağıdakilerden hangisidir?",
+      "s": [
+        "Madde ve enerji arasındaki etkileşimleri inceleyip doğa olaylarını açıklamak",
+        "Canlıların yapısını incelemek",
+        "Toplumların tarihini araştırmak",
+        "Dil kurallarını belirlemek"
+      ],
+      "a": 0,
+      "e": "Fizik, madde ile enerji arasındaki etkileşimleri inceleyerek doğa olaylarını açıklamaya çalışır."
+    },
+    {
+      "o": "FİZ.9.1.2",
+      "d": 2,
+      "q": "Elektrik yükleri, akım ve manyetik alanı inceleyen fizik alt dalı hangisidir?",
+      "s": [
+        "Elektromanyetizma",
+        "Mekanik",
+        "Termodinamik",
+        "Optik"
+      ],
+      "a": 0,
+      "e": "Elektromanyetizma, elektrik ve manyetizma olaylarını ve aralarındaki ilişkiyi inceler."
+    },
+    {
+      "o": "FİZ.9.1.2",
+      "d": 2,
+      "q": "Cisimlerin hareketini ve hareketin nedenlerini inceleyen fizik alt dalı hangisidir?",
+      "s": [
+        "Mekanik",
+        "Atom fiziği",
+        "Optik",
+        "Katıhal fiziği"
+      ],
+      "a": 0,
+      "e": "Mekanik, kuvvet ve hareket ilişkisini inceleyen fizik alt dalıdır."
+    },
+    {
+      "o": "FİZ.9.1.2",
+      "d": 3,
+      "q": "Güneş panellerinde kullanılan yarı iletken malzemelerin özelliklerini inceleyen fizik alt dalı hangisidir?",
+      "s": [
+        "Katıhal fiziği",
+        "Nükleer fizik",
+        "Mekanik",
+        "Termodinamik"
+      ],
+      "a": 0,
+      "e": "Katıhal fiziği katı maddelerin yapısını ve yarı iletkenler gibi malzemelerin elektriksel özelliklerini inceler."
+    },
+    {
+      "o": "FİZ.9.1.2",
+      "d": 2,
+      "q": "Atom çekirdeğinin yapısını ve radyoaktiviteyi inceleyen fizik alt dalı hangisidir?",
+      "s": [
+        "Nükleer fizik",
+        "Optik",
+        "Mekanik",
+        "Termodinamik"
+      ],
+      "a": 0,
+      "e": "Nükleer fizik, atom çekirdeğini, çekirdek tepkimelerini ve radyoaktiviteyi inceler."
+    },
+    {
+      "o": "FİZ.9.1.3",
+      "d": 2,
+      "q": "Hareket yasalarını ve evrensel çekim yasasını ortaya koyan bilim insanı kimdir?",
+      "s": [
+        "Isaac Newton",
+        "Albert Einstein",
+        "Marie Curie",
+        "Galileo Galilei"
+      ],
+      "a": 0,
+      "e": "Newton, hareket yasaları ve evrensel çekim yasasıyla klasik mekaniğin temellerini atmıştır."
+    },
+    {
+      "o": "FİZ.9.1.3",
+      "d": 2,
+      "q": "Radyoaktivite alanındaki çalışmalarıyla iki farklı dalda Nobel ödülü alan bilim insanı kimdir?",
+      "s": [
+        "Marie Curie",
+        "Isaac Newton",
+        "Nikola Tesla",
+        "Michael Faraday"
+      ],
+      "a": 0,
+      "e": "Marie Curie, radyoaktivite çalışmalarıyla fizik ve kimya dallarında Nobel ödülü almıştır."
+    },
+    {
+      "o": "FİZ.9.1.3",
+      "d": 3,
+      "q": "Bir fizik yasası ile teori arasındaki fark için hangisi doğrudur?",
+      "s": [
+        "Yasa bir olayın nasıl gerçekleştiğini tanımlar; teori neden gerçekleştiğini açıklar",
+        "Teori zamanla yasaya dönüşür",
+        "Yasa kanıtlanmamış bir tahmindir",
+        "İkisi aynı anlama gelir"
+      ],
+      "a": 0,
+      "e": "Yasalar gözlenen düzenlilikleri tanımlar, teoriler ise bu düzenliliklerin nedenlerini açıklayan geniş çerçevelerdir."
+    },
+    {
+      "o": "FİZ.9.1.4",
+      "d": 2,
+      "q": "Türkiye'de bilimsel araştırmaları destekleyen ve burs veren kurum hangisidir?",
+      "s": [
+        "TÜBİTAK",
+        "TÜİK",
+        "SGK",
+        "TCDD"
+      ],
+      "a": 0,
+      "e": "TÜBİTAK, Türkiye'de bilimsel ve teknolojik araştırmaları destekleyen başlıca kurumdur."
+    },
+    {
+      "o": "FİZ.9.1.4",
+      "d": 2,
+      "q": "Tıpta MR ve röntgen cihazlarının geliştirilmesi ve kullanılmasıyla ilgilenen meslek hangisidir?",
+      "s": [
+        "Medikal fizikçi",
+        "Muhasebeci",
+        "Avukat",
+        "Tarihçi"
+      ],
+      "a": 0,
+      "e": "Medikal fizikçiler, fizik bilgisini tıbbi görüntüleme ve tedavi cihazlarında kullanır."
+    },
+    {
+      "o": "FİZ.9.1.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi SI birim sistemindeki temel büyüklüklerden biridir?",
+      "s": [
+        "Akım şiddeti (Amper)",
+        "Kuvvet (Newton)",
+        "Hız (m/s)",
+        "Basınç (Pascal)"
+      ],
+      "a": 0,
+      "e": "SI'da 7 temel büyüklük vardır: Kütle, Işık şiddeti, Sıcaklık, Akım şiddeti, Madde miktarı, Uzunluk, Zaman (KISAMUZ)."
+    },
+    {
+      "o": "FİZ.9.1.2",
+      "d": 2,
+      "q": "Aşağıdaki fiziksel büyüklüklerden hangisi vektöreldir?",
+      "s": [
+        "İvme",
+        "Kütle",
+        "Zaman",
+        "Sıcaklık"
+      ],
+      "a": 0,
+      "e": "İvme hem büyüklüğü hem yönü olan vektörel bir büyüklüktür; kütle, zaman ve sıcaklık skalerdir."
+    },
+    {
+      "o": "FİZ.9.1.3",
+      "d": 2,
+      "q": "Isı ve sıcaklık alışverişini, motorların çalışmasını inceleyen fizik alt dalı hangisidir?",
+      "s": [
+        "Termodinamik",
+        "Optik",
+        "Nükleer fizik",
+        "Mekanik"
+      ],
+      "a": 0,
+      "e": "Termodinamik ısı enerjisi, sıcaklık ve enerji dönüşümlerini inceler."
+    },
+    {
+      "o": "FİZ.9.1.4",
+      "d": 2,
+      "q": "Ülkemizde bilimsel ve teknolojik araştırmaları destekleyen önde gelen kurum hangisidir?",
+      "s": [
+        "TÜBİTAK",
+        "CERN",
+        "NASA",
+        "ESA"
+      ],
+      "a": 0,
+      "e": "TÜBİTAK (Türkiye Bilimsel ve Teknolojik Araştırma Kurumu) ülkemizdeki temel araştırma kurumudur."
+    },
+    {
+      "o": "FİZ.9.1.2",
+      "d": 3,
+      "q": "Aynı doğrultuda doğuya 12 N ve batıya 5 N iki kuvvetin bileşkesi kaç N ve hangi yöndedir?",
+      "s": [
+        "7 N, doğuya",
+        "17 N, doğuya",
+        "7 N, batıya",
+        "17 N, batıya"
+      ],
+      "a": 0,
+      "e": "Zıt yönlü vektörlerin bileşkesi farklarıdır ve büyük olanın yönündedir: 12 − 5 = 7 N doğuya."
+    }
   ],
   "lise-9-fizik-t2": [
-    {"o": "FİZ.9.2.2", "d": 1, "q": "Aşağıdakilerden hangisi vektörel bir büyüklüktür?", "s": ["Kuvvet", "Kütle", "Sıcaklık", "Zaman"], "a": 0, "e": "Kuvvetin büyüklüğü yanında yönü de vardır, vektöreldir. Kütle, sıcaklık ve zaman yalnızca büyüklükle ifade edilir, skalerdir."},
-    {"o": "FİZ.9.2.1", "d": 2, "q": "Aşağıdakilerden hangisi SI birim sisteminde temel bir büyüklüktür?", "s": ["Elektrik akımı", "Kuvvet", "Hız", "Enerji"], "a": 0, "e": "Temel büyüklükler: uzunluk, kütle, zaman, elektrik akımı, sıcaklık, madde miktarı, ışık şiddeti. Kuvvet, hız ve enerji türetilmiştir."},
-    {"o": "FİZ.9.2.4", "d": 2, "q": "Aynı noktaya etki eden 3 N ve 4 N büyüklüğündeki iki kuvvet birbirine dik ise bileşke kuvvet kaç N'dir?", "s": ["5", "7", "1", "12"], "a": 0, "e": "Dik vektörlerin bileşkesi Pisagor ile bulunur: √(3² + 4²) = 5 N."},
-    {"o": "FİZ.9.2.3", "d": 2, "q": "Aynı doğrultuda zıt yönlü 10 N ve 6 N'luk iki kuvvetin bileşkesi kaç N'dir?", "s": ["4 N, 10 N'luk kuvvet yönünde", "16 N", "4 N, 6 N'luk kuvvet yönünde", "0"], "a": 0, "e": "Zıt yönlü kuvvetler çıkarılır: 10 − 6 = 4 N; yön büyük kuvvetin yönüdür."},
-    {"o": "FİZ.9.2.5", "d": 3, "q": "Doğadaki dört temel kuvvetten en zayıfı hangisidir?", "s": ["Kütle çekim kuvveti", "Elektromanyetik kuvvet", "Güçlü nükleer kuvvet", "Zayıf nükleer kuvvet"], "a": 0, "e": "Temel kuvvetler arasında en zayıfı kütle çekimidir; ancak menzili sonsuzdur ve büyük kütlelerde etkisi belirgindir."},
-    {"o": "FİZ.9.2.1", "d": 2, "q": "Aşağıdakilerden hangisi türetilmiş bir büyüklüktür?", "s": ["Hız", "Kütle", "Zaman", "Uzunluk"], "a": 0, "e": "Hız, uzunluk ve zaman temel büyüklüklerinden türetilir; diğerleri SI'da temel büyüklüklerdir."},
-    {"o": "FİZ.9.2.1", "d": 2, "q": "SI birim sisteminde elektrik akımının birimi hangisidir?", "s": ["Amper", "Volt", "Ohm", "Coulomb"], "a": 0, "e": "Elektrik akımı SI sisteminde temel büyüklüktür ve birimi amperdir."},
-    {"o": "FİZ.9.2.2", "d": 2, "q": "Aşağıdakilerden hangisi skaler bir büyüklüktür?", "s": ["Kütle", "Kuvvet", "Hız", "İvme"], "a": 0, "e": "Kütle yalnızca büyüklükle ifade edilir; kuvvet, hız ve ivmenin ayrıca yönü vardır."},
-    {"o": "FİZ.9.2.3", "d": 2, "q": "Aynı doğrultuda ve aynı yönlü 5 N ve 7 N'luk iki kuvvetin bileşkesi kaç N'dur?", "s": ["12", "2", "35", "6"], "a": 0, "e": "Aynı yönlü vektörlerin bileşkesi büyüklüklerin toplamıdır: 5 + 7 = 12 N."},
-    {"o": "FİZ.9.2.4", "d": 3, "q": "Büyüklükleri 6 N ve 8 N olan iki kuvvetin bileşkesi aşağıdakilerden hangisi olamaz?", "s": ["15 N", "2 N", "10 N", "14 N"], "a": 0, "e": "Bileşke, kuvvetlerin farkı ile toplamı arasında olur: 2 N ≤ R ≤ 14 N; 15 N bu aralığın dışındadır."},
-    {"o": "FİZ.9.2.4", "d": 3, "q": "Aralarındaki açı 60° olan, her biri 10 N büyüklüğündeki iki kuvvetin bileşkesi kaç N'dur?", "s": ["10√3", "10", "20", "5√3"], "a": 0, "e": "Eşit büyüklükteki iki vektörün bileşkesi 2F cos(θ/2) = 2 · 10 · cos 30° = 10√3 N olur."},
-    {"o": "FİZ.9.2.5", "d": 2, "q": "Atom çekirdeğindeki proton ve nötronları bir arada tutan kuvvet hangisidir?", "s": ["Güçlü nükleer kuvvet", "Kütle çekim kuvveti", "Zayıf nükleer kuvvet", "Sürtünme kuvveti"], "a": 0, "e": "Güçlü nükleer kuvvet, çekirdekteki parçacıkları çok kısa mesafede bir arada tutar."},
-    {"o": "FİZ.9.2.6", "d": 2, "q": "Bir öğrenci evden 300 m doğuya yürüyor, sonra 400 m kuzeye gidiyor. Öğrencinin yer değiştirmesinin büyüklüğü kaç metredir?", "s": ["500", "700", "100", "350"], "a": 0, "e": "Yer değiştirme başlangıç ve bitiş noktaları arasındaki en kısa uzaklıktır: √(300² + 400²) = 500 m."},
-    {"o": "FİZ.9.2.6", "d": 2, "q": "Alınan yol ile yer değiştirme arasındaki fark nedir?", "s": ["Yol skaler, yer değiştirme vektörel bir büyüklüktür", "İkisi de vektöreldir", "Yol her zaman yer değiştirmeden küçüktür", "İkisi aynı kavramdır"], "a": 0, "e": "Alınan yol izlenen yörüngenin uzunluğudur; yer değiştirme ise yönü olan, ilk ve son konum arasındaki farktır."},
-    {"o": "FİZ.9.2.7", "d": 2, "q": "Saatin akrebinin hareketi hangi hareket türüne örnektir?", "s": ["Dönme hareketi", "Öteleme hareketi", "Titreşim hareketi", "Serbest düşme"], "a": 0, "e": "Akrep bir eksen etrafında dönerek hareket ettiği için dönme hareketi yapar."}
+    {
+      "o": "FİZ.9.2.2",
+      "d": 1,
+      "q": "Aşağıdakilerden hangisi vektörel bir büyüklüktür?",
+      "s": [
+        "Kuvvet",
+        "Kütle",
+        "Sıcaklık",
+        "Zaman"
+      ],
+      "a": 0,
+      "e": "Kuvvetin büyüklüğü yanında yönü de vardır, vektöreldir. Kütle, sıcaklık ve zaman yalnızca büyüklükle ifade edilir, skalerdir."
+    },
+    {
+      "o": "FİZ.9.2.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi SI birim sisteminde temel bir büyüklüktür?",
+      "s": [
+        "Elektrik akımı",
+        "Kuvvet",
+        "Hız",
+        "Enerji"
+      ],
+      "a": 0,
+      "e": "Temel büyüklükler: uzunluk, kütle, zaman, elektrik akımı, sıcaklık, madde miktarı, ışık şiddeti. Kuvvet, hız ve enerji türetilmiştir."
+    },
+    {
+      "o": "FİZ.9.2.4",
+      "d": 2,
+      "q": "Aynı noktaya etki eden 3 N ve 4 N büyüklüğündeki iki kuvvet birbirine dik ise bileşke kuvvet kaç N'dir?",
+      "s": [
+        "5",
+        "7",
+        "1",
+        "12"
+      ],
+      "a": 0,
+      "e": "Dik vektörlerin bileşkesi Pisagor ile bulunur: √(3² + 4²) = 5 N."
+    },
+    {
+      "o": "FİZ.9.2.3",
+      "d": 2,
+      "q": "Aynı doğrultuda zıt yönlü 10 N ve 6 N'luk iki kuvvetin bileşkesi kaç N'dir?",
+      "s": [
+        "4 N, 10 N'luk kuvvet yönünde",
+        "16 N",
+        "4 N, 6 N'luk kuvvet yönünde",
+        "0"
+      ],
+      "a": 0,
+      "e": "Zıt yönlü kuvvetler çıkarılır: 10 − 6 = 4 N; yön büyük kuvvetin yönüdür."
+    },
+    {
+      "o": "FİZ.9.2.5",
+      "d": 3,
+      "q": "Doğadaki dört temel kuvvetten en zayıfı hangisidir?",
+      "s": [
+        "Kütle çekim kuvveti",
+        "Elektromanyetik kuvvet",
+        "Güçlü nükleer kuvvet",
+        "Zayıf nükleer kuvvet"
+      ],
+      "a": 0,
+      "e": "Temel kuvvetler arasında en zayıfı kütle çekimidir; ancak menzili sonsuzdur ve büyük kütlelerde etkisi belirgindir."
+    },
+    {
+      "o": "FİZ.9.2.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi türetilmiş bir büyüklüktür?",
+      "s": [
+        "Hız",
+        "Kütle",
+        "Zaman",
+        "Uzunluk"
+      ],
+      "a": 0,
+      "e": "Hız, uzunluk ve zaman temel büyüklüklerinden türetilir; diğerleri SI'da temel büyüklüklerdir."
+    },
+    {
+      "o": "FİZ.9.2.1",
+      "d": 2,
+      "q": "SI birim sisteminde elektrik akımının birimi hangisidir?",
+      "s": [
+        "Amper",
+        "Volt",
+        "Ohm",
+        "Coulomb"
+      ],
+      "a": 0,
+      "e": "Elektrik akımı SI sisteminde temel büyüklüktür ve birimi amperdir."
+    },
+    {
+      "o": "FİZ.9.2.2",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi skaler bir büyüklüktür?",
+      "s": [
+        "Kütle",
+        "Kuvvet",
+        "Hız",
+        "İvme"
+      ],
+      "a": 0,
+      "e": "Kütle yalnızca büyüklükle ifade edilir; kuvvet, hız ve ivmenin ayrıca yönü vardır."
+    },
+    {
+      "o": "FİZ.9.2.3",
+      "d": 2,
+      "q": "Aynı doğrultuda ve aynı yönlü 5 N ve 7 N'luk iki kuvvetin bileşkesi kaç N'dur?",
+      "s": [
+        "12",
+        "2",
+        "35",
+        "6"
+      ],
+      "a": 0,
+      "e": "Aynı yönlü vektörlerin bileşkesi büyüklüklerin toplamıdır: 5 + 7 = 12 N."
+    },
+    {
+      "o": "FİZ.9.2.4",
+      "d": 3,
+      "q": "Büyüklükleri 6 N ve 8 N olan iki kuvvetin bileşkesi aşağıdakilerden hangisi olamaz?",
+      "s": [
+        "15 N",
+        "2 N",
+        "10 N",
+        "14 N"
+      ],
+      "a": 0,
+      "e": "Bileşke, kuvvetlerin farkı ile toplamı arasında olur: 2 N ≤ R ≤ 14 N; 15 N bu aralığın dışındadır."
+    },
+    {
+      "o": "FİZ.9.2.4",
+      "d": 3,
+      "q": "Aralarındaki açı 60° olan, her biri 10 N büyüklüğündeki iki kuvvetin bileşkesi kaç N'dur?",
+      "s": [
+        "10√3",
+        "10",
+        "20",
+        "5√3"
+      ],
+      "a": 0,
+      "e": "Eşit büyüklükteki iki vektörün bileşkesi 2F cos(θ/2) = 2 · 10 · cos 30° = 10√3 N olur."
+    },
+    {
+      "o": "FİZ.9.2.5",
+      "d": 2,
+      "q": "Atom çekirdeğindeki proton ve nötronları bir arada tutan kuvvet hangisidir?",
+      "s": [
+        "Güçlü nükleer kuvvet",
+        "Kütle çekim kuvveti",
+        "Zayıf nükleer kuvvet",
+        "Sürtünme kuvveti"
+      ],
+      "a": 0,
+      "e": "Güçlü nükleer kuvvet, çekirdekteki parçacıkları çok kısa mesafede bir arada tutar."
+    },
+    {
+      "o": "FİZ.9.2.6",
+      "d": 2,
+      "q": "Bir öğrenci evden 300 m doğuya yürüyor, sonra 400 m kuzeye gidiyor. Öğrencinin yer değiştirmesinin büyüklüğü kaç metredir?",
+      "s": [
+        "500",
+        "700",
+        "100",
+        "350"
+      ],
+      "a": 0,
+      "e": "Yer değiştirme başlangıç ve bitiş noktaları arasındaki en kısa uzaklıktır: √(300² + 400²) = 500 m."
+    },
+    {
+      "o": "FİZ.9.2.6",
+      "d": 2,
+      "q": "Alınan yol ile yer değiştirme arasındaki fark nedir?",
+      "s": [
+        "Yol skaler, yer değiştirme vektörel bir büyüklüktür",
+        "İkisi de vektöreldir",
+        "Yol her zaman yer değiştirmeden küçüktür",
+        "İkisi aynı kavramdır"
+      ],
+      "a": 0,
+      "e": "Alınan yol izlenen yörüngenin uzunluğudur; yer değiştirme ise yönü olan, ilk ve son konum arasındaki farktır."
+    },
+    {
+      "o": "FİZ.9.2.7",
+      "d": 2,
+      "q": "Saatin akrebinin hareketi hangi hareket türüne örnektir?",
+      "s": [
+        "Dönme hareketi",
+        "Öteleme hareketi",
+        "Titreşim hareketi",
+        "Serbest düşme"
+      ],
+      "a": 0,
+      "e": "Akrep bir eksen etrafında dönerek hareket ettiği için dönme hareketi yapar."
+    },
+    {
+      "o": "FİZ.9.2.1",
+      "d": 2,
+      "q": "Doğrusal yolda 120 metre yolu 6 saniyede alan bir aracın ortalama sürati kaç m/s'dir?",
+      "s": [
+        "20",
+        "15",
+        "24",
+        "18"
+      ],
+      "a": 0,
+      "e": "Ortalama sürat = Toplam yol / Zaman = 120 / 6 = 20 m/s."
+    },
+    {
+      "o": "FİZ.9.2.2",
+      "d": 2,
+      "q": "Bir cismin hızının 4 saniyede 8 m/s'den 28 m/s'ye çıkması durumunda ivmesi kaç m/s² olur?",
+      "s": [
+        "5",
+        "4",
+        "7",
+        "6"
+      ],
+      "a": 0,
+      "e": "a = Δv / Δt = (28 − 8) / 4 = 20 / 4 = 5 m/s²."
+    },
+    {
+      "o": "FİZ.9.2.3",
+      "d": 2,
+      "q": "Sürtünmesiz yatay düzlemde 4 kg kütleli cisme 20 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?",
+      "s": [
+        "5",
+        "4",
+        "80",
+        "16"
+      ],
+      "a": 0,
+      "e": "Newton'ın ikinci yasasından F = m·a ⇒ a = 20 / 4 = 5 m/s²."
+    },
+    {
+      "o": "FİZ.9.2.4",
+      "d": 3,
+      "q": "Doğrusal bir pistte A'dan B'ye 50 m gidip tekrar A'ya dönen sporcunun yer değiştirmesi kaç metredir?",
+      "s": [
+        "0",
+        "50",
+        "100",
+        "25"
+      ],
+      "a": 0,
+      "e": "Başlangıç ve bitiş noktası aynı olduğundan yer değiştirme vektörü 0'dır."
+    },
+    {
+      "o": "FİZ.9.2.3",
+      "d": 3,
+      "q": "Sabit hızla hareket eden bir cisme etki eden net kuvvet için hangisi doğrudur?",
+      "s": [
+        "Net kuvvet sıfırdır.",
+        "Net kuvvet sürekli artar.",
+        "Net kuvvet hızla aynı yöndedir.",
+        "Net kuvvet cismin kütlesine eşittir."
+      ],
+      "a": 0,
+      "e": "Eylemsizlik yasasına göre sabit hızla giden cismin ivmesi 0, dolayısıyla net kuvveti 0'dır."
+    }
   ],
   "lise-9-fizik-t3": [
-    {"o": "FİZ.9.3.1", "d": 2, "q": "Ağırlığı 600 N olan bir kişinin ayakkabılarının yere toplam temas alanı 0,03 m² ise yere uyguladığı basınç kaç Pa'dır?", "s": ["20 000", "18", "200", "1 800"], "a": 0, "e": "P = F/A = 600 / 0,03 = 20 000 Pa."},
-    {"o": "FİZ.9.3.2", "d": 2, "q": "Durgun bir sıvının içindeki bir noktada sıvı basıncı aşağıdakilerden hangisine bağlı değildir?", "s": ["Kabın şekline", "Sıvının yoğunluğuna", "Noktanın derinliğine", "Yer çekimi ivmesine"], "a": 0, "e": "Sıvı basıncı P = h · d · g'dir. Kabın şekline ve sıvı miktarına bağlı değildir."},
-    {"o": "FİZ.9.3.4", "d": 2, "q": "Yükseklere çıkıldıkça açık hava basıncı nasıl değişir?", "s": ["Azalır.", "Artar.", "Değişmez.", "Önce artar sonra azalır."], "a": 0, "e": "Yükseldikçe üstteki hava sütunu kısalır ve havanın yoğunluğu azalır; açık hava basıncı düşer."},
-    {"o": "FİZ.9.3.5", "d": 3, "q": "Bir cisme sıvı içinde etki eden kaldırma kuvveti aşağıdakilerden hangisine bağlıdır?", "s": ["Batan kısmın hacmine ve sıvının yoğunluğuna", "Cismin rengine", "Kabın şekline", "Cismin sıcaklığına"], "a": 0, "e": "Arşimet ilkesine göre Fk = V_batan · d_sıvı · g'dir."},
-    {"o": "FİZ.9.3.7", "d": 3, "q": "Bir boruda akan suyun geçtiği kesit daraldığında suyun sürati ve basıncı nasıl değişir?", "s": ["Sürat artar, basınç azalır.", "Sürat azalır, basınç artar.", "İkisi de artar.", "İkisi de değişmez."], "a": 0, "e": "Süreklilik denklemine göre kesit daralınca sürat artar; Bernoulli ilkesine göre sürati artan akışkanın basıncı azalır."},
-    {"o": "FİZ.9.3.1", "d": 2, "q": "Katılarda basınç ile ilgili hangisi doğrudur?", "s": ["Aynı kuvvet daha küçük yüzeye uygulanırsa basınç artar", "Basınç yüzey alanından bağımsızdır", "Yüzey büyüdükçe basınç artar", "Basınç yalnızca sıvılarda oluşur"], "a": 0, "e": "Basınç, kuvvetin yüzey alanına bölümüdür; alan küçüldükçe basınç artar."},
-    {"o": "FİZ.9.3.1", "d": 2, "q": "Kar ayakkabılarının geniş tabanlı yapılmasının nedeni nedir?", "s": ["Basıncı azaltarak karda batmayı önlemek", "Basıncı artırmak", "Ağırlığı azaltmak", "Sürtünmeyi tamamen ortadan kaldırmak"], "a": 0, "e": "Geniş taban ağırlığı büyük bir yüzeye dağıtır, basıncı azaltır ve kişinin kara gömülmesini önler."},
-    {"o": "FİZ.9.3.2", "d": 3, "q": "Özkütlesi 1000 kg/m³ olan suyun 5 m derinliğindeki bir noktada sıvı basıncı kaç Pa'dır? (g = 10 m/s²)", "s": ["50 000", "5 000", "500", "500 000"], "a": 0, "e": "Sıvı basıncı P = h · d · g = 5 · 1000 · 10 = 50 000 Pa olur."},
-    {"o": "FİZ.9.3.2", "d": 2, "q": "Barajların alt kısımlarının üst kısımlarından daha kalın yapılmasının nedeni nedir?", "s": ["Derinlik arttıkça sıvı basıncının artması", "Suyun üst kısımda daha ağır olması", "Açık hava basıncının alt kısımda fazla olması", "Suyun alt kısımda donması"], "a": 0, "e": "Sıvı basıncı derinlikle arttığından barajın alt kısmı daha büyük basınca dayanmak zorundadır."},
-    {"o": "FİZ.9.3.3", "d": 2, "q": "Hidrolik fren ve kriko sistemleri hangi prensibe dayanır?", "s": ["Pascal prensibi", "Arşimet prensibi", "Bernoulli ilkesi", "Newton'un çekim yasası"], "a": 0, "e": "Pascal prensibine göre kapalı kaptaki sıvıya uygulanan basınç her yöne aynen iletilir."},
-    {"o": "FİZ.9.3.4", "d": 2, "q": "Açık hava basıncını ilk kez ölçen bilim insanı kimdir?", "s": ["Torricelli", "Pascal", "Arşimet", "Newton"], "a": 0, "e": "Torricelli, cıvalı borularla yaptığı deneyle açık hava basıncını ilk kez ölçmüştür."},
-    {"o": "FİZ.9.3.4", "d": 3, "q": "Yüksek dağlarda suyun 100 °C'den daha düşük sıcaklıkta kaynamasının nedeni nedir?", "s": ["Açık hava basıncının daha düşük olması", "Suyun daha saf olması", "Havanın daha soğuk olması", "Yer çekiminin daha fazla olması"], "a": 0, "e": "Yükseklere çıkıldıkça açık hava basıncı azalır; basınç azaldıkça kaynama noktası da düşer."},
-    {"o": "FİZ.9.3.5", "d": 3, "q": "Bir cisim suya bırakıldığında yüzüyorsa cisme etki eden kaldırma kuvveti için hangisi doğrudur?", "s": ["Cismin ağırlığına eşittir", "Cismin ağırlığından büyüktür", "Sıfırdır", "Cismin ağırlığının iki katıdır"], "a": 0, "e": "Yüzen cisim dengededir; bu durumda kaldırma kuvveti cismin ağırlığına eşittir."},
-    {"o": "FİZ.9.3.6", "d": 3, "q": "Hacmi 0,002 m³ olan bir cisim tamamen suya batırılıyor. Cisme etki eden kaldırma kuvveti kaç N'dur? (d_su = 1000 kg/m³, g = 10 m/s²)", "s": ["20", "2", "200", "0,2"], "a": 0, "e": "Kaldırma kuvveti F = V · d · g = 0,002 · 1000 · 10 = 20 N olur."},
-    {"o": "FİZ.9.3.7", "d": 3, "q": "Uçak kanatlarının üst yüzeyi kavisli yapılır. Bu tasarım hangi ilkeye dayanarak kaldırma kuvveti oluşturur?", "s": ["Akışkanın hızlandığı yerde basıncın azalması (Bernoulli)", "Pascal prensibi", "Arşimet prensibi", "Isıl genleşme"], "a": 0, "e": "Kanadın üstünden geçen hava daha hızlı akar ve basınç düşer; alttaki yüksek basınç kanadı yukarı iter."}
+    {
+      "o": "FİZ.9.3.1",
+      "d": 2,
+      "q": "Ağırlığı 600 N olan bir kişinin ayakkabılarının yere toplam temas alanı 0,03 m² ise yere uyguladığı basınç kaç Pa'dır?",
+      "s": [
+        "20 000",
+        "18",
+        "200",
+        "1 800"
+      ],
+      "a": 0,
+      "e": "P = F/A = 600 / 0,03 = 20 000 Pa."
+    },
+    {
+      "o": "FİZ.9.3.2",
+      "d": 2,
+      "q": "Durgun bir sıvının içindeki bir noktada sıvı basıncı aşağıdakilerden hangisine bağlı değildir?",
+      "s": [
+        "Kabın şekline",
+        "Sıvının yoğunluğuna",
+        "Noktanın derinliğine",
+        "Yer çekimi ivmesine"
+      ],
+      "a": 0,
+      "e": "Sıvı basıncı P = h · d · g'dir. Kabın şekline ve sıvı miktarına bağlı değildir."
+    },
+    {
+      "o": "FİZ.9.3.4",
+      "d": 2,
+      "q": "Yükseklere çıkıldıkça açık hava basıncı nasıl değişir?",
+      "s": [
+        "Azalır.",
+        "Artar.",
+        "Değişmez.",
+        "Önce artar sonra azalır."
+      ],
+      "a": 0,
+      "e": "Yükseldikçe üstteki hava sütunu kısalır ve havanın yoğunluğu azalır; açık hava basıncı düşer."
+    },
+    {
+      "o": "FİZ.9.3.5",
+      "d": 3,
+      "q": "Bir cisme sıvı içinde etki eden kaldırma kuvveti aşağıdakilerden hangisine bağlıdır?",
+      "s": [
+        "Batan kısmın hacmine ve sıvının yoğunluğuna",
+        "Cismin rengine",
+        "Kabın şekline",
+        "Cismin sıcaklığına"
+      ],
+      "a": 0,
+      "e": "Arşimet ilkesine göre Fk = V_batan · d_sıvı · g'dir."
+    },
+    {
+      "o": "FİZ.9.3.7",
+      "d": 3,
+      "q": "Bir boruda akan suyun geçtiği kesit daraldığında suyun sürati ve basıncı nasıl değişir?",
+      "s": [
+        "Sürat artar, basınç azalır.",
+        "Sürat azalır, basınç artar.",
+        "İkisi de artar.",
+        "İkisi de değişmez."
+      ],
+      "a": 0,
+      "e": "Süreklilik denklemine göre kesit daralınca sürat artar; Bernoulli ilkesine göre sürati artan akışkanın basıncı azalır."
+    },
+    {
+      "o": "FİZ.9.3.1",
+      "d": 2,
+      "q": "Katılarda basınç ile ilgili hangisi doğrudur?",
+      "s": [
+        "Aynı kuvvet daha küçük yüzeye uygulanırsa basınç artar",
+        "Basınç yüzey alanından bağımsızdır",
+        "Yüzey büyüdükçe basınç artar",
+        "Basınç yalnızca sıvılarda oluşur"
+      ],
+      "a": 0,
+      "e": "Basınç, kuvvetin yüzey alanına bölümüdür; alan küçüldükçe basınç artar."
+    },
+    {
+      "o": "FİZ.9.3.1",
+      "d": 2,
+      "q": "Kar ayakkabılarının geniş tabanlı yapılmasının nedeni nedir?",
+      "s": [
+        "Basıncı azaltarak karda batmayı önlemek",
+        "Basıncı artırmak",
+        "Ağırlığı azaltmak",
+        "Sürtünmeyi tamamen ortadan kaldırmak"
+      ],
+      "a": 0,
+      "e": "Geniş taban ağırlığı büyük bir yüzeye dağıtır, basıncı azaltır ve kişinin kara gömülmesini önler."
+    },
+    {
+      "o": "FİZ.9.3.2",
+      "d": 3,
+      "q": "Özkütlesi 1000 kg/m³ olan suyun 5 m derinliğindeki bir noktada sıvı basıncı kaç Pa'dır? (g = 10 m/s²)",
+      "s": [
+        "50 000",
+        "5 000",
+        "500",
+        "500 000"
+      ],
+      "a": 0,
+      "e": "Sıvı basıncı P = h · d · g = 5 · 1000 · 10 = 50 000 Pa olur."
+    },
+    {
+      "o": "FİZ.9.3.2",
+      "d": 2,
+      "q": "Barajların alt kısımlarının üst kısımlarından daha kalın yapılmasının nedeni nedir?",
+      "s": [
+        "Derinlik arttıkça sıvı basıncının artması",
+        "Suyun üst kısımda daha ağır olması",
+        "Açık hava basıncının alt kısımda fazla olması",
+        "Suyun alt kısımda donması"
+      ],
+      "a": 0,
+      "e": "Sıvı basıncı derinlikle arttığından barajın alt kısmı daha büyük basınca dayanmak zorundadır."
+    },
+    {
+      "o": "FİZ.9.3.3",
+      "d": 2,
+      "q": "Hidrolik fren ve kriko sistemleri hangi prensibe dayanır?",
+      "s": [
+        "Pascal prensibi",
+        "Arşimet prensibi",
+        "Bernoulli ilkesi",
+        "Newton'un çekim yasası"
+      ],
+      "a": 0,
+      "e": "Pascal prensibine göre kapalı kaptaki sıvıya uygulanan basınç her yöne aynen iletilir."
+    },
+    {
+      "o": "FİZ.9.3.4",
+      "d": 2,
+      "q": "Açık hava basıncını ilk kez ölçen bilim insanı kimdir?",
+      "s": [
+        "Torricelli",
+        "Pascal",
+        "Arşimet",
+        "Newton"
+      ],
+      "a": 0,
+      "e": "Torricelli, cıvalı borularla yaptığı deneyle açık hava basıncını ilk kez ölçmüştür."
+    },
+    {
+      "o": "FİZ.9.3.4",
+      "d": 3,
+      "q": "Yüksek dağlarda suyun 100 °C'den daha düşük sıcaklıkta kaynamasının nedeni nedir?",
+      "s": [
+        "Açık hava basıncının daha düşük olması",
+        "Suyun daha saf olması",
+        "Havanın daha soğuk olması",
+        "Yer çekiminin daha fazla olması"
+      ],
+      "a": 0,
+      "e": "Yükseklere çıkıldıkça açık hava basıncı azalır; basınç azaldıkça kaynama noktası da düşer."
+    },
+    {
+      "o": "FİZ.9.3.5",
+      "d": 3,
+      "q": "Bir cisim suya bırakıldığında yüzüyorsa cisme etki eden kaldırma kuvveti için hangisi doğrudur?",
+      "s": [
+        "Cismin ağırlığına eşittir",
+        "Cismin ağırlığından büyüktür",
+        "Sıfırdır",
+        "Cismin ağırlığının iki katıdır"
+      ],
+      "a": 0,
+      "e": "Yüzen cisim dengededir; bu durumda kaldırma kuvveti cismin ağırlığına eşittir."
+    },
+    {
+      "o": "FİZ.9.3.6",
+      "d": 3,
+      "q": "Hacmi 0,002 m³ olan bir cisim tamamen suya batırılıyor. Cisme etki eden kaldırma kuvveti kaç N'dur? (d_su = 1000 kg/m³, g = 10 m/s²)",
+      "s": [
+        "20",
+        "2",
+        "200",
+        "0,2"
+      ],
+      "a": 0,
+      "e": "Kaldırma kuvveti F = V · d · g = 0,002 · 1000 · 10 = 20 N olur."
+    },
+    {
+      "o": "FİZ.9.3.7",
+      "d": 3,
+      "q": "Uçak kanatlarının üst yüzeyi kavisli yapılır. Bu tasarım hangi ilkeye dayanarak kaldırma kuvveti oluşturur?",
+      "s": [
+        "Akışkanın hızlandığı yerde basıncın azalması (Bernoulli)",
+        "Pascal prensibi",
+        "Arşimet prensibi",
+        "Isıl genleşme"
+      ],
+      "a": 0,
+      "e": "Kanadın üstünden geçen hava daha hızlı akar ve basınç düşer; alttaki yüksek basınç kanadı yukarı iter."
+    },
+    {
+      "o": "FİZ.9.3.1",
+      "d": 2,
+      "q": "Taban alanı 2 m² olan bir yüzeye dik olarak 600 N kuvvet uygulanırsa basınç kaç Pascal olur?",
+      "s": [
+        "300",
+        "1200",
+        "150",
+        "600"
+      ],
+      "a": 0,
+      "e": "Basınç P = F / A = 600 / 2 = 300 Pa."
+    },
+    {
+      "o": "FİZ.9.3.2",
+      "d": 2,
+      "q": "Durgun bir sıvının kap tabanına yaptığı basınç aşağıdakilerden hangisine bağlı DEĞİLDİR?",
+      "s": [
+        "Kabın şekline",
+        "Sıvının derinliğine (h)",
+        "Sıvının özkütlesine (d)",
+        "Yer çekimi ivmesine (g)"
+      ],
+      "a": 0,
+      "e": "Sıvı basıncı P = h·d·g formülüyle hesaplanır; kabın şekline veya sıvı miktarına bağlı değildir."
+    },
+    {
+      "o": "FİZ.9.3.3",
+      "d": 3,
+      "q": "Bernoulli ilkesine göre bir akışkanın kesit alanı daraldığında hızı ve basıncı nasıl değişir?",
+      "s": [
+        "Hızı artar, basıncı azalır.",
+        "Hızı azalır, basıncı artar.",
+        "İkisi de artar.",
+        "İkisi de azalır."
+      ],
+      "a": 0,
+      "e": "Akışkanın daraldığı yerde hızı artar; hızın arttığı yerde akışkan basıncı düşer."
+    },
+    {
+      "o": "FİZ.9.3.4",
+      "d": 2,
+      "q": "Bir sıvıda yüzen cismin özkütlesi (d_c) ile sıvının özkütlesi (d_s) arasındaki ilişki nasıldır?",
+      "s": [
+        "d_c < d_s",
+        "d_c > d_s",
+        "d_c = 2·d_s",
+        "d_s = 0"
+      ],
+      "a": 0,
+      "e": "Özkütlesi sıvıdan küçük olan cisimler sıvı yüzeyinde yüzer."
+    },
+    {
+      "o": "FİZ.9.3.2",
+      "d": 3,
+      "q": "Açık hava basıncını deniz seviyesinde cıva sütunuyla 76 cmHg olarak ölçen bilim insanı kimdir?",
+      "s": [
+        "Torricelli",
+        "Pascal",
+        "Arşimet",
+        "Newton"
+      ],
+      "a": 0,
+      "e": "Evangelista Torricelli barometre deneyiyle 1 atm açık hava basıncını 76 cmHg ölçmüştür."
+    }
   ],
   "lise-9-fizik-t4": [
-    {"o": "FİZ.9.4.2", "d": 2, "q": "Öz ısısı 4 J/g·°C olan 50 g suyun sıcaklığını 10 °C artırmak için kaç J ısı gerekir?", "s": ["2 000", "200", "500", "20 000"], "a": 0, "e": "Q = m · c · ΔT = 50 · 4 · 10 = 2 000 J."},
-    {"o": "FİZ.9.4.1", "d": 2, "q": "Isı ve sıcaklık için hangisi doğrudur?", "s": ["Isı bir enerji türüdür, sıcaklık ise taneciklerin ortalama kinetik enerjisinin göstergesidir.", "Isı ve sıcaklık aynı kavramdır.", "Sıcaklık joule ile ölçülür.", "Isı termometreyle ölçülür."], "a": 0, "e": "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir (J). Sıcaklık ise termometreyle ölçülen ve taneciklerin ortalama hareket enerjisini gösteren büyüklüktür (°C, K)."},
-    {"o": "FİZ.9.4.3", "d": 3, "q": "Saf bir madde erirken sıcaklığı için hangisi doğrudur?", "s": ["Hâl değişimi süresince sabit kalır.", "Sürekli artar.", "Sürekli azalır.", "Önce azalır sonra artar."], "a": 0, "e": "Hâl değişimi sırasında alınan ısı tanecikler arası bağları koparmak için kullanılır; sıcaklık sabit kalır."},
-    {"o": "FİZ.9.4.5", "d": 2, "q": "Güneş'ten Dünya'ya ısı hangi yolla ulaşır?", "s": ["Işıma", "İletim", "Konveksiyon", "Buharlaşma"], "a": 0, "e": "Uzay boşluğunda madde olmadığı için iletim ve konveksiyon olamaz. Isı elektromanyetik dalgalarla, yani ışımayla aktarılır."},
-    {"o": "FİZ.9.4.4", "d": 3, "q": "Farklı sıcaklıktaki iki cisim yalıtılmış bir ortamda temas ettirilirse ne olur?", "s": ["Sıcak cisim ısı verir, soğuk cisim ısı alır; sıcaklıklar eşitlenince ısı akışı durur.", "Soğuk cisimden sıcak cisme ısı geçer.", "İki cismin sıcaklığı da artar.", "Isı akışı hiç olmaz."], "a": 0, "e": "Isı kendiliğinden sıcaktan soğuğa akar; ısıl dengeye ulaşıldığında net ısı akışı sona erer."},
-    {"o": "FİZ.9.4.1", "d": 2, "q": "Bir maddenin taneciklerinin kinetik ve potansiyel enerjilerinin toplamına ne ad verilir?", "s": ["İç enerji", "Isı", "Sıcaklık", "Mekanik enerji"], "a": 0, "e": "Maddeyi oluşturan taneciklerin sahip olduğu toplam enerjiye iç enerji denir."},
-    {"o": "FİZ.9.4.2", "d": 2, "q": "Q = m · c · ΔT bağıntısında c neyi gösterir?", "s": ["Öz ısı", "Isı sığası", "Kütle", "Sıcaklık"], "a": 0, "e": "c, maddenin 1 gramının sıcaklığını 1 °C artırmak için gereken ısı miktarı olan öz ısıdır."},
-    {"o": "FİZ.9.4.2", "d": 3, "q": "Kütlesi 200 g, öz ısısı 0,5 cal/g·°C olan bir maddenin sıcaklığını 20 °C'den 60 °C'ye çıkarmak için kaç cal ısı gerekir?", "s": ["4000", "2000", "8000", "6000"], "a": 0, "e": "Q = m · c · ΔT = 200 · 0,5 · 40 = 4000 cal olur."},
-    {"o": "FİZ.9.4.2", "d": 3, "q": "Eşit kütleli su ve demir aynı ısıyı alırsa hangisinin sıcaklığı daha çok artar?", "s": ["Demirin, çünkü öz ısısı daha küçüktür", "Suyun, çünkü öz ısısı daha büyüktür", "İkisi eşit artar", "Hiçbirinin sıcaklığı değişmez"], "a": 0, "e": "ΔT = Q/(m · c) olduğundan öz ısısı küçük olan demirin sıcaklığı daha çok artar."},
-    {"o": "FİZ.9.4.3", "d": 2, "q": "Erime ısısı 80 cal/g olan 50 g buzun 0 °C'de tamamen erimesi için kaç cal ısı gerekir?", "s": ["4000", "130", "1600", "400"], "a": 0, "e": "Hâl değişimi için gereken ısı Q = m · L = 50 · 80 = 4000 cal olur."},
-    {"o": "FİZ.9.4.3", "d": 2, "q": "Saf bir madde kaynarken aldığı ısı ne için kullanılır?", "s": ["Tanecikler arası bağları koparıp hâl değiştirmek için", "Sıcaklığını artırmak için", "Kütlesini artırmak için", "Öz ısısını değiştirmek için"], "a": 0, "e": "Hâl değişimi sırasında alınan ısı tanecikler arası bağları zayıflatmak için kullanılır; sıcaklık sabit kalır."},
-    {"o": "FİZ.9.4.4", "d": 2, "q": "Isıl denge sağlandığında birbirine temas eden cisimler için hangisi doğrudur?", "s": ["Sıcaklıkları eşittir", "İç enerjileri eşittir", "Kütleleri eşittir", "Öz ısıları eşittir"], "a": 0, "e": "Isı alışverişi sıcaklıklar eşitlenince durur; ısıl dengede cisimlerin sıcaklıkları eşittir."},
-    {"o": "FİZ.9.4.5", "d": 2, "q": "Kaynayan suyun tencerede alttan yukarı doğru dolaşarak ısınması hangi ısı aktarım yoluyla olur?", "s": ["Konveksiyon (taşınım)", "İletim", "Işıma", "Yalıtım"], "a": 0, "e": "Akışkanlarda ısınan kısmın yükselip soğuk kısmın alçalmasıyla oluşan aktarıma konveksiyon denir."},
-    {"o": "FİZ.9.4.5", "d": 2, "q": "Metal bir kaşığın sıcak çaya batırılan ucundan diğer ucuna ısının ulaşması hangi yolla olur?", "s": ["İletim", "Konveksiyon", "Işıma", "Buharlaşma"], "a": 0, "e": "Katılarda ısı tanecikten taneciğe aktarılarak iletilir; buna iletim denir."},
-    {"o": "FİZ.9.4.6", "d": 3, "q": "Katı bir çubukta ısı iletim hızını artıran durum hangisidir?", "s": ["Çubuğun kesit alanının artması", "Çubuğun boyunun uzaması", "Uçlar arasındaki sıcaklık farkının azalması", "Çubuğun yalıtkan bir maddeden yapılması"], "a": 0, "e": "Isı iletim hızı kesit alanı ve sıcaklık farkıyla artar, çubuğun uzunluğu arttıkça azalır."}
+    {
+      "o": "FİZ.9.4.2",
+      "d": 2,
+      "q": "Öz ısısı 4 J/g·°C olan 50 g suyun sıcaklığını 10 °C artırmak için kaç J ısı gerekir?",
+      "s": [
+        "2 000",
+        "200",
+        "500",
+        "20 000"
+      ],
+      "a": 0,
+      "e": "Q = m · c · ΔT = 50 · 4 · 10 = 2 000 J."
+    },
+    {
+      "o": "FİZ.9.4.1",
+      "d": 2,
+      "q": "Isı ve sıcaklık için hangisi doğrudur?",
+      "s": [
+        "Isı bir enerji türüdür, sıcaklık ise taneciklerin ortalama kinetik enerjisinin göstergesidir.",
+        "Isı ve sıcaklık aynı kavramdır.",
+        "Sıcaklık joule ile ölçülür.",
+        "Isı termometreyle ölçülür."
+      ],
+      "a": 0,
+      "e": "Isı, sıcaklık farkı nedeniyle aktarılan enerjidir (J). Sıcaklık ise termometreyle ölçülen ve taneciklerin ortalama hareket enerjisini gösteren büyüklüktür (°C, K)."
+    },
+    {
+      "o": "FİZ.9.4.3",
+      "d": 3,
+      "q": "Saf bir madde erirken sıcaklığı için hangisi doğrudur?",
+      "s": [
+        "Hâl değişimi süresince sabit kalır.",
+        "Sürekli artar.",
+        "Sürekli azalır.",
+        "Önce azalır sonra artar."
+      ],
+      "a": 0,
+      "e": "Hâl değişimi sırasında alınan ısı tanecikler arası bağları koparmak için kullanılır; sıcaklık sabit kalır."
+    },
+    {
+      "o": "FİZ.9.4.5",
+      "d": 2,
+      "q": "Güneş'ten Dünya'ya ısı hangi yolla ulaşır?",
+      "s": [
+        "Işıma",
+        "İletim",
+        "Konveksiyon",
+        "Buharlaşma"
+      ],
+      "a": 0,
+      "e": "Uzay boşluğunda madde olmadığı için iletim ve konveksiyon olamaz. Isı elektromanyetik dalgalarla, yani ışımayla aktarılır."
+    },
+    {
+      "o": "FİZ.9.4.4",
+      "d": 3,
+      "q": "Farklı sıcaklıktaki iki cisim yalıtılmış bir ortamda temas ettirilirse ne olur?",
+      "s": [
+        "Sıcak cisim ısı verir, soğuk cisim ısı alır; sıcaklıklar eşitlenince ısı akışı durur.",
+        "Soğuk cisimden sıcak cisme ısı geçer.",
+        "İki cismin sıcaklığı da artar.",
+        "Isı akışı hiç olmaz."
+      ],
+      "a": 0,
+      "e": "Isı kendiliğinden sıcaktan soğuğa akar; ısıl dengeye ulaşıldığında net ısı akışı sona erer."
+    },
+    {
+      "o": "FİZ.9.4.1",
+      "d": 2,
+      "q": "Bir maddenin taneciklerinin kinetik ve potansiyel enerjilerinin toplamına ne ad verilir?",
+      "s": [
+        "İç enerji",
+        "Isı",
+        "Sıcaklık",
+        "Mekanik enerji"
+      ],
+      "a": 0,
+      "e": "Maddeyi oluşturan taneciklerin sahip olduğu toplam enerjiye iç enerji denir."
+    },
+    {
+      "o": "FİZ.9.4.2",
+      "d": 2,
+      "q": "Q = m · c · ΔT bağıntısında c neyi gösterir?",
+      "s": [
+        "Öz ısı",
+        "Isı sığası",
+        "Kütle",
+        "Sıcaklık"
+      ],
+      "a": 0,
+      "e": "c, maddenin 1 gramının sıcaklığını 1 °C artırmak için gereken ısı miktarı olan öz ısıdır."
+    },
+    {
+      "o": "FİZ.9.4.2",
+      "d": 3,
+      "q": "Kütlesi 200 g, öz ısısı 0,5 cal/g·°C olan bir maddenin sıcaklığını 20 °C'den 60 °C'ye çıkarmak için kaç cal ısı gerekir?",
+      "s": [
+        "4000",
+        "2000",
+        "8000",
+        "6000"
+      ],
+      "a": 0,
+      "e": "Q = m · c · ΔT = 200 · 0,5 · 40 = 4000 cal olur."
+    },
+    {
+      "o": "FİZ.9.4.2",
+      "d": 3,
+      "q": "Eşit kütleli su ve demir aynı ısıyı alırsa hangisinin sıcaklığı daha çok artar?",
+      "s": [
+        "Demirin, çünkü öz ısısı daha küçüktür",
+        "Suyun, çünkü öz ısısı daha büyüktür",
+        "İkisi eşit artar",
+        "Hiçbirinin sıcaklığı değişmez"
+      ],
+      "a": 0,
+      "e": "ΔT = Q/(m · c) olduğundan öz ısısı küçük olan demirin sıcaklığı daha çok artar."
+    },
+    {
+      "o": "FİZ.9.4.3",
+      "d": 2,
+      "q": "Erime ısısı 80 cal/g olan 50 g buzun 0 °C'de tamamen erimesi için kaç cal ısı gerekir?",
+      "s": [
+        "4000",
+        "130",
+        "1600",
+        "400"
+      ],
+      "a": 0,
+      "e": "Hâl değişimi için gereken ısı Q = m · L = 50 · 80 = 4000 cal olur."
+    },
+    {
+      "o": "FİZ.9.4.3",
+      "d": 2,
+      "q": "Saf bir madde kaynarken aldığı ısı ne için kullanılır?",
+      "s": [
+        "Tanecikler arası bağları koparıp hâl değiştirmek için",
+        "Sıcaklığını artırmak için",
+        "Kütlesini artırmak için",
+        "Öz ısısını değiştirmek için"
+      ],
+      "a": 0,
+      "e": "Hâl değişimi sırasında alınan ısı tanecikler arası bağları zayıflatmak için kullanılır; sıcaklık sabit kalır."
+    },
+    {
+      "o": "FİZ.9.4.4",
+      "d": 2,
+      "q": "Isıl denge sağlandığında birbirine temas eden cisimler için hangisi doğrudur?",
+      "s": [
+        "Sıcaklıkları eşittir",
+        "İç enerjileri eşittir",
+        "Kütleleri eşittir",
+        "Öz ısıları eşittir"
+      ],
+      "a": 0,
+      "e": "Isı alışverişi sıcaklıklar eşitlenince durur; ısıl dengede cisimlerin sıcaklıkları eşittir."
+    },
+    {
+      "o": "FİZ.9.4.5",
+      "d": 2,
+      "q": "Kaynayan suyun tencerede alttan yukarı doğru dolaşarak ısınması hangi ısı aktarım yoluyla olur?",
+      "s": [
+        "Konveksiyon (taşınım)",
+        "İletim",
+        "Işıma",
+        "Yalıtım"
+      ],
+      "a": 0,
+      "e": "Akışkanlarda ısınan kısmın yükselip soğuk kısmın alçalmasıyla oluşan aktarıma konveksiyon denir."
+    },
+    {
+      "o": "FİZ.9.4.5",
+      "d": 2,
+      "q": "Metal bir kaşığın sıcak çaya batırılan ucundan diğer ucuna ısının ulaşması hangi yolla olur?",
+      "s": [
+        "İletim",
+        "Konveksiyon",
+        "Işıma",
+        "Buharlaşma"
+      ],
+      "a": 0,
+      "e": "Katılarda ısı tanecikten taneciğe aktarılarak iletilir; buna iletim denir."
+    },
+    {
+      "o": "FİZ.9.4.6",
+      "d": 3,
+      "q": "Katı bir çubukta ısı iletim hızını artıran durum hangisidir?",
+      "s": [
+        "Çubuğun kesit alanının artması",
+        "Çubuğun boyunun uzaması",
+        "Uçlar arasındaki sıcaklık farkının azalması",
+        "Çubuğun yalıtkan bir maddeden yapılması"
+      ],
+      "a": 0,
+      "e": "Isı iletim hızı kesit alanı ve sıcaklık farkıyla artar, çubuğun uzunluğu arttıkça azalır."
+    },
+    {
+      "o": "FİZ.9.4.1",
+      "d": 2,
+      "q": "50°C sıcaklığındaki bir maddenin Kelvin (K) cinsinden sıcaklığı kaçtır?",
+      "s": [
+        "323 K",
+        "223 K",
+        "273 K",
+        "350 K"
+      ],
+      "a": 0,
+      "e": "T(K) = t(°C) + 273 = 50 + 273 = 323 K."
+    },
+    {
+      "o": "FİZ.9.4.2",
+      "d": 2,
+      "q": "Isının boşlukta (örneğin Güneş'ten Dünya'ya) yayılma yolu aşağıdakilerden hangisidir?",
+      "s": [
+        "Işıma (radyasyon)",
+        "İletim",
+        "Konveksiyon",
+        "Buharlaşma"
+      ],
+      "a": 0,
+      "e": "İletim ve konveksiyon maddesel ortam gerektirir; ışıma boşlukta da yayılır."
+    },
+    {
+      "o": "FİZ.9.4.3",
+      "d": 3,
+      "q": "Kütlesi 2 kg, özısısı 4200 J/(kg·°C) olan suyun sıcaklığını 10°C artırmak için kaç Joule ısı gerekir?",
+      "s": [
+        "84.000 J",
+        "42.000 J",
+        "21.000 J",
+        "8.400 J"
+      ],
+      "a": 0,
+      "e": "Q = m·c·ΔT = 2 · 4200 · 10 = 84.000 J."
+    },
+    {
+      "o": "FİZ.9.4.4",
+      "d": 2,
+      "q": "Isıl dengedeki iki maddenin kesinlikle eşit olan özelliği hangisidir?",
+      "s": [
+        "Sıcaklıkları",
+        "Kütleleri",
+        "Özısıları",
+        "İç enerjileri"
+      ],
+      "a": 0,
+      "e": "Isı alışverişi sıcaklıklar eşitlenene kadar sürer; ısıl dengede sıcaklıklar eşittir."
+    },
+    {
+      "o": "FİZ.9.4.2",
+      "d": 2,
+      "q": "Binalarda mantolama (ısı yalıtımı) yapılmasının temel amacı nedir?",
+      "s": [
+        "Isı transferini azaltarak enerji tasarrufu sağlamak",
+        "Binanın kütlesini artırmak",
+        "Işık yansımasını azaltmak",
+        "Elektrik üretmek"
+      ],
+      "a": 0,
+      "e": "Isı iletim katsayısı düşük malzemelerle kışın ısı kaybı, yazın ısı kazancı azaltılır."
+    }
   ],
   "lise-10-fizik-t1": [
-    {"o": "FİZ.10.1.1", "d": 2, "q": "Sabit 20 m/s hızla giden bir araç 3 dakikada kaç metre yol alır?", "s": ["3 600", "60", "1 200", "6 000"], "a": 0, "e": "3 dakika = 180 s. x = v · t = 20 · 180 = 3 600 m."},
-    {"o": "FİZ.10.1.2", "d": 2, "q": "Durgun hâlden harekete geçen bir araç 5 saniyede 25 m/s hıza ulaşıyor. Aracın ivmesi kaç m/s²'dir?", "s": ["5", "125", "20", "0,2"], "a": 0, "e": "a = Δv/Δt = 25/5 = 5 m/s²."},
-    {"o": "FİZ.10.1.3", "d": 3, "q": "Durgun hâlden 2 m/s² sabit ivmeyle hızlanan bir cisim 6 saniyede kaç metre yol alır?", "s": ["36", "12", "72", "24"], "a": 0, "e": "x = (1/2) · a · t² = (1/2) · 2 · 36 = 36 m."},
-    {"o": "FİZ.10.1.3", "d": 3, "q": "Hız-zaman grafiğinin altında kalan alan neyi verir?", "s": ["Yer değiştirmeyi", "İvmeyi", "Kuvveti", "Kütleyi"], "a": 0, "e": "Hız-zaman grafiğinde alan yer değiştirmeyi, eğim ise ivmeyi verir."},
-    {"o": "FİZ.10.1.1", "d": 2, "q": "Konum-zaman grafiği eğimi sabit ve pozitif olan bir doğru olan cisim nasıl bir hareket yapmaktadır?", "s": ["Sabit hızlı hareket", "Hızlanan hareket", "Yavaşlayan hareket", "Durgun"], "a": 0, "e": "Konum-zaman grafiğinin eğimi hızı verir. Eğim sabitse hız da sabittir."},
-    {"o": "FİZ.10.1.1", "d": 2, "q": "Sabit hızla hareket eden bir cismin ivmesi kaçtır?", "s": ["0", "Hızına eşittir", "Sürekli artar", "1 m/s²"], "a": 0, "e": "İvme hızdaki değişim oranıdır; hız değişmediği için ivme sıfırdır."},
-    {"o": "FİZ.10.1.1", "d": 2, "q": "72 km/h sabit hızla giden bir araç 10 saniyede kaç metre yol alır?", "s": ["200", "720", "72", "20"], "a": 0, "e": "72 km/h = 20 m/s olur; 20 · 10 = 200 m yol alır."},
-    {"o": "FİZ.10.1.1", "d": 3, "q": "Sabit hızlı hareket yapan bir cismin konum-zaman grafiği nasıldır?", "s": ["Eğimi sabit olan bir doğru", "Zaman eksenine paralel bir doğru", "Parabol", "Orijinden geçen bir çember"], "a": 0, "e": "Sabit hızlı harekette konum zamanla düzgün değişir; grafik eğimi hıza eşit olan bir doğrudur."},
-    {"o": "FİZ.10.1.2", "d": 2, "q": "Hızı 4 saniyede 10 m/s'den 30 m/s'ye çıkan bir aracın ortalama ivmesi kaç m/s²'dir?", "s": ["5", "10", "20", "2,5"], "a": 0, "e": "İvme = Δv/Δt = (30 − 10)/4 = 5 m/s² olur."},
-    {"o": "FİZ.10.1.2", "d": 3, "q": "Hızı 25 m/s olan bir araç fren yapıp 5 saniyede duruyor. Aracın ivmesi kaç m/s²'dir?", "s": ["−5", "5", "−25", "125"], "a": 0, "e": "a = (0 − 25)/5 = −5 m/s² olur; negatif işaret aracın yavaşladığını gösterir."},
-    {"o": "FİZ.10.1.3", "d": 3, "q": "Durgun hâlden 4 m/s² sabit ivmeyle hızlanan bir cismin 5. saniyedeki hızı kaç m/s'dir?", "s": ["20", "9", "25", "100"], "a": 0, "e": "v = v₀ + a · t = 0 + 4 · 5 = 20 m/s olur."},
-    {"o": "FİZ.10.1.3", "d": 3, "q": "10 m/s hızla giden bir araç 2 m/s² ivmeyle 4 saniye hızlanıyor. Bu sürede kaç metre yol alır?", "s": ["56", "40", "16", "72"], "a": 0, "e": "x = v₀ · t + (1/2) · a · t² = 10 · 4 + (1/2) · 2 · 16 = 40 + 16 = 56 m."},
-    {"o": "FİZ.10.1.3", "d": 2, "q": "İvme-zaman grafiğinin altında kalan alan neyi verir?", "s": ["Hız değişimini", "Alınan yolu", "Konumu", "Kuvveti"], "a": 0, "e": "İvme ile zamanın çarpımı hız değişimini verir; grafik altındaki alan bu değeri gösterir."},
-    {"o": "FİZ.10.1.3", "d": 3, "q": "Hız-zaman grafiği, zaman eksenine paralel bir doğru olan cisim nasıl hareket eder?", "s": ["Sabit hızla", "Sabit ivmeyle hızlanarak", "Yavaşlayarak", "Durarak"], "a": 0, "e": "Hız zamanla değişmiyorsa cisim sabit hızla hareket etmektedir."},
-    {"o": "FİZ.10.1.3", "d": 3, "q": "Hız-zaman grafiği orijinden geçen ve eğimi 3 olan bir doğru ise cismin 4 saniyede aldığı yol kaç metredir?", "s": ["24", "12", "48", "36"], "a": 0, "e": "4. saniyede hız 12 m/s olur; grafik altındaki üçgenin alanı (4 · 12)/2 = 24 m'dir."}
+    {
+      "o": "FİZ.10.1.1",
+      "d": 2,
+      "q": "Sabit 20 m/s hızla giden bir araç 3 dakikada kaç metre yol alır?",
+      "s": [
+        "3 600",
+        "60",
+        "1 200",
+        "6 000"
+      ],
+      "a": 0,
+      "e": "3 dakika = 180 s. x = v · t = 20 · 180 = 3 600 m."
+    },
+    {
+      "o": "FİZ.10.1.2",
+      "d": 2,
+      "q": "Durgun hâlden harekete geçen bir araç 5 saniyede 25 m/s hıza ulaşıyor. Aracın ivmesi kaç m/s²'dir?",
+      "s": [
+        "5",
+        "125",
+        "20",
+        "0,2"
+      ],
+      "a": 0,
+      "e": "a = Δv/Δt = 25/5 = 5 m/s²."
+    },
+    {
+      "o": "FİZ.10.1.3",
+      "d": 3,
+      "q": "Durgun hâlden 2 m/s² sabit ivmeyle hızlanan bir cisim 6 saniyede kaç metre yol alır?",
+      "s": [
+        "36",
+        "12",
+        "72",
+        "24"
+      ],
+      "a": 0,
+      "e": "x = (1/2) · a · t² = (1/2) · 2 · 36 = 36 m."
+    },
+    {
+      "o": "FİZ.10.1.3",
+      "d": 3,
+      "q": "Hız-zaman grafiğinin altında kalan alan neyi verir?",
+      "s": [
+        "Yer değiştirmeyi",
+        "İvmeyi",
+        "Kuvveti",
+        "Kütleyi"
+      ],
+      "a": 0,
+      "e": "Hız-zaman grafiğinde alan yer değiştirmeyi, eğim ise ivmeyi verir."
+    },
+    {
+      "o": "FİZ.10.1.1",
+      "d": 2,
+      "q": "Konum-zaman grafiği eğimi sabit ve pozitif olan bir doğru olan cisim nasıl bir hareket yapmaktadır?",
+      "s": [
+        "Sabit hızlı hareket",
+        "Hızlanan hareket",
+        "Yavaşlayan hareket",
+        "Durgun"
+      ],
+      "a": 0,
+      "e": "Konum-zaman grafiğinin eğimi hızı verir. Eğim sabitse hız da sabittir."
+    },
+    {
+      "o": "FİZ.10.1.1",
+      "d": 2,
+      "q": "Sabit hızla hareket eden bir cismin ivmesi kaçtır?",
+      "s": [
+        "0",
+        "Hızına eşittir",
+        "Sürekli artar",
+        "1 m/s²"
+      ],
+      "a": 0,
+      "e": "İvme hızdaki değişim oranıdır; hız değişmediği için ivme sıfırdır."
+    },
+    {
+      "o": "FİZ.10.1.1",
+      "d": 2,
+      "q": "72 km/h sabit hızla giden bir araç 10 saniyede kaç metre yol alır?",
+      "s": [
+        "200",
+        "720",
+        "72",
+        "20"
+      ],
+      "a": 0,
+      "e": "72 km/h = 20 m/s olur; 20 · 10 = 200 m yol alır."
+    },
+    {
+      "o": "FİZ.10.1.1",
+      "d": 3,
+      "q": "Sabit hızlı hareket yapan bir cismin konum-zaman grafiği nasıldır?",
+      "s": [
+        "Eğimi sabit olan bir doğru",
+        "Zaman eksenine paralel bir doğru",
+        "Parabol",
+        "Orijinden geçen bir çember"
+      ],
+      "a": 0,
+      "e": "Sabit hızlı harekette konum zamanla düzgün değişir; grafik eğimi hıza eşit olan bir doğrudur."
+    },
+    {
+      "o": "FİZ.10.1.2",
+      "d": 2,
+      "q": "Hızı 4 saniyede 10 m/s'den 30 m/s'ye çıkan bir aracın ortalama ivmesi kaç m/s²'dir?",
+      "s": [
+        "5",
+        "10",
+        "20",
+        "2,5"
+      ],
+      "a": 0,
+      "e": "İvme = Δv/Δt = (30 − 10)/4 = 5 m/s² olur."
+    },
+    {
+      "o": "FİZ.10.1.2",
+      "d": 3,
+      "q": "Hızı 25 m/s olan bir araç fren yapıp 5 saniyede duruyor. Aracın ivmesi kaç m/s²'dir?",
+      "s": [
+        "−5",
+        "5",
+        "−25",
+        "125"
+      ],
+      "a": 0,
+      "e": "a = (0 − 25)/5 = −5 m/s² olur; negatif işaret aracın yavaşladığını gösterir."
+    },
+    {
+      "o": "FİZ.10.1.3",
+      "d": 3,
+      "q": "Durgun hâlden 4 m/s² sabit ivmeyle hızlanan bir cismin 5. saniyedeki hızı kaç m/s'dir?",
+      "s": [
+        "20",
+        "9",
+        "25",
+        "100"
+      ],
+      "a": 0,
+      "e": "v = v₀ + a · t = 0 + 4 · 5 = 20 m/s olur."
+    },
+    {
+      "o": "FİZ.10.1.3",
+      "d": 3,
+      "q": "10 m/s hızla giden bir araç 2 m/s² ivmeyle 4 saniye hızlanıyor. Bu sürede kaç metre yol alır?",
+      "s": [
+        "56",
+        "40",
+        "16",
+        "72"
+      ],
+      "a": 0,
+      "e": "x = v₀ · t + (1/2) · a · t² = 10 · 4 + (1/2) · 2 · 16 = 40 + 16 = 56 m."
+    },
+    {
+      "o": "FİZ.10.1.3",
+      "d": 2,
+      "q": "İvme-zaman grafiğinin altında kalan alan neyi verir?",
+      "s": [
+        "Hız değişimini",
+        "Alınan yolu",
+        "Konumu",
+        "Kuvveti"
+      ],
+      "a": 0,
+      "e": "İvme ile zamanın çarpımı hız değişimini verir; grafik altındaki alan bu değeri gösterir."
+    },
+    {
+      "o": "FİZ.10.1.3",
+      "d": 3,
+      "q": "Hız-zaman grafiği, zaman eksenine paralel bir doğru olan cisim nasıl hareket eder?",
+      "s": [
+        "Sabit hızla",
+        "Sabit ivmeyle hızlanarak",
+        "Yavaşlayarak",
+        "Durarak"
+      ],
+      "a": 0,
+      "e": "Hız zamanla değişmiyorsa cisim sabit hızla hareket etmektedir."
+    },
+    {
+      "o": "FİZ.10.1.3",
+      "d": 3,
+      "q": "Hız-zaman grafiği orijinden geçen ve eğimi 3 olan bir doğru ise cismin 4 saniyede aldığı yol kaç metredir?",
+      "s": [
+        "24",
+        "12",
+        "48",
+        "36"
+      ],
+      "a": 0,
+      "e": "4. saniyede hız 12 m/s olur; grafik altındaki üçgenin alanı (4 · 12)/2 = 24 m'dir."
+    },
+    {
+      "o": "FİZ.10.1.1",
+      "d": 2,
+      "q": "Yerden 45 m yükseklikten serbest bırakılan bir cisim hava direnci önemsizse kaç saniyede yere düşer? (g = 10 m/s²)",
+      "s": [
+        "3",
+        "4",
+        "2",
+        "4,5"
+      ],
+      "a": 0,
+      "e": "h = (1/2)gt² ⇒ 45 = 5t² ⇒ t² = 9 ⇒ t = 3 saniye."
+    },
+    {
+      "o": "FİZ.10.1.2",
+      "d": 3,
+      "q": "Hava direncinin olmadığı ortamda 30 m/s hızla düşey yukarı atılan cisim kaç saniyede en tepe noktasına ulaşır? (g = 10 m/s²)",
+      "s": [
+        "3",
+        "6",
+        "1,5",
+        "4"
+      ],
+      "a": 0,
+      "e": "Tepe noktasında hız 0 olur: v = v₀ − gt ⇒ 0 = 30 − 10t ⇒ t = 3 s."
+    },
+    {
+      "o": "FİZ.10.1.3",
+      "d": 3,
+      "q": "Yatay olarak 20 m/s hızla 20 m yükseklikten fırlatılan bir taş yatayda kaç metre uzağa düşer? (g = 10 m/s²)",
+      "s": [
+        "40",
+        "20",
+        "60",
+        "80"
+      ],
+      "a": 0,
+      "e": "20 = 5t² ⇒ t = 2 s. Yatay menzil x = vₓ·t = 20·2 = 40 m."
+    },
+    {
+      "o": "FİZ.10.1.1",
+      "d": 2,
+      "q": "Serbest düşen bir cismin 4. saniyenin sonundaki hızı kaç m/s olur? (g = 10 m/s²)",
+      "s": [
+        "40",
+        "20",
+        "80",
+        "16"
+      ],
+      "a": 0,
+      "e": "v = g·t = 10 · 4 = 40 m/s."
+    },
+    {
+      "o": "FİZ.10.1.2",
+      "d": 3,
+      "q": "Eğik atış hareketinde hava sürtünmesi yokken cismin hareketi boyunca SABİT kalan bileşen hangisidir?",
+      "s": [
+        "Yatay hız bileşeni (vₓ)",
+        "Düşey hız bileşeni (v_y)",
+        "Potansiyel enerji",
+        "Kinetik enerji"
+      ],
+      "a": 0,
+      "e": "Yatay doğrultuda net kuvvet sıfır olduğundan yatay hız sabit kalır."
+    }
   ],
   "lise-10-fizik-t2": [
-    {"o": "FİZ.10.2.2", "d": 2, "q": "Bir cisme 20 N'luk kuvvet uygulanarak kuvvet doğrultusunda 5 m çekiliyor. Yapılan iş kaç J'dür?", "s": ["100", "4", "25", "15"], "a": 0, "e": "W = F · x = 20 · 5 = 100 J."},
-    {"o": "FİZ.10.2.4", "d": 2, "q": "Kütlesi 2 kg olan bir cisim 4 m/s süratle hareket ediyor. Kinetik enerjisi kaç J'dür?", "s": ["16", "8", "32", "4"], "a": 0, "e": "Ek = (1/2) · m · v² = (1/2) · 2 · 16 = 16 J."},
-    {"o": "FİZ.10.2.4", "d": 3, "q": "5 kg kütleli bir cisim yerden 10 m yüksekliğe çıkarılıyor. Kazandığı potansiyel enerji kaç J'dür? (g = 10 m/s²)", "s": ["500", "50", "5 000", "150"], "a": 0, "e": "Ep = m · g · h = 5 · 10 · 10 = 500 J."},
-    {"o": "FİZ.10.2.2", "d": 3, "q": "Bir motor 1 200 J'lük işi 4 saniyede yapıyor. Motorun gücü kaç W'tır?", "s": ["300", "4 800", "1 200", "30"], "a": 0, "e": "P = W/t = 1 200/4 = 300 W."},
-    {"o": "FİZ.10.2.5", "d": 2, "q": "Aşağıdakilerden hangisi yenilenemeyen bir enerji kaynağıdır?", "s": ["Kömür", "Rüzgâr", "Güneş", "Jeotermal"], "a": 0, "e": "Kömür bir fosil yakıttır; oluşumu milyonlarca yıl sürer ve tükenebilir. Diğerleri yenilenebilir kaynaklardır."},
-    {"o": "FİZ.10.2.1", "d": 2, "q": "Kuvvet-yer değiştirme grafiğinin altında kalan alan neyi verir?", "s": ["Yapılan işi", "Gücü", "İvmeyi", "Hızı"], "a": 0, "e": "İş, kuvvet ile yer değiştirmenin çarpımıdır; grafik altındaki alan yapılan işe eşittir."},
-    {"o": "FİZ.10.2.1", "d": 3, "q": "Bir cisme ilk 2 m boyunca 10 N, sonraki 3 m boyunca 20 N kuvvet uygulanıyor. Toplam iş kaç J'dür?", "s": ["80", "50", "150", "60"], "a": 0, "e": "W = 10 · 2 + 20 · 3 = 20 + 60 = 80 J olur."},
-    {"o": "FİZ.10.2.2", "d": 2, "q": "Elinde 10 kg'lık bir çantayla yatay bir yolda sabit hızla 50 m yürüyen birinin çantaya yaptığı iş kaç J'dür?", "s": ["0", "500", "5000", "50"], "a": 0, "e": "Uygulanan kuvvet yukarı, yer değiştirme yataydır; kuvvet doğrultusunda yer değiştirme olmadığı için iş sıfırdır."},
-    {"o": "FİZ.10.2.2", "d": 3, "q": "Gücü 500 W olan bir motor 2 dakikada kaç J iş yapar?", "s": ["60 000", "1 000", "250", "30 000"], "a": 0, "e": "W = P · t = 500 · 120 = 60 000 J olur."},
-    {"o": "FİZ.10.2.3", "d": 2, "q": "Gerilmiş bir yayda depolanan enerji hangi enerji türüdür?", "s": ["Esneklik potansiyel enerjisi", "Kinetik enerji", "Kimyasal enerji", "Nükleer enerji"], "a": 0, "e": "Sıkıştırılan ya da gerilen esnek cisimlerde depolanan enerji esneklik potansiyel enerjisidir."},
-    {"o": "FİZ.10.2.4", "d": 3, "q": "20 m yükseklikten serbest bırakılan 2 kg kütleli bir cismin yere çarpmadan hemen önceki kinetik enerjisi kaç J'dür? (g = 10 m/s², sürtünme yok)", "s": ["400", "200", "40", "800"], "a": 0, "e": "Mekanik enerji korunur; potansiyel enerji m · g · h = 2 · 10 · 20 = 400 J kinetik enerjiye dönüşür."},
-    {"o": "FİZ.10.2.4", "d": 3, "q": "Bir cismin hızı 2 katına çıkarsa kinetik enerjisi kaç katına çıkar?", "s": ["4", "2", "8", "Değişmez"], "a": 0, "e": "Kinetik enerji (1/2)mv² olduğundan hız 2 katına çıkınca enerji 2² = 4 katına çıkar."},
-    {"o": "FİZ.10.2.4", "d": 2, "q": "Sürtünmesiz bir ortamda sarkacın en alt noktasında hangi enerji en büyüktür?", "s": ["Kinetik enerji", "Potansiyel enerji", "Isı enerjisi", "Esneklik enerjisi"], "a": 0, "e": "En alt noktada yükseklik en az, sürat en fazladır; potansiyel enerji tamamen kinetik enerjiye dönüşmüştür."},
-    {"o": "FİZ.10.2.5", "d": 2, "q": "Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?", "s": ["Jeotermal", "Kömür", "Doğal gaz", "Petrol"], "a": 0, "e": "Jeotermal enerji yer altındaki ısıdan elde edilir ve sürekli yenilenir; diğerleri fosil yakıttır."},
-    {"o": "FİZ.10.2.5", "d": 3, "q": "Hidroelektrik santrallerde hangi enerji dönüşümü gerçekleşir?", "s": ["Suyun potansiyel enerjisi önce kinetik, sonra elektrik enerjisine", "Kimyasal enerji ısı enerjisine", "Nükleer enerji ışık enerjisine", "Güneş enerjisi kimyasal enerjiye"], "a": 0, "e": "Barajda biriken suyun potansiyel enerjisi akışla kinetik enerjiye, türbin ve jeneratörle elektrik enerjisine dönüşür."}
+    {
+      "o": "FİZ.10.2.2",
+      "d": 2,
+      "q": "Bir cisme 20 N'luk kuvvet uygulanarak kuvvet doğrultusunda 5 m çekiliyor. Yapılan iş kaç J'dür?",
+      "s": [
+        "100",
+        "4",
+        "25",
+        "15"
+      ],
+      "a": 0,
+      "e": "W = F · x = 20 · 5 = 100 J."
+    },
+    {
+      "o": "FİZ.10.2.4",
+      "d": 2,
+      "q": "Kütlesi 2 kg olan bir cisim 4 m/s süratle hareket ediyor. Kinetik enerjisi kaç J'dür?",
+      "s": [
+        "16",
+        "8",
+        "32",
+        "4"
+      ],
+      "a": 0,
+      "e": "Ek = (1/2) · m · v² = (1/2) · 2 · 16 = 16 J."
+    },
+    {
+      "o": "FİZ.10.2.4",
+      "d": 3,
+      "q": "5 kg kütleli bir cisim yerden 10 m yüksekliğe çıkarılıyor. Kazandığı potansiyel enerji kaç J'dür? (g = 10 m/s²)",
+      "s": [
+        "500",
+        "50",
+        "5 000",
+        "150"
+      ],
+      "a": 0,
+      "e": "Ep = m · g · h = 5 · 10 · 10 = 500 J."
+    },
+    {
+      "o": "FİZ.10.2.2",
+      "d": 3,
+      "q": "Bir motor 1 200 J'lük işi 4 saniyede yapıyor. Motorun gücü kaç W'tır?",
+      "s": [
+        "300",
+        "4 800",
+        "1 200",
+        "30"
+      ],
+      "a": 0,
+      "e": "P = W/t = 1 200/4 = 300 W."
+    },
+    {
+      "o": "FİZ.10.2.5",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi yenilenemeyen bir enerji kaynağıdır?",
+      "s": [
+        "Kömür",
+        "Rüzgâr",
+        "Güneş",
+        "Jeotermal"
+      ],
+      "a": 0,
+      "e": "Kömür bir fosil yakıttır; oluşumu milyonlarca yıl sürer ve tükenebilir. Diğerleri yenilenebilir kaynaklardır."
+    },
+    {
+      "o": "FİZ.10.2.1",
+      "d": 2,
+      "q": "Kuvvet-yer değiştirme grafiğinin altında kalan alan neyi verir?",
+      "s": [
+        "Yapılan işi",
+        "Gücü",
+        "İvmeyi",
+        "Hızı"
+      ],
+      "a": 0,
+      "e": "İş, kuvvet ile yer değiştirmenin çarpımıdır; grafik altındaki alan yapılan işe eşittir."
+    },
+    {
+      "o": "FİZ.10.2.1",
+      "d": 3,
+      "q": "Bir cisme ilk 2 m boyunca 10 N, sonraki 3 m boyunca 20 N kuvvet uygulanıyor. Toplam iş kaç J'dür?",
+      "s": [
+        "80",
+        "50",
+        "150",
+        "60"
+      ],
+      "a": 0,
+      "e": "W = 10 · 2 + 20 · 3 = 20 + 60 = 80 J olur."
+    },
+    {
+      "o": "FİZ.10.2.2",
+      "d": 2,
+      "q": "Elinde 10 kg'lık bir çantayla yatay bir yolda sabit hızla 50 m yürüyen birinin çantaya yaptığı iş kaç J'dür?",
+      "s": [
+        "0",
+        "500",
+        "5000",
+        "50"
+      ],
+      "a": 0,
+      "e": "Uygulanan kuvvet yukarı, yer değiştirme yataydır; kuvvet doğrultusunda yer değiştirme olmadığı için iş sıfırdır."
+    },
+    {
+      "o": "FİZ.10.2.2",
+      "d": 3,
+      "q": "Gücü 500 W olan bir motor 2 dakikada kaç J iş yapar?",
+      "s": [
+        "60 000",
+        "1 000",
+        "250",
+        "30 000"
+      ],
+      "a": 0,
+      "e": "W = P · t = 500 · 120 = 60 000 J olur."
+    },
+    {
+      "o": "FİZ.10.2.3",
+      "d": 2,
+      "q": "Gerilmiş bir yayda depolanan enerji hangi enerji türüdür?",
+      "s": [
+        "Esneklik potansiyel enerjisi",
+        "Kinetik enerji",
+        "Kimyasal enerji",
+        "Nükleer enerji"
+      ],
+      "a": 0,
+      "e": "Sıkıştırılan ya da gerilen esnek cisimlerde depolanan enerji esneklik potansiyel enerjisidir."
+    },
+    {
+      "o": "FİZ.10.2.4",
+      "d": 3,
+      "q": "20 m yükseklikten serbest bırakılan 2 kg kütleli bir cismin yere çarpmadan hemen önceki kinetik enerjisi kaç J'dür? (g = 10 m/s², sürtünme yok)",
+      "s": [
+        "400",
+        "200",
+        "40",
+        "800"
+      ],
+      "a": 0,
+      "e": "Mekanik enerji korunur; potansiyel enerji m · g · h = 2 · 10 · 20 = 400 J kinetik enerjiye dönüşür."
+    },
+    {
+      "o": "FİZ.10.2.4",
+      "d": 3,
+      "q": "Bir cismin hızı 2 katına çıkarsa kinetik enerjisi kaç katına çıkar?",
+      "s": [
+        "4",
+        "2",
+        "8",
+        "Değişmez"
+      ],
+      "a": 0,
+      "e": "Kinetik enerji (1/2)mv² olduğundan hız 2 katına çıkınca enerji 2² = 4 katına çıkar."
+    },
+    {
+      "o": "FİZ.10.2.4",
+      "d": 2,
+      "q": "Sürtünmesiz bir ortamda sarkacın en alt noktasında hangi enerji en büyüktür?",
+      "s": [
+        "Kinetik enerji",
+        "Potansiyel enerji",
+        "Isı enerjisi",
+        "Esneklik enerjisi"
+      ],
+      "a": 0,
+      "e": "En alt noktada yükseklik en az, sürat en fazladır; potansiyel enerji tamamen kinetik enerjiye dönüşmüştür."
+    },
+    {
+      "o": "FİZ.10.2.5",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?",
+      "s": [
+        "Jeotermal",
+        "Kömür",
+        "Doğal gaz",
+        "Petrol"
+      ],
+      "a": 0,
+      "e": "Jeotermal enerji yer altındaki ısıdan elde edilir ve sürekli yenilenir; diğerleri fosil yakıttır."
+    },
+    {
+      "o": "FİZ.10.2.5",
+      "d": 3,
+      "q": "Hidroelektrik santrallerde hangi enerji dönüşümü gerçekleşir?",
+      "s": [
+        "Suyun potansiyel enerjisi önce kinetik, sonra elektrik enerjisine",
+        "Kimyasal enerji ısı enerjisine",
+        "Nükleer enerji ışık enerjisine",
+        "Güneş enerjisi kimyasal enerjiye"
+      ],
+      "a": 0,
+      "e": "Barajda biriken suyun potansiyel enerjisi akışla kinetik enerjiye, türbin ve jeneratörle elektrik enerjisine dönüşür."
+    },
+    {
+      "o": "FİZ.10.2.1",
+      "d": 2,
+      "q": "2 kg kütleli bir cisim 6 m/s hızla hareket ediyorsa kinetik enerjisi kaç Joule'dür?",
+      "s": [
+        "36 J",
+        "12 J",
+        "72 J",
+        "18 J"
+      ],
+      "a": 0,
+      "e": "E_k = (1/2)mv² = (1/2)·2·36 = 36 J."
+    },
+    {
+      "o": "FİZ.10.2.2",
+      "d": 2,
+      "q": "3 kg kütleli bir cisim yerden 5 m yükseklikteyse yer çekimi potansiyel enerjisi kaç Joule'dür? (g = 10 m/s²)",
+      "s": [
+        "150 J",
+        "75 J",
+        "30 J",
+        "300 J"
+      ],
+      "a": 0,
+      "e": "E_p = m·g·h = 3 · 10 · 5 = 150 J."
+    },
+    {
+      "o": "FİZ.10.2.3",
+      "d": 2,
+      "q": "400 J işi 8 saniyede yapan bir motorun gücü kaç Watt'tır?",
+      "s": [
+        "50 W",
+        "3200 W",
+        "40 W",
+        "80 W"
+      ],
+      "a": 0,
+      "e": "Güç P = W / t = 400 / 8 = 50 W."
+    },
+    {
+      "o": "FİZ.10.2.4",
+      "d": 3,
+      "q": "Sürtünmesiz ortamda belirli bir yükseklikten serbest bırakılan cisim düşerken mekanik enerjisi nasıl değişir?",
+      "s": [
+        "Sabit kalır (potansiyel kinetiğe dönüşür).",
+        "Sürekli artar.",
+        "Sürekli azalır.",
+        "Yarıya iner."
+      ],
+      "a": 0,
+      "e": "Sürtünmesiz ortamda mekanik enerji (E_k + E_p) korunur."
+    },
+    {
+      "o": "FİZ.10.2.3",
+      "d": 3,
+      "q": "Verimi %80 olan bir makineye 500 J enerji verildiğinde yapılan yararlı iş kaç Joule olur?",
+      "s": [
+        "400 J",
+        "450 J",
+        "320 J",
+        "100 J"
+      ],
+      "a": 0,
+      "e": "Yararlı iş = 500 · 0,80 = 400 J."
+    }
   ],
   "lise-10-fizik-t3": [
-    {"o": "FİZ.10.3.3", "d": 2, "q": "Direnci 6 Ω olan bir iletkenin uçları arasına 12 V potansiyel fark uygulanıyor. İletkenden geçen akım kaç A'dir?", "s": ["2", "72", "0,5", "18"], "a": 0, "e": "Ohm Yasası: I = V/R = 12/6 = 2 A."},
-    {"o": "FİZ.10.3.4", "d": 2, "q": "4 Ω ve 6 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω olur?", "s": ["10", "2,4", "24", "2"], "a": 0, "e": "Seri bağlamada dirençler toplanır: 4 + 6 = 10 Ω."},
-    {"o": "FİZ.10.3.4", "d": 3, "q": "6 Ω ve 3 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω olur?", "s": ["2", "9", "18", "4,5"], "a": 0, "e": "1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, R = 2 Ω. Paralel eşdeğer direnç en küçük dirençten de küçüktür."},
-    {"o": "FİZ.10.3.5", "d": 3, "q": "Her biri 1,5 V olan dört pil seri bağlanırsa devreye sağladıkları toplam potansiyel fark kaç V olur?", "s": ["6", "1,5", "3", "0,375"], "a": 0, "e": "Seri bağlı üreteçlerin potansiyel farkları toplanır: 4 · 1,5 = 6 V."},
-    {"o": "FİZ.10.3.7", "d": 2, "q": "Elektrikli ev aletlerinde topraklama yapılmasının amacı nedir?", "s": ["Kaçak akımı toprağa ileterek çarpılmayı önlemek", "Elektrik faturasını azaltmak", "Aletin daha hızlı çalışmasını sağlamak", "Gerilimi artırmak"], "a": 0, "e": "Topraklama, cihazın metal gövdesine geçebilecek kaçak akımı toprağa ileterek insanların çarpılmasını önler."},
-    {"o": "FİZ.10.3.1", "d": 2, "q": "Elektrik devresi su tesisatına benzetilirse pompa hangi devre elemanına karşılık gelir?", "s": ["Üreteç (pil)", "Direnç", "Anahtar", "Kablo"], "a": 0, "e": "Pompa suyun dolaşması için basınç farkı oluşturur; devrede bu görevi potansiyel fark oluşturan üreteç yapar."},
-    {"o": "FİZ.10.3.2", "d": 3, "q": "Bir iletkenin kesitinden 4 saniyede 20 C yük geçiyorsa akım şiddeti kaç amperdir?", "s": ["5", "80", "24", "16"], "a": 0, "e": "Akım, birim zamanda geçen yük miktarıdır: I = q/t = 20/4 = 5 A."},
-    {"o": "FİZ.10.3.3", "d": 2, "q": "Uçları arasındaki potansiyel fark 24 V olan bir dirençten 3 A akım geçiyorsa direnç kaç Ω'dur?", "s": ["8", "72", "21", "27"], "a": 0, "e": "Ohm yasasına göre R = V/I = 24/3 = 8 Ω olur."},
-    {"o": "FİZ.10.3.3", "d": 3, "q": "Bir iletkenin uzunluğu 2 katına çıkarılıp kesit alanı yarıya indirilirse direnci kaç katına çıkar?", "s": ["4", "2", "1", "1/2"], "a": 0, "e": "R = ρL/A olduğundan uzunluk 2, kesit 1/2 katına inince direnç 2 · 2 = 4 katına çıkar."},
-    {"o": "FİZ.10.3.4", "d": 2, "q": "2 Ω, 3 Ω ve 5 Ω'luk üç direnç seri bağlanırsa eşdeğer direnç kaç Ω olur?", "s": ["10", "30", "1", "3"], "a": 0, "e": "Seri bağlı dirençlerin eşdeğeri dirençlerin toplamıdır: 2 + 3 + 5 = 10 Ω."},
-    {"o": "FİZ.10.3.4", "d": 3, "q": "Her biri 12 Ω olan üç direnç paralel bağlanırsa eşdeğer direnç kaç Ω olur?", "s": ["4", "36", "12", "6"], "a": 0, "e": "Eşit dirençler paralel bağlandığında eşdeğer direnç R/n olur: 12/3 = 4 Ω."},
-    {"o": "FİZ.10.3.5", "d": 3, "q": "Her biri 1,5 V olan iki özdeş pil paralel bağlanırsa devreye sağladıkları potansiyel fark kaç volttur?", "s": ["1,5", "3", "0,75", "6"], "a": 0, "e": "Özdeş pillerin paralel bağlanması potansiyel farkı artırmaz, tek pilinkine eşit kalır; ancak piller daha uzun süre kullanılır."},
-    {"o": "FİZ.10.3.6", "d": 2, "q": "Evlerde aşırı akımdan kaynaklanan yangınları önlemek için kullanılan devre elemanı hangisidir?", "s": ["Sigorta", "Reosta", "Voltmetre", "Ampermetre"], "a": 0, "e": "Sigorta, devreden izin verilenden fazla akım geçtiğinde devreyi keserek yangınları önler."},
-    {"o": "FİZ.10.3.6", "d": 2, "q": "Islak elle elektrikli cihazlara dokunmak neden tehlikelidir?", "s": ["Su vücudun direncini azaltarak geçen akımı artırır", "Su elektriği hiç iletmez", "Islak el cihazı bozar", "Su cihazın gerilimini düşürür"], "a": 0, "e": "Islak cilt daha az direnç gösterir; bu da vücuttan geçebilecek akımın artmasına ve çarpılma riskine yol açar."},
-    {"o": "FİZ.10.3.7", "d": 3, "q": "Çamaşır makinesinin metal gövdesine bağlanan topraklama hattı nasıl koruma sağlar?", "s": ["Gövdeye kaçan akımı toprağa ileterek kullanıcının çarpılmasını önler", "Makinenin daha az elektrik harcamasını sağlar", "Makinenin hızını artırır", "Gerilimi yükseltir"], "a": 0, "e": "Kaçak akım topraklama hattı üzerinden toprağa akar; böylece gövdeye dokunan kişi üzerinden akım geçmez."}
+    {
+      "o": "FİZ.10.3.3",
+      "d": 2,
+      "q": "Direnci 6 Ω olan bir iletkenin uçları arasına 12 V potansiyel fark uygulanıyor. İletkenden geçen akım kaç A'dir?",
+      "s": [
+        "2",
+        "72",
+        "0,5",
+        "18"
+      ],
+      "a": 0,
+      "e": "Ohm Yasası: I = V/R = 12/6 = 2 A."
+    },
+    {
+      "o": "FİZ.10.3.4",
+      "d": 2,
+      "q": "4 Ω ve 6 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω olur?",
+      "s": [
+        "10",
+        "2,4",
+        "24",
+        "2"
+      ],
+      "a": 0,
+      "e": "Seri bağlamada dirençler toplanır: 4 + 6 = 10 Ω."
+    },
+    {
+      "o": "FİZ.10.3.4",
+      "d": 3,
+      "q": "6 Ω ve 3 Ω'luk iki direnç paralel bağlanırsa eşdeğer direnç kaç Ω olur?",
+      "s": [
+        "2",
+        "9",
+        "18",
+        "4,5"
+      ],
+      "a": 0,
+      "e": "1/R = 1/6 + 1/3 = 1/6 + 2/6 = 3/6, R = 2 Ω. Paralel eşdeğer direnç en küçük dirençten de küçüktür."
+    },
+    {
+      "o": "FİZ.10.3.5",
+      "d": 3,
+      "q": "Her biri 1,5 V olan dört pil seri bağlanırsa devreye sağladıkları toplam potansiyel fark kaç V olur?",
+      "s": [
+        "6",
+        "1,5",
+        "3",
+        "0,375"
+      ],
+      "a": 0,
+      "e": "Seri bağlı üreteçlerin potansiyel farkları toplanır: 4 · 1,5 = 6 V."
+    },
+    {
+      "o": "FİZ.10.3.7",
+      "d": 2,
+      "q": "Elektrikli ev aletlerinde topraklama yapılmasının amacı nedir?",
+      "s": [
+        "Kaçak akımı toprağa ileterek çarpılmayı önlemek",
+        "Elektrik faturasını azaltmak",
+        "Aletin daha hızlı çalışmasını sağlamak",
+        "Gerilimi artırmak"
+      ],
+      "a": 0,
+      "e": "Topraklama, cihazın metal gövdesine geçebilecek kaçak akımı toprağa ileterek insanların çarpılmasını önler."
+    },
+    {
+      "o": "FİZ.10.3.1",
+      "d": 2,
+      "q": "Elektrik devresi su tesisatına benzetilirse pompa hangi devre elemanına karşılık gelir?",
+      "s": [
+        "Üreteç (pil)",
+        "Direnç",
+        "Anahtar",
+        "Kablo"
+      ],
+      "a": 0,
+      "e": "Pompa suyun dolaşması için basınç farkı oluşturur; devrede bu görevi potansiyel fark oluşturan üreteç yapar."
+    },
+    {
+      "o": "FİZ.10.3.2",
+      "d": 3,
+      "q": "Bir iletkenin kesitinden 4 saniyede 20 C yük geçiyorsa akım şiddeti kaç amperdir?",
+      "s": [
+        "5",
+        "80",
+        "24",
+        "16"
+      ],
+      "a": 0,
+      "e": "Akım, birim zamanda geçen yük miktarıdır: I = q/t = 20/4 = 5 A."
+    },
+    {
+      "o": "FİZ.10.3.3",
+      "d": 2,
+      "q": "Uçları arasındaki potansiyel fark 24 V olan bir dirençten 3 A akım geçiyorsa direnç kaç Ω'dur?",
+      "s": [
+        "8",
+        "72",
+        "21",
+        "27"
+      ],
+      "a": 0,
+      "e": "Ohm yasasına göre R = V/I = 24/3 = 8 Ω olur."
+    },
+    {
+      "o": "FİZ.10.3.3",
+      "d": 3,
+      "q": "Bir iletkenin uzunluğu 2 katına çıkarılıp kesit alanı yarıya indirilirse direnci kaç katına çıkar?",
+      "s": [
+        "4",
+        "2",
+        "1",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "R = ρL/A olduğundan uzunluk 2, kesit 1/2 katına inince direnç 2 · 2 = 4 katına çıkar."
+    },
+    {
+      "o": "FİZ.10.3.4",
+      "d": 2,
+      "q": "2 Ω, 3 Ω ve 5 Ω'luk üç direnç seri bağlanırsa eşdeğer direnç kaç Ω olur?",
+      "s": [
+        "10",
+        "30",
+        "1",
+        "3"
+      ],
+      "a": 0,
+      "e": "Seri bağlı dirençlerin eşdeğeri dirençlerin toplamıdır: 2 + 3 + 5 = 10 Ω."
+    },
+    {
+      "o": "FİZ.10.3.4",
+      "d": 3,
+      "q": "Her biri 12 Ω olan üç direnç paralel bağlanırsa eşdeğer direnç kaç Ω olur?",
+      "s": [
+        "4",
+        "36",
+        "12",
+        "6"
+      ],
+      "a": 0,
+      "e": "Eşit dirençler paralel bağlandığında eşdeğer direnç R/n olur: 12/3 = 4 Ω."
+    },
+    {
+      "o": "FİZ.10.3.5",
+      "d": 3,
+      "q": "Her biri 1,5 V olan iki özdeş pil paralel bağlanırsa devreye sağladıkları potansiyel fark kaç volttur?",
+      "s": [
+        "1,5",
+        "3",
+        "0,75",
+        "6"
+      ],
+      "a": 0,
+      "e": "Özdeş pillerin paralel bağlanması potansiyel farkı artırmaz, tek pilinkine eşit kalır; ancak piller daha uzun süre kullanılır."
+    },
+    {
+      "o": "FİZ.10.3.6",
+      "d": 2,
+      "q": "Evlerde aşırı akımdan kaynaklanan yangınları önlemek için kullanılan devre elemanı hangisidir?",
+      "s": [
+        "Sigorta",
+        "Reosta",
+        "Voltmetre",
+        "Ampermetre"
+      ],
+      "a": 0,
+      "e": "Sigorta, devreden izin verilenden fazla akım geçtiğinde devreyi keserek yangınları önler."
+    },
+    {
+      "o": "FİZ.10.3.6",
+      "d": 2,
+      "q": "Islak elle elektrikli cihazlara dokunmak neden tehlikelidir?",
+      "s": [
+        "Su vücudun direncini azaltarak geçen akımı artırır",
+        "Su elektriği hiç iletmez",
+        "Islak el cihazı bozar",
+        "Su cihazın gerilimini düşürür"
+      ],
+      "a": 0,
+      "e": "Islak cilt daha az direnç gösterir; bu da vücuttan geçebilecek akımın artmasına ve çarpılma riskine yol açar."
+    },
+    {
+      "o": "FİZ.10.3.7",
+      "d": 3,
+      "q": "Çamaşır makinesinin metal gövdesine bağlanan topraklama hattı nasıl koruma sağlar?",
+      "s": [
+        "Gövdeye kaçan akımı toprağa ileterek kullanıcının çarpılmasını önler",
+        "Makinenin daha az elektrik harcamasını sağlar",
+        "Makinenin hızını artırır",
+        "Gerilimi yükseltir"
+      ],
+      "a": 0,
+      "e": "Kaçak akım topraklama hattı üzerinden toprağa akar; böylece gövdeye dokunan kişi üzerinden akım geçmez."
+    },
+    {
+      "o": "FİZ.10.3.1",
+      "d": 2,
+      "q": "6 Ω ve 3 Ω'luk iki direnç paralel bağlandığında eşdeğer direnç kaç Ω olur?",
+      "s": [
+        "2 Ω",
+        "9 Ω",
+        "4,5 Ω",
+        "1 Ω"
+      ],
+      "a": 0,
+      "e": "1/R_eş = 1/6 + 1/3 = 3/6 ⇒ R_eş = 2 Ω."
+    },
+    {
+      "o": "FİZ.10.3.2",
+      "d": 2,
+      "q": "Uçları arasındaki potansiyel farkı 24 V olan 6 Ω'luk dirençten geçen akım kaç Amper'dir?",
+      "s": [
+        "4 A",
+        "144 A",
+        "3 A",
+        "6 A"
+      ],
+      "a": 0,
+      "e": "Ohm Kanunu: I = V / R = 24 / 6 = 4 A."
+    },
+    {
+      "o": "FİZ.10.3.3",
+      "d": 3,
+      "q": "10 V gerilim altında 2 A akım çeken bir lambanın elektriksel gücü kaç Watt'tır?",
+      "s": [
+        "20 W",
+        "5 W",
+        "12 W",
+        "40 W"
+      ],
+      "a": 0,
+      "e": "P = V · I = 10 · 2 = 20 W."
+    },
+    {
+      "o": "FİZ.10.3.4",
+      "d": 2,
+      "q": "Elektrik devrelerinde akımı ölçmek için devreye seri bağlanan ölçüm aleti hangisidir?",
+      "s": [
+        "Ampermetre",
+        "Voltmetre",
+        "Barometre",
+        "Termometre"
+      ],
+      "a": 0,
+      "e": "Ampermetre akımı ölçer ve devreye seri bağlanır; voltmetre paralel bağlanır."
+    },
+    {
+      "o": "FİZ.10.3.1",
+      "d": 2,
+      "q": "4 Ω ve 8 Ω'luk iki direnç seri bağlanırsa eşdeğer direnç kaç Ω olur?",
+      "s": [
+        "12 Ω",
+        "32 Ω",
+        "2,6 Ω",
+        "4 Ω"
+      ],
+      "a": 0,
+      "e": "Seri bağlı dirençler toplanır: R_eş = 4 + 8 = 12 Ω."
+    }
   ],
   "lise-10-fizik-t4": [
-    {"o": "FİZ.10.4.2", "d": 2, "q": "Frekansı 5 Hz, dalga boyu 2 m olan bir dalganın yayılma sürati kaç m/s'dir?", "s": ["10", "2,5", "0,4", "7"], "a": 0, "e": "v = λ · f = 2 · 5 = 10 m/s."},
-    {"o": "FİZ.10.4.3", "d": 2, "q": "Aşağıdakilerden hangisi enine dalgadır?", "s": ["Gerilmiş ipte oluşturulan dalga", "Ses dalgası", "Yaydaki sıkışma-genleşme dalgası", "Depremdeki P dalgası"], "a": 0, "e": "Enine dalgada titreşim doğrultusu yayılma doğrultusuna diktir; ip dalgası buna örnektir. Ses ve P dalgaları boyuna dalgadır."},
-    {"o": "FİZ.10.4.4", "d": 3, "q": "Gerilmiş bir yaydaki dalganın sürati aşağıdakilerden hangisine bağlıdır?", "s": ["Yayın gerilme kuvvetine ve birim uzunluğunun kütlesine", "Dalganın genliğine", "Kaynağın frekansına", "Dalga sayısına"], "a": 0, "e": "Yay dalgalarının sürati ortamın özelliklerine, yani gerilme kuvveti ve birim uzunluğun kütlesine bağlıdır."},
-    {"o": "FİZ.10.4.5", "d": 3, "q": "Su dalgaları derin ortamdan sığ ortama geçerken hangisi değişmez?", "s": ["Frekans", "Sürat", "Dalga boyu", "Yayılma doğrultusu (eğik gelişte)"], "a": 0, "e": "Frekans kaynağa bağlıdır ve ortam değişince değişmez. Sığ ortamda sürat ve dalga boyu azalır."},
-    {"o": "FİZ.10.4.6", "d": 3, "q": "Bir binanın doğal titreşim frekansının deprem dalgalarının frekansına eşit olması hangi olaya yol açar?", "s": ["Rezonansa, yani titreşim genliğinin artmasına", "Dalganın tamamen sönmesine", "Frekansın sıfırlanmasına", "Binanın yerinden kaymamasına"], "a": 0, "e": "Dış etkinin frekansı sistemin doğal frekansına eşit olduğunda rezonans oluşur; genlik büyür ve hasar riski artar."},
-    {"o": "FİZ.10.4.1", "d": 2, "q": "Bir sarkaç 20 saniyede 10 tam salınım yapıyor. Sarkacın periyodu kaç saniyedir?", "s": ["2", "0,5", "10", "200"], "a": 0, "e": "Periyot, bir tam salınım için geçen süredir: 20/10 = 2 s."},
-    {"o": "FİZ.10.4.2", "d": 2, "q": "Periyodu 0,25 s olan bir dalganın frekansı kaç Hz'dir?", "s": ["4", "0,25", "25", "2,5"], "a": 0, "e": "Frekans periyodun tersidir: f = 1/T = 1/0,25 = 4 Hz."},
-    {"o": "FİZ.10.4.2", "d": 2, "q": "Bir dalgada denge konumundan en uzak noktaya olan uzaklığa ne ad verilir?", "s": ["Genlik", "Dalga boyu", "Frekans", "Periyot"], "a": 0, "e": "Genlik, titreşen bir noktanın denge konumundan en fazla uzaklaştığı mesafedir."},
-    {"o": "FİZ.10.4.3", "d": 2, "q": "Ses dalgaları havada hangi tür dalga olarak yayılır?", "s": ["Boyuna mekanik dalga", "Enine elektromanyetik dalga", "Enine mekanik dalga", "Elektromanyetik dalga"], "a": 0, "e": "Ses, ortamın taneciklerini yayılma doğrultusunda titreştiren boyuna mekanik bir dalgadır."},
-    {"o": "FİZ.10.4.3", "d": 2, "q": "Aşağıdakilerden hangisi yayılmak için maddesel bir ortama ihtiyaç duymaz?", "s": ["Işık", "Ses", "Su dalgası", "Yay dalgası"], "a": 0, "e": "Işık elektromanyetik dalgadır ve boşlukta da yayılabilir; mekanik dalgalar ortam gerektirir."},
-    {"o": "FİZ.10.4.4", "d": 3, "q": "Bir yaydaki dalganın yayılma sürati 12 m/s, frekansı 4 Hz ise dalga boyu kaç metredir?", "s": ["3", "48", "16", "0,33"], "a": 0, "e": "v = λ · f bağıntısından λ = v/f = 12/4 = 3 m olur."},
-    {"o": "FİZ.10.4.4", "d": 3, "q": "Bir yay dalgasının frekansı artırılırsa (yay aynı kalırsa) aşağıdakilerden hangisi değişmez?", "s": ["Dalganın yayılma sürati", "Dalga boyu", "Periyot", "Bir saniyedeki titreşim sayısı"], "a": 0, "e": "Dalganın sürati ortama bağlıdır; frekans değişse de aynı yayda sürat sabit kalır, dalga boyu ise değişir."},
-    {"o": "FİZ.10.4.5", "d": 3, "q": "Su dalgaları derin ortamdan sığ ortama geçerken dalga boyu ve sürati nasıl değişir?", "s": ["İkisi de azalır", "İkisi de artar", "Sürat artar, dalga boyu azalır", "İkisi de değişmez"], "a": 0, "e": "Sığ ortamda su dalgaları yavaşlar; frekans sabit kaldığından dalga boyu da kısalır."},
-    {"o": "FİZ.10.4.6", "d": 2, "q": "Deprem sırasında yapıların kendi titreşim frekansıyla deprem dalgalarının frekansının eşleşmesi sonucu büyük salınımlar oluşmasına ne ad verilir?", "s": ["Rezonans", "Kırınım", "Girişim", "Kırılma"], "a": 0, "e": "Bir sistemin doğal frekansına eşit frekanslı bir etkiyle genliğinin büyük ölçüde artmasına rezonans denir."},
-    {"o": "FİZ.10.4.7", "d": 3, "q": "Depreme dayanıklı binalarda kullanılan sismik izolatörlerin işlevi nedir?", "s": ["Yer hareketinin binaya aktarılmasını azaltmak", "Binanın ağırlığını artırmak", "Binanın doğal frekansını deprem frekansına eşitlemek", "Elektrik üretmek"], "a": 0, "e": "Sismik izolatörler binayı zeminden kısmen ayırarak deprem dalgalarının binaya aktarılan etkisini azaltır."}
+    {
+      "o": "FİZ.10.4.2",
+      "d": 2,
+      "q": "Frekansı 5 Hz, dalga boyu 2 m olan bir dalganın yayılma sürati kaç m/s'dir?",
+      "s": [
+        "10",
+        "2,5",
+        "0,4",
+        "7"
+      ],
+      "a": 0,
+      "e": "v = λ · f = 2 · 5 = 10 m/s."
+    },
+    {
+      "o": "FİZ.10.4.3",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi enine dalgadır?",
+      "s": [
+        "Gerilmiş ipte oluşturulan dalga",
+        "Ses dalgası",
+        "Yaydaki sıkışma-genleşme dalgası",
+        "Depremdeki P dalgası"
+      ],
+      "a": 0,
+      "e": "Enine dalgada titreşim doğrultusu yayılma doğrultusuna diktir; ip dalgası buna örnektir. Ses ve P dalgaları boyuna dalgadır."
+    },
+    {
+      "o": "FİZ.10.4.4",
+      "d": 3,
+      "q": "Gerilmiş bir yaydaki dalganın sürati aşağıdakilerden hangisine bağlıdır?",
+      "s": [
+        "Yayın gerilme kuvvetine ve birim uzunluğunun kütlesine",
+        "Dalganın genliğine",
+        "Kaynağın frekansına",
+        "Dalga sayısına"
+      ],
+      "a": 0,
+      "e": "Yay dalgalarının sürati ortamın özelliklerine, yani gerilme kuvveti ve birim uzunluğun kütlesine bağlıdır."
+    },
+    {
+      "o": "FİZ.10.4.5",
+      "d": 3,
+      "q": "Su dalgaları derin ortamdan sığ ortama geçerken hangisi değişmez?",
+      "s": [
+        "Frekans",
+        "Sürat",
+        "Dalga boyu",
+        "Yayılma doğrultusu (eğik gelişte)"
+      ],
+      "a": 0,
+      "e": "Frekans kaynağa bağlıdır ve ortam değişince değişmez. Sığ ortamda sürat ve dalga boyu azalır."
+    },
+    {
+      "o": "FİZ.10.4.6",
+      "d": 3,
+      "q": "Bir binanın doğal titreşim frekansının deprem dalgalarının frekansına eşit olması hangi olaya yol açar?",
+      "s": [
+        "Rezonansa, yani titreşim genliğinin artmasına",
+        "Dalganın tamamen sönmesine",
+        "Frekansın sıfırlanmasına",
+        "Binanın yerinden kaymamasına"
+      ],
+      "a": 0,
+      "e": "Dış etkinin frekansı sistemin doğal frekansına eşit olduğunda rezonans oluşur; genlik büyür ve hasar riski artar."
+    },
+    {
+      "o": "FİZ.10.4.1",
+      "d": 2,
+      "q": "Bir sarkaç 20 saniyede 10 tam salınım yapıyor. Sarkacın periyodu kaç saniyedir?",
+      "s": [
+        "2",
+        "0,5",
+        "10",
+        "200"
+      ],
+      "a": 0,
+      "e": "Periyot, bir tam salınım için geçen süredir: 20/10 = 2 s."
+    },
+    {
+      "o": "FİZ.10.4.2",
+      "d": 2,
+      "q": "Periyodu 0,25 s olan bir dalganın frekansı kaç Hz'dir?",
+      "s": [
+        "4",
+        "0,25",
+        "25",
+        "2,5"
+      ],
+      "a": 0,
+      "e": "Frekans periyodun tersidir: f = 1/T = 1/0,25 = 4 Hz."
+    },
+    {
+      "o": "FİZ.10.4.2",
+      "d": 2,
+      "q": "Bir dalgada denge konumundan en uzak noktaya olan uzaklığa ne ad verilir?",
+      "s": [
+        "Genlik",
+        "Dalga boyu",
+        "Frekans",
+        "Periyot"
+      ],
+      "a": 0,
+      "e": "Genlik, titreşen bir noktanın denge konumundan en fazla uzaklaştığı mesafedir."
+    },
+    {
+      "o": "FİZ.10.4.3",
+      "d": 2,
+      "q": "Ses dalgaları havada hangi tür dalga olarak yayılır?",
+      "s": [
+        "Boyuna mekanik dalga",
+        "Enine elektromanyetik dalga",
+        "Enine mekanik dalga",
+        "Elektromanyetik dalga"
+      ],
+      "a": 0,
+      "e": "Ses, ortamın taneciklerini yayılma doğrultusunda titreştiren boyuna mekanik bir dalgadır."
+    },
+    {
+      "o": "FİZ.10.4.3",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi yayılmak için maddesel bir ortama ihtiyaç duymaz?",
+      "s": [
+        "Işık",
+        "Ses",
+        "Su dalgası",
+        "Yay dalgası"
+      ],
+      "a": 0,
+      "e": "Işık elektromanyetik dalgadır ve boşlukta da yayılabilir; mekanik dalgalar ortam gerektirir."
+    },
+    {
+      "o": "FİZ.10.4.4",
+      "d": 3,
+      "q": "Bir yaydaki dalganın yayılma sürati 12 m/s, frekansı 4 Hz ise dalga boyu kaç metredir?",
+      "s": [
+        "3",
+        "48",
+        "16",
+        "0,33"
+      ],
+      "a": 0,
+      "e": "v = λ · f bağıntısından λ = v/f = 12/4 = 3 m olur."
+    },
+    {
+      "o": "FİZ.10.4.4",
+      "d": 3,
+      "q": "Bir yay dalgasının frekansı artırılırsa (yay aynı kalırsa) aşağıdakilerden hangisi değişmez?",
+      "s": [
+        "Dalganın yayılma sürati",
+        "Dalga boyu",
+        "Periyot",
+        "Bir saniyedeki titreşim sayısı"
+      ],
+      "a": 0,
+      "e": "Dalganın sürati ortama bağlıdır; frekans değişse de aynı yayda sürat sabit kalır, dalga boyu ise değişir."
+    },
+    {
+      "o": "FİZ.10.4.5",
+      "d": 3,
+      "q": "Su dalgaları derin ortamdan sığ ortama geçerken dalga boyu ve sürati nasıl değişir?",
+      "s": [
+        "İkisi de azalır",
+        "İkisi de artar",
+        "Sürat artar, dalga boyu azalır",
+        "İkisi de değişmez"
+      ],
+      "a": 0,
+      "e": "Sığ ortamda su dalgaları yavaşlar; frekans sabit kaldığından dalga boyu da kısalır."
+    },
+    {
+      "o": "FİZ.10.4.6",
+      "d": 2,
+      "q": "Deprem sırasında yapıların kendi titreşim frekansıyla deprem dalgalarının frekansının eşleşmesi sonucu büyük salınımlar oluşmasına ne ad verilir?",
+      "s": [
+        "Rezonans",
+        "Kırınım",
+        "Girişim",
+        "Kırılma"
+      ],
+      "a": 0,
+      "e": "Bir sistemin doğal frekansına eşit frekanslı bir etkiyle genliğinin büyük ölçüde artmasına rezonans denir."
+    },
+    {
+      "o": "FİZ.10.4.7",
+      "d": 3,
+      "q": "Depreme dayanıklı binalarda kullanılan sismik izolatörlerin işlevi nedir?",
+      "s": [
+        "Yer hareketinin binaya aktarılmasını azaltmak",
+        "Binanın ağırlığını artırmak",
+        "Binanın doğal frekansını deprem frekansına eşitlemek",
+        "Elektrik üretmek"
+      ],
+      "a": 0,
+      "e": "Sismik izolatörler binayı zeminden kısmen ayırarak deprem dalgalarının binaya aktarılan etkisini azaltır."
+    },
+    {
+      "o": "FİZ.10.4.1",
+      "d": 2,
+      "q": "Frekansı 5 Hz olan bir dalga kaynağının periyodu kaç saniyedir?",
+      "s": [
+        "0,2 s",
+        "5 s",
+        "2 s",
+        "0,5 s"
+      ],
+      "a": 0,
+      "e": "T = 1 / f = 1 / 5 = 0,2 saniye."
+    },
+    {
+      "o": "FİZ.10.4.2",
+      "d": 2,
+      "q": "Dalga boyu 4 m ve frekansı 3 Hz olan bir dalganın yayılma hızı kaç m/s'dir?",
+      "s": [
+        "12 m/s",
+        "7 m/s",
+        "0,75 m/s",
+        "1,33 m/s"
+      ],
+      "a": 0,
+      "e": "v = λ · f = 4 · 3 = 12 m/s."
+    },
+    {
+      "o": "FİZ.10.4.3",
+      "d": 2,
+      "q": "Aşağıdaki dalgalardan hangisi yayılabilmek için maddesel ortama ihtiyaç DUYMAZ?",
+      "s": [
+        "Işık dalgası (elektromanyetik)",
+        "Ses dalgası",
+        "Su dalgası",
+        "Deprem dalgası"
+      ],
+      "a": 0,
+      "e": "Elektromanyetik dalgalar boşlukta yayılabilir; ses, su ve deprem mekanik dalgalardır."
+    },
+    {
+      "o": "FİZ.10.4.4",
+      "d": 3,
+      "q": "Su dalgaları derin ortamdan sığ ortama geçtiğinde hızı ve dalga boyu nasıl değişir?",
+      "s": [
+        "Hızı ve dalga boyu azalır, frekansı değişmez.",
+        "Hızı artar, dalga boyu azalır.",
+        "Frekansı azalır, hızı sabit kalır.",
+        "Hızı ve frekansı artar."
+      ],
+      "a": 0,
+      "e": "Frekans yalnızca kaynağa bağlıdır; sığ ortamda su dalgasının hızı ve dalga boyu azalır."
+    },
+    {
+      "o": "FİZ.10.4.3",
+      "d": 2,
+      "q": "Sesin ince ya da kalın duyulmasını belirleyen temel fiziksel özellik hangisidir?",
+      "s": [
+        "Frekans (yükseklik)",
+        "Genlik (şiddet)",
+        "Sürat",
+        "Ortam yoğunluğu"
+      ],
+      "a": 0,
+      "e": "Frekansı yüksek sesler ince (tiz), düşük sesler kalın (pes) duyulur."
+    }
   ],
   "lise-11-fizik-t1": [
-    {"o": "FİZ.11.1.1", "d": 2, "q": "Hava direncinin ihmal edildiği bir ortamda serbest bırakılan bir cismin 3 s sonraki hızı kaç m/s'dir? (g = 10 m/s²)", "s": ["30", "45", "10", "90"], "a": 0, "e": "Serbest düşmede v = g · t = 10 · 3 = 30 m/s."},
-    {"o": "FİZ.11.1.4", "d": 2, "q": "Kütlesi 4 kg olan bir cisme net 12 N kuvvet uygulanırsa ivmesi kaç m/s² olur?", "s": ["3", "48", "16", "8"], "a": 0, "e": "Newton'un 2. yasası: a = F/m = 12/4 = 3 m/s²."},
-    {"o": "FİZ.11.1.4", "d": 2, "q": "Bir masa üzerindeki kitabın masaya uyguladığı kuvvete karşılık masanın kitaba uyguladığı kuvvet hangi yasayla açıklanır?", "s": ["Etki-tepki (Newton'un 3. yasası)", "Eylemsizlik (1. yasa)", "Dinamiğin temel yasası (2. yasa)", "Kütle çekim yasası"], "a": 0, "e": "Her etkiye eşit büyüklükte ve zıt yönlü bir tepki vardır; bu Newton'un 3. yasasıdır."},
-    {"o": "FİZ.11.1.7", "d": 3, "q": "Yatay düzlemde ağırlığı 50 N olan bir cisim ile yüzey arasındaki kinetik sürtünme katsayısı 0,2'dir. Kayan cisme etki eden sürtünme kuvveti kaç N'dir?", "s": ["10", "250", "0,4", "50"], "a": 0, "e": "Yatay düzlemde normal kuvvet ağırlığa eşittir. Fs = k · N = 0,2 · 50 = 10 N."},
-    {"o": "FİZ.11.1.10", "d": 3, "q": "Düzgün çembersel hareket yapan bir cismin hızı için hangisi doğrudur?", "s": ["Büyüklüğü sabit, yönü sürekli değişir.", "Büyüklüğü ve yönü sabittir.", "Büyüklüğü sürekli artar.", "Yönü merkeze doğrudur."], "a": 0, "e": "Düzgün çembersel harekette sürat sabittir ama hız vektörü çembere teğet olduğu için yönü sürekli değişir; ivme merkeze doğrudur."},
-    {"o": "FİZ.11.1.1", "d": 2, "q": "Hava direncinin ihmal edildiği bir ortamda 45 m yükseklikten serbest bırakılan bir cisim kaç saniyede yere düşer? (g = 10 m/s²)", "s": ["3", "4,5", "9", "2"], "a": 0, "e": "h = (1/2)gt² ise 45 = 5t², t² = 9 ve t = 3 s bulunur."},
-    {"o": "FİZ.11.1.2", "d": 2, "q": "Hava direncinin olmadığı bir ortamda aynı yükseklikten bırakılan bir tüy ve bir çekiç için hangisi doğrudur?", "s": ["Aynı anda yere düşerler", "Çekiç önce düşer", "Tüy önce düşer", "Tüy hiç düşmez"], "a": 0, "e": "Hava direnci yoksa tüm cisimler kütlelerinden bağımsız olarak aynı ivmeyle düşer ve aynı anda yere ulaşır."},
-    {"o": "FİZ.11.1.3", "d": 3, "q": "Yatay olarak 20 m/s hızla atılan bir cisim 2 saniye sonra yere düşüyor. Cismin yatayda aldığı yol kaç metredir? (Hava direnci yok)", "s": ["40", "20", "10", "80"], "a": 0, "e": "Yatay atışta yatay hız sabit kalır: x = 20 · 2 = 40 m."},
-    {"o": "FİZ.11.1.3", "d": 3, "q": "Yatay atış hareketinde cismin düşey hızı için hangisi doğrudur?", "s": ["Yer çekimi ivmesiyle düzgün artar", "Sabit kalır", "Sürekli azalır", "Yatay hızla aynıdır"], "a": 0, "e": "Düşeyde cisim serbest düşme yapar; düşey hızı her saniye g kadar artar."},
-    {"o": "FİZ.11.1.4", "d": 2, "q": "Newton'un birinci hareket yasası (eylemsizlik) neyi ifade eder?", "s": ["Net kuvvet etki etmeyen cisim hareket durumunu korur", "Kuvvet ivmeyle orantılıdır", "Her etkiye eşit ve zıt bir tepki vardır", "Kütle çekimi uzaklıkla azalır"], "a": 0, "e": "Net kuvvet sıfırsa duran cisim durmaya, hareket eden cisim sabit hızla gitmeye devam eder."},
-    {"o": "FİZ.11.1.5", "d": 3, "q": "Sürtünmesiz yatay düzlemde 3 kg ve 2 kg'lık bitişik iki kutuya 20 N yatay kuvvet uygulanıyor. Sistemin ivmesi kaç m/s²'dir?", "s": ["4", "10", "6,7", "2"], "a": 0, "e": "Toplam kütle 5 kg'dır; a = F/m = 20/5 = 4 m/s²."},
-    {"o": "FİZ.11.1.6", "d": 2, "q": "Statik sürtünme kuvveti ile kinetik sürtünme kuvveti karşılaştırıldığında hangisi genellikle doğrudur?", "s": ["En büyük statik sürtünme kinetik sürtünmeden büyüktür", "Kinetik sürtünme her zaman daha büyüktür", "İkisi her zaman eşittir", "Statik sürtünme sıfırdır"], "a": 0, "e": "Duran bir cismi harekete geçirmek, hareket hâlinde tutmaktan daha fazla kuvvet gerektirir."},
-    {"o": "FİZ.11.1.7", "d": 3, "q": "Kütlesi 5 kg olan bir kutu yatay yüzeyde kayarken sürtünme katsayısı 0,4 ise sürtünme kuvveti kaç N'dur? (g = 10 m/s²)", "s": ["20", "2", "50", "12,5"], "a": 0, "e": "Sürtünme kuvveti k · N = 0,4 · 5 · 10 = 20 N olur."},
-    {"o": "FİZ.11.1.8", "d": 3, "q": "Paraşütçü paraşütünü açtıktan bir süre sonra sabit hızla düşer. Bu durumun nedeni nedir?", "s": ["Hava direncinin ağırlığa eşitlenmesi", "Yer çekiminin sıfırlanması", "Paraşütçünün kütlesinin azalması", "Hava direncinin ortadan kalkması"], "a": 0, "e": "Hava direnci hızla artar; ağırlığa eşit olduğunda net kuvvet sıfır olur ve cisim limit hızla düşer."},
-    {"o": "FİZ.11.1.10", "d": 3, "q": "Yarıçapı 2 m olan çembersel yörüngede 4 m/s sabit süratle dönen cismin merkezcil ivmesi kaç m/s²'dir?", "s": ["8", "2", "16", "4"], "a": 0, "e": "Merkezcil ivme a = v²/r = 16/2 = 8 m/s² olur."}
+    {
+      "o": "FİZ.11.1.1",
+      "d": 2,
+      "q": "Hava direncinin ihmal edildiği bir ortamda serbest bırakılan bir cismin 3 s sonraki hızı kaç m/s'dir? (g = 10 m/s²)",
+      "s": [
+        "30",
+        "45",
+        "10",
+        "90"
+      ],
+      "a": 0,
+      "e": "Serbest düşmede v = g · t = 10 · 3 = 30 m/s."
+    },
+    {
+      "o": "FİZ.11.1.4",
+      "d": 2,
+      "q": "Kütlesi 4 kg olan bir cisme net 12 N kuvvet uygulanırsa ivmesi kaç m/s² olur?",
+      "s": [
+        "3",
+        "48",
+        "16",
+        "8"
+      ],
+      "a": 0,
+      "e": "Newton'un 2. yasası: a = F/m = 12/4 = 3 m/s²."
+    },
+    {
+      "o": "FİZ.11.1.4",
+      "d": 2,
+      "q": "Bir masa üzerindeki kitabın masaya uyguladığı kuvvete karşılık masanın kitaba uyguladığı kuvvet hangi yasayla açıklanır?",
+      "s": [
+        "Etki-tepki (Newton'un 3. yasası)",
+        "Eylemsizlik (1. yasa)",
+        "Dinamiğin temel yasası (2. yasa)",
+        "Kütle çekim yasası"
+      ],
+      "a": 0,
+      "e": "Her etkiye eşit büyüklükte ve zıt yönlü bir tepki vardır; bu Newton'un 3. yasasıdır."
+    },
+    {
+      "o": "FİZ.11.1.7",
+      "d": 3,
+      "q": "Yatay düzlemde ağırlığı 50 N olan bir cisim ile yüzey arasındaki kinetik sürtünme katsayısı 0,2'dir. Kayan cisme etki eden sürtünme kuvveti kaç N'dir?",
+      "s": [
+        "10",
+        "250",
+        "0,4",
+        "50"
+      ],
+      "a": 0,
+      "e": "Yatay düzlemde normal kuvvet ağırlığa eşittir. Fs = k · N = 0,2 · 50 = 10 N."
+    },
+    {
+      "o": "FİZ.11.1.10",
+      "d": 3,
+      "q": "Düzgün çembersel hareket yapan bir cismin hızı için hangisi doğrudur?",
+      "s": [
+        "Büyüklüğü sabit, yönü sürekli değişir.",
+        "Büyüklüğü ve yönü sabittir.",
+        "Büyüklüğü sürekli artar.",
+        "Yönü merkeze doğrudur."
+      ],
+      "a": 0,
+      "e": "Düzgün çembersel harekette sürat sabittir ama hız vektörü çembere teğet olduğu için yönü sürekli değişir; ivme merkeze doğrudur."
+    },
+    {
+      "o": "FİZ.11.1.1",
+      "d": 2,
+      "q": "Hava direncinin ihmal edildiği bir ortamda 45 m yükseklikten serbest bırakılan bir cisim kaç saniyede yere düşer? (g = 10 m/s²)",
+      "s": [
+        "3",
+        "4,5",
+        "9",
+        "2"
+      ],
+      "a": 0,
+      "e": "h = (1/2)gt² ise 45 = 5t², t² = 9 ve t = 3 s bulunur."
+    },
+    {
+      "o": "FİZ.11.1.2",
+      "d": 2,
+      "q": "Hava direncinin olmadığı bir ortamda aynı yükseklikten bırakılan bir tüy ve bir çekiç için hangisi doğrudur?",
+      "s": [
+        "Aynı anda yere düşerler",
+        "Çekiç önce düşer",
+        "Tüy önce düşer",
+        "Tüy hiç düşmez"
+      ],
+      "a": 0,
+      "e": "Hava direnci yoksa tüm cisimler kütlelerinden bağımsız olarak aynı ivmeyle düşer ve aynı anda yere ulaşır."
+    },
+    {
+      "o": "FİZ.11.1.3",
+      "d": 3,
+      "q": "Yatay olarak 20 m/s hızla atılan bir cisim 2 saniye sonra yere düşüyor. Cismin yatayda aldığı yol kaç metredir? (Hava direnci yok)",
+      "s": [
+        "40",
+        "20",
+        "10",
+        "80"
+      ],
+      "a": 0,
+      "e": "Yatay atışta yatay hız sabit kalır: x = 20 · 2 = 40 m."
+    },
+    {
+      "o": "FİZ.11.1.3",
+      "d": 3,
+      "q": "Yatay atış hareketinde cismin düşey hızı için hangisi doğrudur?",
+      "s": [
+        "Yer çekimi ivmesiyle düzgün artar",
+        "Sabit kalır",
+        "Sürekli azalır",
+        "Yatay hızla aynıdır"
+      ],
+      "a": 0,
+      "e": "Düşeyde cisim serbest düşme yapar; düşey hızı her saniye g kadar artar."
+    },
+    {
+      "o": "FİZ.11.1.4",
+      "d": 2,
+      "q": "Newton'un birinci hareket yasası (eylemsizlik) neyi ifade eder?",
+      "s": [
+        "Net kuvvet etki etmeyen cisim hareket durumunu korur",
+        "Kuvvet ivmeyle orantılıdır",
+        "Her etkiye eşit ve zıt bir tepki vardır",
+        "Kütle çekimi uzaklıkla azalır"
+      ],
+      "a": 0,
+      "e": "Net kuvvet sıfırsa duran cisim durmaya, hareket eden cisim sabit hızla gitmeye devam eder."
+    },
+    {
+      "o": "FİZ.11.1.5",
+      "d": 3,
+      "q": "Sürtünmesiz yatay düzlemde 3 kg ve 2 kg'lık bitişik iki kutuya 20 N yatay kuvvet uygulanıyor. Sistemin ivmesi kaç m/s²'dir?",
+      "s": [
+        "4",
+        "10",
+        "6,7",
+        "2"
+      ],
+      "a": 0,
+      "e": "Toplam kütle 5 kg'dır; a = F/m = 20/5 = 4 m/s²."
+    },
+    {
+      "o": "FİZ.11.1.6",
+      "d": 2,
+      "q": "Statik sürtünme kuvveti ile kinetik sürtünme kuvveti karşılaştırıldığında hangisi genellikle doğrudur?",
+      "s": [
+        "En büyük statik sürtünme kinetik sürtünmeden büyüktür",
+        "Kinetik sürtünme her zaman daha büyüktür",
+        "İkisi her zaman eşittir",
+        "Statik sürtünme sıfırdır"
+      ],
+      "a": 0,
+      "e": "Duran bir cismi harekete geçirmek, hareket hâlinde tutmaktan daha fazla kuvvet gerektirir."
+    },
+    {
+      "o": "FİZ.11.1.7",
+      "d": 3,
+      "q": "Kütlesi 5 kg olan bir kutu yatay yüzeyde kayarken sürtünme katsayısı 0,4 ise sürtünme kuvveti kaç N'dur? (g = 10 m/s²)",
+      "s": [
+        "20",
+        "2",
+        "50",
+        "12,5"
+      ],
+      "a": 0,
+      "e": "Sürtünme kuvveti k · N = 0,4 · 5 · 10 = 20 N olur."
+    },
+    {
+      "o": "FİZ.11.1.8",
+      "d": 3,
+      "q": "Paraşütçü paraşütünü açtıktan bir süre sonra sabit hızla düşer. Bu durumun nedeni nedir?",
+      "s": [
+        "Hava direncinin ağırlığa eşitlenmesi",
+        "Yer çekiminin sıfırlanması",
+        "Paraşütçünün kütlesinin azalması",
+        "Hava direncinin ortadan kalkması"
+      ],
+      "a": 0,
+      "e": "Hava direnci hızla artar; ağırlığa eşit olduğunda net kuvvet sıfır olur ve cisim limit hızla düşer."
+    },
+    {
+      "o": "FİZ.11.1.10",
+      "d": 3,
+      "q": "Yarıçapı 2 m olan çembersel yörüngede 4 m/s sabit süratle dönen cismin merkezcil ivmesi kaç m/s²'dir?",
+      "s": [
+        "8",
+        "2",
+        "16",
+        "4"
+      ],
+      "a": 0,
+      "e": "Merkezcil ivme a = v²/r = 16/2 = 8 m/s² olur."
+    },
+    {
+      "o": "FİZ.11.1.1",
+      "d": 2,
+      "q": "Kütlesi 3 kg olan cisim 8 m/s hızla hareket ediyorsa çizgisel momentumu kaç kg·m/s'dir?",
+      "s": [
+        "24",
+        "11",
+        "96",
+        "12"
+      ],
+      "a": 0,
+      "e": "p = m · v = 3 · 8 = 24 kg·m/s."
+    },
+    {
+      "o": "FİZ.11.1.2",
+      "d": 2,
+      "q": "Bir cisme 15 N kuvvet 4 saniye boyunca uygulanırsa cisme verilen itme kaç N·s olur?",
+      "s": [
+        "60",
+        "19",
+        "3,75",
+        "30"
+      ],
+      "a": 0,
+      "e": "İtme I = F · Δt = 15 · 4 = 60 N·s."
+    },
+    {
+      "o": "FİZ.11.1.3",
+      "d": 3,
+      "q": "Dönme noktasına 0,5 m uzaklıktan çubuğa dik olarak uygulanan 20 N kuvvetin torku kaç N·m'dir?",
+      "s": [
+        "10",
+        "40",
+        "20,5",
+        "5"
+      ],
+      "a": 0,
+      "e": "τ = F · d = 20 · 0,5 = 10 N·m."
+    },
+    {
+      "o": "FİZ.11.1.4",
+      "d": 3,
+      "q": "Dış kuvvetlerin bileşkesinin sıfır olduğu bir çarpışmada her zaman korunan fiziksel büyüklük hangisidir?",
+      "s": [
+        "Toplam çizgisel momentum",
+        "Kinetik enerji",
+        "Cisimlerin hızları",
+        "Sıcaklık"
+      ],
+      "a": 0,
+      "e": "Esnek veya esnek olmayan tüm izole çarpışmalarda toplam momentum korunur."
+    },
+    {
+      "o": "FİZ.11.1.3",
+      "d": 2,
+      "q": "Bir sistemin dengede kalabilmesi için hangisi sağlanmalıdır?",
+      "s": [
+        "Hem net kuvvet hem net tork sıfır olmalıdır.",
+        "Yalnızca net kuvvet sıfır olmalıdır.",
+        "Yalnızca net tork sıfır olmalıdır.",
+        "Kütle sıfır olmalıdır."
+      ],
+      "a": 0,
+      "e": "Statik denge için ΣF = 0 ve Στ = 0 şartlarının ikisi de sağlanmalıdır."
+    }
   ],
   "lise-11-fizik-t2": [
-    {"o": "FİZ.11.2.1", "d": 2, "q": "Aralarındaki uzaklık iki katına çıkarılan iki yük arasındaki elektriksel kuvvet nasıl değişir?", "s": ["Dörtte birine iner.", "Yarıya iner.", "İki katına çıkar.", "Değişmez."], "a": 0, "e": "Coulomb yasasına göre kuvvet uzaklığın karesiyle ters orantılıdır: (1/2)² = 1/4."},
-    {"o": "FİZ.11.2.4", "d": 1, "q": "İki mıknatısın aynı kutupları birbirine yaklaştırılırsa ne olur?", "s": ["Birbirini iter.", "Birbirini çeker.", "Etkileşmez.", "Kutupları yer değiştirir."], "a": 0, "e": "Mıknatıslarda aynı kutuplar birbirini iter, zıt kutuplar çeker."},
-    {"o": "FİZ.11.2.3", "d": 2, "q": "Yıldırım düşen bir otomobilin içindeki insanların zarar görmemesi hangi ilkeyle açıklanır?", "s": ["Faraday kafesi etkisi", "Arşimet ilkesi", "Pascal ilkesi", "Bernoulli ilkesi"], "a": 0, "e": "Metal kaplama yükü dış yüzeyde tutar ve içerideki elektrik alanı sıfır olur; bu Faraday kafesi etkisidir."},
-    {"o": "FİZ.11.2.13", "d": 3, "q": "Primer sarım sayısı 200, sekonder sarım sayısı 50 olan ideal bir transformatörün primerine 220 V uygulanıyor. Sekonder gerilim kaç V'tur?", "s": ["55", "880", "220", "110"], "a": 0, "e": "Vs/Vp = Ns/Np ise Vs = 220 · 50/200 = 55 V. Bu bir alçaltıcı transformatördür."},
-    {"o": "FİZ.11.2.9", "d": 3, "q": "Elektrik motorunun çalışma prensibi hangisine dayanır?", "s": ["Manyetik alan içindeki akım geçen tele kuvvet etki etmesine", "Yüklerin sürtünmeyle elektriklenmesine", "Işığın kırılmasına", "Sıvıların kaldırma kuvvetine"], "a": 0, "e": "Manyetik alandaki akım taşıyan iletkene kuvvet etki eder; bu kuvvet bobini döndürerek elektrik enerjisini hareket enerjisine çevirir."},
-    {"o": "FİZ.11.2.1", "d": 2, "q": "İki noktasal yükten birinin büyüklüğü 3 katına çıkarılırsa aralarındaki elektriksel kuvvet kaç katına çıkar?", "s": ["3", "9", "1/3", "6"], "a": 0, "e": "Coulomb yasasına göre kuvvet yüklerin çarpımıyla doğru orantılıdır; bir yük 3 katına çıkınca kuvvet de 3 katına çıkar."},
-    {"o": "FİZ.11.2.1", "d": 2, "q": "Zıt işaretli iki yük arasındaki elektriksel kuvvet nasıldır?", "s": ["Çekicidir", "İticidir", "Sıfırdır", "Yüklerden bağımsızdır"], "a": 0, "e": "Zıt işaretli yükler birbirini çeker, aynı işaretli yükler iter."},
-    {"o": "FİZ.11.2.2", "d": 3, "q": "Noktasal bir yükten uzaklık 2 katına çıkarılırsa elektrik alan şiddeti nasıl değişir?", "s": ["1/4'üne iner", "Yarıya iner", "2 katına çıkar", "Değişmez"], "a": 0, "e": "Elektrik alan E = kq/d² olduğundan uzaklık 2 katına çıkınca alan 1/4'üne iner."},
-    {"o": "FİZ.11.2.3", "d": 2, "q": "Faraday kafesinin işlevi nedir?", "s": ["İçindeki alanı dış elektrik alanlardan korumak", "Elektrik üretmek", "Manyetik alanı artırmak", "Işığı yansıtmak"], "a": 0, "e": "İletken kafes, yükleri dış yüzeyinde toplayarak iç bölgede elektrik alanın sıfır olmasını sağlar."},
-    {"o": "FİZ.11.2.5", "d": 3, "q": "Akım geçen düz bir telin etrafındaki manyetik alanın yönü hangi kuralla bulunur?", "s": ["Sağ el kuralı", "Sol el kuralı", "Pascal prensibi", "Lenz yasası"], "a": 0, "e": "Sağ elin başparmağı akım yönünü gösterdiğinde parmakların kıvrılma yönü manyetik alanın yönünü verir."},
-    {"o": "FİZ.11.2.6", "d": 3, "q": "Bir akım makarasının (bobin) merkezindeki manyetik alanı artırmak için ne yapılabilir?", "s": ["Sarım sayısını ve akımı artırmak", "Akımı azaltmak", "Makaranın boyunu uzatıp sarım sayısını azaltmak", "Demir çekirdeği çıkarmak"], "a": 0, "e": "Makaradaki manyetik alan, birim uzunluktaki sarım sayısı ve akım şiddetiyle doğru orantılıdır."},
-    {"o": "FİZ.11.2.7", "d": 2, "q": "Hurdalıklarda ağır metal parçaları kaldırmak için kullanılan araç hangi ilkeye dayanır?", "s": ["Elektromıknatıs", "Kaldırma kuvveti", "Basınç", "Sürtünme"], "a": 0, "e": "Elektromıknatıslar akım geçtiğinde mıknatıs özelliği kazanır; akım kesilince yükü bırakır."},
-    {"o": "FİZ.11.2.10", "d": 3, "q": "Manyetik akı aşağıdakilerden hangisine bağlı değildir?", "s": ["Yüzeyin yapıldığı maddenin rengi", "Manyetik alan şiddeti", "Yüzeyin alanı", "Alan çizgileri ile yüzey arasındaki açı"], "a": 0, "e": "Manyetik akı Φ = B · A · cos θ ile hesaplanır; yüzeyin rengi akıyı etkilemez."},
-    {"o": "FİZ.11.2.11", "d": 3, "q": "Bir halkadan geçen manyetik akı 0,2 saniyede 0,6 Wb değişiyorsa halkada oluşan indüksiyon emk'sı kaç volttur?", "s": ["3", "0,12", "0,3", "12"], "a": 0, "e": "Faraday yasasına göre emk = ΔΦ/Δt = 0,6/0,2 = 3 V olur."},
-    {"o": "FİZ.11.2.13", "d": 3, "q": "Elektrik santrallerinden evlere taşınan elektriğin yüksek gerilimle iletilmesinin nedeni nedir?", "s": ["Akımı azaltarak iletim hatlarındaki enerji kaybını azaltmak", "Akımı artırmak", "Tellerin daha ucuz olması", "Gerilimin evlerde kullanılabilir olması"], "a": 0, "e": "Yüksek gerilimde aynı güç daha düşük akımla taşınır; bu da tellerde ısıya dönüşen kaybı azaltır."}
+    {
+      "o": "FİZ.11.2.1",
+      "d": 2,
+      "q": "Aralarındaki uzaklık iki katına çıkarılan iki yük arasındaki elektriksel kuvvet nasıl değişir?",
+      "s": [
+        "Dörtte birine iner.",
+        "Yarıya iner.",
+        "İki katına çıkar.",
+        "Değişmez."
+      ],
+      "a": 0,
+      "e": "Coulomb yasasına göre kuvvet uzaklığın karesiyle ters orantılıdır: (1/2)² = 1/4."
+    },
+    {
+      "o": "FİZ.11.2.4",
+      "d": 1,
+      "q": "İki mıknatısın aynı kutupları birbirine yaklaştırılırsa ne olur?",
+      "s": [
+        "Birbirini iter.",
+        "Birbirini çeker.",
+        "Etkileşmez.",
+        "Kutupları yer değiştirir."
+      ],
+      "a": 0,
+      "e": "Mıknatıslarda aynı kutuplar birbirini iter, zıt kutuplar çeker."
+    },
+    {
+      "o": "FİZ.11.2.3",
+      "d": 2,
+      "q": "Yıldırım düşen bir otomobilin içindeki insanların zarar görmemesi hangi ilkeyle açıklanır?",
+      "s": [
+        "Faraday kafesi etkisi",
+        "Arşimet ilkesi",
+        "Pascal ilkesi",
+        "Bernoulli ilkesi"
+      ],
+      "a": 0,
+      "e": "Metal kaplama yükü dış yüzeyde tutar ve içerideki elektrik alanı sıfır olur; bu Faraday kafesi etkisidir."
+    },
+    {
+      "o": "FİZ.11.2.13",
+      "d": 3,
+      "q": "Primer sarım sayısı 200, sekonder sarım sayısı 50 olan ideal bir transformatörün primerine 220 V uygulanıyor. Sekonder gerilim kaç V'tur?",
+      "s": [
+        "55",
+        "880",
+        "220",
+        "110"
+      ],
+      "a": 0,
+      "e": "Vs/Vp = Ns/Np ise Vs = 220 · 50/200 = 55 V. Bu bir alçaltıcı transformatördür."
+    },
+    {
+      "o": "FİZ.11.2.9",
+      "d": 3,
+      "q": "Elektrik motorunun çalışma prensibi hangisine dayanır?",
+      "s": [
+        "Manyetik alan içindeki akım geçen tele kuvvet etki etmesine",
+        "Yüklerin sürtünmeyle elektriklenmesine",
+        "Işığın kırılmasına",
+        "Sıvıların kaldırma kuvvetine"
+      ],
+      "a": 0,
+      "e": "Manyetik alandaki akım taşıyan iletkene kuvvet etki eder; bu kuvvet bobini döndürerek elektrik enerjisini hareket enerjisine çevirir."
+    },
+    {
+      "o": "FİZ.11.2.1",
+      "d": 2,
+      "q": "İki noktasal yükten birinin büyüklüğü 3 katına çıkarılırsa aralarındaki elektriksel kuvvet kaç katına çıkar?",
+      "s": [
+        "3",
+        "9",
+        "1/3",
+        "6"
+      ],
+      "a": 0,
+      "e": "Coulomb yasasına göre kuvvet yüklerin çarpımıyla doğru orantılıdır; bir yük 3 katına çıkınca kuvvet de 3 katına çıkar."
+    },
+    {
+      "o": "FİZ.11.2.1",
+      "d": 2,
+      "q": "Zıt işaretli iki yük arasındaki elektriksel kuvvet nasıldır?",
+      "s": [
+        "Çekicidir",
+        "İticidir",
+        "Sıfırdır",
+        "Yüklerden bağımsızdır"
+      ],
+      "a": 0,
+      "e": "Zıt işaretli yükler birbirini çeker, aynı işaretli yükler iter."
+    },
+    {
+      "o": "FİZ.11.2.2",
+      "d": 3,
+      "q": "Noktasal bir yükten uzaklık 2 katına çıkarılırsa elektrik alan şiddeti nasıl değişir?",
+      "s": [
+        "1/4'üne iner",
+        "Yarıya iner",
+        "2 katına çıkar",
+        "Değişmez"
+      ],
+      "a": 0,
+      "e": "Elektrik alan E = kq/d² olduğundan uzaklık 2 katına çıkınca alan 1/4'üne iner."
+    },
+    {
+      "o": "FİZ.11.2.3",
+      "d": 2,
+      "q": "Faraday kafesinin işlevi nedir?",
+      "s": [
+        "İçindeki alanı dış elektrik alanlardan korumak",
+        "Elektrik üretmek",
+        "Manyetik alanı artırmak",
+        "Işığı yansıtmak"
+      ],
+      "a": 0,
+      "e": "İletken kafes, yükleri dış yüzeyinde toplayarak iç bölgede elektrik alanın sıfır olmasını sağlar."
+    },
+    {
+      "o": "FİZ.11.2.5",
+      "d": 3,
+      "q": "Akım geçen düz bir telin etrafındaki manyetik alanın yönü hangi kuralla bulunur?",
+      "s": [
+        "Sağ el kuralı",
+        "Sol el kuralı",
+        "Pascal prensibi",
+        "Lenz yasası"
+      ],
+      "a": 0,
+      "e": "Sağ elin başparmağı akım yönünü gösterdiğinde parmakların kıvrılma yönü manyetik alanın yönünü verir."
+    },
+    {
+      "o": "FİZ.11.2.6",
+      "d": 3,
+      "q": "Bir akım makarasının (bobin) merkezindeki manyetik alanı artırmak için ne yapılabilir?",
+      "s": [
+        "Sarım sayısını ve akımı artırmak",
+        "Akımı azaltmak",
+        "Makaranın boyunu uzatıp sarım sayısını azaltmak",
+        "Demir çekirdeği çıkarmak"
+      ],
+      "a": 0,
+      "e": "Makaradaki manyetik alan, birim uzunluktaki sarım sayısı ve akım şiddetiyle doğru orantılıdır."
+    },
+    {
+      "o": "FİZ.11.2.7",
+      "d": 2,
+      "q": "Hurdalıklarda ağır metal parçaları kaldırmak için kullanılan araç hangi ilkeye dayanır?",
+      "s": [
+        "Elektromıknatıs",
+        "Kaldırma kuvveti",
+        "Basınç",
+        "Sürtünme"
+      ],
+      "a": 0,
+      "e": "Elektromıknatıslar akım geçtiğinde mıknatıs özelliği kazanır; akım kesilince yükü bırakır."
+    },
+    {
+      "o": "FİZ.11.2.10",
+      "d": 3,
+      "q": "Manyetik akı aşağıdakilerden hangisine bağlı değildir?",
+      "s": [
+        "Yüzeyin yapıldığı maddenin rengi",
+        "Manyetik alan şiddeti",
+        "Yüzeyin alanı",
+        "Alan çizgileri ile yüzey arasındaki açı"
+      ],
+      "a": 0,
+      "e": "Manyetik akı Φ = B · A · cos θ ile hesaplanır; yüzeyin rengi akıyı etkilemez."
+    },
+    {
+      "o": "FİZ.11.2.11",
+      "d": 3,
+      "q": "Bir halkadan geçen manyetik akı 0,2 saniyede 0,6 Wb değişiyorsa halkada oluşan indüksiyon emk'sı kaç volttur?",
+      "s": [
+        "3",
+        "0,12",
+        "0,3",
+        "12"
+      ],
+      "a": 0,
+      "e": "Faraday yasasına göre emk = ΔΦ/Δt = 0,6/0,2 = 3 V olur."
+    },
+    {
+      "o": "FİZ.11.2.13",
+      "d": 3,
+      "q": "Elektrik santrallerinden evlere taşınan elektriğin yüksek gerilimle iletilmesinin nedeni nedir?",
+      "s": [
+        "Akımı azaltarak iletim hatlarındaki enerji kaybını azaltmak",
+        "Akımı artırmak",
+        "Tellerin daha ucuz olması",
+        "Gerilimin evlerde kullanılabilir olması"
+      ],
+      "a": 0,
+      "e": "Yüksek gerilimde aynı güç daha düşük akımla taşınır; bu da tellerde ısıya dönüşen kaybı azaltır."
+    },
+    {
+      "o": "FİZ.11.2.1",
+      "d": 2,
+      "q": "İki noktasal yük arasındaki uzaklık 2 katına çıkarılırsa aralarındaki Coulomb kuvveti nasıl değişir?",
+      "s": [
+        "Dörtte birine iner (1/4).",
+        "Yarıya iner (1/2).",
+        "İki katına çıkar.",
+        "Dört katına çıkar."
+      ],
+      "a": 0,
+      "e": "F = k·q₁q₂/d² olduğundan d iki katına çıkınca kuvvet 2² = 4 kat azalır."
+    },
+    {
+      "o": "FİZ.11.2.2",
+      "d": 2,
+      "q": "Üzerinden akım geçen düz bir telin çevresinde oluşan fiziksel alan hangisidir?",
+      "s": [
+        "Manyetik alan",
+        "Yer çekimi alanı",
+        "Ses alanı",
+        "Işık alanı"
+      ],
+      "a": 0,
+      "e": "Oersted deneyiyle akım geçen iletkenin çevresinde dairesel manyetik alan oluştuğu gösterilmiştir."
+    },
+    {
+      "o": "FİZ.11.2.3",
+      "d": 3,
+      "q": "Sığası C = 4 µF olan bir kondansatör 10 V gerilimle yüklenirse depoladığı yük kaç µC olur?",
+      "s": [
+        "40 µC",
+        "2,5 µC",
+        "14 µC",
+        "20 µC"
+      ],
+      "a": 0,
+      "e": "q = C · V = 4 · 10 = 40 µC."
+    },
+    {
+      "o": "FİZ.11.2.4",
+      "d": 3,
+      "q": "Alternatif akımda gerilimi yükseltmek veya alçaltmak için kullanılan devre elemanı hangisidir?",
+      "s": [
+        "Transformatör",
+        "Diyot",
+        "Direnç",
+        "Sigorta"
+      ],
+      "a": 0,
+      "e": "Transformatörler elektromanyetik indüksiyonla AC gerilimini dönüştürür."
+    },
+    {
+      "o": "FİZ.11.2.2",
+      "d": 3,
+      "q": "Kapalı bir tel çerçeveden geçen manyetik akının zamanla değişmesi çerçevede ne oluşturur?",
+      "s": [
+        "İndüksiyon elektromotor kuvveti (emk) ve akımı",
+        "Statik sürtünme",
+        "Kütle artışı",
+        "Isı yalıtımı"
+      ],
+      "a": 0,
+      "e": "Faraday indüksiyon yasasına göre manyetik akı değişimi indüksiyon emk'si üretir."
+    }
   ],
   "lise-11-fizik-t3": [
-    {"o": "FİZ.11.3.2", "d": 2, "q": "Düzlem aynada oluşan görüntü için hangisi doğrudur?", "s": ["Sanal, düz ve cisimle aynı boydadır.", "Gerçek ve terstir.", "Cisimden büyüktür.", "Aynanın önünde oluşur."], "a": 0, "e": "Düzlem aynada görüntü sanaldır, düzdür, cisimle eşit boydadır ve aynaya cisimle eşit uzaklıktadır."},
-    {"o": "FİZ.11.3.3", "d": 2, "q": "Araçların yan aynalarında geniş görüş alanı sağlamak için hangi ayna kullanılır?", "s": ["Tümsek ayna", "Çukur ayna", "Düzlem ayna", "Kesik ayna"], "a": 0, "e": "Tümsek ayna her zaman küçük, düz ve sanal görüntü verir; görüş alanını genişletir."},
-    {"o": "FİZ.11.3.6", "d": 2, "q": "Havuzun dışından bakan birine havuzun derinliği nasıl görünür?", "s": ["Olduğundan daha sığ", "Olduğundan daha derin", "Olduğu gibi", "Tamamen görünmez"], "a": 0, "e": "Işık sudan havaya geçerken normalden uzaklaşarak kırılır; bu nedenle cisimler olduğundan yakın, havuz da daha sığ görünür."},
-    {"o": "FİZ.11.3.7", "d": 3, "q": "Fiber optik kablolarda ışığın kablo boyunca ilerlemesini sağlayan olay hangisidir?", "s": ["Tam yansıma", "Kırınım", "Girişim", "Soğurulma"], "a": 0, "e": "Işık, çekirdekten daha az yoğun kaplamaya sınır açısından büyük açıyla geldiğinde tam yansımaya uğrar ve kablo içinde ilerler."},
-    {"o": "FİZ.11.3.9", "d": 3, "q": "Miyop (uzağı göremeyen) göz kusurunun düzeltilmesinde hangi mercek kullanılır?", "s": ["Kalın kenarlı (ıraksak) mercek", "İnce kenarlı (yakınsak) mercek", "Düzlem ayna", "Prizma"], "a": 0, "e": "Miyopta görüntü retinanın önünde oluşur. Işığı dağıtan kalın kenarlı (ıraksak) mercek görüntüyü retinaya taşır."},
-    {"o": "FİZ.11.3.1", "d": 3, "q": "Bir ışık kaynağından uzaklık 2 katına çıkarılırsa yüzeydeki aydınlanma şiddeti nasıl değişir?", "s": ["1/4'üne iner", "Yarıya iner", "2 katına çıkar", "Değişmez"], "a": 0, "e": "Aydınlanma şiddeti uzaklığın karesiyle ters orantılıdır; uzaklık 2 katına çıkınca aydınlanma 1/4'üne iner."},
-    {"o": "FİZ.11.3.1", "d": 2, "q": "Aydınlanma şiddetinin SI birimi hangisidir?", "s": ["Lüks (lux)", "Kandela", "Lümen", "Watt"], "a": 0, "e": "Aydınlanma şiddeti lüks ile ölçülür; kandela ışık şiddeti, lümen ışık akısı birimidir."},
-    {"o": "FİZ.11.3.2", "d": 3, "q": "Aralarındaki açı 90° olan iki düzlem ayna arasına konulan bir cismin kaç görüntüsü oluşur?", "s": ["3", "2", "4", "1"], "a": 0, "e": "Görüntü sayısı n = 360/α − 1 bağıntısıyla bulunur: 360/90 − 1 = 3."},
-    {"o": "FİZ.11.3.3", "d": 2, "q": "Çukur aynanın odak noktasına konulan bir ışık kaynağından çıkan ışınlar aynadan nasıl yansır?", "s": ["Birbirine paralel olarak", "Odakta toplanarak", "Dağılarak merkeze", "Geldiği yoldan geri"], "a": 0, "e": "Odaktan gelen ışınlar çukur aynadan asal eksene paralel yansır; araba farlarında bu özellik kullanılır."},
-    {"o": "FİZ.11.3.4", "d": 3, "q": "Tümsek aynada oluşan görüntü için hangisi her zaman doğrudur?", "s": ["Sanal, düz ve cisimden küçüktür", "Gerçek ve terstir", "Cisimden büyüktür", "Ekranda elde edilebilir"], "a": 0, "e": "Tümsek aynada görüntü her zaman sanal, düz ve cisimden küçük oluşur."},
-    {"o": "FİZ.11.3.5", "d": 3, "q": "Işık havadan suya eğik geçerken normale göre nasıl kırılır?", "s": ["Normale yaklaşarak", "Normalden uzaklaşarak", "Kırılmadan", "Tam yansıma yaparak"], "a": 0, "e": "Işık az yoğun ortamdan çok yoğun ortama geçerken yavaşlar ve normale yaklaşarak kırılır."},
-    {"o": "FİZ.11.3.6", "d": 2, "q": "Suyun içindeki bir balığa havadan bakan gözlemci balığı nasıl görür?", "s": ["Olduğundan daha yakında (yüzeye yakın)", "Olduğundan daha derinde", "Tam yerinde", "Hiç göremez"], "a": 0, "e": "Sudan havaya geçen ışık normalden uzaklaşarak kırıldığı için balık olduğundan daha yukarıda görünür."},
-    {"o": "FİZ.11.3.7", "d": 2, "q": "Fiber optik kabloların günlük hayattaki en yaygın kullanım alanı hangisidir?", "s": ["Yüksek hızlı internet ve veri iletimi", "Elektrik enerjisi iletimi", "Su taşıma", "Isı yalıtımı"], "a": 0, "e": "Fiber optik kablolar ışık sinyalleriyle çok hızlı ve kayıpsız veri iletimi sağlar."},
-    {"o": "FİZ.11.3.8", "d": 3, "q": "Beyaz ışık bir prizmadan geçerken en çok kırılan renk hangisidir?", "s": ["Mor", "Kırmızı", "Sarı", "Yeşil"], "a": 0, "e": "Dalga boyu en kısa olan mor ışık prizmada en çok kırılır; kırmızı en az kırılır."},
-    {"o": "FİZ.11.3.10", "d": 3, "q": "İnce kenarlı merceğin odak noktası ile mercek arasına konulan bir cismin görüntüsü nasıl olur?", "s": ["Sanal, düz ve cisimden büyük", "Gerçek, ters ve küçük", "Gerçek, ters ve büyük", "Görüntü oluşmaz"], "a": 0, "e": "Cisim odak ile mercek arasındayken ince kenarlı mercek büyüteç gibi çalışır; görüntü sanal, düz ve büyüktür."}
+    {
+      "o": "FİZ.11.3.2",
+      "d": 2,
+      "q": "Düzlem aynada oluşan görüntü için hangisi doğrudur?",
+      "s": [
+        "Sanal, düz ve cisimle aynı boydadır.",
+        "Gerçek ve terstir.",
+        "Cisimden büyüktür.",
+        "Aynanın önünde oluşur."
+      ],
+      "a": 0,
+      "e": "Düzlem aynada görüntü sanaldır, düzdür, cisimle eşit boydadır ve aynaya cisimle eşit uzaklıktadır."
+    },
+    {
+      "o": "FİZ.11.3.3",
+      "d": 2,
+      "q": "Araçların yan aynalarında geniş görüş alanı sağlamak için hangi ayna kullanılır?",
+      "s": [
+        "Tümsek ayna",
+        "Çukur ayna",
+        "Düzlem ayna",
+        "Kesik ayna"
+      ],
+      "a": 0,
+      "e": "Tümsek ayna her zaman küçük, düz ve sanal görüntü verir; görüş alanını genişletir."
+    },
+    {
+      "o": "FİZ.11.3.6",
+      "d": 2,
+      "q": "Havuzun dışından bakan birine havuzun derinliği nasıl görünür?",
+      "s": [
+        "Olduğundan daha sığ",
+        "Olduğundan daha derin",
+        "Olduğu gibi",
+        "Tamamen görünmez"
+      ],
+      "a": 0,
+      "e": "Işık sudan havaya geçerken normalden uzaklaşarak kırılır; bu nedenle cisimler olduğundan yakın, havuz da daha sığ görünür."
+    },
+    {
+      "o": "FİZ.11.3.7",
+      "d": 3,
+      "q": "Fiber optik kablolarda ışığın kablo boyunca ilerlemesini sağlayan olay hangisidir?",
+      "s": [
+        "Tam yansıma",
+        "Kırınım",
+        "Girişim",
+        "Soğurulma"
+      ],
+      "a": 0,
+      "e": "Işık, çekirdekten daha az yoğun kaplamaya sınır açısından büyük açıyla geldiğinde tam yansımaya uğrar ve kablo içinde ilerler."
+    },
+    {
+      "o": "FİZ.11.3.9",
+      "d": 3,
+      "q": "Miyop (uzağı göremeyen) göz kusurunun düzeltilmesinde hangi mercek kullanılır?",
+      "s": [
+        "Kalın kenarlı (ıraksak) mercek",
+        "İnce kenarlı (yakınsak) mercek",
+        "Düzlem ayna",
+        "Prizma"
+      ],
+      "a": 0,
+      "e": "Miyopta görüntü retinanın önünde oluşur. Işığı dağıtan kalın kenarlı (ıraksak) mercek görüntüyü retinaya taşır."
+    },
+    {
+      "o": "FİZ.11.3.1",
+      "d": 3,
+      "q": "Bir ışık kaynağından uzaklık 2 katına çıkarılırsa yüzeydeki aydınlanma şiddeti nasıl değişir?",
+      "s": [
+        "1/4'üne iner",
+        "Yarıya iner",
+        "2 katına çıkar",
+        "Değişmez"
+      ],
+      "a": 0,
+      "e": "Aydınlanma şiddeti uzaklığın karesiyle ters orantılıdır; uzaklık 2 katına çıkınca aydınlanma 1/4'üne iner."
+    },
+    {
+      "o": "FİZ.11.3.1",
+      "d": 2,
+      "q": "Aydınlanma şiddetinin SI birimi hangisidir?",
+      "s": [
+        "Lüks (lux)",
+        "Kandela",
+        "Lümen",
+        "Watt"
+      ],
+      "a": 0,
+      "e": "Aydınlanma şiddeti lüks ile ölçülür; kandela ışık şiddeti, lümen ışık akısı birimidir."
+    },
+    {
+      "o": "FİZ.11.3.2",
+      "d": 3,
+      "q": "Aralarındaki açı 90° olan iki düzlem ayna arasına konulan bir cismin kaç görüntüsü oluşur?",
+      "s": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "a": 0,
+      "e": "Görüntü sayısı n = 360/α − 1 bağıntısıyla bulunur: 360/90 − 1 = 3."
+    },
+    {
+      "o": "FİZ.11.3.3",
+      "d": 2,
+      "q": "Çukur aynanın odak noktasına konulan bir ışık kaynağından çıkan ışınlar aynadan nasıl yansır?",
+      "s": [
+        "Birbirine paralel olarak",
+        "Odakta toplanarak",
+        "Dağılarak merkeze",
+        "Geldiği yoldan geri"
+      ],
+      "a": 0,
+      "e": "Odaktan gelen ışınlar çukur aynadan asal eksene paralel yansır; araba farlarında bu özellik kullanılır."
+    },
+    {
+      "o": "FİZ.11.3.4",
+      "d": 3,
+      "q": "Tümsek aynada oluşan görüntü için hangisi her zaman doğrudur?",
+      "s": [
+        "Sanal, düz ve cisimden küçüktür",
+        "Gerçek ve terstir",
+        "Cisimden büyüktür",
+        "Ekranda elde edilebilir"
+      ],
+      "a": 0,
+      "e": "Tümsek aynada görüntü her zaman sanal, düz ve cisimden küçük oluşur."
+    },
+    {
+      "o": "FİZ.11.3.5",
+      "d": 3,
+      "q": "Işık havadan suya eğik geçerken normale göre nasıl kırılır?",
+      "s": [
+        "Normale yaklaşarak",
+        "Normalden uzaklaşarak",
+        "Kırılmadan",
+        "Tam yansıma yaparak"
+      ],
+      "a": 0,
+      "e": "Işık az yoğun ortamdan çok yoğun ortama geçerken yavaşlar ve normale yaklaşarak kırılır."
+    },
+    {
+      "o": "FİZ.11.3.6",
+      "d": 2,
+      "q": "Suyun içindeki bir balığa havadan bakan gözlemci balığı nasıl görür?",
+      "s": [
+        "Olduğundan daha yakında (yüzeye yakın)",
+        "Olduğundan daha derinde",
+        "Tam yerinde",
+        "Hiç göremez"
+      ],
+      "a": 0,
+      "e": "Sudan havaya geçen ışık normalden uzaklaşarak kırıldığı için balık olduğundan daha yukarıda görünür."
+    },
+    {
+      "o": "FİZ.11.3.7",
+      "d": 2,
+      "q": "Fiber optik kabloların günlük hayattaki en yaygın kullanım alanı hangisidir?",
+      "s": [
+        "Yüksek hızlı internet ve veri iletimi",
+        "Elektrik enerjisi iletimi",
+        "Su taşıma",
+        "Isı yalıtımı"
+      ],
+      "a": 0,
+      "e": "Fiber optik kablolar ışık sinyalleriyle çok hızlı ve kayıpsız veri iletimi sağlar."
+    },
+    {
+      "o": "FİZ.11.3.8",
+      "d": 3,
+      "q": "Beyaz ışık bir prizmadan geçerken en çok kırılan renk hangisidir?",
+      "s": [
+        "Mor",
+        "Kırmızı",
+        "Sarı",
+        "Yeşil"
+      ],
+      "a": 0,
+      "e": "Dalga boyu en kısa olan mor ışık prizmada en çok kırılır; kırmızı en az kırılır."
+    },
+    {
+      "o": "FİZ.11.3.10",
+      "d": 3,
+      "q": "İnce kenarlı merceğin odak noktası ile mercek arasına konulan bir cismin görüntüsü nasıl olur?",
+      "s": [
+        "Sanal, düz ve cisimden büyük",
+        "Gerçek, ters ve küçük",
+        "Gerçek, ters ve büyük",
+        "Görüntü oluşmaz"
+      ],
+      "a": 0,
+      "e": "Cisim odak ile mercek arasındayken ince kenarlı mercek büyüteç gibi çalışır; görüntü sanal, düz ve büyüktür."
+    },
+    {
+      "o": "FİZ.11.3.1",
+      "d": 2,
+      "q": "Düzlem aynaya normalle 35° açı yaparak gelen ışının yansıma açısı kaç derecedir?",
+      "s": [
+        "35°",
+        "55°",
+        "70°",
+        "90°"
+      ],
+      "a": 0,
+      "e": "Yansıma kanununa göre gelme açısı yansıma açısına eşittir: 35°."
+    },
+    {
+      "o": "FİZ.11.3.2",
+      "d": 2,
+      "q": "Düzlem aynanın 1,5 m önünde duran bir kişinin görüntüsü kendisinden kaç metre uzaktadır?",
+      "s": [
+        "3 m",
+        "1,5 m",
+        "0,75 m",
+        "4,5 m"
+      ],
+      "a": 0,
+      "e": "Görüntü aynanın 1,5 m arkasındadır; cisim ile görüntüsü arası 1,5 + 1,5 = 3 m."
+    },
+    {
+      "o": "FİZ.11.3.3",
+      "d": 3,
+      "q": "Işık az yoğun ortamdan (hava) çok yoğun ortama (su) eğik girdiğinde nasıl kırılır?",
+      "s": [
+        "Normale yaklaşarak kırılır ve hızı azalır.",
+        "Normalden uzaklaşır ve hızı artar.",
+        "Kırılmadan yoluna devam eder.",
+        "Tam yansıma yapar."
+      ],
+      "a": 0,
+      "e": "Çok yoğun ortamda ışığın hızı azalır ve ışın yüzeye çizilen normale yaklaşır."
+    },
+    {
+      "o": "FİZ.11.3.4",
+      "d": 2,
+      "q": "Göz kusurlarından uzağı net görememe (miyop) hangi tür mercekle düzeltilir?",
+      "s": [
+        "Kalın kenarlı (ıraksak) mercek",
+        "İnce kenarlı (yakınsak) mercek",
+        "Düzlem ayna",
+        "Çukur ayna"
+      ],
+      "a": 0,
+      "e": "Miyop gözde görüntü retinanın önüne düşer; kalın kenarlı mercek ışığı açarak retinaya düşürür."
+    },
+    {
+      "o": "FİZ.11.3.3",
+      "d": 3,
+      "q": "Fiber optik kablolarda ışık sinyalinin kablo içinde kayıpsız ilerlemesini sağlayan optik olay hangisidir?",
+      "s": [
+        "Tam yansıma",
+        "Kırınım",
+        "Polarizasyon",
+        "Gölge oluşumu"
+      ],
+      "a": 0,
+      "e": "Çok yoğundan az yoğuna sınır açısından büyük açıyla gelen ışık tam yansıma yapar."
+    }
   ],
   "lise-12-fizik-t1": [
-    {"o": "FİZ.12.1.1", "d": 2, "q": "Dönme eksenine 0,5 m uzaklıkta, kola dik olarak uygulanan 40 N'luk kuvvetin torku kaç N·m'dir?", "s": ["20", "80", "40,5", "8"], "a": 0, "e": "τ = F · d = 40 · 0,5 = 20 N·m."},
-    {"o": "FİZ.12.1.3", "d": 2, "q": "Kütlesi 2 kg ve hızı 5 m/s olan bir cismin momentumu kaç kg·m/s'dir?", "s": ["10", "25", "2,5", "50"], "a": 0, "e": "p = m · v = 2 · 5 = 10 kg·m/s."},
-    {"o": "FİZ.12.1.4", "d": 3, "q": "6 m/s ile giden 2 kg'lık bir araba duran 1 kg'lık arabaya çarpıp yapışıyor. Ortak hızları kaç m/s olur?", "s": ["4", "6", "3", "2"], "a": 0, "e": "Momentum korunur: 2 · 6 = (2 + 1) · v, v = 12/3 = 4 m/s."},
-    {"o": "FİZ.12.1.2", "d": 2, "q": "Bir cismin dengede kalması için hangi koşullar sağlanmalıdır?", "s": ["Net kuvvet ve net tork sıfır olmalıdır.", "Yalnızca net kuvvet sıfır olmalıdır.", "Cisim hareketsiz olmalıdır.", "Kütle merkezi yerde olmalıdır."], "a": 0, "e": "Öteleme dengesi için net kuvvet, dönme dengesi için net tork sıfır olmalıdır."},
-    {"o": "FİZ.12.1.6", "d": 3, "q": "Kendi etrafında dönen bir patenci kollarını kapattığında daha hızlı döner. Bu durum hangi ilkeyle açıklanır?", "s": ["Açısal momentumun korunumu", "Enerjinin yok olması", "Kütlenin artması", "Sürtünmenin artması"], "a": 0, "e": "Kollar kapanınca eylemsizlik momenti azalır. Açısal momentum (L = I · ω) korunduğu için açısal hız artar."},
-    {"o": "FİZ.12.1.1", "d": 2, "q": "Bir kapıyı menteşeye uzak noktasından itmek neden daha kolaydır?", "s": ["Kuvvet kolu büyüdüğü için aynı kuvvetle daha büyük tork oluşur", "Kapının kütlesi azaldığı için", "Sürtünme arttığı için", "Kapının ağırlık merkezi değiştiği için"], "a": 0, "e": "Tork, kuvvet ile dönme eksenine dik uzaklığın çarpımıdır; uzaklık arttıkça aynı kuvvet daha büyük tork oluşturur."},
-    {"o": "FİZ.12.1.2", "d": 3, "q": "Ağırlığı önemsiz 2 m'lik bir çubuğun bir ucuna 30 N, diğer ucuna 10 N yük asılıyor. Çubuğun dengede kalması için destek noktası 30 N'luk yükten kaç metre uzakta olmalıdır?", "s": ["0,5", "1", "1,5", "0,25"], "a": 0, "e": "Tork dengesi: 30 · x = 10 · (2 − x) ise 40x = 20 ve x = 0,5 m bulunur."},
-    {"o": "FİZ.12.1.2", "d": 2, "q": "Bir cismin devrilmeden durabilmesi için ağırlık merkezinden çizilen düşey doğru nereden geçmelidir?", "s": ["Destek yüzeyinin içinden", "Destek yüzeyinin dışından", "Cismin en üst noktasından", "Herhangi bir yerden"], "a": 0, "e": "Ağırlık merkezinden inen düşey doğru destek alanının içinde kaldığı sürece cisim devrilmez."},
-    {"o": "FİZ.12.1.3", "d": 3, "q": "Kütlesi 0,5 kg olan bir top 20 m/s hızla duvara çarpıp aynı hızla geri dönüyor. Topun momentum değişiminin büyüklüğü kaç kg·m/s'dir?", "s": ["20", "10", "0", "40"], "a": 0, "e": "Yön değiştiği için Δp = m · (v − (−v)) = 0,5 · 40 = 20 kg·m/s olur."},
-    {"o": "FİZ.12.1.3", "d": 3, "q": "Araçlardaki hava yastıkları çarpışmada sürücüyü nasıl korur?", "s": ["Çarpışma süresini uzatarak etki eden kuvveti azaltır", "Momentum değişimini sıfırlar", "Aracın hızını artırır", "Sürücünün kütlesini azaltır"], "a": 0, "e": "İtme = F · Δt = Δp olduğundan süre uzadıkça aynı momentum değişimi için gereken kuvvet azalır."},
-    {"o": "FİZ.12.1.4", "d": 3, "q": "Duran 60 kg'lık bir patenci 2 kg'lık topu 6 m/s hızla ileri fırlatıyor. Patencinin geri tepme hızı kaç m/s'dir?", "s": ["0,2", "0,1", "2", "6"], "a": 0, "e": "Momentum korunur: 0 = 2 · 6 − 60 · v ise v = 12/60 = 0,2 m/s."},
-    {"o": "FİZ.12.1.4", "d": 2, "q": "Momentumun korunumu yasası hangi koşulda geçerlidir?", "s": ["Sisteme etki eden net dış kuvvet sıfır olduğunda", "Sürtünme her zaman varken", "Yalnızca duran cisimler için", "Yalnızca esnek çarpışmalarda"], "a": 0, "e": "Net dış kuvvet sıfır olan sistemlerde toplam momentum korunur."},
-    {"o": "FİZ.12.1.5", "d": 3, "q": "Kütleleri eşit bir halka ile bir disk aynı eksen etrafında döndürülüyor. Hangisinin eylemsizlik momenti daha büyüktür?", "s": ["Halkanın, çünkü kütlesi eksenden daha uzakta dağılmıştır", "Diskin", "İkisi eşittir", "Eylemsizlik momenti kütleye bağlı değildir"], "a": 0, "e": "Eylemsizlik momenti kütlenin eksene uzaklığının karesiyle artar; halkada kütlenin tamamı kenardadır."},
-    {"o": "FİZ.12.1.6", "d": 3, "q": "Dönen bir patenci kollarını açtığında dönme hızı nasıl değişir?", "s": ["Azalır", "Artar", "Değişmez", "Sıfır olur"], "a": 0, "e": "Açısal momentum korunur; kollar açılınca eylemsizlik momenti artar ve açısal hız azalır."},
-    {"o": "FİZ.12.1.1", "d": 2, "q": "Dönme eksenine 2 m uzaklıkta, kola 30° açıyla uygulanan 10 N'luk kuvvetin torku kaç N·m'dir?", "s": ["10", "20", "5", "17,3"], "a": 0, "e": "Tork = F · d · sin θ = 10 · 2 · sin 30° = 10 · 2 · 0,5 = 10 N·m."}
+    {
+      "o": "FİZ.12.1.1",
+      "d": 2,
+      "q": "Dönme eksenine 0,5 m uzaklıkta, kola dik olarak uygulanan 40 N'luk kuvvetin torku kaç N·m'dir?",
+      "s": [
+        "20",
+        "80",
+        "40,5",
+        "8"
+      ],
+      "a": 0,
+      "e": "τ = F · d = 40 · 0,5 = 20 N·m."
+    },
+    {
+      "o": "FİZ.12.1.3",
+      "d": 2,
+      "q": "Kütlesi 2 kg ve hızı 5 m/s olan bir cismin momentumu kaç kg·m/s'dir?",
+      "s": [
+        "10",
+        "25",
+        "2,5",
+        "50"
+      ],
+      "a": 0,
+      "e": "p = m · v = 2 · 5 = 10 kg·m/s."
+    },
+    {
+      "o": "FİZ.12.1.4",
+      "d": 3,
+      "q": "6 m/s ile giden 2 kg'lık bir araba duran 1 kg'lık arabaya çarpıp yapışıyor. Ortak hızları kaç m/s olur?",
+      "s": [
+        "4",
+        "6",
+        "3",
+        "2"
+      ],
+      "a": 0,
+      "e": "Momentum korunur: 2 · 6 = (2 + 1) · v, v = 12/3 = 4 m/s."
+    },
+    {
+      "o": "FİZ.12.1.2",
+      "d": 2,
+      "q": "Bir cismin dengede kalması için hangi koşullar sağlanmalıdır?",
+      "s": [
+        "Net kuvvet ve net tork sıfır olmalıdır.",
+        "Yalnızca net kuvvet sıfır olmalıdır.",
+        "Cisim hareketsiz olmalıdır.",
+        "Kütle merkezi yerde olmalıdır."
+      ],
+      "a": 0,
+      "e": "Öteleme dengesi için net kuvvet, dönme dengesi için net tork sıfır olmalıdır."
+    },
+    {
+      "o": "FİZ.12.1.6",
+      "d": 3,
+      "q": "Kendi etrafında dönen bir patenci kollarını kapattığında daha hızlı döner. Bu durum hangi ilkeyle açıklanır?",
+      "s": [
+        "Açısal momentumun korunumu",
+        "Enerjinin yok olması",
+        "Kütlenin artması",
+        "Sürtünmenin artması"
+      ],
+      "a": 0,
+      "e": "Kollar kapanınca eylemsizlik momenti azalır. Açısal momentum (L = I · ω) korunduğu için açısal hız artar."
+    },
+    {
+      "o": "FİZ.12.1.1",
+      "d": 2,
+      "q": "Bir kapıyı menteşeye uzak noktasından itmek neden daha kolaydır?",
+      "s": [
+        "Kuvvet kolu büyüdüğü için aynı kuvvetle daha büyük tork oluşur",
+        "Kapının kütlesi azaldığı için",
+        "Sürtünme arttığı için",
+        "Kapının ağırlık merkezi değiştiği için"
+      ],
+      "a": 0,
+      "e": "Tork, kuvvet ile dönme eksenine dik uzaklığın çarpımıdır; uzaklık arttıkça aynı kuvvet daha büyük tork oluşturur."
+    },
+    {
+      "o": "FİZ.12.1.2",
+      "d": 3,
+      "q": "Ağırlığı önemsiz 2 m'lik bir çubuğun bir ucuna 30 N, diğer ucuna 10 N yük asılıyor. Çubuğun dengede kalması için destek noktası 30 N'luk yükten kaç metre uzakta olmalıdır?",
+      "s": [
+        "0,5",
+        "1",
+        "1,5",
+        "0,25"
+      ],
+      "a": 0,
+      "e": "Tork dengesi: 30 · x = 10 · (2 − x) ise 40x = 20 ve x = 0,5 m bulunur."
+    },
+    {
+      "o": "FİZ.12.1.2",
+      "d": 2,
+      "q": "Bir cismin devrilmeden durabilmesi için ağırlık merkezinden çizilen düşey doğru nereden geçmelidir?",
+      "s": [
+        "Destek yüzeyinin içinden",
+        "Destek yüzeyinin dışından",
+        "Cismin en üst noktasından",
+        "Herhangi bir yerden"
+      ],
+      "a": 0,
+      "e": "Ağırlık merkezinden inen düşey doğru destek alanının içinde kaldığı sürece cisim devrilmez."
+    },
+    {
+      "o": "FİZ.12.1.3",
+      "d": 3,
+      "q": "Kütlesi 0,5 kg olan bir top 20 m/s hızla duvara çarpıp aynı hızla geri dönüyor. Topun momentum değişiminin büyüklüğü kaç kg·m/s'dir?",
+      "s": [
+        "20",
+        "10",
+        "0",
+        "40"
+      ],
+      "a": 0,
+      "e": "Yön değiştiği için Δp = m · (v − (−v)) = 0,5 · 40 = 20 kg·m/s olur."
+    },
+    {
+      "o": "FİZ.12.1.3",
+      "d": 3,
+      "q": "Araçlardaki hava yastıkları çarpışmada sürücüyü nasıl korur?",
+      "s": [
+        "Çarpışma süresini uzatarak etki eden kuvveti azaltır",
+        "Momentum değişimini sıfırlar",
+        "Aracın hızını artırır",
+        "Sürücünün kütlesini azaltır"
+      ],
+      "a": 0,
+      "e": "İtme = F · Δt = Δp olduğundan süre uzadıkça aynı momentum değişimi için gereken kuvvet azalır."
+    },
+    {
+      "o": "FİZ.12.1.4",
+      "d": 3,
+      "q": "Duran 60 kg'lık bir patenci 2 kg'lık topu 6 m/s hızla ileri fırlatıyor. Patencinin geri tepme hızı kaç m/s'dir?",
+      "s": [
+        "0,2",
+        "0,1",
+        "2",
+        "6"
+      ],
+      "a": 0,
+      "e": "Momentum korunur: 0 = 2 · 6 − 60 · v ise v = 12/60 = 0,2 m/s."
+    },
+    {
+      "o": "FİZ.12.1.4",
+      "d": 2,
+      "q": "Momentumun korunumu yasası hangi koşulda geçerlidir?",
+      "s": [
+        "Sisteme etki eden net dış kuvvet sıfır olduğunda",
+        "Sürtünme her zaman varken",
+        "Yalnızca duran cisimler için",
+        "Yalnızca esnek çarpışmalarda"
+      ],
+      "a": 0,
+      "e": "Net dış kuvvet sıfır olan sistemlerde toplam momentum korunur."
+    },
+    {
+      "o": "FİZ.12.1.5",
+      "d": 3,
+      "q": "Kütleleri eşit bir halka ile bir disk aynı eksen etrafında döndürülüyor. Hangisinin eylemsizlik momenti daha büyüktür?",
+      "s": [
+        "Halkanın, çünkü kütlesi eksenden daha uzakta dağılmıştır",
+        "Diskin",
+        "İkisi eşittir",
+        "Eylemsizlik momenti kütleye bağlı değildir"
+      ],
+      "a": 0,
+      "e": "Eylemsizlik momenti kütlenin eksene uzaklığının karesiyle artar; halkada kütlenin tamamı kenardadır."
+    },
+    {
+      "o": "FİZ.12.1.6",
+      "d": 3,
+      "q": "Dönen bir patenci kollarını açtığında dönme hızı nasıl değişir?",
+      "s": [
+        "Azalır",
+        "Artar",
+        "Değişmez",
+        "Sıfır olur"
+      ],
+      "a": 0,
+      "e": "Açısal momentum korunur; kollar açılınca eylemsizlik momenti artar ve açısal hız azalır."
+    },
+    {
+      "o": "FİZ.12.1.1",
+      "d": 2,
+      "q": "Dönme eksenine 2 m uzaklıkta, kola 30° açıyla uygulanan 10 N'luk kuvvetin torku kaç N·m'dir?",
+      "s": [
+        "10",
+        "20",
+        "5",
+        "17,3"
+      ],
+      "a": 0,
+      "e": "Tork = F · d · sin θ = 10 · 2 · sin 30° = 10 · 2 · 0,5 = 10 N·m."
+    },
+    {
+      "o": "FİZ.12.1.1",
+      "d": 2,
+      "q": "Yarıçapı 2 m olan çembersel yörüngede 6 m/s sabit süratle dönen cismin merkezcil ivmesi kaç m/s²'dir?",
+      "s": [
+        "18",
+        "12",
+        "3",
+        "36"
+      ],
+      "a": 0,
+      "e": "a_m = v² / r = 36 / 2 = 18 m/s²."
+    },
+    {
+      "o": "FİZ.12.1.2",
+      "d": 2,
+      "q": "Periyodu 4 s olan düzgün çembersel hareketlinin açısal hızı kaç rad/s'dir? (π = 3)",
+      "s": [
+        "1,5",
+        "3",
+        "6",
+        "0,75"
+      ],
+      "a": 0,
+      "e": "ω = 2π / T = (2·3) / 4 = 1,5 rad/s."
+    },
+    {
+      "o": "FİZ.12.1.3",
+      "d": 3,
+      "q": "Dönen bir buz patencisi kollarını vücuduna doğru kapattığında açısal hızı neden artar?",
+      "s": [
+        "Eylemsizlik momenti azalır, açısal momentum korunduğu için açısal hız artar.",
+        "Kütlesi azalır.",
+        "Sürtünme artar.",
+        "Açısal momentum sıfırlanır."
+      ],
+      "a": 0,
+      "e": "L = I·ω sabit olduğundan I azalınca ω artar."
+    },
+    {
+      "o": "FİZ.12.1.4",
+      "d": 2,
+      "q": "Kepler'in alanlar yasasına göre bir gezegen Güneş'e yaklaştıkça yörünge hızı nasıl değişir?",
+      "s": [
+        "Artar.",
+        "Azalır.",
+        "Sabit kalır.",
+        "Sıfır olur."
+      ],
+      "a": 0,
+      "e": "Eşit sürede eşit alan taramak için gezegen Güneş'e yakınken daha hızlı hareket eder."
+    },
+    {
+      "o": "FİZ.12.1.1",
+      "d": 3,
+      "q": "Basit sarkaçta sarkaç ipinin uzunluğu 4 katına çıkarılırsa periyodu nasıl değişir?",
+      "s": [
+        "2 katına çıkar.",
+        "4 katına çıkar.",
+        "Yarıya iner.",
+        "Değişmez."
+      ],
+      "a": 0,
+      "e": "T = 2π√(L/g) olduğundan L 4 katına çıkınca T √4 = 2 katına çıkar."
+    }
   ],
   "lise-12-fizik-t2": [
-    {"o": "FİZ.12.2.2", "d": 2, "q": "Yay sabiti 200 N/m olan bir yayı 0,1 m uzatmak için kaç N'luk kuvvet gerekir?", "s": ["20", "2 000", "2", "200"], "a": 0, "e": "Hooke yasası: F = k · x = 200 · 0,1 = 20 N."},
-    {"o": "FİZ.12.2.3", "d": 3, "q": "Yay sabiti 400 N/m olan bir yay 0,2 m sıkıştırılırsa yayda depolanan esneklik potansiyel enerjisi kaç J olur?", "s": ["8", "16", "80", "40"], "a": 0, "e": "Ep = (1/2) · k · x² = (1/2) · 400 · 0,04 = 8 J."},
-    {"o": "FİZ.12.2.6", "d": 2, "q": "Bir makineye 500 J enerji veriliyor ve makine 400 J yararlı iş yapıyor. Makinenin verimi yüzde kaçtır?", "s": ["%80", "%125", "%20", "%40"], "a": 0, "e": "Verim = (yararlı iş / verilen enerji) · 100 = 400/500 · 100 = %80."},
-    {"o": "FİZ.12.2.5", "d": 3, "q": "Sürtünmesiz bir eğik düzlemin 5 m yüksekliğindeki tepesinden serbest bırakılan cismin en alttaki sürati kaç m/s olur? (g = 10 m/s²)", "s": ["10", "50", "5", "100"], "a": 0, "e": "mgh = (1/2)mv² ise v = √(2gh) = √100 = 10 m/s."},
-    {"o": "FİZ.12.2.4", "d": 3, "q": "Sürtünmeli bir yüzeyde kayan bir cismin mekanik enerjisi için hangisi doğrudur?", "s": ["Azalır; kaybolan enerji ısıya dönüşür.", "Sürekli artar.", "Hiç değişmez.", "Yok olur ve hiçbir enerjiye dönüşmez."], "a": 0, "e": "Sürtünme kuvveti negatif iş yapar; mekanik enerji azalır ve bu kısım ısı enerjisine dönüşür. Toplam enerji korunur."},
-    {"o": "FİZ.12.2.1", "d": 2, "q": "Bir yaya 30 N kuvvet uygulandığında yay 0,15 m uzuyor. Yay sabiti kaç N/m'dir?", "s": ["200", "4,5", "20", "450"], "a": 0, "e": "Hooke yasasına göre k = F/x = 30/0,15 = 200 N/m."},
-    {"o": "FİZ.12.2.2", "d": 3, "q": "Yay sabitleri 100 N/m olan iki özdeş yay seri bağlanırsa eşdeğer yay sabiti kaç N/m olur?", "s": ["50", "200", "100", "25"], "a": 0, "e": "Seri bağlı yaylarda 1/k = 1/k₁ + 1/k₂ olur: 1/k = 2/100 ise k = 50 N/m."},
-    {"o": "FİZ.12.2.2", "d": 3, "q": "Yay sabitleri 100 N/m olan iki özdeş yay paralel bağlanırsa eşdeğer yay sabiti kaç N/m olur?", "s": ["200", "50", "100", "400"], "a": 0, "e": "Paralel bağlı yaylarda yay sabitleri toplanır: 100 + 100 = 200 N/m."},
-    {"o": "FİZ.12.2.3", "d": 3, "q": "Bir yayın sıkışma miktarı 2 katına çıkarılırsa depolanan esneklik potansiyel enerjisi kaç katına çıkar?", "s": ["4", "2", "8", "1/2"], "a": 0, "e": "Esneklik potansiyel enerjisi (1/2)kx² olduğundan x 2 katına çıkınca enerji 4 katına çıkar."},
-    {"o": "FİZ.12.2.4", "d": 3, "q": "Yatay bir yüzeyde 10 m kayan bir cisme 8 N sürtünme kuvveti etki ediyor. Sürtünmenin yaptığı iş kaç J'dür?", "s": ["−80", "80", "0", "−8"], "a": 0, "e": "Sürtünme kuvveti harekete zıt yönde olduğu için yaptığı iş negatiftir: W = −8 · 10 = −80 J."},
-    {"o": "FİZ.12.2.5", "d": 3, "q": "Sürtünmeli bir yokuştan kayan cismin kaybettiği mekanik enerji nereye gider?", "s": ["Büyük kısmı ısı enerjisine dönüşür", "Yok olur", "Cismin kütlesine eklenir", "Potansiyel enerjiye dönüşür"], "a": 0, "e": "Enerji yok olmaz; sürtünme nedeniyle kaybolan mekanik enerji ısı ve sese dönüşür."},
-    {"o": "FİZ.12.2.5", "d": 3, "q": "Kütlesi 1 kg olan bir cisim yerden 20 m/s hızla düşey yukarı atılıyor. Çıkabileceği en büyük yükseklik kaç metredir? (g = 10 m/s², sürtünme yok)", "s": ["20", "40", "10", "200"], "a": 0, "e": "Kinetik enerji tamamen potansiyele dönüşür: (1/2)v² = gh ise h = 400/20 = 20 m."},
-    {"o": "FİZ.12.2.6", "d": 2, "q": "Verimi %80 olan bir motora 2000 J enerji verilirse yararlı enerji kaç J olur?", "s": ["1600", "400", "2500", "800"], "a": 0, "e": "Yararlı enerji = verim · verilen enerji = 0,8 · 2000 = 1600 J."},
-    {"o": "FİZ.12.2.6", "d": 2, "q": "Gerçek makinelerin veriminin %100 olamamasının temel nedeni nedir?", "s": ["Enerjinin bir kısmının sürtünme gibi nedenlerle ısıya dönüşmesi", "Enerjinin yoktan var edilmesi", "Makinelerin enerji üretmesi", "Kütlenin korunmaması"], "a": 0, "e": "Sürtünme ve benzeri etkiler nedeniyle enerjinin bir kısmı her zaman istenmeyen ısı enerjisine dönüşür."},
-    {"o": "FİZ.12.2.4", "d": 3, "q": "Bir cisim sürtünmeli yüzeyde 6 m/s hızla kaymaya başlıyor ve 9 m sonra duruyor. Cismin kütlesi 2 kg ise sürtünme kuvveti kaç N'dur?", "s": ["4", "2", "36", "9"], "a": 0, "e": "Kinetik enerji (1/2) · 2 · 36 = 36 J'dür ve tamamı sürtünmeyle harcanır: f · 9 = 36 ise f = 4 N."}
+    {
+      "o": "FİZ.12.2.2",
+      "d": 2,
+      "q": "Yay sabiti 200 N/m olan bir yayı 0,1 m uzatmak için kaç N'luk kuvvet gerekir?",
+      "s": [
+        "20",
+        "2 000",
+        "2",
+        "200"
+      ],
+      "a": 0,
+      "e": "Hooke yasası: F = k · x = 200 · 0,1 = 20 N."
+    },
+    {
+      "o": "FİZ.12.2.3",
+      "d": 3,
+      "q": "Yay sabiti 400 N/m olan bir yay 0,2 m sıkıştırılırsa yayda depolanan esneklik potansiyel enerjisi kaç J olur?",
+      "s": [
+        "8",
+        "16",
+        "80",
+        "40"
+      ],
+      "a": 0,
+      "e": "Ep = (1/2) · k · x² = (1/2) · 400 · 0,04 = 8 J."
+    },
+    {
+      "o": "FİZ.12.2.6",
+      "d": 2,
+      "q": "Bir makineye 500 J enerji veriliyor ve makine 400 J yararlı iş yapıyor. Makinenin verimi yüzde kaçtır?",
+      "s": [
+        "%80",
+        "%125",
+        "%20",
+        "%40"
+      ],
+      "a": 0,
+      "e": "Verim = (yararlı iş / verilen enerji) · 100 = 400/500 · 100 = %80."
+    },
+    {
+      "o": "FİZ.12.2.5",
+      "d": 3,
+      "q": "Sürtünmesiz bir eğik düzlemin 5 m yüksekliğindeki tepesinden serbest bırakılan cismin en alttaki sürati kaç m/s olur? (g = 10 m/s²)",
+      "s": [
+        "10",
+        "50",
+        "5",
+        "100"
+      ],
+      "a": 0,
+      "e": "mgh = (1/2)mv² ise v = √(2gh) = √100 = 10 m/s."
+    },
+    {
+      "o": "FİZ.12.2.4",
+      "d": 3,
+      "q": "Sürtünmeli bir yüzeyde kayan bir cismin mekanik enerjisi için hangisi doğrudur?",
+      "s": [
+        "Azalır; kaybolan enerji ısıya dönüşür.",
+        "Sürekli artar.",
+        "Hiç değişmez.",
+        "Yok olur ve hiçbir enerjiye dönüşmez."
+      ],
+      "a": 0,
+      "e": "Sürtünme kuvveti negatif iş yapar; mekanik enerji azalır ve bu kısım ısı enerjisine dönüşür. Toplam enerji korunur."
+    },
+    {
+      "o": "FİZ.12.2.1",
+      "d": 2,
+      "q": "Bir yaya 30 N kuvvet uygulandığında yay 0,15 m uzuyor. Yay sabiti kaç N/m'dir?",
+      "s": [
+        "200",
+        "4,5",
+        "20",
+        "450"
+      ],
+      "a": 0,
+      "e": "Hooke yasasına göre k = F/x = 30/0,15 = 200 N/m."
+    },
+    {
+      "o": "FİZ.12.2.2",
+      "d": 3,
+      "q": "Yay sabitleri 100 N/m olan iki özdeş yay seri bağlanırsa eşdeğer yay sabiti kaç N/m olur?",
+      "s": [
+        "50",
+        "200",
+        "100",
+        "25"
+      ],
+      "a": 0,
+      "e": "Seri bağlı yaylarda 1/k = 1/k₁ + 1/k₂ olur: 1/k = 2/100 ise k = 50 N/m."
+    },
+    {
+      "o": "FİZ.12.2.2",
+      "d": 3,
+      "q": "Yay sabitleri 100 N/m olan iki özdeş yay paralel bağlanırsa eşdeğer yay sabiti kaç N/m olur?",
+      "s": [
+        "200",
+        "50",
+        "100",
+        "400"
+      ],
+      "a": 0,
+      "e": "Paralel bağlı yaylarda yay sabitleri toplanır: 100 + 100 = 200 N/m."
+    },
+    {
+      "o": "FİZ.12.2.3",
+      "d": 3,
+      "q": "Bir yayın sıkışma miktarı 2 katına çıkarılırsa depolanan esneklik potansiyel enerjisi kaç katına çıkar?",
+      "s": [
+        "4",
+        "2",
+        "8",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "Esneklik potansiyel enerjisi (1/2)kx² olduğundan x 2 katına çıkınca enerji 4 katına çıkar."
+    },
+    {
+      "o": "FİZ.12.2.4",
+      "d": 3,
+      "q": "Yatay bir yüzeyde 10 m kayan bir cisme 8 N sürtünme kuvveti etki ediyor. Sürtünmenin yaptığı iş kaç J'dür?",
+      "s": [
+        "−80",
+        "80",
+        "0",
+        "−8"
+      ],
+      "a": 0,
+      "e": "Sürtünme kuvveti harekete zıt yönde olduğu için yaptığı iş negatiftir: W = −8 · 10 = −80 J."
+    },
+    {
+      "o": "FİZ.12.2.5",
+      "d": 3,
+      "q": "Sürtünmeli bir yokuştan kayan cismin kaybettiği mekanik enerji nereye gider?",
+      "s": [
+        "Büyük kısmı ısı enerjisine dönüşür",
+        "Yok olur",
+        "Cismin kütlesine eklenir",
+        "Potansiyel enerjiye dönüşür"
+      ],
+      "a": 0,
+      "e": "Enerji yok olmaz; sürtünme nedeniyle kaybolan mekanik enerji ısı ve sese dönüşür."
+    },
+    {
+      "o": "FİZ.12.2.5",
+      "d": 3,
+      "q": "Kütlesi 1 kg olan bir cisim yerden 20 m/s hızla düşey yukarı atılıyor. Çıkabileceği en büyük yükseklik kaç metredir? (g = 10 m/s², sürtünme yok)",
+      "s": [
+        "20",
+        "40",
+        "10",
+        "200"
+      ],
+      "a": 0,
+      "e": "Kinetik enerji tamamen potansiyele dönüşür: (1/2)v² = gh ise h = 400/20 = 20 m."
+    },
+    {
+      "o": "FİZ.12.2.6",
+      "d": 2,
+      "q": "Verimi %80 olan bir motora 2000 J enerji verilirse yararlı enerji kaç J olur?",
+      "s": [
+        "1600",
+        "400",
+        "2500",
+        "800"
+      ],
+      "a": 0,
+      "e": "Yararlı enerji = verim · verilen enerji = 0,8 · 2000 = 1600 J."
+    },
+    {
+      "o": "FİZ.12.2.6",
+      "d": 2,
+      "q": "Gerçek makinelerin veriminin %100 olamamasının temel nedeni nedir?",
+      "s": [
+        "Enerjinin bir kısmının sürtünme gibi nedenlerle ısıya dönüşmesi",
+        "Enerjinin yoktan var edilmesi",
+        "Makinelerin enerji üretmesi",
+        "Kütlenin korunmaması"
+      ],
+      "a": 0,
+      "e": "Sürtünme ve benzeri etkiler nedeniyle enerjinin bir kısmı her zaman istenmeyen ısı enerjisine dönüşür."
+    },
+    {
+      "o": "FİZ.12.2.4",
+      "d": 3,
+      "q": "Bir cisim sürtünmeli yüzeyde 6 m/s hızla kaymaya başlıyor ve 9 m sonra duruyor. Cismin kütlesi 2 kg ise sürtünme kuvveti kaç N'dur?",
+      "s": [
+        "4",
+        "2",
+        "36",
+        "9"
+      ],
+      "a": 0,
+      "e": "Kinetik enerji (1/2) · 2 · 36 = 36 J'dür ve tamamı sürtünmeyle harcanır: f · 9 = 36 ise f = 4 N."
+    },
+    {
+      "o": "FİZ.12.2.1",
+      "d": 2,
+      "q": "Einstein'ın kütle-enerji eşdeğerliği bağıntısı hangisidir?",
+      "s": [
+        "E = m·c²",
+        "E = m·g·h",
+        "E = (1/2)k·x²",
+        "E = V·I·t"
+      ],
+      "a": 0,
+      "e": "Özel görelilikte kütle ile enerji E = mc² ile ilişkilidir."
+    },
+    {
+      "o": "FİZ.12.2.2",
+      "d": 3,
+      "q": "Fotoelektrik olayda bir metalden elektron koparabilmek için gelen ışığın hangi özelliği eşik değerinden büyük olmalıdır?",
+      "s": [
+        "Frekansı (enerjisi)",
+        "Işık şiddeti",
+        "Yayılma süresi",
+        "Dalga boyu"
+      ],
+      "a": 0,
+      "e": "Elektron kopması için foton enerjisi (E = h·f) metalin bağlanma enerjisinden büyük olmalıdır."
+    },
+    {
+      "o": "FİZ.12.2.3",
+      "d": 2,
+      "q": "Ağır bir atom çekirdeğinin nötron bombardımanıyla iki hafif çekirdeğe bölünmesine ne ad verilir?",
+      "s": [
+        "Fisyon (çekirdek bölünmesi)",
+        "Füzyon (çekirdek kaynaşması)",
+        "İyonlaşma",
+        "Yoğuşma"
+      ],
+      "a": 0,
+      "e": "Nükleer santrallerde Uranyum-235'in bölünmesi fisyon tepkimesidir; Güneş'te ise füzyon olur."
+    },
+    {
+      "o": "FİZ.12.2.4",
+      "d": 3,
+      "q": "Compton saçılması deneyi ışığın hangi doğasını kanıtlamıştır?",
+      "s": [
+        "Tanecik (foton momentumu) doğasını",
+        "Yalnızca ses dalgası olduğunu",
+        "Kütleçekimini",
+        "Mıknatıslığı"
+      ],
+      "a": 0,
+      "e": "X-ışını fotonlarının serbest elektronlarla esnek çarpışması fotonun momentumu olduğunu kanıtlamıştır."
+    },
+    {
+      "o": "FİZ.12.2.3",
+      "d": 2,
+      "q": "Güneş ve yıldızların enerji kaynağı olan, hafif çekirdeklerin birleşmesi olayına ne denir?",
+      "s": [
+        "Füzyon",
+        "Fisyon",
+        "Kırınım",
+        "Buharlaşma"
+      ],
+      "a": 0,
+      "e": "Hidrojen çekirdeklerinin helyuma dönüşmesi (füzyon) muazzam enerji açığa çıkarır."
+    }
   ],
   "lise-12-fizik-t3": [
-    {"o": "FİZ.12.3.5", "d": 2, "q": "Aşağıdakilerden hangisi elektromanyetik dalga değildir?", "s": ["Ses dalgası", "Radyo dalgası", "X ışını", "Görünür ışık"], "a": 0, "e": "Ses mekanik bir dalgadır ve yayılmak için ortama ihtiyaç duyar. Diğerleri boşlukta da yayılan elektromanyetik dalgalardır."},
-    {"o": "FİZ.12.3.6", "d": 2, "q": "Görünür ışıkta dalga boyu en uzun olan renk hangisidir?", "s": ["Kırmızı", "Mor", "Mavi", "Yeşil"], "a": 0, "e": "Görünür ışıkta kırmızının dalga boyu en uzun, morun dalga boyu en kısadır."},
-    {"o": "FİZ.12.3.1", "d": 3, "q": "Su dalgalarında kırınımın belirgin olması için yarık genişliği ile dalga boyu arasındaki ilişki nasıl olmalıdır?", "s": ["Yarık genişliği dalga boyuna yakın ya da ondan küçük olmalıdır.", "Yarık dalga boyundan çok büyük olmalıdır.", "Yarık genişliği sıfır olmalıdır.", "Dalga boyunun önemi yoktur."], "a": 0, "e": "Kırınım, yarık genişliği dalga boyuyla kıyaslanabilir ya da daha küçük olduğunda belirgin olur."},
-    {"o": "FİZ.12.3.3", "d": 3, "q": "Çift yarık deneyinde ekranda aydınlık ve karanlık saçakların oluşması ışığın hangi özelliğini kanıtlar?", "s": ["Dalga özelliğini", "Tanecik özelliğini", "Kütlesi olduğunu", "Yükü olduğunu"], "a": 0, "e": "Girişim deseni yalnızca dalgalarla açıklanabilir; Young'ın deneyi ışığın dalga özelliğini kanıtlar."},
-    {"o": "FİZ.12.3.7", "d": 2, "q": "Mikrodalga fırınlar yemeği ısıtmak için hangi dalga türünü kullanır?", "s": ["Elektromanyetik dalga (mikrodalga)", "Ses dalgası", "Su dalgası", "Deprem dalgası"], "a": 0, "e": "Mikrodalgalar elektromanyetik dalgalardır; yiyeceklerdeki su moleküllerini titreştirerek ısınmayı sağlar."},
-    {"o": "FİZ.12.3.1", "d": 2, "q": "Kırınım olayı nedir?", "s": ["Dalgaların engel ya da dar aralıktan geçerken yayılarak bükülmesi", "Dalgaların yüzeyden geri dönmesi", "Dalgaların ortam değiştirirken yön değiştirmesi", "Dalgaların söndürülmesi"], "a": 0, "e": "Kırınım, dalgaların dar bir aralıktan geçerken ya da bir engelin kenarında bükülerek yayılmasıdır."},
-    {"o": "FİZ.12.3.2", "d": 3, "q": "İki dalganın tepe ile tepeye denk gelerek genliğin arttığı girişime ne ad verilir?", "s": ["Yapıcı girişim", "Yıkıcı girişim", "Kırınım", "Kırılma"], "a": 0, "e": "Dalgaların aynı fazda üst üste binip genliği artırmasına yapıcı girişim denir."},
-    {"o": "FİZ.12.3.2", "d": 3, "q": "Gürültü önleyici kulaklıklar hangi dalga olayını kullanır?", "s": ["Yıkıcı girişim", "Yapıcı girişim", "Kırınım", "Yansıma"], "a": 0, "e": "Kulaklık, dış sesle ters fazda bir ses üreterek yıkıcı girişimle gürültüyü söndürür."},
-    {"o": "FİZ.12.3.3", "d": 3, "q": "Young'ın çift yarık deneyinde yarıklar arası uzaklık azaltılırsa saçak genişliği nasıl değişir?", "s": ["Artar", "Azalır", "Değişmez", "Saçaklar kaybolur"], "a": 0, "e": "Saçak genişliği λL/d ile hesaplanır; yarıklar arası uzaklık d azaldıkça saçak genişliği artar."},
-    {"o": "FİZ.12.3.4", "d": 3, "q": "Tek yarıkta kırınım deseninin daha belirgin olması için yarık genişliği nasıl seçilmelidir?", "s": ["Işığın dalga boyuna yakın olacak kadar dar", "Çok geniş", "Dalga boyundan çok büyük", "Yarık genişliğinin etkisi yoktur"], "a": 0, "e": "Yarık genişliği dalga boyuna yaklaştıkça kırınım daha belirgin hâle gelir."},
-    {"o": "FİZ.12.3.5", "d": 2, "q": "Aşağıdaki elektromanyetik dalgalardan hangisinin frekansı en yüksektir?", "s": ["Gama ışınları", "Radyo dalgaları", "Kızılötesi", "Mikrodalga"], "a": 0, "e": "Elektromanyetik spektrumda gama ışınları en yüksek frekansa ve en kısa dalga boyuna sahiptir."},
-    {"o": "FİZ.12.3.5", "d": 2, "q": "Gece görüş kameraları ve uzaktan kumandalar hangi elektromanyetik dalgayı kullanır?", "s": ["Kızılötesi", "Morötesi", "X ışını", "Gama ışını"], "a": 0, "e": "Sıcak cisimler kızılötesi ışıma yapar; gece görüş kameraları ve kumandalar bu dalgaları kullanır."},
-    {"o": "FİZ.12.3.6", "d": 2, "q": "Görünür ışıkta dalga boyu en kısa olan renk hangisidir?", "s": ["Mor", "Kırmızı", "Turuncu", "Yeşil"], "a": 0, "e": "Görünür ışıkta mor en kısa, kırmızı en uzun dalga boyuna sahiptir."},
-    {"o": "FİZ.12.3.7", "d": 2, "q": "Tıpta kemik kırıklarını görüntülemek için hangi elektromanyetik dalga kullanılır?", "s": ["X ışınları", "Radyo dalgaları", "Kızılötesi", "Görünür ışık"], "a": 0, "e": "X ışınları yumuşak dokudan geçip kemiklerde soğrulduğu için kemik görüntülemede kullanılır."},
-    {"o": "FİZ.12.3.7", "d": 3, "q": "Ultrason (ultrases) cihazları hangi tür dalga kullanır?", "s": ["Yüksek frekanslı mekanik ses dalgası", "Elektromanyetik dalga", "Gama ışını", "Radyo dalgası"], "a": 0, "e": "Ultrason, insan kulağının duyamayacağı kadar yüksek frekanslı ses dalgalarıdır; mekanik bir dalgadır."}
+    {
+      "o": "FİZ.12.3.5",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi elektromanyetik dalga değildir?",
+      "s": [
+        "Ses dalgası",
+        "Radyo dalgası",
+        "X ışını",
+        "Görünür ışık"
+      ],
+      "a": 0,
+      "e": "Ses mekanik bir dalgadır ve yayılmak için ortama ihtiyaç duyar. Diğerleri boşlukta da yayılan elektromanyetik dalgalardır."
+    },
+    {
+      "o": "FİZ.12.3.6",
+      "d": 2,
+      "q": "Görünür ışıkta dalga boyu en uzun olan renk hangisidir?",
+      "s": [
+        "Kırmızı",
+        "Mor",
+        "Mavi",
+        "Yeşil"
+      ],
+      "a": 0,
+      "e": "Görünür ışıkta kırmızının dalga boyu en uzun, morun dalga boyu en kısadır."
+    },
+    {
+      "o": "FİZ.12.3.1",
+      "d": 3,
+      "q": "Su dalgalarında kırınımın belirgin olması için yarık genişliği ile dalga boyu arasındaki ilişki nasıl olmalıdır?",
+      "s": [
+        "Yarık genişliği dalga boyuna yakın ya da ondan küçük olmalıdır.",
+        "Yarık dalga boyundan çok büyük olmalıdır.",
+        "Yarık genişliği sıfır olmalıdır.",
+        "Dalga boyunun önemi yoktur."
+      ],
+      "a": 0,
+      "e": "Kırınım, yarık genişliği dalga boyuyla kıyaslanabilir ya da daha küçük olduğunda belirgin olur."
+    },
+    {
+      "o": "FİZ.12.3.3",
+      "d": 3,
+      "q": "Çift yarık deneyinde ekranda aydınlık ve karanlık saçakların oluşması ışığın hangi özelliğini kanıtlar?",
+      "s": [
+        "Dalga özelliğini",
+        "Tanecik özelliğini",
+        "Kütlesi olduğunu",
+        "Yükü olduğunu"
+      ],
+      "a": 0,
+      "e": "Girişim deseni yalnızca dalgalarla açıklanabilir; Young'ın deneyi ışığın dalga özelliğini kanıtlar."
+    },
+    {
+      "o": "FİZ.12.3.7",
+      "d": 2,
+      "q": "Mikrodalga fırınlar yemeği ısıtmak için hangi dalga türünü kullanır?",
+      "s": [
+        "Elektromanyetik dalga (mikrodalga)",
+        "Ses dalgası",
+        "Su dalgası",
+        "Deprem dalgası"
+      ],
+      "a": 0,
+      "e": "Mikrodalgalar elektromanyetik dalgalardır; yiyeceklerdeki su moleküllerini titreştirerek ısınmayı sağlar."
+    },
+    {
+      "o": "FİZ.12.3.1",
+      "d": 2,
+      "q": "Kırınım olayı nedir?",
+      "s": [
+        "Dalgaların engel ya da dar aralıktan geçerken yayılarak bükülmesi",
+        "Dalgaların yüzeyden geri dönmesi",
+        "Dalgaların ortam değiştirirken yön değiştirmesi",
+        "Dalgaların söndürülmesi"
+      ],
+      "a": 0,
+      "e": "Kırınım, dalgaların dar bir aralıktan geçerken ya da bir engelin kenarında bükülerek yayılmasıdır."
+    },
+    {
+      "o": "FİZ.12.3.2",
+      "d": 3,
+      "q": "İki dalganın tepe ile tepeye denk gelerek genliğin arttığı girişime ne ad verilir?",
+      "s": [
+        "Yapıcı girişim",
+        "Yıkıcı girişim",
+        "Kırınım",
+        "Kırılma"
+      ],
+      "a": 0,
+      "e": "Dalgaların aynı fazda üst üste binip genliği artırmasına yapıcı girişim denir."
+    },
+    {
+      "o": "FİZ.12.3.2",
+      "d": 3,
+      "q": "Gürültü önleyici kulaklıklar hangi dalga olayını kullanır?",
+      "s": [
+        "Yıkıcı girişim",
+        "Yapıcı girişim",
+        "Kırınım",
+        "Yansıma"
+      ],
+      "a": 0,
+      "e": "Kulaklık, dış sesle ters fazda bir ses üreterek yıkıcı girişimle gürültüyü söndürür."
+    },
+    {
+      "o": "FİZ.12.3.3",
+      "d": 3,
+      "q": "Young'ın çift yarık deneyinde yarıklar arası uzaklık azaltılırsa saçak genişliği nasıl değişir?",
+      "s": [
+        "Artar",
+        "Azalır",
+        "Değişmez",
+        "Saçaklar kaybolur"
+      ],
+      "a": 0,
+      "e": "Saçak genişliği λL/d ile hesaplanır; yarıklar arası uzaklık d azaldıkça saçak genişliği artar."
+    },
+    {
+      "o": "FİZ.12.3.4",
+      "d": 3,
+      "q": "Tek yarıkta kırınım deseninin daha belirgin olması için yarık genişliği nasıl seçilmelidir?",
+      "s": [
+        "Işığın dalga boyuna yakın olacak kadar dar",
+        "Çok geniş",
+        "Dalga boyundan çok büyük",
+        "Yarık genişliğinin etkisi yoktur"
+      ],
+      "a": 0,
+      "e": "Yarık genişliği dalga boyuna yaklaştıkça kırınım daha belirgin hâle gelir."
+    },
+    {
+      "o": "FİZ.12.3.5",
+      "d": 2,
+      "q": "Aşağıdaki elektromanyetik dalgalardan hangisinin frekansı en yüksektir?",
+      "s": [
+        "Gama ışınları",
+        "Radyo dalgaları",
+        "Kızılötesi",
+        "Mikrodalga"
+      ],
+      "a": 0,
+      "e": "Elektromanyetik spektrumda gama ışınları en yüksek frekansa ve en kısa dalga boyuna sahiptir."
+    },
+    {
+      "o": "FİZ.12.3.5",
+      "d": 2,
+      "q": "Gece görüş kameraları ve uzaktan kumandalar hangi elektromanyetik dalgayı kullanır?",
+      "s": [
+        "Kızılötesi",
+        "Morötesi",
+        "X ışını",
+        "Gama ışını"
+      ],
+      "a": 0,
+      "e": "Sıcak cisimler kızılötesi ışıma yapar; gece görüş kameraları ve kumandalar bu dalgaları kullanır."
+    },
+    {
+      "o": "FİZ.12.3.6",
+      "d": 2,
+      "q": "Görünür ışıkta dalga boyu en kısa olan renk hangisidir?",
+      "s": [
+        "Mor",
+        "Kırmızı",
+        "Turuncu",
+        "Yeşil"
+      ],
+      "a": 0,
+      "e": "Görünür ışıkta mor en kısa, kırmızı en uzun dalga boyuna sahiptir."
+    },
+    {
+      "o": "FİZ.12.3.7",
+      "d": 2,
+      "q": "Tıpta kemik kırıklarını görüntülemek için hangi elektromanyetik dalga kullanılır?",
+      "s": [
+        "X ışınları",
+        "Radyo dalgaları",
+        "Kızılötesi",
+        "Görünür ışık"
+      ],
+      "a": 0,
+      "e": "X ışınları yumuşak dokudan geçip kemiklerde soğrulduğu için kemik görüntülemede kullanılır."
+    },
+    {
+      "o": "FİZ.12.3.7",
+      "d": 3,
+      "q": "Ultrason (ultrases) cihazları hangi tür dalga kullanır?",
+      "s": [
+        "Yüksek frekanslı mekanik ses dalgası",
+        "Elektromanyetik dalga",
+        "Gama ışını",
+        "Radyo dalgası"
+      ],
+      "a": 0,
+      "e": "Ultrason, insan kulağının duyamayacağı kadar yüksek frekanslı ses dalgalarıdır; mekanik bir dalgadır."
+    },
+    {
+      "o": "FİZ.12.3.1",
+      "d": 2,
+      "q": "Çift yarıkta girişim (Young) deneyinde ekran üzerinde aydınlık ve karanlık saçakların oluşması ışığın hangi özelliğini gösterir?",
+      "s": [
+        "Dalga özelliğini",
+        "Yalnızca tanecik özelliğini",
+        "Kütlesini",
+        "Sıcaklığını"
+      ],
+      "a": 0,
+      "e": "Girişim ve kırınım olayları ışığın dalga doğasının temel kanıtlarıdır."
+    },
+    {
+      "o": "FİZ.12.3.2",
+      "d": 2,
+      "q": "Bir ambulans gözlemciye doğru yaklaşırken siren sesinin daha ince (yüksek frekanslı) duyulması hangi olaydır?",
+      "s": [
+        "Doppler olayı",
+        "Rezonans",
+        "Yansıma",
+        "Kırınım"
+      ],
+      "a": 0,
+      "e": "Kaynak ile gözlemci arasındaki bağıl hareketin algılanan frekansı değiştirmesine Doppler olayı denir."
+    },
+    {
+      "o": "FİZ.12.3.3",
+      "d": 2,
+      "q": "Elektromanyetik spektrumda enerjisi ve frekansı en yüksek olan dalga türü hangisidir?",
+      "s": [
+        "Gama ışınları",
+        "Radyo dalgaları",
+        "Mikrodalgalar",
+        "Kızılötesi ışınlar"
+      ],
+      "a": 0,
+      "e": "Enerji sırası: Radyo < Mikrodalga < Kızılötesi < Görünür < Morötesi < X-ışını < Gama."
+    },
+    {
+      "o": "FİZ.12.3.4",
+      "d": 3,
+      "q": "de Broglie hipotezine göre momentumu p olan bir parçacığın eşlik eden dalga boyu hangisidir?",
+      "s": [
+        "λ = h / p",
+        "λ = h · p",
+        "λ = p / h",
+        "λ = h · c"
+      ],
+      "a": 0,
+      "e": "Madde dalgalarının dalga boyu λ = h / (m·v) = h / p ile verilir."
+    },
+    {
+      "o": "FİZ.12.3.1",
+      "d": 3,
+      "q": "Young deneyinde kullanılan ışığın dalga boyu (λ) artırılırsa saçak aralığı (Δx) nasıl değişir?",
+      "s": [
+        "Artar.",
+        "Azalır.",
+        "Değişmez.",
+        "Sıfır olur."
+      ],
+      "a": 0,
+      "e": "Δx = (L·λ)/(d·n) olduğundan λ ile Δx doğru orantılıdır."
+    }
   ],
   "lise-12-fizik-t4": [
-    {"o": "FİZ.12.4.2", "d": 2, "q": "Fotoelektrik olayda metal yüzeyden elektron sökülebilmesi için gelen ışığın hangi özelliği belirleyicidir?", "s": ["Frekansı (enerjisi)", "Şiddeti", "Işığın kaynağının uzaklığı", "Işıma süresi"], "a": 0, "e": "Fotonun enerjisi E = h · f'dir. Işığın frekansı eşik frekansından küçükse şiddeti ne olursa olsun elektron sökülemez."},
-    {"o": "FİZ.12.4.1", "d": 2, "q": "Enerjinin kesikli paketler hâlinde yayıldığını ileri sürerek kuantum fiziğinin temelini atan bilim insanı kimdir?", "s": ["Max Planck", "Isaac Newton", "Galileo Galilei", "Michael Faraday"], "a": 0, "e": "Max Planck, kara cisim ışımasını açıklamak için enerjinin E = h · f büyüklüğünde paketler hâlinde yayıldığını önermiştir."},
-    {"o": "FİZ.12.4.4", "d": 2, "q": "Bilgisayar işlemcileri, güneş panelleri ve LED'lerde kullanılan malzeme grubu hangisidir?", "s": ["Yarı iletkenler", "Süper iletkenler", "Yalıtkanlar", "Ferromanyetik maddeler"], "a": 0, "e": "Silisyum gibi yarı iletkenler diyot, transistör, güneş pili ve LED yapımında kullanılır."},
-    {"o": "FİZ.12.4.8", "d": 3, "q": "Nükleer santrallerde enerji hangi tepkimeyle elde edilir?", "s": ["Ağır çekirdeklerin bölünmesi (fisyon)", "Hafif çekirdeklerin birleşmesi (füzyon)", "Kimyasal yanma", "Fotosentez"], "a": 0, "e": "Mevcut nükleer santraller uranyum gibi ağır çekirdeklerin parçalanması (fisyon) sırasında açığa çıkan enerjiyi kullanır."},
-    {"o": "FİZ.12.4.5", "d": 3, "q": "Süper iletkenlerin en önemli özelliği hangisidir?", "s": ["Belirli bir sıcaklığın altında elektrik direncinin sıfır olması", "Işığı hiç geçirmemesi", "Her sıcaklıkta yalıtkan olması", "Manyetik alandan etkilenmemesi"], "a": 0, "e": "Süper iletkenler kritik sıcaklığın altında sıfır direnç gösterir; MR cihazları ve manyetik trenlerde kullanılır."},
-    {"o": "FİZ.12.4.1", "d": 2, "q": "Bir fotonun enerjisi aşağıdakilerden hangisiyle doğru orantılıdır?", "s": ["Frekansı", "Dalga boyu", "Genliği", "Hızı"], "a": 0, "e": "Foton enerjisi E = h · f bağıntısıyla frekansla doğru orantılıdır."},
-    {"o": "FİZ.12.4.2", "d": 3, "q": "Fotoelektrik olayda gelen ışığın şiddeti artırılırsa (frekans sabit, eşik değerinin üstünde) ne olur?", "s": ["Sökülen elektron sayısı artar", "Elektronların kinetik enerjisi artar", "Hiç elektron sökülmez", "Eşik frekansı değişir"], "a": 0, "e": "Işık şiddeti foton sayısını artırır; bu da sökülen elektron sayısını artırır, elektronların enerjisini değiştirmez."},
-    {"o": "FİZ.12.4.2", "d": 3, "q": "Fotoelektrik olayda sökülen elektronların maksimum kinetik enerjisini artırmak için ne yapılmalıdır?", "s": ["Gelen ışığın frekansını artırmak", "Işık şiddetini artırmak", "Işığın dalga boyunu artırmak", "Metal yüzeyi büyütmek"], "a": 0, "e": "Ek = hf − W bağıntısına göre frekans arttıkça elektronların maksimum kinetik enerjisi artar."},
-    {"o": "FİZ.12.4.3", "d": 2, "q": "Fotoelektrik olayın günlük hayattaki uygulamalarından biri hangisidir?", "s": ["Otomatik kapılardaki fotosel sistemleri", "Buzdolabı motoru", "Su pompası", "Hidrolik fren"], "a": 0, "e": "Fotoseller ışık algılandığında akım oluşturur; otomatik kapılar ve sokak lambaları bu ilkeyle çalışır."},
-    {"o": "FİZ.12.4.4", "d": 2, "q": "Yarı iletkenlerin elektriksel iletkenliği için hangisi doğrudur?", "s": ["İletkenler ile yalıtkanlar arasındadır ve katkılama ile değiştirilebilir", "Her zaman sıfırdır", "Metallerden her zaman yüksektir", "Sıcaklıktan etkilenmez"], "a": 0, "e": "Yarı iletkenlerin iletkenliği iletken ve yalıtkanlar arasındadır; katkılama ve sıcaklıkla değiştirilebilir."},
-    {"o": "FİZ.12.4.5", "d": 3, "q": "Süper iletkenlerin MR cihazlarında kullanılmasının nedeni nedir?", "s": ["Dirençsiz oldukları için çok güçlü manyetik alan oluşturabilmeleri", "Işık yaymaları", "Çok ucuz olmaları", "Oda sıcaklığında ısınmaları"], "a": 0, "e": "Süper iletken bobinlerde direnç olmadığından büyük akımlar kayıpsız geçer ve çok güçlü manyetik alan elde edilir."},
-    {"o": "FİZ.12.4.6", "d": 3, "q": "Standart modele göre proton ve nötronları oluşturan temel parçacıklar hangileridir?", "s": ["Kuarklar", "Elektronlar", "Fotonlar", "Nötrinolar"], "a": 0, "e": "Proton ve nötronlar üçer kuarktan oluşur; kuarkları gluonlar bir arada tutar."},
-    {"o": "FİZ.12.4.7", "d": 2, "q": "Modern atom teorisine göre elektronların bulunma olasılığının yüksek olduğu bölgelere ne ad verilir?", "s": ["Orbital", "Yörünge çemberi", "Çekirdek", "Kabuk duvarı"], "a": 0, "e": "Modern atom teorisinde elektronların kesin yörüngeleri yoktur; bulunma olasılığının yüksek olduğu bölgelere orbital denir."},
-    {"o": "FİZ.12.4.8", "d": 2, "q": "Güneş'te enerji hangi tepkimeyle üretilir?", "s": ["Füzyon (çekirdek kaynaşması)", "Fisyon (çekirdek bölünmesi)", "Yanma", "Kimyasal tepkime"], "a": 0, "e": "Güneş'te hafif hidrojen çekirdekleri birleşerek helyumu oluşturur; bu füzyon tepkimesi büyük enerji açığa çıkarır."},
-    {"o": "FİZ.12.4.8", "d": 3, "q": "Nükleer santrallerin dezavantajlarından biri hangisidir?", "s": ["Uzun süre radyoaktif kalan atıklar üretmesi", "Hiç enerji üretmemesi", "Çok fazla karbondioksit salması", "Rüzgâra bağımlı olması"], "a": 0, "e": "Nükleer santrallerin ürettiği radyoaktif atıklar binlerce yıl güvenle saklanmayı gerektirir."}
+    {
+      "o": "FİZ.12.4.2",
+      "d": 2,
+      "q": "Fotoelektrik olayda metal yüzeyden elektron sökülebilmesi için gelen ışığın hangi özelliği belirleyicidir?",
+      "s": [
+        "Frekansı (enerjisi)",
+        "Şiddeti",
+        "Işığın kaynağının uzaklığı",
+        "Işıma süresi"
+      ],
+      "a": 0,
+      "e": "Fotonun enerjisi E = h · f'dir. Işığın frekansı eşik frekansından küçükse şiddeti ne olursa olsun elektron sökülemez."
+    },
+    {
+      "o": "FİZ.12.4.1",
+      "d": 2,
+      "q": "Enerjinin kesikli paketler hâlinde yayıldığını ileri sürerek kuantum fiziğinin temelini atan bilim insanı kimdir?",
+      "s": [
+        "Max Planck",
+        "Isaac Newton",
+        "Galileo Galilei",
+        "Michael Faraday"
+      ],
+      "a": 0,
+      "e": "Max Planck, kara cisim ışımasını açıklamak için enerjinin E = h · f büyüklüğünde paketler hâlinde yayıldığını önermiştir."
+    },
+    {
+      "o": "FİZ.12.4.4",
+      "d": 2,
+      "q": "Bilgisayar işlemcileri, güneş panelleri ve LED'lerde kullanılan malzeme grubu hangisidir?",
+      "s": [
+        "Yarı iletkenler",
+        "Süper iletkenler",
+        "Yalıtkanlar",
+        "Ferromanyetik maddeler"
+      ],
+      "a": 0,
+      "e": "Silisyum gibi yarı iletkenler diyot, transistör, güneş pili ve LED yapımında kullanılır."
+    },
+    {
+      "o": "FİZ.12.4.8",
+      "d": 3,
+      "q": "Nükleer santrallerde enerji hangi tepkimeyle elde edilir?",
+      "s": [
+        "Ağır çekirdeklerin bölünmesi (fisyon)",
+        "Hafif çekirdeklerin birleşmesi (füzyon)",
+        "Kimyasal yanma",
+        "Fotosentez"
+      ],
+      "a": 0,
+      "e": "Mevcut nükleer santraller uranyum gibi ağır çekirdeklerin parçalanması (fisyon) sırasında açığa çıkan enerjiyi kullanır."
+    },
+    {
+      "o": "FİZ.12.4.5",
+      "d": 3,
+      "q": "Süper iletkenlerin en önemli özelliği hangisidir?",
+      "s": [
+        "Belirli bir sıcaklığın altında elektrik direncinin sıfır olması",
+        "Işığı hiç geçirmemesi",
+        "Her sıcaklıkta yalıtkan olması",
+        "Manyetik alandan etkilenmemesi"
+      ],
+      "a": 0,
+      "e": "Süper iletkenler kritik sıcaklığın altında sıfır direnç gösterir; MR cihazları ve manyetik trenlerde kullanılır."
+    },
+    {
+      "o": "FİZ.12.4.1",
+      "d": 2,
+      "q": "Bir fotonun enerjisi aşağıdakilerden hangisiyle doğru orantılıdır?",
+      "s": [
+        "Frekansı",
+        "Dalga boyu",
+        "Genliği",
+        "Hızı"
+      ],
+      "a": 0,
+      "e": "Foton enerjisi E = h · f bağıntısıyla frekansla doğru orantılıdır."
+    },
+    {
+      "o": "FİZ.12.4.2",
+      "d": 3,
+      "q": "Fotoelektrik olayda gelen ışığın şiddeti artırılırsa (frekans sabit, eşik değerinin üstünde) ne olur?",
+      "s": [
+        "Sökülen elektron sayısı artar",
+        "Elektronların kinetik enerjisi artar",
+        "Hiç elektron sökülmez",
+        "Eşik frekansı değişir"
+      ],
+      "a": 0,
+      "e": "Işık şiddeti foton sayısını artırır; bu da sökülen elektron sayısını artırır, elektronların enerjisini değiştirmez."
+    },
+    {
+      "o": "FİZ.12.4.2",
+      "d": 3,
+      "q": "Fotoelektrik olayda sökülen elektronların maksimum kinetik enerjisini artırmak için ne yapılmalıdır?",
+      "s": [
+        "Gelen ışığın frekansını artırmak",
+        "Işık şiddetini artırmak",
+        "Işığın dalga boyunu artırmak",
+        "Metal yüzeyi büyütmek"
+      ],
+      "a": 0,
+      "e": "Ek = hf − W bağıntısına göre frekans arttıkça elektronların maksimum kinetik enerjisi artar."
+    },
+    {
+      "o": "FİZ.12.4.3",
+      "d": 2,
+      "q": "Fotoelektrik olayın günlük hayattaki uygulamalarından biri hangisidir?",
+      "s": [
+        "Otomatik kapılardaki fotosel sistemleri",
+        "Buzdolabı motoru",
+        "Su pompası",
+        "Hidrolik fren"
+      ],
+      "a": 0,
+      "e": "Fotoseller ışık algılandığında akım oluşturur; otomatik kapılar ve sokak lambaları bu ilkeyle çalışır."
+    },
+    {
+      "o": "FİZ.12.4.4",
+      "d": 2,
+      "q": "Yarı iletkenlerin elektriksel iletkenliği için hangisi doğrudur?",
+      "s": [
+        "İletkenler ile yalıtkanlar arasındadır ve katkılama ile değiştirilebilir",
+        "Her zaman sıfırdır",
+        "Metallerden her zaman yüksektir",
+        "Sıcaklıktan etkilenmez"
+      ],
+      "a": 0,
+      "e": "Yarı iletkenlerin iletkenliği iletken ve yalıtkanlar arasındadır; katkılama ve sıcaklıkla değiştirilebilir."
+    },
+    {
+      "o": "FİZ.12.4.5",
+      "d": 3,
+      "q": "Süper iletkenlerin MR cihazlarında kullanılmasının nedeni nedir?",
+      "s": [
+        "Dirençsiz oldukları için çok güçlü manyetik alan oluşturabilmeleri",
+        "Işık yaymaları",
+        "Çok ucuz olmaları",
+        "Oda sıcaklığında ısınmaları"
+      ],
+      "a": 0,
+      "e": "Süper iletken bobinlerde direnç olmadığından büyük akımlar kayıpsız geçer ve çok güçlü manyetik alan elde edilir."
+    },
+    {
+      "o": "FİZ.12.4.6",
+      "d": 3,
+      "q": "Standart modele göre proton ve nötronları oluşturan temel parçacıklar hangileridir?",
+      "s": [
+        "Kuarklar",
+        "Elektronlar",
+        "Fotonlar",
+        "Nötrinolar"
+      ],
+      "a": 0,
+      "e": "Proton ve nötronlar üçer kuarktan oluşur; kuarkları gluonlar bir arada tutar."
+    },
+    {
+      "o": "FİZ.12.4.7",
+      "d": 2,
+      "q": "Modern atom teorisine göre elektronların bulunma olasılığının yüksek olduğu bölgelere ne ad verilir?",
+      "s": [
+        "Orbital",
+        "Yörünge çemberi",
+        "Çekirdek",
+        "Kabuk duvarı"
+      ],
+      "a": 0,
+      "e": "Modern atom teorisinde elektronların kesin yörüngeleri yoktur; bulunma olasılığının yüksek olduğu bölgelere orbital denir."
+    },
+    {
+      "o": "FİZ.12.4.8",
+      "d": 2,
+      "q": "Güneş'te enerji hangi tepkimeyle üretilir?",
+      "s": [
+        "Füzyon (çekirdek kaynaşması)",
+        "Fisyon (çekirdek bölünmesi)",
+        "Yanma",
+        "Kimyasal tepkime"
+      ],
+      "a": 0,
+      "e": "Güneş'te hafif hidrojen çekirdekleri birleşerek helyumu oluşturur; bu füzyon tepkimesi büyük enerji açığa çıkarır."
+    },
+    {
+      "o": "FİZ.12.4.8",
+      "d": 3,
+      "q": "Nükleer santrallerin dezavantajlarından biri hangisidir?",
+      "s": [
+        "Uzun süre radyoaktif kalan atıklar üretmesi",
+        "Hiç enerji üretmemesi",
+        "Çok fazla karbondioksit salması",
+        "Rüzgâra bağımlı olması"
+      ],
+      "a": 0,
+      "e": "Nükleer santrallerin ürettiği radyoaktif atıklar binlerce yıl güvenle saklanmayı gerektirir."
+    },
+    {
+      "o": "FİZ.12.4.1",
+      "d": 2,
+      "q": "Standart Model'de proton ve nötronları oluşturan temel parçacıklara ne ad verilir?",
+      "s": [
+        "Kuarklar",
+        "Fotonlar",
+        "Pozitronlar",
+        "Nötrinolar"
+      ],
+      "a": 0,
+      "e": "Proton (uud) ve nötron (udd) üçer kuarktan oluşan baryonlardır."
+    },
+    {
+      "o": "FİZ.12.4.2",
+      "d": 2,
+      "q": "Doğadaki dört temel kuvvetten atom çekirdeğindeki proton ve nötronları bir arada tutan en güçlü kuvvet hangisidir?",
+      "s": [
+        "Güçlü nükleer kuvvet",
+        "Kütleçekim kuvveti",
+        "Zayıf nükleer kuvvet",
+        "Elektromanyetik kuvvet"
+      ],
+      "a": 0,
+      "e": "Güçlü nükleer kuvvet kısa menzilli ama doğadaki en şiddetli temel kuvvettir."
+    },
+    {
+      "o": "FİZ.12.4.3",
+      "d": 2,
+      "q": "Büyük Patlama (Big Bang) teorisini destekleyen ve evrenin genişlediğini gösteren gözlem hangisidir?",
+      "s": [
+        "Galaksilerden gelen ışığın kırmızıya kayması (Hubble yasası)",
+        "Ay'ın evreleri",
+        "Mevsimlerin oluşumu",
+        "Gelgit olayı"
+      ],
+      "a": 0,
+      "e": "Uzak galaksilerin bizden uzaklaştığını gösteren kırmızıya kayma evrenin genişlediğinin kanıtıdır."
+    },
+    {
+      "o": "FİZ.12.4.4",
+      "d": 2,
+      "q": "Tıpta kemik kırıklarını görüntülemek için kullanılan elektromanyetik dalga hangisidir?",
+      "s": [
+        "X-ışınları (Röntgen)",
+        "Radyo dalgaları",
+        "Ses dalgaları",
+        "Mikrodalgalar"
+      ],
+      "a": 0,
+      "e": "X-ışınları yumuşak dokudan geçip kemiklerde soğurulduğu için röntgen görüntülemede kullanılır."
+    },
+    {
+      "o": "FİZ.12.4.1",
+      "d": 3,
+      "q": "Aşağıdakilerden hangisi bir lepton (temel parçacık) örneğidir?",
+      "s": [
+        "Elektron",
+        "Proton",
+        "Nötron",
+        "Mezon"
+      ],
+      "a": 0,
+      "e": "Elektron kuarklardan oluşmayan temel bir parçacıktır ve lepton ailesindendir."
+    }
   ]
 }

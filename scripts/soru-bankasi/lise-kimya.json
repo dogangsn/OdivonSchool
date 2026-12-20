@@ -1,206 +1,3146 @@
 {
   "lise-9-kimya-t1": [
-    {"o": "KİM.9.1.5", "d": 2, "q": "₁₁Na atomunun elektron dizilimi hangisidir?", "s": ["1s² 2s² 2p⁶ 3s¹", "1s² 2s² 2p⁷", "1s² 2s² 2p⁶ 3p¹", "1s² 2s² 2p⁵ 3s²"], "a": 0, "e": "11 elektron orbitallere enerji sırasına göre yerleşir: 1s² 2s² 2p⁶ 3s¹."},
-    {"o": "KİM.9.1.6", "d": 2, "q": "Elektron dizilimi 1s² 2s² 2p⁶ 3s² 3p⁵ olan element periyodik tablonun hangi periyot ve grubundadır?", "s": ["3. periyot, 7A (17.) grup", "3. periyot, 5A grubu", "2. periyot, 7A grubu", "5. periyot, 3A grubu"], "a": 0, "e": "En yüksek enerji düzeyi 3 olduğundan 3. periyottadır. Değerlik elektronu 2 + 5 = 7 olduğu için 7A (halojenler) grubundadır; bu element klordur."},
-    {"o": "KİM.9.1.7", "d": 2, "q": "₁₂Mg atomu kararlı iyon oluştururken ne yapar?", "s": ["2 elektron vererek Mg²⁺ iyonu oluşturur.", "2 elektron alarak Mg²⁻ iyonu oluşturur.", "6 elektron alır.", "İyon oluşturmaz."], "a": 0, "e": "Mg'nin değerlik elektron sayısı 2'dir. Bu iki elektronu vererek soy gaz (Ne) düzenine ulaşır ve Mg²⁺ olur."},
-    {"o": "KİM.9.1.8", "d": 3, "q": "Periyodik tabloda bir grupta yukarıdan aşağıya inildikçe atom yarıçapı nasıl değişir?", "s": ["Artar.", "Azalır.", "Değişmez.", "Önce artar sonra azalır."], "a": 0, "e": "Grupta aşağı inildikçe katman sayısı artar; atom yarıçapı büyür."},
-    {"o": "KİM.9.1.3", "d": 3, "q": "Elektronların çekirdek etrafında belirli enerji düzeylerinde bulunduğunu öne süren atom modeli hangisidir?", "s": ["Bohr atom modeli", "Dalton atom modeli", "Thomson atom modeli", "Democritus'un atom görüşü"], "a": 0, "e": "Bohr, elektronların belirli enerji düzeylerinde (yörüngelerde) bulunduğunu ve düzeyler arasında geçişte ışık yayınladığını öne sürmüştür."},
-    {"o": "KİM.9.1.1", "d": 1, "q": "Aşağıdakilerden hangisi kimya biliminin günlük hayata katkılarından biridir?", "s": ["İlaç ve aşıların geliştirilmesi", "Gezegenlerin hareketinin incelenmesi", "Fosillerin yaşının tarihlenmemesi", "Dil bilgisi kurallarının belirlenmesi"], "a": 0, "e": "Kimya, ilaç ve aşı gibi sağlık ürünlerinin geliştirilmesinde temel rol oynar."},
-    {"o": "KİM.9.1.2", "d": 2, "q": "Çamaşır suyu (sodyum hipoklorit) ile tuz ruhunun (HCl) karıştırılması neden tehlikelidir?", "s": ["Zehirli klor gazı açığa çıkar", "Karışım donar", "Su oluşur", "Karışım tamamen etkisiz hâle gelir"], "a": 0, "e": "Bu iki temizlik maddesi tepkimeye girerek solunduğunda çok zehirli olan klor gazı oluşturur."},
-    {"o": "KİM.9.1.3", "d": 2, "q": "Atomun içinin büyük ölçüde boşluk olduğunu ve pozitif yükün küçük bir çekirdekte toplandığını gösteren deneyi yapan bilim insanı kimdir?", "s": ["Rutherford", "Dalton", "Thomson", "Bohr"], "a": 0, "e": "Rutherford'un altın levha deneyi, atomun çekirdekli yapısını ortaya koymuştur."},
-    {"o": "KİM.9.1.3", "d": 2, "q": "Atomu \"üzümlü kek\" modeline benzeten bilim insanı kimdir?", "s": ["Thomson", "Rutherford", "Dalton", "Bohr"], "a": 0, "e": "Thomson, atomu pozitif bir küre içine gömülü elektronlardan oluşan bir yapı olarak tanımlamıştır."},
-    {"o": "KİM.9.1.4", "d": 3, "q": "Aşağıdaki orbitallerden hangisinin enerjisi en düşüktür?", "s": ["2s", "3s", "2p", "3d"], "a": 0, "e": "Orbital enerjileri 1s < 2s < 2p < 3s < 3p < 4s < 3d sırasıyla artar; verilenler içinde en düşük olan 2s'dir."},
-    {"o": "KİM.9.1.5", "d": 2, "q": "₈O atomunun elektron dizilimi hangisidir?", "s": ["1s² 2s² 2p⁴", "1s² 2s² 2p⁶", "1s² 2s⁶", "1s² 2s² 2p² 3s²"], "a": 0, "e": "Oksijenin 8 elektronu sırasıyla 1s, 2s ve 2p orbitallerine yerleşir: 1s² 2s² 2p⁴."},
-    {"o": "KİM.9.1.6", "d": 3, "q": "Elektron dizilimi 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ olan element periyodik tablonun hangi periyot ve grubunda yer alır?", "s": ["4. periyot, 1A grubu", "3. periyot, 1A grubu", "4. periyot, 8A grubu", "1. periyot, 4A grubu"], "a": 0, "e": "En yüksek enerji düzeyi 4 olduğu için 4. periyotta, değerlik elektron sayısı 1 olduğu için 1A grubundadır."},
-    {"o": "KİM.9.1.7", "d": 2, "q": "₁₇Cl atomu kararlı iyon oluştururken ne yapar?", "s": ["1 elektron alarak Cl⁻ iyonu oluşturur", "1 elektron vererek Cl⁺ iyonu oluşturur", "7 elektron verir", "Elektron alışverişi yapmaz"], "a": 0, "e": "Klorun değerlik kabuğunda 7 elektron vardır; 1 elektron alarak soy gaz düzenine ulaşır ve Cl⁻ olur."},
-    {"o": "KİM.9.1.8", "d": 3, "q": "Periyodik tabloda bir periyotta soldan sağa gidildikçe iyonlaşma enerjisi genel olarak nasıl değişir?", "s": ["Artar", "Azalır", "Değişmez", "Önce azalır sonra hiç değişmez"], "a": 0, "e": "Periyotta soldan sağa çekirdek yükü artar, elektronlar daha sıkı tutulur ve iyonlaşma enerjisi genel olarak artar."},
-    {"o": "KİM.9.1.8", "d": 2, "q": "Elektronegatifliği en yüksek element hangisidir?", "s": ["Flor", "Sodyum", "Oksijen", "Helyum"], "a": 0, "e": "Flor, periyodik tablodaki en elektronegatif elementtir; bağ elektronlarını en güçlü çeken atomdur."}
+    {
+      "o": "KİM.9.1.5",
+      "d": 2,
+      "q": "₁₁Na atomunun elektron dizilimi hangisidir?",
+      "s": [
+        "1s² 2s² 2p⁶ 3s¹",
+        "1s² 2s² 2p⁷",
+        "1s² 2s² 2p⁶ 3p¹",
+        "1s² 2s² 2p⁵ 3s²"
+      ],
+      "a": 0,
+      "e": "11 elektron orbitallere enerji sırasına göre yerleşir: 1s² 2s² 2p⁶ 3s¹."
+    },
+    {
+      "o": "KİM.9.1.6",
+      "d": 2,
+      "q": "Elektron dizilimi 1s² 2s² 2p⁶ 3s² 3p⁵ olan element periyodik tablonun hangi periyot ve grubundadır?",
+      "s": [
+        "3. periyot, 7A (17.) grup",
+        "3. periyot, 5A grubu",
+        "2. periyot, 7A grubu",
+        "5. periyot, 3A grubu"
+      ],
+      "a": 0,
+      "e": "En yüksek enerji düzeyi 3 olduğundan 3. periyottadır. Değerlik elektronu 2 + 5 = 7 olduğu için 7A (halojenler) grubundadır; bu element klordur."
+    },
+    {
+      "o": "KİM.9.1.7",
+      "d": 2,
+      "q": "₁₂Mg atomu kararlı iyon oluştururken ne yapar?",
+      "s": [
+        "2 elektron vererek Mg²⁺ iyonu oluşturur.",
+        "2 elektron alarak Mg²⁻ iyonu oluşturur.",
+        "6 elektron alır.",
+        "İyon oluşturmaz."
+      ],
+      "a": 0,
+      "e": "Mg'nin değerlik elektron sayısı 2'dir. Bu iki elektronu vererek soy gaz (Ne) düzenine ulaşır ve Mg²⁺ olur."
+    },
+    {
+      "o": "KİM.9.1.8",
+      "d": 3,
+      "q": "Periyodik tabloda bir grupta yukarıdan aşağıya inildikçe atom yarıçapı nasıl değişir?",
+      "s": [
+        "Artar.",
+        "Azalır.",
+        "Değişmez.",
+        "Önce artar sonra azalır."
+      ],
+      "a": 0,
+      "e": "Grupta aşağı inildikçe katman sayısı artar; atom yarıçapı büyür."
+    },
+    {
+      "o": "KİM.9.1.3",
+      "d": 3,
+      "q": "Elektronların çekirdek etrafında belirli enerji düzeylerinde bulunduğunu öne süren atom modeli hangisidir?",
+      "s": [
+        "Bohr atom modeli",
+        "Dalton atom modeli",
+        "Thomson atom modeli",
+        "Democritus'un atom görüşü"
+      ],
+      "a": 0,
+      "e": "Bohr, elektronların belirli enerji düzeylerinde (yörüngelerde) bulunduğunu ve düzeyler arasında geçişte ışık yayınladığını öne sürmüştür."
+    },
+    {
+      "o": "KİM.9.1.1",
+      "d": 1,
+      "q": "Aşağıdakilerden hangisi kimya biliminin günlük hayata katkılarından biridir?",
+      "s": [
+        "İlaç ve aşıların geliştirilmesi",
+        "Gezegenlerin hareketinin incelenmesi",
+        "Fosillerin yaşının tarihlenmemesi",
+        "Dil bilgisi kurallarının belirlenmesi"
+      ],
+      "a": 0,
+      "e": "Kimya, ilaç ve aşı gibi sağlık ürünlerinin geliştirilmesinde temel rol oynar."
+    },
+    {
+      "o": "KİM.9.1.2",
+      "d": 2,
+      "q": "Çamaşır suyu (sodyum hipoklorit) ile tuz ruhunun (HCl) karıştırılması neden tehlikelidir?",
+      "s": [
+        "Zehirli klor gazı açığa çıkar",
+        "Karışım donar",
+        "Su oluşur",
+        "Karışım tamamen etkisiz hâle gelir"
+      ],
+      "a": 0,
+      "e": "Bu iki temizlik maddesi tepkimeye girerek solunduğunda çok zehirli olan klor gazı oluşturur."
+    },
+    {
+      "o": "KİM.9.1.3",
+      "d": 2,
+      "q": "Atomun içinin büyük ölçüde boşluk olduğunu ve pozitif yükün küçük bir çekirdekte toplandığını gösteren deneyi yapan bilim insanı kimdir?",
+      "s": [
+        "Rutherford",
+        "Dalton",
+        "Thomson",
+        "Bohr"
+      ],
+      "a": 0,
+      "e": "Rutherford'un altın levha deneyi, atomun çekirdekli yapısını ortaya koymuştur."
+    },
+    {
+      "o": "KİM.9.1.3",
+      "d": 2,
+      "q": "Atomu \"üzümlü kek\" modeline benzeten bilim insanı kimdir?",
+      "s": [
+        "Thomson",
+        "Rutherford",
+        "Dalton",
+        "Bohr"
+      ],
+      "a": 0,
+      "e": "Thomson, atomu pozitif bir küre içine gömülü elektronlardan oluşan bir yapı olarak tanımlamıştır."
+    },
+    {
+      "o": "KİM.9.1.4",
+      "d": 3,
+      "q": "Aşağıdaki orbitallerden hangisinin enerjisi en düşüktür?",
+      "s": [
+        "2s",
+        "3s",
+        "2p",
+        "3d"
+      ],
+      "a": 0,
+      "e": "Orbital enerjileri 1s < 2s < 2p < 3s < 3p < 4s < 3d sırasıyla artar; verilenler içinde en düşük olan 2s'dir."
+    },
+    {
+      "o": "KİM.9.1.5",
+      "d": 2,
+      "q": "₈O atomunun elektron dizilimi hangisidir?",
+      "s": [
+        "1s² 2s² 2p⁴",
+        "1s² 2s² 2p⁶",
+        "1s² 2s⁶",
+        "1s² 2s² 2p² 3s²"
+      ],
+      "a": 0,
+      "e": "Oksijenin 8 elektronu sırasıyla 1s, 2s ve 2p orbitallerine yerleşir: 1s² 2s² 2p⁴."
+    },
+    {
+      "o": "KİM.9.1.6",
+      "d": 3,
+      "q": "Elektron dizilimi 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹ olan element periyodik tablonun hangi periyot ve grubunda yer alır?",
+      "s": [
+        "4. periyot, 1A grubu",
+        "3. periyot, 1A grubu",
+        "4. periyot, 8A grubu",
+        "1. periyot, 4A grubu"
+      ],
+      "a": 0,
+      "e": "En yüksek enerji düzeyi 4 olduğu için 4. periyotta, değerlik elektron sayısı 1 olduğu için 1A grubundadır."
+    },
+    {
+      "o": "KİM.9.1.7",
+      "d": 2,
+      "q": "₁₇Cl atomu kararlı iyon oluştururken ne yapar?",
+      "s": [
+        "1 elektron alarak Cl⁻ iyonu oluşturur",
+        "1 elektron vererek Cl⁺ iyonu oluşturur",
+        "7 elektron verir",
+        "Elektron alışverişi yapmaz"
+      ],
+      "a": 0,
+      "e": "Klorun değerlik kabuğunda 7 elektron vardır; 1 elektron alarak soy gaz düzenine ulaşır ve Cl⁻ olur."
+    },
+    {
+      "o": "KİM.9.1.8",
+      "d": 3,
+      "q": "Periyodik tabloda bir periyotta soldan sağa gidildikçe iyonlaşma enerjisi genel olarak nasıl değişir?",
+      "s": [
+        "Artar",
+        "Azalır",
+        "Değişmez",
+        "Önce azalır sonra hiç değişmez"
+      ],
+      "a": 0,
+      "e": "Periyotta soldan sağa çekirdek yükü artar, elektronlar daha sıkı tutulur ve iyonlaşma enerjisi genel olarak artar."
+    },
+    {
+      "o": "KİM.9.1.8",
+      "d": 2,
+      "q": "Elektronegatifliği en yüksek element hangisidir?",
+      "s": [
+        "Flor",
+        "Sodyum",
+        "Oksijen",
+        "Helyum"
+      ],
+      "a": 0,
+      "e": "Flor, periyodik tablodaki en elektronegatif elementtir; bağ elektronlarını en güçlü çeken atomdur."
+    },
+    {
+      "o": "KİM.9.1.1",
+      "d": 2,
+      "q": "Kimya laboratuvarında üzerinde kurukafa işareti bulunan güvenlik sembolü ne anlama gelir?",
+      "s": [
+        "Zehirli (toksik) madde",
+        "Yanıcı madde",
+        "Radyoaktif madde",
+        "Çevre dostu madde"
+      ],
+      "a": 0,
+      "e": "Kurukafa piktogramı solunduğunda veya yutulduğunda zehirleyici etki gösteren toksik maddeleri belirtir."
+    },
+    {
+      "o": "KİM.9.1.2",
+      "d": 2,
+      "q": "Atom numarası 11, kütle numarası 23 olan nötr sodyum (Na) atomunun kaç nötronu vardır?",
+      "s": [
+        "12",
+        "11",
+        "23",
+        "34"
+      ],
+      "a": 0,
+      "e": "Nötron sayısı = Kütle numarası − Proton sayısı = 23 − 11 = 12."
+    },
+    {
+      "o": "KİM.9.1.3",
+      "d": 2,
+      "q": "Proton sayıları aynı, nötron sayıları farklı olan atomlara ne ad verilir?",
+      "s": [
+        "İzotop atomlar",
+        "İzobar atomlar",
+        "İzoton atomlar",
+        "İzoelektronik tanecikler"
+      ],
+      "a": 0,
+      "e": "İzotop atomların proton sayıları (atom numaraları) aynı, kütle numaraları farklıdır."
+    },
+    {
+      "o": "KİM.9.1.4",
+      "d": 3,
+      "q": "Periyodik sistemde aynı periyotta soldan sağa doğru gidildikçe atom yarıçapı genellikle nasıl değişir?",
+      "s": [
+        "Azalır.",
+        "Artar.",
+        "Hiç değişmez.",
+        "Önce artar sonra sıfırlanır."
+      ],
+      "a": 0,
+      "e": "Aynı periyotta katman sayısı sabit kalırken çekirdek yükü artar; elektronlar daha sıkı çekilir ve yarıçap küçülür."
+    },
+    {
+      "o": "KİM.9.1.2",
+      "d": 2,
+      "q": "Atomda elektronların çekirdek çevresinde belirli enerji düzeylerinde (yörüngelerde) bulunduğunu öne süren model hangisidir?",
+      "s": [
+        "Bohr Atom Modeli",
+        "Dalton Atom Modeli",
+        "Thomson Atom Modeli",
+        "Simya modeli"
+      ],
+      "a": 0,
+      "e": "Niels Bohr, hidrojen spektrumuna dayanarak katmanlı (yörüngeli) atom modelini geliştirmiştir."
+    }
   ],
   "lise-9-kimya-t2": [
-    {"o": "KİM.9.2.2", "d": 2, "q": "NaCl bileşiğindeki bağ türü hangisidir?", "s": ["İyonik bağ", "Apolar kovalent bağ", "Metalik bağ", "Hidrojen bağı"], "a": 0, "e": "Metal (Na) ile ametal (Cl) arasında elektron alışverişiyle oluşan bağ iyonik bağdır."},
-    {"o": "KİM.9.2.5", "d": 2, "q": "Aşağıdaki moleküllerden hangisi apolardır?", "s": ["CO₂", "H₂O", "NH₃", "HCl"], "a": 0, "e": "CO₂ doğrusal ve simetrik bir moleküldür; bağ dipolleri birbirini yok eder, molekül apolardır. Diğerleri polardır."},
-    {"o": "KİM.9.2.7", "d": 3, "q": "Suyun kaynama noktasının benzer kütleli moleküllere göre yüksek olmasının temel nedeni hangisidir?", "s": ["Moleküller arasında hidrojen bağları bulunması", "Moleküllerin apolar olması", "İyonik bağ içermesi", "Metalik bağ içermesi"], "a": 0, "e": "H₂O molekülleri arasındaki güçlü hidrojen bağlarını koparmak için fazla enerji gerekir; kaynama noktası bu nedenle yüksektir."},
-    {"o": "KİM.9.2.6", "d": 2, "q": "CaCl₂ bileşiğinin adı hangisidir?", "s": ["Kalsiyum klorür", "Kalsiyum diklorür", "Karbon klorür", "Kalsiyum klorat"], "a": 0, "e": "İyonik bileşiklerde önce katyonun, sonra anyonun adı söylenir; sayı ön eki kullanılmaz: kalsiyum klorür."},
-    {"o": "KİM.9.2.9", "d": 3, "q": "Bir sıvının buhar basıncı hangisine bağlı olarak artar?", "s": ["Sıcaklığın artmasına", "Kabın hacminin artmasına", "Sıvı miktarının artmasına", "Kabın şekline"], "a": 0, "e": "Buhar basıncı sıcaklık ve sıvının cinsine bağlıdır. Sıcaklık arttıkça buharlaşan tanecik sayısı ve buhar basıncı artar; sıvı miktarı ve kap hacmi etkilemez."},
-    {"o": "KİM.9.2.1", "d": 2, "q": "Metallerin elektriği iyi iletmesinin nedeni nedir?", "s": ["Serbestçe hareket edebilen değerlik elektronlarına sahip olmaları", "İyonik bağ içermeleri", "Moleküllerden oluşmaları", "Elektronlarının hiç hareket etmemesi"], "a": 0, "e": "Metalik bağda değerlik elektronları bir elektron denizi oluşturur ve serbestçe hareket ederek akımı iletir."},
-    {"o": "KİM.9.2.2", "d": 2, "q": "İyonik bağ genellikle hangi elementler arasında oluşur?", "s": ["Metal ile ametal arasında", "İki ametal arasında", "İki soy gaz arasında", "Aynı ametalin atomları arasında"], "a": 0, "e": "Metal elektron verir, ametal elektron alır; oluşan zıt yüklü iyonlar arasındaki çekim iyonik bağdır."},
-    {"o": "KİM.9.2.3", "d": 2, "q": "H₂O molekülündeki atomlar arasındaki bağ türü hangisidir?", "s": ["Polar kovalent bağ", "İyonik bağ", "Metalik bağ", "Apolar kovalent bağ"], "a": 0, "e": "H ve O ametaller elektron ortaklaşır; elektronegatiflikleri farklı olduğu için bağ polar kovalenttir."},
-    {"o": "KİM.9.2.4", "d": 3, "q": "NH₃ molekülünün Lewis yapısında azot atomu üzerinde kaç ortaklanmamış elektron çifti bulunur?", "s": ["1", "0", "2", "3"], "a": 0, "e": "Azotun 5 değerlik elektronundan 3'ü hidrojenlerle bağ yapar, kalan 2 elektron bir ortaklanmamış çift oluşturur."},
-    {"o": "KİM.9.2.5", "d": 3, "q": "CO₂ molekülü polar bağlar içermesine rağmen neden apolardır?", "s": ["Doğrusal yapısı nedeniyle bağ kutuplarının birbirini sıfırlaması", "Bağlarının iyonik olması", "Elektron içermemesi", "Hidrojen bağı yapması"], "a": 0, "e": "CO₂ doğrusaldır; iki C=O bağının kutupları zıt yönlerde olduğundan birbirini dengeler."},
-    {"o": "KİM.9.2.6", "d": 2, "q": "N₂O₅ bileşiğinin sistematik adı hangisidir?", "s": ["Diazot pentaoksit", "Azot oksit", "Nitrojen dioksit", "Diazot tetraoksit"], "a": 0, "e": "İki ametalden oluşan bileşiklerde atom sayıları Yunanca ön eklerle belirtilir: di-azot penta-oksit."},
-    {"o": "KİM.9.2.7", "d": 3, "q": "Aşağıdaki maddelerden hangisinin molekülleri arasında hidrojen bağı bulunur?", "s": ["HF", "CH₄", "CO₂", "H₂"], "a": 0, "e": "Hidrojen bağı, H atomunun F, O veya N'ye bağlı olduğu moleküller arasında oluşur; HF bu koşulu sağlar."},
-    {"o": "KİM.9.2.8", "d": 3, "q": "Elmasın çok sert ve erime noktasının çok yüksek olmasının nedeni nedir?", "s": ["Karbon atomlarının güçlü kovalent bağlarla ağ örgü oluşturması", "Moleküller arası zayıf kuvvetler", "İyonik bağ içermesi", "Metalik bağ içermesi"], "a": 0, "e": "Elmasta her karbon dört karbona kovalent bağla bağlıdır; bu üç boyutlu ağ yapısı çok güçlüdür."},
-    {"o": "KİM.9.2.10", "d": 2, "q": "Düdüklü tencerede yemeklerin daha çabuk pişmesinin nedeni nedir?", "s": ["Basınç arttığı için suyun kaynama sıcaklığının yükselmesi", "Suyun daha düşük sıcaklıkta kaynaması", "Tencerenin daha ince olması", "Suyun buharlaşmaması"], "a": 0, "e": "Kapalı tencerede basınç artar; kaynama sıcaklığı yükseldiğinden yemek daha yüksek sıcaklıkta pişer."},
-    {"o": "KİM.9.2.13", "d": 3, "q": "Bazı böceklerin su yüzeyinde batmadan yürüyebilmesi hangi özellikle açıklanır?", "s": ["Suyun yüzey gerilimi", "Suyun viskozitesi", "Suyun buhar basıncı", "Suyun özkütlesinin çok düşük olması"], "a": 0, "e": "Su molekülleri arasındaki kohezyon, yüzeyde ince bir zar gibi davranan yüzey gerilimini oluşturur."}
+    {
+      "o": "KİM.9.2.2",
+      "d": 2,
+      "q": "NaCl bileşiğindeki bağ türü hangisidir?",
+      "s": [
+        "İyonik bağ",
+        "Apolar kovalent bağ",
+        "Metalik bağ",
+        "Hidrojen bağı"
+      ],
+      "a": 0,
+      "e": "Metal (Na) ile ametal (Cl) arasında elektron alışverişiyle oluşan bağ iyonik bağdır."
+    },
+    {
+      "o": "KİM.9.2.5",
+      "d": 2,
+      "q": "Aşağıdaki moleküllerden hangisi apolardır?",
+      "s": [
+        "CO₂",
+        "H₂O",
+        "NH₃",
+        "HCl"
+      ],
+      "a": 0,
+      "e": "CO₂ doğrusal ve simetrik bir moleküldür; bağ dipolleri birbirini yok eder, molekül apolardır. Diğerleri polardır."
+    },
+    {
+      "o": "KİM.9.2.7",
+      "d": 3,
+      "q": "Suyun kaynama noktasının benzer kütleli moleküllere göre yüksek olmasının temel nedeni hangisidir?",
+      "s": [
+        "Moleküller arasında hidrojen bağları bulunması",
+        "Moleküllerin apolar olması",
+        "İyonik bağ içermesi",
+        "Metalik bağ içermesi"
+      ],
+      "a": 0,
+      "e": "H₂O molekülleri arasındaki güçlü hidrojen bağlarını koparmak için fazla enerji gerekir; kaynama noktası bu nedenle yüksektir."
+    },
+    {
+      "o": "KİM.9.2.6",
+      "d": 2,
+      "q": "CaCl₂ bileşiğinin adı hangisidir?",
+      "s": [
+        "Kalsiyum klorür",
+        "Kalsiyum diklorür",
+        "Karbon klorür",
+        "Kalsiyum klorat"
+      ],
+      "a": 0,
+      "e": "İyonik bileşiklerde önce katyonun, sonra anyonun adı söylenir; sayı ön eki kullanılmaz: kalsiyum klorür."
+    },
+    {
+      "o": "KİM.9.2.9",
+      "d": 3,
+      "q": "Bir sıvının buhar basıncı hangisine bağlı olarak artar?",
+      "s": [
+        "Sıcaklığın artmasına",
+        "Kabın hacminin artmasına",
+        "Sıvı miktarının artmasına",
+        "Kabın şekline"
+      ],
+      "a": 0,
+      "e": "Buhar basıncı sıcaklık ve sıvının cinsine bağlıdır. Sıcaklık arttıkça buharlaşan tanecik sayısı ve buhar basıncı artar; sıvı miktarı ve kap hacmi etkilemez."
+    },
+    {
+      "o": "KİM.9.2.1",
+      "d": 2,
+      "q": "Metallerin elektriği iyi iletmesinin nedeni nedir?",
+      "s": [
+        "Serbestçe hareket edebilen değerlik elektronlarına sahip olmaları",
+        "İyonik bağ içermeleri",
+        "Moleküllerden oluşmaları",
+        "Elektronlarının hiç hareket etmemesi"
+      ],
+      "a": 0,
+      "e": "Metalik bağda değerlik elektronları bir elektron denizi oluşturur ve serbestçe hareket ederek akımı iletir."
+    },
+    {
+      "o": "KİM.9.2.2",
+      "d": 2,
+      "q": "İyonik bağ genellikle hangi elementler arasında oluşur?",
+      "s": [
+        "Metal ile ametal arasında",
+        "İki ametal arasında",
+        "İki soy gaz arasında",
+        "Aynı ametalin atomları arasında"
+      ],
+      "a": 0,
+      "e": "Metal elektron verir, ametal elektron alır; oluşan zıt yüklü iyonlar arasındaki çekim iyonik bağdır."
+    },
+    {
+      "o": "KİM.9.2.3",
+      "d": 2,
+      "q": "H₂O molekülündeki atomlar arasındaki bağ türü hangisidir?",
+      "s": [
+        "Polar kovalent bağ",
+        "İyonik bağ",
+        "Metalik bağ",
+        "Apolar kovalent bağ"
+      ],
+      "a": 0,
+      "e": "H ve O ametaller elektron ortaklaşır; elektronegatiflikleri farklı olduğu için bağ polar kovalenttir."
+    },
+    {
+      "o": "KİM.9.2.4",
+      "d": 3,
+      "q": "NH₃ molekülünün Lewis yapısında azot atomu üzerinde kaç ortaklanmamış elektron çifti bulunur?",
+      "s": [
+        "1",
+        "0",
+        "2",
+        "3"
+      ],
+      "a": 0,
+      "e": "Azotun 5 değerlik elektronundan 3'ü hidrojenlerle bağ yapar, kalan 2 elektron bir ortaklanmamış çift oluşturur."
+    },
+    {
+      "o": "KİM.9.2.5",
+      "d": 3,
+      "q": "CO₂ molekülü polar bağlar içermesine rağmen neden apolardır?",
+      "s": [
+        "Doğrusal yapısı nedeniyle bağ kutuplarının birbirini sıfırlaması",
+        "Bağlarının iyonik olması",
+        "Elektron içermemesi",
+        "Hidrojen bağı yapması"
+      ],
+      "a": 0,
+      "e": "CO₂ doğrusaldır; iki C=O bağının kutupları zıt yönlerde olduğundan birbirini dengeler."
+    },
+    {
+      "o": "KİM.9.2.6",
+      "d": 2,
+      "q": "N₂O₅ bileşiğinin sistematik adı hangisidir?",
+      "s": [
+        "Diazot pentaoksit",
+        "Azot oksit",
+        "Nitrojen dioksit",
+        "Diazot tetraoksit"
+      ],
+      "a": 0,
+      "e": "İki ametalden oluşan bileşiklerde atom sayıları Yunanca ön eklerle belirtilir: di-azot penta-oksit."
+    },
+    {
+      "o": "KİM.9.2.7",
+      "d": 3,
+      "q": "Aşağıdaki maddelerden hangisinin molekülleri arasında hidrojen bağı bulunur?",
+      "s": [
+        "HF",
+        "CH₄",
+        "CO₂",
+        "H₂"
+      ],
+      "a": 0,
+      "e": "Hidrojen bağı, H atomunun F, O veya N'ye bağlı olduğu moleküller arasında oluşur; HF bu koşulu sağlar."
+    },
+    {
+      "o": "KİM.9.2.8",
+      "d": 3,
+      "q": "Elmasın çok sert ve erime noktasının çok yüksek olmasının nedeni nedir?",
+      "s": [
+        "Karbon atomlarının güçlü kovalent bağlarla ağ örgü oluşturması",
+        "Moleküller arası zayıf kuvvetler",
+        "İyonik bağ içermesi",
+        "Metalik bağ içermesi"
+      ],
+      "a": 0,
+      "e": "Elmasta her karbon dört karbona kovalent bağla bağlıdır; bu üç boyutlu ağ yapısı çok güçlüdür."
+    },
+    {
+      "o": "KİM.9.2.10",
+      "d": 2,
+      "q": "Düdüklü tencerede yemeklerin daha çabuk pişmesinin nedeni nedir?",
+      "s": [
+        "Basınç arttığı için suyun kaynama sıcaklığının yükselmesi",
+        "Suyun daha düşük sıcaklıkta kaynaması",
+        "Tencerenin daha ince olması",
+        "Suyun buharlaşmaması"
+      ],
+      "a": 0,
+      "e": "Kapalı tencerede basınç artar; kaynama sıcaklığı yükseldiğinden yemek daha yüksek sıcaklıkta pişer."
+    },
+    {
+      "o": "KİM.9.2.13",
+      "d": 3,
+      "q": "Bazı böceklerin su yüzeyinde batmadan yürüyebilmesi hangi özellikle açıklanır?",
+      "s": [
+        "Suyun yüzey gerilimi",
+        "Suyun viskozitesi",
+        "Suyun buhar basıncı",
+        "Suyun özkütlesinin çok düşük olması"
+      ],
+      "a": 0,
+      "e": "Su molekülleri arasındaki kohezyon, yüzeyde ince bir zar gibi davranan yüzey gerilimini oluşturur."
+    },
+    {
+      "o": "KİM.9.2.1",
+      "d": 2,
+      "q": "Bir metal ile bir ametal arasında elektron alışverişiyle oluşan güçlü etkileşim hangisidir?",
+      "s": [
+        "İyonik bağ",
+        "Kovalent bağ",
+        "Metalik bağ",
+        "Hidrojen bağı"
+      ],
+      "a": 0,
+      "e": "Metaller elektron verip katyon, ametaller elektron alıp anyon olur; aralarında iyonik bağ kurulur."
+    },
+    {
+      "o": "KİM.9.2.2",
+      "d": 2,
+      "q": "İki hidrojen atomu arasında elektron ortaklaşmasıyla kurulan bağ türü hangisidir?",
+      "s": [
+        "Apolar kovalent bağ",
+        "Polar kovalent bağ",
+        "İyonik bağ",
+        "Metalik bağ"
+      ],
+      "a": 0,
+      "e": "Aynı iki ametal atomu (H–H) elektronları eşit paylaştığı için apolar kovalent bağ oluşur."
+    },
+    {
+      "o": "KİM.9.2.3",
+      "d": 3,
+      "q": "Suyun (H₂O) kaynama noktasının benzer kütleli H₂S'ten çok daha yüksek olmasının temel nedeni nedir?",
+      "s": [
+        "Su molekülleri arasında güçlü hidrojen bağları bulunması",
+        "Suyun iyonik bileşik olması",
+        "Suyun metalik bağ içermesi",
+        "Suyun apolar olması"
+      ],
+      "a": 0,
+      "e": "H atomunun F, O veya N'ye bağlı olduğu moleküller arasında hidrojen bağı oluşur ve kaynama noktasını yükseltir."
+    },
+    {
+      "o": "KİM.9.2.4",
+      "d": 2,
+      "q": "Sıvıların akmaya karşı gösterdiği dirence ne ad verilir?",
+      "s": [
+        "Viskozite",
+        "Buhar basıncı",
+        "Özkütle",
+        "Çözünürlük"
+      ],
+      "a": 0,
+      "e": "Balın sudan daha yavaş akması viskozitesinin yüksek olmasındandır."
+    },
+    {
+      "o": "KİM.9.2.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi kimyasal bir değişimdir?",
+      "s": [
+        "Demirin paslanması",
+        "Buzun erimesi",
+        "Şekerin suda çözünmesi",
+        "Camın kırılması"
+      ],
+      "a": 0,
+      "e": "Paslanma demirin oksijenle tepkimeye girerek yeni madde oluşturmasıdır (kimyasal)."
+    }
   ],
   "lise-9-kimya-t3": [
-    {"o": "KİM.9.3.2", "d": 2, "q": "Nanoparçacıkların, aynı maddenin büyük parçalarından farklı özellikler göstermesinin temel nedeni hangisidir?", "s": ["Yüzey alanı/hacim oranının çok büyük olması", "Kütlelerinin çok büyük olması", "Renklerinin hep aynı olması", "Atomlarının değişmesi"], "a": 0, "e": "Nanoboyutta yüzeydeki atomların oranı çok artar; bu da tepkimeye girme, renk, iletkenlik gibi özellikleri değiştirir."},
-    {"o": "KİM.9.3.2", "d": 2, "q": "Atık pillerin çöpe atılmasının çevreye en önemli zararı hangisidir?", "s": ["İçlerindeki ağır metallerin toprağa ve suya karışması", "Çöp hacmini azaltması", "Havayı temizlemesi", "Toprağı verimli hâle getirmesi"], "a": 0, "e": "Pillerdeki cıva, kadmiyum, kurşun gibi ağır metaller toprak ve suya karışarak canlılara zarar verir; atık piller ayrı toplanmalıdır."},
-    {"o": "KİM.9.3.2", "d": 2, "q": "İki veya daha fazla metalin ya da bir metal ile bir ametalin eritilip karıştırılmasıyla elde edilen maddeye ne ad verilir?", "s": ["Alaşım", "Bileşik", "Element", "Süspansiyon"], "a": 0, "e": "Alaşımlar (çelik, bronz, pirinç gibi) homojen karışımlardır ve bileşenlerinden farklı üstün özellikler taşıyabilir."},
-    {"o": "KİM.9.3.1", "d": 3, "q": "Evsel metal atıkların geri dönüştürülmesinin sürdürülebilirlik açısından en önemli yararı hangisidir?", "s": ["Doğal kaynakların ve enerjinin korunması", "Maden çıkarımının artması", "Çöp miktarının artması", "Metallerin özelliklerinin bozulması"], "a": 0, "e": "Geri dönüşüm, cevherden metal üretimine göre çok daha az enerji harcar ve doğal kaynakları korur."},
-    {"o": "KİM.9.3.2", "d": 3, "q": "Gümüş nanoparçacıkların çorap ve kumaşlarda kullanılmasının amacı nedir?", "s": ["Antibakteriyel etki sağlamak", "Kumaşı ağırlaştırmak", "Rengini kırmızı yapmak", "Elektrik iletkenliğini kaldırmak"], "a": 0, "e": "Gümüş nanoparçacıklar bakterilerin çoğalmasını engeller; ancak yıkamayla suya karışarak ekosistemi etkileyebilecekleri için dikkatle kullanılmalıdır."},
-    {"o": "KİM.9.3.1", "d": 2, "q": "Nanometre ölçeğindeki bir parçacığın boyutu yaklaşık ne kadardır?", "s": ["1-100 nanometre", "1-100 milimetre", "1-100 metre", "1-100 santimetre"], "a": 0, "e": "Nanoparçacıklar genellikle 1 ile 100 nanometre arasındaki boyutlara sahiptir."},
-    {"o": "KİM.9.3.1", "d": 3, "q": "Nanoparçacıkların yüzey alanı / hacim oranının büyük olması hangi sonucu doğurur?", "s": ["Kimyasal etkinliklerinin artması", "Hiç tepkime vermemeleri", "Kütlelerinin artması", "Erime noktalarının hep yükselmesi"], "a": 0, "e": "Yüzey alanı büyük olan parçacıklarda daha fazla atom tepkimeye açıktır; bu da etkinliği artırır."},
-    {"o": "KİM.9.3.2", "d": 2, "q": "Çeliğin temel bileşenleri hangileridir?", "s": ["Demir ve karbon", "Bakır ve çinko", "Kalay ve kurşun", "Altın ve gümüş"], "a": 0, "e": "Çelik, demire az miktarda karbon katılarak elde edilen bir alaşımdır."},
-    {"o": "KİM.9.3.2", "d": 2, "q": "Pirinç alaşımı hangi metallerden oluşur?", "s": ["Bakır ve çinko", "Demir ve krom", "Alüminyum ve magnezyum", "Kurşun ve kalay"], "a": 0, "e": "Pirinç, bakır ile çinkonun karışımından elde edilen bir alaşımdır."},
-    {"o": "KİM.9.3.2", "d": 3, "q": "Paslanmaz çeliğin paslanmaya karşı dayanıklı olmasını sağlayan metal hangisidir?", "s": ["Krom", "Kurşun", "Sodyum", "Cıva"], "a": 0, "e": "Paslanmaz çelikteki krom, yüzeyde koruyucu bir oksit tabakası oluşturarak paslanmayı engeller."},
-    {"o": "KİM.9.3.2", "d": 2, "q": "Cıva içeren atıkların doğaya bırakılmasının en önemli tehlikesi nedir?", "s": ["Besin zincirinde birikerek canlılara zarar vermesi", "Toprağı verimli hâle getirmesi", "Hızla zararsız maddelere dönüşmesi", "Havayı temizlemesi"], "a": 0, "e": "Cıva gibi ağır metaller canlı dokularında birikir ve besin zinciri boyunca derişimleri artar."},
-    {"o": "KİM.9.3.1", "d": 3, "q": "Atık elektronik cihazlardan altın ve gümüş gibi değerli metallerin geri kazanılmasının sürdürülebilirliğe katkısı nedir?", "s": ["Maden kaynaklarının korunması ve atıkların azalması", "Daha fazla maden çıkarılması", "Enerji tüketiminin artması", "Çevre kirliliğinin artması"], "a": 0, "e": "Geri kazanım, sınırlı maden rezervlerini korur ve elektronik atıkların çevreye zararını azaltır."},
-    {"o": "KİM.9.3.2", "d": 3, "q": "Titanyum alaşımlarının protez ve implantlarda kullanılmasının nedeni nedir?", "s": ["Hafif, dayanıklı ve vücutla uyumlu olması", "Çok ağır olması", "Kolay paslanması", "Elektriği iletmemesi"], "a": 0, "e": "Titanyum alaşımları hafif, sağlam, korozyona dayanıklı ve biyouyumlu olduğu için tıpta tercih edilir."},
-    {"o": "KİM.9.3.1", "d": 2, "q": "Güneş kremlerinde kullanılan çinko oksit nanoparçacıkların görevi nedir?", "s": ["Morötesi ışınları engellemek", "Cildi renklendirmek", "Cildi ısıtmak", "Koku vermek"], "a": 0, "e": "Çinko oksit nanoparçacıklar morötesi ışınları yansıtıp soğurarak cildi korur."},
-    {"o": "KİM.9.3.2", "d": 3, "q": "Nanoparçacık içeren ürünlerin atık sulara karışmasıyla ilgili hangi endişe öne çıkar?", "s": ["Sudaki mikroorganizmalara ve ekosisteme zarar verebilmeleri", "Suyu tamamen arıtmaları", "Suyun donma noktasını yükseltmeleri", "Hiçbir etkilerinin olmaması"], "a": 0, "e": "Nanoparçacıklar küçük boyutları nedeniyle canlı hücrelere girebilir ve ekosistemde beklenmeyen etkiler yaratabilir."}
+    {
+      "o": "KİM.9.3.2",
+      "d": 2,
+      "q": "Nanoparçacıkların, aynı maddenin büyük parçalarından farklı özellikler göstermesinin temel nedeni hangisidir?",
+      "s": [
+        "Yüzey alanı/hacim oranının çok büyük olması",
+        "Kütlelerinin çok büyük olması",
+        "Renklerinin hep aynı olması",
+        "Atomlarının değişmesi"
+      ],
+      "a": 0,
+      "e": "Nanoboyutta yüzeydeki atomların oranı çok artar; bu da tepkimeye girme, renk, iletkenlik gibi özellikleri değiştirir."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 2,
+      "q": "Atık pillerin çöpe atılmasının çevreye en önemli zararı hangisidir?",
+      "s": [
+        "İçlerindeki ağır metallerin toprağa ve suya karışması",
+        "Çöp hacmini azaltması",
+        "Havayı temizlemesi",
+        "Toprağı verimli hâle getirmesi"
+      ],
+      "a": 0,
+      "e": "Pillerdeki cıva, kadmiyum, kurşun gibi ağır metaller toprak ve suya karışarak canlılara zarar verir; atık piller ayrı toplanmalıdır."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 2,
+      "q": "İki veya daha fazla metalin ya da bir metal ile bir ametalin eritilip karıştırılmasıyla elde edilen maddeye ne ad verilir?",
+      "s": [
+        "Alaşım",
+        "Bileşik",
+        "Element",
+        "Süspansiyon"
+      ],
+      "a": 0,
+      "e": "Alaşımlar (çelik, bronz, pirinç gibi) homojen karışımlardır ve bileşenlerinden farklı üstün özellikler taşıyabilir."
+    },
+    {
+      "o": "KİM.9.3.1",
+      "d": 3,
+      "q": "Evsel metal atıkların geri dönüştürülmesinin sürdürülebilirlik açısından en önemli yararı hangisidir?",
+      "s": [
+        "Doğal kaynakların ve enerjinin korunması",
+        "Maden çıkarımının artması",
+        "Çöp miktarının artması",
+        "Metallerin özelliklerinin bozulması"
+      ],
+      "a": 0,
+      "e": "Geri dönüşüm, cevherden metal üretimine göre çok daha az enerji harcar ve doğal kaynakları korur."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 3,
+      "q": "Gümüş nanoparçacıkların çorap ve kumaşlarda kullanılmasının amacı nedir?",
+      "s": [
+        "Antibakteriyel etki sağlamak",
+        "Kumaşı ağırlaştırmak",
+        "Rengini kırmızı yapmak",
+        "Elektrik iletkenliğini kaldırmak"
+      ],
+      "a": 0,
+      "e": "Gümüş nanoparçacıklar bakterilerin çoğalmasını engeller; ancak yıkamayla suya karışarak ekosistemi etkileyebilecekleri için dikkatle kullanılmalıdır."
+    },
+    {
+      "o": "KİM.9.3.1",
+      "d": 2,
+      "q": "Nanometre ölçeğindeki bir parçacığın boyutu yaklaşık ne kadardır?",
+      "s": [
+        "1-100 nanometre",
+        "1-100 milimetre",
+        "1-100 metre",
+        "1-100 santimetre"
+      ],
+      "a": 0,
+      "e": "Nanoparçacıklar genellikle 1 ile 100 nanometre arasındaki boyutlara sahiptir."
+    },
+    {
+      "o": "KİM.9.3.1",
+      "d": 3,
+      "q": "Nanoparçacıkların yüzey alanı / hacim oranının büyük olması hangi sonucu doğurur?",
+      "s": [
+        "Kimyasal etkinliklerinin artması",
+        "Hiç tepkime vermemeleri",
+        "Kütlelerinin artması",
+        "Erime noktalarının hep yükselmesi"
+      ],
+      "a": 0,
+      "e": "Yüzey alanı büyük olan parçacıklarda daha fazla atom tepkimeye açıktır; bu da etkinliği artırır."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 2,
+      "q": "Çeliğin temel bileşenleri hangileridir?",
+      "s": [
+        "Demir ve karbon",
+        "Bakır ve çinko",
+        "Kalay ve kurşun",
+        "Altın ve gümüş"
+      ],
+      "a": 0,
+      "e": "Çelik, demire az miktarda karbon katılarak elde edilen bir alaşımdır."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 2,
+      "q": "Pirinç alaşımı hangi metallerden oluşur?",
+      "s": [
+        "Bakır ve çinko",
+        "Demir ve krom",
+        "Alüminyum ve magnezyum",
+        "Kurşun ve kalay"
+      ],
+      "a": 0,
+      "e": "Pirinç, bakır ile çinkonun karışımından elde edilen bir alaşımdır."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 3,
+      "q": "Paslanmaz çeliğin paslanmaya karşı dayanıklı olmasını sağlayan metal hangisidir?",
+      "s": [
+        "Krom",
+        "Kurşun",
+        "Sodyum",
+        "Cıva"
+      ],
+      "a": 0,
+      "e": "Paslanmaz çelikteki krom, yüzeyde koruyucu bir oksit tabakası oluşturarak paslanmayı engeller."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 2,
+      "q": "Cıva içeren atıkların doğaya bırakılmasının en önemli tehlikesi nedir?",
+      "s": [
+        "Besin zincirinde birikerek canlılara zarar vermesi",
+        "Toprağı verimli hâle getirmesi",
+        "Hızla zararsız maddelere dönüşmesi",
+        "Havayı temizlemesi"
+      ],
+      "a": 0,
+      "e": "Cıva gibi ağır metaller canlı dokularında birikir ve besin zinciri boyunca derişimleri artar."
+    },
+    {
+      "o": "KİM.9.3.1",
+      "d": 3,
+      "q": "Atık elektronik cihazlardan altın ve gümüş gibi değerli metallerin geri kazanılmasının sürdürülebilirliğe katkısı nedir?",
+      "s": [
+        "Maden kaynaklarının korunması ve atıkların azalması",
+        "Daha fazla maden çıkarılması",
+        "Enerji tüketiminin artması",
+        "Çevre kirliliğinin artması"
+      ],
+      "a": 0,
+      "e": "Geri kazanım, sınırlı maden rezervlerini korur ve elektronik atıkların çevreye zararını azaltır."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 3,
+      "q": "Titanyum alaşımlarının protez ve implantlarda kullanılmasının nedeni nedir?",
+      "s": [
+        "Hafif, dayanıklı ve vücutla uyumlu olması",
+        "Çok ağır olması",
+        "Kolay paslanması",
+        "Elektriği iletmemesi"
+      ],
+      "a": 0,
+      "e": "Titanyum alaşımları hafif, sağlam, korozyona dayanıklı ve biyouyumlu olduğu için tıpta tercih edilir."
+    },
+    {
+      "o": "KİM.9.3.1",
+      "d": 2,
+      "q": "Güneş kremlerinde kullanılan çinko oksit nanoparçacıkların görevi nedir?",
+      "s": [
+        "Morötesi ışınları engellemek",
+        "Cildi renklendirmek",
+        "Cildi ısıtmak",
+        "Koku vermek"
+      ],
+      "a": 0,
+      "e": "Çinko oksit nanoparçacıklar morötesi ışınları yansıtıp soğurarak cildi korur."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 3,
+      "q": "Nanoparçacık içeren ürünlerin atık sulara karışmasıyla ilgili hangi endişe öne çıkar?",
+      "s": [
+        "Sudaki mikroorganizmalara ve ekosisteme zarar verebilmeleri",
+        "Suyu tamamen arıtmaları",
+        "Suyun donma noktasını yükseltmeleri",
+        "Hiçbir etkilerinin olmaması"
+      ],
+      "a": 0,
+      "e": "Nanoparçacıklar küçük boyutları nedeniyle canlı hücrelere girebilir ve ekosistemde beklenmeyen etkiler yaratabilir."
+    },
+    {
+      "o": "KİM.9.3.1",
+      "d": 2,
+      "q": "Dünya'daki toplam suyun yaklaşık yüzde kaçı doğrudan içilebilir tatlı su kaynaklarındadır?",
+      "s": [
+        "%3'ten azı",
+        "%50'si",
+        "%75'i",
+        "%90'ı"
+      ],
+      "a": 0,
+      "e": "Dünya sularının ~%97'si tuzlu okyanus suyudur; tatlı suların da çoğu buzullardadır."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 2,
+      "q": "Sert sularda kireçlenmeye yol açan başlıca iki katyon hangisidir?",
+      "s": [
+        "Ca²⁺ ve Mg²⁺",
+        "Na⁺ ve K⁺",
+        "H⁺ ve Li⁺",
+        "Ag⁺ ve Au⁺"
+      ],
+      "a": 0,
+      "e": "Kalsiyum ve magnezyum iyonları suyun sertliğini artırır."
+    },
+    {
+      "o": "KİM.9.3.1",
+      "d": 2,
+      "q": "Atmosferde karbondioksit ve metan gibi gazların birikerek Dünya'nın ortalama sıcaklığını artırmasına ne denir?",
+      "s": [
+        "Sera etkisi / Küresel ısınma",
+        "Asit yağmuru",
+        "Ozon oluşumu",
+        "Donma"
+      ],
+      "a": 0,
+      "e": "Sera gazları yeryüzünden yansıyan kızılötesi ışınları tutarak sıcaklığı artırır."
+    },
+    {
+      "o": "KİM.9.3.2",
+      "d": 2,
+      "q": "Fosil yakıtların yanmasıyla havaya karışan SO₂ ve NO₂ gazlarının yağmur suyuyla tepkimesi neye yol açar?",
+      "s": [
+        "Asit yağmurlarına",
+        "Oksijen artışına",
+        "Suyun nötrleşmesine",
+        "Toprağın verimlenmesine"
+      ],
+      "a": 0,
+      "e": "SO₂ ve NO₂ suyla sülfürik ve nitrik asit oluşturarak asit yağmurlarına neden olur."
+    },
+    {
+      "o": "KİM.9.3.1",
+      "d": 3,
+      "q": "Yeşil kimyanın temel ilkelerinden biri aşağıdakilerden hangisidir?",
+      "s": [
+        "Atığı oluştuktan sonra temizlemek yerine hiç oluşmamasını tasarlamak",
+        "Mümkün olduğunca fazla çözücü kullanmak",
+        "Yenilenemeyen hammaddeleri seçmek",
+        "Yüksek enerji tüketen süreçleri tercih etmek"
+      ],
+      "a": 0,
+      "e": "Yeşil kimya atık önleme, atom ekonomisi ve çevre dostu sentez ilkelerine dayanır."
+    }
   ],
   "lise-10-kimya-t1": [
-    {"o": "KİM.10.1.4", "d": 2, "q": "18 gram su (H₂O) kaç moldür? (H = 1, O = 16)", "s": ["1", "2", "0,5", "18"], "a": 0, "e": "H₂O'nun mol kütlesi 2 · 1 + 16 = 18 g/mol'dür. 18/18 = 1 mol."},
-    {"o": "KİM.10.1.6", "d": 2, "q": "_H₂ + _O₂ → _H₂O tepkimesi en küçük tam sayılarla denkleştirildiğinde katsayılar sırasıyla hangisidir?", "s": ["2, 1, 2", "1, 1, 1", "2, 2, 2", "1, 2, 1"], "a": 0, "e": "2H₂ + O₂ → 2H₂O. Her iki tarafta 4 H ve 2 O atomu bulunur."},
-    {"o": "KİM.10.1.7", "d": 3, "q": "CH₄ + 2O₂ → CO₂ + 2H₂O tepkimesine göre 2 mol CH₄'ın tamamen yanması için kaç mol O₂ gerekir?", "s": ["4", "2", "1", "8"], "a": 0, "e": "1 mol CH₄ için 2 mol O₂ gerekir. 2 mol CH₄ için 4 mol O₂ gerekir."},
-    {"o": "KİM.10.1.10", "d": 3, "q": "İdeal gaz denklemine göre sabit sıcaklıkta belirli miktar gazın hacmi yarıya indirilirse basıncı ne olur?", "s": ["İki katına çıkar.", "Yarıya iner.", "Değişmez.", "Dört katına çıkar."], "a": 0, "e": "PV = nRT; n ve T sabitken P ile V ters orantılıdır (Boyle Yasası). Hacim yarıya inince basınç iki katına çıkar."},
-    {"o": "KİM.10.1.1", "d": 2, "q": "Aşağıdakilerden hangisi kimyasal bir değişime kanıttır?", "s": ["Gaz çıkışı ve renk değişimi", "Buzun erimesi", "Şekerin suda çözünmesi", "Camın kırılması"], "a": 0, "e": "Gaz çıkışı, renk değişimi, çökelek oluşumu gibi olaylar yeni maddelerin oluştuğunu gösterir. Erime, çözünme ve kırılma fiziksel değişimdir."},
-    {"o": "KİM.10.1.1", "d": 2, "q": "Aşağıdakilerden hangisi kimyasal bir değişim olduğunu gösteren kanıtlardan biri değildir?", "s": ["Maddenin şeklinin değişmesi", "Gaz çıkışı", "Renk değişimi", "Çökelti oluşumu"], "a": 0, "e": "Şekil değişimi fiziksel bir değişimdir; gaz çıkışı, renk değişimi ve çökelti yeni madde oluştuğunu gösterir."},
-    {"o": "KİM.10.1.3", "d": 2, "q": "CH₄ + 2O₂ → CO₂ + 2H₂O tepkimesi hangi tür tepkimedir?", "s": ["Yanma tepkimesi", "Çözünme tepkimesi", "Nötralleşme tepkimesi", "Analiz tepkimesi"], "a": 0, "e": "Bir maddenin oksijenle tepkimeye girip CO₂ ve H₂O oluşturması yanma tepkimesidir."},
-    {"o": "KİM.10.1.3", "d": 3, "q": "AgNO₃(suda) + NaCl(suda) → AgCl(k) + NaNO₃(suda) tepkimesi hangi tür tepkimedir?", "s": ["Çökelme tepkimesi", "Yanma tepkimesi", "Sentez tepkimesi", "Redoks tepkimesi"], "a": 0, "e": "Çözeltiler karıştırıldığında suda çözünmeyen katı AgCl oluştuğu için bu bir çökelme tepkimesidir."},
-    {"o": "KİM.10.1.4", "d": 2, "q": "1 mol madde kaç tanecik içerir?", "s": ["6,02 · 10²³", "6,02 · 10²²", "1 · 10²³", "12"], "a": 0, "e": "1 mol, Avogadro sayısı kadar yani 6,02 · 10²³ tanecik içerir."},
-    {"o": "KİM.10.1.5", "d": 2, "q": "44 gram CO₂ kaç moldür? (C = 12, O = 16)", "s": ["1", "2", "0,5", "44"], "a": 0, "e": "CO₂'nin mol kütlesi 12 + 32 = 44 g/mol olduğundan 44 g, 1 moldür."},
-    {"o": "KİM.10.1.6", "d": 3, "q": "_Al + _O₂ → _Al₂O₃ tepkimesi en küçük tam sayılarla denkleştirildiğinde katsayılar toplamı kaçtır?", "s": ["9", "7", "5", "6"], "a": 0, "e": "Denkleştirilmiş tepkime 4Al + 3O₂ → 2Al₂O₃ olur; katsayılar toplamı 4 + 3 + 2 = 9."},
-    {"o": "KİM.10.1.7", "d": 3, "q": "N₂ + 3H₂ → 2NH₃ tepkimesine göre 6 mol H₂ ile yeterince N₂ tepkimeye girerse kaç mol NH₃ oluşur?", "s": ["4", "2", "6", "12"], "a": 0, "e": "3 mol H₂'den 2 mol NH₃ oluşur; 6 mol H₂'den 4 mol NH₃ oluşur."},
-    {"o": "KİM.10.1.8", "d": 2, "q": "Gazların sıkıştırılabilmesinin nedeni nedir?", "s": ["Tanecikleri arasında büyük boşluklar bulunması", "Taneciklerinin hareketsiz olması", "Taneciklerinin birbirine çok yakın olması", "Belirli bir şekillerinin olması"], "a": 0, "e": "Gaz tanecikleri arasında çok büyük boşluklar olduğundan basınç uygulanınca hacim kolayca küçülür."},
-    {"o": "KİM.10.1.9", "d": 3, "q": "Sabit basınçta bir gazın mutlak sıcaklığı 2 katına çıkarılırsa hacmi nasıl değişir?", "s": ["2 katına çıkar", "Yarıya iner", "4 katına çıkar", "Değişmez"], "a": 0, "e": "Charles yasasına göre sabit basınçta gazın hacmi mutlak sıcaklıkla doğru orantılıdır."},
-    {"o": "KİM.10.1.11", "d": 3, "q": "Aynı koşullarda H₂ ve O₂ gazlarından hangisi daha hızlı yayılır?", "s": ["H₂, çünkü mol kütlesi daha küçüktür", "O₂, çünkü mol kütlesi daha büyüktür", "İkisi aynı hızda yayılır", "Gazlar yayılmaz"], "a": 0, "e": "Graham yasasına göre aynı sıcaklıkta mol kütlesi küçük olan gaz daha hızlı yayılır."}
+    {
+      "o": "KİM.10.1.4",
+      "d": 2,
+      "q": "18 gram su (H₂O) kaç moldür? (H = 1, O = 16)",
+      "s": [
+        "1",
+        "2",
+        "0,5",
+        "18"
+      ],
+      "a": 0,
+      "e": "H₂O'nun mol kütlesi 2 · 1 + 16 = 18 g/mol'dür. 18/18 = 1 mol."
+    },
+    {
+      "o": "KİM.10.1.6",
+      "d": 2,
+      "q": "_H₂ + _O₂ → _H₂O tepkimesi en küçük tam sayılarla denkleştirildiğinde katsayılar sırasıyla hangisidir?",
+      "s": [
+        "2, 1, 2",
+        "1, 1, 1",
+        "2, 2, 2",
+        "1, 2, 1"
+      ],
+      "a": 0,
+      "e": "2H₂ + O₂ → 2H₂O. Her iki tarafta 4 H ve 2 O atomu bulunur."
+    },
+    {
+      "o": "KİM.10.1.7",
+      "d": 3,
+      "q": "CH₄ + 2O₂ → CO₂ + 2H₂O tepkimesine göre 2 mol CH₄'ın tamamen yanması için kaç mol O₂ gerekir?",
+      "s": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ],
+      "a": 0,
+      "e": "1 mol CH₄ için 2 mol O₂ gerekir. 2 mol CH₄ için 4 mol O₂ gerekir."
+    },
+    {
+      "o": "KİM.10.1.10",
+      "d": 3,
+      "q": "İdeal gaz denklemine göre sabit sıcaklıkta belirli miktar gazın hacmi yarıya indirilirse basıncı ne olur?",
+      "s": [
+        "İki katına çıkar.",
+        "Yarıya iner.",
+        "Değişmez.",
+        "Dört katına çıkar."
+      ],
+      "a": 0,
+      "e": "PV = nRT; n ve T sabitken P ile V ters orantılıdır (Boyle Yasası). Hacim yarıya inince basınç iki katına çıkar."
+    },
+    {
+      "o": "KİM.10.1.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi kimyasal bir değişime kanıttır?",
+      "s": [
+        "Gaz çıkışı ve renk değişimi",
+        "Buzun erimesi",
+        "Şekerin suda çözünmesi",
+        "Camın kırılması"
+      ],
+      "a": 0,
+      "e": "Gaz çıkışı, renk değişimi, çökelek oluşumu gibi olaylar yeni maddelerin oluştuğunu gösterir. Erime, çözünme ve kırılma fiziksel değişimdir."
+    },
+    {
+      "o": "KİM.10.1.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi kimyasal bir değişim olduğunu gösteren kanıtlardan biri değildir?",
+      "s": [
+        "Maddenin şeklinin değişmesi",
+        "Gaz çıkışı",
+        "Renk değişimi",
+        "Çökelti oluşumu"
+      ],
+      "a": 0,
+      "e": "Şekil değişimi fiziksel bir değişimdir; gaz çıkışı, renk değişimi ve çökelti yeni madde oluştuğunu gösterir."
+    },
+    {
+      "o": "KİM.10.1.3",
+      "d": 2,
+      "q": "CH₄ + 2O₂ → CO₂ + 2H₂O tepkimesi hangi tür tepkimedir?",
+      "s": [
+        "Yanma tepkimesi",
+        "Çözünme tepkimesi",
+        "Nötralleşme tepkimesi",
+        "Analiz tepkimesi"
+      ],
+      "a": 0,
+      "e": "Bir maddenin oksijenle tepkimeye girip CO₂ ve H₂O oluşturması yanma tepkimesidir."
+    },
+    {
+      "o": "KİM.10.1.3",
+      "d": 3,
+      "q": "AgNO₃(suda) + NaCl(suda) → AgCl(k) + NaNO₃(suda) tepkimesi hangi tür tepkimedir?",
+      "s": [
+        "Çökelme tepkimesi",
+        "Yanma tepkimesi",
+        "Sentez tepkimesi",
+        "Redoks tepkimesi"
+      ],
+      "a": 0,
+      "e": "Çözeltiler karıştırıldığında suda çözünmeyen katı AgCl oluştuğu için bu bir çökelme tepkimesidir."
+    },
+    {
+      "o": "KİM.10.1.4",
+      "d": 2,
+      "q": "1 mol madde kaç tanecik içerir?",
+      "s": [
+        "6,02 · 10²³",
+        "6,02 · 10²²",
+        "1 · 10²³",
+        "12"
+      ],
+      "a": 0,
+      "e": "1 mol, Avogadro sayısı kadar yani 6,02 · 10²³ tanecik içerir."
+    },
+    {
+      "o": "KİM.10.1.5",
+      "d": 2,
+      "q": "44 gram CO₂ kaç moldür? (C = 12, O = 16)",
+      "s": [
+        "1",
+        "2",
+        "0,5",
+        "44"
+      ],
+      "a": 0,
+      "e": "CO₂'nin mol kütlesi 12 + 32 = 44 g/mol olduğundan 44 g, 1 moldür."
+    },
+    {
+      "o": "KİM.10.1.6",
+      "d": 3,
+      "q": "_Al + _O₂ → _Al₂O₃ tepkimesi en küçük tam sayılarla denkleştirildiğinde katsayılar toplamı kaçtır?",
+      "s": [
+        "9",
+        "7",
+        "5",
+        "6"
+      ],
+      "a": 0,
+      "e": "Denkleştirilmiş tepkime 4Al + 3O₂ → 2Al₂O₃ olur; katsayılar toplamı 4 + 3 + 2 = 9."
+    },
+    {
+      "o": "KİM.10.1.7",
+      "d": 3,
+      "q": "N₂ + 3H₂ → 2NH₃ tepkimesine göre 6 mol H₂ ile yeterince N₂ tepkimeye girerse kaç mol NH₃ oluşur?",
+      "s": [
+        "4",
+        "2",
+        "6",
+        "12"
+      ],
+      "a": 0,
+      "e": "3 mol H₂'den 2 mol NH₃ oluşur; 6 mol H₂'den 4 mol NH₃ oluşur."
+    },
+    {
+      "o": "KİM.10.1.8",
+      "d": 2,
+      "q": "Gazların sıkıştırılabilmesinin nedeni nedir?",
+      "s": [
+        "Tanecikleri arasında büyük boşluklar bulunması",
+        "Taneciklerinin hareketsiz olması",
+        "Taneciklerinin birbirine çok yakın olması",
+        "Belirli bir şekillerinin olması"
+      ],
+      "a": 0,
+      "e": "Gaz tanecikleri arasında çok büyük boşluklar olduğundan basınç uygulanınca hacim kolayca küçülür."
+    },
+    {
+      "o": "KİM.10.1.9",
+      "d": 3,
+      "q": "Sabit basınçta bir gazın mutlak sıcaklığı 2 katına çıkarılırsa hacmi nasıl değişir?",
+      "s": [
+        "2 katına çıkar",
+        "Yarıya iner",
+        "4 katına çıkar",
+        "Değişmez"
+      ],
+      "a": 0,
+      "e": "Charles yasasına göre sabit basınçta gazın hacmi mutlak sıcaklıkla doğru orantılıdır."
+    },
+    {
+      "o": "KİM.10.1.11",
+      "d": 3,
+      "q": "Aynı koşullarda H₂ ve O₂ gazlarından hangisi daha hızlı yayılır?",
+      "s": [
+        "H₂, çünkü mol kütlesi daha küçüktür",
+        "O₂, çünkü mol kütlesi daha büyüktür",
+        "İkisi aynı hızda yayılır",
+        "Gazlar yayılmaz"
+      ],
+      "a": 0,
+      "e": "Graham yasasına göre aynı sıcaklıkta mol kütlesi küçük olan gaz daha hızlı yayılır."
+    },
+    {
+      "o": "KİM.10.1.1",
+      "d": 2,
+      "q": "Kimyasal bir tepkimede tepkimeye giren maddelerin kütleleri toplamının ürünlerin kütleleri toplamına eşit olması hangi yasadır?",
+      "s": [
+        "Kütlenin Korunumu Yasası (Lavoisier)",
+        "Sabit Oranlar Yasası",
+        "Katlı Oranlar Yasası",
+        "Avogadro Yasası"
+      ],
+      "a": 0,
+      "e": "Antoine Lavoisier tarafından ortaya konulan Kütlenin Korunumu Yasası'dır."
+    },
+    {
+      "o": "KİM.10.1.2",
+      "d": 2,
+      "q": "1 mol H₂O molekülünün kütlesi kaç gramdır? (H = 1, O = 16)",
+      "s": [
+        "18 g",
+        "17 g",
+        "34 g",
+        "9 g"
+      ],
+      "a": 0,
+      "e": "M(H₂O) = 2·1 + 16 = 18 g/mol."
+    },
+    {
+      "o": "KİM.10.1.3",
+      "d": 3,
+      "q": "Normal koşullarda (0°C, 1 atm) 0,5 mol CO₂ gazı kaç litre hacim kaplar?",
+      "s": [
+        "11,2 L",
+        "22,4 L",
+        "44,8 L",
+        "5,6 L"
+      ],
+      "a": 0,
+      "e": "NŞA'da 1 mol gaz 22,4 L kaplar; 0,5 mol gaz 11,2 L hacim kaplar."
+    },
+    {
+      "o": "KİM.10.1.4",
+      "d": 3,
+      "q": "N₂ + 3H₂ → 2NH₃ tepkimesine göre 2 mol N₂ yeterince H₂ ile tepkimeye girerse kaç mol NH₃ oluşur?",
+      "s": [
+        "4 mol",
+        "2 mol",
+        "6 mol",
+        "3 mol"
+      ],
+      "a": 0,
+      "e": "Katsayı oranından 1 mol N₂'den 2 mol NH₃ oluştuğuna göre 2 mol N₂'den 4 mol NH₃ oluşur."
+    },
+    {
+      "o": "KİM.10.1.2",
+      "d": 2,
+      "q": "Avogadro sayısı (N_A) yaklaşık olarak hangi değere eşittir?",
+      "s": [
+        "6,02 × 10²³",
+        "6,02 × 10¹²",
+        "3,14 × 10²³",
+        "1,6 × 10⁻¹⁹"
+      ],
+      "a": 0,
+      "e": "1 mol madde 6,02 × 10²³ adet tanecik içerir."
+    }
   ],
   "lise-10-kimya-t2": [
-    {"o": "KİM.10.2.7", "d": 2, "q": "0,5 mol NaCl ile hazırlanan 2 L çözeltinin molar derişimi kaç M'dir?", "s": ["0,25", "1", "4", "0,5"], "a": 0, "e": "Molarite = mol / litre = 0,5/2 = 0,25 M."},
-    {"o": "KİM.10.2.2", "d": 2, "q": "\"Benzer benzeri çözer\" ilkesine göre su, aşağıdakilerden hangisini en iyi çözer?", "s": ["Tuz (NaCl)", "Yağ", "Benzin", "İyot (I₂)"], "a": 0, "e": "Su polar bir çözücüdür; iyonik ve polar maddeleri iyi çözer. Yağ, benzin ve I₂ apolardır."},
-    {"o": "KİM.10.2.5", "d": 3, "q": "Gazların sudaki çözünürlüğü sıcaklık artınca nasıl değişir?", "s": ["Azalır.", "Artar.", "Değişmez.", "Önce artar sonra azalır."], "a": 0, "e": "Sıcaklık arttıkça gaz tanecikleri sıvıdan daha kolay kaçar; gazların çözünürlüğü azalır. Bu yüzden ılık gazlı içecekler daha çabuk gazını kaybeder."},
-    {"o": "KİM.10.2.8", "d": 3, "q": "Kışın yollara tuz serpilmesinin nedeni hangisidir?", "s": ["Tuzun suyun donma noktasını düşürmesi", "Tuzun suyun donma noktasını yükseltmesi", "Tuzun yolu ısıtması", "Tuzun karı buharlaştırması"], "a": 0, "e": "Çözünen tanecikler suyun donma noktasını düşürür; böylece buz düşük sıcaklıkta bile erir."},
-    {"o": "KİM.10.2.6", "d": 2, "q": "Elektrik akımını ileten çözeltilere ne ad verilir?", "s": ["Elektrolit çözelti", "Doymuş çözelti", "Seyreltik çözelti", "Kolloit"], "a": 0, "e": "Serbest iyon içeren çözeltiler elektriği iletir; bunlara elektrolit çözelti denir (ör. tuzlu su)."},
-    {"o": "KİM.10.2.1", "d": 2, "q": "Tuzun suda çözünmesi sırasında su moleküllerinin iyonları sarmasına ne ad verilir?", "s": ["Hidratasyon", "Buharlaşma", "Yoğuşma", "Süblimleşme"], "a": 0, "e": "Su moleküllerinin çözünen iyonları ya da molekülleri sarmasına hidratasyon denir."},
-    {"o": "KİM.10.2.2", "d": 2, "q": "Yağın suda çözünmemesinin nedeni nedir?", "s": ["Yağın apolar, suyun polar olması", "İkisinin de polar olması", "Yağın iyonik olması", "Suyun apolar olması"], "a": 0, "e": "\"Benzer benzeri çözer\" ilkesine göre apolar yağ, polar suda çözünmez."},
-    {"o": "KİM.10.2.3", "d": 3, "q": "Şekerin suda çözünmesi hangi tür çözünmeye örnektir?", "s": ["Moleküler çözünme", "İyonik çözünme", "Metalik çözünme", "Kimyasal çözünme"], "a": 0, "e": "Şeker suda iyonlarına ayrışmadan moleküller hâlinde dağıldığı için moleküler çözünmedir."},
-    {"o": "KİM.10.2.4", "d": 3, "q": "Belirli bir sıcaklıkta 100 g suda en fazla 36 g tuz çözünebiliyorsa 250 g suda en fazla kaç gram tuz çözünür?", "s": ["90", "36", "72", "144"], "a": 0, "e": "Çözünürlük oranı korunur: 36 · 250/100 = 90 g."},
-    {"o": "KİM.10.2.5", "d": 2, "q": "Gazlı içeceklerin kapağı açıldığında gaz çıkışının artmasının nedeni nedir?", "s": ["Basınç azaldığı için gazın çözünürlüğünün azalması", "Sıcaklığın düşmesi", "Gazın çözünürlüğünün artması", "Suyun buharlaşması"], "a": 0, "e": "Gazların çözünürlüğü basınçla artar; kapak açılınca basınç düşer ve çözünmüş gaz dışarı çıkar."},
-    {"o": "KİM.10.2.6", "d": 2, "q": "Çözebileceğinden daha az madde çözmüş olan çözeltiye ne ad verilir?", "s": ["Doymamış çözelti", "Doymuş çözelti", "Aşırı doymuş çözelti", "Kolloid"], "a": 0, "e": "Belirli sıcaklıkta çözebileceği kadar maddeyi henüz çözmemiş çözeltiye doymamış çözelti denir."},
-    {"o": "KİM.10.2.6", "d": 2, "q": "Aşağıdaki çözeltilerden hangisi elektrik akımını iletmez?", "s": ["Şekerli su", "Tuzlu su", "Sirke", "Sodyum hidroksit çözeltisi"], "a": 0, "e": "Şeker suda iyonlaşmadan çözündüğü için şekerli su elektrolit değildir ve akım iletmez."},
-    {"o": "KİM.10.2.7", "d": 3, "q": "9,8 g H₂SO₄ ile hazırlanan 500 mL çözeltinin molar derişimi kaç M'dir? (H₂SO₄ = 98 g/mol)", "s": ["0,2", "0,1", "2", "0,05"], "a": 0, "e": "9,8/98 = 0,1 mol; derişim 0,1/0,5 = 0,2 M olur."},
-    {"o": "KİM.10.2.8", "d": 3, "q": "Saf suya tuz eklenmesi suyun kaynama ve donma noktalarını nasıl etkiler?", "s": ["Kaynama noktası yükselir, donma noktası düşer", "İkisi de yükselir", "İkisi de düşer", "Kaynama noktası düşer, donma noktası yükselir"], "a": 0, "e": "Çözünen tanecikler suyun kaynama noktasını yükseltir, donma noktasını düşürür."},
-    {"o": "KİM.10.2.8", "d": 3, "q": "Eşit derişimli NaCl ve şeker çözeltilerinden hangisinin donma noktası daha düşüktür?", "s": ["NaCl çözeltisinin, çünkü daha fazla tanecik oluşturur", "Şeker çözeltisinin", "İkisi eşittir", "Saf suyunkiyle aynıdır"], "a": 0, "e": "NaCl suda Na⁺ ve Cl⁻ iyonlarına ayrışarak iki kat tanecik oluşturur; donma noktası daha çok düşer."}
+    {
+      "o": "KİM.10.2.7",
+      "d": 2,
+      "q": "0,5 mol NaCl ile hazırlanan 2 L çözeltinin molar derişimi kaç M'dir?",
+      "s": [
+        "0,25",
+        "1",
+        "4",
+        "0,5"
+      ],
+      "a": 0,
+      "e": "Molarite = mol / litre = 0,5/2 = 0,25 M."
+    },
+    {
+      "o": "KİM.10.2.2",
+      "d": 2,
+      "q": "\"Benzer benzeri çözer\" ilkesine göre su, aşağıdakilerden hangisini en iyi çözer?",
+      "s": [
+        "Tuz (NaCl)",
+        "Yağ",
+        "Benzin",
+        "İyot (I₂)"
+      ],
+      "a": 0,
+      "e": "Su polar bir çözücüdür; iyonik ve polar maddeleri iyi çözer. Yağ, benzin ve I₂ apolardır."
+    },
+    {
+      "o": "KİM.10.2.5",
+      "d": 3,
+      "q": "Gazların sudaki çözünürlüğü sıcaklık artınca nasıl değişir?",
+      "s": [
+        "Azalır.",
+        "Artar.",
+        "Değişmez.",
+        "Önce artar sonra azalır."
+      ],
+      "a": 0,
+      "e": "Sıcaklık arttıkça gaz tanecikleri sıvıdan daha kolay kaçar; gazların çözünürlüğü azalır. Bu yüzden ılık gazlı içecekler daha çabuk gazını kaybeder."
+    },
+    {
+      "o": "KİM.10.2.8",
+      "d": 3,
+      "q": "Kışın yollara tuz serpilmesinin nedeni hangisidir?",
+      "s": [
+        "Tuzun suyun donma noktasını düşürmesi",
+        "Tuzun suyun donma noktasını yükseltmesi",
+        "Tuzun yolu ısıtması",
+        "Tuzun karı buharlaştırması"
+      ],
+      "a": 0,
+      "e": "Çözünen tanecikler suyun donma noktasını düşürür; böylece buz düşük sıcaklıkta bile erir."
+    },
+    {
+      "o": "KİM.10.2.6",
+      "d": 2,
+      "q": "Elektrik akımını ileten çözeltilere ne ad verilir?",
+      "s": [
+        "Elektrolit çözelti",
+        "Doymuş çözelti",
+        "Seyreltik çözelti",
+        "Kolloit"
+      ],
+      "a": 0,
+      "e": "Serbest iyon içeren çözeltiler elektriği iletir; bunlara elektrolit çözelti denir (ör. tuzlu su)."
+    },
+    {
+      "o": "KİM.10.2.1",
+      "d": 2,
+      "q": "Tuzun suda çözünmesi sırasında su moleküllerinin iyonları sarmasına ne ad verilir?",
+      "s": [
+        "Hidratasyon",
+        "Buharlaşma",
+        "Yoğuşma",
+        "Süblimleşme"
+      ],
+      "a": 0,
+      "e": "Su moleküllerinin çözünen iyonları ya da molekülleri sarmasına hidratasyon denir."
+    },
+    {
+      "o": "KİM.10.2.2",
+      "d": 2,
+      "q": "Yağın suda çözünmemesinin nedeni nedir?",
+      "s": [
+        "Yağın apolar, suyun polar olması",
+        "İkisinin de polar olması",
+        "Yağın iyonik olması",
+        "Suyun apolar olması"
+      ],
+      "a": 0,
+      "e": "\"Benzer benzeri çözer\" ilkesine göre apolar yağ, polar suda çözünmez."
+    },
+    {
+      "o": "KİM.10.2.3",
+      "d": 3,
+      "q": "Şekerin suda çözünmesi hangi tür çözünmeye örnektir?",
+      "s": [
+        "Moleküler çözünme",
+        "İyonik çözünme",
+        "Metalik çözünme",
+        "Kimyasal çözünme"
+      ],
+      "a": 0,
+      "e": "Şeker suda iyonlarına ayrışmadan moleküller hâlinde dağıldığı için moleküler çözünmedir."
+    },
+    {
+      "o": "KİM.10.2.4",
+      "d": 3,
+      "q": "Belirli bir sıcaklıkta 100 g suda en fazla 36 g tuz çözünebiliyorsa 250 g suda en fazla kaç gram tuz çözünür?",
+      "s": [
+        "90",
+        "36",
+        "72",
+        "144"
+      ],
+      "a": 0,
+      "e": "Çözünürlük oranı korunur: 36 · 250/100 = 90 g."
+    },
+    {
+      "o": "KİM.10.2.5",
+      "d": 2,
+      "q": "Gazlı içeceklerin kapağı açıldığında gaz çıkışının artmasının nedeni nedir?",
+      "s": [
+        "Basınç azaldığı için gazın çözünürlüğünün azalması",
+        "Sıcaklığın düşmesi",
+        "Gazın çözünürlüğünün artması",
+        "Suyun buharlaşması"
+      ],
+      "a": 0,
+      "e": "Gazların çözünürlüğü basınçla artar; kapak açılınca basınç düşer ve çözünmüş gaz dışarı çıkar."
+    },
+    {
+      "o": "KİM.10.2.6",
+      "d": 2,
+      "q": "Çözebileceğinden daha az madde çözmüş olan çözeltiye ne ad verilir?",
+      "s": [
+        "Doymamış çözelti",
+        "Doymuş çözelti",
+        "Aşırı doymuş çözelti",
+        "Kolloid"
+      ],
+      "a": 0,
+      "e": "Belirli sıcaklıkta çözebileceği kadar maddeyi henüz çözmemiş çözeltiye doymamış çözelti denir."
+    },
+    {
+      "o": "KİM.10.2.6",
+      "d": 2,
+      "q": "Aşağıdaki çözeltilerden hangisi elektrik akımını iletmez?",
+      "s": [
+        "Şekerli su",
+        "Tuzlu su",
+        "Sirke",
+        "Sodyum hidroksit çözeltisi"
+      ],
+      "a": 0,
+      "e": "Şeker suda iyonlaşmadan çözündüğü için şekerli su elektrolit değildir ve akım iletmez."
+    },
+    {
+      "o": "KİM.10.2.7",
+      "d": 3,
+      "q": "9,8 g H₂SO₄ ile hazırlanan 500 mL çözeltinin molar derişimi kaç M'dir? (H₂SO₄ = 98 g/mol)",
+      "s": [
+        "0,2",
+        "0,1",
+        "2",
+        "0,05"
+      ],
+      "a": 0,
+      "e": "9,8/98 = 0,1 mol; derişim 0,1/0,5 = 0,2 M olur."
+    },
+    {
+      "o": "KİM.10.2.8",
+      "d": 3,
+      "q": "Saf suya tuz eklenmesi suyun kaynama ve donma noktalarını nasıl etkiler?",
+      "s": [
+        "Kaynama noktası yükselir, donma noktası düşer",
+        "İkisi de yükselir",
+        "İkisi de düşer",
+        "Kaynama noktası düşer, donma noktası yükselir"
+      ],
+      "a": 0,
+      "e": "Çözünen tanecikler suyun kaynama noktasını yükseltir, donma noktasını düşürür."
+    },
+    {
+      "o": "KİM.10.2.8",
+      "d": 3,
+      "q": "Eşit derişimli NaCl ve şeker çözeltilerinden hangisinin donma noktası daha düşüktür?",
+      "s": [
+        "NaCl çözeltisinin, çünkü daha fazla tanecik oluşturur",
+        "Şeker çözeltisinin",
+        "İkisi eşittir",
+        "Saf suyunkiyle aynıdır"
+      ],
+      "a": 0,
+      "e": "NaCl suda Na⁺ ve Cl⁻ iyonlarına ayrışarak iki kat tanecik oluşturur; donma noktası daha çok düşer."
+    },
+    {
+      "o": "KİM.10.2.1",
+      "d": 2,
+      "q": "20 gram şeker ile 80 gram su karıştırılarak hazırlanan çözeltinin kütlece yüzde derişimi kaçtır?",
+      "s": [
+        "%20",
+        "%25",
+        "%80",
+        "%15"
+      ],
+      "a": 0,
+      "e": "Toplam çözelti 100 g'dır: (20 / 100) · 100 = %20."
+    },
+    {
+      "o": "KİM.10.2.2",
+      "d": 2,
+      "q": "Birbiri içinde çözünmeyen ve yoğunlukları farklı iki sıvıyı (ör. zeytinyağı-su) ayırmak için hangi yöntem kullanılır?",
+      "s": [
+        "Ayırma hunisi",
+        "Ayrımsal damıtma",
+        "Süzme",
+        "Mıknatıslama"
+      ],
+      "a": 0,
+      "e": "Zeytinyağı-su gibi heterojen sıvı-sıvı karışımları yoğunluk farkıyla ayırma hunisiyle ayrılır."
+    },
+    {
+      "o": "KİM.10.2.3",
+      "d": 2,
+      "q": "pH değeri 2 olan bir sulu çözelti için hangisi doğrudur?",
+      "s": [
+        "Kuvvetli asidiktir ve mavi turnusolü kırmızıya çevirir.",
+        "Baziktir ve kırmızı turnusolü maviye çevirir.",
+        "Nötrdür.",
+        "Tadı acıdır."
+      ],
+      "a": 0,
+      "e": "pH < 7 olan çözeltiler asidiktir; pH 0'a yaklaştıkça asitlik kuvveti artar."
+    },
+    {
+      "o": "KİM.10.2.4",
+      "d": 3,
+      "q": "Bir asit ile bir bazın tepkimeye girerek tuz ve su oluşturması hangi tepkime türüdür?",
+      "s": [
+        "Nötralleşme tepkimesi",
+        "Yanma tepkimesi",
+        "Analiz tepkimesi",
+        "Polimerleşme"
+      ],
+      "a": 0,
+      "e": "HCl + NaOH → NaCl + H₂O örneğindeki gibi asit-baz tepkimesi nötralleşmedir."
+    },
+    {
+      "o": "KİM.10.2.1",
+      "d": 2,
+      "q": "Tuzlu su çözeltisinin donma noktası saf suya göre nasıl değişir?",
+      "s": [
+        "Daha düşük olur (donma noktası alçalması).",
+        "Daha yüksek olur.",
+        "Aynı kalır.",
+        "100°C olur."
+      ],
+      "a": 0,
+      "e": "Kışın yollara tuz dökülmesinin nedeni suyun donma noktasını düşürmektir."
+    }
   ],
   "lise-10-kimya-t3": [
-    {"o": "KİM.10.3.2", "d": 2, "q": "Ozon tabakasının incelmesine yol açan başlıca maddeler hangileridir?", "s": ["Kloroflorokarbonlar (CFC'ler)", "Oksijen gazı", "Su buharı", "Azot gazı"], "a": 0, "e": "Eski spreylerde ve soğutucularda kullanılan CFC'ler stratosferde parçalanarak klor açığa çıkarır ve ozonu yıkar."},
-    {"o": "KİM.10.3.2", "d": 2, "q": "Asit yağmurlarına neden olan başlıca gazlar hangileridir?", "s": ["Kükürt dioksit ve azot oksitler", "Oksijen ve azot", "Helyum ve neon", "Hidrojen ve argon"], "a": 0, "e": "Fosil yakıtların yanmasıyla çıkan SO₂ ve NOₓ gazları atmosferde su ile tepkimeye girerek asit oluşturur."},
-    {"o": "KİM.10.3.2", "d": 3, "q": "Sera etkisinin artmasına en çok katkıda bulunan insan kaynaklı gaz hangisidir?", "s": ["Karbon dioksit", "Oksijen", "Azot", "Argon"], "a": 0, "e": "Fosil yakıtların yakılmasıyla atmosfere salınan CO₂, ısıyı tutarak küresel ısınmaya en çok katkı yapan insan kaynaklı gazdır."},
-    {"o": "KİM.10.3.1", "d": 3, "q": "Laboratuvarda mikro ölçekli deneylerin tercih edilmesinin çevresel yararı hangisidir?", "s": ["Daha az kimyasal kullanılıp daha az atık oluşması", "Daha çok kimyasal harcanması", "Deneylerin daha tehlikeli olması", "Sonuçların hiç gözlenememesi"], "a": 0, "e": "Mikro ölçekli deneyler az miktarda madde kullanır; atık, maliyet ve güvenlik riskini azaltır."},
-    {"o": "KİM.10.3.2", "d": 2, "q": "Araçlardaki katalitik konvertörlerin işlevi nedir?", "s": ["Zararlı egzoz gazlarını daha az zararlı gazlara dönüştürmek", "Yakıt tüketimini artırmak", "Motoru soğutmak", "Egzoz sesini artırmak"], "a": 0, "e": "Katalitik konvertör, CO ve NOₓ gibi zararlı gazları CO₂, N₂ ve H₂O'ya dönüştüren tepkimeleri hızlandırır."},
-    {"o": "KİM.10.3.1", "d": 2, "q": "Yeşil kimya ilkelerine göre laboratuvar deneylerinde aşağıdakilerden hangisi tercih edilmelidir?", "s": ["Daha az kimyasal kullanılan mikro ölçekli deneyler", "Büyük miktarda kimyasal kullanmak", "Atıkları lavaboya dökmek", "Zehirli çözücüleri tercih etmek"], "a": 0, "e": "Mikro ölçekli deneyler daha az kimyasal ve atık oluşturur, güvenliği artırır."},
-    {"o": "KİM.10.3.2", "d": 2, "q": "Ozon tabakasının canlılar için önemi nedir?", "s": ["Güneş'ten gelen zararlı morötesi ışınları soğurması", "Yağmur oluşturması", "Oksijen üretmesi", "Rüzgâr oluşturması"], "a": 0, "e": "Stratosferdeki ozon tabakası, canlılara zarar veren morötesi ışınların büyük kısmını soğurur."},
-    {"o": "KİM.10.3.2", "d": 3, "q": "Asit yağmurlarının göl ve akarsulardaki canlılara zararı nedir?", "s": ["Suyun pH'ını düşürerek canlıların yaşamını tehdit etmesi", "Suyun pH'ını yükseltmesi", "Sudaki oksijeni artırması", "Suyu tatlandırması"], "a": 0, "e": "Asit yağmurları göl suyunu asitleştirir; pH düştükçe balık ve diğer canlılar yaşayamaz hâle gelir."},
-    {"o": "KİM.10.3.2", "d": 3, "q": "Büyük şehirlerde güneşli günlerde görülen fotokimyasal sis (smog) hangi kaynaklı kirleticilerin tepkimesiyle oluşur?", "s": ["Araç egzozlarından çıkan azot oksitler ve hidrokarbonlar", "Okyanus buharı", "Bitkilerin salgıladığı oksijen", "Kar yağışı"], "a": 0, "e": "Egzozdan çıkan azot oksitler ve hidrokarbonlar güneş ışığıyla tepkimeye girerek fotokimyasal sis oluşturur."},
-    {"o": "KİM.10.3.2", "d": 2, "q": "Karbonmonoksit (CO) gazının insan sağlığına zararı nedir?", "s": ["Kandaki hemoglobine bağlanarak oksijen taşınmasını engellemesi", "Kemikleri güçlendirmesi", "Ozon tabakasını onarması", "Kokusu nedeniyle hemen fark edilmesi"], "a": 0, "e": "CO hemoglobine oksijenden çok daha güçlü bağlanır; dokulara oksijen taşınamaz ve zehirlenme olur."},
-    {"o": "KİM.10.3.1", "d": 2, "q": "Laboratuvarda kullanılan ağır metal içeren atıklar nasıl uzaklaştırılmalıdır?", "s": ["Özel atık kaplarında toplanıp yetkili kuruluşlara teslim edilmeli", "Lavaboya dökülmeli", "Çöpe atılmalı", "Toprağa gömülmeli"], "a": 0, "e": "Tehlikeli atıklar çevreye zarar vermemesi için ayrı toplanıp yetkili kuruluşlarca bertaraf edilmelidir."},
-    {"o": "KİM.10.3.2", "d": 3, "q": "Termik santral bacalarına takılan filtrelerin asit yağmurlarını azaltmasının nedeni nedir?", "s": ["Kükürt dioksit gibi gazları tutmaları", "Karbondioksiti oksijene dönüştürmeleri", "Dumanı ısıtmaları", "Su buharını artırmaları"], "a": 0, "e": "Baca filtreleri asit yağmurlarına neden olan kükürt dioksit gibi gazların atmosfere salınmasını azaltır."},
-    {"o": "KİM.10.3.2", "d": 2, "q": "Sera etkisi nedir?", "s": ["Atmosferdeki bazı gazların yeryüzünden yayılan ısıyı tutması", "Ozonun morötesi ışınları soğurması", "Yağmurun asitleşmesi", "Bulutların güneş ışığını yansıtması"], "a": 0, "e": "Karbondioksit ve metan gibi gazlar yeryüzünün yaydığı ısının bir kısmını tutarak atmosferi ısıtır."},
-    {"o": "KİM.10.3.1", "d": 3, "q": "Bir deneyde zehirli bir çözücü yerine su kullanılması hangi yeşil kimya ilkesine uygundur?", "s": ["Daha güvenli çözücü ve madde kullanımı", "Enerji tüketimini artırma", "Atık miktarını artırma", "Tehlikeli ürün oluşturma"], "a": 0, "e": "Yeşil kimya, insan ve çevre için daha az zararlı çözücü ve maddelerin kullanılmasını önerir."},
-    {"o": "KİM.10.3.2", "d": 2, "q": "Metan gazının atmosferdeki başlıca insan kaynaklı kaynaklarından biri hangisidir?", "s": ["Çöplükler ve hayvancılık", "Rüzgâr santralleri", "Güneş panelleri", "Ormanlar"], "a": 0, "e": "Çöplüklerde organik maddelerin çürümesi ve büyükbaş hayvancılık önemli metan kaynaklarıdır."}
+    {
+      "o": "KİM.10.3.2",
+      "d": 2,
+      "q": "Ozon tabakasının incelmesine yol açan başlıca maddeler hangileridir?",
+      "s": [
+        "Kloroflorokarbonlar (CFC'ler)",
+        "Oksijen gazı",
+        "Su buharı",
+        "Azot gazı"
+      ],
+      "a": 0,
+      "e": "Eski spreylerde ve soğutucularda kullanılan CFC'ler stratosferde parçalanarak klor açığa çıkarır ve ozonu yıkar."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 2,
+      "q": "Asit yağmurlarına neden olan başlıca gazlar hangileridir?",
+      "s": [
+        "Kükürt dioksit ve azot oksitler",
+        "Oksijen ve azot",
+        "Helyum ve neon",
+        "Hidrojen ve argon"
+      ],
+      "a": 0,
+      "e": "Fosil yakıtların yanmasıyla çıkan SO₂ ve NOₓ gazları atmosferde su ile tepkimeye girerek asit oluşturur."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 3,
+      "q": "Sera etkisinin artmasına en çok katkıda bulunan insan kaynaklı gaz hangisidir?",
+      "s": [
+        "Karbon dioksit",
+        "Oksijen",
+        "Azot",
+        "Argon"
+      ],
+      "a": 0,
+      "e": "Fosil yakıtların yakılmasıyla atmosfere salınan CO₂, ısıyı tutarak küresel ısınmaya en çok katkı yapan insan kaynaklı gazdır."
+    },
+    {
+      "o": "KİM.10.3.1",
+      "d": 3,
+      "q": "Laboratuvarda mikro ölçekli deneylerin tercih edilmesinin çevresel yararı hangisidir?",
+      "s": [
+        "Daha az kimyasal kullanılıp daha az atık oluşması",
+        "Daha çok kimyasal harcanması",
+        "Deneylerin daha tehlikeli olması",
+        "Sonuçların hiç gözlenememesi"
+      ],
+      "a": 0,
+      "e": "Mikro ölçekli deneyler az miktarda madde kullanır; atık, maliyet ve güvenlik riskini azaltır."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 2,
+      "q": "Araçlardaki katalitik konvertörlerin işlevi nedir?",
+      "s": [
+        "Zararlı egzoz gazlarını daha az zararlı gazlara dönüştürmek",
+        "Yakıt tüketimini artırmak",
+        "Motoru soğutmak",
+        "Egzoz sesini artırmak"
+      ],
+      "a": 0,
+      "e": "Katalitik konvertör, CO ve NOₓ gibi zararlı gazları CO₂, N₂ ve H₂O'ya dönüştüren tepkimeleri hızlandırır."
+    },
+    {
+      "o": "KİM.10.3.1",
+      "d": 2,
+      "q": "Yeşil kimya ilkelerine göre laboratuvar deneylerinde aşağıdakilerden hangisi tercih edilmelidir?",
+      "s": [
+        "Daha az kimyasal kullanılan mikro ölçekli deneyler",
+        "Büyük miktarda kimyasal kullanmak",
+        "Atıkları lavaboya dökmek",
+        "Zehirli çözücüleri tercih etmek"
+      ],
+      "a": 0,
+      "e": "Mikro ölçekli deneyler daha az kimyasal ve atık oluşturur, güvenliği artırır."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 2,
+      "q": "Ozon tabakasının canlılar için önemi nedir?",
+      "s": [
+        "Güneş'ten gelen zararlı morötesi ışınları soğurması",
+        "Yağmur oluşturması",
+        "Oksijen üretmesi",
+        "Rüzgâr oluşturması"
+      ],
+      "a": 0,
+      "e": "Stratosferdeki ozon tabakası, canlılara zarar veren morötesi ışınların büyük kısmını soğurur."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 3,
+      "q": "Asit yağmurlarının göl ve akarsulardaki canlılara zararı nedir?",
+      "s": [
+        "Suyun pH'ını düşürerek canlıların yaşamını tehdit etmesi",
+        "Suyun pH'ını yükseltmesi",
+        "Sudaki oksijeni artırması",
+        "Suyu tatlandırması"
+      ],
+      "a": 0,
+      "e": "Asit yağmurları göl suyunu asitleştirir; pH düştükçe balık ve diğer canlılar yaşayamaz hâle gelir."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 3,
+      "q": "Büyük şehirlerde güneşli günlerde görülen fotokimyasal sis (smog) hangi kaynaklı kirleticilerin tepkimesiyle oluşur?",
+      "s": [
+        "Araç egzozlarından çıkan azot oksitler ve hidrokarbonlar",
+        "Okyanus buharı",
+        "Bitkilerin salgıladığı oksijen",
+        "Kar yağışı"
+      ],
+      "a": 0,
+      "e": "Egzozdan çıkan azot oksitler ve hidrokarbonlar güneş ışığıyla tepkimeye girerek fotokimyasal sis oluşturur."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 2,
+      "q": "Karbonmonoksit (CO) gazının insan sağlığına zararı nedir?",
+      "s": [
+        "Kandaki hemoglobine bağlanarak oksijen taşınmasını engellemesi",
+        "Kemikleri güçlendirmesi",
+        "Ozon tabakasını onarması",
+        "Kokusu nedeniyle hemen fark edilmesi"
+      ],
+      "a": 0,
+      "e": "CO hemoglobine oksijenden çok daha güçlü bağlanır; dokulara oksijen taşınamaz ve zehirlenme olur."
+    },
+    {
+      "o": "KİM.10.3.1",
+      "d": 2,
+      "q": "Laboratuvarda kullanılan ağır metal içeren atıklar nasıl uzaklaştırılmalıdır?",
+      "s": [
+        "Özel atık kaplarında toplanıp yetkili kuruluşlara teslim edilmeli",
+        "Lavaboya dökülmeli",
+        "Çöpe atılmalı",
+        "Toprağa gömülmeli"
+      ],
+      "a": 0,
+      "e": "Tehlikeli atıklar çevreye zarar vermemesi için ayrı toplanıp yetkili kuruluşlarca bertaraf edilmelidir."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 3,
+      "q": "Termik santral bacalarına takılan filtrelerin asit yağmurlarını azaltmasının nedeni nedir?",
+      "s": [
+        "Kükürt dioksit gibi gazları tutmaları",
+        "Karbondioksiti oksijene dönüştürmeleri",
+        "Dumanı ısıtmaları",
+        "Su buharını artırmaları"
+      ],
+      "a": 0,
+      "e": "Baca filtreleri asit yağmurlarına neden olan kükürt dioksit gibi gazların atmosfere salınmasını azaltır."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 2,
+      "q": "Sera etkisi nedir?",
+      "s": [
+        "Atmosferdeki bazı gazların yeryüzünden yayılan ısıyı tutması",
+        "Ozonun morötesi ışınları soğurması",
+        "Yağmurun asitleşmesi",
+        "Bulutların güneş ışığını yansıtması"
+      ],
+      "a": 0,
+      "e": "Karbondioksit ve metan gibi gazlar yeryüzünün yaydığı ısının bir kısmını tutarak atmosferi ısıtır."
+    },
+    {
+      "o": "KİM.10.3.1",
+      "d": 3,
+      "q": "Bir deneyde zehirli bir çözücü yerine su kullanılması hangi yeşil kimya ilkesine uygundur?",
+      "s": [
+        "Daha güvenli çözücü ve madde kullanımı",
+        "Enerji tüketimini artırma",
+        "Atık miktarını artırma",
+        "Tehlikeli ürün oluşturma"
+      ],
+      "a": 0,
+      "e": "Yeşil kimya, insan ve çevre için daha az zararlı çözücü ve maddelerin kullanılmasını önerir."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 2,
+      "q": "Metan gazının atmosferdeki başlıca insan kaynaklı kaynaklarından biri hangisidir?",
+      "s": [
+        "Çöplükler ve hayvancılık",
+        "Rüzgâr santralleri",
+        "Güneş panelleri",
+        "Ormanlar"
+      ],
+      "a": 0,
+      "e": "Çöplüklerde organik maddelerin çürümesi ve büyükbaş hayvancılık önemli metan kaynaklarıdır."
+    },
+    {
+      "o": "KİM.10.3.1",
+      "d": 2,
+      "q": "Sabunun kirleri temizleme mekanizmasında suyla etkileşen ucu hangisidir?",
+      "s": [
+        "Hidrofil (polar) baş kısmı",
+        "Hidrofob (apolar) kuyruk kısmı",
+        "Yalnızca karbon zinciri",
+        "Metal çekirdeği"
+      ],
+      "a": 0,
+      "e": "Hidrofob kuyruk yağlı kire, hidrofil baş ise suya tutunarak kiri yüzeyden koparır."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 2,
+      "q": "Çok sayıda küçük molekülün (monomerin) birleşerek oluşturduğu büyük moleküllere ne ad verilir?",
+      "s": [
+        "Polimer",
+        "İzotop",
+        "Alaşım",
+        "Katalizör"
+      ],
+      "a": 0,
+      "e": "Polietilen, PVC ve proteinler monomerlerin birleşmesiyle oluşan polimerlerdir."
+    },
+    {
+      "o": "KİM.10.3.1",
+      "d": 2,
+      "q": "Çamaşır suyunun (NaClO) temizlikte başlıca kullanım amacı nedir?",
+      "s": [
+        "Ağartma ve dezenfeksiyon",
+        "Yemek tatlandırma",
+        "Su yumuşatma",
+        "Metal parlatma"
+      ],
+      "a": 0,
+      "e": "Sodyum hipoklorit güçlü yükseltgen özelliğiyle mikrop öldürür ve ağartma sağlar."
+    },
+    {
+      "o": "KİM.10.3.2",
+      "d": 2,
+      "q": "Süt ve meyve sularının zararlı mikroorganizmalardan arındırılması için kısa süre ısıtılıp hızla soğutulmasına ne denir?",
+      "s": [
+        "Pastörizasyon",
+        "Damıtma",
+        "Elektroliz",
+        "Kristallendirme"
+      ],
+      "a": 0,
+      "e": "Pastörizasyon gıdanın besin değerini koruyarak raf ömrünü uzatır."
+    },
+    {
+      "o": "KİM.10.3.1",
+      "d": 3,
+      "q": "Çamaşır suyu ile tuz ruhunun (HCl) karıştırılması neden çok tehlikelidir?",
+      "s": [
+        "Zehirli klor gazı (Cl₂) açığa çıkardığı için",
+        "Suyu dondurduğu için",
+        "Temizlik gücünü azalttığı için",
+        "Şeker oluşturduğu için"
+      ],
+      "a": 0,
+      "e": "NaClO + HCl tepkimesi solunması ölümcül olabilen klor gazı üretir."
+    }
   ],
   "lise-11-kimya-t1": [
-    {"o": "KİM.11.1.1", "d": 2, "q": "Ortama ısı veren tepkimelere ne ad verilir?", "s": ["Ekzotermik tepkime", "Endotermik tepkime", "Nötralleşme tepkimesi", "Çözünme tepkimesi"], "a": 0, "e": "Isı veren tepkimeler ekzotermiktir; entalpi değişimi (ΔH) negatiftir. Yanma tepkimeleri buna örnektir."},
-    {"o": "KİM.11.1.4", "d": 3, "q": "A + B → C tepkimesinde ürünlerin entalpisi 50 kJ, girenlerin entalpisi 80 kJ ise ΔH kaç kJ'dür?", "s": ["−30", "30", "130", "−130"], "a": 0, "e": "ΔH = H(ürünler) − H(girenler) = 50 − 80 = −30 kJ. Tepkime ekzotermiktir."},
-    {"o": "KİM.11.1.7", "d": 2, "q": "Aşağıdakilerden hangisi tepkime hızını artırmaz?", "s": ["Sıcaklığı düşürmek", "Katalizör kullanmak", "Derişimi artırmak", "Katıyı toz hâline getirmek"], "a": 0, "e": "Sıcaklık düşürülürse taneciklerin kinetik enerjisi azalır ve etkin çarpışmalar azalır; hız düşer. Diğerleri hızı artırır."},
-    {"o": "KİM.11.1.7", "d": 3, "q": "Katalizör tepkime hızını nasıl artırır?", "s": ["Aktifleşme enerjisini düşürerek", "Tepkimenin ΔH değerini değiştirerek", "Ürün miktarını artırarak", "Sıcaklığı yükselterek"], "a": 0, "e": "Katalizör tepkimeye daha düşük aktifleşme enerjili bir yol sunar. ΔH'yi ve denge konumunu değiştirmez."},
-    {"o": "KİM.11.1.8", "d": 3, "q": "Hız denklemi r = k[A]²[B] olan bir tepkimede [A] iki katına çıkarılırsa hız kaç katına çıkar?", "s": ["4", "2", "8", "1"], "a": 0, "e": "[A]'nın derecesi 2'dir: 2² = 4 katına çıkar."},
-    {"o": "KİM.11.1.1", "d": 1, "q": "Ortamdan ısı alarak gerçekleşen tepkimelere ne ad verilir?", "s": ["Endotermik tepkime", "Ekzotermik tepkime", "Nötralleşme tepkimesi", "Yanma tepkimesi"], "a": 0, "e": "Ortamdan ısı alan tepkimeler endotermiktir; bu tepkimelerde ΔH pozitiftir."},
-    {"o": "KİM.11.1.1", "d": 2, "q": "Buzun erimesi enerji değişimi bakımından nasıl bir olaydır?", "s": ["Isı alan (endotermik) fiziksel olay", "Isı veren (ekzotermik) fiziksel olay", "Isı veren kimyasal olay", "Enerji değişimi olmayan olay"], "a": 0, "e": "Erime sırasında tanecikler arası çekimi yenmek için ısı alınır; madde değişmediği için fiziksel olaydır."},
-    {"o": "KİM.11.1.2", "d": 2, "q": "Doğal gazın (metan) iyi bir enerji kaynağı olmasının temel nedeni nedir?", "s": ["Yanma tepkimesinin büyük miktarda ısı açığa çıkarması", "Yanarken ortamdan ısı alması", "Suda çok iyi çözünmesi", "Yanma ürünlerinin katı olması"], "a": 0, "e": "Metanın yanması güçlü ekzotermik bir tepkimedir; açığa çıkan ısı enerji kaynağı olarak kullanılır."},
-    {"o": "KİM.11.1.3", "d": 3, "q": "H–H bağ enerjisi 436 kJ/mol, Cl–Cl 242 kJ/mol, H–Cl 431 kJ/mol ise H₂ + Cl₂ → 2HCl tepkimesinin ΔH değeri kaç kJ'dir?", "s": ["−184", "+184", "−247", "+247"], "a": 0, "e": "ΔH = kırılan bağlar − oluşan bağlar = (436 + 242) − (2 × 431) = 678 − 862 = −184 kJ."},
-    {"o": "KİM.11.1.3", "d": 2, "q": "Bağ enerjileriyle entalpi hesabında bağların kırılması ve oluşması için hangisi doğrudur?", "s": ["Bağ kırılması enerji ister, bağ oluşumu enerji açığa çıkarır", "Bağ kırılması enerji açığa çıkarır, bağ oluşumu enerji ister", "İkisi de enerji açığa çıkarır", "İkisi de enerji ister"], "a": 0, "e": "Bağı koparmak için enerji verilmesi gerekir; yeni bağ oluşurken aynı miktarda enerji açığa çıkar."},
-    {"o": "KİM.11.1.4", "d": 2, "q": "Elementlerin standart koşullardaki en kararlı hâllerinin standart oluşum entalpisi kaçtır?", "s": ["Sıfır", "Her zaman pozitif", "Her zaman negatif", "Atom numarasına eşit"], "a": 0, "e": "Kararlı element hâlleri referans kabul edilir ve oluşum entalpileri sıfır alınır."},
-    {"o": "KİM.11.1.4", "d": 3, "q": "CO₂(g) için ΔH°ol = −394 kJ/mol, H₂O(s) için −286 kJ/mol, CH₄(g) için −75 kJ/mol ise CH₄ + 2O₂ → CO₂ + 2H₂O tepkimesinin ΔH° değeri kaç kJ'dir?", "s": ["−891", "−605", "+891", "−755"], "a": 0, "e": "ΔH° = [−394 + 2(−286)] − (−75) = −966 + 75 = −891 kJ. O₂ element olduğu için oluşum entalpisi sıfırdır."},
-    {"o": "KİM.11.1.5", "d": 2, "q": "Çarpışma teorisine göre bir çarpışmanın tepkimeyle sonuçlanması için hangi iki koşul gerekir?", "s": ["Yeterli enerji ve uygun geometri", "Yüksek basınç ve düşük sıcaklık", "Katalizör ve ışık", "Sıvı ortam ve karıştırma"], "a": 0, "e": "Etkin çarpışma için tanecikler en az aktifleşme enerjisine sahip olmalı ve uygun yönelimle çarpışmalıdır."},
-    {"o": "KİM.11.1.5", "d": 2, "q": "Aktifleşme enerjisi nedir?", "s": ["Tepkimenin başlaması için gereken en düşük enerji", "Tepkimede açığa çıkan toplam ısı", "Ürünlerin potansiyel enerjisi", "Tanecik başına düşen ortalama kinetik enerji"], "a": 0, "e": "Aktifleşme enerjisi, girenlerin aktifleşmiş kompleksi oluşturabilmesi için aşması gereken enerji engelidir."},
-    {"o": "KİM.11.1.6", "d": 2, "q": "Bir tepkime ilerledikçe tepkime hızı genellikle nasıl değişir?", "s": ["Girenlerin derişimi azaldığı için yavaşlar", "Sürekli hızlanır", "Hiç değişmez", "Önce sıfıra iner sonra artar"], "a": 0, "e": "Hız girenlerin derişimine bağlıdır; zamanla girenler tükendikçe birim zamandaki etkin çarpışma sayısı azalır."}
+    {
+      "o": "KİM.11.1.1",
+      "d": 2,
+      "q": "Ortama ısı veren tepkimelere ne ad verilir?",
+      "s": [
+        "Ekzotermik tepkime",
+        "Endotermik tepkime",
+        "Nötralleşme tepkimesi",
+        "Çözünme tepkimesi"
+      ],
+      "a": 0,
+      "e": "Isı veren tepkimeler ekzotermiktir; entalpi değişimi (ΔH) negatiftir. Yanma tepkimeleri buna örnektir."
+    },
+    {
+      "o": "KİM.11.1.4",
+      "d": 3,
+      "q": "A + B → C tepkimesinde ürünlerin entalpisi 50 kJ, girenlerin entalpisi 80 kJ ise ΔH kaç kJ'dür?",
+      "s": [
+        "−30",
+        "30",
+        "130",
+        "−130"
+      ],
+      "a": 0,
+      "e": "ΔH = H(ürünler) − H(girenler) = 50 − 80 = −30 kJ. Tepkime ekzotermiktir."
+    },
+    {
+      "o": "KİM.11.1.7",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi tepkime hızını artırmaz?",
+      "s": [
+        "Sıcaklığı düşürmek",
+        "Katalizör kullanmak",
+        "Derişimi artırmak",
+        "Katıyı toz hâline getirmek"
+      ],
+      "a": 0,
+      "e": "Sıcaklık düşürülürse taneciklerin kinetik enerjisi azalır ve etkin çarpışmalar azalır; hız düşer. Diğerleri hızı artırır."
+    },
+    {
+      "o": "KİM.11.1.7",
+      "d": 3,
+      "q": "Katalizör tepkime hızını nasıl artırır?",
+      "s": [
+        "Aktifleşme enerjisini düşürerek",
+        "Tepkimenin ΔH değerini değiştirerek",
+        "Ürün miktarını artırarak",
+        "Sıcaklığı yükselterek"
+      ],
+      "a": 0,
+      "e": "Katalizör tepkimeye daha düşük aktifleşme enerjili bir yol sunar. ΔH'yi ve denge konumunu değiştirmez."
+    },
+    {
+      "o": "KİM.11.1.8",
+      "d": 3,
+      "q": "Hız denklemi r = k[A]²[B] olan bir tepkimede [A] iki katına çıkarılırsa hız kaç katına çıkar?",
+      "s": [
+        "4",
+        "2",
+        "8",
+        "1"
+      ],
+      "a": 0,
+      "e": "[A]'nın derecesi 2'dir: 2² = 4 katına çıkar."
+    },
+    {
+      "o": "KİM.11.1.1",
+      "d": 1,
+      "q": "Ortamdan ısı alarak gerçekleşen tepkimelere ne ad verilir?",
+      "s": [
+        "Endotermik tepkime",
+        "Ekzotermik tepkime",
+        "Nötralleşme tepkimesi",
+        "Yanma tepkimesi"
+      ],
+      "a": 0,
+      "e": "Ortamdan ısı alan tepkimeler endotermiktir; bu tepkimelerde ΔH pozitiftir."
+    },
+    {
+      "o": "KİM.11.1.1",
+      "d": 2,
+      "q": "Buzun erimesi enerji değişimi bakımından nasıl bir olaydır?",
+      "s": [
+        "Isı alan (endotermik) fiziksel olay",
+        "Isı veren (ekzotermik) fiziksel olay",
+        "Isı veren kimyasal olay",
+        "Enerji değişimi olmayan olay"
+      ],
+      "a": 0,
+      "e": "Erime sırasında tanecikler arası çekimi yenmek için ısı alınır; madde değişmediği için fiziksel olaydır."
+    },
+    {
+      "o": "KİM.11.1.2",
+      "d": 2,
+      "q": "Doğal gazın (metan) iyi bir enerji kaynağı olmasının temel nedeni nedir?",
+      "s": [
+        "Yanma tepkimesinin büyük miktarda ısı açığa çıkarması",
+        "Yanarken ortamdan ısı alması",
+        "Suda çok iyi çözünmesi",
+        "Yanma ürünlerinin katı olması"
+      ],
+      "a": 0,
+      "e": "Metanın yanması güçlü ekzotermik bir tepkimedir; açığa çıkan ısı enerji kaynağı olarak kullanılır."
+    },
+    {
+      "o": "KİM.11.1.3",
+      "d": 3,
+      "q": "H–H bağ enerjisi 436 kJ/mol, Cl–Cl 242 kJ/mol, H–Cl 431 kJ/mol ise H₂ + Cl₂ → 2HCl tepkimesinin ΔH değeri kaç kJ'dir?",
+      "s": [
+        "−184",
+        "+184",
+        "−247",
+        "+247"
+      ],
+      "a": 0,
+      "e": "ΔH = kırılan bağlar − oluşan bağlar = (436 + 242) − (2 × 431) = 678 − 862 = −184 kJ."
+    },
+    {
+      "o": "KİM.11.1.3",
+      "d": 2,
+      "q": "Bağ enerjileriyle entalpi hesabında bağların kırılması ve oluşması için hangisi doğrudur?",
+      "s": [
+        "Bağ kırılması enerji ister, bağ oluşumu enerji açığa çıkarır",
+        "Bağ kırılması enerji açığa çıkarır, bağ oluşumu enerji ister",
+        "İkisi de enerji açığa çıkarır",
+        "İkisi de enerji ister"
+      ],
+      "a": 0,
+      "e": "Bağı koparmak için enerji verilmesi gerekir; yeni bağ oluşurken aynı miktarda enerji açığa çıkar."
+    },
+    {
+      "o": "KİM.11.1.4",
+      "d": 2,
+      "q": "Elementlerin standart koşullardaki en kararlı hâllerinin standart oluşum entalpisi kaçtır?",
+      "s": [
+        "Sıfır",
+        "Her zaman pozitif",
+        "Her zaman negatif",
+        "Atom numarasına eşit"
+      ],
+      "a": 0,
+      "e": "Kararlı element hâlleri referans kabul edilir ve oluşum entalpileri sıfır alınır."
+    },
+    {
+      "o": "KİM.11.1.4",
+      "d": 3,
+      "q": "CO₂(g) için ΔH°ol = −394 kJ/mol, H₂O(s) için −286 kJ/mol, CH₄(g) için −75 kJ/mol ise CH₄ + 2O₂ → CO₂ + 2H₂O tepkimesinin ΔH° değeri kaç kJ'dir?",
+      "s": [
+        "−891",
+        "−605",
+        "+891",
+        "−755"
+      ],
+      "a": 0,
+      "e": "ΔH° = [−394 + 2(−286)] − (−75) = −966 + 75 = −891 kJ. O₂ element olduğu için oluşum entalpisi sıfırdır."
+    },
+    {
+      "o": "KİM.11.1.5",
+      "d": 2,
+      "q": "Çarpışma teorisine göre bir çarpışmanın tepkimeyle sonuçlanması için hangi iki koşul gerekir?",
+      "s": [
+        "Yeterli enerji ve uygun geometri",
+        "Yüksek basınç ve düşük sıcaklık",
+        "Katalizör ve ışık",
+        "Sıvı ortam ve karıştırma"
+      ],
+      "a": 0,
+      "e": "Etkin çarpışma için tanecikler en az aktifleşme enerjisine sahip olmalı ve uygun yönelimle çarpışmalıdır."
+    },
+    {
+      "o": "KİM.11.1.5",
+      "d": 2,
+      "q": "Aktifleşme enerjisi nedir?",
+      "s": [
+        "Tepkimenin başlaması için gereken en düşük enerji",
+        "Tepkimede açığa çıkan toplam ısı",
+        "Ürünlerin potansiyel enerjisi",
+        "Tanecik başına düşen ortalama kinetik enerji"
+      ],
+      "a": 0,
+      "e": "Aktifleşme enerjisi, girenlerin aktifleşmiş kompleksi oluşturabilmesi için aşması gereken enerji engelidir."
+    },
+    {
+      "o": "KİM.11.1.6",
+      "d": 2,
+      "q": "Bir tepkime ilerledikçe tepkime hızı genellikle nasıl değişir?",
+      "s": [
+        "Girenlerin derişimi azaldığı için yavaşlar",
+        "Sürekli hızlanır",
+        "Hiç değişmez",
+        "Önce sıfıra iner sonra artar"
+      ],
+      "a": 0,
+      "e": "Hız girenlerin derişimine bağlıdır; zamanla girenler tükendikçe birim zamandaki etkin çarpışma sayısı azalır."
+    },
+    {
+      "o": "KİM.11.1.1",
+      "d": 2,
+      "q": "Baş kuantum sayısı n = 3 olan bir enerji düzeyinde en fazla kaç elektron bulunabilir?",
+      "s": [
+        "18",
+        "8",
+        "32",
+        "2"
+      ],
+      "a": 0,
+      "e": "Bir enerji düzeyindeki maksimum elektron sayısı 2n² = 2·3² = 18'dir."
+    },
+    {
+      "o": "KİM.11.1.2",
+      "d": 2,
+      "q": "İdeal gaz denklemine (P·V = n·R·T) göre sabit sıcaklık ve mol sayısında gazın hacmi yarıya indirilirse basıncı ne olur?",
+      "s": [
+        "2 katına çıkar.",
+        "Yarıya iner.",
+        "Değişmez.",
+        "4 katına çıkar."
+      ],
+      "a": 0,
+      "e": "Boyle Yasası: P₁V₁ = P₂V₂ olduğundan hacim yarıya inince basınç 2 katına çıkar."
+    },
+    {
+      "o": "KİM.11.1.3",
+      "d": 3,
+      "q": "2 litre çözeltide 4 mol NaOH çözünmüşse çözeltinin molaritesi (M) kaç mol/L'dir?",
+      "s": [
+        "2 M",
+        "8 M",
+        "0,5 M",
+        "4 M"
+      ],
+      "a": 0,
+      "e": "M = n / V = 4 / 2 = 2 M."
+    },
+    {
+      "o": "KİM.11.1.4",
+      "d": 3,
+      "q": "Ekzotermik bir kimyasal tepkimede entalpi değişimi (ΔH) için hangisi doğrudur?",
+      "s": [
+        "ΔH < 0 (dışarıya ısı verilir).",
+        "ΔH > 0 (dışarıdan ısı alınır).",
+        "ΔH = 0.",
+        "Isı alışverişi olmaz."
+      ],
+      "a": 0,
+      "e": "Ekzotermik tepkimelerde ürünlerin enerjisi girenlerden düşük olduğundan ΔH < 0'dır."
+    },
+    {
+      "o": "KİM.11.1.1",
+      "d": 3,
+      "q": "Elektronların aynı enerjili orbitallere önce birer birer ve aynı spinli yerleşmesi hangi kuraldır?",
+      "s": [
+        "Hund Kuralı",
+        "Pauli Dışlama İlkesi",
+        "Lavoisier Yasası",
+        "Hess Yasası"
+      ],
+      "a": 0,
+      "e": "Hund kuralına göre eş enerjili orbitaller önce yarı dolu hâle gelir."
+    }
   ],
   "lise-11-kimya-t2": [
-    {"o": "KİM.11.2.9", "d": 2, "q": "[H⁺] = 1 · 10⁻³ M olan bir çözeltinin pH değeri kaçtır?", "s": ["3", "11", "−3", "7"], "a": 0, "e": "pH = −log[H⁺] = −log(10⁻³) = 3. Çözelti asidiktir."},
-    {"o": "KİM.11.2.9", "d": 2, "q": "25 °C'de pH'ı 9 olan bir çözelti için hangisi doğrudur?", "s": ["Baziktir ve pOH = 5'tir.", "Asidiktir.", "Nötrdür.", "pOH = 9'dur."], "a": 0, "e": "25 °C'de pH + pOH = 14'tür. pH 9 > 7 olduğu için bazik, pOH = 14 − 9 = 5."},
-    {"o": "KİM.11.2.5", "d": 3, "q": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) + ısı tepkimesi dengedeyken sıcaklık artırılırsa denge hangi yöne kayar?", "s": ["Girenler yönüne (sola)", "Ürünler yönüne (sağa)", "Denge değişmez.", "Tepkime durur."], "a": 0, "e": "Tepkime ekzotermiktir. Le Chatelier ilkesine göre sıcaklık artırılınca sistem ısıyı azaltacak yönde, yani sola kayar."},
-    {"o": "KİM.11.2.7", "d": 2, "q": "Arrhenius tanımına göre asit nedir?", "s": ["Suda çözündüğünde H⁺ iyonu veren madde", "Suda çözündüğünde OH⁻ iyonu veren madde", "Elektron çifti veren madde", "Proton alan madde"], "a": 0, "e": "Arrhenius'a göre asitler suda H⁺ (H₃O⁺), bazlar ise OH⁻ iyonu oluşturur."},
-    {"o": "KİM.11.2.10", "d": 2, "q": "HCl ile NaOH çözeltilerinin tepkimesinde oluşan ürünler hangileridir?", "s": ["NaCl ve H₂O", "Na ve HCl", "H₂ ve NaClO", "NaOH ve Cl₂"], "a": 0, "e": "Asit ile bazın tepkimesine nötralleşme denir; tuz ve su oluşur: HCl + NaOH → NaCl + H₂O."},
-    {"o": "KİM.11.2.1", "d": 1, "q": "Hem ileri hem geri yönde gerçekleşebilen tepkimelere ne ad verilir?", "s": ["Tersinir tepkime", "Tek yönlü tepkime", "Yanma tepkimesi", "Çözünme tepkimesi"], "a": 0, "e": "İleri ve geri yönde ilerleyebilen tepkimeler tersinirdir ve ⇌ işaretiyle gösterilir."},
-    {"o": "KİM.11.2.2", "d": 2, "q": "Kimyasal dengede olan bir sistem için hangisi doğrudur?", "s": ["İleri ve geri tepkime hızları eşittir", "Tepkime tamamen durmuştur", "Girenler tamamen tükenmiştir", "Giren ve ürün derişimleri her zaman eşittir"], "a": 0, "e": "Denge dinamiktir: iki yönlü tepkime aynı hızla sürer, bu yüzden derişimler sabit kalır ama eşit olmak zorunda değildir."},
-    {"o": "KİM.11.2.3", "d": 2, "q": "H₂(g) + I₂(g) ⇌ 2HI(g) tepkimesinin derişimler cinsinden denge sabiti ifadesi hangisidir?", "s": ["Kc = [HI]² / ([H₂][I₂])", "Kc = [H₂][I₂] / [HI]²", "Kc = 2[HI] / ([H₂][I₂])", "Kc = [HI] / ([H₂] + [I₂])"], "a": 0, "e": "Denge sabiti, ürün derişimlerinin katsayı kuvvetleri çarpımının girenlerinkine oranıdır."},
-    {"o": "KİM.11.2.3", "d": 3, "q": "CaCO₃(k) ⇌ CaO(k) + CO₂(g) tepkimesinin denge sabiti ifadesi hangisidir?", "s": ["Kc = [CO₂]", "Kc = [CaO][CO₂] / [CaCO₃]", "Kc = 1 / [CO₂]", "Kc = [CaCO₃] / [CaO]"], "a": 0, "e": "Saf katıların derişimi sabit kabul edilir ve denge ifadesine yazılmaz; geriye yalnızca gaz olan CO₂ kalır."},
-    {"o": "KİM.11.2.4", "d": 3, "q": "Bir tepkime için Kc = 4 iken anlık derişimlerle hesaplanan tepkime oranı Qc = 1 bulunmuştur. Sistem için hangisi doğrudur?", "s": ["Dengede değildir, ileri yönde ilerler", "Dengededir", "Dengede değildir, geri yönde ilerler", "Tepkime gerçekleşmez"], "a": 0, "e": "Qc < Kc olduğunda ürünler henüz az demektir; sistem dengeye ulaşmak için ileri yönde ilerler."},
-    {"o": "KİM.11.2.5", "d": 3, "q": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g) dengesinde kap hacmi küçültülürse denge hangi yöne kayar?", "s": ["Gaz mol sayısının az olduğu ürünler yönüne", "Girenler yönüne", "Hiçbir yöne kaymaz", "Önce ürünler sonra girenler yönüne"], "a": 0, "e": "Hacim azalınca basınç artar; Le Chatelier ilkesine göre denge mol sayısı az olan tarafa (3 molden 2 mole) kayar."},
-    {"o": "KİM.11.2.6", "d": 2, "q": "25 °C'de saf suyun otoiyonizasyonu için hangisi doğrudur?", "s": ["[H⁺] = [OH⁻] = 1 · 10⁻⁷ M", "[H⁺] = 1 M, [OH⁻] = 0", "Saf su hiç iyonlaşmaz", "[H⁺] > [OH⁻]"], "a": 0, "e": "Saf su çok az iyonlaşır; Ksu = 1 · 10⁻¹⁴ olduğundan iki iyonun derişimi de 1 · 10⁻⁷ M'dir ve pH = 7 olur."},
-    {"o": "KİM.11.2.8", "d": 2, "q": "Aşağıdakilerden hangisi kuvvetli bir asittir?", "s": ["HCl", "CH₃COOH", "HF", "H₂CO₃"], "a": 0, "e": "HCl suda tamamen iyonlaşır; asetik asit, HF ve karbonik asit kısmen iyonlaşan zayıf asitlerdir."},
-    {"o": "KİM.11.2.11", "d": 3, "q": "0,1 M NaOH çözeltisinin 20 mL'si, derişimi bilinmeyen HCl çözeltisinin 10 mL'si ile tam nötralleşiyor. HCl çözeltisinin derişimi kaç M'dir?", "s": ["0,2", "0,1", "0,05", "0,4"], "a": 0, "e": "Nötralleşmede asit ve bazın mol sayıları eşittir: 0,1 × 20 = M × 10, buradan M = 0,2 bulunur."},
-    {"o": "KİM.11.2.13", "d": 3, "q": "AgCl(k) ⇌ Ag⁺(suda) + Cl⁻(suda) dengesinde çözünürlük s mol/L ise çözünürlük çarpımı (Kçç) nasıl yazılır?", "s": ["s²", "2s", "s", "4s³"], "a": 0, "e": "Her bir iyonun derişimi s olur; Kçç = [Ag⁺][Cl⁻] = s · s = s² şeklindedir."}
+    {
+      "o": "KİM.11.2.9",
+      "d": 2,
+      "q": "[H⁺] = 1 · 10⁻³ M olan bir çözeltinin pH değeri kaçtır?",
+      "s": [
+        "3",
+        "11",
+        "−3",
+        "7"
+      ],
+      "a": 0,
+      "e": "pH = −log[H⁺] = −log(10⁻³) = 3. Çözelti asidiktir."
+    },
+    {
+      "o": "KİM.11.2.9",
+      "d": 2,
+      "q": "25 °C'de pH'ı 9 olan bir çözelti için hangisi doğrudur?",
+      "s": [
+        "Baziktir ve pOH = 5'tir.",
+        "Asidiktir.",
+        "Nötrdür.",
+        "pOH = 9'dur."
+      ],
+      "a": 0,
+      "e": "25 °C'de pH + pOH = 14'tür. pH 9 > 7 olduğu için bazik, pOH = 14 − 9 = 5."
+    },
+    {
+      "o": "KİM.11.2.5",
+      "d": 3,
+      "q": "N₂(g) + 3H₂(g) ⇌ 2NH₃(g) + ısı tepkimesi dengedeyken sıcaklık artırılırsa denge hangi yöne kayar?",
+      "s": [
+        "Girenler yönüne (sola)",
+        "Ürünler yönüne (sağa)",
+        "Denge değişmez.",
+        "Tepkime durur."
+      ],
+      "a": 0,
+      "e": "Tepkime ekzotermiktir. Le Chatelier ilkesine göre sıcaklık artırılınca sistem ısıyı azaltacak yönde, yani sola kayar."
+    },
+    {
+      "o": "KİM.11.2.7",
+      "d": 2,
+      "q": "Arrhenius tanımına göre asit nedir?",
+      "s": [
+        "Suda çözündüğünde H⁺ iyonu veren madde",
+        "Suda çözündüğünde OH⁻ iyonu veren madde",
+        "Elektron çifti veren madde",
+        "Proton alan madde"
+      ],
+      "a": 0,
+      "e": "Arrhenius'a göre asitler suda H⁺ (H₃O⁺), bazlar ise OH⁻ iyonu oluşturur."
+    },
+    {
+      "o": "KİM.11.2.10",
+      "d": 2,
+      "q": "HCl ile NaOH çözeltilerinin tepkimesinde oluşan ürünler hangileridir?",
+      "s": [
+        "NaCl ve H₂O",
+        "Na ve HCl",
+        "H₂ ve NaClO",
+        "NaOH ve Cl₂"
+      ],
+      "a": 0,
+      "e": "Asit ile bazın tepkimesine nötralleşme denir; tuz ve su oluşur: HCl + NaOH → NaCl + H₂O."
+    },
+    {
+      "o": "KİM.11.2.1",
+      "d": 1,
+      "q": "Hem ileri hem geri yönde gerçekleşebilen tepkimelere ne ad verilir?",
+      "s": [
+        "Tersinir tepkime",
+        "Tek yönlü tepkime",
+        "Yanma tepkimesi",
+        "Çözünme tepkimesi"
+      ],
+      "a": 0,
+      "e": "İleri ve geri yönde ilerleyebilen tepkimeler tersinirdir ve ⇌ işaretiyle gösterilir."
+    },
+    {
+      "o": "KİM.11.2.2",
+      "d": 2,
+      "q": "Kimyasal dengede olan bir sistem için hangisi doğrudur?",
+      "s": [
+        "İleri ve geri tepkime hızları eşittir",
+        "Tepkime tamamen durmuştur",
+        "Girenler tamamen tükenmiştir",
+        "Giren ve ürün derişimleri her zaman eşittir"
+      ],
+      "a": 0,
+      "e": "Denge dinamiktir: iki yönlü tepkime aynı hızla sürer, bu yüzden derişimler sabit kalır ama eşit olmak zorunda değildir."
+    },
+    {
+      "o": "KİM.11.2.3",
+      "d": 2,
+      "q": "H₂(g) + I₂(g) ⇌ 2HI(g) tepkimesinin derişimler cinsinden denge sabiti ifadesi hangisidir?",
+      "s": [
+        "Kc = [HI]² / ([H₂][I₂])",
+        "Kc = [H₂][I₂] / [HI]²",
+        "Kc = 2[HI] / ([H₂][I₂])",
+        "Kc = [HI] / ([H₂] + [I₂])"
+      ],
+      "a": 0,
+      "e": "Denge sabiti, ürün derişimlerinin katsayı kuvvetleri çarpımının girenlerinkine oranıdır."
+    },
+    {
+      "o": "KİM.11.2.3",
+      "d": 3,
+      "q": "CaCO₃(k) ⇌ CaO(k) + CO₂(g) tepkimesinin denge sabiti ifadesi hangisidir?",
+      "s": [
+        "Kc = [CO₂]",
+        "Kc = [CaO][CO₂] / [CaCO₃]",
+        "Kc = 1 / [CO₂]",
+        "Kc = [CaCO₃] / [CaO]"
+      ],
+      "a": 0,
+      "e": "Saf katıların derişimi sabit kabul edilir ve denge ifadesine yazılmaz; geriye yalnızca gaz olan CO₂ kalır."
+    },
+    {
+      "o": "KİM.11.2.4",
+      "d": 3,
+      "q": "Bir tepkime için Kc = 4 iken anlık derişimlerle hesaplanan tepkime oranı Qc = 1 bulunmuştur. Sistem için hangisi doğrudur?",
+      "s": [
+        "Dengede değildir, ileri yönde ilerler",
+        "Dengededir",
+        "Dengede değildir, geri yönde ilerler",
+        "Tepkime gerçekleşmez"
+      ],
+      "a": 0,
+      "e": "Qc < Kc olduğunda ürünler henüz az demektir; sistem dengeye ulaşmak için ileri yönde ilerler."
+    },
+    {
+      "o": "KİM.11.2.5",
+      "d": 3,
+      "q": "2SO₂(g) + O₂(g) ⇌ 2SO₃(g) dengesinde kap hacmi küçültülürse denge hangi yöne kayar?",
+      "s": [
+        "Gaz mol sayısının az olduğu ürünler yönüne",
+        "Girenler yönüne",
+        "Hiçbir yöne kaymaz",
+        "Önce ürünler sonra girenler yönüne"
+      ],
+      "a": 0,
+      "e": "Hacim azalınca basınç artar; Le Chatelier ilkesine göre denge mol sayısı az olan tarafa (3 molden 2 mole) kayar."
+    },
+    {
+      "o": "KİM.11.2.6",
+      "d": 2,
+      "q": "25 °C'de saf suyun otoiyonizasyonu için hangisi doğrudur?",
+      "s": [
+        "[H⁺] = [OH⁻] = 1 · 10⁻⁷ M",
+        "[H⁺] = 1 M, [OH⁻] = 0",
+        "Saf su hiç iyonlaşmaz",
+        "[H⁺] > [OH⁻]"
+      ],
+      "a": 0,
+      "e": "Saf su çok az iyonlaşır; Ksu = 1 · 10⁻¹⁴ olduğundan iki iyonun derişimi de 1 · 10⁻⁷ M'dir ve pH = 7 olur."
+    },
+    {
+      "o": "KİM.11.2.8",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi kuvvetli bir asittir?",
+      "s": [
+        "HCl",
+        "CH₃COOH",
+        "HF",
+        "H₂CO₃"
+      ],
+      "a": 0,
+      "e": "HCl suda tamamen iyonlaşır; asetik asit, HF ve karbonik asit kısmen iyonlaşan zayıf asitlerdir."
+    },
+    {
+      "o": "KİM.11.2.11",
+      "d": 3,
+      "q": "0,1 M NaOH çözeltisinin 20 mL'si, derişimi bilinmeyen HCl çözeltisinin 10 mL'si ile tam nötralleşiyor. HCl çözeltisinin derişimi kaç M'dir?",
+      "s": [
+        "0,2",
+        "0,1",
+        "0,05",
+        "0,4"
+      ],
+      "a": 0,
+      "e": "Nötralleşmede asit ve bazın mol sayıları eşittir: 0,1 × 20 = M × 10, buradan M = 0,2 bulunur."
+    },
+    {
+      "o": "KİM.11.2.13",
+      "d": 3,
+      "q": "AgCl(k) ⇌ Ag⁺(suda) + Cl⁻(suda) dengesinde çözünürlük s mol/L ise çözünürlük çarpımı (Kçç) nasıl yazılır?",
+      "s": [
+        "s²",
+        "2s",
+        "s",
+        "4s³"
+      ],
+      "a": 0,
+      "e": "Her bir iyonun derişimi s olur; Kçç = [Ag⁺][Cl⁻] = s · s = s² şeklindedir."
+    },
+    {
+      "o": "KİM.11.2.1",
+      "d": 2,
+      "q": "Kimyasal tepkimelerde aktifleşme enerjisini düşürerek tepkimeyi hızlandıran maddeye ne ad verilir?",
+      "s": [
+        "Katalizör",
+        "İnhibitör",
+        "Çözücü",
+        "İndikatör"
+      ],
+      "a": 0,
+      "e": "Katalizör tepkimeye girip harcanmadan eşik enerjisini düşürür ve hızı artırır."
+    },
+    {
+      "o": "KİM.11.2.2",
+      "d": 2,
+      "q": "Kimyasal bir denge tepkimesinde ileri tepkime hızı (v_i) ile geri tepkime hızı (v_g) arasındaki ilişki nasıldır?",
+      "s": [
+        "v_i = v_g > 0 (dinamik denge)",
+        "v_i = v_g = 0",
+        "v_i > v_g",
+        "v_g > v_i"
+      ],
+      "a": 0,
+      "e": "Denge anında tepkime durmaz; ileri ve geri hızlar birbirine eşittir."
+    },
+    {
+      "o": "KİM.11.2.3",
+      "d": 3,
+      "q": "25°C'de [H⁺] = 10⁻³ M olan sulu çözeltinin pH değeri kaçtır?",
+      "s": [
+        "3",
+        "11",
+        "7",
+        "10"
+      ],
+      "a": 0,
+      "e": "pH = −log[H⁺] = −log(10⁻³) = 3."
+    },
+    {
+      "o": "KİM.11.2.4",
+      "d": 3,
+      "q": "Le Chatelier ilkesine göre endotermik bir denge tepkimesinin sıcaklığı artırılırsa denge hangi yöne kayar?",
+      "s": [
+        "Ürünler yönüne",
+        "Girenler yönüne",
+        "Hiç değişmez",
+        "Tepkime durur"
+      ],
+      "a": 0,
+      "e": "Endotermik tepkimede ısı girenler tarafındadır; sıcaklık artınca denge ısıyı tüketecek ürünlere kayar."
+    },
+    {
+      "o": "KİM.11.2.3",
+      "d": 2,
+      "q": "25°C'de pH + pOH toplamı her zaman kaçtır?",
+      "s": [
+        "14",
+        "7",
+        "10",
+        "1"
+      ],
+      "a": 0,
+      "e": "25°C'de K_su = 10⁻¹⁴ olduğundan pH + pOH = 14."
+    }
   ],
   "lise-11-kimya-t3": [
-    {"o": "KİM.11.3.3", "d": 2, "q": "Boyutu 5 mm'den küçük plastik parçacıklara ne ad verilir?", "s": ["Mikroplastik", "Biyopolimer", "Kompozit", "Seramik"], "a": 0, "e": "5 mm'den küçük plastik parçacıklar mikroplastik olarak adlandırılır; deniz canlılarına ve besin zincirine karışabilir."},
-    {"o": "KİM.11.3.3", "d": 3, "q": "Mikroplastiklerin insan sağlığına ulaşmasının en olası yolu hangisidir?", "s": ["Besin zinciri ve içme suyu", "Güneş ışığı", "Ses dalgaları", "Manyetik alan"], "a": 0, "e": "Mikroplastikler deniz ürünleri, tuz ve içme suyu yoluyla besin zincirine ve insan vücuduna ulaşabilir."},
-    {"o": "KİM.11.3.1", "d": 3, "q": "Yenilenebilir kaynaklardan, karbon salımı olmadan üretilen hidrojene ne ad verilir?", "s": ["Yeşil hidrojen", "Gri hidrojen", "Kahverengi hidrojen", "Ağır hidrojen"], "a": 0, "e": "Yenilenebilir enerjiyle (ör. suyun elektrolizi veya atıkların fermantasyonu) üretilen hidrojen yeşil hidrojen olarak adlandırılır."},
-    {"o": "KİM.11.3.2", "d": 3, "q": "Nanoteknolojik bir ürünü seçerken eleştirel düşünen bir tüketici neye dikkat etmelidir?", "s": ["Ürünün faydalarının yanında sağlık ve çevre risklerine de", "Yalnızca ambalajın rengine", "Yalnızca fiyatın düşük olmasına", "Reklamda kullanılan ünlüye"], "a": 0, "e": "Nanoteknolojik ürünlerin faydaları kadar uzun vadeli sağlık ve çevre etkileri de değerlendirilmelidir."},
-    {"o": "KİM.11.3.1", "d": 2, "q": "Fermantasyon sürecinde mikroorganizmalar ne yapar?", "s": ["Organik maddeleri oksijensiz ortamda parçalayarak enerji elde eder.", "Güneş ışığından besin üretir.", "Metal atıklarını eritir.", "Plastikleri anında yok eder."], "a": 0, "e": "Fermantasyon, mikroorganizmaların oksijensiz ortamda organik maddeleri parçalamasıdır; alkol, asit ve bazı gazlar (ör. H₂, CO₂) oluşabilir."},
-    {"o": "KİM.11.3.1", "d": 2, "q": "Evsel atıklardaki organik maddelerden fermantasyonla hidrojen üretmenin çevresel faydası nedir?", "s": ["Atıkları değerlendirirken fosil yakıt kullanımını azaltması", "Daha çok karbondioksit üretmesi", "Atık miktarını artırması", "Yalnızca yüksek sıcaklıkta çalışması"], "a": 0, "e": "Organik atıklar mikroorganizmalarla işlenerek hidrojene dönüştürülür; böylece hem atık azaltılır hem temiz enerji elde edilir."},
-    {"o": "KİM.11.3.1", "d": 2, "q": "Hidrojen yakıt olarak yandığında oluşan ürün hangisidir?", "s": ["Su", "Karbondioksit", "Karbonmonoksit", "Kükürt dioksit"], "a": 0, "e": "Hidrojen oksijenle yandığında yalnızca su oluşur, bu yüzden karbon salımı yapmayan temiz bir yakıttır."},
-    {"o": "KİM.11.3.1", "d": 3, "q": "Fermantasyonla hidrojen üretimini incelemek için kurulan bir deneyde bağımsız değişken hangisi olabilir?", "s": ["Atık karışımının türü", "Ölçülen hidrojen miktarı", "Deneyi yapan öğrencinin adı", "Deneyin yapıldığı gün"], "a": 0, "e": "Bağımsız değişken deneyci tarafından değiştirilen etkendir; atık türü değiştirilir, açığa çıkan hidrojen miktarı ise ölçülen bağımlı değişkendir."},
-    {"o": "KİM.11.3.2", "d": 1, "q": "Nanometre boyutu yaklaşık olarak hangisine eşittir?", "s": ["Metrenin milyarda biri", "Metrenin binde biri", "Metrenin milyonda biri", "Metrenin yüzde biri"], "a": 0, "e": "1 nanometre 10⁻⁹ metredir; nanoteknoloji 1-100 nm aralığındaki yapılarla çalışır."},
-    {"o": "KİM.11.3.2", "d": 2, "q": "Maddeler nano boyuta indirildiğinde özelliklerinin değişmesinin temel nedeni nedir?", "s": ["Yüzey alanının hacme oranının çok artması", "Atomlarının türünün değişmesi", "Kütlelerinin artması", "Kimyasal formüllerinin değişmesi"], "a": 0, "e": "Nano boyutta atomların büyük kısmı yüzeyde bulunur; artan yüzey alanı tepkimeye girme ve optik özellikleri değiştirir."},
-    {"o": "KİM.11.3.2", "d": 3, "q": "Gümüş nanoparçacık içeren antibakteriyel çoraplar için eleştirel bir değerlendirme hangisidir?", "s": ["Yıkamayla suya geçen parçacıkların çevreye etkisi de araştırılmalıdır", "Nano ürünlerin hiçbir riski yoktur", "Antibakteriyel her ürün sağlıklıdır", "Fiyatı yüksekse güvenlidir"], "a": 0, "e": "Fayda yanında suya karışan nanoparçacıkların ekosisteme etkisi gibi olası zararlar da göz önüne alınmalıdır."},
-    {"o": "KİM.11.3.3", "d": 2, "q": "Mikroplastikleri, makroplastiklerden daha tehlikeli kılan özelliklerden biri hangisidir?", "s": ["Çok küçük oldukları için canlılar tarafından kolayca yutulabilmeleri", "Gözle kolayca görülebilmeleri", "Suda hızla çözünmeleri", "Doğada birkaç günde yok olmaları"], "a": 0, "e": "Küçük boyutları nedeniyle plankton ve balıklar tarafından yutulur, besin zinciriyle insana kadar ulaşabilir."},
-    {"o": "KİM.11.3.3", "d": 2, "q": "Aşağıdakilerden hangisi mikroplastik kirliliğinin önemli bir kaynağıdır?", "s": ["Sentetik kumaşların yıkanması", "Pamuklu kumaşların kurutulması", "Cam şişelerin geri dönüşümü", "Kâğıdın kompost yapılması"], "a": 0, "e": "Polyester gibi sentetik kumaşlar yıkanırken çok sayıda küçük lif koparır ve atık suya karışır."},
-    {"o": "KİM.11.3.3", "d": 3, "q": "Nanoplastikleri mikroplastiklerden ayıran temel özellik nedir?", "s": ["Çok daha küçük olup hücre zarlarından geçebilmeleri", "Doğada daha hızlı çözünmeleri", "Yalnızca camdan oluşmaları", "Gözle görülebilir olmaları"], "a": 0, "e": "Nanoplastikler 1 mikrometreden küçüktür; bu boyut onların dokulara ve hücrelere girebilmesine imkân verir."},
-    {"o": "KİM.11.3.3", "d": 1, "q": "Mikroplastik oluşumunu azaltmak için bireysel olarak yapılabilecek en etkili davranış hangisidir?", "s": ["Tek kullanımlık plastik tüketimini azaltmak", "Plastik poşetleri denize atmak", "Plastikleri açıkta yakmak", "Daha çok pet şişe satın almak"], "a": 0, "e": "Plastik tüketimi azaldıkça doğada parçalanıp mikroplastiğe dönüşecek atık miktarı da azalır."}
+    {
+      "o": "KİM.11.3.3",
+      "d": 2,
+      "q": "Boyutu 5 mm'den küçük plastik parçacıklara ne ad verilir?",
+      "s": [
+        "Mikroplastik",
+        "Biyopolimer",
+        "Kompozit",
+        "Seramik"
+      ],
+      "a": 0,
+      "e": "5 mm'den küçük plastik parçacıklar mikroplastik olarak adlandırılır; deniz canlılarına ve besin zincirine karışabilir."
+    },
+    {
+      "o": "KİM.11.3.3",
+      "d": 3,
+      "q": "Mikroplastiklerin insan sağlığına ulaşmasının en olası yolu hangisidir?",
+      "s": [
+        "Besin zinciri ve içme suyu",
+        "Güneş ışığı",
+        "Ses dalgaları",
+        "Manyetik alan"
+      ],
+      "a": 0,
+      "e": "Mikroplastikler deniz ürünleri, tuz ve içme suyu yoluyla besin zincirine ve insan vücuduna ulaşabilir."
+    },
+    {
+      "o": "KİM.11.3.1",
+      "d": 3,
+      "q": "Yenilenebilir kaynaklardan, karbon salımı olmadan üretilen hidrojene ne ad verilir?",
+      "s": [
+        "Yeşil hidrojen",
+        "Gri hidrojen",
+        "Kahverengi hidrojen",
+        "Ağır hidrojen"
+      ],
+      "a": 0,
+      "e": "Yenilenebilir enerjiyle (ör. suyun elektrolizi veya atıkların fermantasyonu) üretilen hidrojen yeşil hidrojen olarak adlandırılır."
+    },
+    {
+      "o": "KİM.11.3.2",
+      "d": 3,
+      "q": "Nanoteknolojik bir ürünü seçerken eleştirel düşünen bir tüketici neye dikkat etmelidir?",
+      "s": [
+        "Ürünün faydalarının yanında sağlık ve çevre risklerine de",
+        "Yalnızca ambalajın rengine",
+        "Yalnızca fiyatın düşük olmasına",
+        "Reklamda kullanılan ünlüye"
+      ],
+      "a": 0,
+      "e": "Nanoteknolojik ürünlerin faydaları kadar uzun vadeli sağlık ve çevre etkileri de değerlendirilmelidir."
+    },
+    {
+      "o": "KİM.11.3.1",
+      "d": 2,
+      "q": "Fermantasyon sürecinde mikroorganizmalar ne yapar?",
+      "s": [
+        "Organik maddeleri oksijensiz ortamda parçalayarak enerji elde eder.",
+        "Güneş ışığından besin üretir.",
+        "Metal atıklarını eritir.",
+        "Plastikleri anında yok eder."
+      ],
+      "a": 0,
+      "e": "Fermantasyon, mikroorganizmaların oksijensiz ortamda organik maddeleri parçalamasıdır; alkol, asit ve bazı gazlar (ör. H₂, CO₂) oluşabilir."
+    },
+    {
+      "o": "KİM.11.3.1",
+      "d": 2,
+      "q": "Evsel atıklardaki organik maddelerden fermantasyonla hidrojen üretmenin çevresel faydası nedir?",
+      "s": [
+        "Atıkları değerlendirirken fosil yakıt kullanımını azaltması",
+        "Daha çok karbondioksit üretmesi",
+        "Atık miktarını artırması",
+        "Yalnızca yüksek sıcaklıkta çalışması"
+      ],
+      "a": 0,
+      "e": "Organik atıklar mikroorganizmalarla işlenerek hidrojene dönüştürülür; böylece hem atık azaltılır hem temiz enerji elde edilir."
+    },
+    {
+      "o": "KİM.11.3.1",
+      "d": 2,
+      "q": "Hidrojen yakıt olarak yandığında oluşan ürün hangisidir?",
+      "s": [
+        "Su",
+        "Karbondioksit",
+        "Karbonmonoksit",
+        "Kükürt dioksit"
+      ],
+      "a": 0,
+      "e": "Hidrojen oksijenle yandığında yalnızca su oluşur, bu yüzden karbon salımı yapmayan temiz bir yakıttır."
+    },
+    {
+      "o": "KİM.11.3.1",
+      "d": 3,
+      "q": "Fermantasyonla hidrojen üretimini incelemek için kurulan bir deneyde bağımsız değişken hangisi olabilir?",
+      "s": [
+        "Atık karışımının türü",
+        "Ölçülen hidrojen miktarı",
+        "Deneyi yapan öğrencinin adı",
+        "Deneyin yapıldığı gün"
+      ],
+      "a": 0,
+      "e": "Bağımsız değişken deneyci tarafından değiştirilen etkendir; atık türü değiştirilir, açığa çıkan hidrojen miktarı ise ölçülen bağımlı değişkendir."
+    },
+    {
+      "o": "KİM.11.3.2",
+      "d": 1,
+      "q": "Nanometre boyutu yaklaşık olarak hangisine eşittir?",
+      "s": [
+        "Metrenin milyarda biri",
+        "Metrenin binde biri",
+        "Metrenin milyonda biri",
+        "Metrenin yüzde biri"
+      ],
+      "a": 0,
+      "e": "1 nanometre 10⁻⁹ metredir; nanoteknoloji 1-100 nm aralığındaki yapılarla çalışır."
+    },
+    {
+      "o": "KİM.11.3.2",
+      "d": 2,
+      "q": "Maddeler nano boyuta indirildiğinde özelliklerinin değişmesinin temel nedeni nedir?",
+      "s": [
+        "Yüzey alanının hacme oranının çok artması",
+        "Atomlarının türünün değişmesi",
+        "Kütlelerinin artması",
+        "Kimyasal formüllerinin değişmesi"
+      ],
+      "a": 0,
+      "e": "Nano boyutta atomların büyük kısmı yüzeyde bulunur; artan yüzey alanı tepkimeye girme ve optik özellikleri değiştirir."
+    },
+    {
+      "o": "KİM.11.3.2",
+      "d": 3,
+      "q": "Gümüş nanoparçacık içeren antibakteriyel çoraplar için eleştirel bir değerlendirme hangisidir?",
+      "s": [
+        "Yıkamayla suya geçen parçacıkların çevreye etkisi de araştırılmalıdır",
+        "Nano ürünlerin hiçbir riski yoktur",
+        "Antibakteriyel her ürün sağlıklıdır",
+        "Fiyatı yüksekse güvenlidir"
+      ],
+      "a": 0,
+      "e": "Fayda yanında suya karışan nanoparçacıkların ekosisteme etkisi gibi olası zararlar da göz önüne alınmalıdır."
+    },
+    {
+      "o": "KİM.11.3.3",
+      "d": 2,
+      "q": "Mikroplastikleri, makroplastiklerden daha tehlikeli kılan özelliklerden biri hangisidir?",
+      "s": [
+        "Çok küçük oldukları için canlılar tarafından kolayca yutulabilmeleri",
+        "Gözle kolayca görülebilmeleri",
+        "Suda hızla çözünmeleri",
+        "Doğada birkaç günde yok olmaları"
+      ],
+      "a": 0,
+      "e": "Küçük boyutları nedeniyle plankton ve balıklar tarafından yutulur, besin zinciriyle insana kadar ulaşabilir."
+    },
+    {
+      "o": "KİM.11.3.3",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi mikroplastik kirliliğinin önemli bir kaynağıdır?",
+      "s": [
+        "Sentetik kumaşların yıkanması",
+        "Pamuklu kumaşların kurutulması",
+        "Cam şişelerin geri dönüşümü",
+        "Kâğıdın kompost yapılması"
+      ],
+      "a": 0,
+      "e": "Polyester gibi sentetik kumaşlar yıkanırken çok sayıda küçük lif koparır ve atık suya karışır."
+    },
+    {
+      "o": "KİM.11.3.3",
+      "d": 3,
+      "q": "Nanoplastikleri mikroplastiklerden ayıran temel özellik nedir?",
+      "s": [
+        "Çok daha küçük olup hücre zarlarından geçebilmeleri",
+        "Doğada daha hızlı çözünmeleri",
+        "Yalnızca camdan oluşmaları",
+        "Gözle görülebilir olmaları"
+      ],
+      "a": 0,
+      "e": "Nanoplastikler 1 mikrometreden küçüktür; bu boyut onların dokulara ve hücrelere girebilmesine imkân verir."
+    },
+    {
+      "o": "KİM.11.3.3",
+      "d": 1,
+      "q": "Mikroplastik oluşumunu azaltmak için bireysel olarak yapılabilecek en etkili davranış hangisidir?",
+      "s": [
+        "Tek kullanımlık plastik tüketimini azaltmak",
+        "Plastik poşetleri denize atmak",
+        "Plastikleri açıkta yakmak",
+        "Daha çok pet şişe satın almak"
+      ],
+      "a": 0,
+      "e": "Plastik tüketimi azaldıkça doğada parçalanıp mikroplastiğe dönüşecek atık miktarı da azalır."
+    },
+    {
+      "o": "KİM.11.3.1",
+      "d": 2,
+      "q": "Çözünürlüğü az olan bir tuzun doygun çözeltisinde iyon derişimleri çarpımına ne ad verilir?",
+      "s": [
+        "Çözünürlük çarpımı (K_çç)",
+        "Hız sabiti",
+        "Entalpi",
+        "Molar kütle"
+      ],
+      "a": 0,
+      "e": "K_çç yalnızca sıcaklığa bağlı bir denge sabitidir."
+    },
+    {
+      "o": "KİM.11.3.2",
+      "d": 2,
+      "q": "Bir tuzun doygun çözeltisine ortak iyon içeren başka bir tuz eklenirse tuzun çözünürlüğü nasıl değişir?",
+      "s": [
+        "Azalır.",
+        "Artar.",
+        "Değişmez.",
+        "Sonsuz olur."
+      ],
+      "a": 0,
+      "e": "Ortak iyon etkisi Le Chatelier ilkesine göre dengeyi katı yönüne kaydırır ve çözünürlüğü azaltır."
+    },
+    {
+      "o": "KİM.11.3.3",
+      "d": 2,
+      "q": "Katıların sudaki çözünürlüğü endotermik ise sıcaklık artırıldığında çözünürlük nasıl değişir?",
+      "s": [
+        "Artar.",
+        "Azalır.",
+        "Değişmez.",
+        "Sıfır olur."
+      ],
+      "a": 0,
+      "e": "Endotermik çözünen katılar sıcaklık arttıkça daha çok çözünür."
+    },
+    {
+      "o": "KİM.11.3.2",
+      "d": 3,
+      "q": "Gazların sudaki çözünürlüğü sıcaklık ve basınçla nasıl değişir?",
+      "s": [
+        "Basınç arttıkça artar, sıcaklık arttıkça azalır.",
+        "Sıcaklık arttıkça artar.",
+        "Basınç arttıkça azalır.",
+        "İkisine de bağlı değildir."
+      ],
+      "a": 0,
+      "e": "Gazlı içeceklerin soğuk ve kapalı şişede tutulma nedeni düşük sıcaklık ve yüksek basınçta gazın daha çok çözünmesidir."
+    },
+    {
+      "o": "KİM.11.3.1",
+      "d": 2,
+      "q": "Hangi tepkime hızı etkeni birim zamandaki etkin çarpışma sayısını ARTIRIR?",
+      "s": [
+        "Sıcaklığı ve derişimi artırmak",
+        "Sıcaklığı düşürmek",
+        "İnhibitör eklemek",
+        "Temas yüzeyini küçültmek"
+      ],
+      "a": 0,
+      "e": "Sıcaklık ve derişim artışı taneciklerin çarpışma sıklığını ve enerjisini yükseltir."
+    }
   ],
   "lise-12-kimya-t1": [
-    {"o": "KİM.12.1.1", "d": 2, "q": "Zn + Cu²⁺ → Zn²⁺ + Cu tepkimesinde yükseltgenen tür hangisidir?", "s": ["Zn", "Cu²⁺", "Zn²⁺", "Cu"], "a": 0, "e": "Zn elektron vererek Zn²⁺'ya dönüşür; elektron veren tür yükseltgenir. Cu²⁺ ise elektron alarak indirgenir."},
-    {"o": "KİM.12.1.3", "d": 2, "q": "Galvanik hücrede yükseltgenmenin gerçekleştiği elektrot hangisidir?", "s": ["Anot", "Katot", "Tuz köprüsü", "Voltmetre"], "a": 0, "e": "Galvanik hücrede anotta yükseltgenme, katotta indirgenme olur. Elektronlar dış devrede anottan katoda akar."},
-    {"o": "KİM.12.1.9", "d": 2, "q": "Demirin paslanmasını önlemek için uygulanan yöntemlerden biri hangisidir?", "s": ["Yüzeyini boyamak veya çinkoyla kaplamak (galvanizleme)", "Sürekli ıslak tutmak", "Tuzlu suya batırmak", "Asitle silmek"], "a": 0, "e": "Boya veya çinko kaplama demirin oksijen ve nemle temasını keser; çinko ayrıca kendisi yükseltgenerek demiri korur."},
-    {"o": "KİM.12.1.4", "d": 3, "q": "Zn²⁺/Zn için E° = −0,76 V, Cu²⁺/Cu için E° = +0,34 V ise Zn-Cu pilinin standart hücre potansiyeli kaç V'tur?", "s": ["1,10", "0,42", "−1,10", "−0,42"], "a": 0, "e": "E°hücre = E°katot − E°anot = 0,34 − (−0,76) = 1,10 V."},
-    {"o": "KİM.12.1.6", "d": 3, "q": "Elektroliz için hangisi doğrudur?", "s": ["Dışarıdan verilen elektrik enerjisiyle istemsiz bir redoks tepkimesi gerçekleştirilir.", "Kendiliğinden elektrik enerjisi üretilir.", "Redoks tepkimesi olmaz.", "Katotta yükseltgenme olur."], "a": 0, "e": "Elektrolitik hücrede elektrik enerjisi kimyasal enerjiye dönüştürülür ve kendiliğinden yürümeyen tepkimeler gerçekleştirilir."},
-    {"o": "KİM.12.1.1", "d": 1, "q": "Elektron veren türün değerliğinde nasıl bir değişim olur ve bu olaya ne ad verilir?", "s": ["Değerliği artar, yükseltgenme", "Değerliği azalır, yükseltgenme", "Değerliği artar, indirgenme", "Değerliği azalır, indirgenme"], "a": 0, "e": "Elektron kaybeden türün yükseltgenme basamağı artar; bu olay yükseltgenmedir."},
-    {"o": "KİM.12.1.1", "d": 2, "q": "Fe₂O₃ + 3CO → 2Fe + 3CO₂ tepkimesinde indirgenen element hangisidir?", "s": ["Demir", "Karbon", "Oksijen", "Hem demir hem karbon"], "a": 0, "e": "Demirin yükseltgenme basamağı +3'ten 0'a düşer, yani elektron alarak indirgenir; karbon ise +2'den +4'e yükseltgenir."},
-    {"o": "KİM.12.1.2", "d": 2, "q": "Bakır sülfat çözeltisine çinko levha daldırıldığında levha üzerinde bakır birikiyor. Buna göre hangisi doğrudur?", "s": ["Çinko, bakırdan daha aktiftir", "Bakır, çinkodan daha aktiftir", "İki metal eşit aktiftir", "Çinko indirgenmiştir"], "a": 0, "e": "Çinko elektron vererek Cu²⁺ iyonlarını indirger; elektron verme eğilimi daha yüksek olan çinko daha aktiftir."},
-    {"o": "KİM.12.1.3", "d": 2, "q": "Galvanik hücrede tuz köprüsünün görevi nedir?", "s": ["Çözeltilerin elektriksel nötrlüğünü koruyarak devreyi tamamlamak", "Elektronların çözeltiler arasında taşınmasını sağlamak", "Elektrotları birbirine lehimlemek", "Tepkimeyi durdurmak"], "a": 0, "e": "Tuz köprüsündeki iyonlar çözeltilere geçerek yük birikmesini önler; elektronlar ise dış devredeki telden akar."},
-    {"o": "KİM.12.1.3", "d": 2, "q": "Galvanik hücrede elektronların akış yönü hangisidir?", "s": ["Dış devrede anottan katoda", "Dış devrede katottan anoda", "Tuz köprüsünde anottan katoda", "Elektronlar hiç hareket etmez"], "a": 0, "e": "Yükseltgenmenin olduğu anotta açığa çıkan elektronlar dış devre üzerinden katoda gider."},
-    {"o": "KİM.12.1.4", "d": 3, "q": "Ag⁺/Ag için E° = +0,80 V ve Cu²⁺/Cu için E° = +0,34 V ise Cu-Ag pilinin standart hücre potansiyeli kaç volttur?", "s": ["0,46", "1,14", "−0,46", "0,80"], "a": 0, "e": "E°hücre = E°katot − E°anot = 0,80 − 0,34 = 0,46 V. İndirgenme potansiyeli büyük olan gümüş katottur."},
-    {"o": "KİM.12.1.5", "d": 3, "q": "Zn-Cu pilinde katot kabındaki Cu²⁺ derişimi artırılırsa pil potansiyeli nasıl değişir?", "s": ["Artar", "Azalır", "Sıfır olur", "Değişmez"], "a": 0, "e": "Ürünlere değil girenlere ait iyon derişimi artınca tepkime ileri yönde daha istekli olur ve Nernst eşitliğine göre potansiyel artar."},
-    {"o": "KİM.12.1.6", "d": 2, "q": "Erimiş NaCl'nin elektrolizinde katotta hangi madde oluşur?", "s": ["Sodyum metali", "Klor gazı", "Hidrojen gazı", "Oksijen gazı"], "a": 0, "e": "Katotta indirgenme olur; Na⁺ iyonları elektron alarak sodyum metaline dönüşür. Klor gazı anotta oluşur."},
-    {"o": "KİM.12.1.7", "d": 3, "q": "Cu²⁺ içeren bir çözeltiden 2 mol elektron geçirildiğinde katotta kaç mol bakır birikir?", "s": ["1", "2", "0,5", "4"], "a": 0, "e": "Cu²⁺ + 2e⁻ → Cu tepkimesine göre her mol bakır için 2 mol elektron gerekir; 2 mol elektronla 1 mol bakır birikir."},
-    {"o": "KİM.12.1.8", "d": 2, "q": "Bir anahtarı bakırla kaplamak için yapılan elektroliz düzeneğinde anahtar hangi elektrot olarak bağlanmalıdır?", "s": ["Katot", "Anot", "Tuz köprüsü", "Bağlanmasına gerek yoktur"], "a": 0, "e": "Kaplanacak cisim katot yapılır; çözeltideki Cu²⁺ iyonları katotta indirgenerek cismin yüzeyinde birikir."}
+    {
+      "o": "KİM.12.1.1",
+      "d": 2,
+      "q": "Zn + Cu²⁺ → Zn²⁺ + Cu tepkimesinde yükseltgenen tür hangisidir?",
+      "s": [
+        "Zn",
+        "Cu²⁺",
+        "Zn²⁺",
+        "Cu"
+      ],
+      "a": 0,
+      "e": "Zn elektron vererek Zn²⁺'ya dönüşür; elektron veren tür yükseltgenir. Cu²⁺ ise elektron alarak indirgenir."
+    },
+    {
+      "o": "KİM.12.1.3",
+      "d": 2,
+      "q": "Galvanik hücrede yükseltgenmenin gerçekleştiği elektrot hangisidir?",
+      "s": [
+        "Anot",
+        "Katot",
+        "Tuz köprüsü",
+        "Voltmetre"
+      ],
+      "a": 0,
+      "e": "Galvanik hücrede anotta yükseltgenme, katotta indirgenme olur. Elektronlar dış devrede anottan katoda akar."
+    },
+    {
+      "o": "KİM.12.1.9",
+      "d": 2,
+      "q": "Demirin paslanmasını önlemek için uygulanan yöntemlerden biri hangisidir?",
+      "s": [
+        "Yüzeyini boyamak veya çinkoyla kaplamak (galvanizleme)",
+        "Sürekli ıslak tutmak",
+        "Tuzlu suya batırmak",
+        "Asitle silmek"
+      ],
+      "a": 0,
+      "e": "Boya veya çinko kaplama demirin oksijen ve nemle temasını keser; çinko ayrıca kendisi yükseltgenerek demiri korur."
+    },
+    {
+      "o": "KİM.12.1.4",
+      "d": 3,
+      "q": "Zn²⁺/Zn için E° = −0,76 V, Cu²⁺/Cu için E° = +0,34 V ise Zn-Cu pilinin standart hücre potansiyeli kaç V'tur?",
+      "s": [
+        "1,10",
+        "0,42",
+        "−1,10",
+        "−0,42"
+      ],
+      "a": 0,
+      "e": "E°hücre = E°katot − E°anot = 0,34 − (−0,76) = 1,10 V."
+    },
+    {
+      "o": "KİM.12.1.6",
+      "d": 3,
+      "q": "Elektroliz için hangisi doğrudur?",
+      "s": [
+        "Dışarıdan verilen elektrik enerjisiyle istemsiz bir redoks tepkimesi gerçekleştirilir.",
+        "Kendiliğinden elektrik enerjisi üretilir.",
+        "Redoks tepkimesi olmaz.",
+        "Katotta yükseltgenme olur."
+      ],
+      "a": 0,
+      "e": "Elektrolitik hücrede elektrik enerjisi kimyasal enerjiye dönüştürülür ve kendiliğinden yürümeyen tepkimeler gerçekleştirilir."
+    },
+    {
+      "o": "KİM.12.1.1",
+      "d": 1,
+      "q": "Elektron veren türün değerliğinde nasıl bir değişim olur ve bu olaya ne ad verilir?",
+      "s": [
+        "Değerliği artar, yükseltgenme",
+        "Değerliği azalır, yükseltgenme",
+        "Değerliği artar, indirgenme",
+        "Değerliği azalır, indirgenme"
+      ],
+      "a": 0,
+      "e": "Elektron kaybeden türün yükseltgenme basamağı artar; bu olay yükseltgenmedir."
+    },
+    {
+      "o": "KİM.12.1.1",
+      "d": 2,
+      "q": "Fe₂O₃ + 3CO → 2Fe + 3CO₂ tepkimesinde indirgenen element hangisidir?",
+      "s": [
+        "Demir",
+        "Karbon",
+        "Oksijen",
+        "Hem demir hem karbon"
+      ],
+      "a": 0,
+      "e": "Demirin yükseltgenme basamağı +3'ten 0'a düşer, yani elektron alarak indirgenir; karbon ise +2'den +4'e yükseltgenir."
+    },
+    {
+      "o": "KİM.12.1.2",
+      "d": 2,
+      "q": "Bakır sülfat çözeltisine çinko levha daldırıldığında levha üzerinde bakır birikiyor. Buna göre hangisi doğrudur?",
+      "s": [
+        "Çinko, bakırdan daha aktiftir",
+        "Bakır, çinkodan daha aktiftir",
+        "İki metal eşit aktiftir",
+        "Çinko indirgenmiştir"
+      ],
+      "a": 0,
+      "e": "Çinko elektron vererek Cu²⁺ iyonlarını indirger; elektron verme eğilimi daha yüksek olan çinko daha aktiftir."
+    },
+    {
+      "o": "KİM.12.1.3",
+      "d": 2,
+      "q": "Galvanik hücrede tuz köprüsünün görevi nedir?",
+      "s": [
+        "Çözeltilerin elektriksel nötrlüğünü koruyarak devreyi tamamlamak",
+        "Elektronların çözeltiler arasında taşınmasını sağlamak",
+        "Elektrotları birbirine lehimlemek",
+        "Tepkimeyi durdurmak"
+      ],
+      "a": 0,
+      "e": "Tuz köprüsündeki iyonlar çözeltilere geçerek yük birikmesini önler; elektronlar ise dış devredeki telden akar."
+    },
+    {
+      "o": "KİM.12.1.3",
+      "d": 2,
+      "q": "Galvanik hücrede elektronların akış yönü hangisidir?",
+      "s": [
+        "Dış devrede anottan katoda",
+        "Dış devrede katottan anoda",
+        "Tuz köprüsünde anottan katoda",
+        "Elektronlar hiç hareket etmez"
+      ],
+      "a": 0,
+      "e": "Yükseltgenmenin olduğu anotta açığa çıkan elektronlar dış devre üzerinden katoda gider."
+    },
+    {
+      "o": "KİM.12.1.4",
+      "d": 3,
+      "q": "Ag⁺/Ag için E° = +0,80 V ve Cu²⁺/Cu için E° = +0,34 V ise Cu-Ag pilinin standart hücre potansiyeli kaç volttur?",
+      "s": [
+        "0,46",
+        "1,14",
+        "−0,46",
+        "0,80"
+      ],
+      "a": 0,
+      "e": "E°hücre = E°katot − E°anot = 0,80 − 0,34 = 0,46 V. İndirgenme potansiyeli büyük olan gümüş katottur."
+    },
+    {
+      "o": "KİM.12.1.5",
+      "d": 3,
+      "q": "Zn-Cu pilinde katot kabındaki Cu²⁺ derişimi artırılırsa pil potansiyeli nasıl değişir?",
+      "s": [
+        "Artar",
+        "Azalır",
+        "Sıfır olur",
+        "Değişmez"
+      ],
+      "a": 0,
+      "e": "Ürünlere değil girenlere ait iyon derişimi artınca tepkime ileri yönde daha istekli olur ve Nernst eşitliğine göre potansiyel artar."
+    },
+    {
+      "o": "KİM.12.1.6",
+      "d": 2,
+      "q": "Erimiş NaCl'nin elektrolizinde katotta hangi madde oluşur?",
+      "s": [
+        "Sodyum metali",
+        "Klor gazı",
+        "Hidrojen gazı",
+        "Oksijen gazı"
+      ],
+      "a": 0,
+      "e": "Katotta indirgenme olur; Na⁺ iyonları elektron alarak sodyum metaline dönüşür. Klor gazı anotta oluşur."
+    },
+    {
+      "o": "KİM.12.1.7",
+      "d": 3,
+      "q": "Cu²⁺ içeren bir çözeltiden 2 mol elektron geçirildiğinde katotta kaç mol bakır birikir?",
+      "s": [
+        "1",
+        "2",
+        "0,5",
+        "4"
+      ],
+      "a": 0,
+      "e": "Cu²⁺ + 2e⁻ → Cu tepkimesine göre her mol bakır için 2 mol elektron gerekir; 2 mol elektronla 1 mol bakır birikir."
+    },
+    {
+      "o": "KİM.12.1.8",
+      "d": 2,
+      "q": "Bir anahtarı bakırla kaplamak için yapılan elektroliz düzeneğinde anahtar hangi elektrot olarak bağlanmalıdır?",
+      "s": [
+        "Katot",
+        "Anot",
+        "Tuz köprüsü",
+        "Bağlanmasına gerek yoktur"
+      ],
+      "a": 0,
+      "e": "Kaplanacak cisim katot yapılır; çözeltideki Cu²⁺ iyonları katotta indirgenerek cismin yüzeyinde birikir."
+    },
+    {
+      "o": "KİM.12.1.1",
+      "d": 2,
+      "q": "Bir elektrokimyasal (galvanik) pilde yükseltgenmenin gerçekleştiği elektrot hangisidir?",
+      "s": [
+        "Anot",
+        "Katot",
+        "Tuz köprüsü",
+        "Voltmetre"
+      ],
+      "a": 0,
+      "e": "Hem galvanik pillerde hem elektrolizde yükseltgenme her zaman anotta, indirgenme katotta olur."
+    },
+    {
+      "o": "KİM.12.1.2",
+      "d": 2,
+      "q": "Galvanik pilde elektronların dış devredeki akış yönü nasıldır?",
+      "s": [
+        "Anottan katoda doğru",
+        "Katottan anoda doğru",
+        "Tuz köprüsünden geçerek",
+        "Rastgele"
+      ],
+      "a": 0,
+      "e": "Anotta açığa çıkan elektronlar dış iletken tel üzerinden katoda akar."
+    },
+    {
+      "o": "KİM.12.1.3",
+      "d": 3,
+      "q": "Galvanik pilde tuz köprüsünün temel görevi nedir?",
+      "s": [
+        "Yarı hücrelerdeki yük denkliğini sağlamak",
+        "Elektron iletmek",
+        "Sıcaklığı artırmak",
+        "Elektrot kütlesini artırmak"
+      ],
+      "a": 0,
+      "e": "Tuz köprüsündeki anyonlar anoda, katyonlar katoda geçerek yük dengesini korur."
+    },
+    {
+      "o": "KİM.12.1.4",
+      "d": 2,
+      "q": "Elektrik enerjisini kimyasal enerjiye dönüştürerek istemsiz tepkimeleri gerçekleştirme işlemine ne denir?",
+      "s": [
+        "Elektroliz",
+        "Yanma",
+        "Nötralleşme",
+        "Fermantasyon"
+      ],
+      "a": 0,
+      "e": "Elektrolizde dış güç kaynağı kullanılarak bileşikler elementlerine ayrıştırılır."
+    },
+    {
+      "o": "KİM.12.1.1",
+      "d": 3,
+      "q": "Bir redoks tepkimesinde elektron alan madde için hangisi doğrudur?",
+      "s": [
+        "İndirgenir ve yükseltgen (oksitleyici) maddedir.",
+        "Yükseltgenir.",
+        "Yükseltgenme basamağı artar.",
+        "Tepkimeye girmez."
+      ],
+      "a": 0,
+      "e": "Elektron alan madde indirgenir; karşısındakini yükselttiği için yükseltgen özellik gösterir."
+    }
   ],
   "lise-12-kimya-t2": [
-    {"o": "KİM.12.2.5", "d": 2, "q": "Genel formülü CₙH₂ₙ₊₂ olan hidrokarbonlar hangi sınıftadır?", "s": ["Alkanlar", "Alkenler", "Alkinler", "Aromatikler"], "a": 0, "e": "Alkanlar yalnızca tekli bağ içeren doymuş hidrokarbonlardır; genel formülleri CₙH₂ₙ₊₂'dir (ör. CH₄, C₂H₆)."},
-    {"o": "KİM.12.2.1", "d": 2, "q": "Bir üçlü bağda kaç sigma (σ) ve kaç pi (π) bağı bulunur?", "s": ["1 σ, 2 π", "3 σ", "2 σ, 1 π", "3 π"], "a": 0, "e": "İki atom arasındaki ilk bağ her zaman sigmadır; ikinci ve üçüncü bağlar pidir. Üçlü bağ = 1 σ + 2 π."},
-    {"o": "KİM.12.2.3", "d": 3, "q": "CH₄ molekülünün geometrisi hangisidir?", "s": ["Düzgün dörtyüzlü (tetrahedral)", "Doğrusal", "Düzlem üçgen", "Kırık doğru (açısal)"], "a": 0, "e": "Karbon sp³ hibritleşmesi yapar ve dört H atomu 109,5° bağ açısıyla düzgün dörtyüzlü geometri oluşturur."},
-    {"o": "KİM.12.2.9", "d": 2, "q": "Etanol (C₂H₅OH) hangi fonksiyonel gruba sahiptir?", "s": ["Hidroksil (−OH), alkol", "Karboksil (−COOH)", "Karbonil (C=O), keton", "Amino (−NH₂)"], "a": 0, "e": "Etanol, karbon zincirine bağlı −OH grubu taşıdığı için bir alkoldür."},
-    {"o": "KİM.12.2.12", "d": 3, "q": "Karbon temelli yakıtların eksik yanması sonucu oluşan zehirli gaz hangisidir?", "s": ["Karbon monoksit (CO)", "Karbon dioksit (CO₂)", "Oksijen (O₂)", "Su buharı (H₂O)"], "a": 0, "e": "Yeterli oksijen olmadığında yanma eksik gerçekleşir ve renksiz, kokusuz ve çok zehirli CO gazı oluşur."},
-    {"o": "KİM.12.2.1", "d": 2, "q": "Etilen (C₂H₄) molekülünde toplam kaç sigma ve kaç pi bağı vardır?", "s": ["5 sigma, 1 pi", "4 sigma, 2 pi", "6 sigma, 0 pi", "5 sigma, 2 pi"], "a": 0, "e": "Dört C–H bağı ve C=C ikili bağındaki bir bağ sigmadır (5 sigma); ikili bağın diğer bağı pi bağıdır."},
-    {"o": "KİM.12.2.2", "d": 2, "q": "Metan molekülünde karbon atomunun hibritleşme türü hangisidir?", "s": ["sp³", "sp²", "sp", "Hibritleşme yoktur"], "a": 0, "e": "Karbon dört eşdeğer bağ yaptığı için bir s ve üç p orbitali karışarak dört sp³ orbitali oluşturur."},
-    {"o": "KİM.12.2.2", "d": 3, "q": "Asetilen (C₂H₂) molekülündeki karbon atomlarının hibritleşmesi ve bağ açısı hangisidir?", "s": ["sp, 180°", "sp², 120°", "sp³, 109,5°", "sp², 180°"], "a": 0, "e": "Üçlü bağ yapan karbonlar sp hibritleşmesi yapar ve molekül 180° açıyla doğrusal olur."},
-    {"o": "KİM.12.2.3", "d": 2, "q": "Su molekülünün geometrisi hangisidir?", "s": ["Kırık doğru (açısal)", "Doğrusal", "Düzgün dört yüzlü", "Üçgen düzlem"], "a": 0, "e": "Oksijendeki iki ortaklanmamış elektron çifti bağları iter; bu yüzden su molekülü yaklaşık 104,5° açıyla kırık doğrudur."},
-    {"o": "KİM.12.2.4", "d": 2, "q": "Etanolün kapalı (molekül) formülü hangisidir?", "s": ["C₂H₆O", "CH₃OH", "C₂H₄O₂", "C₃H₈O"], "a": 0, "e": "Etanolün açık formülü CH₃–CH₂–OH'dir; atomlar sayılınca 2 C, 6 H ve 1 O bulunur."},
-    {"o": "KİM.12.2.6", "d": 3, "q": "CH₃–CH(CH₃)–CH₂–CH₃ bileşiğinin sistematik adı hangisidir?", "s": ["2-metilbütan", "3-metilbütan", "Pentan", "2-etilpropan"], "a": 0, "e": "En uzun zincir 4 karbonludur (bütan); metil dalı en küçük numarayı alacak şekilde 2. karbondadır."},
-    {"o": "KİM.12.2.7", "d": 3, "q": "Bütan ile 2-metilpropan arasındaki ilişki hangisidir?", "s": ["Yapı (zincir) izomeridir", "Aynı bileşiktir", "Geometrik izomerdir", "Homolog sıranın ardışık üyeleridir"], "a": 0, "e": "İkisinin de formülü C₄H₁₀'dur ancak karbon zinciri farklı dizildiği için yapı izomeridir."},
-    {"o": "KİM.12.2.8", "d": 2, "q": "Alkanlarda karbon sayısı arttıkça kaynama noktası nasıl değişir?", "s": ["Artar", "Azalır", "Değişmez", "Önce azalır sonra artar"], "a": 0, "e": "Molekül büyüdükçe London kuvvetleri güçlenir ve molekülleri ayırmak için daha çok enerji gerekir."},
-    {"o": "KİM.12.2.10", "d": 2, "q": "CH₃–CO–CH₃ formüllü bileşik hangi sınıftadır ve yaygın adı nedir?", "s": ["Keton, aseton", "Aldehit, asetaldehit", "Ester, etil asetat", "Karboksilik asit, asetik asit"], "a": 0, "e": "Karbonil grubu iki karbon arasında bulunduğu için bileşik ketondur; propanon yaygın olarak aseton diye bilinir."},
-    {"o": "KİM.12.2.11", "d": 3, "q": "Etanol (C₂H₅OH) ile dimetil eter (CH₃–O–CH₃) arasındaki ilişki hangisidir?", "s": ["Fonksiyonel grup izomeridir", "Aynı bileşiğin iki adıdır", "Zincir izomeridir", "Homologdur"], "a": 0, "e": "İkisinin de formülü C₂H₆O'dur ama biri alkol, diğeri eter fonksiyonel grubuna sahiptir."}
+    {
+      "o": "KİM.12.2.5",
+      "d": 2,
+      "q": "Genel formülü CₙH₂ₙ₊₂ olan hidrokarbonlar hangi sınıftadır?",
+      "s": [
+        "Alkanlar",
+        "Alkenler",
+        "Alkinler",
+        "Aromatikler"
+      ],
+      "a": 0,
+      "e": "Alkanlar yalnızca tekli bağ içeren doymuş hidrokarbonlardır; genel formülleri CₙH₂ₙ₊₂'dir (ör. CH₄, C₂H₆)."
+    },
+    {
+      "o": "KİM.12.2.1",
+      "d": 2,
+      "q": "Bir üçlü bağda kaç sigma (σ) ve kaç pi (π) bağı bulunur?",
+      "s": [
+        "1 σ, 2 π",
+        "3 σ",
+        "2 σ, 1 π",
+        "3 π"
+      ],
+      "a": 0,
+      "e": "İki atom arasındaki ilk bağ her zaman sigmadır; ikinci ve üçüncü bağlar pidir. Üçlü bağ = 1 σ + 2 π."
+    },
+    {
+      "o": "KİM.12.2.3",
+      "d": 3,
+      "q": "CH₄ molekülünün geometrisi hangisidir?",
+      "s": [
+        "Düzgün dörtyüzlü (tetrahedral)",
+        "Doğrusal",
+        "Düzlem üçgen",
+        "Kırık doğru (açısal)"
+      ],
+      "a": 0,
+      "e": "Karbon sp³ hibritleşmesi yapar ve dört H atomu 109,5° bağ açısıyla düzgün dörtyüzlü geometri oluşturur."
+    },
+    {
+      "o": "KİM.12.2.9",
+      "d": 2,
+      "q": "Etanol (C₂H₅OH) hangi fonksiyonel gruba sahiptir?",
+      "s": [
+        "Hidroksil (−OH), alkol",
+        "Karboksil (−COOH)",
+        "Karbonil (C=O), keton",
+        "Amino (−NH₂)"
+      ],
+      "a": 0,
+      "e": "Etanol, karbon zincirine bağlı −OH grubu taşıdığı için bir alkoldür."
+    },
+    {
+      "o": "KİM.12.2.12",
+      "d": 3,
+      "q": "Karbon temelli yakıtların eksik yanması sonucu oluşan zehirli gaz hangisidir?",
+      "s": [
+        "Karbon monoksit (CO)",
+        "Karbon dioksit (CO₂)",
+        "Oksijen (O₂)",
+        "Su buharı (H₂O)"
+      ],
+      "a": 0,
+      "e": "Yeterli oksijen olmadığında yanma eksik gerçekleşir ve renksiz, kokusuz ve çok zehirli CO gazı oluşur."
+    },
+    {
+      "o": "KİM.12.2.1",
+      "d": 2,
+      "q": "Etilen (C₂H₄) molekülünde toplam kaç sigma ve kaç pi bağı vardır?",
+      "s": [
+        "5 sigma, 1 pi",
+        "4 sigma, 2 pi",
+        "6 sigma, 0 pi",
+        "5 sigma, 2 pi"
+      ],
+      "a": 0,
+      "e": "Dört C–H bağı ve C=C ikili bağındaki bir bağ sigmadır (5 sigma); ikili bağın diğer bağı pi bağıdır."
+    },
+    {
+      "o": "KİM.12.2.2",
+      "d": 2,
+      "q": "Metan molekülünde karbon atomunun hibritleşme türü hangisidir?",
+      "s": [
+        "sp³",
+        "sp²",
+        "sp",
+        "Hibritleşme yoktur"
+      ],
+      "a": 0,
+      "e": "Karbon dört eşdeğer bağ yaptığı için bir s ve üç p orbitali karışarak dört sp³ orbitali oluşturur."
+    },
+    {
+      "o": "KİM.12.2.2",
+      "d": 3,
+      "q": "Asetilen (C₂H₂) molekülündeki karbon atomlarının hibritleşmesi ve bağ açısı hangisidir?",
+      "s": [
+        "sp, 180°",
+        "sp², 120°",
+        "sp³, 109,5°",
+        "sp², 180°"
+      ],
+      "a": 0,
+      "e": "Üçlü bağ yapan karbonlar sp hibritleşmesi yapar ve molekül 180° açıyla doğrusal olur."
+    },
+    {
+      "o": "KİM.12.2.3",
+      "d": 2,
+      "q": "Su molekülünün geometrisi hangisidir?",
+      "s": [
+        "Kırık doğru (açısal)",
+        "Doğrusal",
+        "Düzgün dört yüzlü",
+        "Üçgen düzlem"
+      ],
+      "a": 0,
+      "e": "Oksijendeki iki ortaklanmamış elektron çifti bağları iter; bu yüzden su molekülü yaklaşık 104,5° açıyla kırık doğrudur."
+    },
+    {
+      "o": "KİM.12.2.4",
+      "d": 2,
+      "q": "Etanolün kapalı (molekül) formülü hangisidir?",
+      "s": [
+        "C₂H₆O",
+        "CH₃OH",
+        "C₂H₄O₂",
+        "C₃H₈O"
+      ],
+      "a": 0,
+      "e": "Etanolün açık formülü CH₃–CH₂–OH'dir; atomlar sayılınca 2 C, 6 H ve 1 O bulunur."
+    },
+    {
+      "o": "KİM.12.2.6",
+      "d": 3,
+      "q": "CH₃–CH(CH₃)–CH₂–CH₃ bileşiğinin sistematik adı hangisidir?",
+      "s": [
+        "2-metilbütan",
+        "3-metilbütan",
+        "Pentan",
+        "2-etilpropan"
+      ],
+      "a": 0,
+      "e": "En uzun zincir 4 karbonludur (bütan); metil dalı en küçük numarayı alacak şekilde 2. karbondadır."
+    },
+    {
+      "o": "KİM.12.2.7",
+      "d": 3,
+      "q": "Bütan ile 2-metilpropan arasındaki ilişki hangisidir?",
+      "s": [
+        "Yapı (zincir) izomeridir",
+        "Aynı bileşiktir",
+        "Geometrik izomerdir",
+        "Homolog sıranın ardışık üyeleridir"
+      ],
+      "a": 0,
+      "e": "İkisinin de formülü C₄H₁₀'dur ancak karbon zinciri farklı dizildiği için yapı izomeridir."
+    },
+    {
+      "o": "KİM.12.2.8",
+      "d": 2,
+      "q": "Alkanlarda karbon sayısı arttıkça kaynama noktası nasıl değişir?",
+      "s": [
+        "Artar",
+        "Azalır",
+        "Değişmez",
+        "Önce azalır sonra artar"
+      ],
+      "a": 0,
+      "e": "Molekül büyüdükçe London kuvvetleri güçlenir ve molekülleri ayırmak için daha çok enerji gerekir."
+    },
+    {
+      "o": "KİM.12.2.10",
+      "d": 2,
+      "q": "CH₃–CO–CH₃ formüllü bileşik hangi sınıftadır ve yaygın adı nedir?",
+      "s": [
+        "Keton, aseton",
+        "Aldehit, asetaldehit",
+        "Ester, etil asetat",
+        "Karboksilik asit, asetik asit"
+      ],
+      "a": 0,
+      "e": "Karbonil grubu iki karbon arasında bulunduğu için bileşik ketondur; propanon yaygın olarak aseton diye bilinir."
+    },
+    {
+      "o": "KİM.12.2.11",
+      "d": 3,
+      "q": "Etanol (C₂H₅OH) ile dimetil eter (CH₃–O–CH₃) arasındaki ilişki hangisidir?",
+      "s": [
+        "Fonksiyonel grup izomeridir",
+        "Aynı bileşiğin iki adıdır",
+        "Zincir izomeridir",
+        "Homologdur"
+      ],
+      "a": 0,
+      "e": "İkisinin de formülü C₂H₆O'dur ama biri alkol, diğeri eter fonksiyonel grubuna sahiptir."
+    },
+    {
+      "o": "KİM.12.2.1",
+      "d": 2,
+      "q": "Alkanların genel formülü aşağıdakilerden hangisidir?",
+      "s": [
+        "CₙH₂ₙ₊₂",
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₋₂",
+        "CₙHₙ"
+      ],
+      "a": 0,
+      "e": "Doymuş hidrokarbon olan düz zincirli alkanların genel formülü CₙH₂ₙ₊₂'dir."
+    },
+    {
+      "o": "KİM.12.2.2",
+      "d": 2,
+      "q": "CH₄ (metan) molekülündeki karbon atomunun hibritleşme türü nedir?",
+      "s": [
+        "sp³",
+        "sp²",
+        "sp",
+        "d²sp³"
+      ],
+      "a": 0,
+      "e": "4 tekli (sigma) bağ yapan karbon atomu sp³ hibritleşmesi yapar."
+    },
+    {
+      "o": "KİM.12.2.3",
+      "d": 2,
+      "q": "Yapısında en az bir karbon-karbon çift bağı (C=C) bulunduran hidrokarbon sınıfı hangisidir?",
+      "s": [
+        "Alkenler",
+        "Alkanlar",
+        "Alkinler",
+        "Eterler"
+      ],
+      "a": 0,
+      "e": "Alkenler C=C çift bağı, alkinler C≡C üçlü bağı içerir."
+    },
+    {
+      "o": "KİM.12.2.4",
+      "d": 3,
+      "q": "Kapalı formülleri aynı, açık (yapısal) formülleri farklı olan organik bileşiklere ne ad verilir?",
+      "s": [
+        "İzomer",
+        "İzotop",
+        "Polimer",
+        "Monomer"
+      ],
+      "a": 0,
+      "e": "Örneğin bütan ve izobütan (C₄H₁₀) yapı izomeridir."
+    },
+    {
+      "o": "KİM.12.2.3",
+      "d": 2,
+      "q": "Yapısında −COOH (karboksil) fonksiyonel grubu bulunduran organik bileşik sınıfı hangisidir?",
+      "s": [
+        "Karboksilik asitler",
+        "Alkoller",
+        "Aldehitler",
+        "Ketonlar"
+      ],
+      "a": 0,
+      "e": "−OH alkol, −CHO aldehit, −COOH ise karboksilik asit fonksiyonel grubudur."
+    }
   ],
   "lise-12-kimya-t3": [
-    {"o": "KİM.12.3.1", "d": 2, "q": "Boyaya duyarlı güneş pillerinde boyanın görevi nedir?", "s": ["Güneş ışığını soğurup elektron uyarılmasını sağlamak", "Pili soğutmak", "Pilin rengini güzelleştirmek", "Elektrik akımını engellemek"], "a": 0, "e": "Boya molekülleri ışığı soğurur; uyarılan elektronlar yarı iletkene aktarılarak elektrik akımı oluşturur."},
-    {"o": "KİM.12.3.2", "d": 2, "q": "Biyobozunur polimerlerin geleneksel plastiklere göre en önemli avantajı nedir?", "s": ["Doğada mikroorganizmalarca parçalanabilmeleri", "Hiç parçalanmamaları", "Petrolden üretilmek zorunda olmaları", "Daha zehirli olmaları"], "a": 0, "e": "Biyobozunur polimerler (ör. nişasta veya PLA bazlı) doğada parçalanarak atık birikimini azaltır."},
-    {"o": "KİM.12.3.2", "d": 3, "q": "Mısır nişastasından elde edilen ve biyobozunur ambalajlarda kullanılan polimer hangisidir?", "s": ["Polilaktik asit (PLA)", "Polivinil klorür (PVC)", "Polistiren (PS)", "Politetrafloroetilen (Teflon)"], "a": 0, "e": "PLA, mısır veya şeker kamışı gibi yenilenebilir kaynaklardan elde edilen biyobozunur bir polimerdir."},
-    {"o": "KİM.12.3.3", "d": 3, "q": "Yapay zekâ uygulamalarının sürdürülebilirlik açısından eleştirilen yönü hangisidir?", "s": ["Veri merkezlerinin yüksek enerji ve su tüketimi", "Hiç enerji harcamamaları", "Kâğıt kullanımını artırmaları", "Toprağı kirletmeleri"], "a": 0, "e": "Büyük yapay zekâ modellerini çalıştıran veri merkezleri çok fazla elektrik ve soğutma suyu tüketir; bu, karbon ayak izini artırabilir."},
-    {"o": "KİM.12.3.3", "d": 2, "q": "Yapay zekânın kimya alanında sürdürülebilirliğe katkı sağlayabileceği bir kullanım hangisidir?", "s": ["Daha verimli ve az atıklı tepkime koşullarını tahmin etmek", "Laboratuvar atıklarını artırmak", "Deney sayısını gereksiz yere çoğaltmak", "Enerji tüketimini artırmak"], "a": 0, "e": "Yapay zekâ, bilgisayar ortamında tepkimeleri modelleyerek gereksiz deneyleri ve atıkları azaltmaya yardımcı olabilir."},
-    {"o": "KİM.12.3.1", "d": 2, "q": "Boyaya duyarlı güneş pillerinde genellikle hangi yarı iletken oksit kullanılır?", "s": ["Titanyum dioksit (TiO₂)", "Sodyum klorür (NaCl)", "Kalsiyum karbonat (CaCO₃)", "Demir(III) oksit (Fe₂O₃)"], "a": 0, "e": "Gözenekli TiO₂ tabakası boyayı tutar ve boyadan gelen elektronları elektroda iletir."},
-    {"o": "KİM.12.3.1", "d": 3, "q": "Boyaya duyarlı güneş pilinin verimini artırmak için hangi yaklaşım mantıklıdır?", "s": ["Güneş ışığının daha geniş dalga boyu aralığını soğuran boya seçmek", "Hücreyi karanlıkta saklamak", "Boya miktarını sıfıra indirmek", "Elektrotları yalıtkan malzemeden yapmak"], "a": 0, "e": "Boya ne kadar çok dalga boyunu soğurursa o kadar çok foton elektrona dönüşür ve verim artar."},
-    {"o": "KİM.12.3.1", "d": 2, "q": "Boyaya duyarlı güneş pillerinin silisyum pillere göre bir avantajı hangisidir?", "s": ["Daha ucuz ve düşük ışıkta da çalışabilmesi", "Hiç bozulmaması", "Verimlerinin her zaman daha yüksek olması", "Işığa ihtiyaç duymaması"], "a": 0, "e": "Bu piller düşük maliyetli malzemelerle üretilir ve dağınık ışıkta da elektrik üretebilir; ancak verimleri genellikle daha düşüktür."},
-    {"o": "KİM.12.3.2", "d": 2, "q": "Biyobozunur polimerler doğada nasıl parçalanır?", "s": ["Mikroorganizmalar tarafından su, karbondioksit ve biyokütleye dönüştürülerek", "Yalnızca yakılarak", "Hiç parçalanmadan birikerek", "Yalnızca güneş ışığında eriyerek"], "a": 0, "e": "Bakteri ve mantarlar bu polimerleri enzimlerle parçalayarak doğal maddelere dönüştürür."},
-    {"o": "KİM.12.3.2", "d": 3, "q": "Biyobozunur ambalaj üretiminde ham madde seçerken hangisi öncelikli olarak düşünülmelidir?", "s": ["Yenilenebilir olması ve gıda üretimiyle yarışmaması", "Petrolden elde edilmesi", "Doğada yüzyıllarca kalması", "Zehirli katkı içermesi"], "a": 0, "e": "Sürdürülebilir bir biyopolimer, yenilenebilir kaynaktan gelmeli ve tarım alanlarını besinden uzaklaştırmamalıdır."},
-    {"o": "KİM.12.3.2", "d": 1, "q": "Aşağıdakilerden hangisi biyobozunur polimer üretiminde kullanılabilecek doğal bir kaynaktır?", "s": ["Patates nişastası", "Ham petrol", "Kum", "Demir cevheri"], "a": 0, "e": "Nişasta gibi bitkisel kaynaklı polimerler mikroorganizmalarca parçalanabilir ve biyoplastik üretiminde kullanılır."},
-    {"o": "KİM.12.3.3", "d": 2, "q": "Yapay zekâ modellerini eğitmek için kullanılan büyük veri merkezlerinin çevresel etkisi hangisidir?", "s": ["Yüksek elektrik ve soğutma suyu tüketimi", "Havadaki karbondioksiti azaltmaları", "Hiç enerji tüketmemeleri", "Toprağı verimli hâle getirmeleri"], "a": 0, "e": "Veri merkezleri yoğun enerji kullanır ve sunucuları soğutmak için büyük miktarda su tüketir."},
-    {"o": "KİM.12.3.3", "d": 3, "q": "Yapay zekânın yeni katalizör veya malzeme keşfinde kullanılması sürdürülebilirliğe nasıl katkı sağlayabilir?", "s": ["Laboratuvarda denenecek seçenek sayısını azaltarak kaynak ve atık tasarrufu sağlar", "Tüm deneylerin gereksiz olduğunu kanıtlar", "Kimyasal atık üretimini artırır", "Enerji tüketimini her durumda sıfırlar"], "a": 0, "e": "Yapay zekâ olası adayları önceden tahmin eder; böylece daha az deneyle sonuca ulaşılır ve kimyasal atık azalır."},
-    {"o": "KİM.12.3.3", "d": 2, "q": "Yapay zekânın sürdürülebilirliğe etkisini değerlendiren eleştirel bir düşünür hangisini yapar?", "s": ["Sağladığı faydaları enerji ve kaynak maliyetleriyle birlikte tartar", "Yalnızca faydalarına bakar", "Yalnızca zararlarına bakar", "Konuyu değerlendirmeden kabul eder"], "a": 0, "e": "Eleştirel düşünme, bir teknolojinin hem olumlu hem olumsuz sonuçlarını kanıtlarla birlikte karşılaştırmayı gerektirir."},
-    {"o": "KİM.12.3.1", "d": 1, "q": "Güneş pilleri hangi enerji dönüşümünü gerçekleştirir?", "s": ["Işık enerjisini elektrik enerjisine", "Elektrik enerjisini ışık enerjisine", "Kimyasal enerjiyi ısı enerjisine", "Hareket enerjisini ses enerjisine"], "a": 0, "e": "Güneş pilleri soğurdukları fotonların enerjisiyle elektron hareketi oluşturarak elektrik üretir."}
+    {
+      "o": "KİM.12.3.1",
+      "d": 2,
+      "q": "Boyaya duyarlı güneş pillerinde boyanın görevi nedir?",
+      "s": [
+        "Güneş ışığını soğurup elektron uyarılmasını sağlamak",
+        "Pili soğutmak",
+        "Pilin rengini güzelleştirmek",
+        "Elektrik akımını engellemek"
+      ],
+      "a": 0,
+      "e": "Boya molekülleri ışığı soğurur; uyarılan elektronlar yarı iletkene aktarılarak elektrik akımı oluşturur."
+    },
+    {
+      "o": "KİM.12.3.2",
+      "d": 2,
+      "q": "Biyobozunur polimerlerin geleneksel plastiklere göre en önemli avantajı nedir?",
+      "s": [
+        "Doğada mikroorganizmalarca parçalanabilmeleri",
+        "Hiç parçalanmamaları",
+        "Petrolden üretilmek zorunda olmaları",
+        "Daha zehirli olmaları"
+      ],
+      "a": 0,
+      "e": "Biyobozunur polimerler (ör. nişasta veya PLA bazlı) doğada parçalanarak atık birikimini azaltır."
+    },
+    {
+      "o": "KİM.12.3.2",
+      "d": 3,
+      "q": "Mısır nişastasından elde edilen ve biyobozunur ambalajlarda kullanılan polimer hangisidir?",
+      "s": [
+        "Polilaktik asit (PLA)",
+        "Polivinil klorür (PVC)",
+        "Polistiren (PS)",
+        "Politetrafloroetilen (Teflon)"
+      ],
+      "a": 0,
+      "e": "PLA, mısır veya şeker kamışı gibi yenilenebilir kaynaklardan elde edilen biyobozunur bir polimerdir."
+    },
+    {
+      "o": "KİM.12.3.3",
+      "d": 3,
+      "q": "Yapay zekâ uygulamalarının sürdürülebilirlik açısından eleştirilen yönü hangisidir?",
+      "s": [
+        "Veri merkezlerinin yüksek enerji ve su tüketimi",
+        "Hiç enerji harcamamaları",
+        "Kâğıt kullanımını artırmaları",
+        "Toprağı kirletmeleri"
+      ],
+      "a": 0,
+      "e": "Büyük yapay zekâ modellerini çalıştıran veri merkezleri çok fazla elektrik ve soğutma suyu tüketir; bu, karbon ayak izini artırabilir."
+    },
+    {
+      "o": "KİM.12.3.3",
+      "d": 2,
+      "q": "Yapay zekânın kimya alanında sürdürülebilirliğe katkı sağlayabileceği bir kullanım hangisidir?",
+      "s": [
+        "Daha verimli ve az atıklı tepkime koşullarını tahmin etmek",
+        "Laboratuvar atıklarını artırmak",
+        "Deney sayısını gereksiz yere çoğaltmak",
+        "Enerji tüketimini artırmak"
+      ],
+      "a": 0,
+      "e": "Yapay zekâ, bilgisayar ortamında tepkimeleri modelleyerek gereksiz deneyleri ve atıkları azaltmaya yardımcı olabilir."
+    },
+    {
+      "o": "KİM.12.3.1",
+      "d": 2,
+      "q": "Boyaya duyarlı güneş pillerinde genellikle hangi yarı iletken oksit kullanılır?",
+      "s": [
+        "Titanyum dioksit (TiO₂)",
+        "Sodyum klorür (NaCl)",
+        "Kalsiyum karbonat (CaCO₃)",
+        "Demir(III) oksit (Fe₂O₃)"
+      ],
+      "a": 0,
+      "e": "Gözenekli TiO₂ tabakası boyayı tutar ve boyadan gelen elektronları elektroda iletir."
+    },
+    {
+      "o": "KİM.12.3.1",
+      "d": 3,
+      "q": "Boyaya duyarlı güneş pilinin verimini artırmak için hangi yaklaşım mantıklıdır?",
+      "s": [
+        "Güneş ışığının daha geniş dalga boyu aralığını soğuran boya seçmek",
+        "Hücreyi karanlıkta saklamak",
+        "Boya miktarını sıfıra indirmek",
+        "Elektrotları yalıtkan malzemeden yapmak"
+      ],
+      "a": 0,
+      "e": "Boya ne kadar çok dalga boyunu soğurursa o kadar çok foton elektrona dönüşür ve verim artar."
+    },
+    {
+      "o": "KİM.12.3.1",
+      "d": 2,
+      "q": "Boyaya duyarlı güneş pillerinin silisyum pillere göre bir avantajı hangisidir?",
+      "s": [
+        "Daha ucuz ve düşük ışıkta da çalışabilmesi",
+        "Hiç bozulmaması",
+        "Verimlerinin her zaman daha yüksek olması",
+        "Işığa ihtiyaç duymaması"
+      ],
+      "a": 0,
+      "e": "Bu piller düşük maliyetli malzemelerle üretilir ve dağınık ışıkta da elektrik üretebilir; ancak verimleri genellikle daha düşüktür."
+    },
+    {
+      "o": "KİM.12.3.2",
+      "d": 2,
+      "q": "Biyobozunur polimerler doğada nasıl parçalanır?",
+      "s": [
+        "Mikroorganizmalar tarafından su, karbondioksit ve biyokütleye dönüştürülerek",
+        "Yalnızca yakılarak",
+        "Hiç parçalanmadan birikerek",
+        "Yalnızca güneş ışığında eriyerek"
+      ],
+      "a": 0,
+      "e": "Bakteri ve mantarlar bu polimerleri enzimlerle parçalayarak doğal maddelere dönüştürür."
+    },
+    {
+      "o": "KİM.12.3.2",
+      "d": 3,
+      "q": "Biyobozunur ambalaj üretiminde ham madde seçerken hangisi öncelikli olarak düşünülmelidir?",
+      "s": [
+        "Yenilenebilir olması ve gıda üretimiyle yarışmaması",
+        "Petrolden elde edilmesi",
+        "Doğada yüzyıllarca kalması",
+        "Zehirli katkı içermesi"
+      ],
+      "a": 0,
+      "e": "Sürdürülebilir bir biyopolimer, yenilenebilir kaynaktan gelmeli ve tarım alanlarını besinden uzaklaştırmamalıdır."
+    },
+    {
+      "o": "KİM.12.3.2",
+      "d": 1,
+      "q": "Aşağıdakilerden hangisi biyobozunur polimer üretiminde kullanılabilecek doğal bir kaynaktır?",
+      "s": [
+        "Patates nişastası",
+        "Ham petrol",
+        "Kum",
+        "Demir cevheri"
+      ],
+      "a": 0,
+      "e": "Nişasta gibi bitkisel kaynaklı polimerler mikroorganizmalarca parçalanabilir ve biyoplastik üretiminde kullanılır."
+    },
+    {
+      "o": "KİM.12.3.3",
+      "d": 2,
+      "q": "Yapay zekâ modellerini eğitmek için kullanılan büyük veri merkezlerinin çevresel etkisi hangisidir?",
+      "s": [
+        "Yüksek elektrik ve soğutma suyu tüketimi",
+        "Havadaki karbondioksiti azaltmaları",
+        "Hiç enerji tüketmemeleri",
+        "Toprağı verimli hâle getirmeleri"
+      ],
+      "a": 0,
+      "e": "Veri merkezleri yoğun enerji kullanır ve sunucuları soğutmak için büyük miktarda su tüketir."
+    },
+    {
+      "o": "KİM.12.3.3",
+      "d": 3,
+      "q": "Yapay zekânın yeni katalizör veya malzeme keşfinde kullanılması sürdürülebilirliğe nasıl katkı sağlayabilir?",
+      "s": [
+        "Laboratuvarda denenecek seçenek sayısını azaltarak kaynak ve atık tasarrufu sağlar",
+        "Tüm deneylerin gereksiz olduğunu kanıtlar",
+        "Kimyasal atık üretimini artırır",
+        "Enerji tüketimini her durumda sıfırlar"
+      ],
+      "a": 0,
+      "e": "Yapay zekâ olası adayları önceden tahmin eder; böylece daha az deneyle sonuca ulaşılır ve kimyasal atık azalır."
+    },
+    {
+      "o": "KİM.12.3.3",
+      "d": 2,
+      "q": "Yapay zekânın sürdürülebilirliğe etkisini değerlendiren eleştirel bir düşünür hangisini yapar?",
+      "s": [
+        "Sağladığı faydaları enerji ve kaynak maliyetleriyle birlikte tartar",
+        "Yalnızca faydalarına bakar",
+        "Yalnızca zararlarına bakar",
+        "Konuyu değerlendirmeden kabul eder"
+      ],
+      "a": 0,
+      "e": "Eleştirel düşünme, bir teknolojinin hem olumlu hem olumsuz sonuçlarını kanıtlarla birlikte karşılaştırmayı gerektirir."
+    },
+    {
+      "o": "KİM.12.3.1",
+      "d": 1,
+      "q": "Güneş pilleri hangi enerji dönüşümünü gerçekleştirir?",
+      "s": [
+        "Işık enerjisini elektrik enerjisine",
+        "Elektrik enerjisini ışık enerjisine",
+        "Kimyasal enerjiyi ısı enerjisine",
+        "Hareket enerjisini ses enerjisine"
+      ],
+      "a": 0,
+      "e": "Güneş pilleri soğurdukları fotonların enerjisiyle elektron hareketi oluşturarak elektrik üretir."
+    },
+    {
+      "o": "KİM.12.3.1",
+      "d": 2,
+      "q": "Fosil yakıtlara alternatif olarak bitkisel yağlardan üretilen yenilenebilir yakıt hangisidir?",
+      "s": [
+        "Biyodizel",
+        "Taş kömürü",
+        "Linyit",
+        "Fuel-oil"
+      ],
+      "a": 0,
+      "e": "Biyodizel ve biyoetanol biyokütleden elde edilen yenilenebilir biyoyakıtlardır."
+    },
+    {
+      "o": "KİM.12.3.2",
+      "d": 2,
+      "q": "Güneş ışığını doğrudan elektrik enerjisine çeviren yarı iletken temelli düzeneklere ne ad verilir?",
+      "s": [
+        "Fotovoltaik (güneş) pil",
+        "Kuru pil",
+        "Akümülatör",
+        "Transformatör"
+      ],
+      "a": 0,
+      "e": "Silisyum tabanlı fotovoltaik hücreler güneş enerjisini doğrudan elektriğe dönüştürür."
+    },
+    {
+      "o": "KİM.12.3.3",
+      "d": 2,
+      "q": "Hidrojen yakıt pillerinde hidrojenin oksijenle tepkimesi sonucu oluşan tek atık ürün nedir?",
+      "s": [
+        "Saf su (H₂O)",
+        "Karbondioksit",
+        "Karbonmonoksit",
+        "Kükürt dioksit"
+      ],
+      "a": 0,
+      "e": "2H₂ + O₂ → 2H₂O tepkimesi yalnızca su buharı ürettiği için sıfır emisyonludur."
+    },
+    {
+      "o": "KİM.12.3.2",
+      "d": 3,
+      "q": "Nanoteknolojide incelenen maddelerin boyut aralığı genellikle kaç nanometredir?",
+      "s": [
+        "1 – 100 nm",
+        "1 – 100 cm",
+        "1 – 100 mm",
+        "1 – 100 km"
+      ],
+      "a": 0,
+      "e": "1 nanometre = 10⁻⁹ metre olup nanoteknoloji 1–100 nm ölçeğinde çalışır."
+    },
+    {
+      "o": "KİM.12.3.1",
+      "d": 2,
+      "q": "Korozyonu (metallerin aşınmasını) önlemek için demir yüzeye daha aktif bir metal (ör. çinko) bağlanması yöntemine ne denir?",
+      "s": [
+        "Katodik koruma (kurban elektrot)",
+        "Elektroliz",
+        "Damıtma",
+        "Sübimleşme"
+      ],
+      "a": 0,
+      "e": "Kurban elektrot demir yerine kendisi yükseltgenerek demiri paslanmaktan korur."
+    }
   ]
 }

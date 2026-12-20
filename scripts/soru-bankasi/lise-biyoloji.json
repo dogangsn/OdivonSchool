@@ -1,138 +1,2098 @@
 {
   "lise-9-biyoloji-t1": [
-    {"o": "BİY.9.1.5", "d": 2, "q": "Aşağıdakilerden hangisi inorganik bir moleküldür?", "s": ["Su", "Glikoz", "Protein", "Yağ"], "a": 0, "e": "Su, mineraller, asitler, bazlar ve tuzlar inorganik moleküllerdir. Glikoz, protein ve yağ karbon iskeletli organik moleküllerdir."},
-    {"o": "BİY.9.1.6", "d": 2, "q": "Proteinlerin yapı birimi hangisidir?", "s": ["Amino asit", "Glikoz", "Yağ asidi", "Nükleotit"], "a": 0, "e": "Proteinler amino asitlerin peptit bağlarıyla bağlanmasıyla oluşur."},
-    {"o": "BİY.9.1.7", "d": 2, "q": "Bir besinde nişasta bulunup bulunmadığını anlamak için hangi ayıraç kullanılır?", "s": ["İyot (Lugol) çözeltisi", "Biüre çözeltisi", "Benedict çözeltisi", "Fenolftalein"], "a": 0, "e": "İyot çözeltisi nişastayla mavi-mor renk verir. Biüre protein, Benedict ise indirgen şeker testinde kullanılır."},
-    {"o": "BİY.9.1.8", "d": 3, "q": "Enzimlerin aşırı yüksek sıcaklıkta çalışmamasının nedeni hangisidir?", "s": ["Protein yapılarının bozulması (denatürasyon)", "Sayılarının artması", "Substratın çoğalması", "pH'ın sabit kalması"], "a": 0, "e": "Enzimler proteindir; yüksek sıcaklıkta üç boyutlu yapıları bozulur ve aktif bölge substrata uyamaz."},
-    {"o": "BİY.9.1.2", "d": 2, "q": "Bilimsel yöntemde, gözleme dayanarak bir probleme verilen ve test edilebilir geçici açıklamaya ne ad verilir?", "s": ["Hipotez", "Teori", "Kanun", "Sonuç"], "a": 0, "e": "Hipotez, deneylerle sınanabilen geçici bir açıklamadır. Pek çok kez doğrulanan kapsamlı açıklamalar ise teori olur."},
-    {"o": "BİY.9.1.1", "d": 2, "q": "Penisilinin keşfi insan hayatına en çok hangi alanda katkı sağlamıştır?", "s": ["Bakteriyel enfeksiyonların tedavisi", "Kan grubunun belirlenmesi", "Genetik kodun çözülmesi", "Fotosentezin açıklanması"], "a": 0, "e": "Alexander Fleming'in keşfettiği penisilin ilk yaygın antibiyotiktir ve bakteriyel hastalıklardan ölümleri büyük ölçüde azaltmıştır."},
-    {"o": "BİY.9.1.2", "d": 2, "q": "Bilimsel bilginin doğası için hangisi doğrudur?", "s": ["Yeni kanıtlar ortaya çıktıkça değişebilir", "Bir kez kabul edilince asla değişmez", "Yalnızca otoritelerin görüşüne dayanır", "Deney ve gözlem gerektirmez"], "a": 0, "e": "Bilimsel bilgi kanıta dayanır; yeni veriler önceki açıklamaları değiştirebilir ya da geliştirebilir."},
-    {"o": "BİY.9.1.3", "d": 2, "q": "Hayvanlar üzerinde yapılan bilimsel araştırmalarda bilim etiğine uygun davranış hangisidir?", "s": ["Hayvanların acı çekmesini en aza indirmek ve etik kurul onayı almak", "Hayvan sayısını gerekenden fazla tutmak", "Sonuçları değiştirerek yayımlamak", "Etik kurala gerek görmemek"], "a": 0, "e": "Etik ilkeler hayvan refahını korumayı, gereksiz kullanımdan kaçınmayı ve kurul onayını gerektirir."},
-    {"o": "BİY.9.1.4", "d": 1, "q": "Aşağıdakilerden hangisi tüm canlıların ortak özelliklerinden biridir?", "s": ["Hücreden oluşma", "Fotosentez yapma", "Hareket organlarına sahip olma", "Akciğerle solunum yapma"], "a": 0, "e": "Bütün canlılar bir ya da daha fazla hücreden oluşur; fotosentez ve akciğer solunumu yalnızca bazı canlılara özgüdür."},
-    {"o": "BİY.9.1.5", "d": 2, "q": "Suyun canlılar için önemli olmasının nedenlerinden biri hangisidir?", "s": ["Birçok maddeyi çözerek tepkimelere ortam sağlaması", "Hücrede enerji kaynağı olarak yakılması", "Kalıtım bilgisini taşıması", "Hücre zarının ana yapı birimi olması"], "a": 0, "e": "Su iyi bir çözücüdür; metabolik tepkimeler sulu ortamda gerçekleşir ve madde taşınması su sayesinde olur."},
-    {"o": "BİY.9.1.6", "d": 2, "q": "Hücre zarının temel yapısını oluşturan lipit türü hangisidir?", "s": ["Fosfolipit", "Nişasta", "Selüloz", "Glikojen"], "a": 0, "e": "Fosfolipitler suyu seven başları ve suyu sevmeyen kuyruklarıyla zarın çift katlı yapısını oluşturur."},
-    {"o": "BİY.9.1.6", "d": 2, "q": "Bitkilerde depo karbohidratı hangisidir?", "s": ["Nişasta", "Glikojen", "Kitin", "Kolesterol"], "a": 0, "e": "Bitkiler fazla glikozu nişasta olarak depolar; hayvanlarda ise depo karbohidratı glikojendir."},
-    {"o": "BİY.9.1.7", "d": 2, "q": "Bir besinde protein bulunup bulunmadığını anlamak için kullanılan biüret ayıracı protein varlığında hangi rengi verir?", "s": ["Mor", "Mavi-siyah", "Turuncu-kırmızı", "Sarı"], "a": 0, "e": "Biüret ayıracı peptit bağlarıyla tepkimeye girerek mor renk oluşturur."},
-    {"o": "BİY.9.1.8", "d": 3, "q": "Mide enzimi pepsin en iyi pH 2 civarında çalışır. Pepsin pH 8 olan bir ortama konulursa ne beklenir?", "s": ["Etkinliği büyük ölçüde azalır", "Etkinliği çok artar", "Nişastayı sindirmeye başlar", "Yapısı hiç etkilenmez"], "a": 0, "e": "Her enzimin uygun bir pH aralığı vardır; bu aralığın dışında yapısı bozulur ve etkinliği düşer."},
-    {"o": "BİY.9.1.8", "d": 3, "q": "Enzim aktivitesine sıcaklığın etkisini inceleyen bir deneyde bağımlı değişken hangisidir?", "s": ["Tepkimenin hızı", "Ortamın sıcaklığı", "Kullanılan tüplerin boyutu", "Deneyi yapan kişi"], "a": 0, "e": "Sıcaklık değiştirilen bağımsız değişkendir; buna bağlı olarak ölçülen tepkime hızı bağımlı değişkendir."}
+    {
+      "o": "BİY.9.1.5",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi inorganik bir moleküldür?",
+      "s": [
+        "Su",
+        "Glikoz",
+        "Protein",
+        "Yağ"
+      ],
+      "a": 0,
+      "e": "Su, mineraller, asitler, bazlar ve tuzlar inorganik moleküllerdir. Glikoz, protein ve yağ karbon iskeletli organik moleküllerdir."
+    },
+    {
+      "o": "BİY.9.1.6",
+      "d": 2,
+      "q": "Proteinlerin yapı birimi hangisidir?",
+      "s": [
+        "Amino asit",
+        "Glikoz",
+        "Yağ asidi",
+        "Nükleotit"
+      ],
+      "a": 0,
+      "e": "Proteinler amino asitlerin peptit bağlarıyla bağlanmasıyla oluşur."
+    },
+    {
+      "o": "BİY.9.1.7",
+      "d": 2,
+      "q": "Bir besinde nişasta bulunup bulunmadığını anlamak için hangi ayıraç kullanılır?",
+      "s": [
+        "İyot (Lugol) çözeltisi",
+        "Biüre çözeltisi",
+        "Benedict çözeltisi",
+        "Fenolftalein"
+      ],
+      "a": 0,
+      "e": "İyot çözeltisi nişastayla mavi-mor renk verir. Biüre protein, Benedict ise indirgen şeker testinde kullanılır."
+    },
+    {
+      "o": "BİY.9.1.8",
+      "d": 3,
+      "q": "Enzimlerin aşırı yüksek sıcaklıkta çalışmamasının nedeni hangisidir?",
+      "s": [
+        "Protein yapılarının bozulması (denatürasyon)",
+        "Sayılarının artması",
+        "Substratın çoğalması",
+        "pH'ın sabit kalması"
+      ],
+      "a": 0,
+      "e": "Enzimler proteindir; yüksek sıcaklıkta üç boyutlu yapıları bozulur ve aktif bölge substrata uyamaz."
+    },
+    {
+      "o": "BİY.9.1.2",
+      "d": 2,
+      "q": "Bilimsel yöntemde, gözleme dayanarak bir probleme verilen ve test edilebilir geçici açıklamaya ne ad verilir?",
+      "s": [
+        "Hipotez",
+        "Teori",
+        "Kanun",
+        "Sonuç"
+      ],
+      "a": 0,
+      "e": "Hipotez, deneylerle sınanabilen geçici bir açıklamadır. Pek çok kez doğrulanan kapsamlı açıklamalar ise teori olur."
+    },
+    {
+      "o": "BİY.9.1.1",
+      "d": 2,
+      "q": "Penisilinin keşfi insan hayatına en çok hangi alanda katkı sağlamıştır?",
+      "s": [
+        "Bakteriyel enfeksiyonların tedavisi",
+        "Kan grubunun belirlenmesi",
+        "Genetik kodun çözülmesi",
+        "Fotosentezin açıklanması"
+      ],
+      "a": 0,
+      "e": "Alexander Fleming'in keşfettiği penisilin ilk yaygın antibiyotiktir ve bakteriyel hastalıklardan ölümleri büyük ölçüde azaltmıştır."
+    },
+    {
+      "o": "BİY.9.1.2",
+      "d": 2,
+      "q": "Bilimsel bilginin doğası için hangisi doğrudur?",
+      "s": [
+        "Yeni kanıtlar ortaya çıktıkça değişebilir",
+        "Bir kez kabul edilince asla değişmez",
+        "Yalnızca otoritelerin görüşüne dayanır",
+        "Deney ve gözlem gerektirmez"
+      ],
+      "a": 0,
+      "e": "Bilimsel bilgi kanıta dayanır; yeni veriler önceki açıklamaları değiştirebilir ya da geliştirebilir."
+    },
+    {
+      "o": "BİY.9.1.3",
+      "d": 2,
+      "q": "Hayvanlar üzerinde yapılan bilimsel araştırmalarda bilim etiğine uygun davranış hangisidir?",
+      "s": [
+        "Hayvanların acı çekmesini en aza indirmek ve etik kurul onayı almak",
+        "Hayvan sayısını gerekenden fazla tutmak",
+        "Sonuçları değiştirerek yayımlamak",
+        "Etik kurala gerek görmemek"
+      ],
+      "a": 0,
+      "e": "Etik ilkeler hayvan refahını korumayı, gereksiz kullanımdan kaçınmayı ve kurul onayını gerektirir."
+    },
+    {
+      "o": "BİY.9.1.4",
+      "d": 1,
+      "q": "Aşağıdakilerden hangisi tüm canlıların ortak özelliklerinden biridir?",
+      "s": [
+        "Hücreden oluşma",
+        "Fotosentez yapma",
+        "Hareket organlarına sahip olma",
+        "Akciğerle solunum yapma"
+      ],
+      "a": 0,
+      "e": "Bütün canlılar bir ya da daha fazla hücreden oluşur; fotosentez ve akciğer solunumu yalnızca bazı canlılara özgüdür."
+    },
+    {
+      "o": "BİY.9.1.5",
+      "d": 2,
+      "q": "Suyun canlılar için önemli olmasının nedenlerinden biri hangisidir?",
+      "s": [
+        "Birçok maddeyi çözerek tepkimelere ortam sağlaması",
+        "Hücrede enerji kaynağı olarak yakılması",
+        "Kalıtım bilgisini taşıması",
+        "Hücre zarının ana yapı birimi olması"
+      ],
+      "a": 0,
+      "e": "Su iyi bir çözücüdür; metabolik tepkimeler sulu ortamda gerçekleşir ve madde taşınması su sayesinde olur."
+    },
+    {
+      "o": "BİY.9.1.6",
+      "d": 2,
+      "q": "Hücre zarının temel yapısını oluşturan lipit türü hangisidir?",
+      "s": [
+        "Fosfolipit",
+        "Nişasta",
+        "Selüloz",
+        "Glikojen"
+      ],
+      "a": 0,
+      "e": "Fosfolipitler suyu seven başları ve suyu sevmeyen kuyruklarıyla zarın çift katlı yapısını oluşturur."
+    },
+    {
+      "o": "BİY.9.1.6",
+      "d": 2,
+      "q": "Bitkilerde depo karbohidratı hangisidir?",
+      "s": [
+        "Nişasta",
+        "Glikojen",
+        "Kitin",
+        "Kolesterol"
+      ],
+      "a": 0,
+      "e": "Bitkiler fazla glikozu nişasta olarak depolar; hayvanlarda ise depo karbohidratı glikojendir."
+    },
+    {
+      "o": "BİY.9.1.7",
+      "d": 2,
+      "q": "Bir besinde protein bulunup bulunmadığını anlamak için kullanılan biüret ayıracı protein varlığında hangi rengi verir?",
+      "s": [
+        "Mor",
+        "Mavi-siyah",
+        "Turuncu-kırmızı",
+        "Sarı"
+      ],
+      "a": 0,
+      "e": "Biüret ayıracı peptit bağlarıyla tepkimeye girerek mor renk oluşturur."
+    },
+    {
+      "o": "BİY.9.1.8",
+      "d": 3,
+      "q": "Mide enzimi pepsin en iyi pH 2 civarında çalışır. Pepsin pH 8 olan bir ortama konulursa ne beklenir?",
+      "s": [
+        "Etkinliği büyük ölçüde azalır",
+        "Etkinliği çok artar",
+        "Nişastayı sindirmeye başlar",
+        "Yapısı hiç etkilenmez"
+      ],
+      "a": 0,
+      "e": "Her enzimin uygun bir pH aralığı vardır; bu aralığın dışında yapısı bozulur ve etkinliği düşer."
+    },
+    {
+      "o": "BİY.9.1.8",
+      "d": 3,
+      "q": "Enzim aktivitesine sıcaklığın etkisini inceleyen bir deneyde bağımlı değişken hangisidir?",
+      "s": [
+        "Tepkimenin hızı",
+        "Ortamın sıcaklığı",
+        "Kullanılan tüplerin boyutu",
+        "Deneyi yapan kişi"
+      ],
+      "a": 0,
+      "e": "Sıcaklık değiştirilen bağımsız değişkendir; buna bağlı olarak ölçülen tepkime hızı bağımlı değişkendir."
+    },
+    {
+      "o": "BİY.9.1.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi tüm canlıların ortak özelliklerinden biri DEĞİLDİR?",
+      "s": [
+        "Fotosentez yapma",
+        "Hücresel yapıya sahip olma",
+        "Metabolizma",
+        "Uyarılara tepki verme"
+      ],
+      "a": 0,
+      "e": "Fotosentez yalnızca ototrof (üretici) canlılarda görülür; hayvanlar ve mantarlar fotosentez yapmaz."
+    },
+    {
+      "o": "BİY.9.1.2",
+      "d": 2,
+      "q": "Canlılarda hem yapım (anabolizma) hem yıkım (katabolizma) tepkimelerinin tamamına ne ad verilir?",
+      "s": [
+        "Metabolizma",
+        "Homeostazi",
+        "Adaptasyon",
+        "Fermantasyon"
+      ],
+      "a": 0,
+      "e": "Anabolizma ve katabolizma tepkimelerinin bütünü metabolizmadır."
+    },
+    {
+      "o": "BİY.9.1.3",
+      "d": 3,
+      "q": "İç ortamın belirli sınırlar içinde kararlı tutulmasına ne ad verilir?",
+      "s": [
+        "Homeostazi",
+        "Mutasyon",
+        "Aktif taşıma",
+        "Mayoz"
+      ],
+      "a": 0,
+      "e": "Canlının iç dengesini (sıcaklık, pH, su oranı) korumasına homeostazi denir."
+    },
+    {
+      "o": "BİY.9.1.4",
+      "d": 2,
+      "q": "Bilimsel yöntem basamaklarında gözlemlere dayanarak kurulan geçici çözüm önerisine ne denir?",
+      "s": [
+        "Hipotez",
+        "Kanun",
+        "Veri",
+        "Sonuç"
+      ],
+      "a": 0,
+      "e": "Probleme yönelik sınanabilir geçici çözüm önerisi hipotezdir."
+    },
+    {
+      "o": "BİY.9.1.2",
+      "d": 3,
+      "q": "Genç bir bireyde büyüme döneminde anabolizma ve katabolizma arasındaki ilişki nasıldır?",
+      "s": [
+        "Anabolizma > Katabolizma",
+        "Katabolizma > Anabolizma",
+        "Anabolizma = 0",
+        "İkisi de durur"
+      ],
+      "a": 0,
+      "e": "Büyüme döneminde yapım tepkimeleri yıkım tepkimelerinden fazladır."
+    }
   ],
   "lise-9-biyoloji-t2": [
-    {"o": "BİY.9.2.1", "d": 2, "q": "Hücrede oksijenli solunumun gerçekleştiği ve ATP'nin büyük kısmının üretildiği organel hangisidir?", "s": ["Mitokondri", "Ribozom", "Golgi cisimciği", "Lizozom"], "a": 0, "e": "Mitokondri hücrenin enerji santralidir; oksijenli solunumla ATP üretir."},
-    {"o": "BİY.9.2.1", "d": 2, "q": "Bitki hücresinde bulunup hayvan hücresinde bulunmayan yapı hangisidir?", "s": ["Kloroplast", "Mitokondri", "Ribozom", "Hücre zarı"], "a": 0, "e": "Kloroplast ve hücre çeperi bitki hücresine özgüdür. Mitokondri, ribozom ve hücre zarı her iki hücrede de bulunur."},
-    {"o": "BİY.9.2.2", "d": 2, "q": "Suyun yarı geçirgen zardan az yoğun ortamdan çok yoğun ortama geçişine ne ad verilir?", "s": ["Osmoz", "Aktif taşıma", "Endositoz", "Ekzositoz"], "a": 0, "e": "Osmoz, suyun yarı geçirgen zardan çözünen madde derişimi düşük olan ortamdan yüksek olan ortama pasif geçişidir."},
-    {"o": "BİY.9.2.2", "d": 3, "q": "Maddelerin az yoğun ortamdan çok yoğun ortama ATP harcanarak taşınmasına ne ad verilir?", "s": ["Aktif taşıma", "Difüzyon", "Osmoz", "Kolaylaştırılmış difüzyon"], "a": 0, "e": "Derişim farkına karşı yapılan taşıma enerji (ATP) gerektirir ve aktif taşıma olarak adlandırılır."},
-    {"o": "BİY.9.2.5", "d": 3, "q": "Üç üst âlem sisteminde çekirdeği zarla çevrili hücrelere sahip canlılar hangi üst âlemdedir?", "s": ["Ökaryalar (Eukarya)", "Bakteriler (Bacteria)", "Arkeler (Archaea)", "Virüsler"], "a": 0, "e": "Bakteriler ve arkeler prokaryottur. Hayvanlar, bitkiler, mantarlar ve protistler ökaryot hücreli olup Eukarya üst âlemindedir."},
-    {"o": "BİY.9.2.1", "d": 2, "q": "Hücrede protein sentezinin gerçekleştiği organel hangisidir?", "s": ["Ribozom", "Lizozom", "Koful", "Golgi aygıtı"], "a": 0, "e": "Ribozomlar mRNA'daki bilgiye göre amino asitleri birleştirerek protein sentezler."},
-    {"o": "BİY.9.2.1", "d": 2, "q": "Hücre içi sindirimden sorumlu, sindirim enzimleri içeren organel hangisidir?", "s": ["Lizozom", "Kloroplast", "Sentrozom", "Ribozom"], "a": 0, "e": "Lizozomlar hidrolitik enzimler taşır ve hücreye alınan maddeleri ya da yıpranmış organelleri sindirir."},
-    {"o": "BİY.9.2.1", "d": 3, "q": "Golgi aygıtının endoplazmik retikulumla ilişkisi için hangisi doğrudur?", "s": ["Endoplazmik retikulumdan gelen proteinleri paketleyip salgılanmaya hazırlar", "Endoplazmik retikuluma DNA gönderir", "Endoplazmik retikulumu sindirir", "Endoplazmik retikulumla hiç ilişkisi yoktur"], "a": 0, "e": "Granüllü endoplazmik retikulumda üretilen proteinler kesecikle Golgi'ye taşınır; Golgi bunları düzenleyip paketler."},
-    {"o": "BİY.9.2.2", "d": 2, "q": "Maddelerin çok yoğun ortamdan az yoğun ortama enerji harcanmadan geçişine ne ad verilir?", "s": ["Difüzyon", "Aktif taşıma", "Endositoz", "Ekzositoz"], "a": 0, "e": "Difüzyon derişim farkına bağlı, ATP harcamadan gerçekleşen pasif bir taşımadır."},
-    {"o": "BİY.9.2.2", "d": 2, "q": "Büyük moleküllerin hücre zarının kesecik oluşturmasıyla hücre içine alınmasına ne ad verilir?", "s": ["Endositoz", "Ekzositoz", "Osmoz", "Difüzyon"], "a": 0, "e": "Endositozda zar maddeyi sararak kesecik oluşturur ve hücre içine alır; bu süreç enerji gerektirir."},
-    {"o": "BİY.9.2.3", "d": 3, "q": "Çok tuzlu suya konulan bitki hücresinde ne gözlenir?", "s": ["Hücre su kaybeder ve sitoplazma zardan çekilir (plazmoliz)", "Hücre su alıp patlar", "Hücrenin hacmi değişmeden kalır", "Hücre çeperi erir"], "a": 0, "e": "Dış ortam daha yoğun olduğu için su osmozla hücreden çıkar ve plazmoliz görülür."},
-    {"o": "BİY.9.2.4", "d": 2, "q": "Sınıflandırmada en küçük birim hangisidir?", "s": ["Tür", "Cins", "Takım", "Âlem"], "a": 0, "e": "Tür, birbiriyle çiftleşip verimli döller verebilen bireylerden oluşan en küçük sınıflandırma birimidir."},
-    {"o": "BİY.9.2.4", "d": 3, "q": "İki canlı aynı takımda yer alıyorsa bu canlılar için hangisi kesinlikle doğrudur?", "s": ["Aynı sınıfta da yer alırlar", "Aynı türdendirler", "Aynı cinstendirler", "Çiftleşip verimli döl verirler"], "a": 0, "e": "Takım sınıfın alt birimidir; aynı takımdaki canlılar daha üst basamaklar olan sınıf, şube ve âlemde de ortaktır."},
-    {"o": "BİY.9.2.5", "d": 2, "q": "Bakteriler ve arkeler için ortak özellik hangisidir?", "s": ["Çekirdek zarı bulunmaz", "Mitokondri bulunur", "Çok hücreli yapıdadırlar", "Tamamı fotosentez yapar"], "a": 0, "e": "Bakteriler ve arkeler prokaryottur; zarla çevrili çekirdekleri ve zarlı organelleri yoktur."},
-    {"o": "BİY.9.2.6", "d": 2, "q": "Biyoçeşitliliği oluşturan üç düzey hangisidir?", "s": ["Genetik, tür ve ekosistem çeşitliliği", "Atom, molekül ve hücre", "Doku, organ ve sistem", "Hava, su ve toprak"], "a": 0, "e": "Biyoçeşitlilik; türler içindeki gen farklılıklarını, tür sayısını ve ekosistemlerin çeşitliliğini kapsar."}
+    {
+      "o": "BİY.9.2.1",
+      "d": 2,
+      "q": "Hücrede oksijenli solunumun gerçekleştiği ve ATP'nin büyük kısmının üretildiği organel hangisidir?",
+      "s": [
+        "Mitokondri",
+        "Ribozom",
+        "Golgi cisimciği",
+        "Lizozom"
+      ],
+      "a": 0,
+      "e": "Mitokondri hücrenin enerji santralidir; oksijenli solunumla ATP üretir."
+    },
+    {
+      "o": "BİY.9.2.1",
+      "d": 2,
+      "q": "Bitki hücresinde bulunup hayvan hücresinde bulunmayan yapı hangisidir?",
+      "s": [
+        "Kloroplast",
+        "Mitokondri",
+        "Ribozom",
+        "Hücre zarı"
+      ],
+      "a": 0,
+      "e": "Kloroplast ve hücre çeperi bitki hücresine özgüdür. Mitokondri, ribozom ve hücre zarı her iki hücrede de bulunur."
+    },
+    {
+      "o": "BİY.9.2.2",
+      "d": 2,
+      "q": "Suyun yarı geçirgen zardan az yoğun ortamdan çok yoğun ortama geçişine ne ad verilir?",
+      "s": [
+        "Osmoz",
+        "Aktif taşıma",
+        "Endositoz",
+        "Ekzositoz"
+      ],
+      "a": 0,
+      "e": "Osmoz, suyun yarı geçirgen zardan çözünen madde derişimi düşük olan ortamdan yüksek olan ortama pasif geçişidir."
+    },
+    {
+      "o": "BİY.9.2.2",
+      "d": 3,
+      "q": "Maddelerin az yoğun ortamdan çok yoğun ortama ATP harcanarak taşınmasına ne ad verilir?",
+      "s": [
+        "Aktif taşıma",
+        "Difüzyon",
+        "Osmoz",
+        "Kolaylaştırılmış difüzyon"
+      ],
+      "a": 0,
+      "e": "Derişim farkına karşı yapılan taşıma enerji (ATP) gerektirir ve aktif taşıma olarak adlandırılır."
+    },
+    {
+      "o": "BİY.9.2.5",
+      "d": 3,
+      "q": "Üç üst âlem sisteminde çekirdeği zarla çevrili hücrelere sahip canlılar hangi üst âlemdedir?",
+      "s": [
+        "Ökaryalar (Eukarya)",
+        "Bakteriler (Bacteria)",
+        "Arkeler (Archaea)",
+        "Virüsler"
+      ],
+      "a": 0,
+      "e": "Bakteriler ve arkeler prokaryottur. Hayvanlar, bitkiler, mantarlar ve protistler ökaryot hücreli olup Eukarya üst âlemindedir."
+    },
+    {
+      "o": "BİY.9.2.1",
+      "d": 2,
+      "q": "Hücrede protein sentezinin gerçekleştiği organel hangisidir?",
+      "s": [
+        "Ribozom",
+        "Lizozom",
+        "Koful",
+        "Golgi aygıtı"
+      ],
+      "a": 0,
+      "e": "Ribozomlar mRNA'daki bilgiye göre amino asitleri birleştirerek protein sentezler."
+    },
+    {
+      "o": "BİY.9.2.1",
+      "d": 2,
+      "q": "Hücre içi sindirimden sorumlu, sindirim enzimleri içeren organel hangisidir?",
+      "s": [
+        "Lizozom",
+        "Kloroplast",
+        "Sentrozom",
+        "Ribozom"
+      ],
+      "a": 0,
+      "e": "Lizozomlar hidrolitik enzimler taşır ve hücreye alınan maddeleri ya da yıpranmış organelleri sindirir."
+    },
+    {
+      "o": "BİY.9.2.1",
+      "d": 3,
+      "q": "Golgi aygıtının endoplazmik retikulumla ilişkisi için hangisi doğrudur?",
+      "s": [
+        "Endoplazmik retikulumdan gelen proteinleri paketleyip salgılanmaya hazırlar",
+        "Endoplazmik retikuluma DNA gönderir",
+        "Endoplazmik retikulumu sindirir",
+        "Endoplazmik retikulumla hiç ilişkisi yoktur"
+      ],
+      "a": 0,
+      "e": "Granüllü endoplazmik retikulumda üretilen proteinler kesecikle Golgi'ye taşınır; Golgi bunları düzenleyip paketler."
+    },
+    {
+      "o": "BİY.9.2.2",
+      "d": 2,
+      "q": "Maddelerin çok yoğun ortamdan az yoğun ortama enerji harcanmadan geçişine ne ad verilir?",
+      "s": [
+        "Difüzyon",
+        "Aktif taşıma",
+        "Endositoz",
+        "Ekzositoz"
+      ],
+      "a": 0,
+      "e": "Difüzyon derişim farkına bağlı, ATP harcamadan gerçekleşen pasif bir taşımadır."
+    },
+    {
+      "o": "BİY.9.2.2",
+      "d": 2,
+      "q": "Büyük moleküllerin hücre zarının kesecik oluşturmasıyla hücre içine alınmasına ne ad verilir?",
+      "s": [
+        "Endositoz",
+        "Ekzositoz",
+        "Osmoz",
+        "Difüzyon"
+      ],
+      "a": 0,
+      "e": "Endositozda zar maddeyi sararak kesecik oluşturur ve hücre içine alır; bu süreç enerji gerektirir."
+    },
+    {
+      "o": "BİY.9.2.3",
+      "d": 3,
+      "q": "Çok tuzlu suya konulan bitki hücresinde ne gözlenir?",
+      "s": [
+        "Hücre su kaybeder ve sitoplazma zardan çekilir (plazmoliz)",
+        "Hücre su alıp patlar",
+        "Hücrenin hacmi değişmeden kalır",
+        "Hücre çeperi erir"
+      ],
+      "a": 0,
+      "e": "Dış ortam daha yoğun olduğu için su osmozla hücreden çıkar ve plazmoliz görülür."
+    },
+    {
+      "o": "BİY.9.2.4",
+      "d": 2,
+      "q": "Sınıflandırmada en küçük birim hangisidir?",
+      "s": [
+        "Tür",
+        "Cins",
+        "Takım",
+        "Âlem"
+      ],
+      "a": 0,
+      "e": "Tür, birbiriyle çiftleşip verimli döller verebilen bireylerden oluşan en küçük sınıflandırma birimidir."
+    },
+    {
+      "o": "BİY.9.2.4",
+      "d": 3,
+      "q": "İki canlı aynı takımda yer alıyorsa bu canlılar için hangisi kesinlikle doğrudur?",
+      "s": [
+        "Aynı sınıfta da yer alırlar",
+        "Aynı türdendirler",
+        "Aynı cinstendirler",
+        "Çiftleşip verimli döl verirler"
+      ],
+      "a": 0,
+      "e": "Takım sınıfın alt birimidir; aynı takımdaki canlılar daha üst basamaklar olan sınıf, şube ve âlemde de ortaktır."
+    },
+    {
+      "o": "BİY.9.2.5",
+      "d": 2,
+      "q": "Bakteriler ve arkeler için ortak özellik hangisidir?",
+      "s": [
+        "Çekirdek zarı bulunmaz",
+        "Mitokondri bulunur",
+        "Çok hücreli yapıdadırlar",
+        "Tamamı fotosentez yapar"
+      ],
+      "a": 0,
+      "e": "Bakteriler ve arkeler prokaryottur; zarla çevrili çekirdekleri ve zarlı organelleri yoktur."
+    },
+    {
+      "o": "BİY.9.2.6",
+      "d": 2,
+      "q": "Biyoçeşitliliği oluşturan üç düzey hangisidir?",
+      "s": [
+        "Genetik, tür ve ekosistem çeşitliliği",
+        "Atom, molekül ve hücre",
+        "Doku, organ ve sistem",
+        "Hava, su ve toprak"
+      ],
+      "a": 0,
+      "e": "Biyoçeşitlilik; türler içindeki gen farklılıklarını, tür sayısını ve ekosistemlerin çeşitliliğini kapsar."
+    },
+    {
+      "o": "BİY.9.2.1",
+      "d": 2,
+      "q": "Prokaryot ve ökaryot tüm hücrelerde ortak olarak bulunan organel hangisidir?",
+      "s": [
+        "Ribozom",
+        "Mitokondri",
+        "Kloroplast",
+        "Golgi aygıtı"
+      ],
+      "a": 0,
+      "e": "Ribozom zarsız bir organeldir ve protein sentezi için tüm hücrelerde ortak bulunur."
+    },
+    {
+      "o": "BİY.9.2.2",
+      "d": 2,
+      "q": "Proteinlerin yapı taşı (monomeri) aşağıdakilerden hangisidir?",
+      "s": [
+        "Amino asit",
+        "Glikoz",
+        "Yağ asidi",
+        "Nükleotit"
+      ],
+      "a": 0,
+      "e": "Proteinler amino asitlerin peptit bağlarıyla birleşmesiyle oluşur."
+    },
+    {
+      "o": "BİY.9.2.3",
+      "d": 3,
+      "q": "Hücre zarından küçük moleküllerin az yoğun ortamdan çok yoğun ortama ATP harcanarak taşınmasına ne denir?",
+      "s": [
+        "Aktif taşıma",
+        "Basit difüzyon",
+        "Osmoz",
+        "Kolaylaştırılmış difüzyon"
+      ],
+      "a": 0,
+      "e": "Az yoğundan çok yoğuna enerji (ATP) harcanarak yapılan geçiş aktif taşımadır."
+    },
+    {
+      "o": "BİY.9.2.2",
+      "d": 2,
+      "q": "Enzimlerin yapısında bulunan ve tepkimeyi hızlandıran temel organik molekül hangisidir?",
+      "s": [
+        "Protein",
+        "Nişasta",
+        "Selüloz",
+        "Trigliserit"
+      ],
+      "a": 0,
+      "e": "Tüm enzimlerin temel yapısı proteindir (apoenzim)."
+    },
+    {
+      "o": "BİY.9.2.4",
+      "d": 3,
+      "q": "Bitki hücrelerinde bulunup hayvan hücrelerinde BULUNMAYAN yapı hangisidir?",
+      "s": [
+        "Selüloz hücre çeperi",
+        "Hücre zarı",
+        "Mitokondri",
+        "Ribozom"
+      ],
+      "a": 0,
+      "e": "Selüloz yapılı hücre duvarı (çeperi) ve kloroplast bitki hücrelerine özgüdür."
+    }
   ],
   "lise-10-biyoloji-t1": [
-    {"o": "BİY.10.1.2", "d": 2, "q": "Fotosentez için gerekli olan maddeler hangileridir?", "s": ["Karbon dioksit ve su", "Oksijen ve glikoz", "Azot ve oksijen", "Glikoz ve su"], "a": 0, "e": "Fotosentezde CO₂ ve H₂O, ışık enerjisi ve klorofil yardımıyla glikoz ve O₂'ye dönüştürülür."},
-    {"o": "BİY.10.1.2", "d": 2, "q": "Fotosentezde ışık enerjisini soğuran pigment hangisidir?", "s": ["Klorofil", "Hemoglobin", "Melanin", "Keratin"], "a": 0, "e": "Klorofil, kloroplastlarda bulunan ve ışık enerjisini soğuran yeşil pigmenttir."},
-    {"o": "BİY.10.1.7", "d": 2, "q": "Oksijenli solunumun son ürünleri hangileridir?", "s": ["CO₂, H₂O ve ATP", "Glikoz ve O₂", "Etil alkol ve CO₂", "Laktik asit ve ATP"], "a": 0, "e": "Glikoz oksijenli solunumla CO₂ ve H₂O'ya kadar parçalanır ve bol miktarda ATP üretilir."},
-    {"o": "BİY.10.1.9", "d": 3, "q": "Hamurun mayalanmasında görev alan süreç hangisidir?", "s": ["Etil alkol fermantasyonu", "Laktik asit fermantasyonu", "Fotosentez", "Kemosentez"], "a": 0, "e": "Maya mantarları etil alkol fermantasyonu yapar; açığa çıkan CO₂ hamurun kabarmasını sağlar."},
-    {"o": "BİY.10.1.6", "d": 3, "q": "İnsanda besinlerin kana emiliminin büyük kısmı nerede gerçekleşir?", "s": ["İnce bağırsak", "Mide", "Kalın bağırsak", "Yemek borusu"], "a": 0, "e": "İnce bağırsaktaki villuslar emilim yüzeyini büyük ölçüde artırır; besinlerin büyük kısmı burada emilir."},
-    {"o": "BİY.10.1.1", "d": 1, "q": "Hücrede enerji taşıyan ve doğrudan kullanılan molekül hangisidir?", "s": ["ATP", "DNA", "Glikojen", "Selüloz"], "a": 0, "e": "Hücre, besinlerden elde ettiği enerjiyi ATP'ye aktarır ve metabolik işlerde ATP'yi kullanır."},
-    {"o": "BİY.10.1.2", "d": 2, "q": "Fotosentezde açığa çıkan oksijen hangi molekülün parçalanmasından gelir?", "s": ["Su", "Karbondioksit", "Glikoz", "Klorofil"], "a": 0, "e": "Işığa bağımlı tepkimelerde su parçalanır (fotoliz); açığa çıkan oksijen atmosfere verilir."},
-    {"o": "BİY.10.1.2", "d": 3, "q": "Fotosentezin ışıktan bağımsız tepkimelerinde (Calvin döngüsü) hangi olay gerçekleşir?", "s": ["Karbondioksit tutularak organik madde üretilir", "Su parçalanarak oksijen açığa çıkar", "Işık enerjisi klorofil tarafından soğurulur", "Glikoz parçalanarak ATP üretilir"], "a": 0, "e": "Calvin döngüsünde ışık tepkimelerinden gelen ATP ve NADPH kullanılarak CO₂ şekere dönüştürülür."},
-    {"o": "BİY.10.1.3", "d": 3, "q": "Su bitkisinin ışık şiddeti artırıldığında birim zamanda çıkardığı gaz kabarcığı sayısı artıyor. Bu deneyden çıkarılabilecek sonuç hangisidir?", "s": ["Işık şiddeti belli bir değere kadar fotosentez hızını artırır", "Işık fotosentezi durdurur", "Bitki ışıkta oksijen tüketir", "Kabarcıklar karbondioksittir"], "a": 0, "e": "Kabarcıklar fotosentezde üretilen oksijendir; sayılarının artması fotosentez hızının arttığını gösterir."},
-    {"o": "BİY.10.1.4", "d": 2, "q": "Kemosentez yapan canlılar organik madde üretmek için hangi enerjiyi kullanır?", "s": ["İnorganik maddelerin oksitlenmesinden elde edilen kimyasal enerji", "Güneş ışığı", "Başka canlıları yiyerek aldıkları enerji", "Isı enerjisi"], "a": 0, "e": "Nitrifikasyon bakterileri gibi kemosentetik canlılar amonyak gibi maddeleri oksitleyerek enerji sağlar."},
-    {"o": "BİY.10.1.5", "d": 2, "q": "Hücre dışı sindirim için hangisi doğrudur?", "s": ["Enzimler hücre dışına salgılanarak besinler parçalanır", "Besinler lizozomlarda sindirilir", "Yalnızca bitkilerde görülür", "Enzim kullanılmaz"], "a": 0, "e": "Hücre dışı sindirimde enzimler sindirim kanalına ya da ortama salgılanır; mantarlar ve insan buna örnektir."},
-    {"o": "BİY.10.1.6", "d": 2, "q": "İnce bağırsaktaki villusların görevi nedir?", "s": ["Emilim yüzeyini artırmak", "Besinleri mekanik olarak öğütmek", "Safra üretmek", "Midenin asitliğini artırmak"], "a": 0, "e": "Villuslar ince bağırsak iç yüzeyini çok genişletir; böylece besinlerin kana ve lenfe emilimi hızlanır."},
-    {"o": "BİY.10.1.7", "d": 3, "q": "Oksijenli solunumda en çok ATP'nin üretildiği evre hangisidir?", "s": ["Elektron taşıma sistemi", "Glikoliz", "Krebs döngüsü", "Fermantasyon"], "a": 0, "e": "Mitokondri iç zarındaki elektron taşıma sistemi oksidatif fosforilasyonla ATP'nin büyük çoğunluğunu üretir."},
-    {"o": "BİY.10.1.8", "d": 3, "q": "Aynı kütledeki besinlerden en fazla enerji hangisinin yıkımıyla elde edilir?", "s": ["Yağlar", "Karbohidratlar", "Proteinler", "Vitaminler"], "a": 0, "e": "Yağların gramı yaklaşık 9 kcal, karbohidrat ve proteinlerin gramı ise yaklaşık 4 kcal enerji verir."},
-    {"o": "BİY.10.1.9", "d": 2, "q": "Laktik asit fermantasyonu insanda hangi durumda görülür?", "s": ["Yoğun egzersizde kas hücrelerine yeterli oksijen gitmediğinde", "Uyku sırasında", "Sindirim sırasında midede", "Yalnızca sinir hücrelerinde"], "a": 0, "e": "Oksijen yetersizliğinde kas hücreleri glikozu laktik aside parçalayarak az miktarda ATP üretir."}
+    {
+      "o": "BİY.10.1.2",
+      "d": 2,
+      "q": "Fotosentez için gerekli olan maddeler hangileridir?",
+      "s": [
+        "Karbon dioksit ve su",
+        "Oksijen ve glikoz",
+        "Azot ve oksijen",
+        "Glikoz ve su"
+      ],
+      "a": 0,
+      "e": "Fotosentezde CO₂ ve H₂O, ışık enerjisi ve klorofil yardımıyla glikoz ve O₂'ye dönüştürülür."
+    },
+    {
+      "o": "BİY.10.1.2",
+      "d": 2,
+      "q": "Fotosentezde ışık enerjisini soğuran pigment hangisidir?",
+      "s": [
+        "Klorofil",
+        "Hemoglobin",
+        "Melanin",
+        "Keratin"
+      ],
+      "a": 0,
+      "e": "Klorofil, kloroplastlarda bulunan ve ışık enerjisini soğuran yeşil pigmenttir."
+    },
+    {
+      "o": "BİY.10.1.7",
+      "d": 2,
+      "q": "Oksijenli solunumun son ürünleri hangileridir?",
+      "s": [
+        "CO₂, H₂O ve ATP",
+        "Glikoz ve O₂",
+        "Etil alkol ve CO₂",
+        "Laktik asit ve ATP"
+      ],
+      "a": 0,
+      "e": "Glikoz oksijenli solunumla CO₂ ve H₂O'ya kadar parçalanır ve bol miktarda ATP üretilir."
+    },
+    {
+      "o": "BİY.10.1.9",
+      "d": 3,
+      "q": "Hamurun mayalanmasında görev alan süreç hangisidir?",
+      "s": [
+        "Etil alkol fermantasyonu",
+        "Laktik asit fermantasyonu",
+        "Fotosentez",
+        "Kemosentez"
+      ],
+      "a": 0,
+      "e": "Maya mantarları etil alkol fermantasyonu yapar; açığa çıkan CO₂ hamurun kabarmasını sağlar."
+    },
+    {
+      "o": "BİY.10.1.6",
+      "d": 3,
+      "q": "İnsanda besinlerin kana emiliminin büyük kısmı nerede gerçekleşir?",
+      "s": [
+        "İnce bağırsak",
+        "Mide",
+        "Kalın bağırsak",
+        "Yemek borusu"
+      ],
+      "a": 0,
+      "e": "İnce bağırsaktaki villuslar emilim yüzeyini büyük ölçüde artırır; besinlerin büyük kısmı burada emilir."
+    },
+    {
+      "o": "BİY.10.1.1",
+      "d": 1,
+      "q": "Hücrede enerji taşıyan ve doğrudan kullanılan molekül hangisidir?",
+      "s": [
+        "ATP",
+        "DNA",
+        "Glikojen",
+        "Selüloz"
+      ],
+      "a": 0,
+      "e": "Hücre, besinlerden elde ettiği enerjiyi ATP'ye aktarır ve metabolik işlerde ATP'yi kullanır."
+    },
+    {
+      "o": "BİY.10.1.2",
+      "d": 2,
+      "q": "Fotosentezde açığa çıkan oksijen hangi molekülün parçalanmasından gelir?",
+      "s": [
+        "Su",
+        "Karbondioksit",
+        "Glikoz",
+        "Klorofil"
+      ],
+      "a": 0,
+      "e": "Işığa bağımlı tepkimelerde su parçalanır (fotoliz); açığa çıkan oksijen atmosfere verilir."
+    },
+    {
+      "o": "BİY.10.1.2",
+      "d": 3,
+      "q": "Fotosentezin ışıktan bağımsız tepkimelerinde (Calvin döngüsü) hangi olay gerçekleşir?",
+      "s": [
+        "Karbondioksit tutularak organik madde üretilir",
+        "Su parçalanarak oksijen açığa çıkar",
+        "Işık enerjisi klorofil tarafından soğurulur",
+        "Glikoz parçalanarak ATP üretilir"
+      ],
+      "a": 0,
+      "e": "Calvin döngüsünde ışık tepkimelerinden gelen ATP ve NADPH kullanılarak CO₂ şekere dönüştürülür."
+    },
+    {
+      "o": "BİY.10.1.3",
+      "d": 3,
+      "q": "Su bitkisinin ışık şiddeti artırıldığında birim zamanda çıkardığı gaz kabarcığı sayısı artıyor. Bu deneyden çıkarılabilecek sonuç hangisidir?",
+      "s": [
+        "Işık şiddeti belli bir değere kadar fotosentez hızını artırır",
+        "Işık fotosentezi durdurur",
+        "Bitki ışıkta oksijen tüketir",
+        "Kabarcıklar karbondioksittir"
+      ],
+      "a": 0,
+      "e": "Kabarcıklar fotosentezde üretilen oksijendir; sayılarının artması fotosentez hızının arttığını gösterir."
+    },
+    {
+      "o": "BİY.10.1.4",
+      "d": 2,
+      "q": "Kemosentez yapan canlılar organik madde üretmek için hangi enerjiyi kullanır?",
+      "s": [
+        "İnorganik maddelerin oksitlenmesinden elde edilen kimyasal enerji",
+        "Güneş ışığı",
+        "Başka canlıları yiyerek aldıkları enerji",
+        "Isı enerjisi"
+      ],
+      "a": 0,
+      "e": "Nitrifikasyon bakterileri gibi kemosentetik canlılar amonyak gibi maddeleri oksitleyerek enerji sağlar."
+    },
+    {
+      "o": "BİY.10.1.5",
+      "d": 2,
+      "q": "Hücre dışı sindirim için hangisi doğrudur?",
+      "s": [
+        "Enzimler hücre dışına salgılanarak besinler parçalanır",
+        "Besinler lizozomlarda sindirilir",
+        "Yalnızca bitkilerde görülür",
+        "Enzim kullanılmaz"
+      ],
+      "a": 0,
+      "e": "Hücre dışı sindirimde enzimler sindirim kanalına ya da ortama salgılanır; mantarlar ve insan buna örnektir."
+    },
+    {
+      "o": "BİY.10.1.6",
+      "d": 2,
+      "q": "İnce bağırsaktaki villusların görevi nedir?",
+      "s": [
+        "Emilim yüzeyini artırmak",
+        "Besinleri mekanik olarak öğütmek",
+        "Safra üretmek",
+        "Midenin asitliğini artırmak"
+      ],
+      "a": 0,
+      "e": "Villuslar ince bağırsak iç yüzeyini çok genişletir; böylece besinlerin kana ve lenfe emilimi hızlanır."
+    },
+    {
+      "o": "BİY.10.1.7",
+      "d": 3,
+      "q": "Oksijenli solunumda en çok ATP'nin üretildiği evre hangisidir?",
+      "s": [
+        "Elektron taşıma sistemi",
+        "Glikoliz",
+        "Krebs döngüsü",
+        "Fermantasyon"
+      ],
+      "a": 0,
+      "e": "Mitokondri iç zarındaki elektron taşıma sistemi oksidatif fosforilasyonla ATP'nin büyük çoğunluğunu üretir."
+    },
+    {
+      "o": "BİY.10.1.8",
+      "d": 3,
+      "q": "Aynı kütledeki besinlerden en fazla enerji hangisinin yıkımıyla elde edilir?",
+      "s": [
+        "Yağlar",
+        "Karbohidratlar",
+        "Proteinler",
+        "Vitaminler"
+      ],
+      "a": 0,
+      "e": "Yağların gramı yaklaşık 9 kcal, karbohidrat ve proteinlerin gramı ise yaklaşık 4 kcal enerji verir."
+    },
+    {
+      "o": "BİY.10.1.9",
+      "d": 2,
+      "q": "Laktik asit fermantasyonu insanda hangi durumda görülür?",
+      "s": [
+        "Yoğun egzersizde kas hücrelerine yeterli oksijen gitmediğinde",
+        "Uyku sırasında",
+        "Sindirim sırasında midede",
+        "Yalnızca sinir hücrelerinde"
+      ],
+      "a": 0,
+      "e": "Oksijen yetersizliğinde kas hücreleri glikozu laktik aside parçalayarak az miktarda ATP üretir."
+    },
+    {
+      "o": "BİY.10.1.1",
+      "d": 2,
+      "q": "Hücrede biyokimyasal tepkimeler için doğrudan kullanılan temel enerji molekülü hangisidir?",
+      "s": [
+        "ATP",
+        "DNA",
+        "Nişasta",
+        "Selüloz"
+      ],
+      "a": 0,
+      "e": "ATP (Adenozin trifosfat) hücrenin doğrudan kullanabildiği enerji para birimidir."
+    },
+    {
+      "o": "BİY.10.1.2",
+      "d": 2,
+      "q": "Fotosentez sırasında atmosfere verilen oksijen gazının kaynağı hangi moleküldür?",
+      "s": [
+        "Su (H₂O)",
+        "Karbondioksit (CO₂)",
+        "Glikoz",
+        "Azot"
+      ],
+      "a": 0,
+      "e": "Fotoliz ile suyun parçalanması sonucu serbest oksijen (O₂) açığa çıkar."
+    },
+    {
+      "o": "BİY.10.1.3",
+      "d": 3,
+      "q": "Oksijenli solunumun evrelerinden hangisi tüm canlılarda sitoplazmada gerçekleşir?",
+      "s": [
+        "Glikoliz",
+        "Krebs döngüsü",
+        "ETS",
+        "Calvin döngüsü"
+      ],
+      "a": 0,
+      "e": "Glikoliz, oksijenli/oksijensiz solunum ve fermantasyonun tamamında sitoplazmada gerçekleşen ortak evredir."
+    },
+    {
+      "o": "BİY.10.1.4",
+      "d": 3,
+      "q": "Yoğun egzersiz sırasında insan çizgili kas hücrelerinde yorgunluğa neden olan fermantasyon ürünü hangisidir?",
+      "s": [
+        "Laktik asit",
+        "Etil alkol",
+        "Asetik asit",
+        "Oksijen"
+      ],
+      "a": 0,
+      "e": "Yeterli oksijen gelmediğinde kaslarda laktik asit fermantasyonu gerçekleşir."
+    },
+    {
+      "o": "BİY.10.1.2",
+      "d": 2,
+      "q": "Klorofil pigmenti fotosentezde hangi ışıkları en fazla soğurur?",
+      "s": [
+        "Mor ve kırmızı",
+        "Yeşil ve sarı",
+        "Yalnızca yeşil",
+        "Kızılötesi"
+      ],
+      "a": 0,
+      "e": "Klorofil yeşil ışığı yansıttığı için yeşil görünür; mor ve kırmızı ışığı en fazla soğurur."
+    }
   ],
   "lise-10-biyoloji-t2": [
-    {"o": "BİY.10.2.1", "d": 2, "q": "Aşağıdakilerden hangisi ekosistemin cansız (abiyotik) bileşenidir?", "s": ["Sıcaklık", "Bakteri", "Bitki", "Mantar"], "a": 0, "e": "Sıcaklık, ışık, su, mineraller cansız bileşenlerdir. Bakteri, bitki ve mantar canlı bileşenlerdir."},
-    {"o": "BİY.10.2.3", "d": 2, "q": "Bir besin zincirinde bir basamaktan diğerine aktarılan enerji yaklaşık yüzde kaçtır?", "s": ["%10", "%50", "%90", "%100"], "a": 0, "e": "Enerjinin büyük kısmı solunum ve ısı ile kaybolur; bir üst basamağa ortalama %10 aktarılır."},
-    {"o": "BİY.10.2.2", "d": 3, "q": "Bir türün bireylerinin diğer türe zarar vermeden ondan yararlandığı ilişkiye ne ad verilir?", "s": ["Kommensalizm", "Parazitlik", "Mutualizm", "Avcılık"], "a": 0, "e": "Kommensalizmde bir tür yararlanır, diğeri etkilenmez. Mutualizmde iki tür de yararlanır, parazitlikte biri zarar görür."},
-    {"o": "BİY.10.2.4", "d": 3, "q": "Atmosferdeki azotu bitkilerin kullanabileceği biçime dönüştüren canlılar hangileridir?", "s": ["Azot bağlayıcı bakteriler", "Çiçekli bitkiler", "Otçul hayvanlar", "Mantarlar"], "a": 0, "e": "Baklagillerin köklerindeki Rhizobium gibi bakteriler atmosferdeki N₂'yi amonyağa dönüştürür."},
-    {"o": "BİY.10.2.7", "d": 2, "q": "Ekolojik ayak izini küçültmeye yönelik davranış hangisidir?", "s": ["Toplu taşıma kullanmak ve atıkları ayrıştırmak", "Tek kullanımlık ürünleri artırmak", "Işıkları sürekli açık bırakmak", "Her gün özel araçla kısa mesafeye gitmek"], "a": 0, "e": "Toplu taşıma enerji tüketimini, geri dönüşüm ise kaynak kullanımını azaltır; böylece ekolojik ayak izi küçülür."},
-    {"o": "BİY.10.2.1", "d": 2, "q": "Ekosistemde ölü organizmaları parçalayarak maddelerin toprağa dönmesini sağlayan canlılar hangileridir?", "s": ["Ayrıştırıcılar", "Üreticiler", "Otçullar", "Etçiller"], "a": 0, "e": "Bakteri ve mantarlar gibi ayrıştırıcılar organik maddeleri parçalayarak inorganik maddeleri tekrar ekosisteme kazandırır."},
-    {"o": "BİY.10.2.2", "d": 2, "q": "Bir canlının diğerine zarar vererek ondan yararlandığı ilişkiye ne ad verilir?", "s": ["Parazitlik", "Mutualizm", "Kommensalizm", "Rekabet"], "a": 0, "e": "Parazit, konağından besin sağlarken ona zarar verir; bit ve tenya buna örnektir."},
-    {"o": "BİY.10.2.2", "d": 3, "q": "Bir popülasyonun büyüklüğünü artıran etkenler hangisinde birlikte verilmiştir?", "s": ["Doğum ve göçle gelen bireyler", "Ölüm ve göçle giden bireyler", "Doğum ve ölüm", "Hastalık ve avlanma"], "a": 0, "e": "Popülasyon doğumlar ve dışarıdan gelen göçlerle artar; ölümler ve dışarı göçlerle azalır."},
-    {"o": "BİY.10.2.3", "d": 3, "q": "Üreticilerde 10 000 kJ enerji bulunan bir besin zincirinde üçüncül tüketiciye yaklaşık kaç kJ enerji ulaşır?", "s": ["10", "100", "1000", "1"], "a": 0, "e": "Her basamağa yaklaşık %10 aktarılır: birincil 1000, ikincil 100, üçüncül tüketici 10 kJ alır."},
-    {"o": "BİY.10.2.4", "d": 2, "q": "Karbon döngüsünde atmosfere karbondioksit veren olaylar hangisinde birlikte verilmiştir?", "s": ["Solunum ve fosil yakıtların yanması", "Fotosentez ve kemosentez", "Fotosentez ve fosilleşme", "Yalnızca fotosentez"], "a": 0, "e": "Solunum, yanma ve ayrışma CO₂ açığa çıkarır; fotosentez ise atmosferden CO₂ tutar."},
-    {"o": "BİY.10.2.5", "d": 2, "q": "Ekolojik sürdürülebilirliğin temel amacı nedir?", "s": ["Bugünün ihtiyaçlarını gelecek nesillerin kaynaklarını tüketmeden karşılamak", "Doğal kaynakları en hızlı şekilde kullanmak", "Yalnızca ekonomik büyümeyi artırmak", "Tüm doğal alanları tarıma açmak"], "a": 0, "e": "Sürdürülebilirlik, kaynakların yenilenme hızını aşmadan kullanılmasını ve gelecek nesillere aktarılmasını hedefler."},
-    {"o": "BİY.10.2.6", "d": 2, "q": "Bir göl kenarındaki fabrikanın atıklarını göle bırakmasının en olası sonucu hangisidir?", "s": ["Gölde biyoçeşitliliğin azalması", "Gölün balık sayısının artması", "Suyun daha temiz hâle gelmesi", "Göldeki oksijenin artması"], "a": 0, "e": "Kirleticiler su kalitesini bozar, oksijeni azaltır ve birçok türün ölmesine yol açar."},
-    {"o": "BİY.10.2.7", "d": 2, "q": "Su ayak izini küçültmeye yönelik davranış hangisidir?", "s": ["Diş fırçalarken musluğu kapatmak", "Bahçeyi öğle sıcağında sulamak", "Damlayan musluğu tamir ettirmemek", "Bulaşıkları akan suyun altında yıkamak"], "a": 0, "e": "Gereksiz su kullanımını azaltan her davranış su ayak izini küçültür."},
-    {"o": "BİY.10.2.8", "d": 2, "q": "Nesli tehlikedeki türleri korumak için alınan önlemlerden biri hangisidir?", "s": ["Doğal yaşam alanlarının koruma altına alınması", "Yaşam alanlarının yapılaşmaya açılması", "Kaçak avcılığın serbest bırakılması", "Yabancı türlerin doğaya salınması"], "a": 0, "e": "Milli parklar ve koruma alanları türlerin yaşam alanlarını güvence altına alır."},
-    {"o": "BİY.10.2.9", "d": 1, "q": "Atık pillerin çöpe atılmaması gerekir çünkü:", "s": ["İçerdikleri ağır metaller toprağı ve suyu kirletir", "Pillerin tekrar kullanılması imkânsızdır", "Çöpte kendiliğinden şarj olurlar", "Zararsız oldukları için ayrı toplanmaları gereksizdir"], "a": 0, "e": "Pillerdeki cıva, kadmiyum gibi ağır metaller toprağa ve yeraltı suyuna karışır; bu yüzden ayrı toplanmalıdır."}
+    {
+      "o": "BİY.10.2.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi ekosistemin cansız (abiyotik) bileşenidir?",
+      "s": [
+        "Sıcaklık",
+        "Bakteri",
+        "Bitki",
+        "Mantar"
+      ],
+      "a": 0,
+      "e": "Sıcaklık, ışık, su, mineraller cansız bileşenlerdir. Bakteri, bitki ve mantar canlı bileşenlerdir."
+    },
+    {
+      "o": "BİY.10.2.3",
+      "d": 2,
+      "q": "Bir besin zincirinde bir basamaktan diğerine aktarılan enerji yaklaşık yüzde kaçtır?",
+      "s": [
+        "%10",
+        "%50",
+        "%90",
+        "%100"
+      ],
+      "a": 0,
+      "e": "Enerjinin büyük kısmı solunum ve ısı ile kaybolur; bir üst basamağa ortalama %10 aktarılır."
+    },
+    {
+      "o": "BİY.10.2.2",
+      "d": 3,
+      "q": "Bir türün bireylerinin diğer türe zarar vermeden ondan yararlandığı ilişkiye ne ad verilir?",
+      "s": [
+        "Kommensalizm",
+        "Parazitlik",
+        "Mutualizm",
+        "Avcılık"
+      ],
+      "a": 0,
+      "e": "Kommensalizmde bir tür yararlanır, diğeri etkilenmez. Mutualizmde iki tür de yararlanır, parazitlikte biri zarar görür."
+    },
+    {
+      "o": "BİY.10.2.4",
+      "d": 3,
+      "q": "Atmosferdeki azotu bitkilerin kullanabileceği biçime dönüştüren canlılar hangileridir?",
+      "s": [
+        "Azot bağlayıcı bakteriler",
+        "Çiçekli bitkiler",
+        "Otçul hayvanlar",
+        "Mantarlar"
+      ],
+      "a": 0,
+      "e": "Baklagillerin köklerindeki Rhizobium gibi bakteriler atmosferdeki N₂'yi amonyağa dönüştürür."
+    },
+    {
+      "o": "BİY.10.2.7",
+      "d": 2,
+      "q": "Ekolojik ayak izini küçültmeye yönelik davranış hangisidir?",
+      "s": [
+        "Toplu taşıma kullanmak ve atıkları ayrıştırmak",
+        "Tek kullanımlık ürünleri artırmak",
+        "Işıkları sürekli açık bırakmak",
+        "Her gün özel araçla kısa mesafeye gitmek"
+      ],
+      "a": 0,
+      "e": "Toplu taşıma enerji tüketimini, geri dönüşüm ise kaynak kullanımını azaltır; böylece ekolojik ayak izi küçülür."
+    },
+    {
+      "o": "BİY.10.2.1",
+      "d": 2,
+      "q": "Ekosistemde ölü organizmaları parçalayarak maddelerin toprağa dönmesini sağlayan canlılar hangileridir?",
+      "s": [
+        "Ayrıştırıcılar",
+        "Üreticiler",
+        "Otçullar",
+        "Etçiller"
+      ],
+      "a": 0,
+      "e": "Bakteri ve mantarlar gibi ayrıştırıcılar organik maddeleri parçalayarak inorganik maddeleri tekrar ekosisteme kazandırır."
+    },
+    {
+      "o": "BİY.10.2.2",
+      "d": 2,
+      "q": "Bir canlının diğerine zarar vererek ondan yararlandığı ilişkiye ne ad verilir?",
+      "s": [
+        "Parazitlik",
+        "Mutualizm",
+        "Kommensalizm",
+        "Rekabet"
+      ],
+      "a": 0,
+      "e": "Parazit, konağından besin sağlarken ona zarar verir; bit ve tenya buna örnektir."
+    },
+    {
+      "o": "BİY.10.2.2",
+      "d": 3,
+      "q": "Bir popülasyonun büyüklüğünü artıran etkenler hangisinde birlikte verilmiştir?",
+      "s": [
+        "Doğum ve göçle gelen bireyler",
+        "Ölüm ve göçle giden bireyler",
+        "Doğum ve ölüm",
+        "Hastalık ve avlanma"
+      ],
+      "a": 0,
+      "e": "Popülasyon doğumlar ve dışarıdan gelen göçlerle artar; ölümler ve dışarı göçlerle azalır."
+    },
+    {
+      "o": "BİY.10.2.3",
+      "d": 3,
+      "q": "Üreticilerde 10 000 kJ enerji bulunan bir besin zincirinde üçüncül tüketiciye yaklaşık kaç kJ enerji ulaşır?",
+      "s": [
+        "10",
+        "100",
+        "1000",
+        "1"
+      ],
+      "a": 0,
+      "e": "Her basamağa yaklaşık %10 aktarılır: birincil 1000, ikincil 100, üçüncül tüketici 10 kJ alır."
+    },
+    {
+      "o": "BİY.10.2.4",
+      "d": 2,
+      "q": "Karbon döngüsünde atmosfere karbondioksit veren olaylar hangisinde birlikte verilmiştir?",
+      "s": [
+        "Solunum ve fosil yakıtların yanması",
+        "Fotosentez ve kemosentez",
+        "Fotosentez ve fosilleşme",
+        "Yalnızca fotosentez"
+      ],
+      "a": 0,
+      "e": "Solunum, yanma ve ayrışma CO₂ açığa çıkarır; fotosentez ise atmosferden CO₂ tutar."
+    },
+    {
+      "o": "BİY.10.2.5",
+      "d": 2,
+      "q": "Ekolojik sürdürülebilirliğin temel amacı nedir?",
+      "s": [
+        "Bugünün ihtiyaçlarını gelecek nesillerin kaynaklarını tüketmeden karşılamak",
+        "Doğal kaynakları en hızlı şekilde kullanmak",
+        "Yalnızca ekonomik büyümeyi artırmak",
+        "Tüm doğal alanları tarıma açmak"
+      ],
+      "a": 0,
+      "e": "Sürdürülebilirlik, kaynakların yenilenme hızını aşmadan kullanılmasını ve gelecek nesillere aktarılmasını hedefler."
+    },
+    {
+      "o": "BİY.10.2.6",
+      "d": 2,
+      "q": "Bir göl kenarındaki fabrikanın atıklarını göle bırakmasının en olası sonucu hangisidir?",
+      "s": [
+        "Gölde biyoçeşitliliğin azalması",
+        "Gölün balık sayısının artması",
+        "Suyun daha temiz hâle gelmesi",
+        "Göldeki oksijenin artması"
+      ],
+      "a": 0,
+      "e": "Kirleticiler su kalitesini bozar, oksijeni azaltır ve birçok türün ölmesine yol açar."
+    },
+    {
+      "o": "BİY.10.2.7",
+      "d": 2,
+      "q": "Su ayak izini küçültmeye yönelik davranış hangisidir?",
+      "s": [
+        "Diş fırçalarken musluğu kapatmak",
+        "Bahçeyi öğle sıcağında sulamak",
+        "Damlayan musluğu tamir ettirmemek",
+        "Bulaşıkları akan suyun altında yıkamak"
+      ],
+      "a": 0,
+      "e": "Gereksiz su kullanımını azaltan her davranış su ayak izini küçültür."
+    },
+    {
+      "o": "BİY.10.2.8",
+      "d": 2,
+      "q": "Nesli tehlikedeki türleri korumak için alınan önlemlerden biri hangisidir?",
+      "s": [
+        "Doğal yaşam alanlarının koruma altına alınması",
+        "Yaşam alanlarının yapılaşmaya açılması",
+        "Kaçak avcılığın serbest bırakılması",
+        "Yabancı türlerin doğaya salınması"
+      ],
+      "a": 0,
+      "e": "Milli parklar ve koruma alanları türlerin yaşam alanlarını güvence altına alır."
+    },
+    {
+      "o": "BİY.10.2.9",
+      "d": 1,
+      "q": "Atık pillerin çöpe atılmaması gerekir çünkü:",
+      "s": [
+        "İçerdikleri ağır metaller toprağı ve suyu kirletir",
+        "Pillerin tekrar kullanılması imkânsızdır",
+        "Çöpte kendiliğinden şarj olurlar",
+        "Zararsız oldukları için ayrı toplanmaları gereksizdir"
+      ],
+      "a": 0,
+      "e": "Pillerdeki cıva, kadmiyum gibi ağır metaller toprağa ve yeraltı suyuna karışır; bu yüzden ayrı toplanmalıdır."
+    },
+    {
+      "o": "BİY.10.2.1",
+      "d": 2,
+      "q": "Bir besin zincirinde üreticilerden tüketicilere doğru gidildikçe aktarılan enerji miktarı nasıl değişir?",
+      "s": [
+        "Her basamakta yaklaşık %10 aktarılır, giderek azalır.",
+        "Her basamakta iki katına çıkar.",
+        "Hiç değişmez.",
+        "Son tüketicide en fazla olur."
+      ],
+      "a": 0,
+      "e": "%10 kuralına göre bir üst trofik düzeye enerjinin yalnızca ~%10'u aktarılır."
+    },
+    {
+      "o": "BİY.10.2.2",
+      "d": 2,
+      "q": "Ölü organizmaları parçalayarak inorganik maddeleri doğaya geri kazandıran canlı grubu hangisidir?",
+      "s": [
+        "Ayrıştırıcılar (saprofitler)",
+        "Üreticiler",
+        "Otçullar",
+        "Etçiller"
+      ],
+      "a": 0,
+      "e": "Saprofit bakteri ve mantarlar madde döngülerinin devamlılığını sağlar."
+    },
+    {
+      "o": "BİY.10.2.3",
+      "d": 3,
+      "q": "Besin piramidinde tabandan tepeye doğru çıkıldıkça aşağıdakilerden hangisi ARTAR?",
+      "s": [
+        "Dokularda biriken zehirli madde (biyolojik birikim)",
+        "Birey sayısı",
+        "Toplam biyokütle",
+        "Aktarılan enerji"
+      ],
+      "a": 0,
+      "e": "Üst basamaklara çıkıldıkça biyokütle ve enerji azalırken dokulardaki toksik birikim artar."
+    },
+    {
+      "o": "BİY.10.2.4",
+      "d": 2,
+      "q": "Atmosferdeki serbest azotun bitkilerin kullanabileceği tuzlara dönüştürülmesinde hangi canlılar görev alır?",
+      "s": [
+        "Azot bağlayıcı bakteriler",
+        "Virüsler",
+        "Memeliler",
+        "Kuşlar"
+      ],
+      "a": 0,
+      "e": "Baklagillerin kök yumrularındaki Rhizobium gibi bakteriler azotu bağlar."
+    },
+    {
+      "o": "BİY.10.2.1",
+      "d": 2,
+      "q": "Belirli bir alanda yaşayan aynı türe ait bireylerin oluşturduğu topluluğa ne ad verilir?",
+      "s": [
+        "Popülasyon",
+        "Komünite",
+        "Ekosistem",
+        "Biyosfer"
+      ],
+      "a": 0,
+      "e": "Aynı tür bireyler popülasyonu, farklı türler komüniteyi oluşturur."
+    }
   ],
   "lise-11-biyoloji-t1": [
-    {"o": "BİY.11.1.7", "d": 2, "q": "Sinir sisteminde uyartıyı ileten temel hücre hangisidir?", "s": ["Nöron", "Eritrosit", "Osteosit", "Lökosit"], "a": 0, "e": "Nöronlar, elektriksel ve kimyasal sinyallerle uyartı ileten sinir hücreleridir."},
-    {"o": "BİY.11.1.8", "d": 2, "q": "Sıcak bir yüzeye değen elimizi düşünmeden hemen çekmemiz hangi olayla açıklanır?", "s": ["Refleks", "İstemli hareket", "Hormonal tepki", "Öğrenilmiş davranış"], "a": 0, "e": "Refleksler omurilik tarafından yönetilen, beyne ulaşmadan gerçekleşen hızlı ve istemsiz tepkilerdir."},
-    {"o": "BİY.11.1.2", "d": 3, "q": "Bitkilerde gövdenin ışığa doğru yönelmesini sağlayan hormon hangisidir?", "s": ["Oksin", "Absisik asit", "Etilen", "İnsülin"], "a": 0, "e": "Oksin, gövdenin gölgede kalan tarafında birikerek bu taraftaki hücrelerin daha çok uzamasını sağlar; gövde ışığa doğru eğilir."},
-    {"o": "BİY.11.1.11", "d": 2, "q": "Aşı ile kazanılan bağışıklık hangi türdendir?", "s": ["Aktif yapay bağışıklık", "Pasif doğal bağışıklık", "Doğuştan bağışıklık", "Pasif yapay bağışıklık"], "a": 0, "e": "Aşı vücudun kendi antikorlarını üretmesini sağlar (aktif); bu bağışıklık dışarıdan uygulamayla kazanıldığı için yapaydır."},
-    {"o": "BİY.11.1.10", "d": 3, "q": "İskelet kasının kasılmasında aktin ve miyozin iplikleri arasındaki kaymayı sağlayan enerji kaynağı nedir?", "s": ["ATP", "DNA", "Glikojen", "Kolesterol"], "a": 0, "e": "Kayan iplikler modeline göre miyozin başları ATP'nin enerjisini kullanarak aktin ipliklerini çeker ve kas kasılır."},
-    {"o": "BİY.11.1.2", "d": 2, "q": "Meyvelerin olgunlaşmasını hızlandıran gaz hâlindeki bitki hormonu hangisidir?", "s": ["Etilen", "Oksin", "Sitokinin", "Giberellin"], "a": 0, "e": "Etilen meyve olgunlaşmasını ve yaprak dökümünü hızlandırır; bu yüzden olgun muz yanındaki meyveler daha çabuk olgunlaşır."},
-    {"o": "BİY.11.1.3", "d": 2, "q": "Küstüm otunun dokunulduğunda yapraklarını kapatması hangi tür bitki hareketidir?", "s": ["Irganım (nasti)", "Yönelim (tropizma)", "Taksi", "Fotosentez"], "a": 0, "e": "Uyarının yönünden bağımsız olarak gerçekleşen bu hareket dokunmaya karşı ırganımdır (tigmonasti)."},
-    {"o": "BİY.11.1.4", "d": 3, "q": "Yatay konuma getirilen saksıdaki bitkinin kökü aşağı, gövdesi yukarı doğru büküldü. Bu deney hangi yönelimi gösterir?", "s": ["Yerçekimine yönelim (gravitropizma)", "Işığa yönelim", "Suya yönelim", "Dokunmaya yönelim"], "a": 0, "e": "Kök yerçekimi yönünde (pozitif), gövde ise ters yönde (negatif) yönelir."},
-    {"o": "BİY.11.1.5", "d": 2, "q": "Gözde ışığa duyarlı reseptörlerin bulunduğu tabaka hangisidir?", "s": ["Ağ tabaka (retina)", "Sert tabaka", "Kornea", "İris"], "a": 0, "e": "Retinadaki çubuk ve koni hücreleri ışığı algılayarak sinir uyartısına dönüştürür."},
-    {"o": "BİY.11.1.5", "d": 2, "q": "Vücudun dengesini sağlayan yapılar hangi organda bulunur?", "s": ["İç kulak", "Dil", "Burun", "Deri"], "a": 0, "e": "İç kulaktaki yarım daire kanalları ve dehliz vücudun konumunu ve dengesini algılar."},
-    {"o": "BİY.11.1.6", "d": 3, "q": "Hidranın ağ şeklindeki sinir sistemi ile insanın merkezî sinir sistemi karşılaştırıldığında hangisi doğrudur?", "s": ["İnsanda uyartılar belirli merkezlerde değerlendirilir, hidrada belirgin merkez yoktur", "İkisinde de beyin bulunur", "Hidrada omurilik vardır", "İnsanda sinir hücresi bulunmaz"], "a": 0, "e": "Basit canlılarda sinir hücreleri vücuda dağınık yayılır; gelişmiş canlılarda beyin ve omurilik gibi merkezler oluşur."},
-    {"o": "BİY.11.1.7", "d": 2, "q": "Vücudun denge ve kas koordinasyonunu sağlayan beyin bölümü hangisidir?", "s": ["Beyincik", "Omurilik soğanı", "Hipotalamus", "Uç beyin"], "a": 0, "e": "Beyincik hareketlerin uyumlu ve dengeli yapılmasını sağlar."},
-    {"o": "BİY.11.1.9", "d": 2, "q": "Kasları kemiklere bağlayan yapı hangisidir?", "s": ["Kiriş (tendon)", "Bağ (ligament)", "Kıkırdak", "Eklem sıvısı"], "a": 0, "e": "Tendonlar kası kemiğe bağlar; ligamentler ise kemikleri birbirine bağlar."},
-    {"o": "BİY.11.1.11", "d": 2, "q": "Anneden bebeğe sütle antikor geçmesiyle kazanılan bağışıklık hangisidir?", "s": ["Doğal pasif bağışıklık", "Yapay aktif bağışıklık", "Doğal aktif bağışıklık", "Yapay pasif bağışıklık"], "a": 0, "e": "Antikorlar hazır olarak ve doğal yolla alındığı için doğal pasif bağışıklıktır."},
-    {"o": "BİY.11.1.12", "d": 3, "q": "Alerjik tepki nasıl oluşur?", "s": ["Bağışıklık sisteminin zararsız bir maddeye aşırı tepki vermesiyle", "Bağışıklık sisteminin tamamen çalışmamasıyla", "Vücutta antikor hiç üretilmemesiyle", "Yalnızca bakteriyel enfeksiyonla"], "a": 0, "e": "Polen gibi zararsız maddeler alerjen olarak algılanır; histamin salgılanması kaşıntı ve hapşırık gibi belirtilere yol açar."}
+    {
+      "o": "BİY.11.1.7",
+      "d": 2,
+      "q": "Sinir sisteminde uyartıyı ileten temel hücre hangisidir?",
+      "s": [
+        "Nöron",
+        "Eritrosit",
+        "Osteosit",
+        "Lökosit"
+      ],
+      "a": 0,
+      "e": "Nöronlar, elektriksel ve kimyasal sinyallerle uyartı ileten sinir hücreleridir."
+    },
+    {
+      "o": "BİY.11.1.8",
+      "d": 2,
+      "q": "Sıcak bir yüzeye değen elimizi düşünmeden hemen çekmemiz hangi olayla açıklanır?",
+      "s": [
+        "Refleks",
+        "İstemli hareket",
+        "Hormonal tepki",
+        "Öğrenilmiş davranış"
+      ],
+      "a": 0,
+      "e": "Refleksler omurilik tarafından yönetilen, beyne ulaşmadan gerçekleşen hızlı ve istemsiz tepkilerdir."
+    },
+    {
+      "o": "BİY.11.1.2",
+      "d": 3,
+      "q": "Bitkilerde gövdenin ışığa doğru yönelmesini sağlayan hormon hangisidir?",
+      "s": [
+        "Oksin",
+        "Absisik asit",
+        "Etilen",
+        "İnsülin"
+      ],
+      "a": 0,
+      "e": "Oksin, gövdenin gölgede kalan tarafında birikerek bu taraftaki hücrelerin daha çok uzamasını sağlar; gövde ışığa doğru eğilir."
+    },
+    {
+      "o": "BİY.11.1.11",
+      "d": 2,
+      "q": "Aşı ile kazanılan bağışıklık hangi türdendir?",
+      "s": [
+        "Aktif yapay bağışıklık",
+        "Pasif doğal bağışıklık",
+        "Doğuştan bağışıklık",
+        "Pasif yapay bağışıklık"
+      ],
+      "a": 0,
+      "e": "Aşı vücudun kendi antikorlarını üretmesini sağlar (aktif); bu bağışıklık dışarıdan uygulamayla kazanıldığı için yapaydır."
+    },
+    {
+      "o": "BİY.11.1.10",
+      "d": 3,
+      "q": "İskelet kasının kasılmasında aktin ve miyozin iplikleri arasındaki kaymayı sağlayan enerji kaynağı nedir?",
+      "s": [
+        "ATP",
+        "DNA",
+        "Glikojen",
+        "Kolesterol"
+      ],
+      "a": 0,
+      "e": "Kayan iplikler modeline göre miyozin başları ATP'nin enerjisini kullanarak aktin ipliklerini çeker ve kas kasılır."
+    },
+    {
+      "o": "BİY.11.1.2",
+      "d": 2,
+      "q": "Meyvelerin olgunlaşmasını hızlandıran gaz hâlindeki bitki hormonu hangisidir?",
+      "s": [
+        "Etilen",
+        "Oksin",
+        "Sitokinin",
+        "Giberellin"
+      ],
+      "a": 0,
+      "e": "Etilen meyve olgunlaşmasını ve yaprak dökümünü hızlandırır; bu yüzden olgun muz yanındaki meyveler daha çabuk olgunlaşır."
+    },
+    {
+      "o": "BİY.11.1.3",
+      "d": 2,
+      "q": "Küstüm otunun dokunulduğunda yapraklarını kapatması hangi tür bitki hareketidir?",
+      "s": [
+        "Irganım (nasti)",
+        "Yönelim (tropizma)",
+        "Taksi",
+        "Fotosentez"
+      ],
+      "a": 0,
+      "e": "Uyarının yönünden bağımsız olarak gerçekleşen bu hareket dokunmaya karşı ırganımdır (tigmonasti)."
+    },
+    {
+      "o": "BİY.11.1.4",
+      "d": 3,
+      "q": "Yatay konuma getirilen saksıdaki bitkinin kökü aşağı, gövdesi yukarı doğru büküldü. Bu deney hangi yönelimi gösterir?",
+      "s": [
+        "Yerçekimine yönelim (gravitropizma)",
+        "Işığa yönelim",
+        "Suya yönelim",
+        "Dokunmaya yönelim"
+      ],
+      "a": 0,
+      "e": "Kök yerçekimi yönünde (pozitif), gövde ise ters yönde (negatif) yönelir."
+    },
+    {
+      "o": "BİY.11.1.5",
+      "d": 2,
+      "q": "Gözde ışığa duyarlı reseptörlerin bulunduğu tabaka hangisidir?",
+      "s": [
+        "Ağ tabaka (retina)",
+        "Sert tabaka",
+        "Kornea",
+        "İris"
+      ],
+      "a": 0,
+      "e": "Retinadaki çubuk ve koni hücreleri ışığı algılayarak sinir uyartısına dönüştürür."
+    },
+    {
+      "o": "BİY.11.1.5",
+      "d": 2,
+      "q": "Vücudun dengesini sağlayan yapılar hangi organda bulunur?",
+      "s": [
+        "İç kulak",
+        "Dil",
+        "Burun",
+        "Deri"
+      ],
+      "a": 0,
+      "e": "İç kulaktaki yarım daire kanalları ve dehliz vücudun konumunu ve dengesini algılar."
+    },
+    {
+      "o": "BİY.11.1.6",
+      "d": 3,
+      "q": "Hidranın ağ şeklindeki sinir sistemi ile insanın merkezî sinir sistemi karşılaştırıldığında hangisi doğrudur?",
+      "s": [
+        "İnsanda uyartılar belirli merkezlerde değerlendirilir, hidrada belirgin merkez yoktur",
+        "İkisinde de beyin bulunur",
+        "Hidrada omurilik vardır",
+        "İnsanda sinir hücresi bulunmaz"
+      ],
+      "a": 0,
+      "e": "Basit canlılarda sinir hücreleri vücuda dağınık yayılır; gelişmiş canlılarda beyin ve omurilik gibi merkezler oluşur."
+    },
+    {
+      "o": "BİY.11.1.7",
+      "d": 2,
+      "q": "Vücudun denge ve kas koordinasyonunu sağlayan beyin bölümü hangisidir?",
+      "s": [
+        "Beyincik",
+        "Omurilik soğanı",
+        "Hipotalamus",
+        "Uç beyin"
+      ],
+      "a": 0,
+      "e": "Beyincik hareketlerin uyumlu ve dengeli yapılmasını sağlar."
+    },
+    {
+      "o": "BİY.11.1.9",
+      "d": 2,
+      "q": "Kasları kemiklere bağlayan yapı hangisidir?",
+      "s": [
+        "Kiriş (tendon)",
+        "Bağ (ligament)",
+        "Kıkırdak",
+        "Eklem sıvısı"
+      ],
+      "a": 0,
+      "e": "Tendonlar kası kemiğe bağlar; ligamentler ise kemikleri birbirine bağlar."
+    },
+    {
+      "o": "BİY.11.1.11",
+      "d": 2,
+      "q": "Anneden bebeğe sütle antikor geçmesiyle kazanılan bağışıklık hangisidir?",
+      "s": [
+        "Doğal pasif bağışıklık",
+        "Yapay aktif bağışıklık",
+        "Doğal aktif bağışıklık",
+        "Yapay pasif bağışıklık"
+      ],
+      "a": 0,
+      "e": "Antikorlar hazır olarak ve doğal yolla alındığı için doğal pasif bağışıklıktır."
+    },
+    {
+      "o": "BİY.11.1.12",
+      "d": 3,
+      "q": "Alerjik tepki nasıl oluşur?",
+      "s": [
+        "Bağışıklık sisteminin zararsız bir maddeye aşırı tepki vermesiyle",
+        "Bağışıklık sisteminin tamamen çalışmamasıyla",
+        "Vücutta antikor hiç üretilmemesiyle",
+        "Yalnızca bakteriyel enfeksiyonla"
+      ],
+      "a": 0,
+      "e": "Polen gibi zararsız maddeler alerjen olarak algılanır; histamin salgılanması kaşıntı ve hapşırık gibi belirtilere yol açar."
+    },
+    {
+      "o": "BİY.11.1.1",
+      "d": 2,
+      "q": "Sinir hücresinde (nöronda) uyartının iletim yönü aşağıdakilerden hangisidir?",
+      "s": [
+        "Dendrit → Hücre gövdesi → Akson",
+        "Akson → Dendrit → Hücre gövdesi",
+        "Miyelin → Çekirdek → Dendrit",
+        "Sinaps → Akson → Gövde"
+      ],
+      "a": 0,
+      "e": "Bir nöronda impuls her zaman dendritten akson ucuna doğru iletilir."
+    },
+    {
+      "o": "BİY.11.1.2",
+      "d": 2,
+      "q": "Refleks hareketlerinin yönetildiği merkezî sinir sistemi bölümü hangisidir?",
+      "s": [
+        "Omurilik",
+        "Beyincik",
+        "Hipotalamus",
+        "Talamus"
+      ],
+      "a": 0,
+      "e": "Elini sıcak cisimden hızla çekme gibi doğuştan refleksler omurilik tarafından yönetilir."
+    },
+    {
+      "o": "BİY.11.1.3",
+      "d": 3,
+      "q": "Kan şekerini düşüren ve pankreastan salgılanan hormon hangisidir?",
+      "s": [
+        "İnsülin",
+        "Glukagon",
+        "Adrenalin",
+        "Tiroksin"
+      ],
+      "a": 0,
+      "e": "İnsülin glikozun hücrelere geçişini artırarak kan şekerini düşürür; glukagon ise yükseltir."
+    },
+    {
+      "o": "BİY.11.1.4",
+      "d": 2,
+      "q": "Vücudun dengesini ve kas koordinasyonunu sağlayan beyin bölümü hangisidir?",
+      "s": [
+        "Beyincik",
+        "Omurilik soğanı",
+        "Hipofiz",
+        "Kornea"
+      ],
+      "a": 0,
+      "e": "Beyincik kulaktaki yarım daire kanallarıyla birlikte hareket ve dengeyi düzenler."
+    },
+    {
+      "o": "BİY.11.1.1",
+      "d": 3,
+      "q": "Miyelin kılıf bulunduran aksonlarda impuls iletimi neden daha hızlıdır?",
+      "s": [
+        "Atlamalı iletim (Ranvier boğumları arasında) gerçekleştiği için",
+        "Nöron daha kısa olduğu için",
+        "ATP harcanmadığı için",
+        "Sinaps olmadığı için"
+      ],
+      "a": 0,
+      "e": "Miyelin kılıf yalıtım sağlar ve impuls Ranvier boğumlarından atlayarak çok hızlı ilerler."
+    }
   ],
   "lise-11-biyoloji-t2": [
-    {"o": "BİY.11.2.5", "d": 2, "q": "Kan şekerini düşüren hormon hangisidir?", "s": ["İnsülin", "Glukagon", "Adrenalin", "Tiroksin"], "a": 0, "e": "Pankreasın salgıladığı insülin, glikozun hücrelere alınmasını sağlayarak kan şekerini düşürür. Glukagon ise yükseltir."},
-    {"o": "BİY.11.2.3", "d": 3, "q": "Kan şekeri yükselince insülin salgılanıp şekerin normale dönmesi hangi mekanizmaya örnektir?", "s": ["Negatif geri bildirim", "Pozitif geri bildirim", "Refleks", "Fotosentez"], "a": 0, "e": "Negatif geri bildirimde sistem, sapmayı tersine çevirerek dengeyi korur."},
-    {"o": "BİY.11.2.8", "d": 2, "q": "İnsanda kanın süzülerek idrar oluşturulduğu organ hangisidir?", "s": ["Böbrek", "Karaciğer", "Akciğer", "Dalak"], "a": 0, "e": "Böbreklerdeki nefronlar kanı süzer, gerekli maddeleri geri emer ve atıkları idrar olarak uzaklaştırır."},
-    {"o": "BİY.11.2.6", "d": 2, "q": "Kalpten vücuda temiz (oksijenli) kan pompalayan ana damar hangisidir?", "s": ["Aort", "Akciğer atardamarı", "Üst ana toplardamar", "Akciğer toplardamarı"], "a": 0, "e": "Aort, sol karıncıktan çıkarak oksijenli kanı vücuda dağıtır."},
-    {"o": "BİY.11.2.1", "d": 3, "q": "Homeostazi kavramını en iyi tanımlayan seçenek hangisidir?", "s": ["Vücudun iç ortamını belirli sınırlar içinde sabit tutması", "Vücut sıcaklığının sürekli artması", "Organların büyümesi", "Hücrelerin bölünmesi"], "a": 0, "e": "Homeostazi; sıcaklık, kan şekeri, pH, su dengesi gibi iç ortam koşullarının dar sınırlar içinde korunmasıdır."},
-    {"o": "BİY.11.2.2", "d": 2, "q": "Sıcak havada terlemenin homeostazideki görevi nedir?", "s": ["Vücut sıcaklığını düşürmek", "Kan şekerini artırmak", "Kalp atışını durdurmak", "Solunumu yavaşlatmak"], "a": 0, "e": "Terin buharlaşması deriden ısı alır ve vücut sıcaklığının normal kalmasını sağlar."},
-    {"o": "BİY.11.2.3", "d": 3, "q": "Doğum sırasında oksitosin salgısının kasılmaları, kasılmaların da daha çok oksitosin salgısını artırması hangi mekanizmaya örnektir?", "s": ["Pozitif geri bildirim", "Negatif geri bildirim", "Refleks yayı", "Difüzyon"], "a": 0, "e": "Pozitif geri bildirimde sonuç, başlangıç uyarısını güçlendirir; süreç doğumla sona erer."},
-    {"o": "BİY.11.2.4", "d": 2, "q": "Vücut sıcaklığını, açlık ve susuzluk hissini düzenleyen beyin bölümü hangisidir?", "s": ["Hipotalamus", "Beyincik", "Omurilik", "Uç beyin"], "a": 0, "e": "Hipotalamus homeostazinin kontrol merkezidir; vücut sıcaklığı ve su dengesini düzenler."},
-    {"o": "BİY.11.2.5", "d": 2, "q": "Kan şekeri düştüğünde pankreastan salgılanan ve kan şekerini yükselten hormon hangisidir?", "s": ["Glukagon", "İnsülin", "Tiroksin", "Melatonin"], "a": 0, "e": "Glukagon karaciğerdeki glikojenin glikoza dönüşmesini sağlayarak kan şekerini artırır."},
-    {"o": "BİY.11.2.5", "d": 3, "q": "Tiroksin hormonunun yapımı için diyetle alınması gereken element hangisidir?", "s": ["İyot", "Demir", "Kalsiyum", "Sodyum"], "a": 0, "e": "Tiroit bezi tiroksini iyot kullanarak üretir; iyot eksikliğinde guatr görülebilir."},
-    {"o": "BİY.11.2.6", "d": 2, "q": "Kan basıncının düzenlenmesinde rol oynayan kalp ve damar özelliği hangisidir?", "s": ["Kalp atış hızı ve damar çapının değişmesi", "Kan grubunun değişmesi", "Akciğer hacminin değişmesi", "Böbrek sayısının değişmesi"], "a": 0, "e": "Kalp daha hızlı atar veya damarlar daralırsa kan basıncı artar; tersi durumda azalır."},
-    {"o": "BİY.11.2.7", "d": 3, "q": "Kanda karbondioksit derişimi arttığında solunum hızının artması neyi sağlar?", "s": ["Fazla CO₂'nin atılmasını ve kan pH'ının dengelenmesini", "Kan şekerinin artmasını", "Vücut sıcaklığının yükselmesini", "İdrar miktarının artmasını"], "a": 0, "e": "Artan CO₂ kanı asitleştirir; hızlanan solunum CO₂'yi atarak pH'ı normale döndürür."},
-    {"o": "BİY.11.2.8", "d": 2, "q": "Böbreğin yapı ve görev birimi hangisidir?", "s": ["Nefron", "Alveol", "Nöron", "Villus"], "a": 0, "e": "Her böbrekte yaklaşık bir milyon nefron bulunur; süzme, geri emilim ve salgılama nefronda gerçekleşir."},
-    {"o": "BİY.11.2.9", "d": 3, "q": "Egzersiz sırasında hangi sistemlerin eş güdümlü çalışması kaslara daha çok oksijen ulaşmasını sağlar?", "s": ["Solunum ve dolaşım sistemleri", "Boşaltım ve üreme sistemleri", "Sindirim ve boşaltım sistemleri", "Üreme ve iskelet sistemleri"], "a": 0, "e": "Solunum hızlanarak daha çok oksijen alınır, kalp hızlanarak bu oksijeni kaslara daha hızlı taşır."},
-    {"o": "BİY.11.2.10", "d": 2, "q": "İnsülin hormonunun yeterli salgılanamaması hangi sağlık sorununa yol açar?", "s": ["Şeker hastalığı (diyabet)", "Guatr", "Kansızlık", "Astım"], "a": 0, "e": "İnsülin yetersizliğinde glikoz hücrelere alınamaz ve kan şekeri yüksek kalır."}
+    {
+      "o": "BİY.11.2.5",
+      "d": 2,
+      "q": "Kan şekerini düşüren hormon hangisidir?",
+      "s": [
+        "İnsülin",
+        "Glukagon",
+        "Adrenalin",
+        "Tiroksin"
+      ],
+      "a": 0,
+      "e": "Pankreasın salgıladığı insülin, glikozun hücrelere alınmasını sağlayarak kan şekerini düşürür. Glukagon ise yükseltir."
+    },
+    {
+      "o": "BİY.11.2.3",
+      "d": 3,
+      "q": "Kan şekeri yükselince insülin salgılanıp şekerin normale dönmesi hangi mekanizmaya örnektir?",
+      "s": [
+        "Negatif geri bildirim",
+        "Pozitif geri bildirim",
+        "Refleks",
+        "Fotosentez"
+      ],
+      "a": 0,
+      "e": "Negatif geri bildirimde sistem, sapmayı tersine çevirerek dengeyi korur."
+    },
+    {
+      "o": "BİY.11.2.8",
+      "d": 2,
+      "q": "İnsanda kanın süzülerek idrar oluşturulduğu organ hangisidir?",
+      "s": [
+        "Böbrek",
+        "Karaciğer",
+        "Akciğer",
+        "Dalak"
+      ],
+      "a": 0,
+      "e": "Böbreklerdeki nefronlar kanı süzer, gerekli maddeleri geri emer ve atıkları idrar olarak uzaklaştırır."
+    },
+    {
+      "o": "BİY.11.2.6",
+      "d": 2,
+      "q": "Kalpten vücuda temiz (oksijenli) kan pompalayan ana damar hangisidir?",
+      "s": [
+        "Aort",
+        "Akciğer atardamarı",
+        "Üst ana toplardamar",
+        "Akciğer toplardamarı"
+      ],
+      "a": 0,
+      "e": "Aort, sol karıncıktan çıkarak oksijenli kanı vücuda dağıtır."
+    },
+    {
+      "o": "BİY.11.2.1",
+      "d": 3,
+      "q": "Homeostazi kavramını en iyi tanımlayan seçenek hangisidir?",
+      "s": [
+        "Vücudun iç ortamını belirli sınırlar içinde sabit tutması",
+        "Vücut sıcaklığının sürekli artması",
+        "Organların büyümesi",
+        "Hücrelerin bölünmesi"
+      ],
+      "a": 0,
+      "e": "Homeostazi; sıcaklık, kan şekeri, pH, su dengesi gibi iç ortam koşullarının dar sınırlar içinde korunmasıdır."
+    },
+    {
+      "o": "BİY.11.2.2",
+      "d": 2,
+      "q": "Sıcak havada terlemenin homeostazideki görevi nedir?",
+      "s": [
+        "Vücut sıcaklığını düşürmek",
+        "Kan şekerini artırmak",
+        "Kalp atışını durdurmak",
+        "Solunumu yavaşlatmak"
+      ],
+      "a": 0,
+      "e": "Terin buharlaşması deriden ısı alır ve vücut sıcaklığının normal kalmasını sağlar."
+    },
+    {
+      "o": "BİY.11.2.3",
+      "d": 3,
+      "q": "Doğum sırasında oksitosin salgısının kasılmaları, kasılmaların da daha çok oksitosin salgısını artırması hangi mekanizmaya örnektir?",
+      "s": [
+        "Pozitif geri bildirim",
+        "Negatif geri bildirim",
+        "Refleks yayı",
+        "Difüzyon"
+      ],
+      "a": 0,
+      "e": "Pozitif geri bildirimde sonuç, başlangıç uyarısını güçlendirir; süreç doğumla sona erer."
+    },
+    {
+      "o": "BİY.11.2.4",
+      "d": 2,
+      "q": "Vücut sıcaklığını, açlık ve susuzluk hissini düzenleyen beyin bölümü hangisidir?",
+      "s": [
+        "Hipotalamus",
+        "Beyincik",
+        "Omurilik",
+        "Uç beyin"
+      ],
+      "a": 0,
+      "e": "Hipotalamus homeostazinin kontrol merkezidir; vücut sıcaklığı ve su dengesini düzenler."
+    },
+    {
+      "o": "BİY.11.2.5",
+      "d": 2,
+      "q": "Kan şekeri düştüğünde pankreastan salgılanan ve kan şekerini yükselten hormon hangisidir?",
+      "s": [
+        "Glukagon",
+        "İnsülin",
+        "Tiroksin",
+        "Melatonin"
+      ],
+      "a": 0,
+      "e": "Glukagon karaciğerdeki glikojenin glikoza dönüşmesini sağlayarak kan şekerini artırır."
+    },
+    {
+      "o": "BİY.11.2.5",
+      "d": 3,
+      "q": "Tiroksin hormonunun yapımı için diyetle alınması gereken element hangisidir?",
+      "s": [
+        "İyot",
+        "Demir",
+        "Kalsiyum",
+        "Sodyum"
+      ],
+      "a": 0,
+      "e": "Tiroit bezi tiroksini iyot kullanarak üretir; iyot eksikliğinde guatr görülebilir."
+    },
+    {
+      "o": "BİY.11.2.6",
+      "d": 2,
+      "q": "Kan basıncının düzenlenmesinde rol oynayan kalp ve damar özelliği hangisidir?",
+      "s": [
+        "Kalp atış hızı ve damar çapının değişmesi",
+        "Kan grubunun değişmesi",
+        "Akciğer hacminin değişmesi",
+        "Böbrek sayısının değişmesi"
+      ],
+      "a": 0,
+      "e": "Kalp daha hızlı atar veya damarlar daralırsa kan basıncı artar; tersi durumda azalır."
+    },
+    {
+      "o": "BİY.11.2.7",
+      "d": 3,
+      "q": "Kanda karbondioksit derişimi arttığında solunum hızının artması neyi sağlar?",
+      "s": [
+        "Fazla CO₂'nin atılmasını ve kan pH'ının dengelenmesini",
+        "Kan şekerinin artmasını",
+        "Vücut sıcaklığının yükselmesini",
+        "İdrar miktarının artmasını"
+      ],
+      "a": 0,
+      "e": "Artan CO₂ kanı asitleştirir; hızlanan solunum CO₂'yi atarak pH'ı normale döndürür."
+    },
+    {
+      "o": "BİY.11.2.8",
+      "d": 2,
+      "q": "Böbreğin yapı ve görev birimi hangisidir?",
+      "s": [
+        "Nefron",
+        "Alveol",
+        "Nöron",
+        "Villus"
+      ],
+      "a": 0,
+      "e": "Her böbrekte yaklaşık bir milyon nefron bulunur; süzme, geri emilim ve salgılama nefronda gerçekleşir."
+    },
+    {
+      "o": "BİY.11.2.9",
+      "d": 3,
+      "q": "Egzersiz sırasında hangi sistemlerin eş güdümlü çalışması kaslara daha çok oksijen ulaşmasını sağlar?",
+      "s": [
+        "Solunum ve dolaşım sistemleri",
+        "Boşaltım ve üreme sistemleri",
+        "Sindirim ve boşaltım sistemleri",
+        "Üreme ve iskelet sistemleri"
+      ],
+      "a": 0,
+      "e": "Solunum hızlanarak daha çok oksijen alınır, kalp hızlanarak bu oksijeni kaslara daha hızlı taşır."
+    },
+    {
+      "o": "BİY.11.2.10",
+      "d": 2,
+      "q": "İnsülin hormonunun yeterli salgılanamaması hangi sağlık sorununa yol açar?",
+      "s": [
+        "Şeker hastalığı (diyabet)",
+        "Guatr",
+        "Kansızlık",
+        "Astım"
+      ],
+      "a": 0,
+      "e": "İnsülin yetersizliğinde glikoz hücrelere alınamaz ve kan şekeri yüksek kalır."
+    },
+    {
+      "o": "BİY.11.2.1",
+      "d": 2,
+      "q": "İnsanda gaz değişiminin (O₂ ve CO₂ difüzyonunun) gerçekleştiği akciğer yapıları hangisidir?",
+      "s": [
+        "Alveoller",
+        "Bronşlar",
+        "Soluk borusu",
+        "Gırtlak"
+      ],
+      "a": 0,
+      "e": "Tek katlı yassı epitelden oluşan alveoller geniş yüzey alanıyla gaz alışverişini sağlar."
+    },
+    {
+      "o": "BİY.11.2.2",
+      "d": 2,
+      "q": "Böbreklerin temel süzme ve idrar oluşturma birimine ne ad verilir?",
+      "s": [
+        "Nefron",
+        "Nöron",
+        "Villus",
+        "Alveol"
+      ],
+      "a": 0,
+      "e": "Her böbrekte yaklaşık 1 milyon nefron kanı süzerek idrar oluşturur."
+    },
+    {
+      "o": "BİY.11.2.3",
+      "d": 3,
+      "q": "İnce bağırsakta besinlerin emilim yüzeyini artıran parmaksı çıkıntılara ne ad verilir?",
+      "s": [
+        "Villus ve mikrovillus",
+        "Alveol",
+        "Glomerulus",
+        "Dendrit"
+      ],
+      "a": 0,
+      "e": "Villus ve mikrovilluslar emilim yüzeyini yüzlerce kat artırır."
+    },
+    {
+      "o": "BİY.11.2.4",
+      "d": 2,
+      "q": "Kanın pıhtılaşmasında görev alan kan hücreleri (parçacıkları) hangisidir?",
+      "s": [
+        "Kan pulcukları (trombositler)",
+        "Alyuvarlar",
+        "Akyuvarlar",
+        "Lenfositler"
+      ],
+      "a": 0,
+      "e": "Trombositler yaralanma anında pıhtılaşma mekanizmasını başlatır."
+    },
+    {
+      "o": "BİY.11.2.2",
+      "d": 3,
+      "q": "Sağlıklı bir insanın idrarında aşağıdakilerden hangisinin BULUNMAMASI beklenir?",
+      "s": [
+        "Glikoz",
+        "Üre",
+        "Su",
+        "Mineral tuzları"
+      ],
+      "a": 0,
+      "e": "Sağlıklı bireylerde süzülen glikozun tamamı nefron kanallarından kana geri emilir."
+    }
   ],
   "lise-12-biyoloji-t1": [
-    {"o": "BİY.12.1.3", "d": 2, "q": "Mitoz bölünme sonucunda kaç hücre oluşur ve kromozom sayısı nasıldır?", "s": ["2 hücre, kromozom sayısı ana hücreyle aynı", "4 hücre, kromozom sayısı yarıya iner", "2 hücre, kromozom sayısı yarıya iner", "4 hücre, kromozom sayısı aynı"], "a": 0, "e": "Mitozla bir hücreden kalıtsal olarak birbirinin aynısı ve ana hücreyle aynı kromozom sayısına sahip 2 hücre oluşur."},
-    {"o": "BİY.12.1.5", "d": 2, "q": "Mayoz bölünmenin canlılar için en önemli sonucu hangisidir?", "s": ["Kromozom sayısının yarıya inmesi ve kalıtsal çeşitlilik", "Yara onarımı", "Büyüme", "Kromozom sayısının iki katına çıkması"], "a": 0, "e": "Mayoz, kromozom sayısı yarıya inmiş üreme hücreleri oluşturur; krossing-over ile çeşitlilik sağlar."},
-    {"o": "BİY.12.1.4", "d": 3, "q": "Mayozda kromozomların ayrılmaması sonucu 21. kromozomdan üç tane bulunması hangi duruma yol açar?", "s": ["Down sendromu", "Hemofili", "Renk körlüğü", "Orak hücreli anemi"], "a": 0, "e": "21. kromozomun üç tane olması (trizomi 21) Down sendromuna neden olur."},
-    {"o": "BİY.12.1.6", "d": 2, "q": "Aşağıdakilerden hangisi eşeysiz üremeye örnektir?", "s": ["Bira mayasının tomurcuklanması", "İnsanda döllenme", "Çiçekli bitkilerde tozlaşma", "Kuşların yumurtlaması"], "a": 0, "e": "Tomurcuklanmada tek bir ataya ait hücreden kalıtsal olarak aynı birey oluşur; bu eşeysiz üremedir."},
-    {"o": "BİY.12.1.9", "d": 2, "q": "Çiçekte polen tozlarının üretildiği yapı hangisidir?", "s": ["Başçık (anter)", "Tepecik", "Yumurtalık", "Çanak yaprak"], "a": 0, "e": "Erkek organ olan ercikteki başçıkta polenler üretilir. Tepecik ve yumurtalık dişi organın kısımlarıdır."},
-    {"o": "BİY.12.1.1", "d": 2, "q": "Çok hücreli canlılarda mitoz bölünmenin önemi hangisidir?", "s": ["Büyüme, gelişme ve yaraların onarılması", "Üreme hücrelerinin oluşması", "Kromozom sayısının yarıya inmesi", "Genetik çeşitliliğin artması"], "a": 0, "e": "Mitoz aynı genetik yapıda hücreler üretir; büyüme ve doku onarımı bu sayede olur."},
-    {"o": "BİY.12.1.2", "d": 2, "q": "DNA'nın histon proteinlerine sarılarak oluşturduğu temel birim hangisidir?", "s": ["Nükleozom", "Ribozom", "Sentromer", "Lizozom"], "a": 0, "e": "DNA histonların etrafına sarılarak nükleozomları oluşturur; bu yapı kromatini meydana getirir."},
-    {"o": "BİY.12.1.3", "d": 2, "q": "Hücre döngüsünde DNA'nın eşlendiği evre hangisidir?", "s": ["İnterfazın S evresi", "Profaz", "Anafaz", "Sitokinez"], "a": 0, "e": "DNA replikasyonu interfazın S (sentez) evresinde gerçekleşir."},
-    {"o": "BİY.12.1.3", "d": 3, "q": "Mitozda kardeş kromatitlerin birbirinden ayrılarak zıt kutuplara çekildiği evre hangisidir?", "s": ["Anafaz", "Metafaz", "Profaz", "Telofaz"], "a": 0, "e": "Anafazda sentromerler ayrılır ve kardeş kromatitler iğ iplikleriyle zıt kutuplara çekilir."},
-    {"o": "BİY.12.1.4", "d": 3, "q": "Mayozda krossing-over (parça değişimi) hangi sonucu doğurur?", "s": ["Genetik çeşitliliği artırır", "Kromozom sayısını iki katına çıkarır", "Mutasyonları onarır", "Hücrelerin tamamen aynı olmasını sağlar"], "a": 0, "e": "Homolog kromozomlar arasında parça değişimi yeni gen kombinasyonları oluşturur."},
-    {"o": "BİY.12.1.5", "d": 3, "q": "Bir erkekte spermatogenez sonunda bir ana hücreden kaç sperm oluşur?", "s": ["4", "1", "2", "8"], "a": 0, "e": "Mayoz sonucu bir ana hücreden dört haploit hücre oluşur ve hepsi spermlere farklılaşır; oogenezde ise bir yumurta oluşur."},
-    {"o": "BİY.12.1.6", "d": 2, "q": "Eşeyli üremenin eşeysiz üremeye göre en önemli avantajı hangisidir?", "s": ["Kalıtsal çeşitlilik sağlaması", "Daha hızlı olması", "Tek bir ataya ihtiyaç duyması", "Bireylerin ataya tıpatıp benzemesi"], "a": 0, "e": "Farklı bireylerden gelen gametlerin birleşmesi yeni gen kombinasyonları sağlar; bu da değişen çevreye uyumu kolaylaştırır."},
-    {"o": "BİY.12.1.7", "d": 2, "q": "Dişi üreme sisteminde döllenmenin genellikle gerçekleştiği yer neresidir?", "s": ["Fallop tüpü", "Rahim", "Yumurtalık", "Vajina"], "a": 0, "e": "Yumurta, yumurtalıktan atıldıktan sonra fallop tüpünde spermle karşılaşıp döllenir."},
-    {"o": "BİY.12.1.8", "d": 3, "q": "Embriyonik gelişimde zigotun art arda mitozla bölünerek hücre sayısını artırmasına ne ad verilir?", "s": ["Segmentasyon (bölünme)", "Gastrulasyon", "Organogenez", "Mayoz"], "a": 0, "e": "Zigot, büyümeden hızlı mitozlarla bölünür ve morula, blastula evrelerine ulaşır."},
-    {"o": "BİY.12.1.10", "d": 3, "q": "Tohum çimlenmesini incelemek için kurulan bir deneyde hangisi çimlenme için gerekli bir etken değildir?", "s": ["Toprakta mineral bulunması", "Su", "Uygun sıcaklık", "Oksijen"], "a": 0, "e": "Tohum çimlenme için gereken besini kendi depolarından sağlar; su, oksijen ve uygun sıcaklık ise gereklidir."}
+    {
+      "o": "BİY.12.1.3",
+      "d": 2,
+      "q": "Mitoz bölünme sonucunda kaç hücre oluşur ve kromozom sayısı nasıldır?",
+      "s": [
+        "2 hücre, kromozom sayısı ana hücreyle aynı",
+        "4 hücre, kromozom sayısı yarıya iner",
+        "2 hücre, kromozom sayısı yarıya iner",
+        "4 hücre, kromozom sayısı aynı"
+      ],
+      "a": 0,
+      "e": "Mitozla bir hücreden kalıtsal olarak birbirinin aynısı ve ana hücreyle aynı kromozom sayısına sahip 2 hücre oluşur."
+    },
+    {
+      "o": "BİY.12.1.5",
+      "d": 2,
+      "q": "Mayoz bölünmenin canlılar için en önemli sonucu hangisidir?",
+      "s": [
+        "Kromozom sayısının yarıya inmesi ve kalıtsal çeşitlilik",
+        "Yara onarımı",
+        "Büyüme",
+        "Kromozom sayısının iki katına çıkması"
+      ],
+      "a": 0,
+      "e": "Mayoz, kromozom sayısı yarıya inmiş üreme hücreleri oluşturur; krossing-over ile çeşitlilik sağlar."
+    },
+    {
+      "o": "BİY.12.1.4",
+      "d": 3,
+      "q": "Mayozda kromozomların ayrılmaması sonucu 21. kromozomdan üç tane bulunması hangi duruma yol açar?",
+      "s": [
+        "Down sendromu",
+        "Hemofili",
+        "Renk körlüğü",
+        "Orak hücreli anemi"
+      ],
+      "a": 0,
+      "e": "21. kromozomun üç tane olması (trizomi 21) Down sendromuna neden olur."
+    },
+    {
+      "o": "BİY.12.1.6",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi eşeysiz üremeye örnektir?",
+      "s": [
+        "Bira mayasının tomurcuklanması",
+        "İnsanda döllenme",
+        "Çiçekli bitkilerde tozlaşma",
+        "Kuşların yumurtlaması"
+      ],
+      "a": 0,
+      "e": "Tomurcuklanmada tek bir ataya ait hücreden kalıtsal olarak aynı birey oluşur; bu eşeysiz üremedir."
+    },
+    {
+      "o": "BİY.12.1.9",
+      "d": 2,
+      "q": "Çiçekte polen tozlarının üretildiği yapı hangisidir?",
+      "s": [
+        "Başçık (anter)",
+        "Tepecik",
+        "Yumurtalık",
+        "Çanak yaprak"
+      ],
+      "a": 0,
+      "e": "Erkek organ olan ercikteki başçıkta polenler üretilir. Tepecik ve yumurtalık dişi organın kısımlarıdır."
+    },
+    {
+      "o": "BİY.12.1.1",
+      "d": 2,
+      "q": "Çok hücreli canlılarda mitoz bölünmenin önemi hangisidir?",
+      "s": [
+        "Büyüme, gelişme ve yaraların onarılması",
+        "Üreme hücrelerinin oluşması",
+        "Kromozom sayısının yarıya inmesi",
+        "Genetik çeşitliliğin artması"
+      ],
+      "a": 0,
+      "e": "Mitoz aynı genetik yapıda hücreler üretir; büyüme ve doku onarımı bu sayede olur."
+    },
+    {
+      "o": "BİY.12.1.2",
+      "d": 2,
+      "q": "DNA'nın histon proteinlerine sarılarak oluşturduğu temel birim hangisidir?",
+      "s": [
+        "Nükleozom",
+        "Ribozom",
+        "Sentromer",
+        "Lizozom"
+      ],
+      "a": 0,
+      "e": "DNA histonların etrafına sarılarak nükleozomları oluşturur; bu yapı kromatini meydana getirir."
+    },
+    {
+      "o": "BİY.12.1.3",
+      "d": 2,
+      "q": "Hücre döngüsünde DNA'nın eşlendiği evre hangisidir?",
+      "s": [
+        "İnterfazın S evresi",
+        "Profaz",
+        "Anafaz",
+        "Sitokinez"
+      ],
+      "a": 0,
+      "e": "DNA replikasyonu interfazın S (sentez) evresinde gerçekleşir."
+    },
+    {
+      "o": "BİY.12.1.3",
+      "d": 3,
+      "q": "Mitozda kardeş kromatitlerin birbirinden ayrılarak zıt kutuplara çekildiği evre hangisidir?",
+      "s": [
+        "Anafaz",
+        "Metafaz",
+        "Profaz",
+        "Telofaz"
+      ],
+      "a": 0,
+      "e": "Anafazda sentromerler ayrılır ve kardeş kromatitler iğ iplikleriyle zıt kutuplara çekilir."
+    },
+    {
+      "o": "BİY.12.1.4",
+      "d": 3,
+      "q": "Mayozda krossing-over (parça değişimi) hangi sonucu doğurur?",
+      "s": [
+        "Genetik çeşitliliği artırır",
+        "Kromozom sayısını iki katına çıkarır",
+        "Mutasyonları onarır",
+        "Hücrelerin tamamen aynı olmasını sağlar"
+      ],
+      "a": 0,
+      "e": "Homolog kromozomlar arasında parça değişimi yeni gen kombinasyonları oluşturur."
+    },
+    {
+      "o": "BİY.12.1.5",
+      "d": 3,
+      "q": "Bir erkekte spermatogenez sonunda bir ana hücreden kaç sperm oluşur?",
+      "s": [
+        "4",
+        "1",
+        "2",
+        "8"
+      ],
+      "a": 0,
+      "e": "Mayoz sonucu bir ana hücreden dört haploit hücre oluşur ve hepsi spermlere farklılaşır; oogenezde ise bir yumurta oluşur."
+    },
+    {
+      "o": "BİY.12.1.6",
+      "d": 2,
+      "q": "Eşeyli üremenin eşeysiz üremeye göre en önemli avantajı hangisidir?",
+      "s": [
+        "Kalıtsal çeşitlilik sağlaması",
+        "Daha hızlı olması",
+        "Tek bir ataya ihtiyaç duyması",
+        "Bireylerin ataya tıpatıp benzemesi"
+      ],
+      "a": 0,
+      "e": "Farklı bireylerden gelen gametlerin birleşmesi yeni gen kombinasyonları sağlar; bu da değişen çevreye uyumu kolaylaştırır."
+    },
+    {
+      "o": "BİY.12.1.7",
+      "d": 2,
+      "q": "Dişi üreme sisteminde döllenmenin genellikle gerçekleştiği yer neresidir?",
+      "s": [
+        "Fallop tüpü",
+        "Rahim",
+        "Yumurtalık",
+        "Vajina"
+      ],
+      "a": 0,
+      "e": "Yumurta, yumurtalıktan atıldıktan sonra fallop tüpünde spermle karşılaşıp döllenir."
+    },
+    {
+      "o": "BİY.12.1.8",
+      "d": 3,
+      "q": "Embriyonik gelişimde zigotun art arda mitozla bölünerek hücre sayısını artırmasına ne ad verilir?",
+      "s": [
+        "Segmentasyon (bölünme)",
+        "Gastrulasyon",
+        "Organogenez",
+        "Mayoz"
+      ],
+      "a": 0,
+      "e": "Zigot, büyümeden hızlı mitozlarla bölünür ve morula, blastula evrelerine ulaşır."
+    },
+    {
+      "o": "BİY.12.1.10",
+      "d": 3,
+      "q": "Tohum çimlenmesini incelemek için kurulan bir deneyde hangisi çimlenme için gerekli bir etken değildir?",
+      "s": [
+        "Toprakta mineral bulunması",
+        "Su",
+        "Uygun sıcaklık",
+        "Oksijen"
+      ],
+      "a": 0,
+      "e": "Tohum çimlenme için gereken besini kendi depolarından sağlar; su, oksijen ve uygun sıcaklık ise gereklidir."
+    },
+    {
+      "o": "BİY.12.1.1",
+      "d": 2,
+      "q": "Mayoz bölünmede kalıtsal çeşitliliği sağlayan parça değişimi (krossing-over) hangi evrede gerçekleşir?",
+      "s": [
+        "Profaz I",
+        "Metafaz II",
+        "Anafaz II",
+        "Telofaz I"
+      ],
+      "a": 0,
+      "e": "Homolog kromozomlar Profaz I'de sinapsis ve krossing-over yapar."
+    },
+    {
+      "o": "BİY.12.1.2",
+      "d": 2,
+      "q": "2n = 46 kromozomlu bir üreme ana hücresi mayoz bölünme geçirdiğinde oluşan her bir gamette kaç kromozom bulunur?",
+      "s": [
+        "23",
+        "46",
+        "92",
+        "12"
+      ],
+      "a": 0,
+      "e": "Mayoz kromozom sayısını yarıya (n = 23) indirerek tür içi kromozom sayısını sabit tutar."
+    },
+    {
+      "o": "BİY.12.1.3",
+      "d": 3,
+      "q": "Mitoz bölünme sonucunda oluşan iki yeni hücre için hangisi her zaman doğrudur?",
+      "s": [
+        "Ana hücreyle aynı kalıtsal yapıya ve kromozom sayısına sahiptir.",
+        "Kromozom sayısı yarıya iner.",
+        "Krossing-over geçirirler.",
+        "Yalnızca üreme hücrelerinde görülür."
+      ],
+      "a": 0,
+      "e": "Mitoz kalıtsal olarak özdeş iki hücre oluşturur (mutasyon yoksa)."
+    },
+    {
+      "o": "BİY.12.1.4",
+      "d": 2,
+      "q": "Çiçekli bitkilerde polenlerin dişi organın tepeciğine taşınması olayına ne ad verilir?",
+      "s": [
+        "Tozlaşma",
+        "Çimlenme",
+        "Fermantasyon",
+        "Tomurcuklanma"
+      ],
+      "a": 0,
+      "e": "Polenlerin rüzgâr, böcek veya su ile tepeciğe ulaşmasına tozlaşma denir."
+    },
+    {
+      "o": "BİY.12.1.1",
+      "d": 3,
+      "q": "Hücre döngüsünde DNA'nın kendini eşlediği (replikasyon) evre hangisidir?",
+      "s": [
+        "İnterfaz (S evresi)",
+        "Profaz",
+        "Metafaz",
+        "Sitokinez"
+      ],
+      "a": 0,
+      "e": "DNA eşlenmesi bölünme öncesi hazırlık olan İnterfazın S (sentez) evresinde gerçekleşir."
+    }
   ],
   "lise-12-biyoloji-t2": [
-    {"o": "BİY.12.2.1", "d": 2, "q": "DNA'da bulunup RNA'da bulunmayan baz hangisidir?", "s": ["Timin", "Urasil", "Adenin", "Guanin"], "a": 0, "e": "DNA'da A, T, G, C; RNA'da A, U, G, C bulunur. Timin yalnızca DNA'ya, urasil yalnızca RNA'ya özgüdür."},
-    {"o": "BİY.12.2.2", "d": 2, "q": "DNA'nın kendini eşlemesi (replikasyon) hangi modele göre gerçekleşir?", "s": ["Yarı korunumlu model", "Korunumlu model", "Dağınık model", "Tamamen yeni model"], "a": 0, "e": "Her yeni DNA molekülü bir eski ve bir yeni zincirden oluşur; bu Meselson-Stahl deneyiyle kanıtlanmıştır."},
-    {"o": "BİY.12.2.5", "d": 3, "q": "Aa x Aa çaprazlamasında oluşan bireylerde fenotip oranı ne olur? (A, a'ya tam baskındır.)", "s": ["3 baskın : 1 çekinik", "1 : 1", "1 : 2 : 1 fenotip", "Yalnızca baskın fenotip"], "a": 0, "e": "Genotipler 1 AA : 2 Aa : 1 aa'dır. AA ve Aa baskın fenotip gösterir: 3 : 1."},
-    {"o": "BİY.12.2.6", "d": 3, "q": "İnsanda AB kan grubunun oluşması hangi kalıtım türüne örnektir?", "s": ["Eş baskınlık", "Tam baskınlık", "Eşeye bağlı kalıtım", "Eksik baskınlık"], "a": 0, "e": "A ve B alelleri birbirine baskın değildir; ikisi de fenotipte birlikte görülür. Bu eş baskınlıktır."},
-    {"o": "BİY.12.2.7", "d": 3, "q": "Renk körlüğü X kromozomunda taşınan çekinik bir genle aktarılır. Taşıyıcı bir anne ile sağlam bir babanın oğullarının renk körü olma olasılığı kaçtır?", "s": ["1/2", "1/4", "0", "1"], "a": 0, "e": "Anne XᴬXᵃ, baba XᴬY'dir. Oğullar X kromozomunu anneden alır; Xᵃ alma olasılığı 1/2'dir."},
-    {"o": "BİY.12.2.1", "d": 2, "q": "DNA'da adenin bazı hangi bazla eşleşir?", "s": ["Timin", "Guanin", "Sitozin", "Urasil"], "a": 0, "e": "DNA'da adenin timinle iki hidrojen bağı, guanin sitozinle üç hidrojen bağı yapar."},
-    {"o": "BİY.12.2.1", "d": 3, "q": "Bir DNA molekülünde bazların %30'u adenin ise guanin oranı yüzde kaçtır?", "s": ["20", "30", "40", "70"], "a": 0, "e": "A = T = %30 olduğundan ikisi toplam %60 eder; kalan %40 guanin ve sitozin arasında eşit paylaşılır, yani G = %20."},
-    {"o": "BİY.12.2.2", "d": 2, "q": "DNA replikasyonunda yeni nükleotitleri kalıp zincire göre birleştiren enzim hangisidir?", "s": ["DNA polimeraz", "Helikaz", "Amilaz", "Lipaz"], "a": 0, "e": "Helikaz zincirleri ayırır; DNA polimeraz ise kalıba uygun nükleotitleri ekleyerek yeni zinciri sentezler."},
-    {"o": "BİY.12.2.3", "d": 2, "q": "DNA'daki bilginin mRNA'ya aktarılmasına ne ad verilir?", "s": ["Transkripsiyon", "Translasyon", "Replikasyon", "Mutasyon"], "a": 0, "e": "Transkripsiyonda DNA kalıp alınarak mRNA sentezlenir; translasyonda ise mRNA'daki bilgi proteine çevrilir."},
-    {"o": "BİY.12.2.3", "d": 3, "q": "Bir amino asidi şifreleyen mRNA üzerindeki üçlü baz dizisine ne ad verilir?", "s": ["Kodon", "Antikodon", "Gen", "Nükleozom"], "a": 0, "e": "mRNA'daki her üçlü baz bir kodondur; tRNA'da buna karşılık gelen üçlü ise antikodondur."},
-    {"o": "BİY.12.2.4", "d": 3, "q": "Mutasyonlar için hangisi doğrudur?", "s": ["Üreme hücrelerinde oluşursa yavrulara aktarılabilir", "Her zaman zararlıdır", "Hiçbir zaman kalıtılmaz", "Yalnızca bitkilerde görülür"], "a": 0, "e": "Vücut hücrelerindeki mutasyonlar döle geçmez; üreme hücrelerinde oluşanlar ise kalıtılabilir. Mutasyonlar zararlı, yararlı ya da etkisiz olabilir."},
-    {"o": "BİY.12.2.5", "d": 3, "q": "Aa Bb genotipli bir bireyden kaç farklı gamet oluşabilir? (Genler bağımsız)", "s": ["4", "2", "8", "16"], "a": 0, "e": "Gamet çeşidi 2ⁿ formülüyle bulunur; iki heterozigot gen için 2² = 4 çeşit gamet (AB, Ab, aB, ab) oluşur."},
-    {"o": "BİY.12.2.6", "d": 2, "q": "Kan grubu A olan anne (AO) ile kan grubu B olan babanın (BO) çocuğu hangi kan grubunda olabilir?", "s": ["A, B, AB veya 0", "Yalnızca AB", "Yalnızca A veya B", "Yalnızca 0"], "a": 0, "e": "Anneden A veya O, babadan B veya O alelleri gelebilir; böylece AB, AO, BO ve OO genotipleri oluşabilir."},
-    {"o": "BİY.12.2.7", "d": 3, "q": "Hemofili X kromozomunda çekinik genle taşınır. Hemofili olan bir babanın kızı için hangisi kesinlikle doğrudur?", "s": ["En az taşıyıcıdır", "Kesinlikle hemofilidir", "Kesinlikle sağlamdır ve taşıyıcı değildir", "Geni oğullarına aktaramaz"], "a": 0, "e": "Baba X kromozomunu kızına verir; bu yüzden kız hemofili genini mutlaka alır ve en az taşıyıcı olur."},
-    {"o": "BİY.12.2.9", "d": 2, "q": "Bakterilere insan insülin geni aktarılarak insülin üretilmesi hangi uygulamaya örnektir?", "s": ["Gen aktarımı (rekombinant DNA teknolojisi)", "Klasik ıslah", "Fermantasyon", "Aşılama"], "a": 0, "e": "İnsan geni bakteri DNA'sına eklenir ve bakteriler insan insülini üretir; bu bir genetik mühendisliği uygulamasıdır."}
+    {
+      "o": "BİY.12.2.1",
+      "d": 2,
+      "q": "DNA'da bulunup RNA'da bulunmayan baz hangisidir?",
+      "s": [
+        "Timin",
+        "Urasil",
+        "Adenin",
+        "Guanin"
+      ],
+      "a": 0,
+      "e": "DNA'da A, T, G, C; RNA'da A, U, G, C bulunur. Timin yalnızca DNA'ya, urasil yalnızca RNA'ya özgüdür."
+    },
+    {
+      "o": "BİY.12.2.2",
+      "d": 2,
+      "q": "DNA'nın kendini eşlemesi (replikasyon) hangi modele göre gerçekleşir?",
+      "s": [
+        "Yarı korunumlu model",
+        "Korunumlu model",
+        "Dağınık model",
+        "Tamamen yeni model"
+      ],
+      "a": 0,
+      "e": "Her yeni DNA molekülü bir eski ve bir yeni zincirden oluşur; bu Meselson-Stahl deneyiyle kanıtlanmıştır."
+    },
+    {
+      "o": "BİY.12.2.5",
+      "d": 3,
+      "q": "Aa x Aa çaprazlamasında oluşan bireylerde fenotip oranı ne olur? (A, a'ya tam baskındır.)",
+      "s": [
+        "3 baskın : 1 çekinik",
+        "1 : 1",
+        "1 : 2 : 1 fenotip",
+        "Yalnızca baskın fenotip"
+      ],
+      "a": 0,
+      "e": "Genotipler 1 AA : 2 Aa : 1 aa'dır. AA ve Aa baskın fenotip gösterir: 3 : 1."
+    },
+    {
+      "o": "BİY.12.2.6",
+      "d": 3,
+      "q": "İnsanda AB kan grubunun oluşması hangi kalıtım türüne örnektir?",
+      "s": [
+        "Eş baskınlık",
+        "Tam baskınlık",
+        "Eşeye bağlı kalıtım",
+        "Eksik baskınlık"
+      ],
+      "a": 0,
+      "e": "A ve B alelleri birbirine baskın değildir; ikisi de fenotipte birlikte görülür. Bu eş baskınlıktır."
+    },
+    {
+      "o": "BİY.12.2.7",
+      "d": 3,
+      "q": "Renk körlüğü X kromozomunda taşınan çekinik bir genle aktarılır. Taşıyıcı bir anne ile sağlam bir babanın oğullarının renk körü olma olasılığı kaçtır?",
+      "s": [
+        "1/2",
+        "1/4",
+        "0",
+        "1"
+      ],
+      "a": 0,
+      "e": "Anne XᴬXᵃ, baba XᴬY'dir. Oğullar X kromozomunu anneden alır; Xᵃ alma olasılığı 1/2'dir."
+    },
+    {
+      "o": "BİY.12.2.1",
+      "d": 2,
+      "q": "DNA'da adenin bazı hangi bazla eşleşir?",
+      "s": [
+        "Timin",
+        "Guanin",
+        "Sitozin",
+        "Urasil"
+      ],
+      "a": 0,
+      "e": "DNA'da adenin timinle iki hidrojen bağı, guanin sitozinle üç hidrojen bağı yapar."
+    },
+    {
+      "o": "BİY.12.2.1",
+      "d": 3,
+      "q": "Bir DNA molekülünde bazların %30'u adenin ise guanin oranı yüzde kaçtır?",
+      "s": [
+        "20",
+        "30",
+        "40",
+        "70"
+      ],
+      "a": 0,
+      "e": "A = T = %30 olduğundan ikisi toplam %60 eder; kalan %40 guanin ve sitozin arasında eşit paylaşılır, yani G = %20."
+    },
+    {
+      "o": "BİY.12.2.2",
+      "d": 2,
+      "q": "DNA replikasyonunda yeni nükleotitleri kalıp zincire göre birleştiren enzim hangisidir?",
+      "s": [
+        "DNA polimeraz",
+        "Helikaz",
+        "Amilaz",
+        "Lipaz"
+      ],
+      "a": 0,
+      "e": "Helikaz zincirleri ayırır; DNA polimeraz ise kalıba uygun nükleotitleri ekleyerek yeni zinciri sentezler."
+    },
+    {
+      "o": "BİY.12.2.3",
+      "d": 2,
+      "q": "DNA'daki bilginin mRNA'ya aktarılmasına ne ad verilir?",
+      "s": [
+        "Transkripsiyon",
+        "Translasyon",
+        "Replikasyon",
+        "Mutasyon"
+      ],
+      "a": 0,
+      "e": "Transkripsiyonda DNA kalıp alınarak mRNA sentezlenir; translasyonda ise mRNA'daki bilgi proteine çevrilir."
+    },
+    {
+      "o": "BİY.12.2.3",
+      "d": 3,
+      "q": "Bir amino asidi şifreleyen mRNA üzerindeki üçlü baz dizisine ne ad verilir?",
+      "s": [
+        "Kodon",
+        "Antikodon",
+        "Gen",
+        "Nükleozom"
+      ],
+      "a": 0,
+      "e": "mRNA'daki her üçlü baz bir kodondur; tRNA'da buna karşılık gelen üçlü ise antikodondur."
+    },
+    {
+      "o": "BİY.12.2.4",
+      "d": 3,
+      "q": "Mutasyonlar için hangisi doğrudur?",
+      "s": [
+        "Üreme hücrelerinde oluşursa yavrulara aktarılabilir",
+        "Her zaman zararlıdır",
+        "Hiçbir zaman kalıtılmaz",
+        "Yalnızca bitkilerde görülür"
+      ],
+      "a": 0,
+      "e": "Vücut hücrelerindeki mutasyonlar döle geçmez; üreme hücrelerinde oluşanlar ise kalıtılabilir. Mutasyonlar zararlı, yararlı ya da etkisiz olabilir."
+    },
+    {
+      "o": "BİY.12.2.5",
+      "d": 3,
+      "q": "Aa Bb genotipli bir bireyden kaç farklı gamet oluşabilir? (Genler bağımsız)",
+      "s": [
+        "4",
+        "2",
+        "8",
+        "16"
+      ],
+      "a": 0,
+      "e": "Gamet çeşidi 2ⁿ formülüyle bulunur; iki heterozigot gen için 2² = 4 çeşit gamet (AB, Ab, aB, ab) oluşur."
+    },
+    {
+      "o": "BİY.12.2.6",
+      "d": 2,
+      "q": "Kan grubu A olan anne (AO) ile kan grubu B olan babanın (BO) çocuğu hangi kan grubunda olabilir?",
+      "s": [
+        "A, B, AB veya 0",
+        "Yalnızca AB",
+        "Yalnızca A veya B",
+        "Yalnızca 0"
+      ],
+      "a": 0,
+      "e": "Anneden A veya O, babadan B veya O alelleri gelebilir; böylece AB, AO, BO ve OO genotipleri oluşabilir."
+    },
+    {
+      "o": "BİY.12.2.7",
+      "d": 3,
+      "q": "Hemofili X kromozomunda çekinik genle taşınır. Hemofili olan bir babanın kızı için hangisi kesinlikle doğrudur?",
+      "s": [
+        "En az taşıyıcıdır",
+        "Kesinlikle hemofilidir",
+        "Kesinlikle sağlamdır ve taşıyıcı değildir",
+        "Geni oğullarına aktaramaz"
+      ],
+      "a": 0,
+      "e": "Baba X kromozomunu kızına verir; bu yüzden kız hemofili genini mutlaka alır ve en az taşıyıcı olur."
+    },
+    {
+      "o": "BİY.12.2.9",
+      "d": 2,
+      "q": "Bakterilere insan insülin geni aktarılarak insülin üretilmesi hangi uygulamaya örnektir?",
+      "s": [
+        "Gen aktarımı (rekombinant DNA teknolojisi)",
+        "Klasik ıslah",
+        "Fermantasyon",
+        "Aşılama"
+      ],
+      "a": 0,
+      "e": "İnsan geni bakteri DNA'sına eklenir ve bakteriler insan insülini üretir; bu bir genetik mühendisliği uygulamasıdır."
+    },
+    {
+      "o": "BİY.12.2.1",
+      "d": 2,
+      "q": "DNA'daki genetik bilginin mRNA'ya aktarılması (yazılması) olayına ne ad verilir?",
+      "s": [
+        "Transkripsiyon",
+        "Translasyon",
+        "Replikasyon",
+        "Mutasyon"
+      ],
+      "a": 0,
+      "e": "DNA'dan mRNA sentezine transkripsiyon (yazılım), mRNA'dan protein sentezine translasyon (okunma) denir."
+    },
+    {
+      "o": "BİY.12.2.2",
+      "d": 2,
+      "q": "RNA molekülünde bulunup DNA molekülünde BULUNMAYAN azotlu organik baz hangisidir?",
+      "s": [
+        "Urasil",
+        "Adenin",
+        "Guanin",
+        "Sitozin"
+      ],
+      "a": 0,
+      "e": "RNA'da Timin yerine Urasil (U) bazı ve deoksiriboz yerine riboz şekeri bulunur."
+    },
+    {
+      "o": "BİY.12.2.3",
+      "d": 3,
+      "q": "mRNA üzerinde her biri bir amino asidi şifreleyen üçlü nükleotit dizisine ne ad verilir?",
+      "s": [
+        "Kodon",
+        "Antikodon",
+        "Genom",
+        "Kromatin"
+      ],
+      "a": 0,
+      "e": "mRNA'daki üçlü şifreye kodon, tRNA'daki karşılığına antikodon denir."
+    },
+    {
+      "o": "BİY.12.2.4",
+      "d": 2,
+      "q": "Bir DNA molekülünde 400 Adenin ve 600 Guanin varsa toplam kaç hidrojen bağı bulunur?",
+      "s": [
+        "2600",
+        "2000",
+        "2400",
+        "3000"
+      ],
+      "a": 0,
+      "e": "A–T arasında 2 bağ (400·2 = 800), G–C arasında 3 bağ (600·3 = 1800). Toplam 800 + 1800 = 2600."
+    },
+    {
+      "o": "BİY.12.2.3",
+      "d": 3,
+      "q": "Protein sentezinde amino asitleri sitoplazmadan ribozoma taşıyan RNA çeşidi hangisidir?",
+      "s": [
+        "tRNA (taşıyıcı RNA)",
+        "mRNA (mesajcı RNA)",
+        "rRNA (ribozomal RNA)",
+        "DNA"
+      ],
+      "a": 0,
+      "e": "tRNA, antikodonuyla mRNA'daki kodona bağlanarak uygun amino asidi ribozoma taşır."
+    }
   ]
 }

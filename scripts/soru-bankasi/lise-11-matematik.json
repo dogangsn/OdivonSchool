@@ -1,87 +1,1312 @@
 {
   "lise-11-matematik-t1": [
-    {"o": "MAT.11.1.1", "d": 2, "q": "İki nicel değişken arasındaki ilişkiyi görmek için en uygun grafik hangisidir?", "s": ["Serpme (saçılım) diyagramı", "Daire grafiği", "Sütun grafiği", "Çapraz tablo"], "a": 0, "e": "Serpme diyagramında her gözlem bir nokta ile gösterilir; iki nicel değişken arasındaki ilişkinin yönü ve gücü görülür."},
-    {"o": "MAT.11.1.1", "d": 2, "q": "Ders çalışma süresi arttıkça sınav puanının da arttığı görülüyorsa bu iki değişken arasında nasıl bir ilişki vardır?", "s": ["Pozitif (doğrusal) ilişki", "Negatif ilişki", "İlişki yok", "Ters orantı"], "a": 0, "e": "Bir değişken artarken diğeri de artıyorsa ilişki pozitiftir."},
-    {"o": "MAT.11.1.1", "d": 3, "q": "Korelasyon katsayısı r = −0,9 olan iki değişken için hangisi doğrudur?", "s": ["Güçlü negatif doğrusal ilişki vardır.", "Zayıf pozitif ilişki vardır.", "Hiç ilişki yoktur.", "Mükemmel pozitif ilişki vardır."], "a": 0, "e": "r, −1 ile 1 arasındadır. −1'e yakın değer güçlü negatif doğrusal ilişkiyi gösterir."},
-    {"o": "MAT.11.1.2", "d": 3, "q": "Bir şehirde dondurma satışları ile boğulma vakaları arasında güçlü pozitif ilişki bulunmuştur. En doğru yorum hangisidir?", "s": ["Her ikisini de etkileyen ortak bir değişken (sıcak hava) olabilir.", "Dondurma boğulmaya neden olur.", "Boğulmalar dondurma satışını artırır.", "Veriler kesin olarak yanlıştır."], "a": 0, "e": "İlişki nedensellik değildir. Yaz sıcakları hem dondurma satışını hem de denize girenlerin sayısını artırır."},
-    {"o": "MAT.11.1.1", "d": 3, "q": "Serpme diyagramındaki noktalara en iyi uyan doğru y = 2x + 10 ise x = 15 için tahmini y değeri kaçtır?", "s": ["40", "30", "25", "50"], "a": 0, "e": "y = 2 · 15 + 10 = 40. Regresyon doğrusu tahmin yapmak için kullanılır."},
-    {"o": "MAT.11.1.1", "d": 2, "q": "Bir serpme diyagramında noktalar sağa doğru aşağı inen bir doğru etrafında toplanıyorsa iki değişken arasındaki ilişki nasıldır?", "s": ["Negatif (ters yönlü) ilişki", "Pozitif ilişki", "İlişki yoktur", "Tam pozitif ilişki"], "a": 0, "e": "Bir değişken artarken diğeri azalıyorsa ilişki negatiftir; noktalar sağa doğru aşağı iner."},
-    {"o": "MAT.11.1.1", "d": 2, "q": "Korelasyon katsayısı r için aşağıdakilerden hangisi doğrudur?", "s": ["−1 ≤ r ≤ 1", "0 ≤ r ≤ 100", "r her zaman pozitiftir", "r her zaman 1'den büyüktür"], "a": 0, "e": "Korelasyon katsayısı −1 ile 1 arasında değer alır; uçlara yaklaştıkça doğrusal ilişki güçlenir."},
-    {"o": "MAT.11.1.1", "d": 3, "q": "Aşağıdaki korelasyon katsayılarından hangisi en güçlü doğrusal ilişkiyi gösterir?", "s": ["r = −0,92", "r = 0,45", "r = 0,10", "r = −0,30"], "a": 0, "e": "İlişkinin gücü r'nin mutlak değerine bağlıdır; |−0,92| en büyük değer olduğu için en güçlü ilişki budur."},
-    {"o": "MAT.11.1.1", "d": 2, "q": "Korelasyon katsayısı 0'a çok yakın olan iki değişken için hangisi söylenebilir?", "s": ["Aralarında belirgin bir doğrusal ilişki yoktur", "Aralarında güçlü bir pozitif ilişki vardır", "Aralarında güçlü bir negatif ilişki vardır", "Değişkenler birbirine eşittir"], "a": 0, "e": "r değeri 0'a yaklaştıkça değişkenler arasındaki doğrusal ilişki zayıflar."},
-    {"o": "MAT.11.1.1", "d": 3, "q": "Bir regresyon doğrusu y = 1,5x + 20 ise x 4 birim artarsa y'de beklenen artış kaç birimdir?", "s": ["6", "20", "26", "1,5"], "a": 0, "e": "Eğim 1,5 olduğundan x'teki her bir birimlik artış y'yi 1,5 artırır: 4 · 1,5 = 6."},
-    {"o": "MAT.11.1.1", "d": 3, "q": "Bir veri setinde uç değer (aykırı değer) bulunması korelasyon katsayısını nasıl etkileyebilir?", "s": ["İlişkiyi olduğundan güçlü ya da zayıf gösterebilir", "Hiçbir zaman etkilemez", "Katsayıyı her zaman 1 yapar", "Yalnızca işaretini değiştirir"], "a": 0, "e": "Uç değerler doğrusal ilişkinin görünümünü bozabilir ve korelasyon katsayısını belirgin biçimde değiştirebilir."},
-    {"o": "MAT.11.1.2", "d": 2, "q": "\"Ayakkabı numarası büyük olan çocukların okuma becerisi daha yüksek\" bulgusunun en makul açıklaması nedir?", "s": ["İkisini de etkileyen yaş değişkeni vardır", "Büyük ayakkabı okumayı geliştirir", "Okumak ayakları büyütür", "Bulgu tamamen yanlıştır"], "a": 0, "e": "Yaş arttıkça hem ayak büyür hem okuma becerisi gelişir; ilişkiyi üçüncü bir değişken olan yaş açıklar."},
-    {"o": "MAT.11.1.2", "d": 3, "q": "x değerleri 1 ile 10 arasında olan bir veriden elde edilen regresyon doğrusuyla x = 50 için tahmin yapmak neden risklidir?", "s": ["İlişkinin veri aralığı dışında da aynı kalacağı bilinmez", "Regresyon doğrusu yalnızca tam sayılar için geçerlidir", "x = 50 için y negatif olur", "Tahmin her zaman kesindir"], "a": 0, "e": "Veri aralığının çok dışında tahmin yapmak (dışdeğerleme), ilişkinin orada da aynı biçimde sürdüğünü varsayar ve yanıltıcı olabilir."},
-    {"o": "MAT.11.1.2", "d": 2, "q": "Korelasyonun nedensellik anlamına gelmemesi neyi ifade eder?", "s": ["İki değişkenin birlikte değişmesi birinin diğerine neden olduğunu kanıtlamaz", "İlişkili değişkenler her zaman birbirinin nedenidir", "Korelasyon hiçbir bilgi vermez", "Nedensellik yalnızca negatif ilişkide vardır"], "a": 0, "e": "İki değişken birlikte değişebilir ama bunun nedeni tesadüf ya da başka bir ortak değişken olabilir."},
-    {"o": "MAT.11.1.1", "d": 2, "q": "Bir öğrencinin günlük çalışma süresi (x, saat) ile deneme puanı (y) arasında y = 8x + 40 doğrusu bulunmuştur. 5 saat çalışan öğrencinin tahmini puanı kaçtır?", "s": ["80", "53", "45", "88"], "a": 0, "e": "x = 5 için y = 8 · 5 + 40 = 80 olur."}
+    {
+      "o": "MAT.11.1.1",
+      "d": 2,
+      "q": "İki nicel değişken arasındaki ilişkiyi görmek için en uygun grafik hangisidir?",
+      "s": [
+        "Serpme (saçılım) diyagramı",
+        "Daire grafiği",
+        "Sütun grafiği",
+        "Çapraz tablo"
+      ],
+      "a": 0,
+      "e": "Serpme diyagramında her gözlem bir nokta ile gösterilir; iki nicel değişken arasındaki ilişkinin yönü ve gücü görülür."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 2,
+      "q": "Ders çalışma süresi arttıkça sınav puanının da arttığı görülüyorsa bu iki değişken arasında nasıl bir ilişki vardır?",
+      "s": [
+        "Pozitif (doğrusal) ilişki",
+        "Negatif ilişki",
+        "İlişki yok",
+        "Ters orantı"
+      ],
+      "a": 0,
+      "e": "Bir değişken artarken diğeri de artıyorsa ilişki pozitiftir."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 3,
+      "q": "Korelasyon katsayısı r = −0,9 olan iki değişken için hangisi doğrudur?",
+      "s": [
+        "Güçlü negatif doğrusal ilişki vardır.",
+        "Zayıf pozitif ilişki vardır.",
+        "Hiç ilişki yoktur.",
+        "Mükemmel pozitif ilişki vardır."
+      ],
+      "a": 0,
+      "e": "r, −1 ile 1 arasındadır. −1'e yakın değer güçlü negatif doğrusal ilişkiyi gösterir."
+    },
+    {
+      "o": "MAT.11.1.2",
+      "d": 3,
+      "q": "Bir şehirde dondurma satışları ile boğulma vakaları arasında güçlü pozitif ilişki bulunmuştur. En doğru yorum hangisidir?",
+      "s": [
+        "Her ikisini de etkileyen ortak bir değişken (sıcak hava) olabilir.",
+        "Dondurma boğulmaya neden olur.",
+        "Boğulmalar dondurma satışını artırır.",
+        "Veriler kesin olarak yanlıştır."
+      ],
+      "a": 0,
+      "e": "İlişki nedensellik değildir. Yaz sıcakları hem dondurma satışını hem de denize girenlerin sayısını artırır."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 3,
+      "q": "Serpme diyagramındaki noktalara en iyi uyan doğru y = 2x + 10 ise x = 15 için tahmini y değeri kaçtır?",
+      "s": [
+        "40",
+        "30",
+        "25",
+        "50"
+      ],
+      "a": 0,
+      "e": "y = 2 · 15 + 10 = 40. Regresyon doğrusu tahmin yapmak için kullanılır."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 2,
+      "q": "Bir serpme diyagramında noktalar sağa doğru aşağı inen bir doğru etrafında toplanıyorsa iki değişken arasındaki ilişki nasıldır?",
+      "s": [
+        "Negatif (ters yönlü) ilişki",
+        "Pozitif ilişki",
+        "İlişki yoktur",
+        "Tam pozitif ilişki"
+      ],
+      "a": 0,
+      "e": "Bir değişken artarken diğeri azalıyorsa ilişki negatiftir; noktalar sağa doğru aşağı iner."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 2,
+      "q": "Korelasyon katsayısı r için aşağıdakilerden hangisi doğrudur?",
+      "s": [
+        "−1 ≤ r ≤ 1",
+        "0 ≤ r ≤ 100",
+        "r her zaman pozitiftir",
+        "r her zaman 1'den büyüktür"
+      ],
+      "a": 0,
+      "e": "Korelasyon katsayısı −1 ile 1 arasında değer alır; uçlara yaklaştıkça doğrusal ilişki güçlenir."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 3,
+      "q": "Aşağıdaki korelasyon katsayılarından hangisi en güçlü doğrusal ilişkiyi gösterir?",
+      "s": [
+        "r = −0,92",
+        "r = 0,45",
+        "r = 0,10",
+        "r = −0,30"
+      ],
+      "a": 0,
+      "e": "İlişkinin gücü r'nin mutlak değerine bağlıdır; |−0,92| en büyük değer olduğu için en güçlü ilişki budur."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 2,
+      "q": "Korelasyon katsayısı 0'a çok yakın olan iki değişken için hangisi söylenebilir?",
+      "s": [
+        "Aralarında belirgin bir doğrusal ilişki yoktur",
+        "Aralarında güçlü bir pozitif ilişki vardır",
+        "Aralarında güçlü bir negatif ilişki vardır",
+        "Değişkenler birbirine eşittir"
+      ],
+      "a": 0,
+      "e": "r değeri 0'a yaklaştıkça değişkenler arasındaki doğrusal ilişki zayıflar."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 3,
+      "q": "Bir regresyon doğrusu y = 1,5x + 20 ise x 4 birim artarsa y'de beklenen artış kaç birimdir?",
+      "s": [
+        "6",
+        "20",
+        "26",
+        "1,5"
+      ],
+      "a": 0,
+      "e": "Eğim 1,5 olduğundan x'teki her bir birimlik artış y'yi 1,5 artırır: 4 · 1,5 = 6."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 3,
+      "q": "Bir veri setinde uç değer (aykırı değer) bulunması korelasyon katsayısını nasıl etkileyebilir?",
+      "s": [
+        "İlişkiyi olduğundan güçlü ya da zayıf gösterebilir",
+        "Hiçbir zaman etkilemez",
+        "Katsayıyı her zaman 1 yapar",
+        "Yalnızca işaretini değiştirir"
+      ],
+      "a": 0,
+      "e": "Uç değerler doğrusal ilişkinin görünümünü bozabilir ve korelasyon katsayısını belirgin biçimde değiştirebilir."
+    },
+    {
+      "o": "MAT.11.1.2",
+      "d": 2,
+      "q": "\"Ayakkabı numarası büyük olan çocukların okuma becerisi daha yüksek\" bulgusunun en makul açıklaması nedir?",
+      "s": [
+        "İkisini de etkileyen yaş değişkeni vardır",
+        "Büyük ayakkabı okumayı geliştirir",
+        "Okumak ayakları büyütür",
+        "Bulgu tamamen yanlıştır"
+      ],
+      "a": 0,
+      "e": "Yaş arttıkça hem ayak büyür hem okuma becerisi gelişir; ilişkiyi üçüncü bir değişken olan yaş açıklar."
+    },
+    {
+      "o": "MAT.11.1.2",
+      "d": 3,
+      "q": "x değerleri 1 ile 10 arasında olan bir veriden elde edilen regresyon doğrusuyla x = 50 için tahmin yapmak neden risklidir?",
+      "s": [
+        "İlişkinin veri aralığı dışında da aynı kalacağı bilinmez",
+        "Regresyon doğrusu yalnızca tam sayılar için geçerlidir",
+        "x = 50 için y negatif olur",
+        "Tahmin her zaman kesindir"
+      ],
+      "a": 0,
+      "e": "Veri aralığının çok dışında tahmin yapmak (dışdeğerleme), ilişkinin orada da aynı biçimde sürdüğünü varsayar ve yanıltıcı olabilir."
+    },
+    {
+      "o": "MAT.11.1.2",
+      "d": 2,
+      "q": "Korelasyonun nedensellik anlamına gelmemesi neyi ifade eder?",
+      "s": [
+        "İki değişkenin birlikte değişmesi birinin diğerine neden olduğunu kanıtlamaz",
+        "İlişkili değişkenler her zaman birbirinin nedenidir",
+        "Korelasyon hiçbir bilgi vermez",
+        "Nedensellik yalnızca negatif ilişkide vardır"
+      ],
+      "a": 0,
+      "e": "İki değişken birlikte değişebilir ama bunun nedeni tesadüf ya da başka bir ortak değişken olabilir."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 2,
+      "q": "Bir öğrencinin günlük çalışma süresi (x, saat) ile deneme puanı (y) arasında y = 8x + 40 doğrusu bulunmuştur. 5 saat çalışan öğrencinin tahmini puanı kaçtır?",
+      "s": [
+        "80",
+        "53",
+        "45",
+        "88"
+      ],
+      "a": 0,
+      "e": "x = 5 için y = 8 · 5 + 40 = 80 olur."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 2,
+      "q": "İki nicel değişken arasındaki doğrusal ilişkinin yönünü ve gücünü görmek için hangi grafik kullanılır?",
+      "s": [
+        "Serpilme (saçılım) diyagramı",
+        "Daire grafiği",
+        "Sütun grafiği",
+        "Çetele tablosu"
+      ],
+      "a": 0,
+      "e": "İki nicel değişkenin birlikte değişimi serpilme (scatter) diyagramıyla görselleştirilir."
+    },
+    {
+      "o": "MAT.11.1.2",
+      "d": 2,
+      "q": "Çalışma süresi arttıkça deneme netlerinin de artması nasıl bir ilişki (korelasyon) gösterir?",
+      "s": [
+        "Pozitif yönlü ilişki",
+        "Negatif yönlü ilişki",
+        "İlişki yok",
+        "Sabit ilişki"
+      ],
+      "a": 0,
+      "e": "İki değişken aynı yönde birlikte artıyorsa pozitif yönlü korelasyon vardır."
+    },
+    {
+      "o": "MAT.11.1.2",
+      "d": 3,
+      "q": "Korelasyon katsayısı r = −0,92 olarak hesaplanan iki değişken için hangisi doğrudur?",
+      "s": [
+        "Güçlü ve negatif yönlü doğrusal ilişki vardır.",
+        "Zayıf ve pozitif yönlü ilişki vardır.",
+        "Aralarında hiç ilişki yoktur.",
+        "İkisi de aynı anda artar."
+      ],
+      "a": 0,
+      "e": "r değerinin −1'e yakın olması güçlü ve ters (negatif) yönlü doğrusal ilişkiyi gösterir."
+    },
+    {
+      "o": "MAT.11.1.1",
+      "d": 3,
+      "q": "Doğrusal regresyon doğrusu y = 2x + 10 ile modellenen bir veride x = 15 için tahmin edilen y değeri kaçtır?",
+      "s": [
+        "40",
+        "35",
+        "30",
+        "45"
+      ],
+      "a": 0,
+      "e": "x = 15 yazılırsa y = 2(15) + 10 = 40 bulunur."
+    },
+    {
+      "o": "MAT.11.1.2",
+      "d": 3,
+      "q": "Bir veri setinde korelasyonun yüksek olması her zaman neden-sonuç ilişkisi olduğu anlamına gelir mi?",
+      "s": [
+        "Hayır, korelasyon tek başına nedensellik kanıtı değildir.",
+        "Evet, yüksek korelasyon kesin nedenselliktir.",
+        "Sadece negatif korelasyon nedenselliktir.",
+        "Yalnızca r = 0 iken nedensellik vardır."
+      ],
+      "a": 0,
+      "e": "İki değişken üçüncü bir ortak etken nedeniyle birlikte değişebilir; korelasyon nedensellik demek değildir."
+    }
   ],
   "lise-11-matematik-t2": [
-    {"o": "MAT.11.2.4", "d": 2, "q": "Bir dışbükey altıgenin iç açılarının toplamı kaç derecedir?", "s": ["720°", "540°", "360°", "900°"], "a": 0, "e": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°'dir: (6 − 2) · 180° = 720°."},
-    {"o": "MAT.11.2.4", "d": 2, "q": "Düzgün bir sekizgenin bir dış açısı kaç derecedir?", "s": ["45°", "135°", "60°", "40°"], "a": 0, "e": "Dışbükey çokgenlerde dış açılar toplamı 360°'dir. Düzgün sekizgende her dış açı 360° ÷ 8 = 45°."},
-    {"o": "MAT.11.2.4", "d": 3, "q": "Bir dışbükey yedigenin kaç köşegeni vardır?", "s": ["14", "21", "7", "35"], "a": 0, "e": "Köşegen sayısı n(n − 3)/2'dir: 7 · 4 / 2 = 14."},
-    {"o": "MAT.11.2.2", "d": 2, "q": "Köşegenleri birbirine dik ve birbirini ortalayan, ancak eşit uzunlukta olmayan dörtgen hangisidir?", "s": ["Eşkenar dörtgen", "Kare", "Dikdörtgen", "Yamuk"], "a": 0, "e": "Eşkenar dörtgenin köşegenleri dik keser ve birbirini ortalar. Köşegenler eşit de olsaydı şekil kare olurdu."},
-    {"o": "MAT.11.2.3", "d": 2, "q": "İç açılarından en az biri 180°'den büyük olan çokgene ne ad verilir?", "s": ["İçbükey çokgen", "Dışbükey çokgen", "Düzgün çokgen", "Eşkenar çokgen"], "a": 0, "e": "İç açılarından biri 180°'den büyük olan çokgen içbükeydir; dışbükey çokgenlerde tüm iç açılar 180°'den küçüktür."},
-    {"o": "MAT.11.2.1", "d": 2, "q": "Bir dörtgenin iç açılarının toplamı kaç derecedir?", "s": ["360", "180", "540", "270"], "a": 0, "e": "Dörtgen bir köşegenle iki üçgene ayrılır; iç açılar toplamı 2 · 180 = 360° olur."},
-    {"o": "MAT.11.2.2", "d": 2, "q": "Aşağıdakilerden hangisi her paralelkenarda doğrudur?", "s": ["Köşegenler birbirini ortalar", "Köşegenler eşit uzunluktadır", "Köşegenler birbirine diktir", "Bütün açıları 90°'dir"], "a": 0, "e": "Paralelkenarda köşegenler birbirini ortalar; eşit ya da dik olmaları yalnızca dikdörtgen ve eşkenar dörtgen gibi özel durumlarda görülür."},
-    {"o": "MAT.11.2.2", "d": 3, "q": "Köşegenleri eşit uzunlukta olan ve birbirini ortalayan dörtgen aşağıdakilerden hangisidir?", "s": ["Dikdörtgen", "Eşkenar dörtgen", "Yamuk", "Deltoid"], "a": 0, "e": "Köşegenleri hem eşit hem birbirini ortalayan paralelkenar dikdörtgendir."},
-    {"o": "MAT.11.2.2", "d": 2, "q": "Köşegen uzunlukları 10 cm ve 16 cm olan bir eşkenar dörtgenin alanı kaç cm²'dir?", "s": ["80", "160", "40", "26"], "a": 0, "e": "Eşkenar dörtgenin alanı köşegenler çarpımının yarısıdır: (10 · 16)/2 = 80 cm²."},
-    {"o": "MAT.11.2.1", "d": 3, "q": "Tabanları 8 cm ve 14 cm, yüksekliği 6 cm olan yamuğun alanı kaç cm²'dir?", "s": ["66", "132", "84", "48"], "a": 0, "e": "Yamuğun alanı ((a + c)/2) · h = ((8 + 14)/2) · 6 = 11 · 6 = 66 cm² olur."},
-    {"o": "MAT.11.2.3", "d": 2, "q": "Herhangi iki noktasını birleştiren doğru parçası tamamen içinde kalan çokgene ne ad verilir?", "s": ["Dışbükey çokgen", "İçbükey çokgen", "Düzgün olmayan çokgen", "Yıldız çokgen"], "a": 0, "e": "Dışbükey çokgende içindeki herhangi iki noktayı birleştiren doğru parçası çokgenin dışına taşmaz."},
-    {"o": "MAT.11.2.4", "d": 2, "q": "Dışbükey bir çokgenin dış açılarının toplamı kaç derecedir?", "s": ["360", "180", "540", "Kenar sayısına bağlıdır"], "a": 0, "e": "Kenar sayısı ne olursa olsun dışbükey çokgenin dış açıları toplamı 360°'dir."},
-    {"o": "MAT.11.2.4", "d": 3, "q": "İç açılarının toplamı 1440° olan dışbükey çokgen kaç kenarlıdır?", "s": ["10", "8", "12", "9"], "a": 0, "e": "(n − 2) · 180 = 1440 ise n − 2 = 8 ve n = 10 bulunur."},
-    {"o": "MAT.11.2.5", "d": 3, "q": "Bir kenarı 4 cm olan düzgün altıgenin alanı kaç cm²'dir?", "s": ["24√3", "16√3", "12√3", "48√3"], "a": 0, "e": "Düzgün altıgen 6 eşkenar üçgenden oluşur: 6 · (4²√3/4) = 6 · 4√3 = 24√3 cm²."},
-    {"o": "MAT.11.2.5", "d": 2, "q": "Düzgün bir çokgenin bir iç açısı 140° ise bu çokgen kaç kenarlıdır?", "s": ["9", "8", "10", "7"], "a": 0, "e": "Bir dış açı 180 − 140 = 40° olur; kenar sayısı 360/40 = 9 bulunur."}
+    {
+      "o": "MAT.11.2.4",
+      "d": 2,
+      "q": "Bir dışbükey altıgenin iç açılarının toplamı kaç derecedir?",
+      "s": [
+        "720°",
+        "540°",
+        "360°",
+        "900°"
+      ],
+      "a": 0,
+      "e": "n kenarlı çokgenin iç açıları toplamı (n − 2) · 180°'dir: (6 − 2) · 180° = 720°."
+    },
+    {
+      "o": "MAT.11.2.4",
+      "d": 2,
+      "q": "Düzgün bir sekizgenin bir dış açısı kaç derecedir?",
+      "s": [
+        "45°",
+        "135°",
+        "60°",
+        "40°"
+      ],
+      "a": 0,
+      "e": "Dışbükey çokgenlerde dış açılar toplamı 360°'dir. Düzgün sekizgende her dış açı 360° ÷ 8 = 45°."
+    },
+    {
+      "o": "MAT.11.2.4",
+      "d": 3,
+      "q": "Bir dışbükey yedigenin kaç köşegeni vardır?",
+      "s": [
+        "14",
+        "21",
+        "7",
+        "35"
+      ],
+      "a": 0,
+      "e": "Köşegen sayısı n(n − 3)/2'dir: 7 · 4 / 2 = 14."
+    },
+    {
+      "o": "MAT.11.2.2",
+      "d": 2,
+      "q": "Köşegenleri birbirine dik ve birbirini ortalayan, ancak eşit uzunlukta olmayan dörtgen hangisidir?",
+      "s": [
+        "Eşkenar dörtgen",
+        "Kare",
+        "Dikdörtgen",
+        "Yamuk"
+      ],
+      "a": 0,
+      "e": "Eşkenar dörtgenin köşegenleri dik keser ve birbirini ortalar. Köşegenler eşit de olsaydı şekil kare olurdu."
+    },
+    {
+      "o": "MAT.11.2.3",
+      "d": 2,
+      "q": "İç açılarından en az biri 180°'den büyük olan çokgene ne ad verilir?",
+      "s": [
+        "İçbükey çokgen",
+        "Dışbükey çokgen",
+        "Düzgün çokgen",
+        "Eşkenar çokgen"
+      ],
+      "a": 0,
+      "e": "İç açılarından biri 180°'den büyük olan çokgen içbükeydir; dışbükey çokgenlerde tüm iç açılar 180°'den küçüktür."
+    },
+    {
+      "o": "MAT.11.2.1",
+      "d": 2,
+      "q": "Bir dörtgenin iç açılarının toplamı kaç derecedir?",
+      "s": [
+        "360",
+        "180",
+        "540",
+        "270"
+      ],
+      "a": 0,
+      "e": "Dörtgen bir köşegenle iki üçgene ayrılır; iç açılar toplamı 2 · 180 = 360° olur."
+    },
+    {
+      "o": "MAT.11.2.2",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi her paralelkenarda doğrudur?",
+      "s": [
+        "Köşegenler birbirini ortalar",
+        "Köşegenler eşit uzunluktadır",
+        "Köşegenler birbirine diktir",
+        "Bütün açıları 90°'dir"
+      ],
+      "a": 0,
+      "e": "Paralelkenarda köşegenler birbirini ortalar; eşit ya da dik olmaları yalnızca dikdörtgen ve eşkenar dörtgen gibi özel durumlarda görülür."
+    },
+    {
+      "o": "MAT.11.2.2",
+      "d": 3,
+      "q": "Köşegenleri eşit uzunlukta olan ve birbirini ortalayan dörtgen aşağıdakilerden hangisidir?",
+      "s": [
+        "Dikdörtgen",
+        "Eşkenar dörtgen",
+        "Yamuk",
+        "Deltoid"
+      ],
+      "a": 0,
+      "e": "Köşegenleri hem eşit hem birbirini ortalayan paralelkenar dikdörtgendir."
+    },
+    {
+      "o": "MAT.11.2.2",
+      "d": 2,
+      "q": "Köşegen uzunlukları 10 cm ve 16 cm olan bir eşkenar dörtgenin alanı kaç cm²'dir?",
+      "s": [
+        "80",
+        "160",
+        "40",
+        "26"
+      ],
+      "a": 0,
+      "e": "Eşkenar dörtgenin alanı köşegenler çarpımının yarısıdır: (10 · 16)/2 = 80 cm²."
+    },
+    {
+      "o": "MAT.11.2.1",
+      "d": 3,
+      "q": "Tabanları 8 cm ve 14 cm, yüksekliği 6 cm olan yamuğun alanı kaç cm²'dir?",
+      "s": [
+        "66",
+        "132",
+        "84",
+        "48"
+      ],
+      "a": 0,
+      "e": "Yamuğun alanı ((a + c)/2) · h = ((8 + 14)/2) · 6 = 11 · 6 = 66 cm² olur."
+    },
+    {
+      "o": "MAT.11.2.3",
+      "d": 2,
+      "q": "Herhangi iki noktasını birleştiren doğru parçası tamamen içinde kalan çokgene ne ad verilir?",
+      "s": [
+        "Dışbükey çokgen",
+        "İçbükey çokgen",
+        "Düzgün olmayan çokgen",
+        "Yıldız çokgen"
+      ],
+      "a": 0,
+      "e": "Dışbükey çokgende içindeki herhangi iki noktayı birleştiren doğru parçası çokgenin dışına taşmaz."
+    },
+    {
+      "o": "MAT.11.2.4",
+      "d": 2,
+      "q": "Dışbükey bir çokgenin dış açılarının toplamı kaç derecedir?",
+      "s": [
+        "360",
+        "180",
+        "540",
+        "Kenar sayısına bağlıdır"
+      ],
+      "a": 0,
+      "e": "Kenar sayısı ne olursa olsun dışbükey çokgenin dış açıları toplamı 360°'dir."
+    },
+    {
+      "o": "MAT.11.2.4",
+      "d": 3,
+      "q": "İç açılarının toplamı 1440° olan dışbükey çokgen kaç kenarlıdır?",
+      "s": [
+        "10",
+        "8",
+        "12",
+        "9"
+      ],
+      "a": 0,
+      "e": "(n − 2) · 180 = 1440 ise n − 2 = 8 ve n = 10 bulunur."
+    },
+    {
+      "o": "MAT.11.2.5",
+      "d": 3,
+      "q": "Bir kenarı 4 cm olan düzgün altıgenin alanı kaç cm²'dir?",
+      "s": [
+        "24√3",
+        "16√3",
+        "12√3",
+        "48√3"
+      ],
+      "a": 0,
+      "e": "Düzgün altıgen 6 eşkenar üçgenden oluşur: 6 · (4²√3/4) = 6 · 4√3 = 24√3 cm²."
+    },
+    {
+      "o": "MAT.11.2.5",
+      "d": 2,
+      "q": "Düzgün bir çokgenin bir iç açısı 140° ise bu çokgen kaç kenarlıdır?",
+      "s": [
+        "9",
+        "8",
+        "10",
+        "7"
+      ],
+      "a": 0,
+      "e": "Bir dış açı 180 − 140 = 40° olur; kenar sayısı 360/40 = 9 bulunur."
+    },
+    {
+      "o": "MAT.11.2.1",
+      "d": 2,
+      "q": "Yarıçapı 6 cm olan bir çemberde 60°'lik merkez açının gördüğü yayın uzunluğu kaç cm'dir?",
+      "s": [
+        "2π",
+        "3π",
+        "4π",
+        "6π"
+      ],
+      "a": 0,
+      "e": "Yay uzunluğu = 2πr · (60/360) = 12π · (1/6) = 2π cm."
+    },
+    {
+      "o": "MAT.11.2.2",
+      "d": 2,
+      "q": "Bir çemberde 110°'lik yayı gören çevre açının ölçüsü kaç derecedir?",
+      "s": [
+        "55°",
+        "110°",
+        "220°",
+        "70°"
+      ],
+      "a": 0,
+      "e": "Çevre açı gördüğü yayın yarısına eşittir: 110° / 2 = 55°."
+    },
+    {
+      "o": "MAT.11.2.3",
+      "d": 3,
+      "q": "Merkezi O olan 10 cm yarıçaplı çemberde uzunluğu 16 cm olan bir kirişin merkeze uzaklığı kaç cm'dir?",
+      "s": [
+        "6",
+        "8",
+        "5",
+        "4"
+      ],
+      "a": 0,
+      "e": "Merkezden kirişe inen dikme kirişi 8-8 böler. 6-8-10 dik üçgeninden uzaklık 6 cm."
+    },
+    {
+      "o": "MAT.11.2.4",
+      "d": 3,
+      "q": "Yarıçapı 6 cm olan dairede 90°'lik daire diliminin alanı kaç cm²'dir?",
+      "s": [
+        "9π",
+        "12π",
+        "6π",
+        "18π"
+      ],
+      "a": 0,
+      "e": "Alan = πr² · (90/360) = 36π · (1/4) = 9π cm²."
+    },
+    {
+      "o": "MAT.11.2.2",
+      "d": 2,
+      "q": "Çapı gören çevre açının ölçüsü her zaman kaç derecedir?",
+      "s": [
+        "90°",
+        "180°",
+        "60°",
+        "45°"
+      ],
+      "a": 0,
+      "e": "Çap 180°'lik yarım çember yayı ayırır; onu gören çevre açı 180°/2 = 90°'dir."
+    }
   ],
   "lise-11-matematik-t3": [
-    {"o": "MAT.11.3.1", "d": 2, "q": "f(x) = sin x fonksiyonunun esas periyodu kaçtır?", "s": ["2π", "π", "π/2", "4π"], "a": 0, "e": "Sinüs fonksiyonu her 2π'de bir aynı değerleri alır; esas periyodu 2π'dir."},
-    {"o": "MAT.11.3.1", "d": 2, "q": "f(x) = 3 sin(2x) fonksiyonunun en büyük değeri kaçtır?", "s": ["3", "1", "6", "2"], "a": 0, "e": "sin(2x) en fazla 1 olur. 3 · 1 = 3, en büyük değer 3'tür."},
-    {"o": "MAT.11.3.1", "d": 3, "q": "f(x) = cos(3x) fonksiyonunun esas periyodu kaçtır?", "s": ["2π/3", "3π", "6π", "π/3"], "a": 0, "e": "cos(ax) fonksiyonunun periyodu 2π/|a|'dır: 2π/3."},
-    {"o": "MAT.11.3.2", "d": 3, "q": "[0, 2π) aralığında sin x = 1/2 denkleminin çözümleri hangileridir?", "s": ["π/6 ve 5π/6", "π/3 ve 2π/3", "π/6 ve 7π/6", "π/4 ve 3π/4"], "a": 0, "e": "sin x = 1/2 birinci bölgede π/6'dır. Sinüs ikinci bölgede de pozitif olduğu için π − π/6 = 5π/6 da çözümdür."},
-    {"o": "MAT.11.3.1", "d": 2, "q": "tan 45° değeri kaçtır?", "s": ["1", "0", "√3", "√2/2"], "a": 0, "e": "45°'de sinüs ve kosinüs eşittir (√2/2). tan 45° = sin 45°/cos 45° = 1."},
-    {"o": "MAT.11.3.1", "d": 2, "q": "f(x) = cos x fonksiyonunun görüntü kümesi hangisidir?", "s": ["[−1, 1]", "[0, 1]", "ℝ", "[−π, π]"], "a": 0, "e": "Kosinüs fonksiyonu yalnızca −1 ile 1 arasındaki değerleri alır."},
-    {"o": "MAT.11.3.1", "d": 2, "q": "f(x) = 2 + sin x fonksiyonunun en küçük değeri kaçtır?", "s": ["1", "2", "−1", "3"], "a": 0, "e": "sin x'in en küçük değeri −1 olduğundan f'nin en küçük değeri 2 − 1 = 1 olur."},
-    {"o": "MAT.11.3.1", "d": 3, "q": "f(x) = 4 sin(x/2) fonksiyonunun esas periyodu kaçtır?", "s": ["4π", "π", "2π", "8π"], "a": 0, "e": "sin(ax) fonksiyonunun periyodu 2π/|a|'dır: 2π/(1/2) = 4π."},
-    {"o": "MAT.11.3.1", "d": 2, "q": "180° kaç radyandır?", "s": ["π", "2π", "π/2", "1"], "a": 0, "e": "Tam açı 360° = 2π radyan olduğundan 180° = π radyandır."},
-    {"o": "MAT.11.3.1", "d": 3, "q": "sin(−x) ifadesi aşağıdakilerden hangisine eşittir?", "s": ["−sin x", "sin x", "cos x", "−cos x"], "a": 0, "e": "Sinüs tek bir fonksiyondur; sin(−x) = −sin x olur."},
-    {"o": "MAT.11.3.1", "d": 2, "q": "cos 120° değeri kaçtır?", "s": ["−1/2", "1/2", "√3/2", "−√3/2"], "a": 0, "e": "cos 120° = cos(180° − 60°) = −cos 60° = −1/2 olur."},
-    {"o": "MAT.11.3.2", "d": 3, "q": "[0, 2π) aralığında cos x = 0 denkleminin çözümleri hangileridir?", "s": ["π/2 ve 3π/2", "0 ve π", "π/4 ve 3π/4", "π ve 2π"], "a": 0, "e": "Birim çemberde kosinüs (apsis) π/2 ve 3π/2 açılarında sıfır olur."},
-    {"o": "MAT.11.3.2", "d": 3, "q": "[0, 2π) aralığında 2 sin x + 1 = 0 denkleminin çözümleri hangileridir?", "s": ["7π/6 ve 11π/6", "π/6 ve 5π/6", "π/3 ve 2π/3", "4π/3 ve 5π/3"], "a": 0, "e": "sin x = −1/2 olur; sinüs 3. ve 4. bölgede negatiftir: x = 7π/6 ve 11π/6."},
-    {"o": "MAT.11.3.2", "d": 2, "q": "[0°, 360°) aralığında tan x = 1 denkleminin kaç çözümü vardır?", "s": ["2", "1", "4", "0"], "a": 0, "e": "Tanjant 45° ve 225° açılarında 1 olur; bu aralıkta iki çözüm vardır."},
-    {"o": "MAT.11.3.1", "d": 3, "q": "f(x) = 3 cos x − 1 fonksiyonunun alabileceği en büyük değer ile en küçük değerin toplamı kaçtır?", "s": ["−2", "2", "6", "−4"], "a": 0, "e": "En büyük değer 3 − 1 = 2, en küçük değer −3 − 1 = −4'tür; toplamları −2 olur."}
+    {
+      "o": "MAT.11.3.1",
+      "d": 2,
+      "q": "f(x) = sin x fonksiyonunun esas periyodu kaçtır?",
+      "s": [
+        "2π",
+        "π",
+        "π/2",
+        "4π"
+      ],
+      "a": 0,
+      "e": "Sinüs fonksiyonu her 2π'de bir aynı değerleri alır; esas periyodu 2π'dir."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 2,
+      "q": "f(x) = 3 sin(2x) fonksiyonunun en büyük değeri kaçtır?",
+      "s": [
+        "3",
+        "1",
+        "6",
+        "2"
+      ],
+      "a": 0,
+      "e": "sin(2x) en fazla 1 olur. 3 · 1 = 3, en büyük değer 3'tür."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 3,
+      "q": "f(x) = cos(3x) fonksiyonunun esas periyodu kaçtır?",
+      "s": [
+        "2π/3",
+        "3π",
+        "6π",
+        "π/3"
+      ],
+      "a": 0,
+      "e": "cos(ax) fonksiyonunun periyodu 2π/|a|'dır: 2π/3."
+    },
+    {
+      "o": "MAT.11.3.2",
+      "d": 3,
+      "q": "[0, 2π) aralığında sin x = 1/2 denkleminin çözümleri hangileridir?",
+      "s": [
+        "π/6 ve 5π/6",
+        "π/3 ve 2π/3",
+        "π/6 ve 7π/6",
+        "π/4 ve 3π/4"
+      ],
+      "a": 0,
+      "e": "sin x = 1/2 birinci bölgede π/6'dır. Sinüs ikinci bölgede de pozitif olduğu için π − π/6 = 5π/6 da çözümdür."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 2,
+      "q": "tan 45° değeri kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "√3",
+        "√2/2"
+      ],
+      "a": 0,
+      "e": "45°'de sinüs ve kosinüs eşittir (√2/2). tan 45° = sin 45°/cos 45° = 1."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 2,
+      "q": "f(x) = cos x fonksiyonunun görüntü kümesi hangisidir?",
+      "s": [
+        "[−1, 1]",
+        "[0, 1]",
+        "ℝ",
+        "[−π, π]"
+      ],
+      "a": 0,
+      "e": "Kosinüs fonksiyonu yalnızca −1 ile 1 arasındaki değerleri alır."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 2,
+      "q": "f(x) = 2 + sin x fonksiyonunun en küçük değeri kaçtır?",
+      "s": [
+        "1",
+        "2",
+        "−1",
+        "3"
+      ],
+      "a": 0,
+      "e": "sin x'in en küçük değeri −1 olduğundan f'nin en küçük değeri 2 − 1 = 1 olur."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 3,
+      "q": "f(x) = 4 sin(x/2) fonksiyonunun esas periyodu kaçtır?",
+      "s": [
+        "4π",
+        "π",
+        "2π",
+        "8π"
+      ],
+      "a": 0,
+      "e": "sin(ax) fonksiyonunun periyodu 2π/|a|'dır: 2π/(1/2) = 4π."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 2,
+      "q": "180° kaç radyandır?",
+      "s": [
+        "π",
+        "2π",
+        "π/2",
+        "1"
+      ],
+      "a": 0,
+      "e": "Tam açı 360° = 2π radyan olduğundan 180° = π radyandır."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 3,
+      "q": "sin(−x) ifadesi aşağıdakilerden hangisine eşittir?",
+      "s": [
+        "−sin x",
+        "sin x",
+        "cos x",
+        "−cos x"
+      ],
+      "a": 0,
+      "e": "Sinüs tek bir fonksiyondur; sin(−x) = −sin x olur."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 2,
+      "q": "cos 120° değeri kaçtır?",
+      "s": [
+        "−1/2",
+        "1/2",
+        "√3/2",
+        "−√3/2"
+      ],
+      "a": 0,
+      "e": "cos 120° = cos(180° − 60°) = −cos 60° = −1/2 olur."
+    },
+    {
+      "o": "MAT.11.3.2",
+      "d": 3,
+      "q": "[0, 2π) aralığında cos x = 0 denkleminin çözümleri hangileridir?",
+      "s": [
+        "π/2 ve 3π/2",
+        "0 ve π",
+        "π/4 ve 3π/4",
+        "π ve 2π"
+      ],
+      "a": 0,
+      "e": "Birim çemberde kosinüs (apsis) π/2 ve 3π/2 açılarında sıfır olur."
+    },
+    {
+      "o": "MAT.11.3.2",
+      "d": 3,
+      "q": "[0, 2π) aralığında 2 sin x + 1 = 0 denkleminin çözümleri hangileridir?",
+      "s": [
+        "7π/6 ve 11π/6",
+        "π/6 ve 5π/6",
+        "π/3 ve 2π/3",
+        "4π/3 ve 5π/3"
+      ],
+      "a": 0,
+      "e": "sin x = −1/2 olur; sinüs 3. ve 4. bölgede negatiftir: x = 7π/6 ve 11π/6."
+    },
+    {
+      "o": "MAT.11.3.2",
+      "d": 2,
+      "q": "[0°, 360°) aralığında tan x = 1 denkleminin kaç çözümü vardır?",
+      "s": [
+        "2",
+        "1",
+        "4",
+        "0"
+      ],
+      "a": 0,
+      "e": "Tanjant 45° ve 225° açılarında 1 olur; bu aralıkta iki çözüm vardır."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 3,
+      "q": "f(x) = 3 cos x − 1 fonksiyonunun alabileceği en büyük değer ile en küçük değerin toplamı kaçtır?",
+      "s": [
+        "−2",
+        "2",
+        "6",
+        "−4"
+      ],
+      "a": 0,
+      "e": "En büyük değer 3 − 1 = 2, en küçük değer −3 − 1 = −4'tür; toplamları −2 olur."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 2,
+      "q": "750°'lik açının esas ölçüsü kaç derecedir?",
+      "s": [
+        "30°",
+        "60°",
+        "150°",
+        "330°"
+      ],
+      "a": 0,
+      "e": "750° = 2 · 360° + 30° olduğundan esas ölçü 30°'dir."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 2,
+      "q": "sin²(35°) + cos²(35°) + tan(45°) işleminin sonucu kaçtır?",
+      "s": [
+        "2",
+        "1",
+        "0",
+        "√2"
+      ],
+      "a": 0,
+      "e": "sin²x + cos²x = 1 ve tan(45°) = 1 olduğundan toplam 1 + 1 = 2."
+    },
+    {
+      "o": "MAT.11.3.2",
+      "d": 3,
+      "q": "Dar açılı bir dik üçgende sin(x) = 3/5 ise tan(x) değeri kaçtır?",
+      "s": [
+        "3/4",
+        "4/5",
+        "4/3",
+        "5/4"
+      ],
+      "a": 0,
+      "e": "3-4-5 üçgeninde karşı = 3, hipotenüs = 5, komşu = 4 olur. tan(x) = 3/4."
+    },
+    {
+      "o": "MAT.11.3.1",
+      "d": 3,
+      "q": "2π/3 radyanlık açının derece cinsinden karşılığı kaçtır?",
+      "s": [
+        "120°",
+        "60°",
+        "150°",
+        "135°"
+      ],
+      "a": 0,
+      "e": "π = 180° yazılırsa (2·180°)/3 = 120° bulunur."
+    },
+    {
+      "o": "MAT.11.3.2",
+      "d": 3,
+      "q": "f(x) = 3·sin(2x) + 5 fonksiyonunun görüntü kümesi hangisidir?",
+      "s": [
+        "[2, 8]",
+        "[−3, 3]",
+        "[0, 8]",
+        "[−1, 5]"
+      ],
+      "a": 0,
+      "e": "−1 ≤ sin(2x) ≤ 1 ⇒ −3 ≤ 3sin(2x) ≤ 3 ⇒ 2 ≤ 3sin(2x) + 5 ≤ 8."
+    }
   ],
   "lise-11-matematik-t4": [
-    {"o": "MAT.11.3.5", "d": 2, "q": "log₂ 32 değeri kaçtır?", "s": ["5", "16", "6", "4"], "a": 0, "e": "2⁵ = 32 olduğundan log₂ 32 = 5."},
-    {"o": "MAT.11.3.6", "d": 2, "q": "3^(x+1) = 81 denkleminin çözümü kaçtır?", "s": ["3", "4", "2", "27"], "a": 0, "e": "81 = 3⁴'tür. x + 1 = 4, x = 3."},
-    {"o": "MAT.11.3.5", "d": 3, "q": "log 2 = a ise log 8 ifadesinin a türünden eşiti hangisidir?", "s": ["3a", "a³", "8a", "a + 3"], "a": 0, "e": "log 8 = log 2³ = 3 log 2 = 3a."},
-    {"o": "MAT.11.3.4", "d": 2, "q": "f(x) = 2ˣ fonksiyonunun ters fonksiyonu hangisidir?", "s": ["f⁻¹(x) = log₂ x", "f⁻¹(x) = x²", "f⁻¹(x) = 1/2ˣ", "f⁻¹(x) = √x"], "a": 0, "e": "Üstel fonksiyonun tersi logaritma fonksiyonudur: y = 2ˣ ise x = log₂ y."},
-    {"o": "MAT.11.3.6", "d": 3, "q": "Bir bakteri popülasyonu her saat 2 katına çıkıyor. Başlangıçta 500 bakteri varsa kaç saat sonra 8 000 bakteri olur?", "s": ["4", "16", "3", "8"], "a": 0, "e": "500 · 2ᵗ = 8 000 ise 2ᵗ = 16 = 2⁴, t = 4 saat."},
-    {"o": "MAT.11.3.3", "d": 2, "q": "f(x) = 3ˣ fonksiyonu için aşağıdakilerden hangisi doğrudur?", "s": ["Artan bir fonksiyondur ve grafiği (0, 1) noktasından geçer", "Azalan bir fonksiyondur", "Grafiği orijinden geçer", "Negatif değerler alabilir"], "a": 0, "e": "Tabanı 1'den büyük üstel fonksiyon artandır; 3⁰ = 1 olduğundan grafik (0, 1)'den geçer ve hep pozitiftir."},
-    {"o": "MAT.11.3.3", "d": 3, "q": "f(x) = (1/2)ˣ fonksiyonu için hangisi doğrudur?", "s": ["Azalan bir fonksiyondur", "Artan bir fonksiyondur", "Sabit bir fonksiyondur", "x = 0'da tanımsızdır"], "a": 0, "e": "Tabanı 0 ile 1 arasında olan üstel fonksiyonlar azalandır."},
-    {"o": "MAT.11.3.4", "d": 2, "q": "log₃ 81 değeri kaçtır?", "s": ["4", "3", "27", "9"], "a": 0, "e": "3⁴ = 81 olduğundan log₃ 81 = 4 olur."},
-    {"o": "MAT.11.3.4", "d": 2, "q": "log₅ x = 2 ise x kaçtır?", "s": ["25", "10", "7", "32"], "a": 0, "e": "Logaritmanın tanımına göre x = 5² = 25 olur."},
-    {"o": "MAT.11.3.5", "d": 3, "q": "log 20 + log 5 işleminin sonucu kaçtır?", "s": ["2", "1", "25", "100"], "a": 0, "e": "log 20 + log 5 = log(20 · 5) = log 100 = 2 olur."},
-    {"o": "MAT.11.3.5", "d": 3, "q": "log₂ 48 − log₂ 3 işleminin sonucu kaçtır?", "s": ["4", "16", "5", "45"], "a": 0, "e": "log₂ 48 − log₂ 3 = log₂(48/3) = log₂ 16 = 4 olur."},
-    {"o": "MAT.11.3.5", "d": 2, "q": "f(x) = log₂(x − 3) fonksiyonunun en geniş tanım kümesi hangisidir?", "s": ["(3, ∞)", "[3, ∞)", "(0, ∞)", "ℝ"], "a": 0, "e": "Logaritmanın içi pozitif olmalıdır: x − 3 > 0 ise x > 3 olur."},
-    {"o": "MAT.11.3.6", "d": 3, "q": "2ˣ = 7 denkleminin çözümü hangisidir?", "s": ["log₂ 7", "7/2", "log₇ 2", "2⁷"], "a": 0, "e": "Üstel denklemin çözümü logaritma ile ifade edilir: x = log₂ 7."},
-    {"o": "MAT.11.3.6", "d": 3, "q": "Bir para yıllık %10 bileşik faizle yatırılıyor. 10.000 TL 2 yıl sonra kaç TL olur?", "s": ["12.100", "12.000", "11.000", "12.210"], "a": 0, "e": "10.000 · 1,1² = 10.000 · 1,21 = 12.100 TL olur."},
-    {"o": "MAT.11.3.6", "d": 3, "q": "Yarı ömrü 5 yıl olan radyoaktif bir maddenin 80 gramı 15 yıl sonra kaç gram kalır?", "s": ["10", "20", "40", "5"], "a": 0, "e": "15 yıl üç yarı ömürdür; madde her yarı ömürde yarıya iner: 80 → 40 → 20 → 10 gram."}
+    {
+      "o": "MAT.11.3.5",
+      "d": 2,
+      "q": "log₂ 32 değeri kaçtır?",
+      "s": [
+        "5",
+        "16",
+        "6",
+        "4"
+      ],
+      "a": 0,
+      "e": "2⁵ = 32 olduğundan log₂ 32 = 5."
+    },
+    {
+      "o": "MAT.11.3.6",
+      "d": 2,
+      "q": "3^(x+1) = 81 denkleminin çözümü kaçtır?",
+      "s": [
+        "3",
+        "4",
+        "2",
+        "27"
+      ],
+      "a": 0,
+      "e": "81 = 3⁴'tür. x + 1 = 4, x = 3."
+    },
+    {
+      "o": "MAT.11.3.5",
+      "d": 3,
+      "q": "log 2 = a ise log 8 ifadesinin a türünden eşiti hangisidir?",
+      "s": [
+        "3a",
+        "a³",
+        "8a",
+        "a + 3"
+      ],
+      "a": 0,
+      "e": "log 8 = log 2³ = 3 log 2 = 3a."
+    },
+    {
+      "o": "MAT.11.3.4",
+      "d": 2,
+      "q": "f(x) = 2ˣ fonksiyonunun ters fonksiyonu hangisidir?",
+      "s": [
+        "f⁻¹(x) = log₂ x",
+        "f⁻¹(x) = x²",
+        "f⁻¹(x) = 1/2ˣ",
+        "f⁻¹(x) = √x"
+      ],
+      "a": 0,
+      "e": "Üstel fonksiyonun tersi logaritma fonksiyonudur: y = 2ˣ ise x = log₂ y."
+    },
+    {
+      "o": "MAT.11.3.6",
+      "d": 3,
+      "q": "Bir bakteri popülasyonu her saat 2 katına çıkıyor. Başlangıçta 500 bakteri varsa kaç saat sonra 8 000 bakteri olur?",
+      "s": [
+        "4",
+        "16",
+        "3",
+        "8"
+      ],
+      "a": 0,
+      "e": "500 · 2ᵗ = 8 000 ise 2ᵗ = 16 = 2⁴, t = 4 saat."
+    },
+    {
+      "o": "MAT.11.3.3",
+      "d": 2,
+      "q": "f(x) = 3ˣ fonksiyonu için aşağıdakilerden hangisi doğrudur?",
+      "s": [
+        "Artan bir fonksiyondur ve grafiği (0, 1) noktasından geçer",
+        "Azalan bir fonksiyondur",
+        "Grafiği orijinden geçer",
+        "Negatif değerler alabilir"
+      ],
+      "a": 0,
+      "e": "Tabanı 1'den büyük üstel fonksiyon artandır; 3⁰ = 1 olduğundan grafik (0, 1)'den geçer ve hep pozitiftir."
+    },
+    {
+      "o": "MAT.11.3.3",
+      "d": 3,
+      "q": "f(x) = (1/2)ˣ fonksiyonu için hangisi doğrudur?",
+      "s": [
+        "Azalan bir fonksiyondur",
+        "Artan bir fonksiyondur",
+        "Sabit bir fonksiyondur",
+        "x = 0'da tanımsızdır"
+      ],
+      "a": 0,
+      "e": "Tabanı 0 ile 1 arasında olan üstel fonksiyonlar azalandır."
+    },
+    {
+      "o": "MAT.11.3.4",
+      "d": 2,
+      "q": "log₃ 81 değeri kaçtır?",
+      "s": [
+        "4",
+        "3",
+        "27",
+        "9"
+      ],
+      "a": 0,
+      "e": "3⁴ = 81 olduğundan log₃ 81 = 4 olur."
+    },
+    {
+      "o": "MAT.11.3.4",
+      "d": 2,
+      "q": "log₅ x = 2 ise x kaçtır?",
+      "s": [
+        "25",
+        "10",
+        "7",
+        "32"
+      ],
+      "a": 0,
+      "e": "Logaritmanın tanımına göre x = 5² = 25 olur."
+    },
+    {
+      "o": "MAT.11.3.5",
+      "d": 3,
+      "q": "log 20 + log 5 işleminin sonucu kaçtır?",
+      "s": [
+        "2",
+        "1",
+        "25",
+        "100"
+      ],
+      "a": 0,
+      "e": "log 20 + log 5 = log(20 · 5) = log 100 = 2 olur."
+    },
+    {
+      "o": "MAT.11.3.5",
+      "d": 3,
+      "q": "log₂ 48 − log₂ 3 işleminin sonucu kaçtır?",
+      "s": [
+        "4",
+        "16",
+        "5",
+        "45"
+      ],
+      "a": 0,
+      "e": "log₂ 48 − log₂ 3 = log₂(48/3) = log₂ 16 = 4 olur."
+    },
+    {
+      "o": "MAT.11.3.5",
+      "d": 2,
+      "q": "f(x) = log₂(x − 3) fonksiyonunun en geniş tanım kümesi hangisidir?",
+      "s": [
+        "(3, ∞)",
+        "[3, ∞)",
+        "(0, ∞)",
+        "ℝ"
+      ],
+      "a": 0,
+      "e": "Logaritmanın içi pozitif olmalıdır: x − 3 > 0 ise x > 3 olur."
+    },
+    {
+      "o": "MAT.11.3.6",
+      "d": 3,
+      "q": "2ˣ = 7 denkleminin çözümü hangisidir?",
+      "s": [
+        "log₂ 7",
+        "7/2",
+        "log₇ 2",
+        "2⁷"
+      ],
+      "a": 0,
+      "e": "Üstel denklemin çözümü logaritma ile ifade edilir: x = log₂ 7."
+    },
+    {
+      "o": "MAT.11.3.6",
+      "d": 3,
+      "q": "Bir para yıllık %10 bileşik faizle yatırılıyor. 10.000 TL 2 yıl sonra kaç TL olur?",
+      "s": [
+        "12.100",
+        "12.000",
+        "11.000",
+        "12.210"
+      ],
+      "a": 0,
+      "e": "10.000 · 1,1² = 10.000 · 1,21 = 12.100 TL olur."
+    },
+    {
+      "o": "MAT.11.3.6",
+      "d": 3,
+      "q": "Yarı ömrü 5 yıl olan radyoaktif bir maddenin 80 gramı 15 yıl sonra kaç gram kalır?",
+      "s": [
+        "10",
+        "20",
+        "40",
+        "5"
+      ],
+      "a": 0,
+      "e": "15 yıl üç yarı ömürdür; madde her yarı ömürde yarıya iner: 80 → 40 → 20 → 10 gram."
+    },
+    {
+      "o": "MAT.11.3.3",
+      "d": 2,
+      "q": "log₂(32) + log₃(9) işleminin sonucu kaçtır?",
+      "s": [
+        "7",
+        "8",
+        "6",
+        "5"
+      ],
+      "a": 0,
+      "e": "log₂(2⁵) = 5 ve log₃(3²) = 2 olduğundan toplam 5 + 2 = 7."
+    },
+    {
+      "o": "MAT.11.3.4",
+      "d": 2,
+      "q": "log(25) + log(4) işleminin sonucu kaçtır?",
+      "s": [
+        "2",
+        "1",
+        "10",
+        "100"
+      ],
+      "a": 0,
+      "e": "log(25·4) = log(100) = log(10²) = 2."
+    },
+    {
+      "o": "MAT.11.3.5",
+      "d": 3,
+      "q": "log₃(2x − 1) = 2 denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "a": 0,
+      "e": "2x − 1 = 3² = 9 ⇒ 2x = 10 ⇒ x = 5."
+    },
+    {
+      "o": "MAT.11.3.3",
+      "d": 3,
+      "q": "f(x) = 5^x üstel fonksiyonunun tersi f⁻¹(x) hangisidir?",
+      "s": [
+        "log₅(x)",
+        "5^(−x)",
+        "x⁵",
+        "logₓ(5)"
+      ],
+      "a": 0,
+      "e": "Üstel fonksiyonun tersi aynı tabanlı logaritma fonksiyonudur: f⁻¹(x) = log₅(x)."
+    },
+    {
+      "o": "MAT.11.3.6",
+      "d": 3,
+      "q": "f(x) = log₂(x − 4) fonksiyonunun en geniş tanım kümesi hangisidir?",
+      "s": [
+        "(4, +∞)",
+        "[4, +∞)",
+        "(−∞, 4)",
+        "ℝ"
+      ],
+      "a": 0,
+      "e": "Logaritmanın içi pozitif olmalıdır: x − 4 > 0 ⇒ x > 4."
+    }
   ],
   "lise-11-matematik-t5": [
-    {"o": "MAT.11.3.7", "d": 2, "q": "f(x) = 2x + 1 ve g(x) = x² ise (f ∘ g)(3) kaçtır?", "s": ["19", "49", "10", "7"], "a": 0, "e": "Önce g(3) = 9, sonra f(9) = 2 · 9 + 1 = 19."},
-    {"o": "MAT.11.3.7", "d": 2, "q": "f(x) = 2x + 1 ve g(x) = x² ise (g ∘ f)(3) kaçtır?", "s": ["49", "19", "36", "10"], "a": 0, "e": "Önce f(3) = 7, sonra g(7) = 49. Bileşke işleminde sıra önemlidir; (f ∘ g)(3) ≠ (g ∘ f)(3)."},
-    {"o": "MAT.11.3.8", "d": 2, "q": "f(x) = x + 3 ve g(x) = x − 1 ise (f · g)(x) hangisidir?", "s": ["x² + 2x − 3", "2x + 2", "x² − 3", "x² + 4x + 3"], "a": 0, "e": "(x + 3)(x − 1) = x² − x + 3x − 3 = x² + 2x − 3."},
-    {"o": "MAT.11.3.7", "d": 3, "q": "f(x) = 3x − 2 ise (f ∘ f)(x) hangisidir?", "s": ["9x − 8", "9x − 2", "6x − 4", "3x² − 2"], "a": 0, "e": "f(f(x)) = 3(3x − 2) − 2 = 9x − 6 − 2 = 9x − 8."},
-    {"o": "MAT.11.3.8", "d": 3, "q": "f(x) = x² − 4 ve g(x) = x − 2 ise (f/g)(x) fonksiyonunun sadeleşmiş hâli ve tanım kümesi hangisidir?", "s": ["x + 2, x ≠ 2", "x − 2, x ≠ 2", "x + 2, tüm gerçek sayılar", "x² − 2, x ≠ 0"], "a": 0, "e": "(x² − 4)/(x − 2) = (x − 2)(x + 2)/(x − 2) = x + 2. Payda sıfır olamayacağı için x ≠ 2."},
-    {"o": "MAT.11.3.7", "d": 2, "q": "f(x) = x − 4 ve g(x) = 3x ise (f ∘ g)(2) kaçtır?", "s": ["2", "−6", "6", "−2"], "a": 0, "e": "Önce g(2) = 6 bulunur, sonra f(6) = 6 − 4 = 2 olur."},
-    {"o": "MAT.11.3.7", "d": 2, "q": "f(x) = x² ve g(x) = x + 1 ise (f ∘ g)(x) hangisidir?", "s": ["(x + 1)²", "x² + 1", "x² + x", "2x + 1"], "a": 0, "e": "f ∘ g, önce g sonra f uygulanır: f(g(x)) = f(x + 1) = (x + 1)²."},
-    {"o": "MAT.11.3.7", "d": 3, "q": "Bileşke işlemi için aşağıdakilerden hangisi genel olarak doğrudur?", "s": ["f ∘ g ile g ∘ f her zaman eşit değildir", "f ∘ g = g ∘ f her zaman sağlanır", "Bileşke işleminin birleşme özelliği yoktur", "f ∘ f her zaman f'dir"], "a": 0, "e": "Bileşke işleminin değişme özelliği yoktur; örneğin f(x) = x² ve g(x) = x + 1 için iki bileşke farklıdır."},
-    {"o": "MAT.11.3.7", "d": 3, "q": "f(x) = 2x + 3 ve (f ∘ g)(x) = 6x − 1 ise g(x) hangisidir?", "s": ["3x − 2", "3x + 2", "6x − 4", "4x − 1"], "a": 0, "e": "f(g(x)) = 2g(x) + 3 = 6x − 1 ise 2g(x) = 6x − 4 ve g(x) = 3x − 2 olur."},
-    {"o": "MAT.11.3.7", "d": 3, "q": "f(x) = 2x − 1 ise (f ∘ f⁻¹)(5) kaçtır?", "s": ["5", "9", "3", "1"], "a": 0, "e": "Bir fonksiyonla tersinin bileşkesi birim fonksiyondur; sonuç girdinin kendisi olan 5'tir."},
-    {"o": "MAT.11.3.8", "d": 2, "q": "f(x) = x² + 1 ve g(x) = 2x − 3 ise (f + g)(x) hangisidir?", "s": ["x² + 2x − 2", "x² + 2x + 4", "2x³ − 3", "x² − 2x − 2"], "a": 0, "e": "(f + g)(x) = x² + 1 + 2x − 3 = x² + 2x − 2 olur."},
-    {"o": "MAT.11.3.8", "d": 2, "q": "f(x) = 5x ve g(x) = x − 2 ise (f − g)(3) kaçtır?", "s": ["14", "16", "12", "1"], "a": 0, "e": "f(3) = 15 ve g(3) = 1 olduğundan (f − g)(3) = 15 − 1 = 14 olur."},
-    {"o": "MAT.11.3.8", "d": 3, "q": "f(x) = x + 2 ve g(x) = x − 5 ise (f/g)(x) fonksiyonunun en geniş tanım kümesi hangisidir?", "s": ["ℝ − {5}", "ℝ − {−2}", "ℝ", "ℝ − {−2, 5}"], "a": 0, "e": "Bölüm fonksiyonunda payda sıfır olamaz: x − 5 ≠ 0, yani x ≠ 5 olmalıdır."},
-    {"o": "MAT.11.3.8", "d": 3, "q": "f(x) = 2x ve g(x) = x² ise (f · g)(−1) kaçtır?", "s": ["−2", "2", "−1", "4"], "a": 0, "e": "f(−1) = −2 ve g(−1) = 1 olduğundan çarpım −2 · 1 = −2 olur."},
-    {"o": "MAT.11.3.7", "d": 2, "q": "f(x) = x + 5 ise (f ∘ f ∘ f)(0) kaçtır?", "s": ["15", "5", "10", "0"], "a": 0, "e": "f üç kez uygulanır: 0 → 5 → 10 → 15 olur."}
+    {
+      "o": "MAT.11.3.7",
+      "d": 2,
+      "q": "f(x) = 2x + 1 ve g(x) = x² ise (f ∘ g)(3) kaçtır?",
+      "s": [
+        "19",
+        "49",
+        "10",
+        "7"
+      ],
+      "a": 0,
+      "e": "Önce g(3) = 9, sonra f(9) = 2 · 9 + 1 = 19."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 2,
+      "q": "f(x) = 2x + 1 ve g(x) = x² ise (g ∘ f)(3) kaçtır?",
+      "s": [
+        "49",
+        "19",
+        "36",
+        "10"
+      ],
+      "a": 0,
+      "e": "Önce f(3) = 7, sonra g(7) = 49. Bileşke işleminde sıra önemlidir; (f ∘ g)(3) ≠ (g ∘ f)(3)."
+    },
+    {
+      "o": "MAT.11.3.8",
+      "d": 2,
+      "q": "f(x) = x + 3 ve g(x) = x − 1 ise (f · g)(x) hangisidir?",
+      "s": [
+        "x² + 2x − 3",
+        "2x + 2",
+        "x² − 3",
+        "x² + 4x + 3"
+      ],
+      "a": 0,
+      "e": "(x + 3)(x − 1) = x² − x + 3x − 3 = x² + 2x − 3."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 3,
+      "q": "f(x) = 3x − 2 ise (f ∘ f)(x) hangisidir?",
+      "s": [
+        "9x − 8",
+        "9x − 2",
+        "6x − 4",
+        "3x² − 2"
+      ],
+      "a": 0,
+      "e": "f(f(x)) = 3(3x − 2) − 2 = 9x − 6 − 2 = 9x − 8."
+    },
+    {
+      "o": "MAT.11.3.8",
+      "d": 3,
+      "q": "f(x) = x² − 4 ve g(x) = x − 2 ise (f/g)(x) fonksiyonunun sadeleşmiş hâli ve tanım kümesi hangisidir?",
+      "s": [
+        "x + 2, x ≠ 2",
+        "x − 2, x ≠ 2",
+        "x + 2, tüm gerçek sayılar",
+        "x² − 2, x ≠ 0"
+      ],
+      "a": 0,
+      "e": "(x² − 4)/(x − 2) = (x − 2)(x + 2)/(x − 2) = x + 2. Payda sıfır olamayacağı için x ≠ 2."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 2,
+      "q": "f(x) = x − 4 ve g(x) = 3x ise (f ∘ g)(2) kaçtır?",
+      "s": [
+        "2",
+        "−6",
+        "6",
+        "−2"
+      ],
+      "a": 0,
+      "e": "Önce g(2) = 6 bulunur, sonra f(6) = 6 − 4 = 2 olur."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 2,
+      "q": "f(x) = x² ve g(x) = x + 1 ise (f ∘ g)(x) hangisidir?",
+      "s": [
+        "(x + 1)²",
+        "x² + 1",
+        "x² + x",
+        "2x + 1"
+      ],
+      "a": 0,
+      "e": "f ∘ g, önce g sonra f uygulanır: f(g(x)) = f(x + 1) = (x + 1)²."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 3,
+      "q": "Bileşke işlemi için aşağıdakilerden hangisi genel olarak doğrudur?",
+      "s": [
+        "f ∘ g ile g ∘ f her zaman eşit değildir",
+        "f ∘ g = g ∘ f her zaman sağlanır",
+        "Bileşke işleminin birleşme özelliği yoktur",
+        "f ∘ f her zaman f'dir"
+      ],
+      "a": 0,
+      "e": "Bileşke işleminin değişme özelliği yoktur; örneğin f(x) = x² ve g(x) = x + 1 için iki bileşke farklıdır."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 3,
+      "q": "f(x) = 2x + 3 ve (f ∘ g)(x) = 6x − 1 ise g(x) hangisidir?",
+      "s": [
+        "3x − 2",
+        "3x + 2",
+        "6x − 4",
+        "4x − 1"
+      ],
+      "a": 0,
+      "e": "f(g(x)) = 2g(x) + 3 = 6x − 1 ise 2g(x) = 6x − 4 ve g(x) = 3x − 2 olur."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 3,
+      "q": "f(x) = 2x − 1 ise (f ∘ f⁻¹)(5) kaçtır?",
+      "s": [
+        "5",
+        "9",
+        "3",
+        "1"
+      ],
+      "a": 0,
+      "e": "Bir fonksiyonla tersinin bileşkesi birim fonksiyondur; sonuç girdinin kendisi olan 5'tir."
+    },
+    {
+      "o": "MAT.11.3.8",
+      "d": 2,
+      "q": "f(x) = x² + 1 ve g(x) = 2x − 3 ise (f + g)(x) hangisidir?",
+      "s": [
+        "x² + 2x − 2",
+        "x² + 2x + 4",
+        "2x³ − 3",
+        "x² − 2x − 2"
+      ],
+      "a": 0,
+      "e": "(f + g)(x) = x² + 1 + 2x − 3 = x² + 2x − 2 olur."
+    },
+    {
+      "o": "MAT.11.3.8",
+      "d": 2,
+      "q": "f(x) = 5x ve g(x) = x − 2 ise (f − g)(3) kaçtır?",
+      "s": [
+        "14",
+        "16",
+        "12",
+        "1"
+      ],
+      "a": 0,
+      "e": "f(3) = 15 ve g(3) = 1 olduğundan (f − g)(3) = 15 − 1 = 14 olur."
+    },
+    {
+      "o": "MAT.11.3.8",
+      "d": 3,
+      "q": "f(x) = x + 2 ve g(x) = x − 5 ise (f/g)(x) fonksiyonunun en geniş tanım kümesi hangisidir?",
+      "s": [
+        "ℝ − {5}",
+        "ℝ − {−2}",
+        "ℝ",
+        "ℝ − {−2, 5}"
+      ],
+      "a": 0,
+      "e": "Bölüm fonksiyonunda payda sıfır olamaz: x − 5 ≠ 0, yani x ≠ 5 olmalıdır."
+    },
+    {
+      "o": "MAT.11.3.8",
+      "d": 3,
+      "q": "f(x) = 2x ve g(x) = x² ise (f · g)(−1) kaçtır?",
+      "s": [
+        "−2",
+        "2",
+        "−1",
+        "4"
+      ],
+      "a": 0,
+      "e": "f(−1) = −2 ve g(−1) = 1 olduğundan çarpım −2 · 1 = −2 olur."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 2,
+      "q": "f(x) = x + 5 ise (f ∘ f ∘ f)(0) kaçtır?",
+      "s": [
+        "15",
+        "5",
+        "10",
+        "0"
+      ],
+      "a": 0,
+      "e": "f üç kez uygulanır: 0 → 5 → 10 → 15 olur."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 2,
+      "q": "İlk terimi 4, ortak farkı 3 olan bir aritmetik dizinin 10. terimi kaçtır?",
+      "s": [
+        "31",
+        "34",
+        "28",
+        "30"
+      ],
+      "a": 0,
+      "e": "a₁₀ = a₁ + 9d = 4 + 9·3 = 31."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 2,
+      "q": "İlk terimi 3, ortak çarpanı 2 olan geometrik dizinin 5. terimi kaçtır?",
+      "s": [
+        "48",
+        "24",
+        "96",
+        "32"
+      ],
+      "a": 0,
+      "e": "a₅ = a₁ · r⁴ = 3 · 2⁴ = 3 · 16 = 48."
+    },
+    {
+      "o": "MAT.11.3.8",
+      "d": 3,
+      "q": "aₙ = (3n + 1) / (n + 1) dizisinin 3. terimi ile 1. teriminin farkı kaçtır?",
+      "s": [
+        "1/2",
+        "1",
+        "3/2",
+        "2"
+      ],
+      "a": 0,
+      "e": "a₃ = 10/4 = 5/2 ve a₁ = 4/2 = 2. Fark 5/2 − 2 = 1/2."
+    },
+    {
+      "o": "MAT.11.3.8",
+      "d": 3,
+      "q": "Bir aritmetik dizide a₄ = 11 ve a₈ = 23 ise ortak fark (d) kaçtır?",
+      "s": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "a": 0,
+      "e": "d = (a₈ − a₄) / (8 − 4) = (23 − 11) / 4 = 12 / 4 = 3."
+    },
+    {
+      "o": "MAT.11.3.7",
+      "d": 3,
+      "q": "Pozitif terimli bir geometrik dizide a₂ = 6 ve a₄ = 54 ise a₃ kaçtır?",
+      "s": [
+        "18",
+        "24",
+        "30",
+        "12"
+      ],
+      "a": 0,
+      "e": "a₃² = a₂ · a₄ = 6 · 54 = 324 ⇒ a₃ = 18."
+    }
   ]
 }

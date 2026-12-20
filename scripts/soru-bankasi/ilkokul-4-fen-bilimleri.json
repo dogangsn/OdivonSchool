@@ -1,94 +1,1578 @@
 {
   "ilkokul-4-fen-bilimleri-t1": [
-    { "o": "FB.4.1.2", "d": 2, "q": "Hangi bilgi kaynağı bir fen ödevi için en güvenilirdir?", "s": ["Kaynağı belli olmayan bir sosyal medya paylaşımı", "Bir üniversitenin ya da bilim kurumunun hazırladığı çocuk bilim sayfası", "Bir reklam broşürü", "Duyulan bir söylenti"], "a": 1, "e": "Bilgi kaynağının güvenilirliğini sorgularız. Bilim kurumları ve uzmanlar tarafından hazırlanan kaynaklar daha güvenilirdir; kaynağı belli olmayan paylaşımlar yanlış olabilir." },
-    { "o": "FB.4.1.1", "d": 3, "q": "Bilimsel bilgiler yeni kanıtlar bulunduğunda değişebilir. Buna örnek hangisidir?", "s": ["Dünya'nın düz olduğu düşüncesinin yerini yuvarlak olduğu bilgisinin alması", "Suyun her zaman ıslak olması", "Güneş'in her gün doğması", "Taşların sert olması"], "a": 0, "e": "Gözlem ve kanıtlarla Dünya'nın yuvarlak olduğu anlaşıldı. Bilimsel bilgi yeni kanıtlarla değişebilir." },
-    { "o": "FB.4.1.2", "d": 3, "q": "Bir haberin güvenilir olup olmadığını anlamak için hangisine bakılmalıdır?", "s": ["Bilginin kaynağına ve bilim insanlarınca desteklenip desteklenmediğine", "Haberin kaç kişi tarafından paylaşıldığına", "Haberin renkli resimleri olup olmadığına", "Başlığın ne kadar heyecanlı olduğuna"], "a": 0, "e": "Güvenilir bilgi bilinen bir kaynaktan gelir ve bilimsel kanıtlarla desteklenir." },
-    { "o": "FB.4.1.1", "d": 3, "q": "Aynı deneyi yapan iki grup farklı sonuçlar buldu. Bilim insanları bu durumda ne yapar?", "s": ["Deneyi tekrarlayıp koşulları karşılaştırır.", "Sonuçlardan birini rastgele seçer.", "Deneyi tamamen unutur.", "Daha çok beğenilen sonucu kabul eder."], "a": 0, "e": "Bilimde sonuçlar tekrarlanarak doğrulanır. Farklılığın nedeni koşullar karşılaştırılarak bulunur." },
-    { "o": "FB.4.1.2", "d": 2, "q": "Hangisi bilimsel bir bilgiye ulaşmak için en az güvenilir kaynaktır?", "s": ["Kim yazdığı belli olmayan bir sosyal medya paylaşımı", "Fen bilimleri ders kitabı", "Bilim dergisi", "Üniversite web sitesi"], "a": 0, "e": "Yazarı ve kaynağı belli olmayan paylaşımlar doğrulanmamış bilgi içerebilir." },
-    { "o": "FB.4.1.1", "d": 4, "q": "Can, \"Bitkiler müzik dinleyince daha hızlı büyür.\" diyor. Bu iddiayı bilimsel olarak test etmek için en uygun yol hangisidir?", "s": ["Aynı koşullardaki iki bitkiden yalnızca birine müzik dinletip büyümelerini ölçmek", "Bir bitkiye müzik dinletip beklemek", "Arkadaşlarının görüşlerini toplamak", "İddiayı hemen doğru kabul etmek"], "a": 0, "e": "Kontrollü deneyde yalnızca bir koşul değiştirilir. Böylece farkın müzikten kaynaklanıp kaynaklanmadığı anlaşılır." }
+    {
+      "o": "FB.4.1.2",
+      "d": 2,
+      "q": "Hangi bilgi kaynağı bir fen ödevi için en güvenilirdir?",
+      "s": [
+        "Kaynağı belli olmayan bir sosyal medya paylaşımı",
+        "Bir üniversitenin ya da bilim kurumunun hazırladığı çocuk bilim sayfası",
+        "Bir reklam broşürü",
+        "Duyulan bir söylenti"
+      ],
+      "a": 1,
+      "e": "Bilgi kaynağının güvenilirliğini sorgularız. Bilim kurumları ve uzmanlar tarafından hazırlanan kaynaklar daha güvenilirdir; kaynağı belli olmayan paylaşımlar yanlış olabilir."
+    },
+    {
+      "o": "FB.4.1.1",
+      "d": 3,
+      "q": "Bilimsel bilgiler yeni kanıtlar bulunduğunda değişebilir. Buna örnek hangisidir?",
+      "s": [
+        "Dünya'nın düz olduğu düşüncesinin yerini yuvarlak olduğu bilgisinin alması",
+        "Suyun her zaman ıslak olması",
+        "Güneş'in her gün doğması",
+        "Taşların sert olması"
+      ],
+      "a": 0,
+      "e": "Gözlem ve kanıtlarla Dünya'nın yuvarlak olduğu anlaşıldı. Bilimsel bilgi yeni kanıtlarla değişebilir."
+    },
+    {
+      "o": "FB.4.1.2",
+      "d": 3,
+      "q": "Bir haberin güvenilir olup olmadığını anlamak için hangisine bakılmalıdır?",
+      "s": [
+        "Bilginin kaynağına ve bilim insanlarınca desteklenip desteklenmediğine",
+        "Haberin kaç kişi tarafından paylaşıldığına",
+        "Haberin renkli resimleri olup olmadığına",
+        "Başlığın ne kadar heyecanlı olduğuna"
+      ],
+      "a": 0,
+      "e": "Güvenilir bilgi bilinen bir kaynaktan gelir ve bilimsel kanıtlarla desteklenir."
+    },
+    {
+      "o": "FB.4.1.1",
+      "d": 3,
+      "q": "Aynı deneyi yapan iki grup farklı sonuçlar buldu. Bilim insanları bu durumda ne yapar?",
+      "s": [
+        "Deneyi tekrarlayıp koşulları karşılaştırır.",
+        "Sonuçlardan birini rastgele seçer.",
+        "Deneyi tamamen unutur.",
+        "Daha çok beğenilen sonucu kabul eder."
+      ],
+      "a": 0,
+      "e": "Bilimde sonuçlar tekrarlanarak doğrulanır. Farklılığın nedeni koşullar karşılaştırılarak bulunur."
+    },
+    {
+      "o": "FB.4.1.2",
+      "d": 2,
+      "q": "Hangisi bilimsel bir bilgiye ulaşmak için en az güvenilir kaynaktır?",
+      "s": [
+        "Kim yazdığı belli olmayan bir sosyal medya paylaşımı",
+        "Fen bilimleri ders kitabı",
+        "Bilim dergisi",
+        "Üniversite web sitesi"
+      ],
+      "a": 0,
+      "e": "Yazarı ve kaynağı belli olmayan paylaşımlar doğrulanmamış bilgi içerebilir."
+    },
+    {
+      "o": "FB.4.1.1",
+      "d": 4,
+      "q": "Can, \"Bitkiler müzik dinleyince daha hızlı büyür.\" diyor. Bu iddiayı bilimsel olarak test etmek için en uygun yol hangisidir?",
+      "s": [
+        "Aynı koşullardaki iki bitkiden yalnızca birine müzik dinletip büyümelerini ölçmek",
+        "Bir bitkiye müzik dinletip beklemek",
+        "Arkadaşlarının görüşlerini toplamak",
+        "İddiayı hemen doğru kabul etmek"
+      ],
+      "a": 0,
+      "e": "Kontrollü deneyde yalnızca bir koşul değiştirilir. Böylece farkın müzikten kaynaklanıp kaynaklanmadığı anlaşılır."
+    },
+    {
+      "o": "FB.4.1.1",
+      "d": 2,
+      "q": "Bir bilim insanı yeni bir buluş yapmadan önce ilk olarak hangisini yapar?",
+      "s": [
+        "Çevresini dikkatle gözlemler ve sorular sorar.",
+        "Sonucu önceden uydurur.",
+        "Deney yapmadan karar verir.",
+        "Diğer bilim insanlarının çalışmalarını görmezden gelir."
+      ],
+      "a": 0,
+      "e": "Bilimsel süreç merak, gözlem yapma ve soru sorma ile başlar; ardından araştırma ve deney gelir."
+    },
+    {
+      "o": "FB.4.1.2",
+      "d": 2,
+      "q": "İnternette okuduğu bir fen bilgisinden emin olamayan Zeynep ne yapmalıdır?",
+      "s": [
+        "Bilgiyi ders kitabı ve bilimsel kaynaklarla karşılaştırıp doğrulamalıdır.",
+        "Okuduğu ilk sayfaya hemen inanmalıdır.",
+        "Bilgiyi kontrol etmeden ödevine kopyalamalıdır.",
+        "Bilgiyi arkadaşlarına kesin doğru diye anlatmalıdır."
+      ],
+      "a": 0,
+      "e": "Bilginin doğruluğunu birden fazla güvenilir ve bilimsel kaynakla karşılaştırarak kontrol etmeliyiz."
+    },
+    {
+      "o": "FB.4.1.1",
+      "d": 3,
+      "q": "Aşağıdakilerden hangisi bilimsel bir gözlem cümlesidir?",
+      "s": [
+        "Güneşte bekletilen buz küpü 12 dakikada tamamen eridi.",
+        "Bence yaz mevsimi en güzel mevsimdir.",
+        "Mavi renk kırmızıdan daha hoştur.",
+        "Bu deney çok eğlenceli görünüyordu."
+      ],
+      "a": 0,
+      "e": "Bilimsel gözlem ölçülebilir ve herkesçe doğrulanabilir veriye dayanır; kişisel beğeni içermez."
+    },
+    {
+      "o": "FB.4.1.2",
+      "d": 3,
+      "q": "Bir web sitesinin bilimsel açıdan güvenilir olduğunu gösteren ipucu hangisidir?",
+      "s": [
+        "Yazarı, güncellenme tarihi ve yararlandığı bilimsel kaynakların açıkça yazması",
+        "Sayfada çok fazla reklam ve yanıp sönen yazı olması",
+        "Yazıda hiç kaynak gösterilmemesi",
+        "Sadece ünlem işaretli başlıklar kullanılması"
+      ],
+      "a": 0,
+      "e": "Güvenilir kaynaklarda yazar, tarih ve bilimsel referanslar açıkça belirtilir."
+    },
+    {
+      "o": "FB.4.1.1",
+      "d": 1,
+      "q": "Bilimsel bir araştırmada soruya cevap ararken ne yapılır?",
+      "s": [
+        "Gözlem ve deney",
+        "Sadece tahmin",
+        "Söylenti dinleme",
+        "Bekleme"
+      ],
+      "a": 0,
+      "e": "Bilimsel bilgi gözlem, araştırma ve deneyle elde edilir."
+    },
+    {
+      "o": "FB.4.1.2",
+      "d": 2,
+      "q": "Hangisi bilimsel bir kaynak örneğidir?",
+      "s": [
+        "Çocuk bilim dergisi",
+        "Reklam afişi",
+        "Masal kitabı",
+        "Dedikodu"
+      ],
+      "a": 0,
+      "e": "Bilim dergileri, ansiklopediler ve ders kitapları güvenilir kaynaklardır."
+    },
+    {
+      "o": "FB.4.1.1",
+      "d": 2,
+      "q": "Deney yaparken ölçüm sonuçlarını deftere yazmak neden önemlidir?",
+      "s": [
+        "Verileri unutmadan karşılaştırmak için",
+        "Defteri doldurmak için",
+        "Zaman geçirmek için",
+        "Resim çizmek için"
+      ],
+      "a": 0,
+      "e": "Kayıt tutmak deney sonuçlarını doğru yorumlamamızı sağlar."
+    },
+    {
+      "o": "FB.4.1.2",
+      "d": 2,
+      "q": "Bir bilginin doğru olduğundan emin olmak için ne yaparız?",
+      "s": [
+        "Farklı güvenilir kaynaklardan kontrol ederiz.",
+        "Hemen paylaşırız.",
+        "Tek yoruma bakarız.",
+        "Sadece başlığı okuruz."
+      ],
+      "a": 0,
+      "e": "Doğrulama için birden fazla güvenilir kaynağa bakılır."
+    },
+    {
+      "o": "FB.4.1.1",
+      "d": 2,
+      "q": "Bilim insanlarının en önemli ortak özelliği hangisidir?",
+      "s": [
+        "Meraklı ve araştırmacı olmaları",
+        "Hiç soru sormamaları",
+        "Deney yapmamaları",
+        "İlk hatada vazgeçmeleri"
+      ],
+      "a": 0,
+      "e": "Bilim insanları meraklı, sabırlı ve araştırmacıdır."
+    }
   ],
   "ilkokul-4-fen-bilimleri-t2": [
-    { "o": "FB.4.2.1", "d": 2, "q": "Bir besine iyot çözeltisi damlatıldığında renk koyu maviye dönüşüyor. Bu deney besinde hangi maddenin bulunduğunu gösterir?", "s": ["Nişasta", "Yağ", "Su", "Tuz"], "a": 0, "e": "İyot çözeltisi nişastalı besinlerle karşılaşınca koyu mavi-mor renge dönüşür. Ekmek ve patateste bu değişim görülür." },
-    { "o": "FB.4.2.1", "d": 2, "q": "Bir besin peçeteye sürüldüğünde peçetede yarı saydam bir leke kalıyor ve bu leke kuruyunca kaybolmuyor. Besinde hangi madde vardır?", "s": ["Yağ", "Nişasta", "Vitamin", "Mineral"], "a": 0, "e": "Yağlı besinler kâğıtta kurumayan, ışığı geçiren yarı saydam bir leke bırakır. Su lekesi ise kuruyunca kaybolur." },
-    { "o": "FB.4.2.2", "d": 2, "q": "Portakal, mandalina ve limon gibi meyvelerin hepsinde bol miktarda bulunan vitamin hangisidir?", "s": ["C vitamini", "D vitamini", "Demir", "Kalsiyum"], "a": 0, "e": "Turunçgiller C vitamini bakımından zengindir. C vitamini vücudumuzun hastalıklara karşı direncini artırır." },
-    { "o": "FB.4.2.3", "d": 3, "q": "Ece, \"Süt ve süt ürünlerini düzenli tüketen çocukların kemikleri daha sağlam olur.\" diyor. Ece'nin bu düşüncesi neye örnektir?", "s": ["Sınanabilir bir hipoteze", "Bir masala", "Kesin bir kanuna", "Bir şiire"], "a": 0, "e": "Hipotez, araştırmayla sınanabilen bilimsel bir tahmindir. Sütteki kalsiyumun kemik sağlığına etkisi araştırılarak bu hipotez test edilebilir." },
-    { "o": "FB.4.2.2", "d": 2, "q": "Ispanak, kırmızı et ve kuru baklagillerde bol bulunan, kanımızın sağlıklı olması için gereken mineral hangisidir?", "s": ["Demir", "C vitamini", "Nişasta", "Yağ"], "a": 0, "e": "Demir bir mineraldir ve kan yapımı için gereklidir. Ispanak, kırmızı et ve kuru baklagiller demir bakımından zengindir." },
-    { "o": "FB.4.2.3", "d": 2, "q": "Vücudumuza enerji veren temel besin içeriği hangisidir?", "s": ["Karbonhidrat", "Su", "Mineral", "Vitamin"], "a": 0, "e": "Ekmek, makarna ve pirinç gibi karbonhidratlı besinler vücudumuza enerji verir." },
-    { "o": "FB.4.2.3", "d": 3, "q": "Kas ve doku yapımında görev alan, et, yumurta ve baklagillerde bol bulunan besin içeriği hangisidir?", "s": ["Protein", "Karbonhidrat", "Yağ", "Su"], "a": 0, "e": "Proteinler vücudumuzun büyümesini ve yıpranan dokuların onarılmasını sağlar." },
-    { "o": "FB.4.2.1", "d": 3, "q": "Bir besinin yağ içerip içermediğini anlamak için hangi deney yapılır?", "s": ["Besini kâğıda sürüp yağ lekesi kalıp kalmadığına bakmak", "Besine iyot çözeltisi damlatmak", "Besini suda bekletmek", "Besini dondurmak"], "a": 0, "e": "Yağlı besinler kâğıtta yarı saydam bir leke bırakır. İyot testi ise nişastayı gösterir." },
-    { "o": "FB.4.2.2", "d": 3, "q": "Süt, peynir ve yoğurtta bol bulunan ve kemiklerin güçlenmesini sağlayan mineral hangisidir?", "s": ["Kalsiyum", "Demir", "İyot", "Sodyum"], "a": 0, "e": "Kalsiyum kemik ve diş sağlığı için gereklidir. Süt ürünlerinde bol bulunur." },
-    { "o": "FB.4.2.3", "d": 4, "q": "Ali, \"Kışın daha çok meyve yiyen öğrenciler daha az hastalanır.\" hipotezini kuruyor. Bu hipotezi test etmek için ne yapmalıdır?", "s": ["İki grubun meyve tüketimini ve hastalanma sayılarını karşılaştırmak", "Yalnızca kendi sağlığını izlemek", "Hiç meyve yememek", "Arkadaşlarına hipotezini anlatıp beklemek"], "a": 0, "e": "Hipotez, veriler toplanıp karşılaştırılarak test edilir." }
+    {
+      "o": "FB.4.2.1",
+      "d": 2,
+      "q": "Bir besine iyot çözeltisi damlatıldığında renk koyu maviye dönüşüyor. Bu deney besinde hangi maddenin bulunduğunu gösterir?",
+      "s": [
+        "Nişasta",
+        "Yağ",
+        "Su",
+        "Tuz"
+      ],
+      "a": 0,
+      "e": "İyot çözeltisi nişastalı besinlerle karşılaşınca koyu mavi-mor renge dönüşür. Ekmek ve patateste bu değişim görülür."
+    },
+    {
+      "o": "FB.4.2.1",
+      "d": 2,
+      "q": "Bir besin peçeteye sürüldüğünde peçetede yarı saydam bir leke kalıyor ve bu leke kuruyunca kaybolmuyor. Besinde hangi madde vardır?",
+      "s": [
+        "Yağ",
+        "Nişasta",
+        "Vitamin",
+        "Mineral"
+      ],
+      "a": 0,
+      "e": "Yağlı besinler kâğıtta kurumayan, ışığı geçiren yarı saydam bir leke bırakır. Su lekesi ise kuruyunca kaybolur."
+    },
+    {
+      "o": "FB.4.2.2",
+      "d": 2,
+      "q": "Portakal, mandalina ve limon gibi meyvelerin hepsinde bol miktarda bulunan vitamin hangisidir?",
+      "s": [
+        "C vitamini",
+        "D vitamini",
+        "Demir",
+        "Kalsiyum"
+      ],
+      "a": 0,
+      "e": "Turunçgiller C vitamini bakımından zengindir. C vitamini vücudumuzun hastalıklara karşı direncini artırır."
+    },
+    {
+      "o": "FB.4.2.3",
+      "d": 3,
+      "q": "Ece, \"Süt ve süt ürünlerini düzenli tüketen çocukların kemikleri daha sağlam olur.\" diyor. Ece'nin bu düşüncesi neye örnektir?",
+      "s": [
+        "Sınanabilir bir hipoteze",
+        "Bir masala",
+        "Kesin bir kanuna",
+        "Bir şiire"
+      ],
+      "a": 0,
+      "e": "Hipotez, araştırmayla sınanabilen bilimsel bir tahmindir. Sütteki kalsiyumun kemik sağlığına etkisi araştırılarak bu hipotez test edilebilir."
+    },
+    {
+      "o": "FB.4.2.2",
+      "d": 2,
+      "q": "Ispanak, kırmızı et ve kuru baklagillerde bol bulunan, kanımızın sağlıklı olması için gereken mineral hangisidir?",
+      "s": [
+        "Demir",
+        "C vitamini",
+        "Nişasta",
+        "Yağ"
+      ],
+      "a": 0,
+      "e": "Demir bir mineraldir ve kan yapımı için gereklidir. Ispanak, kırmızı et ve kuru baklagiller demir bakımından zengindir."
+    },
+    {
+      "o": "FB.4.2.3",
+      "d": 2,
+      "q": "Vücudumuza enerji veren temel besin içeriği hangisidir?",
+      "s": [
+        "Karbonhidrat",
+        "Su",
+        "Mineral",
+        "Vitamin"
+      ],
+      "a": 0,
+      "e": "Ekmek, makarna ve pirinç gibi karbonhidratlı besinler vücudumuza enerji verir."
+    },
+    {
+      "o": "FB.4.2.3",
+      "d": 3,
+      "q": "Kas ve doku yapımında görev alan, et, yumurta ve baklagillerde bol bulunan besin içeriği hangisidir?",
+      "s": [
+        "Protein",
+        "Karbonhidrat",
+        "Yağ",
+        "Su"
+      ],
+      "a": 0,
+      "e": "Proteinler vücudumuzun büyümesini ve yıpranan dokuların onarılmasını sağlar."
+    },
+    {
+      "o": "FB.4.2.1",
+      "d": 3,
+      "q": "Bir besinin yağ içerip içermediğini anlamak için hangi deney yapılır?",
+      "s": [
+        "Besini kâğıda sürüp yağ lekesi kalıp kalmadığına bakmak",
+        "Besine iyot çözeltisi damlatmak",
+        "Besini suda bekletmek",
+        "Besini dondurmak"
+      ],
+      "a": 0,
+      "e": "Yağlı besinler kâğıtta yarı saydam bir leke bırakır. İyot testi ise nişastayı gösterir."
+    },
+    {
+      "o": "FB.4.2.2",
+      "d": 3,
+      "q": "Süt, peynir ve yoğurtta bol bulunan ve kemiklerin güçlenmesini sağlayan mineral hangisidir?",
+      "s": [
+        "Kalsiyum",
+        "Demir",
+        "İyot",
+        "Sodyum"
+      ],
+      "a": 0,
+      "e": "Kalsiyum kemik ve diş sağlığı için gereklidir. Süt ürünlerinde bol bulunur."
+    },
+    {
+      "o": "FB.4.2.3",
+      "d": 4,
+      "q": "Ali, \"Kışın daha çok meyve yiyen öğrenciler daha az hastalanır.\" hipotezini kuruyor. Bu hipotezi test etmek için ne yapmalıdır?",
+      "s": [
+        "İki grubun meyve tüketimini ve hastalanma sayılarını karşılaştırmak",
+        "Yalnızca kendi sağlığını izlemek",
+        "Hiç meyve yememek",
+        "Arkadaşlarına hipotezini anlatıp beklemek"
+      ],
+      "a": 0,
+      "e": "Hipotez, veriler toplanıp karşılaştırılarak test edilir."
+    },
+    {
+      "o": "FB.4.2.1",
+      "d": 1,
+      "q": "Ekmek ve makarna hangi besin içeriği bakımından zengindir?",
+      "s": [
+        "Karbonhidrat",
+        "Yağ",
+        "C vitamini",
+        "Demir"
+      ],
+      "a": 0,
+      "e": "Tahıl ürünleri vücudumuza enerji veren karbonhidratça zengindir."
+    },
+    {
+      "o": "FB.4.2.2",
+      "d": 2,
+      "q": "Hastalıklara karşı vücudumuzu koruyan düzenleyici besin grubu hangisidir?",
+      "s": [
+        "Vitamin ve mineraller",
+        "Sadece şeker",
+        "Sadece yağ",
+        "Gazlı içecekler"
+      ],
+      "a": 0,
+      "e": "Meyve ve sebzelerdeki vitamin ve mineraller bağışıklığımızı güçlendirir."
+    },
+    {
+      "o": "FB.4.2.3",
+      "d": 2,
+      "q": "Yumurta, et ve süt hangi besin içeriği bakımından zengindir?",
+      "s": [
+        "Protein",
+        "Nişasta",
+        "Şeker",
+        "Su"
+      ],
+      "a": 0,
+      "e": "Proteinler büyüme ve kas gelişimi için çok önemlidir."
+    },
+    {
+      "o": "FB.4.2.1",
+      "d": 2,
+      "q": "Ceviz, fındık ve zeytin hangi besin içeriğince zengindir?",
+      "s": [
+        "Yağ",
+        "Nişasta",
+        "Su",
+        "Tuz"
+      ],
+      "a": 0,
+      "e": "Kuruyemişler ve zeytin sağlıklı bitkisel yağ kaynaklarıdır."
+    },
+    {
+      "o": "FB.4.2.2",
+      "d": 2,
+      "q": "Sağlıklı büyüme için günde en çok tüketmemiz gereken içecek hangisidir?",
+      "s": [
+        "Temiz su",
+        "Kola",
+        "Enerji içeceği",
+        "Şekerli şurup"
+      ],
+      "a": 0,
+      "e": "Su tüm yaşamsal faaliyetler için vazgeçilmez düzenleyicidir."
+    }
   ],
   "ilkokul-4-fen-bilimleri-t3": [
-    { "o": "FB.4.3.1", "d": 2, "q": "Limana yaklaşan bir geminin önce direğinin, sonra gövdesinin görünmesi neyin kanıtıdır?", "s": ["Dünya'nın küreye benzediğinin", "Denizin düz olduğunun", "Geminin battığının", "Güneş'in hareket ettiğinin"], "a": 0, "e": "Dünya'nın yüzeyi kavisli olduğu için uzaktan gelen geminin önce yüksek olan direği, sonra gövdesi görünür. Bu, Dünya'nın küreye benzediğini gösterir." },
-    { "o": "FB.4.3.2", "d": 2, "q": "Dünya'nın katmanlarını şeftali modeliyle anlatan Selin, şeftalinin çekirdeğini hangi katmana benzetmelidir?", "s": ["Çekirdek", "Yer kabuğu", "Atmosfer", "Okyanus"], "a": 0, "e": "Şeftali modelinde kabuk yer kabuğunu, meyve kısmı manto (ateş küre) katmanını, çekirdek ise Dünya'nın çekirdeğini temsil eder." },
-    { "o": "FB.4.3.3", "d": 2, "q": "Gece ve gündüzün oluşmasının nedeni nedir?", "s": ["Dünya'nın kendi etrafında dönmesi", "Ay'ın Dünya etrafında dönmesi", "Güneş'in Dünya etrafında dönmesi", "Bulutların hareketi"], "a": 0, "e": "Dünya kendi ekseni etrafında yaklaşık 24 saatte bir tur döner. Güneş'e bakan taraf gündüz, öbür taraf gece yaşar." },
-    { "o": "FB.4.3.3", "d": 3, "q": "Dünya'nın Güneş etrafındaki bir turunu tamamlaması yaklaşık ne kadar sürer?", "s": ["1 gün", "1 hafta", "1 ay", "1 yıl"], "a": 3, "e": "Dünya'nın Güneş etrafında bir tur dolanması yaklaşık 365 gün, yani 1 yıl sürer. Kendi etrafında dönmesi ise 1 gün sürer." },
-    { "o": "FB.4.3.2", "d": 2, "q": "Üzerinde yaşadığımız, kara ve denizlerin bulunduğu katmana ne ad verilir?", "s": ["Yer kabuğu", "Çekirdek", "Manto", "Ateş küre"], "a": 0, "e": "Dünya'nın en dış ve ince katmanı yer kabuğudur. Kara ve denizler yer kabuğunun üzerindedir." },
-    { "o": "FB.4.3.1", "d": 3, "q": "Uzaydan çekilen Dünya fotoğrafları Dünya'nın şekli hakkında ne gösterir?", "s": ["Dünya'nın küreye benzediğini", "Dünya'nın düz olduğunu", "Dünya'nın kare olduğunu", "Dünya'nın üçgen olduğunu"], "a": 0, "e": "Uzaydan çekilen fotoğraflar Dünya'nın küreye benzer bir şekli olduğunu açıkça gösterir." },
-    { "o": "FB.4.3.2", "d": 3, "q": "Dünya'nın en iç katmanı hangisidir?", "s": ["Çekirdek", "Yer kabuğu", "Manto", "Atmosfer"], "a": 0, "e": "Dünya'nın katmanları dıştan içe yer kabuğu, manto ve çekirdektir." },
-    { "o": "FB.4.3.2", "d": 3, "q": "Şeftali modeline göre şeftalinin çekirdeği Dünya'nın hangi katmanını temsil eder?", "s": ["Çekirdek", "Manto", "Yer kabuğu", "Okyanuslar"], "a": 0, "e": "Kabuk yer kabuğunu, meyve kısmı mantoyu, çekirdek ise Dünya'nın çekirdeğini temsil eder." },
-    { "o": "FB.4.3.3", "d": 3, "q": "Dünya kendi ekseni etrafındaki dönüşünü yaklaşık ne kadar sürede tamamlar?", "s": ["1 günde", "1 haftada", "1 ayda", "1 yılda"], "a": 0, "e": "Dünya kendi etrafında yaklaşık 24 saatte, yani 1 günde döner. Bu, gece ve gündüzü oluşturur." },
-    { "o": "FB.4.3.3", "d": 4, "q": "Sabah gölgesi uzun olan bir ağacın öğle saatlerinde gölgesi nasıl değişir?", "s": ["Kısalır", "Uzar", "Hiç değişmez", "Kaybolur ve hiç geri gelmez"], "a": 0, "e": "Öğleye doğru Güneş daha yüksekte görünür ve gölgeler kısalır. Bu, Dünya'nın dönmesinden kaynaklanır." }
+    {
+      "o": "FB.4.3.1",
+      "d": 2,
+      "q": "Limana yaklaşan bir geminin önce direğinin, sonra gövdesinin görünmesi neyin kanıtıdır?",
+      "s": [
+        "Dünya'nın küreye benzediğinin",
+        "Denizin düz olduğunun",
+        "Geminin battığının",
+        "Güneş'in hareket ettiğinin"
+      ],
+      "a": 0,
+      "e": "Dünya'nın yüzeyi kavisli olduğu için uzaktan gelen geminin önce yüksek olan direği, sonra gövdesi görünür. Bu, Dünya'nın küreye benzediğini gösterir."
+    },
+    {
+      "o": "FB.4.3.2",
+      "d": 2,
+      "q": "Dünya'nın katmanlarını şeftali modeliyle anlatan Selin, şeftalinin çekirdeğini hangi katmana benzetmelidir?",
+      "s": [
+        "Çekirdek",
+        "Yer kabuğu",
+        "Atmosfer",
+        "Okyanus"
+      ],
+      "a": 0,
+      "e": "Şeftali modelinde kabuk yer kabuğunu, meyve kısmı manto (ateş küre) katmanını, çekirdek ise Dünya'nın çekirdeğini temsil eder."
+    },
+    {
+      "o": "FB.4.3.3",
+      "d": 2,
+      "q": "Gece ve gündüzün oluşmasının nedeni nedir?",
+      "s": [
+        "Dünya'nın kendi etrafında dönmesi",
+        "Ay'ın Dünya etrafında dönmesi",
+        "Güneş'in Dünya etrafında dönmesi",
+        "Bulutların hareketi"
+      ],
+      "a": 0,
+      "e": "Dünya kendi ekseni etrafında yaklaşık 24 saatte bir tur döner. Güneş'e bakan taraf gündüz, öbür taraf gece yaşar."
+    },
+    {
+      "o": "FB.4.3.3",
+      "d": 3,
+      "q": "Dünya'nın Güneş etrafındaki bir turunu tamamlaması yaklaşık ne kadar sürer?",
+      "s": [
+        "1 gün",
+        "1 hafta",
+        "1 ay",
+        "1 yıl"
+      ],
+      "a": 3,
+      "e": "Dünya'nın Güneş etrafında bir tur dolanması yaklaşık 365 gün, yani 1 yıl sürer. Kendi etrafında dönmesi ise 1 gün sürer."
+    },
+    {
+      "o": "FB.4.3.2",
+      "d": 2,
+      "q": "Üzerinde yaşadığımız, kara ve denizlerin bulunduğu katmana ne ad verilir?",
+      "s": [
+        "Yer kabuğu",
+        "Çekirdek",
+        "Manto",
+        "Ateş küre"
+      ],
+      "a": 0,
+      "e": "Dünya'nın en dış ve ince katmanı yer kabuğudur. Kara ve denizler yer kabuğunun üzerindedir."
+    },
+    {
+      "o": "FB.4.3.1",
+      "d": 3,
+      "q": "Uzaydan çekilen Dünya fotoğrafları Dünya'nın şekli hakkında ne gösterir?",
+      "s": [
+        "Dünya'nın küreye benzediğini",
+        "Dünya'nın düz olduğunu",
+        "Dünya'nın kare olduğunu",
+        "Dünya'nın üçgen olduğunu"
+      ],
+      "a": 0,
+      "e": "Uzaydan çekilen fotoğraflar Dünya'nın küreye benzer bir şekli olduğunu açıkça gösterir."
+    },
+    {
+      "o": "FB.4.3.2",
+      "d": 3,
+      "q": "Dünya'nın en iç katmanı hangisidir?",
+      "s": [
+        "Çekirdek",
+        "Yer kabuğu",
+        "Manto",
+        "Atmosfer"
+      ],
+      "a": 0,
+      "e": "Dünya'nın katmanları dıştan içe yer kabuğu, manto ve çekirdektir."
+    },
+    {
+      "o": "FB.4.3.2",
+      "d": 3,
+      "q": "Şeftali modeline göre şeftalinin çekirdeği Dünya'nın hangi katmanını temsil eder?",
+      "s": [
+        "Çekirdek",
+        "Manto",
+        "Yer kabuğu",
+        "Okyanuslar"
+      ],
+      "a": 0,
+      "e": "Kabuk yer kabuğunu, meyve kısmı mantoyu, çekirdek ise Dünya'nın çekirdeğini temsil eder."
+    },
+    {
+      "o": "FB.4.3.3",
+      "d": 3,
+      "q": "Dünya kendi ekseni etrafındaki dönüşünü yaklaşık ne kadar sürede tamamlar?",
+      "s": [
+        "1 günde",
+        "1 haftada",
+        "1 ayda",
+        "1 yılda"
+      ],
+      "a": 0,
+      "e": "Dünya kendi etrafında yaklaşık 24 saatte, yani 1 günde döner. Bu, gece ve gündüzü oluşturur."
+    },
+    {
+      "o": "FB.4.3.3",
+      "d": 4,
+      "q": "Sabah gölgesi uzun olan bir ağacın öğle saatlerinde gölgesi nasıl değişir?",
+      "s": [
+        "Kısalır",
+        "Uzar",
+        "Hiç değişmez",
+        "Kaybolur ve hiç geri gelmez"
+      ],
+      "a": 0,
+      "e": "Öğleye doğru Güneş daha yüksekte görünür ve gölgeler kısalır. Bu, Dünya'nın dönmesinden kaynaklanır."
+    },
+    {
+      "o": "FB.4.3.1",
+      "d": 1,
+      "q": "Dünya’nın şekli aşağıdakilerden hangisine benzer?",
+      "s": [
+        "Küreye",
+        "Küpe",
+        "Silindire",
+        "Tepsiye"
+      ],
+      "a": 0,
+      "e": "Dünya kutuplardan hafif basık bir küreye (geoit) benzer."
+    },
+    {
+      "o": "FB.4.3.2",
+      "d": 2,
+      "q": "Dünya’nın yüzeyinin yaklaşık dörtte üçü ne ile kaplıdır?",
+      "s": [
+        "Sularla (okyanus ve denizler)",
+        "Çöllerle",
+        "Buzullarla",
+        "Ormanlarla"
+      ],
+      "a": 0,
+      "e": "Dünya yüzeyinin %71'i sular, %29'u karalardır."
+    },
+    {
+      "o": "FB.4.3.3",
+      "d": 2,
+      "q": "Dünya’nın Güneş etrafında dolanması ne kadar sürer?",
+      "s": [
+        "365 gün 6 saat (1 yıl)",
+        "24 saat",
+        "30 gün",
+        "7 gün"
+      ],
+      "a": 0,
+      "e": "1 tam dolanma süresi 1 yıldır."
+    },
+    {
+      "o": "FB.4.3.2",
+      "d": 2,
+      "q": "Dünya’yı saran hava katmanına ne ad verilir?",
+      "s": [
+        "Atmosfer (Hava küre)",
+        "Taş küre",
+        "Su küre",
+        "Çekirdek"
+      ],
+      "a": 0,
+      "e": "Atmosfer canlıların nefes almasını sağlar ve zararlı ışınları süzer."
+    },
+    {
+      "o": "FB.4.3.3",
+      "d": 2,
+      "q": "Güneş’in doğudan doğup batıdan batıyormuş gibi görünmesinin nedeni nedir?",
+      "s": [
+        "Dünya’nın batıdan doğuya dönmesi",
+        "Güneş’in hareket etmesi",
+        "Rüzgârın esmesi",
+        "Ay’ın dönmesi"
+      ],
+      "a": 0,
+      "e": "Dünya kendi ekseninde batıdan doğuya döndüğü için Güneş doğudan doğar."
+    }
   ],
   "ilkokul-4-fen-bilimleri-t4": [
-    { "o": "FB.4.4.1", "d": 2, "q": "Islak çamaşırların güneşte kuruması hangi hâl değişimidir?", "s": ["Buharlaşma", "Donma", "Yoğuşma", "Erime"], "a": 0, "e": "Çamaşırlardaki su ısı alarak sıvı hâlden gaz hâline geçer. Bu olaya buharlaşma denir." },
-    { "o": "FB.4.4.1", "d": 2, "q": "Soğuk su dolu bir bardağın dış yüzeyinde su damlacıkları oluşmasının nedeni nedir?", "s": ["Havadaki su buharının soğuk yüzeyde yoğuşması", "Bardağın su sızdırması", "Suyun bardağın içinden buharlaşması", "Bardağın erimesi"], "a": 0, "e": "Havadaki su buharı soğuk bardağa değince ısı kaybeder ve sıvıya dönüşür. Gaz hâlden sıvı hâle geçişe yoğuşma denir." },
-    { "o": "FB.4.4.2", "d": 3, "q": "Ali aynı büyüklükteki iki buz küpünden birini güneşe, diğerini gölgeye koydu. Bu deneyde neyin etkisi araştırılmaktadır?", "s": ["Isının erime süresine etkisi", "Buzun renginin etkisi", "Suyun miktarının etkisi", "Rüzgârın etkisi"], "a": 0, "e": "İki buz küpü arasındaki tek fark aldıkları ısıdır. Deneyde ısının buzun erime süresine etkisi araştırılıyor." },
-    { "o": "FB.4.4.1", "d": 2, "q": "Kışın göllerin yüzeyinin buz tutması hangi hâl değişimidir?", "s": ["Donma", "Erime", "Buharlaşma", "Kaynama"], "a": 0, "e": "Su ısı kaybederek sıvı hâlden katı hâle geçer. Bu olaya donma denir." },
-    { "o": "FB.4.4.2", "d": 2, "q": "Ocağın üzerindeki tencerede su kaynadığında hangi değişim olur?", "s": ["Su ısı alarak gaz hâline geçer.", "Su ısı vererek donar.", "Su katılaşır.", "Suyun miktarı artar."], "a": 0, "e": "Isıtılan su kaynama sıcaklığına ulaşınca hızla buhar olur. Isı alan maddeler katıdan sıvıya, sıvıdan gaza geçebilir." },
-    { "o": "FB.4.4.1", "d": 2, "q": "Mumun ısınınca sıvı hâle geçmesine ne ad verilir?", "s": ["Erime", "Donma", "Buharlaşma", "Yoğuşma"], "a": 0, "e": "Katı bir maddenin ısı alarak sıvı hâle geçmesine erime denir." },
-    { "o": "FB.4.4.1", "d": 3, "q": "Banyo aynasının sıcak duştan sonra buğulanması hangi hâl değişimidir?", "s": ["Yoğuşma", "Erime", "Donma", "Kaynama"], "a": 0, "e": "Sıcak su buharı soğuk aynaya değince ısı kaybederek sıvı damlacıklara dönüşür. Bu yoğuşmadır." },
-    { "o": "FB.4.4.2", "d": 3, "q": "Isının buzun erimesine etkisini araştıran Elif, deneyde hangisini değiştirmelidir?", "s": ["Buzların bulunduğu ortamın sıcaklığını", "Buzların büyüklüğünü", "Buzların cinsini", "Kapların şeklini"], "a": 0, "e": "Araştırılan etki ısı olduğu için yalnızca sıcaklık değiştirilmeli, diğer her şey aynı tutulmalıdır." },
-    { "o": "FB.4.4.1", "d": 3, "q": "Hangi hâl değişiminde madde ısı verir?", "s": ["Donma", "Erime", "Buharlaşma", "Kaynama"], "a": 0, "e": "Sıvının katıya dönüşmesi (donma) sırasında madde ısı verir. Erime ve buharlaşmada ısı alır." },
-    { "o": "FB.4.4.2", "d": 4, "q": "Özdeş iki bardağa eşit su konuldu. Biri güneşe, diğeri gölgeye bırakıldı. Bir gün sonra güneşteki bardakta daha az su vardı. Bu deneyin sonucu nedir?", "s": ["Isı arttıkça buharlaşma hızlanır.", "Gölgede su daha hızlı buharlaşır.", "Işık suyu azaltmaz.", "Bardaklar su sızdırmıştır."], "a": 0, "e": "Güneşteki su daha çok ısı alarak daha hızlı buharlaşmıştır." }
+    {
+      "o": "FB.4.4.1",
+      "d": 2,
+      "q": "Islak çamaşırların güneşte kuruması hangi hâl değişimidir?",
+      "s": [
+        "Buharlaşma",
+        "Donma",
+        "Yoğuşma",
+        "Erime"
+      ],
+      "a": 0,
+      "e": "Çamaşırlardaki su ısı alarak sıvı hâlden gaz hâline geçer. Bu olaya buharlaşma denir."
+    },
+    {
+      "o": "FB.4.4.1",
+      "d": 2,
+      "q": "Soğuk su dolu bir bardağın dış yüzeyinde su damlacıkları oluşmasının nedeni nedir?",
+      "s": [
+        "Havadaki su buharının soğuk yüzeyde yoğuşması",
+        "Bardağın su sızdırması",
+        "Suyun bardağın içinden buharlaşması",
+        "Bardağın erimesi"
+      ],
+      "a": 0,
+      "e": "Havadaki su buharı soğuk bardağa değince ısı kaybeder ve sıvıya dönüşür. Gaz hâlden sıvı hâle geçişe yoğuşma denir."
+    },
+    {
+      "o": "FB.4.4.2",
+      "d": 3,
+      "q": "Ali aynı büyüklükteki iki buz küpünden birini güneşe, diğerini gölgeye koydu. Bu deneyde neyin etkisi araştırılmaktadır?",
+      "s": [
+        "Isının erime süresine etkisi",
+        "Buzun renginin etkisi",
+        "Suyun miktarının etkisi",
+        "Rüzgârın etkisi"
+      ],
+      "a": 0,
+      "e": "İki buz küpü arasındaki tek fark aldıkları ısıdır. Deneyde ısının buzun erime süresine etkisi araştırılıyor."
+    },
+    {
+      "o": "FB.4.4.1",
+      "d": 2,
+      "q": "Kışın göllerin yüzeyinin buz tutması hangi hâl değişimidir?",
+      "s": [
+        "Donma",
+        "Erime",
+        "Buharlaşma",
+        "Kaynama"
+      ],
+      "a": 0,
+      "e": "Su ısı kaybederek sıvı hâlden katı hâle geçer. Bu olaya donma denir."
+    },
+    {
+      "o": "FB.4.4.2",
+      "d": 2,
+      "q": "Ocağın üzerindeki tencerede su kaynadığında hangi değişim olur?",
+      "s": [
+        "Su ısı alarak gaz hâline geçer.",
+        "Su ısı vererek donar.",
+        "Su katılaşır.",
+        "Suyun miktarı artar."
+      ],
+      "a": 0,
+      "e": "Isıtılan su kaynama sıcaklığına ulaşınca hızla buhar olur. Isı alan maddeler katıdan sıvıya, sıvıdan gaza geçebilir."
+    },
+    {
+      "o": "FB.4.4.1",
+      "d": 2,
+      "q": "Mumun ısınınca sıvı hâle geçmesine ne ad verilir?",
+      "s": [
+        "Erime",
+        "Donma",
+        "Buharlaşma",
+        "Yoğuşma"
+      ],
+      "a": 0,
+      "e": "Katı bir maddenin ısı alarak sıvı hâle geçmesine erime denir."
+    },
+    {
+      "o": "FB.4.4.1",
+      "d": 3,
+      "q": "Banyo aynasının sıcak duştan sonra buğulanması hangi hâl değişimidir?",
+      "s": [
+        "Yoğuşma",
+        "Erime",
+        "Donma",
+        "Kaynama"
+      ],
+      "a": 0,
+      "e": "Sıcak su buharı soğuk aynaya değince ısı kaybederek sıvı damlacıklara dönüşür. Bu yoğuşmadır."
+    },
+    {
+      "o": "FB.4.4.2",
+      "d": 3,
+      "q": "Isının buzun erimesine etkisini araştıran Elif, deneyde hangisini değiştirmelidir?",
+      "s": [
+        "Buzların bulunduğu ortamın sıcaklığını",
+        "Buzların büyüklüğünü",
+        "Buzların cinsini",
+        "Kapların şeklini"
+      ],
+      "a": 0,
+      "e": "Araştırılan etki ısı olduğu için yalnızca sıcaklık değiştirilmeli, diğer her şey aynı tutulmalıdır."
+    },
+    {
+      "o": "FB.4.4.1",
+      "d": 3,
+      "q": "Hangi hâl değişiminde madde ısı verir?",
+      "s": [
+        "Donma",
+        "Erime",
+        "Buharlaşma",
+        "Kaynama"
+      ],
+      "a": 0,
+      "e": "Sıvının katıya dönüşmesi (donma) sırasında madde ısı verir. Erime ve buharlaşmada ısı alır."
+    },
+    {
+      "o": "FB.4.4.2",
+      "d": 4,
+      "q": "Özdeş iki bardağa eşit su konuldu. Biri güneşe, diğeri gölgeye bırakıldı. Bir gün sonra güneşteki bardakta daha az su vardı. Bu deneyin sonucu nedir?",
+      "s": [
+        "Isı arttıkça buharlaşma hızlanır.",
+        "Gölgede su daha hızlı buharlaşır.",
+        "Işık suyu azaltmaz.",
+        "Bardaklar su sızdırmıştır."
+      ],
+      "a": 0,
+      "e": "Güneşteki su daha çok ısı alarak daha hızlı buharlaşmıştır."
+    },
+    {
+      "o": "FB.4.4.1",
+      "d": 1,
+      "q": "Buzun ısı alarak suya dönüşmesine ne ad verilir?",
+      "s": [
+        "Erime",
+        "Donma",
+        "Yoğuşma",
+        "Buharlaşma"
+      ],
+      "a": 0,
+      "e": "Katıdan sıvıya geçiş erimedir."
+    },
+    {
+      "o": "FB.4.4.1",
+      "d": 1,
+      "q": "Suyun ısı kaybederek buza dönüşmesine ne denir?",
+      "s": [
+        "Donma",
+        "Erime",
+        "Kaynama",
+        "Buharlaşma"
+      ],
+      "a": 0,
+      "e": "Sıvıdan katıya geçiş donmadır."
+    },
+    {
+      "o": "FB.4.4.1",
+      "d": 2,
+      "q": "Su buharının soğuk yüzeye çarpıp su damlasına dönüşmesi hangisidir?",
+      "s": [
+        "Yoğuşma",
+        "Erime",
+        "Donma",
+        "Süblimleşme"
+      ],
+      "a": 0,
+      "e": "Gazdan sıvıya geçişe yoğuşma denir."
+    },
+    {
+      "o": "FB.4.4.2",
+      "d": 2,
+      "q": "Sıcak yaz gününde ıslak havlunun hızlı kurumasının nedeni nedir?",
+      "s": [
+        "Isı arttıkça buharlaşmanın hızlanması",
+        "Havlunun küçülmesi",
+        "Suyun donması",
+        "Havanın kararması"
+      ],
+      "a": 0,
+      "e": "Sıcaklık arttığında sıvılar daha hızlı buharlaşır."
+    },
+    {
+      "o": "FB.4.4.2",
+      "d": 2,
+      "q": "Hangi olayda madde çevresinden ısı ALIR?",
+      "s": [
+        "Erime ve buharlaşma",
+        "Donma",
+        "Yoğuşma",
+        "Kırağılaşma"
+      ],
+      "a": 0,
+      "e": "Erime ve buharlaşma ısı alarak gerçekleşir."
+    }
   ],
   "ilkokul-4-fen-bilimleri-t5": [
-    { "o": "FB.4.5.1", "d": 2, "q": "İki mıknatısın N kutupları birbirine yaklaştırılırsa ne olur?", "s": ["Birbirlerini iterler.", "Birbirlerini çekerler.", "Hiçbir etki olmaz.", "Mıknatıslar erir."], "a": 0, "e": "Mıknatısların aynı kutupları (N-N veya S-S) birbirini iter, farklı kutupları (N-S) birbirini çeker." },
-    { "o": "FB.4.5.2", "d": 2, "q": "Hangisi mıknatıs tarafından çekilir?", "s": ["Demir çivi", "Plastik cetvel", "Tahta kalem", "Cam bilye"], "a": 0, "e": "Mıknatıs demir, nikel ve kobalt içeren maddeleri çeker. Plastik, tahta ve cam mıknatıs tarafından çekilmez." },
-    { "o": "FB.4.5.3", "d": 2, "q": "Geri dönüşüm tesislerinde karışık atıkların içinden demir kutuları ayırmak için ne kullanılır?", "s": ["Büyük mıknatıslar", "Elekler", "Su havuzları", "Fırınlar"], "a": 0, "e": "Mıknatıs demiri çektiği için büyük mıknatıslarla demir atıklar diğer atıklardan kolayca ayrılır." },
-    { "o": "FB.4.5.1", "d": 3, "q": "Bir çubuk mıknatıs ortadan ikiye kırılırsa ne olur?", "s": ["Her parça yine N ve S kutbu olan bir mıknatıs olur.", "Bir parça sadece N, diğeri sadece S kutbu olur.", "Mıknatıs özelliği kaybolur.", "Parçalar birbirini hiç etkilemez."], "a": 0, "e": "Bir mıknatıs kaç parçaya bölünürse bölünsün her parçanın N ve S olmak üzere iki kutbu olur." },
-    { "o": "FB.4.5.3", "d": 2, "q": "Hangisi mıknatısın günlük hayatta kullanıldığı bir yerdir?", "s": ["Buzdolabı kapağının contası", "Tahta sandalye", "Cam bardak", "Kumaş perde"], "a": 0, "e": "Buzdolabı kapağının kenarındaki contada mıknatıs vardır; kapağın sıkıca kapanmasını sağlar. Pusulalar ve dolap kapakları da mıknatıs kullanır." },
-    { "o": "FB.4.5.1", "d": 2, "q": "İki mıknatısın N ve S kutupları birbirine yaklaştırılırsa ne olur?", "s": ["Birbirlerini çekerler.", "Birbirlerini iterler.", "Hiç etkilemezler.", "Mıknatıslık özelliklerini kaybederler."], "a": 0, "e": "Mıknatısların zıt kutupları birbirini çeker, aynı kutupları iter." },
-    { "o": "FB.4.5.2", "d": 2, "q": "Hangisi mıknatıs tarafından çekilmez?", "s": ["Plastik cetvel", "Demir çivi", "Ataş", "Toplu iğne"], "a": 0, "e": "Mıknatıs demir, nikel ve kobalt içeren maddeleri çeker. Plastik çekilmez." },
-    { "o": "FB.4.5.1", "d": 3, "q": "Mıknatısın çekim etkisi en fazla nerededir?", "s": ["Kutuplarında", "Tam ortasında", "Her yerinde eşittir", "Yalnızca bir ucunda"], "a": 0, "e": "Mıknatısın çekim kuvveti kutuplarında en fazla, ortasında en azdır." },
-    { "o": "FB.4.5.3", "d": 3, "q": "Pusulanın iğnesi neden hep kuzeyi gösterir?", "s": ["İğne mıknatıstır ve Dünya'nın mıknatıslık etkisinden etkilenir.", "İğne çok hafiftir.", "İğne rüzgârla döner.", "İğne güneşe doğru döner."], "a": 0, "e": "Pusula iğnesi küçük bir mıknatıstır ve Dünya'nın mıknatıslık alanıyla hizalanır." },
-    { "o": "FB.4.5.2", "d": 4, "q": "Bir mıknatıs, kalın bir kartonun arkasındaki ataşı çekebiliyor. Bu gözlem neyi gösterir?", "s": ["Mıknatısın etkisi bazı maddelerin içinden geçebilir.", "Karton mıknatıs tarafından çekilir.", "Ataş mıknatıs değildir, bu yüzden çekilmez.", "Mıknatıs yalnızca dokunarak çeker."], "a": 0, "e": "Mıknatıs kuvveti karton, cam, su gibi maddelerin içinden geçerek etki edebilir." }
+    {
+      "o": "FB.4.5.1",
+      "d": 2,
+      "q": "İki mıknatısın N kutupları birbirine yaklaştırılırsa ne olur?",
+      "s": [
+        "Birbirlerini iterler.",
+        "Birbirlerini çekerler.",
+        "Hiçbir etki olmaz.",
+        "Mıknatıslar erir."
+      ],
+      "a": 0,
+      "e": "Mıknatısların aynı kutupları (N-N veya S-S) birbirini iter, farklı kutupları (N-S) birbirini çeker."
+    },
+    {
+      "o": "FB.4.5.2",
+      "d": 2,
+      "q": "Hangisi mıknatıs tarafından çekilir?",
+      "s": [
+        "Demir çivi",
+        "Plastik cetvel",
+        "Tahta kalem",
+        "Cam bilye"
+      ],
+      "a": 0,
+      "e": "Mıknatıs demir, nikel ve kobalt içeren maddeleri çeker. Plastik, tahta ve cam mıknatıs tarafından çekilmez."
+    },
+    {
+      "o": "FB.4.5.3",
+      "d": 2,
+      "q": "Geri dönüşüm tesislerinde karışık atıkların içinden demir kutuları ayırmak için ne kullanılır?",
+      "s": [
+        "Büyük mıknatıslar",
+        "Elekler",
+        "Su havuzları",
+        "Fırınlar"
+      ],
+      "a": 0,
+      "e": "Mıknatıs demiri çektiği için büyük mıknatıslarla demir atıklar diğer atıklardan kolayca ayrılır."
+    },
+    {
+      "o": "FB.4.5.1",
+      "d": 3,
+      "q": "Bir çubuk mıknatıs ortadan ikiye kırılırsa ne olur?",
+      "s": [
+        "Her parça yine N ve S kutbu olan bir mıknatıs olur.",
+        "Bir parça sadece N, diğeri sadece S kutbu olur.",
+        "Mıknatıs özelliği kaybolur.",
+        "Parçalar birbirini hiç etkilemez."
+      ],
+      "a": 0,
+      "e": "Bir mıknatıs kaç parçaya bölünürse bölünsün her parçanın N ve S olmak üzere iki kutbu olur."
+    },
+    {
+      "o": "FB.4.5.3",
+      "d": 2,
+      "q": "Hangisi mıknatısın günlük hayatta kullanıldığı bir yerdir?",
+      "s": [
+        "Buzdolabı kapağının contası",
+        "Tahta sandalye",
+        "Cam bardak",
+        "Kumaş perde"
+      ],
+      "a": 0,
+      "e": "Buzdolabı kapağının kenarındaki contada mıknatıs vardır; kapağın sıkıca kapanmasını sağlar. Pusulalar ve dolap kapakları da mıknatıs kullanır."
+    },
+    {
+      "o": "FB.4.5.1",
+      "d": 2,
+      "q": "İki mıknatısın N ve S kutupları birbirine yaklaştırılırsa ne olur?",
+      "s": [
+        "Birbirlerini çekerler.",
+        "Birbirlerini iterler.",
+        "Hiç etkilemezler.",
+        "Mıknatıslık özelliklerini kaybederler."
+      ],
+      "a": 0,
+      "e": "Mıknatısların zıt kutupları birbirini çeker, aynı kutupları iter."
+    },
+    {
+      "o": "FB.4.5.2",
+      "d": 2,
+      "q": "Hangisi mıknatıs tarafından çekilmez?",
+      "s": [
+        "Plastik cetvel",
+        "Demir çivi",
+        "Ataş",
+        "Toplu iğne"
+      ],
+      "a": 0,
+      "e": "Mıknatıs demir, nikel ve kobalt içeren maddeleri çeker. Plastik çekilmez."
+    },
+    {
+      "o": "FB.4.5.1",
+      "d": 3,
+      "q": "Mıknatısın çekim etkisi en fazla nerededir?",
+      "s": [
+        "Kutuplarında",
+        "Tam ortasında",
+        "Her yerinde eşittir",
+        "Yalnızca bir ucunda"
+      ],
+      "a": 0,
+      "e": "Mıknatısın çekim kuvveti kutuplarında en fazla, ortasında en azdır."
+    },
+    {
+      "o": "FB.4.5.3",
+      "d": 3,
+      "q": "Pusulanın iğnesi neden hep kuzeyi gösterir?",
+      "s": [
+        "İğne mıknatıstır ve Dünya'nın mıknatıslık etkisinden etkilenir.",
+        "İğne çok hafiftir.",
+        "İğne rüzgârla döner.",
+        "İğne güneşe doğru döner."
+      ],
+      "a": 0,
+      "e": "Pusula iğnesi küçük bir mıknatıstır ve Dünya'nın mıknatıslık alanıyla hizalanır."
+    },
+    {
+      "o": "FB.4.5.2",
+      "d": 4,
+      "q": "Bir mıknatıs, kalın bir kartonun arkasındaki ataşı çekebiliyor. Bu gözlem neyi gösterir?",
+      "s": [
+        "Mıknatısın etkisi bazı maddelerin içinden geçebilir.",
+        "Karton mıknatıs tarafından çekilir.",
+        "Ataş mıknatıs değildir, bu yüzden çekilmez.",
+        "Mıknatıs yalnızca dokunarak çeker."
+      ],
+      "a": 0,
+      "e": "Mıknatıs kuvveti karton, cam, su gibi maddelerin içinden geçerek etki edebilir."
+    },
+    {
+      "o": "FB.4.5.1",
+      "d": 1,
+      "q": "Mıknatısın iki kutbu hangi harflerle gösterilir?",
+      "s": [
+        "N ve S",
+        "A ve B",
+        "X ve Y",
+        "K ve M"
+      ],
+      "a": 0,
+      "e": "N (Kuzey) ve S (Güney) mıknatısın iki kutbudur."
+    },
+    {
+      "o": "FB.4.5.2",
+      "d": 1,
+      "q": "Aşağıdakilerden hangisini mıknatıs çeker?",
+      "s": [
+        "Toplu iğne",
+        "Silgi",
+        "Kâğıt",
+        "Tahta blok"
+      ],
+      "a": 0,
+      "e": "Mıknatıs demir, nikel ve kobalt içeren cisimleri çeker."
+    },
+    {
+      "o": "FB.4.5.1",
+      "d": 2,
+      "q": "İki mıknatısın S ve S kutupları yaklaştırılırsa ne olur?",
+      "s": [
+        "Birbirini iter",
+        "Birbirini çeker",
+        "Yapışır",
+        "Döner"
+      ],
+      "a": 0,
+      "e": "Aynı kutuplar birbirini iter, zıt kutuplar çeker."
+    },
+    {
+      "o": "FB.4.5.3",
+      "d": 2,
+      "q": "Yön bulmada kullanılan ve içinde mıknatıs iğnesi bulunan alet hangisidir?",
+      "s": [
+        "Pusula",
+        "Termometre",
+        "Saat",
+        "Cetvel"
+      ],
+      "a": 0,
+      "e": "Pusulanın mıknatıslı iğnesi daima kuzey-güney doğrultusunu gösterir."
+    },
+    {
+      "o": "FB.4.5.2",
+      "d": 2,
+      "q": "Mıknatıslar kredi kartı ve telefon ekranına neden yaklaştırılmamalıdır?",
+      "s": [
+        "Elektronik cihazlara ve manyetik şeritlere zarar verebilir.",
+        "Mıknatıs erir.",
+        "Telefon ağırlaşır.",
+        "Ekran büyür."
+      ],
+      "a": 0,
+      "e": "Güçlü mıknatıslar manyetik kartların bilgisini bozabilir."
+    }
   ],
   "ilkokul-4-fen-bilimleri-t6": [
-    { "o": "FB.4.6.1", "d": 2, "q": "Basit bir elektrik devresinde ampulün yanması için hangisi gereklidir?", "s": ["Devrenin pil, kablo ve ampulle kesintisiz tamamlanması", "Kablonun bir ucunun açıkta kalması", "Pilin çıkarılması", "Ampulün kırılması"], "a": 0, "e": "Elektrik akımının geçmesi için devrenin kapalı ve kesintisiz olması gerekir. Pil enerji verir, kablolar iletir, ampul ışık verir." },
-    { "o": "FB.4.6.1", "d": 2, "q": "Devre elemanlarından anahtarın görevi nedir?", "s": ["Devreyi açıp kapatarak akımı kontrol etmek", "Elektrik üretmek", "Işık vermek", "Pili şarj etmek"], "a": 0, "e": "Anahtar kapalıyken akım geçer ve ampul yanar; açıkken akım kesilir ve ampul söner." },
-    { "o": "FB.4.6.2", "d": 2, "q": "Hangisi yenilenebilir bir enerji kaynağıdır?", "s": ["Güneş", "Kömür", "Petrol", "Doğal gaz"], "a": 0, "e": "Güneş, rüzgâr ve akarsu gibi kaynaklar tükenmez; bunlara yenilenebilir enerji kaynakları denir. Kömür, petrol ve doğal gaz tükenebilir." },
-    { "o": "FB.4.6.2", "d": 3, "q": "Bir kasaba elektrik üretmek için kömür santrali yerine rüzgâr türbinleri kurmayı düşünüyor. Bu kararın en önemli faydası nedir?", "s": ["Havayı daha az kirletmesi ve tükenmeyen bir kaynak kullanması", "Daha çok duman çıkarması", "Kömürün daha hızlı bitmesi", "Rüzgârın hiç esmemesi"], "a": 0, "e": "Rüzgâr enerjisi temiz ve yenilenebilir bir kaynaktır. Kömür santralleri ise havayı kirletir ve kömür zamanla tükenir." },
-    { "o": "FB.4.6.1", "d": 2, "q": "Kerem devresini kurdu ama ampul yanmadı. Önce hangisini kontrol etmelidir?", "s": ["Kabloların pile ve ampule iyi bağlanıp bağlanmadığını", "Ampulün rengini", "Masanın büyüklüğünü", "Odanın sıcaklığını"], "a": 0, "e": "Devre çalışmıyorsa önce bağlantılar, sonra pilin bitip bitmediği ve ampulün sağlam olup olmadığı kontrol edilir." },
-    { "o": "FB.4.6.1", "d": 2, "q": "Basit bir elektrik devresinde elektrik enerjisini sağlayan eleman hangisidir?", "s": ["Pil", "Ampul", "Anahtar", "Kablo"], "a": 0, "e": "Pil devrenin enerji kaynağıdır. Ampul ışık verir, anahtar açar-kapar, kablo bağlantıyı sağlar." },
-    { "o": "FB.4.6.1", "d": 3, "q": "Devredeki ampulün yanmaması için hangisi neden olmaz?", "s": ["Kabloların renginin farklı olması", "Pilin bitmiş olması", "Anahtarın açık olması", "Kablonun kopuk olması"], "a": 0, "e": "Kabloların rengi devrenin çalışmasını etkilemez. Diğerleri devrenin tamamlanmasını engeller." },
-    { "o": "FB.4.6.2", "d": 3, "q": "Hangisi yenilenemeyen bir enerji kaynağıdır?", "s": ["Kömür", "Güneş", "Rüzgâr", "Akarsu"], "a": 0, "e": "Kömür milyonlarca yılda oluşur ve kullanıldıkça tükenir. Güneş, rüzgâr ve su yenilenebilir." },
-    { "o": "FB.4.6.2", "d": 4, "q": "Kömür santralleri yerine güneş panelleri kullanılmasının çevreye en önemli faydası nedir?", "s": ["Hava kirliliğinin azalması", "Gecelerin aydınlanması", "Daha çok kömür çıkarılması", "Yağmurların artması"], "a": 0, "e": "Güneş enerjisi yakıt yakmadan elektrik üretir. Bu yüzden havayı kirletmez." },
-    { "o": "FB.4.6.1", "d": 4, "q": "Devreye ikinci bir pil eklendiğinde ampulün ışığında nasıl bir değişim beklenir?", "s": ["Daha parlak yanar.", "Daha sönük yanar.", "Hiç yanmaz.", "Rengi değişir."], "a": 0, "e": "Pil sayısı arttıkça devreye verilen enerji artar ve ampul daha parlak yanar." }
+    {
+      "o": "FB.4.6.1",
+      "d": 2,
+      "q": "Basit bir elektrik devresinde ampulün yanması için hangisi gereklidir?",
+      "s": [
+        "Devrenin pil, kablo ve ampulle kesintisiz tamamlanması",
+        "Kablonun bir ucunun açıkta kalması",
+        "Pilin çıkarılması",
+        "Ampulün kırılması"
+      ],
+      "a": 0,
+      "e": "Elektrik akımının geçmesi için devrenin kapalı ve kesintisiz olması gerekir. Pil enerji verir, kablolar iletir, ampul ışık verir."
+    },
+    {
+      "o": "FB.4.6.1",
+      "d": 2,
+      "q": "Devre elemanlarından anahtarın görevi nedir?",
+      "s": [
+        "Devreyi açıp kapatarak akımı kontrol etmek",
+        "Elektrik üretmek",
+        "Işık vermek",
+        "Pili şarj etmek"
+      ],
+      "a": 0,
+      "e": "Anahtar kapalıyken akım geçer ve ampul yanar; açıkken akım kesilir ve ampul söner."
+    },
+    {
+      "o": "FB.4.6.2",
+      "d": 2,
+      "q": "Hangisi yenilenebilir bir enerji kaynağıdır?",
+      "s": [
+        "Güneş",
+        "Kömür",
+        "Petrol",
+        "Doğal gaz"
+      ],
+      "a": 0,
+      "e": "Güneş, rüzgâr ve akarsu gibi kaynaklar tükenmez; bunlara yenilenebilir enerji kaynakları denir. Kömür, petrol ve doğal gaz tükenebilir."
+    },
+    {
+      "o": "FB.4.6.2",
+      "d": 3,
+      "q": "Bir kasaba elektrik üretmek için kömür santrali yerine rüzgâr türbinleri kurmayı düşünüyor. Bu kararın en önemli faydası nedir?",
+      "s": [
+        "Havayı daha az kirletmesi ve tükenmeyen bir kaynak kullanması",
+        "Daha çok duman çıkarması",
+        "Kömürün daha hızlı bitmesi",
+        "Rüzgârın hiç esmemesi"
+      ],
+      "a": 0,
+      "e": "Rüzgâr enerjisi temiz ve yenilenebilir bir kaynaktır. Kömür santralleri ise havayı kirletir ve kömür zamanla tükenir."
+    },
+    {
+      "o": "FB.4.6.1",
+      "d": 2,
+      "q": "Kerem devresini kurdu ama ampul yanmadı. Önce hangisini kontrol etmelidir?",
+      "s": [
+        "Kabloların pile ve ampule iyi bağlanıp bağlanmadığını",
+        "Ampulün rengini",
+        "Masanın büyüklüğünü",
+        "Odanın sıcaklığını"
+      ],
+      "a": 0,
+      "e": "Devre çalışmıyorsa önce bağlantılar, sonra pilin bitip bitmediği ve ampulün sağlam olup olmadığı kontrol edilir."
+    },
+    {
+      "o": "FB.4.6.1",
+      "d": 2,
+      "q": "Basit bir elektrik devresinde elektrik enerjisini sağlayan eleman hangisidir?",
+      "s": [
+        "Pil",
+        "Ampul",
+        "Anahtar",
+        "Kablo"
+      ],
+      "a": 0,
+      "e": "Pil devrenin enerji kaynağıdır. Ampul ışık verir, anahtar açar-kapar, kablo bağlantıyı sağlar."
+    },
+    {
+      "o": "FB.4.6.1",
+      "d": 3,
+      "q": "Devredeki ampulün yanmaması için hangisi neden olmaz?",
+      "s": [
+        "Kabloların renginin farklı olması",
+        "Pilin bitmiş olması",
+        "Anahtarın açık olması",
+        "Kablonun kopuk olması"
+      ],
+      "a": 0,
+      "e": "Kabloların rengi devrenin çalışmasını etkilemez. Diğerleri devrenin tamamlanmasını engeller."
+    },
+    {
+      "o": "FB.4.6.2",
+      "d": 3,
+      "q": "Hangisi yenilenemeyen bir enerji kaynağıdır?",
+      "s": [
+        "Kömür",
+        "Güneş",
+        "Rüzgâr",
+        "Akarsu"
+      ],
+      "a": 0,
+      "e": "Kömür milyonlarca yılda oluşur ve kullanıldıkça tükenir. Güneş, rüzgâr ve su yenilenebilir."
+    },
+    {
+      "o": "FB.4.6.2",
+      "d": 4,
+      "q": "Kömür santralleri yerine güneş panelleri kullanılmasının çevreye en önemli faydası nedir?",
+      "s": [
+        "Hava kirliliğinin azalması",
+        "Gecelerin aydınlanması",
+        "Daha çok kömür çıkarılması",
+        "Yağmurların artması"
+      ],
+      "a": 0,
+      "e": "Güneş enerjisi yakıt yakmadan elektrik üretir. Bu yüzden havayı kirletmez."
+    },
+    {
+      "o": "FB.4.6.1",
+      "d": 4,
+      "q": "Devreye ikinci bir pil eklendiğinde ampulün ışığında nasıl bir değişim beklenir?",
+      "s": [
+        "Daha parlak yanar.",
+        "Daha sönük yanar.",
+        "Hiç yanmaz.",
+        "Rengi değişir."
+      ],
+      "a": 0,
+      "e": "Pil sayısı arttıkça devreye verilen enerji artar ve ampul daha parlak yanar."
+    },
+    {
+      "o": "FB.4.6.1",
+      "d": 1,
+      "q": "Devrede elektrik enerjisini ışığa çeviren eleman hangisidir?",
+      "s": [
+        "Ampul",
+        "Pil",
+        "Anahtar",
+        "Kablo"
+      ],
+      "a": 0,
+      "e": "Ampul elektrik enerjisini ışık enerjisine dönüştürür."
+    },
+    {
+      "o": "FB.4.6.1",
+      "d": 1,
+      "q": "Devrede pil ile ampul arasındaki bağlantıyı sağlayan eleman hangisidir?",
+      "s": [
+        "Bağlantı kablosu",
+        "Duy",
+        "Silgi",
+        "İp"
+      ],
+      "a": 0,
+      "e": "İletken kablolar elektrik enerjisini devre elemanlarına taşır."
+    },
+    {
+      "o": "FB.4.6.2",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi temiz ve tükenmeyen bir enerji kaynağıdır?",
+      "s": [
+        "Rüzgâr",
+        "Kömür",
+        "Petrol",
+        "Doğal gaz"
+      ],
+      "a": 0,
+      "e": "Rüzgâr ve güneş yenilenebilir enerji kaynaklarıdır."
+    },
+    {
+      "o": "FB.4.6.2",
+      "d": 2,
+      "q": "Bitmiş pilleri nereye atmalıyız?",
+      "s": [
+        "Atık pil kutusuna",
+        "Ev çöpüne",
+        "Toprağa",
+        "Lavaboya"
+      ],
+      "a": 0,
+      "e": "Atık piller geri dönüşüm için özel pil toplama kutularına atılır."
+    },
+    {
+      "o": "FB.4.6.1",
+      "d": 2,
+      "q": "Anahtar açık konumdayken devredeki ampul ne durumdadır?",
+      "s": [
+        "Yanmaz (sönüktür).",
+        "Çok parlak yanar.",
+        "Yanıp söner.",
+        "Isınır."
+      ],
+      "a": 0,
+      "e": "Anahtar açıkken devre kesilir ve akım geçmez."
+    }
   ],
   "ilkokul-4-fen-bilimleri-t7": [
-    { "o": "FB.4.7.1", "d": 2, "q": "Tamamen karanlık bir odada masadaki kitabı göremeyiz. Bunun nedeni nedir?", "s": ["Kitaptan gözümüze ışık yansımaması", "Kitabın kaybolması", "Gözlerimizin kapanması", "Kitabın renginin değişmesi"], "a": 0, "e": "Bir cismi görebilmemiz için ışık kaynağından gelen ışığın cisme çarpıp gözümüze ulaşması gerekir. Karanlıkta ışık olmadığı için göremeyiz." },
-    { "o": "FB.4.7.2", "d": 1, "q": "Hangisi doğal bir ışık kaynağıdır?", "s": ["Güneş", "El feneri", "Masa lambası", "Mum"], "a": 0, "e": "Güneş, yıldızlar ve ateş böceği doğal ışık kaynaklarıdır. El feneri, lamba ve mum insanlar tarafından yapılan yapay ışık kaynaklarıdır." },
-    { "o": "FB.4.7.3", "d": 2, "q": "Sahildeki parlak ışıklar yüzünden yumurtadan çıkan deniz kaplumbağası yavruları denize değil karaya yöneliyor. Bu soruna en uygun çözüm hangisidir?", "s": ["Yuvalama döneminde sahildeki ışıkları azaltmak veya yönünü değiştirmek", "Sahile daha çok ışık koymak", "Kaplumbağaları sahilden uzaklaştırmak", "Gece müzik açmak"], "a": 0, "e": "Işık kirliliği canlıların doğal davranışlarını bozar. Sahildeki gereksiz ışıkları azaltmak yavruların denizi bulmasını kolaylaştırır." },
-    { "o": "FB.4.7.3", "d": 2, "q": "Şehirlerde geceleri yıldızların az görünmesinin nedeni nedir?", "s": ["Işık kirliliği", "Yıldızların sönmesi", "Gökyüzünün küçülmesi", "Ay'ın yıldızları kapatması"], "a": 0, "e": "Şehirlerdeki yoğun yapay ışıklar gökyüzünü aydınlatır ve yıldızların görünmesini zorlaştırır. Buna ışık kirliliği denir." },
-    { "o": "FB.4.7.2", "d": 2, "q": "Ay neden ışık kaynağı DEĞİLDİR?", "s": ["Kendi ışığını üretmez, Güneş'ten aldığı ışığı yansıtır.", "Sadece gündüz görünür.", "Çok küçüktür.", "Kendi ışığını üretir ama çok azdır."], "a": 0, "e": "Işık kaynakları kendi ışığını üretir. Ay ise Güneş'ten aldığı ışığı yansıttığı için parlak görünür; ışık kaynağı değildir." },
-    { "o": "FB.4.7.1", "d": 3, "q": "Bir cismi görebilmemiz için ne gerekir?", "s": ["Işık kaynağından gelen ışığın cisimden yansıyıp gözümüze ulaşması", "Gözümüzden çıkan ışığın cisme gitmesi", "Ortamın tamamen karanlık olması", "Cismin sıcak olması"], "a": 0, "e": "Görme, cisimden yansıyan ya da cisimden çıkan ışığın gözümüze ulaşmasıyla gerçekleşir." },
-    { "o": "FB.4.7.2", "d": 2, "q": "Hangisi yapay bir ışık kaynağıdır?", "s": ["El feneri", "Güneş", "Yıldız", "Ateş böceği"], "a": 0, "e": "El feneri insanlar tarafından yapılmıştır. Güneş, yıldızlar ve ateş böceği doğal ışık kaynaklarıdır." },
-    { "o": "FB.4.7.2", "d": 3, "q": "Doğal ve yapay ışık kaynaklarının ortak özelliği hangisidir?", "s": ["Kendiliğinden ışık yaymaları", "İnsanlar tarafından yapılmaları", "Elektrikle çalışmaları", "Hep gündüz görünmeleri"], "a": 0, "e": "Tüm ışık kaynakları kendiliğinden ışık yayar. Yalnızca yapay olanlar insan yapımıdır." },
-    { "o": "FB.4.7.3", "d": 3, "q": "Geceleri gereksiz yere yakılan parlak ışıklar göçmen kuşları nasıl etkiler?", "s": ["Yönlerini şaşırmalarına neden olur.", "Daha hızlı uçmalarını sağlar.", "Kuşları hiç etkilemez.", "Daha çok yuva yapmalarını sağlar."], "a": 0, "e": "Işık kirliliği, geceleri yön bulan kuşların yollarını kaybetmesine yol açar." },
-    { "o": "FB.4.7.3", "d": 4, "q": "Bir şehirde ışık kirliliğini azaltmak için hangisi yapılabilir?", "s": ["Sokak lambalarının ışığını yalnızca yere yönlendirmek", "Tüm binaları gece boyunca aydınlatmak", "Daha parlak reklam panoları kurmak", "Lambaları gökyüzüne doğru çevirmek"], "a": 0, "e": "Işığı yalnızca gereken yere yönlendirmek gökyüzüne yayılan ışığı azaltır." }
+    {
+      "o": "FB.4.7.1",
+      "d": 2,
+      "q": "Tamamen karanlık bir odada masadaki kitabı göremeyiz. Bunun nedeni nedir?",
+      "s": [
+        "Kitaptan gözümüze ışık yansımaması",
+        "Kitabın kaybolması",
+        "Gözlerimizin kapanması",
+        "Kitabın renginin değişmesi"
+      ],
+      "a": 0,
+      "e": "Bir cismi görebilmemiz için ışık kaynağından gelen ışığın cisme çarpıp gözümüze ulaşması gerekir. Karanlıkta ışık olmadığı için göremeyiz."
+    },
+    {
+      "o": "FB.4.7.2",
+      "d": 1,
+      "q": "Hangisi doğal bir ışık kaynağıdır?",
+      "s": [
+        "Güneş",
+        "El feneri",
+        "Masa lambası",
+        "Mum"
+      ],
+      "a": 0,
+      "e": "Güneş, yıldızlar ve ateş böceği doğal ışık kaynaklarıdır. El feneri, lamba ve mum insanlar tarafından yapılan yapay ışık kaynaklarıdır."
+    },
+    {
+      "o": "FB.4.7.3",
+      "d": 2,
+      "q": "Sahildeki parlak ışıklar yüzünden yumurtadan çıkan deniz kaplumbağası yavruları denize değil karaya yöneliyor. Bu soruna en uygun çözüm hangisidir?",
+      "s": [
+        "Yuvalama döneminde sahildeki ışıkları azaltmak veya yönünü değiştirmek",
+        "Sahile daha çok ışık koymak",
+        "Kaplumbağaları sahilden uzaklaştırmak",
+        "Gece müzik açmak"
+      ],
+      "a": 0,
+      "e": "Işık kirliliği canlıların doğal davranışlarını bozar. Sahildeki gereksiz ışıkları azaltmak yavruların denizi bulmasını kolaylaştırır."
+    },
+    {
+      "o": "FB.4.7.3",
+      "d": 2,
+      "q": "Şehirlerde geceleri yıldızların az görünmesinin nedeni nedir?",
+      "s": [
+        "Işık kirliliği",
+        "Yıldızların sönmesi",
+        "Gökyüzünün küçülmesi",
+        "Ay'ın yıldızları kapatması"
+      ],
+      "a": 0,
+      "e": "Şehirlerdeki yoğun yapay ışıklar gökyüzünü aydınlatır ve yıldızların görünmesini zorlaştırır. Buna ışık kirliliği denir."
+    },
+    {
+      "o": "FB.4.7.2",
+      "d": 2,
+      "q": "Ay neden ışık kaynağı DEĞİLDİR?",
+      "s": [
+        "Kendi ışığını üretmez, Güneş'ten aldığı ışığı yansıtır.",
+        "Sadece gündüz görünür.",
+        "Çok küçüktür.",
+        "Kendi ışığını üretir ama çok azdır."
+      ],
+      "a": 0,
+      "e": "Işık kaynakları kendi ışığını üretir. Ay ise Güneş'ten aldığı ışığı yansıttığı için parlak görünür; ışık kaynağı değildir."
+    },
+    {
+      "o": "FB.4.7.1",
+      "d": 3,
+      "q": "Bir cismi görebilmemiz için ne gerekir?",
+      "s": [
+        "Işık kaynağından gelen ışığın cisimden yansıyıp gözümüze ulaşması",
+        "Gözümüzden çıkan ışığın cisme gitmesi",
+        "Ortamın tamamen karanlık olması",
+        "Cismin sıcak olması"
+      ],
+      "a": 0,
+      "e": "Görme, cisimden yansıyan ya da cisimden çıkan ışığın gözümüze ulaşmasıyla gerçekleşir."
+    },
+    {
+      "o": "FB.4.7.2",
+      "d": 2,
+      "q": "Hangisi yapay bir ışık kaynağıdır?",
+      "s": [
+        "El feneri",
+        "Güneş",
+        "Yıldız",
+        "Ateş böceği"
+      ],
+      "a": 0,
+      "e": "El feneri insanlar tarafından yapılmıştır. Güneş, yıldızlar ve ateş böceği doğal ışık kaynaklarıdır."
+    },
+    {
+      "o": "FB.4.7.2",
+      "d": 3,
+      "q": "Doğal ve yapay ışık kaynaklarının ortak özelliği hangisidir?",
+      "s": [
+        "Kendiliğinden ışık yaymaları",
+        "İnsanlar tarafından yapılmaları",
+        "Elektrikle çalışmaları",
+        "Hep gündüz görünmeleri"
+      ],
+      "a": 0,
+      "e": "Tüm ışık kaynakları kendiliğinden ışık yayar. Yalnızca yapay olanlar insan yapımıdır."
+    },
+    {
+      "o": "FB.4.7.3",
+      "d": 3,
+      "q": "Geceleri gereksiz yere yakılan parlak ışıklar göçmen kuşları nasıl etkiler?",
+      "s": [
+        "Yönlerini şaşırmalarına neden olur.",
+        "Daha hızlı uçmalarını sağlar.",
+        "Kuşları hiç etkilemez.",
+        "Daha çok yuva yapmalarını sağlar."
+      ],
+      "a": 0,
+      "e": "Işık kirliliği, geceleri yön bulan kuşların yollarını kaybetmesine yol açar."
+    },
+    {
+      "o": "FB.4.7.3",
+      "d": 4,
+      "q": "Bir şehirde ışık kirliliğini azaltmak için hangisi yapılabilir?",
+      "s": [
+        "Sokak lambalarının ışığını yalnızca yere yönlendirmek",
+        "Tüm binaları gece boyunca aydınlatmak",
+        "Daha parlak reklam panoları kurmak",
+        "Lambaları gökyüzüne doğru çevirmek"
+      ],
+      "a": 0,
+      "e": "Işığı yalnızca gereken yere yönlendirmek gökyüzüne yayılan ışığı azaltır."
+    },
+    {
+      "o": "FB.4.7.1",
+      "d": 1,
+      "q": "Gözlerimizle görebilmemiz için ortamda mutlaka ne bulunmalıdır?",
+      "s": [
+        "Işık",
+        "Ses",
+        "Rüzgâr",
+        "Yağmur"
+      ],
+      "a": 0,
+      "e": "Işık olmadan cisimleri göremeyiz."
+    },
+    {
+      "o": "FB.4.7.2",
+      "d": 1,
+      "q": "Aşağıdakilerden hangisi doğal bir ışık kaynağıdır?",
+      "s": [
+        "Ateş böceği",
+        "Ampul",
+        "Mum",
+        "El feneri"
+      ],
+      "a": 0,
+      "e": "Güneş, yıldızlar, şimşek ve ateş böceği doğal ışık kaynaklarıdır."
+    },
+    {
+      "o": "FB.4.7.2",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi ışık kaynağı DEĞİLDİR?",
+      "s": [
+        "Ayna",
+        "Güneş",
+        "Yıldız",
+        "Yanan mum"
+      ],
+      "a": 0,
+      "e": "Ayna ve Ay kendi ışığını üretmez, yalnızca ışığı yansıtır."
+    },
+    {
+      "o": "FB.4.7.3",
+      "d": 2,
+      "q": "Gereksiz ve yanlış yönde kullanılan yapay ışıkların oluşturduğu sorun nedir?",
+      "s": [
+        "Işık kirliliği",
+        "Ses kirliliği",
+        "Toprak kirliliği",
+        "Su kirliliği"
+      ],
+      "a": 0,
+      "e": "Işık kirliliği hem enerji israfına yol açar hem canlıları olumsuz etkiler."
+    },
+    {
+      "o": "FB.4.7.3",
+      "d": 2,
+      "q": "Göz sağlığımızı korumak için hangisine dikkat etmeliyiz?",
+      "s": [
+        "Güneş’e doğrudan çıplak gözle bakmamak",
+        "Çok karanlıkta okumak",
+        "Ekrana çok yakın oturmak",
+        "Parlak ışığa dik bakmak"
+      ],
+      "a": 0,
+      "e": "Güneş'e doğrudan bakmak göz retinasına kalıcı zarar verebilir."
+    }
   ],
   "ilkokul-4-fen-bilimleri-t8": [
-    { "o": "FB.4.8.1", "d": 2, "q": "Sürdürülebilir bir okul bahçesi tasarlayan öğrenciler suyu tasarruflu kullanmak için hangisini yapabilir?", "s": ["Yağmur suyunu biriktirip bitkileri sulamak", "Bahçeyi gün boyu hortumla sulamak", "Musluğu açık bırakmak", "Bitkileri hiç sulamamak"], "a": 0, "e": "Sürdürülebilir yaşamda kaynakları gelecek nesillere de yetecek şekilde kullanırız. Yağmur suyunu biriktirmek suyu tasarruflu kullanmayı sağlar." },
-    { "o": "FB.4.8.1", "d": 2, "q": "Sürdürülebilir bir yaşam alanında enerji ihtiyacını karşılamak için en uygun seçim hangisidir?", "s": ["Çatıya güneş paneli kurmak", "Daha çok kömür yakmak", "Bütün lambaları gün boyu açık tutmak", "Eski ve çok enerji harcayan cihazlar kullanmak"], "a": 0, "e": "Güneş panelleri yenilenebilir enerji üretir ve çevreyi kirletmez. Bu, sürdürülebilir bir yaşam alanı için uygundur." },
-    { "o": "FB.4.8.1", "d": 3, "q": "Bir mahallede organik atıklar çöpe atılıyor. Sürdürülebilirlik açısından bu atıklar nasıl değerlendirilebilir?", "s": ["Kompost yapılarak toprağa gübre olarak kazandırılabilir.", "Denize dökülebilir.", "Yakılabilir.", "Toprağa plastik poşet içinde gömülebilir."], "a": 0, "e": "Meyve-sebze kabukları gibi organik atıklar kompost yapılarak doğal gübreye dönüşür. Böylece atık azalır ve toprak verimli olur." },
-    { "o": "FB.4.8.1", "d": 2, "q": "Bir sınıf, minyatür bir ekosistem kurarken bitkiler, toprak, su ve küçük canlılar kullanıyor. Bu ekosistemin uzun süre yaşaması için en önemli koşul nedir?", "s": ["Canlıların ihtiyaçları arasındaki dengenin korunması", "Kapağın hiç açılmaması ve ışık almaması", "Sadece bir tür canlı konması", "Toprağın hiç olmaması"], "a": 0, "e": "Sürdürülebilir bir yaşam alanında canlılar ve cansız varlıklar dengede olmalıdır. Işık, su, hava ve besin dengesi korunmalıdır." },
-    { "o": "FB.4.8.1", "d": 2, "q": "Hangisi sürdürülebilir yaşama UYGUN olmayan bir davranıştır?", "s": ["Tek kullanımlık plastik ürünleri çok kullanmak", "Bez çanta kullanmak", "Atıkları ayrıştırmak", "Toplu taşıma kullanmak"], "a": 0, "e": "Tek kullanımlık plastikler doğada yüzlerce yıl kalır ve çevreyi kirletir. Bez çanta, atık ayrıştırma ve toplu taşıma sürdürülebilir davranışlardır." },
-    { "o": "FB.4.8.1", "d": 2, "q": "Sürdürülebilir yaşam ne demektir?", "s": ["Doğal kaynakları gelecek kuşaklara da yetecek şekilde kullanmak", "Kaynakları hızla tüketmek", "Yalnızca bugünü düşünmek", "Atıkları doğaya bırakmak"], "a": 0, "e": "Sürdürülebilir yaşamda kaynaklar korunur ve gelecek kuşakların ihtiyaçları da düşünülür." },
-    { "o": "FB.4.8.1", "d": 3, "q": "Yağmur suyunu depolayıp bahçe sulamada kullanmak hangi açıdan sürdürülebilirdir?", "s": ["Temiz su kaynaklarını korur.", "Elektrik tüketimini artırır.", "Atık miktarını artırır.", "Toprağı kirletir."], "a": 0, "e": "Yağmur suyunu kullanmak şebeke suyuna olan ihtiyacı azaltarak su kaynaklarını korur." },
-    { "o": "FB.4.8.1", "d": 3, "q": "Sürdürülebilir bir ev tasarlayan Ece hangi özelliği eklemelidir?", "s": ["Isı yalıtımı ve güneş paneli", "Her odada sürekli açık ışık", "Tek kullanımlık plastik eşyalar", "Çatıda büyük bir kömür sobası"], "a": 0, "e": "Yalıtım ısı kaybını önler, güneş paneli temiz enerji üretir. İkisi de kaynakları korur." },
-    { "o": "FB.4.8.1", "d": 3, "q": "Meyve ve sebze kabuklarından kompost yapmak neden önemlidir?", "s": ["Organik atıklar toprağa gübre olarak geri döner.", "Çöp miktarı artar.", "Toprak verimsizleşir.", "Hava kirlenir."], "a": 0, "e": "Kompost, organik atıkları verimli toprağa dönüştürerek çöp miktarını azaltır." },
-    { "o": "FB.4.8.1", "d": 4, "q": "Bir okul, plastik şişe yerine herkesin kendi matarasını kullanmasını öneriyor. Bu önerinin sürdürülebilirliğe katkısı nedir?", "s": ["Plastik atığın azalması", "Su tüketiminin artması", "Daha çok şişe üretilmesi", "Geri dönüşüme gerek kalmaması"], "a": 0, "e": "Tekrar kullanılabilen matara, tek kullanımlık plastik şişelerden oluşan atığı azaltır." }
+    {
+      "o": "FB.4.8.1",
+      "d": 2,
+      "q": "Sürdürülebilir bir okul bahçesi tasarlayan öğrenciler suyu tasarruflu kullanmak için hangisini yapabilir?",
+      "s": [
+        "Yağmur suyunu biriktirip bitkileri sulamak",
+        "Bahçeyi gün boyu hortumla sulamak",
+        "Musluğu açık bırakmak",
+        "Bitkileri hiç sulamamak"
+      ],
+      "a": 0,
+      "e": "Sürdürülebilir yaşamda kaynakları gelecek nesillere de yetecek şekilde kullanırız. Yağmur suyunu biriktirmek suyu tasarruflu kullanmayı sağlar."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 2,
+      "q": "Sürdürülebilir bir yaşam alanında enerji ihtiyacını karşılamak için en uygun seçim hangisidir?",
+      "s": [
+        "Çatıya güneş paneli kurmak",
+        "Daha çok kömür yakmak",
+        "Bütün lambaları gün boyu açık tutmak",
+        "Eski ve çok enerji harcayan cihazlar kullanmak"
+      ],
+      "a": 0,
+      "e": "Güneş panelleri yenilenebilir enerji üretir ve çevreyi kirletmez. Bu, sürdürülebilir bir yaşam alanı için uygundur."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 3,
+      "q": "Bir mahallede organik atıklar çöpe atılıyor. Sürdürülebilirlik açısından bu atıklar nasıl değerlendirilebilir?",
+      "s": [
+        "Kompost yapılarak toprağa gübre olarak kazandırılabilir.",
+        "Denize dökülebilir.",
+        "Yakılabilir.",
+        "Toprağa plastik poşet içinde gömülebilir."
+      ],
+      "a": 0,
+      "e": "Meyve-sebze kabukları gibi organik atıklar kompost yapılarak doğal gübreye dönüşür. Böylece atık azalır ve toprak verimli olur."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 2,
+      "q": "Bir sınıf, minyatür bir ekosistem kurarken bitkiler, toprak, su ve küçük canlılar kullanıyor. Bu ekosistemin uzun süre yaşaması için en önemli koşul nedir?",
+      "s": [
+        "Canlıların ihtiyaçları arasındaki dengenin korunması",
+        "Kapağın hiç açılmaması ve ışık almaması",
+        "Sadece bir tür canlı konması",
+        "Toprağın hiç olmaması"
+      ],
+      "a": 0,
+      "e": "Sürdürülebilir bir yaşam alanında canlılar ve cansız varlıklar dengede olmalıdır. Işık, su, hava ve besin dengesi korunmalıdır."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 2,
+      "q": "Hangisi sürdürülebilir yaşama UYGUN olmayan bir davranıştır?",
+      "s": [
+        "Tek kullanımlık plastik ürünleri çok kullanmak",
+        "Bez çanta kullanmak",
+        "Atıkları ayrıştırmak",
+        "Toplu taşıma kullanmak"
+      ],
+      "a": 0,
+      "e": "Tek kullanımlık plastikler doğada yüzlerce yıl kalır ve çevreyi kirletir. Bez çanta, atık ayrıştırma ve toplu taşıma sürdürülebilir davranışlardır."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 2,
+      "q": "Sürdürülebilir yaşam ne demektir?",
+      "s": [
+        "Doğal kaynakları gelecek kuşaklara da yetecek şekilde kullanmak",
+        "Kaynakları hızla tüketmek",
+        "Yalnızca bugünü düşünmek",
+        "Atıkları doğaya bırakmak"
+      ],
+      "a": 0,
+      "e": "Sürdürülebilir yaşamda kaynaklar korunur ve gelecek kuşakların ihtiyaçları da düşünülür."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 3,
+      "q": "Yağmur suyunu depolayıp bahçe sulamada kullanmak hangi açıdan sürdürülebilirdir?",
+      "s": [
+        "Temiz su kaynaklarını korur.",
+        "Elektrik tüketimini artırır.",
+        "Atık miktarını artırır.",
+        "Toprağı kirletir."
+      ],
+      "a": 0,
+      "e": "Yağmur suyunu kullanmak şebeke suyuna olan ihtiyacı azaltarak su kaynaklarını korur."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 3,
+      "q": "Sürdürülebilir bir ev tasarlayan Ece hangi özelliği eklemelidir?",
+      "s": [
+        "Isı yalıtımı ve güneş paneli",
+        "Her odada sürekli açık ışık",
+        "Tek kullanımlık plastik eşyalar",
+        "Çatıda büyük bir kömür sobası"
+      ],
+      "a": 0,
+      "e": "Yalıtım ısı kaybını önler, güneş paneli temiz enerji üretir. İkisi de kaynakları korur."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 3,
+      "q": "Meyve ve sebze kabuklarından kompost yapmak neden önemlidir?",
+      "s": [
+        "Organik atıklar toprağa gübre olarak geri döner.",
+        "Çöp miktarı artar.",
+        "Toprak verimsizleşir.",
+        "Hava kirlenir."
+      ],
+      "a": 0,
+      "e": "Kompost, organik atıkları verimli toprağa dönüştürerek çöp miktarını azaltır."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 4,
+      "q": "Bir okul, plastik şişe yerine herkesin kendi matarasını kullanmasını öneriyor. Bu önerinin sürdürülebilirliğe katkısı nedir?",
+      "s": [
+        "Plastik atığın azalması",
+        "Su tüketiminin artması",
+        "Daha çok şişe üretilmesi",
+        "Geri dönüşüme gerek kalmaması"
+      ],
+      "a": 0,
+      "e": "Tekrar kullanılabilen matara, tek kullanımlık plastik şişelerden oluşan atığı azaltır."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 1,
+      "q": "Alışverişte plastik poşet yerine hangisini kullanmak doğayı korur?",
+      "s": [
+        "Bez çanta",
+        "Daha çok plastik poşet",
+        "Köpük kutu",
+        "Tek kullanımlık torba"
+      ],
+      "a": 0,
+      "e": "Bez çanta yıllarca tekrar kullanılabilir ve plastik atığı önler."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 2,
+      "q": "Evde kullanılmayan odaların ışığını kapatmak ne sağlar?",
+      "s": [
+        "Enerji tasarrufu",
+        "Daha fazla atık",
+        "Hava kirliliği",
+        "Su kaybı"
+      ],
+      "a": 0,
+      "e": "Gereksiz yanan lambaları söndürmek elektrik ve kaynak tasarrufu sağlar."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 2,
+      "q": "Ağaç dikmenin sürdürülebilir yaşama katkısı nedir?",
+      "s": [
+        "Havayı temizler ve canlılara yuva olur.",
+        "Toprağı kurutur.",
+        "Gürültüyü artırır.",
+        "Su kaynaklarını bitirir."
+      ],
+      "a": 0,
+      "e": "Ağaçlar oksijen üretir, erozyonu önler ve ekosistemi korur."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 2,
+      "q": "Kâğıt atıkları geri dönüşüme kazandırmak en çok neyi korur?",
+      "s": [
+        "Ormanları (ağaçları)",
+        "Deniz tuzunu",
+        "Kayaları",
+        "Kumu"
+      ],
+      "a": 0,
+      "e": "1 ton atık kâğıdın geri dönüşümü yaklaşık 17 ağacı kesilmekten kurtarır."
+    },
+    {
+      "o": "FB.4.8.1",
+      "d": 2,
+      "q": "Bozuk damlatan bir musluğu tamir ettirmek neden önemlidir?",
+      "s": [
+        "Tonlarca temiz suyun boşa akmasını önler.",
+        "Elektriği azaltır.",
+        "Havayı ısıtır.",
+        "Çöpü artırır."
+      ],
+      "a": 0,
+      "e": "Damlatan bir musluk yılda binlerce litre temiz su israfına yol açar."
+    }
   ]
 }

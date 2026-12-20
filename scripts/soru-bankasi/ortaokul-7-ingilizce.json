@@ -64,6 +64,71 @@
       ],
       "a": 0,
       "e": "Metinde koronun şarkı söylediği yazıyor."
+    },
+    {
+      "o": "ENG.7.1.V1",
+      "d": 1,
+      "q": "A student who wins first place in a competition gets a ________.",
+      "s": [
+        "gold medal",
+        "detention",
+        "homework",
+        "ticket"
+      ],
+      "a": 0,
+      "e": "Bir yarışmada birinci olan öğrenci altın madalya (gold medal) kazanır."
+    },
+    {
+      "o": "ENG.7.1.G1",
+      "d": 2,
+      "q": "Last month, our school ________ a robotics tournament.",
+      "s": [
+        "organized",
+        "organizes",
+        "organizing",
+        "organize"
+      ],
+      "a": 0,
+      "e": "\"Last month\" geçmiş zaman belirtecidir; fiil 2. hâlde (organized) kullanılır."
+    },
+    {
+      "o": "ENG.7.1.V1",
+      "d": 2,
+      "q": "Which club is best for students who love acting on stage?",
+      "s": [
+        "Drama club",
+        "Robotics club",
+        "Chess club",
+        "Cycling club"
+      ],
+      "a": 0,
+      "e": "Sahnede oyunculuğu seven öğrenciler için tiyatro (drama) kulübü en uygundur."
+    },
+    {
+      "o": "ENG.7.1.S4",
+      "d": 2,
+      "q": "A: Congratulations on winning the chess tournament!\nB: ________",
+      "s": [
+        "Thank you very much!",
+        "Never mind.",
+        "See you yesterday.",
+        "I disagree with you."
+      ],
+      "a": 0,
+      "e": "Tebrik ifadesine (Congratulations) \"Thank you very much!\" ile karşılık verilir."
+    },
+    {
+      "o": "ENG.7.1.R3",
+      "d": 3,
+      "q": "\"Every spring, our school holds a charity fair. Students sell handmade crafts to buy books for village schools.\"\n\nWhat is the purpose of the fair?",
+      "s": [
+        "To buy books for village schools",
+        "To buy video games",
+        "To cancel exams",
+        "To close the library"
+      ],
+      "a": 0,
+      "e": "Metinde kermesin amacının köy okullarına kitap almak olduğu açıkça yazıyor."
     }
   ],
   "ortaokul-7-ingilizce-t2": [
@@ -131,6 +196,71 @@
       ],
       "a": 0,
       "e": "Tabletle quiz yapmak sınıfta teknoloji kullanımıdır."
+    },
+    {
+      "o": "ENG.7.2.V1",
+      "d": 1,
+      "q": "Which digital tool helps you check the pronunciation of a new word?",
+      "s": [
+        "Online dictionary",
+        "Printer",
+        "USB cable",
+        "Keyboard"
+      ],
+      "a": 0,
+      "e": "Çevrim içi sözlükler (online dictionary) kelimelerin okunuşunu ve anlamını gösterir."
+    },
+    {
+      "o": "ENG.7.2.G1",
+      "d": 2,
+      "q": "Educational apps make learning ________ than reading plain lists.",
+      "s": [
+        "more interactive",
+        "interactive",
+        "most interactive",
+        "interactiver"
+      ],
+      "a": 0,
+      "e": "Çok heceli sıfatlarda karşılaştırma \"more + sıfat + than\" ile yapılır."
+    },
+    {
+      "o": "ENG.7.2.V1",
+      "d": 2,
+      "q": "To stay safe online, you should never share your ________ with strangers.",
+      "s": [
+        "password",
+        "favourite book",
+        "hobby",
+        "school subject"
+      ],
+      "a": 0,
+      "e": "Çevrim içi güvenlik için şifreler (password) yabancılarla asla paylaşılmamalıdır."
+    },
+    {
+      "o": "ENG.7.2.S4",
+      "d": 2,
+      "q": "A: How does a tablet help you in class?\nB: ________",
+      "s": [
+        "I can watch 3D science models and take notes.",
+        "I play football in the garden.",
+        "It is raining outside.",
+        "My sister is eight."
+      ],
+      "a": 0,
+      "e": "Tabletin derste nasıl yardımcı olduğu sorusuna eğitsel kullanım örneğiyle yanıt verilir."
+    },
+    {
+      "o": "ENG.7.2.R3",
+      "d": 3,
+      "q": "\"Online quizzes give instant feedback, so students immediately see their mistakes and learn faster.\"\n\nWhat is the advantage of online quizzes?",
+      "s": [
+        "They give instant feedback so students learn faster.",
+        "They take weeks to check.",
+        "They have no answers.",
+        "They turn off the internet."
+      ],
+      "a": 0,
+      "e": "Metinde çevrim içi testlerin anında geri bildirim vererek öğrenmeyi hızlandırdığı belirtiliyor."
     }
   ],
   "ortaokul-7-ingilizce-t3": [
@@ -198,6 +328,71 @@
       ],
       "a": 0,
       "e": "Metinde akıllı saatlerin kalp atışını ölçtüğü yazıyor."
+    },
+    {
+      "o": "ENG.7.3.V1",
+      "d": 1,
+      "q": "If your tooth hurts badly, you should see a ________.",
+      "s": [
+        "dentist",
+        "pilot",
+        "baker",
+        "artist"
+      ],
+      "a": 0,
+      "e": "Diş ağrısında diş hekimine (dentist) gidilmelidir."
+    },
+    {
+      "o": "ENG.7.3.G1",
+      "d": 2,
+      "q": "You have a bad cough. You ________ drink cold water.",
+      "s": [
+        "shouldn't",
+        "should",
+        "must",
+        "can"
+      ],
+      "a": 0,
+      "e": "Öksürük varken soğuk su içmemek gerekir: tavsiye olumsuzsa \"shouldn't\"."
+    },
+    {
+      "o": "ENG.7.3.V1",
+      "d": 2,
+      "q": "Spending too many hours on screens before sleep can cause ________.",
+      "s": [
+        "eye strain and poor sleep",
+        "stronger muscles",
+        "faster running",
+        "better eyesight"
+      ],
+      "a": 0,
+      "e": "Uyku öncesi uzun ekran süresi göz yorgunluğuna ve uyku kalitesinin düşmesine yol açar."
+    },
+    {
+      "o": "ENG.7.3.S4",
+      "d": 2,
+      "q": "A: What's the matter with you? You look pale.\nB: ________",
+      "s": [
+        "I have a terrible stomachache.",
+        "I am going to the park.",
+        "My favourite dish is soup.",
+        "It's Monday today."
+      ],
+      "a": 0,
+      "e": "\"What's the matter with you?\" sağlık durumunu sorar; \"Mide ağrım var\" uygun yanıttır."
+    },
+    {
+      "o": "ENG.7.3.R3",
+      "d": 3,
+      "q": "\"Regular exercise improves mood, strengthens the heart, and helps students concentrate better in class.\"\n\nWhich one is NOT mentioned as a benefit of exercise?",
+      "s": [
+        "Getting taller overnight",
+        "Improving mood",
+        "Strengthening the heart",
+        "Better concentration"
+      ],
+      "a": 0,
+      "e": "Metinde ruh hâlini iyileştirme, kalbi güçlendirme ve odaklanma geçiyor; bir gecede boy uzaması yok."
     }
   ],
   "ortaokul-7-ingilizce-t4": [
@@ -265,6 +460,71 @@
       ],
       "a": 0,
       "e": "Büyükanne ile kız kardeşin farklı alışkanlıkları kuşak farkını gösterir."
+    },
+    {
+      "o": "ENG.7.4.V1",
+      "d": 1,
+      "q": "Spending time together and talking openly helps solve family ________.",
+      "s": [
+        "conflicts",
+        "seasons",
+        "planets",
+        "tickets"
+      ],
+      "a": 0,
+      "e": "Açık iletişim aile içi anlaşmazlıkları (conflicts) çözmeye yardımcı olur."
+    },
+    {
+      "o": "ENG.7.4.G1",
+      "d": 2,
+      "q": "When my mother was a child, she ________ play outside every afternoon.",
+      "s": [
+        "used to",
+        "use to",
+        "using to",
+        "is used"
+      ],
+      "a": 0,
+      "e": "Geçmişteki alışkanlıkları anlatmak için \"used to + fiil\" kalıbı kullanılır."
+    },
+    {
+      "o": "ENG.7.4.V1",
+      "d": 2,
+      "q": "Doing chores like setting the table is a way of ________ at home.",
+      "s": [
+        "sharing responsibilities",
+        "watching TV",
+        "arguing",
+        "sleeping late"
+      ],
+      "a": 0,
+      "e": "Sofra kurmak gibi ev işlerine katılmak evde sorumluluk paylaşmaktır."
+    },
+    {
+      "o": "ENG.7.4.S4",
+      "d": 2,
+      "q": "A: I think teenagers and parents should listen to each other patiently.\nB: ________ Communication is the key.",
+      "s": [
+        "I totally agree with you.",
+        "I don't live here.",
+        "That's a nice jacket.",
+        "It costs fifty liras."
+      ],
+      "a": 0,
+      "e": "İkinci kişi \"İletişim anahtardır\" diyerek katıldığını gösteriyor: \"I totally agree with you.\""
+    },
+    {
+      "o": "ENG.7.4.R3",
+      "d": 3,
+      "q": "\"Unlike her grandmother who wrote letters, Elif sends instant messages to stay in touch with relatives.\"\n\nHow do Elif and her grandmother differ?",
+      "s": [
+        "Elif uses instant messages, while her grandmother wrote letters.",
+        "Both only send letters.",
+        "Neither talks to relatives.",
+        "Elif never uses a phone."
+      ],
+      "a": 0,
+      "e": "Metinde kuşak farkı olarak mektup yerine anlık mesajlaşma karşılaştırılıyor."
     }
   ],
   "ortaokul-7-ingilizce-t5": [
@@ -332,6 +592,71 @@
       ],
       "a": 0,
       "e": "Hastalara hizmet veren kamu kurumu hastanedir."
+    },
+    {
+      "o": "ENG.7.5.V1",
+      "d": 1,
+      "q": "Where do you go to report a stolen bag?",
+      "s": [
+        "Police station",
+        "Art gallery",
+        "Greengrocer",
+        "Florist"
+      ],
+      "a": 0,
+      "e": "Çalıntı eşya bildirimi polis karakoluna (police station) yapılır."
+    },
+    {
+      "o": "ENG.7.5.G1",
+      "d": 2,
+      "q": "Life in a small town is usually ________ than life in a metropolis.",
+      "s": [
+        "more peaceful",
+        "peaceful",
+        "most peaceful",
+        "peacefuller"
+      ],
+      "a": 0,
+      "e": "İki yeri karşılaştırırken çok heceli sıfatlarda \"more ... than\" kullanılır: more peaceful."
+    },
+    {
+      "o": "ENG.7.5.V1",
+      "d": 2,
+      "q": "The ________ collects rubbish and keeps city streets clean.",
+      "s": [
+        "municipality",
+        "cinema",
+        "museum",
+        "stadium"
+      ],
+      "a": 0,
+      "e": "Çöpleri toplamak ve sokakları temiz tutmak belediyenin (municipality) görevidir."
+    },
+    {
+      "o": "ENG.7.5.S4",
+      "d": 2,
+      "q": "A: Why did you move to a quieter neighbourhood?\nB: ________",
+      "s": [
+        "Because there was too much noise downtown.",
+        "Because I like mathematics.",
+        "I have two brothers.",
+        "It is quarter to four."
+      ],
+      "a": 0,
+      "e": "Daha sakin bir mahalleye taşınma nedenini açıklayan cümle \"şehir merkezinde çok gürültü vardı\" seçeneğidir."
+    },
+    {
+      "o": "ENG.7.5.R2",
+      "d": 3,
+      "q": "\"In our town, the public library offers free study rooms and computer access for all students.\"\n\nWhat does the public library offer?",
+      "s": [
+        "Free study rooms and computer access",
+        "Free bus tickets",
+        "Swimming lessons",
+        "Cinema snacks"
+      ],
+      "a": 0,
+      "e": "Metinde halk kütüphanesinin ücretsiz çalışma odaları ve bilgisayar erişimi sunduğu yazıyor."
     }
   ],
   "ortaokul-7-ingilizce-t6": [
@@ -399,6 +724,71 @@
       ],
       "a": 0,
       "e": "Metne göre Olimpiyatlar dört yılda bir yapılır."
+    },
+    {
+      "o": "ENG.7.6.V1",
+      "d": 1,
+      "q": "What is the capital city of Türkiye?",
+      "s": [
+        "Ankara",
+        "İstanbul",
+        "İzmir",
+        "Antalya"
+      ],
+      "a": 0,
+      "e": "Türkiye'nin başkenti Ankara'dır."
+    },
+    {
+      "o": "ENG.7.6.V1",
+      "d": 2,
+      "q": "Which famous landmark is located in Rome, Italy?",
+      "s": [
+        "The Colosseum",
+        "Big Ben",
+        "The Taj Mahal",
+        "Statue of Liberty"
+      ],
+      "a": 0,
+      "e": "Kolezyum (The Colosseum) İtalya'nın başkenti Roma'dadır."
+    },
+    {
+      "o": "ENG.7.6.G1",
+      "d": 2,
+      "q": "Have you ever ________ to Cappadocia?",
+      "s": [
+        "been",
+        "go",
+        "went",
+        "going"
+      ],
+      "a": 0,
+      "e": "Deneyim soran Present Perfect kalıbında \"Have you ever been to...?\" kullanılır."
+    },
+    {
+      "o": "ENG.7.6.S4",
+      "d": 2,
+      "q": "A: Which international sports event would you like to watch live?\nB: ________",
+      "s": [
+        "I'd love to watch the Olympic Games.",
+        "I live in Bursa.",
+        "My sister is a doctor.",
+        "Yes, it was sunny."
+      ],
+      "a": 0,
+      "e": "Canlı izlemek istediği uluslararası spor etkinliği sorusuna \"Olimpiyat Oyunları\" uygun yanıttır."
+    },
+    {
+      "o": "ENG.7.6.R3",
+      "d": 3,
+      "q": "\"Göbeklitepe in Şanlıurfa is one of the oldest historical sites in the world. Thousands of tourists visit it every year.\"\n\nWhy is Göbeklitepe famous?",
+      "s": [
+        "It is one of the oldest historical sites in the world.",
+        "It is a modern shopping mall.",
+        "It is an island in Japan.",
+        "It is a ski resort."
+      ],
+      "a": 0,
+      "e": "Metinde Göbeklitepe'nin dünyanın en eski tarihî alanlarından biri olduğu belirtiliyor."
     }
   ],
   "ortaokul-7-ingilizce-t7": [
@@ -466,6 +856,71 @@
       ],
       "a": 0,
       "e": "Su tasarrufu ve ağaç dikmek doğayı korumaya yöneliktir."
+    },
+    {
+      "o": "ENG.7.7.V1",
+      "d": 1,
+      "q": "When a species completely disappears from Earth, it becomes ________.",
+      "s": [
+        "extinct",
+        "popular",
+        "safe",
+        "noisy"
+      ],
+      "a": 0,
+      "e": "Bir tür tamamen yok olduğunda nesli tükenmiş (extinct) olur."
+    },
+    {
+      "o": "ENG.7.7.G1",
+      "d": 2,
+      "q": "We ________ protect wildlife habitats if we want a balanced ecosystem.",
+      "s": [
+        "must",
+        "mustn't",
+        "didn't",
+        "aren't"
+      ],
+      "a": 0,
+      "e": "Dengeli bir ekosistem için yaban hayatı alanlarını korumalıyız: \"must\"."
+    },
+    {
+      "o": "ENG.7.7.V1",
+      "d": 2,
+      "q": "Solar and wind power are examples of ________ energy.",
+      "s": [
+        "renewable",
+        "harmful",
+        "polluting",
+        "extinct"
+      ],
+      "a": 0,
+      "e": "Güneş ve rüzgâr enerjisi yenilenebilir (renewable) enerji kaynaklarıdır."
+    },
+    {
+      "o": "ENG.7.7.S4",
+      "d": 2,
+      "q": "A: Why are rainforests so important for our planet?\nB: ________",
+      "s": [
+        "Because they produce oxygen and host millions of species.",
+        "Because they are made of plastic.",
+        "Because nobody lives on Earth.",
+        "Because they cause traffic."
+      ],
+      "a": 0,
+      "e": "Yağmur ormanları oksijen üretir ve milyonlarca canlı türüne ev sahipliği yapar."
+    },
+    {
+      "o": "ENG.7.7.R3",
+      "d": 3,
+      "q": "\"Volunteers cleaned up the coastline last Sunday and collected over 200 kilos of plastic waste.\"\n\nWhat did the volunteers do?",
+      "s": [
+        "They cleaned the coastline and collected plastic waste.",
+        "They built a factory.",
+        "They cut down trees.",
+        "They went shopping."
+      ],
+      "a": 0,
+      "e": "Gönüllüler sahili temizleyip 200 kilodan fazla plastik atık toplamışlardır."
     }
   ],
   "ortaokul-7-ingilizce-t8": [
@@ -533,6 +988,71 @@
       ],
       "a": 0,
       "e": "B bilim insanlarının çalıştığını söylüyor; olasılık bildiren \"Maybe they will\" uygundur."
+    },
+    {
+      "o": "ENG.7.8.V1",
+      "d": 1,
+      "q": "A spacecraft that orbits a planet to send signals is a ________.",
+      "s": [
+        "satellite",
+        "submarine",
+        "train",
+        "bridge"
+      ],
+      "a": 0,
+      "e": "Gezegen yörüngesinde dönüp sinyal gönderen uzay aracı uydudur (satellite)."
+    },
+    {
+      "o": "ENG.7.8.G1",
+      "d": 2,
+      "q": "Scientists predict that space tourism ________ become cheaper in the next 30 years.",
+      "s": [
+        "will",
+        "was",
+        "did",
+        "has"
+      ],
+      "a": 0,
+      "e": "Geleceğe yönelik bilimsel öngörülerde (\"predict that... in the next 30 years\") \"will\" kullanılır."
+    },
+    {
+      "o": "ENG.7.8.V1",
+      "d": 2,
+      "q": "Which invention allows robots to learn and make smart decisions?",
+      "s": [
+        "Artificial intelligence",
+        "Paper map",
+        "Wooden wheel",
+        "Candle"
+      ],
+      "a": 0,
+      "e": "Robotların öğrenmesini ve karar vermesini sağlayan teknoloji yapay zekâdır (artificial intelligence)."
+    },
+    {
+      "o": "ENG.7.8.S4",
+      "d": 2,
+      "q": "A: Do you think astronauts will build a research base on Mars?\nB: ________",
+      "s": [
+        "Yes, I think they definitely will.",
+        "No, I went there yesterday.",
+        "Mars is a school subject.",
+        "I am reading a book now."
+      ],
+      "a": 0,
+      "e": "Gelecek tahmini sorusuna \"will\" içeren bir ifadeyle yanıt verilir."
+    },
+    {
+      "o": "ENG.7.8.R3",
+      "d": 3,
+      "q": "\"In smart cities of the future, self-driving electric buses will reduce traffic accidents and air pollution.\"\n\nWhat will self-driving electric buses reduce?",
+      "s": [
+        "Traffic accidents and air pollution",
+        "Green parks and trees",
+        "Clean water",
+        "Solar panels"
+      ],
+      "a": 0,
+      "e": "Metinde otonom elektrikli otobüslerin trafik kazalarını ve hava kirliliğini azaltacağı belirtiliyor."
     }
   ]
 }
