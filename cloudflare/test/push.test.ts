@@ -1,6 +1,6 @@
 // Bildirimler: hedefleme, öğrenci başına tek "yeni soru" mesajı, ölü anahtar silme, sahiplenme.
 import { processPendingPush } from '../src/push';
-import { announcementMatches, poolMessage, poolUpdateMatches, safeLink } from '../src/pushLogic';
+import { announcementMatches, fcmMessage, poolMessage, poolUpdateMatches, safeLink } from '../src/pushLogic';
 import { generateKeyPairSync } from 'node:crypto';
 import assert from 'node:assert';
 
@@ -110,5 +110,14 @@ assert.equal(docs['poolUpdates/p3'].fields.pushStatus, undefined);
 const before = sent.length;
 assert.equal((await processPendingPush(env)).sent, 0);
 assert.equal(sent.length, before);
+
+// Mobil uygulama anahtarı: notification + android bloğu; tarayıcı: yalnız data.
+const msgX = { title: 'T', body: 'B', link: '/deneme', tag: 'x' };
+const mob = fcmMessage({ token: 'm', userAgent: 'OdivonMobile android' }, msgX);
+assert.deepEqual(mob.notification, { title: 'T', body: 'B' });
+assert.equal((mob.android as { priority: string }).priority, 'high');
+const web = fcmMessage({ token: 'w', userAgent: 'Mozilla/5.0' }, msgX);
+assert.equal(web.notification, undefined);
+assert.deepEqual(web.data, { title: 'T', body: 'B', link: '/deneme', tag: 'x' });
 
 console.log('push tests ok');

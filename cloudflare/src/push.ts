@@ -17,6 +17,7 @@ import { googleAccessToken } from './google';
 import {
   announcementMatches,
   announcementMessage,
+  fcmMessage,
   isDeadToken,
   poolMessage,
   poolUpdateMatches,
@@ -46,7 +47,7 @@ async function loadTokens(db: Firestore): Promise<TokenLite[]> {
     const page = await db.query('fcmTokens', {
       allDescendants: true,
       limit: TOKEN_PAGE,
-      select: ['token', 'role', 'gradeLevel', 'grade'],
+      select: ['token', 'role', 'gradeLevel', 'grade', 'userAgent'],
       startAfter: after,
     });
     for (const d of page) {
@@ -57,6 +58,7 @@ async function loadTokens(db: Firestore): Promise<TokenLite[]> {
           role: d.data['role'],
           gradeLevel: d.data['gradeLevel'],
           grade: typeof d.data['grade'] === 'number' ? d.data['grade'] : null,
+          userAgent: typeof d.data['userAgent'] === 'string' ? d.data['userAgent'] : undefined,
         });
       }
     }
@@ -67,19 +69,12 @@ async function loadTokens(db: Firestore): Promise<TokenLite[]> {
 
 type SendResult = 'ok' | 'dead' | 'error';
 
-async function sendOne(env: Env, accessToken: string, token: string, msg: PushMessage): Promise<SendResult> {
+async function sendOne(env: Env, accessToken: string, token: TokenLite, msg: PushMessage): Promise<SendResult> {
   try {
     const res = await fetch(`https://fcm.googleapis.com/v1/projects/${env.FIREBASE_PROJECT_ID}/messages:send`, {
       method: 'POST',
       headers: { Authorization: `Bearer ${accessToken}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        message: {
-          token,
-          // Yalnız data: firebase-messaging-sw.js bildirimi kendisi gösterir (tıklayınca siteye döner).
-          data: { title: msg.title, body: msg.body, link: msg.link, tag: msg.tag },
-          webpush: { headers: { TTL: '172800', Urgency: 'high' } },
-        },
-      }),
+      body: JSON.stringify({ message: fcmMessage(token, msg) }),
     });
     if (res.ok) return 'ok';
     const text = await res.text();
@@ -101,7 +96,7 @@ async function sendAll(env: Env, jobs: { token: TokenLite; msg: PushMessage }[])
   const worker = async () => {
     while (next < jobs.length) {
       const i = next++;
-      results[i] = await sendOne(env, accessToken, jobs[i].token.token, jobs[i].msg);
+      results[i] = await sendOne(env, accessToken, jobs[i].token, jobs[i].msg);
     }
   };
   await Promise.all(Array.from({ length: Math.min(PARALLEL, jobs.length) }, worker));
@@ -212,7 +207,14 @@ export async function pushToUser(env: Env, uid: string, msg: PushMessage): Promi
   const docs = await db.find({ parent: `users/${uid}`, collection: 'fcmTokens', limit: 10 });
   const tokens: TokenLite[] = docs
     .filter((d) => typeof d.data['token'] === 'string' && d.data['token'])
-    .map((d) => ({ path: d.path, token: d.data['token'], role: d.data['role'], gradeLevel: d.data['gradeLevel'], grade: null }));
+    .map((d) => ({
+      path: d.path,
+      token: d.data['token'],
+      role: d.data['role'],
+      gradeLevel: d.data['gradeLevel'],
+      grade: null,
+      userAgent: typeof d.data['userAgent'] === 'string' ? d.data['userAgent'] : undefined,
+    }));
   if (!tokens.length) return 0;
   const results = await sendAll(env, tokens.map((token) => ({ token, msg })));
   const dead = tokens.filter((_, i) => results[i] === 'dead');

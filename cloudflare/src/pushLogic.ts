@@ -18,6 +18,8 @@ export interface TokenLite {
   role?: string;
   gradeLevel?: string;
   grade?: number | null;
+  /** Mobil uygulama "OdivonMobile android" yazar; tarayıcılar navigator.userAgent. */
+  userAgent?: string;
 }
 
 export interface AnnouncementLite {
@@ -117,4 +119,28 @@ export function poolMessage(updates: PoolUpdateLite[]): PushMessage | null {
 export function isDeadToken(status: number, body: string): boolean {
   if (status === 404) return true;
   return /UNREGISTERED|registration-token-not-registered|INVALID_ARGUMENT.*token|SENDER_ID_MISMATCH/i.test(body);
+}
+
+/** Anahtar mobil uygulamaya mı ait? (React Native uygulaması userAgent'ı "OdivonMobile ..." yazar.) */
+export function isMobileToken(t: Pick<TokenLite, 'userAgent'>): boolean {
+  return typeof t.userAgent === 'string' && t.userAgent.startsWith('OdivonMobile');
+}
+
+/**
+ * FCM HTTP v1 mesaj gövdesi. Tarayıcıya yalnız data gider (firebase-messaging-sw.js
+ * bildirimi kendisi gösterir). Mobil uygulama kapalıyken data-only mesajı göstermez;
+ * ona notification bloğu da eklenir, Android sistem bildirimi olarak gösterir.
+ */
+export function fcmMessage(t: Pick<TokenLite, 'token' | 'userAgent'>, msg: PushMessage): Record<string, unknown> {
+  const data = { title: msg.title, body: msg.body, link: msg.link, tag: msg.tag };
+  if (isMobileToken(t)) {
+    return {
+      token: t.token,
+      data,
+      notification: { title: msg.title, body: msg.body },
+      android: { priority: 'high', ttl: '172800s', notification: { channel_id: 'default', tag: msg.tag } },
+      apns: { payload: { aps: { sound: 'default' } } },
+    };
+  }
+  return { token: t.token, data, webpush: { headers: { TTL: '172800', Urgency: 'high' } } };
 }
