@@ -259,6 +259,227 @@
       ],
       "a": 0,
       "e": "Payda eşleniği (√5 + 2) ile çarpılırsa (√5 + 2) / (5 − 4) − √5 = √5 + 2 − √5 = 2 bulunur."
+    },
+    {
+      "o": "MAT.9.1.1",
+      "d": 2,
+      "q": "3⁴ · 9⁻¹ / 3² işleminin sonucu kaçtır?",
+      "s": [
+        "1",
+        "3",
+        "9",
+        "1/3"
+      ],
+      "a": 0,
+      "e": "9⁻¹ = 3⁻² olduğundan 3⁴ · 3⁻² / 3² = 3^(4−2−2) = 3⁰ = 1 bulunur."
+    },
+    {
+      "o": "MAT.9.1.1",
+      "d": 2,
+      "q": "2ˣ = 5 olduğuna göre 8ˣ değeri kaçtır?",
+      "s": [
+        "125",
+        "15",
+        "25",
+        "625"
+      ],
+      "a": 0,
+      "e": "8ˣ = (2³)ˣ = (2ˣ)³ = 5³ = 125 olur."
+    },
+    {
+      "o": "MAT.9.1.1",
+      "d": 3,
+      "q": "4ˣ⁺¹ = 8ˣ⁻¹ denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "5",
+        "3",
+        "4",
+        "6"
+      ],
+      "a": 0,
+      "e": "2^(2x+2) = 2^(3x−3) eşitliğinden 2x + 2 = 3x − 3 ve x = 5 bulunur."
+    },
+    {
+      "o": "MAT.9.1.1",
+      "d": 3,
+      "q": "(−2)⁴ + (−3)³ − (−1)⁵ işleminin sonucu kaçtır?",
+      "s": [
+        "−10",
+        "−12",
+        "10",
+        "44"
+      ],
+      "a": 0,
+      "e": "(−2)⁴ = 16, (−3)³ = −27 ve (−1)⁵ = −1 olduğundan 16 − 27 − (−1) = −10 olur."
+    },
+    {
+      "o": "MAT.9.1.1",
+      "d": 2,
+      "q": "5⁻² + 5⁻¹ işleminin sonucu hangisidir?",
+      "s": [
+        "6/25",
+        "1/30",
+        "2/25",
+        "3/25"
+      ],
+      "a": 0,
+      "e": "5⁻² = 1/25 ve 5⁻¹ = 1/5 = 5/25 olduğundan toplam 6/25 bulunur."
+    },
+    {
+      "o": "MAT.9.1.2",
+      "d": 2,
+      "q": "√50 − √18 + √8 işleminin sonucu kaçtır?",
+      "s": [
+        "4√2",
+        "2√2",
+        "6√2",
+        "3√2"
+      ],
+      "a": 0,
+      "e": "√50 = 5√2, √18 = 3√2 ve √8 = 2√2 olduğundan 5√2 − 3√2 + 2√2 = 4√2 olur."
+    },
+    {
+      "o": "MAT.9.1.2",
+      "d": 3,
+      "q": "12 / √3 ifadesinin paydası rasyonel yapıldığında sonucu kaç olur?",
+      "s": [
+        "4√3",
+        "3√3",
+        "6√3",
+        "2√3"
+      ],
+      "a": 0,
+      "e": "Pay ve payda √3 ile çarpılırsa 12√3 / 3 = 4√3 elde edilir."
+    },
+    {
+      "o": "MAT.9.1.2",
+      "d": 3,
+      "q": "(√5 + √2)(√5 − √2) çarpımının sonucu kaçtır?",
+      "s": [
+        "3",
+        "7",
+        "√3",
+        "10"
+      ],
+      "a": 0,
+      "e": "İki kare farkından (√5)² − (√2)² = 5 − 2 = 3 bulunur."
+    },
+    {
+      "o": "MAT.9.1.2",
+      "d": 4,
+      "q": "√(7 + 2√10) ifadesinin eşiti hangisidir?",
+      "s": [
+        "√5 + √2",
+        "√7 + √3",
+        "√5 − √2",
+        "√10 + 1"
+      ],
+      "a": 0,
+      "e": "5 + 2 = 7 ve 5 · 2 = 10 olduğundan √(7 + 2√10) = √5 + √2 olur."
+    },
+    {
+      "o": "MAT.9.1.2",
+      "d": 3,
+      "q": "∛(−64) + √49 işleminin sonucu kaçtır?",
+      "s": [
+        "3",
+        "11",
+        "−1",
+        "5"
+      ],
+      "a": 0,
+      "e": "∛(−64) = −4 ve √49 = 7 olduğundan −4 + 7 = 3 bulunur."
+    },
+    {
+      "o": "MAT.9.1.3",
+      "d": 2,
+      "q": "Aşağıdaki sayılardan hangisi irrasyonel bir sayıdır?",
+      "s": [
+        "√15",
+        "√36",
+        "0,25",
+        "−7/3"
+      ],
+      "a": 0,
+      "e": "15 tam kare olmadığından √15 iki tam sayının oranı şeklinde yazılamaz; irrasyoneldir."
+    },
+    {
+      "o": "MAT.9.1.3",
+      "d": 2,
+      "q": "A = (−2, 5] ve B = [1, 8) aralıkları için A ∩ B aralığı hangisidir?",
+      "s": [
+        "[1, 5]",
+        "(1, 5)",
+        "[−2, 8)",
+        "(1, 5]"
+      ],
+      "a": 0,
+      "e": "Her iki aralığa ortak elemanlar 1 dahil 5 dahil olmak üzere [1, 5] aralığıdır."
+    },
+    {
+      "o": "MAT.9.1.3",
+      "d": 3,
+      "q": "A = [−3, 4) ve B = [1, 6] ise A \\ B fark aralığı hangisidir?",
+      "s": [
+        "[−3, 1)",
+        "[−3, 1]",
+        "(4, 6]",
+        "(−3, 1)"
+      ],
+      "a": 0,
+      "e": "A aralığında olup B aralığında olmayan sayılar −3 dahil, 1 hariç [−3, 1) aralığındadır."
+    },
+    {
+      "o": "MAT.9.1.4",
+      "d": 3,
+      "q": "x ve y gerçek sayıları için −2 < x < 5 ve 1 < y < 4 ise x + y toplamının en büyük tam sayı değeri kaçtır?",
+      "s": [
+        "8",
+        "9",
+        "7",
+        "10"
+      ],
+      "a": 0,
+      "e": "Taraf tarafa toplandığında −1 < x + y < 9 elde edilir; en büyük tam sayı 8 olur."
+    },
+    {
+      "o": "MAT.9.1.4",
+      "d": 4,
+      "q": "−3 ≤ x < 4 olduğuna göre x² ifadesinin alabileceği en küçük ve en büyük tam sayı değerleri toplamı kaçtır?",
+      "s": [
+        "15",
+        "16",
+        "25",
+        "7"
+      ],
+      "a": 0,
+      "e": "0 aralıkta olduğundan en küçük değer 0, x < 4 olduğundan x² < 16 ve en büyük tam sayı 15 olur; 0 + 15 = 15."
+    },
+    {
+      "o": "MAT.9.1.1",
+      "d": 4,
+      "q": "3ˣ = a ve 2ˣ = b ise 12ˣ ifadesinin a ve b türünden eşiti nedir?",
+      "s": [
+        "a · b²",
+        "a² · b",
+        "a · b",
+        "2a · b"
+      ],
+      "a": 0,
+      "e": "12ˣ = (3 · 2²)ˣ = 3ˣ · (2ˣ)² = a · b² bulunur."
+    },
+    {
+      "o": "MAT.9.1.2",
+      "d": 3,
+      "q": "4 / (√5 − 1) kesrinin paydası rasyonel yapıldığında eşiti hangisidir?",
+      "s": [
+        "√5 + 1",
+        "√5 − 1",
+        "2√5 + 2",
+        "4√5 + 4"
+      ],
+      "a": 0,
+      "e": "Pay ve payda (√5 + 1) ile çarpılır: 4(√5 + 1) / (5 − 1) = √5 + 1 olur."
     }
   ],
   "lise-9-matematik-t2": [
@@ -521,6 +742,227 @@
       ],
       "a": 0,
       "e": "Mutlak değer en az 0 (x = 3 iken) olabileceğinden fonksiyonun en küçük değeri 0 + 2 = 2'dir."
+    },
+    {
+      "o": "MAT.9.2.1",
+      "d": 2,
+      "q": "f(x) = 4x − 5 fonksiyonu için f(3) değeri kaçtır?",
+      "s": [
+        "7",
+        "12",
+        "−7",
+        "17"
+      ],
+      "a": 0,
+      "e": "x yerine 3 yazılırsa f(3) = 4(3) − 5 = 12 − 5 = 7 bulunur."
+    },
+    {
+      "o": "MAT.9.2.1",
+      "d": 2,
+      "q": "f(x) = −2x + 8 doğrusal fonksiyonunun x eksenini kestiği noktanın apsisi kaçtır?",
+      "s": [
+        "4",
+        "−4",
+        "8",
+        "2"
+      ],
+      "a": 0,
+      "e": "f(x) = 0 için −2x + 8 = 0 ve x = 4 elde edilir."
+    },
+    {
+      "o": "MAT.9.2.1",
+      "d": 3,
+      "q": "f(x) = (m − 2)x + 6 fonksiyonu sabit fonksiyon ise f(10) kaçtır?",
+      "s": [
+        "6",
+        "2",
+        "10",
+        "0"
+      ],
+      "a": 0,
+      "e": "Sabit fonksiyonda x katsayısı 0 olacağından m = 2 ve f(x) = 6 olur; f(10) = 6."
+    },
+    {
+      "o": "MAT.9.2.1",
+      "d": 3,
+      "q": "Grafiği (1, 5) ve (3, 11) noktalarından geçen doğrusal fonksiyon hangisidir?",
+      "s": [
+        "f(x) = 3x + 2",
+        "f(x) = 2x + 3",
+        "f(x) = 3x − 2",
+        "f(x) = 4x + 1"
+      ],
+      "a": 0,
+      "e": "Eğim m = (11 − 5)/(3 − 1) = 3; y − 5 = 3(x − 1) eşitliğinden f(x) = 3x + 2 bulunur."
+    },
+    {
+      "o": "MAT.9.2.1",
+      "d": 2,
+      "q": "f(x) = 5x − 3 fonksiyonunun y eksenini kestiği nokta hangisidir?",
+      "s": [
+        "(0, −3)",
+        "(−3, 0)",
+        "(0, 5)",
+        "(3/5, 0)"
+      ],
+      "a": 0,
+      "e": "y ekseni için x = 0 yazılır: f(0) = −3 olduğundan nokta (0, −3) olur."
+    },
+    {
+      "o": "MAT.9.2.2",
+      "d": 2,
+      "q": "|x − 5| = 3 denkleminin kökleri toplamı kaçtır?",
+      "s": [
+        "10",
+        "8",
+        "2",
+        "6"
+      ],
+      "a": 0,
+      "e": "x − 5 = 3 ⇒ x = 8 veya x − 5 = −3 ⇒ x = 2; kökler toplamı 8 + 2 = 10 bulunur."
+    },
+    {
+      "o": "MAT.9.2.2",
+      "d": 3,
+      "q": "|3x + 6| = 0 denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "−2",
+        "2",
+        "0",
+        "−6"
+      ],
+      "a": 0,
+      "e": "Mutlak değer yalnızca içi sıfırken sıfır olur: 3x + 6 = 0 ⇒ x = −2."
+    },
+    {
+      "o": "MAT.9.2.2",
+      "d": 3,
+      "q": "|2x − 1| = −4 denkleminin gerçek sayılardaki çözüm kümesi nedir?",
+      "s": [
+        "Boş küme",
+        "{−3/2, 5/2}",
+        "{−4, 4}",
+        "{0}"
+      ],
+      "a": 0,
+      "e": "Mutlak değer hiçbir zaman negatif olamayacağından çözüm kümesi boş kümedir."
+    },
+    {
+      "o": "MAT.9.2.2",
+      "d": 3,
+      "q": "|x − 4| ≤ 2 eşitsizliğini sağlayan kaç farklı tam sayı vardır?",
+      "s": [
+        "5",
+        "4",
+        "3",
+        "6"
+      ],
+      "a": 0,
+      "e": "−2 ≤ x − 4 ≤ 2 ⇒ 2 ≤ x ≤ 6 olur; 2, 3, 4, 5, 6 olmak üzere 5 tam sayı vardır."
+    },
+    {
+      "o": "MAT.9.2.2",
+      "d": 4,
+      "q": "|2x + 3| < 7 eşitsizliğinin çözüm aralığı hangisidir?",
+      "s": [
+        "(−5, 2)",
+        "(−2, 5)",
+        "[−5, 2]",
+        "(−7, 7)"
+      ],
+      "a": 0,
+      "e": "−7 < 2x + 3 < 7 ⇒ −10 < 2x < 4 ⇒ −5 < x < 2 bulunur."
+    },
+    {
+      "o": "MAT.9.2.2",
+      "d": 4,
+      "q": "|x − 2| > 5 eşitsizliğini sağlamayan tam sayıların sayısı kaçtır?",
+      "s": [
+        "11",
+        "9",
+        "10",
+        "12"
+      ],
+      "a": 0,
+      "e": "Sağlamayanlar |x − 2| ≤ 5 yani −3 ≤ x ≤ 7 aralığındadır; 7 − (−3) + 1 = 11 tam sayı vardır."
+    },
+    {
+      "o": "MAT.9.2.3",
+      "d": 2,
+      "q": "3x − 7 > 2x + 1 eşitsizliğini sağlayan en küçük tam sayı kaçtır?",
+      "s": [
+        "9",
+        "8",
+        "7",
+        "10"
+      ],
+      "a": 0,
+      "e": "x > 8 olduğundan en küçük tam sayı 9 bulunur."
+    },
+    {
+      "o": "MAT.9.2.3",
+      "d": 3,
+      "q": "Bir taksinin açılış ücreti 30 TL, her kilometre ücreti 15 TL ise 12 km giden yolcu kaç TL öder?",
+      "s": [
+        "210",
+        "180",
+        "195",
+        "225"
+      ],
+      "a": 0,
+      "e": "Ücret fonksiyonu f(x) = 30 + 15x olup f(12) = 30 + 180 = 210 TL olur."
+    },
+    {
+      "o": "MAT.9.2.3",
+      "d": 3,
+      "q": "f(x) = ax + b fonksiyonu f(0) = 4 ve f(2) = 10 koşullarını sağlıyorsa f(5) kaçtır?",
+      "s": [
+        "19",
+        "16",
+        "22",
+        "15"
+      ],
+      "a": 0,
+      "e": "b = 4, 2a + 4 = 10 ⇒ a = 3 olduğundan f(5) = 3(5) + 4 = 19 bulunur."
+    },
+    {
+      "o": "MAT.9.2.1",
+      "d": 3,
+      "q": "f(x) = (2k − 6)x + 1 fonksiyonu artan bir doğrusal fonksiyon ise k için hangisi doğrudur?",
+      "s": [
+        "k > 3",
+        "k < 3",
+        "k = 3",
+        "k ≤ 3"
+      ],
+      "a": 0,
+      "e": "Doğrusal fonksiyonun artan olması için eğimi pozitif olmalıdır: 2k − 6 > 0 ⇒ k > 3."
+    },
+    {
+      "o": "MAT.9.2.2",
+      "d": 4,
+      "q": "|x − 3| = |x + 5| denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "−1",
+        "1",
+        "−4",
+        "4"
+      ],
+      "a": 0,
+      "e": "x − 3 = −(x + 5) ⇒ 2x = −2 ⇒ x = −1 bulunur (x − 3 = x + 5 çelişkilidir)."
+    },
+    {
+      "o": "MAT.9.2.3",
+      "d": 4,
+      "q": "f(x) = |x − 4| fonksiyonunun grafiği x eksenine hangi noktada temas eder?",
+      "s": [
+        "(4, 0)",
+        "(0, 4)",
+        "(−4, 0)",
+        "(0, −4)"
+      ],
+      "a": 0,
+      "e": "|x − 4| = 0 ⇒ x = 4 olduğundan grafiğin kırılma ve x eksenine değme noktası (4, 0) olur."
     }
   ],
   "lise-9-matematik-t3": [
@@ -783,6 +1225,227 @@
       ],
       "a": 0,
       "e": "Muhteşem üçlü kuralına göre hipotenüse ait kenarortay hipotenüsün yarısıysa tepe açısı 90°'dir."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 1,
+      "q": "Bir üçgenin dış açılarının ölçüleri toplamı kaç derecedir?",
+      "s": [
+        "360°",
+        "180°",
+        "270°",
+        "540°"
+      ],
+      "a": 0,
+      "e": "Tüm dışbükey çokgenlerde olduğu gibi üçgende de dış açılar toplamı 360° dir."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 2,
+      "q": "İç açıları 2, 3 ve 4 ile orantılı olan bir üçgenin en büyük iç açısı kaç derecedir?",
+      "s": [
+        "80°",
+        "60°",
+        "90°",
+        "100°"
+      ],
+      "a": 0,
+      "e": "2k + 3k + 4k = 180° ⇒ 9k = 180° ⇒ k = 20°; en büyük açı 4k = 80° bulunur."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 2,
+      "q": "Tepe açısı 40° olan bir ikizkenar üçgenin taban açılarından biri kaç derecedir?",
+      "s": [
+        "70°",
+        "50°",
+        "80°",
+        "65°"
+      ],
+      "a": 0,
+      "e": "(180° − 40°) / 2 = 70° bulunur."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 2,
+      "q": "Taban açılarından biri 55° olan ikizkenar üçgenin tepe açısı kaç derecedir?",
+      "s": [
+        "70°",
+        "55°",
+        "65°",
+        "80°"
+      ],
+      "a": 0,
+      "e": "İki taban açısı toplamı 110° olduğundan tepe açısı 180° − 110° = 70° olur."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 2,
+      "q": "Bir üçgende iki iç açının ölçüsü 35° ve 65° ise üçüncü açıya komşu dış açı kaç derecedir?",
+      "s": [
+        "100°",
+        "80°",
+        "110°",
+        "90°"
+      ],
+      "a": 0,
+      "e": "Bir dış açı kendisine komşu olmayan iki iç açının toplamına eşittir: 35° + 65° = 100°."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 3,
+      "q": "Kenarları 5 cm ve 11 cm olan bir üçgenin üçüncü kenarının alabileceği en küçük tam sayı değeri kaçtır?",
+      "s": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ],
+      "a": 0,
+      "e": "Üçgen eşitsizliğinden 11 − 5 < c < 11 + 5 ⇒ 6 < c < 16; en küçük tam sayı 7 dir."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 3,
+      "q": "Kenarları 6 cm ve 10 cm olan bir üçgenin üçüncü kenarının alabileceği en büyük tam sayı değeri kaçtır?",
+      "s": [
+        "15",
+        "16",
+        "14",
+        "17"
+      ],
+      "a": 0,
+      "e": "10 − 6 < c < 10 + 6 ⇒ 4 < c < 16 olduğundan en büyük tam sayı 15 olur."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 3,
+      "q": "ABC üçgeninde m(A) = 70°, m(B) = 50° ise kenarların uzunluk sıralaması nasıldır?",
+      "s": [
+        "a > c > b",
+        "a > b > c",
+        "c > a > b",
+        "b > a > c"
+      ],
+      "a": 0,
+      "e": "m(C) = 60° dir. Büyük açı karşısında uzun kenar bulunur: 70° > 60° > 50° ⇒ a > c > b."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 3,
+      "q": "Bir eşkenar üçgenin bir dış açısının ölçüsü kaç derecedir?",
+      "s": [
+        "120°",
+        "60°",
+        "90°",
+        "150°"
+      ],
+      "a": 0,
+      "e": "Eşkenar üçgende her iç açı 60° olduğundan bir dış açı 180° − 60° = 120° dir."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 3,
+      "q": "Bir ABC üçgeninde B ve C köşelerinin iç açıortayları I noktasında kesişiyor. m(A) = 80° ise m(BIC) kaç derecedir?",
+      "s": [
+        "130°",
+        "100°",
+        "140°",
+        "120°"
+      ],
+      "a": 0,
+      "e": "İç açıortaylar arası açı 90° + m(A)/2 = 90° + 40° = 130° bulunur."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 4,
+      "q": "Bir ABC üçgeninde B ve C köşelerinin dış açıortayları D noktasında kesişiyor. m(A) = 60° ise m(BDC) kaç derecedir?",
+      "s": [
+        "60°",
+        "120°",
+        "30°",
+        "75°"
+      ],
+      "a": 0,
+      "e": "Dış açıortaylar arası açı 90° − m(A)/2 = 90° − 30° = 60° olur."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 3,
+      "q": "Kenar uzunlukları tam sayı ve çevresi 11 cm olan ikizkenar olmayan bir üçgenin kenarları hangisi olabilir?",
+      "s": [
+        "2, 4, 5",
+        "1, 4, 6",
+        "2, 3, 6",
+        "1, 5, 5"
+      ],
+      "a": 0,
+      "e": "2 + 4 > 5 eşitsizliğini sağlayan ve üç kenarı farklı tek seçenek 2, 4, 5 tir."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 4,
+      "q": "ABC üçgeninde m(A) > 90°, b = 6 ve c = 8 ise a kenarının alabileceği en küçük tam sayı değeri kaçtır?",
+      "s": [
+        "11",
+        "10",
+        "9",
+        "12"
+      ],
+      "a": 0,
+      "e": "Geniş açılı üçgende a² > 6² + 8² = 100 ⇒ a > 10 olduğundan en küçük tam sayı 11 dir."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 3,
+      "q": "Bir dik üçgende hipotenüse ait kenarortay uzunluğu 7 cm ise hipotenüs kaç cm dir?",
+      "s": [
+        "14",
+        "7",
+        "21",
+        "10"
+      ],
+      "a": 0,
+      "e": "Muhteşem üçlü özelliğine göre hipotenüse ait kenarortay hipotenüsün yarısıdır: 2 · 7 = 14 cm."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 2,
+      "q": "İki dış açısı 115° ve 135° olan üçgenin üçüncü dış açısı kaç derecedir?",
+      "s": [
+        "110°",
+        "120°",
+        "100°",
+        "70°"
+      ],
+      "a": 0,
+      "e": "Dış açılar toplamı 360° olduğundan 360° − (115° + 135°) = 110° bulunur."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 3,
+      "q": "Kenarları 4 cm ve 9 cm olan üçgenin çevresinin alabileceği en küçük tam sayı değeri kaçtır?",
+      "s": [
+        "19",
+        "18",
+        "20",
+        "17"
+      ],
+      "a": 0,
+      "e": "Üçüncü kenar c > 9 − 4 = 5 olduğundan en az 6 olur; en küçük çevre 4 + 9 + 6 = 19 cm."
+    },
+    {
+      "o": "MAT.9.3.1",
+      "d": 4,
+      "q": "ABC üçgeninde m(B) = 2x, m(C) = 3x ve A köşesindeki dış açı 125° ise x kaç derecedir?",
+      "s": [
+        "25°",
+        "20°",
+        "30°",
+        "35°"
+      ],
+      "a": 0,
+      "e": "Dış açı komşu olmayan iç açıların toplamına eşittir: 2x + 3x = 125° ⇒ 5x = 125° ⇒ x = 25°."
     }
   ],
   "lise-9-matematik-t4": [
@@ -1045,6 +1708,227 @@
       ],
       "a": 0,
       "e": "Üç açısı eşit olan üçgenler benzerdir ancak kenar uzunlukları farklı olabileceğinden eş olmak zorunda değildir."
+    },
+    {
+      "o": "MAT.9.4.1",
+      "d": 2,
+      "q": "Dik kenarları 5 cm ve 12 cm olan bir dik üçgenin hipotenüsü kaç cm dir?",
+      "s": [
+        "13",
+        "15",
+        "17",
+        "14"
+      ],
+      "a": 0,
+      "e": "Pisagor teoreminden 5² + 12² = 25 + 144 = 169 = 13² bulunur."
+    },
+    {
+      "o": "MAT.9.4.1",
+      "d": 2,
+      "q": "Hipotenüsü 17 cm ve bir dik kenarı 8 cm olan dik üçgenin diğer dik kenarı kaç cm dir?",
+      "s": [
+        "15",
+        "12",
+        "14",
+        "16"
+      ],
+      "a": 0,
+      "e": "8-15-17 özel dik üçgeninden diğer dik kenar 15 cm olur."
+    },
+    {
+      "o": "MAT.9.4.1",
+      "d": 2,
+      "q": "30°-60°-90° dik üçgeninde 30° nin karşısındaki kenar 6 cm ise hipotenüs kaç cm dir?",
+      "s": [
+        "12",
+        "6√3",
+        "6√2",
+        "18"
+      ],
+      "a": 0,
+      "e": "30° nin karşısındaki kenar hipotenüsün yarısı olduğundan hipotenüs 12 cm dir."
+    },
+    {
+      "o": "MAT.9.4.1",
+      "d": 2,
+      "q": "45°-45°-90° dik üçgeninde dik kenarlar 5 cm ise hipotenüs kaç cm dir?",
+      "s": [
+        "5√2",
+        "5√3",
+        "10",
+        "10√2"
+      ],
+      "a": 0,
+      "e": "İkizkenar dik üçgende hipotenüs dik kenarın √2 katıdır: 5√2 cm."
+    },
+    {
+      "o": "MAT.9.4.2",
+      "d": 3,
+      "q": "Bir dik üçgende hipotenüse ait yükseklik hipotenüsü 4 cm ve 9 cm lik iki parçaya ayırıyorsa bu yükseklik kaç cm dir?",
+      "s": [
+        "6",
+        "5",
+        "8",
+        "13"
+      ],
+      "a": 0,
+      "e": "Öklid bağıntısından h² = p · k = 4 · 9 = 36 ⇒ h = 6 cm bulunur."
+    },
+    {
+      "o": "MAT.9.4.2",
+      "d": 3,
+      "q": "Bir ABC dik üçgeninde A dik köşe, AH ⊥ BC, |BH| = 2 ve |HC| = 8 ise |AB| kaç birimdir?",
+      "s": [
+        "2√5",
+        "4",
+        "4√5",
+        "6"
+      ],
+      "a": 0,
+      "e": "Öklid kenar bağıntısından |AB|² = |BH| · |BC| = 2 · 10 = 20 ⇒ |AB| = 2√5 olur."
+    },
+    {
+      "o": "MAT.9.4.3",
+      "d": 2,
+      "q": "Benzerlik oranı 2/3 olan iki üçgenin çevreleri oranı kaçtır?",
+      "s": [
+        "2/3",
+        "4/9",
+        "8/27",
+        "3/2"
+      ],
+      "a": 0,
+      "e": "Benzer iki üçgenin çevreleri oranı doğrudan benzerlik oranına eşittir: 2/3."
+    },
+    {
+      "o": "MAT.9.4.3",
+      "d": 3,
+      "q": "Benzerlik oranı 3/5 olan iki üçgenin alanları oranı kaçtır?",
+      "s": [
+        "9/25",
+        "3/5",
+        "6/10",
+        "27/125"
+      ],
+      "a": 0,
+      "e": "Benzer iki üçgenin alanları oranı, benzerlik oranının karesine eşittir: (3/5)² = 9/25."
+    },
+    {
+      "o": "MAT.9.4.3",
+      "d": 3,
+      "q": "ABC üçgeninde DE // BC, |AD| = 4, |DB| = 6 ve |DE| = 8 ise |BC| kaçtır?",
+      "s": [
+        "20",
+        "12",
+        "16",
+        "18"
+      ],
+      "a": 0,
+      "e": "Temel benzerlikten |AD|/|AB| = |DE|/|BC| ⇒ 4/10 = 8/|BC| ⇒ |BC| = 20 bulunur."
+    },
+    {
+      "o": "MAT.9.4.4",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi üçgenlerde eşlik teoremlerinden biri değildir?",
+      "s": [
+        "A.A.A.",
+        "K.A.K.",
+        "A.K.A.",
+        "K.K.K."
+      ],
+      "a": 0,
+      "e": "Üç açının eşit olması (A.A.A.) yalnızca benzerliği garanti eder, eşliği garanti etmez."
+    },
+    {
+      "o": "MAT.9.4.4",
+      "d": 3,
+      "q": "ABC ~ DEF ve |AB| = 6, |DE| = 9, |BC| = 8 ise |EF| kaçtır?",
+      "s": [
+        "12",
+        "10",
+        "14",
+        "15"
+      ],
+      "a": 0,
+      "e": "Benzerlik oranından 6/9 = 8/|EF| ⇒ |EF| = 12 bulunur."
+    },
+    {
+      "o": "MAT.9.4.5",
+      "d": 3,
+      "q": "Boyu 1,8 m olan bir öğrencinin gölgesi 2,4 m iken aynı anda bir direğin gölgesi 8 m ise direğin boyu kaç metredir?",
+      "s": [
+        "6",
+        "5",
+        "7,2",
+        "6,4"
+      ],
+      "a": 0,
+      "e": "Benzer dik üçgenlerden 1,8 / 2,4 = h / 8 ⇒ 3/4 = h/8 ⇒ h = 6 m bulunur."
+    },
+    {
+      "o": "MAT.9.4.1",
+      "d": 3,
+      "q": "Kenar uzunluğu 8 cm olan bir eşkenar üçgenin yüksekliği kaç cm dir?",
+      "s": [
+        "4√3",
+        "4√2",
+        "8√3",
+        "4"
+      ],
+      "a": 0,
+      "e": "Eşkenar üçgende yükseklik (a√3)/2 = (8√3)/2 = 4√3 cm olur."
+    },
+    {
+      "o": "MAT.9.4.3",
+      "d": 4,
+      "q": "ABC üçgeninde ağırlık merkezi G ise bir kenarortay G noktasında hangi oranda bölünür?",
+      "s": [
+        "2 : 1",
+        "1 : 1",
+        "3 : 1",
+        "3 : 2"
+      ],
+      "a": 0,
+      "e": "Ağırlık merkezi her kenarortayı köşeden 2, kenardan 1 birim oranında böler."
+    },
+    {
+      "o": "MAT.9.4.3",
+      "d": 3,
+      "q": "Bir ABC üçgeninde A köşesinin iç açıortayı BC kenarını D noktasında kesiyor. |AB| = 6, |AC| = 9 ve |BD| = 4 ise |DC| kaçtır?",
+      "s": [
+        "6",
+        "5",
+        "8",
+        "3"
+      ],
+      "a": 0,
+      "e": "İç açıortay teoreminden |AB|/|BD| = |AC|/|DC| ⇒ 6/4 = 9/|DC| ⇒ |DC| = 6 bulunur."
+    },
+    {
+      "o": "MAT.9.4.1",
+      "d": 3,
+      "q": "Dik kenarları 7 cm ve 24 cm olan bir dik üçgenin çevresi kaç cm dir?",
+      "s": [
+        "56",
+        "48",
+        "50",
+        "60"
+      ],
+      "a": 0,
+      "e": "7-24-25 üçgeninde hipotenüs 25 cm dir; çevre 7 + 24 + 25 = 56 cm olur."
+    },
+    {
+      "o": "MAT.9.4.5",
+      "d": 4,
+      "q": "Alanları 16 cm² ve 36 cm² olan iki benzer üçgenin karşılıklı yükseklikleri oranı kaçtır?",
+      "s": [
+        "2/3",
+        "4/9",
+        "1/2",
+        "3/4"
+      ],
+      "a": 0,
+      "e": "Alanlar oranı 16/36 = 4/9 olduğundan benzerlik ve yükseklikler oranı √(4/9) = 2/3 olur."
     }
   ],
   "lise-9-matematik-t5": [
@@ -1307,6 +2191,227 @@
       ],
       "a": 0,
       "e": "p ⇒ q önermesinin karşıt tersi q' ⇒ p' olup p ⇒ q ile mantıksal olarak denktir."
+    },
+    {
+      "o": "MAT.9.5.1",
+      "d": 1,
+      "q": "Doğruluk değeri kesin olarak doğru veya yanlış olan ifadelere ne ad verilir?",
+      "s": [
+        "Önerme",
+        "Küme",
+        "Fonksiyon",
+        "Bağıntı"
+      ],
+      "a": 0,
+      "e": "Kesin hüküm bildiren ve doğru ya da yanlış değeri alan ifadelere önerme denir."
+    },
+    {
+      "o": "MAT.9.5.1",
+      "d": 2,
+      "q": "4 farklı önermenin birlikte oluşturduğu doğruluk tablosunda kaç satır bulunur?",
+      "s": [
+        "16",
+        "8",
+        "4",
+        "32"
+      ],
+      "a": 0,
+      "e": "n önerme için 2ⁿ farklı doğruluk durumu vardır: 2⁴ = 16 satır."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 2,
+      "q": "p ≡ 1 ve q ≡ 0 iken p ⇒ q koşullu önermesinin doğruluk değeri nedir?",
+      "s": [
+        "0",
+        "1",
+        "p",
+        "¬q"
+      ],
+      "a": 0,
+      "e": "Koşullu önermede yalnızca 1 ⇒ 0 durumu yanlıştır (0)."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 2,
+      "q": "p ⇒ q önermesine denk olan bileşik önerme hangisidir?",
+      "s": [
+        "¬p ∨ q",
+        "p ∧ ¬q",
+        "¬p ∧ q",
+        "p ∨ ¬q"
+      ],
+      "a": 0,
+      "e": "Koşullu önermenin temel denkliği p ⇒ q ≡ ¬p ∨ q şeklindedir."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 3,
+      "q": "p ⇒ q önermesinin karşıt tersi hangisidir?",
+      "s": [
+        "¬q ⇒ ¬p",
+        "q ⇒ p",
+        "¬p ⇒ ¬q",
+        "p ∧ ¬q"
+      ],
+      "a": 0,
+      "e": "Karşıt ters hem yer değiştirme hem değilleme ile ¬q ⇒ ¬p şeklinde elde edilir."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 2,
+      "q": "p ⇔ q önermesi hangi durumda 1 (doğru) değerini alır?",
+      "s": [
+        "p ve q aynı doğruluk değerine sahipken",
+        "p ve q farklı değerdeyken",
+        "Sadece p ≡ 1 iken",
+        "Sadece q ≡ 0 iken"
+      ],
+      "a": 0,
+      "e": "İki yönlü koşullu önerme (ancak ve ancak) iki bileşen aynı değere sahipken doğrudur."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 3,
+      "q": "De Morgan kurallarına göre ¬(p ∨ q) önermesi hangisine denktir?",
+      "s": [
+        "¬p ∧ ¬q",
+        "¬p ∨ ¬q",
+        "p ∧ q",
+        "p ∨ ¬q"
+      ],
+      "a": 0,
+      "e": "De Morgan kuralına göre ∨ bağlacının değili ∧ olur: ¬(p ∨ q) ≡ ¬p ∧ ¬q."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 3,
+      "q": "(p ∧ 1) ∨ (p ∧ 0) bileşik önermesi hangisine denktir?",
+      "s": [
+        "p",
+        "1",
+        "0",
+        "¬p"
+      ],
+      "a": 0,
+      "e": "p ∧ 1 ≡ p ve p ∧ 0 ≡ 0 olduğundan p ∨ 0 ≡ p elde edilir."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 3,
+      "q": "p ∨ ¬p önermesi her zaman hangi doğruluk değerini alır?",
+      "s": [
+        "1 (Totoloji)",
+        "0 (Çelişki)",
+        "p",
+        "¬p"
+      ],
+      "a": 0,
+      "e": "Bir önerme ile değili \"veya\" ile bağlandığında sonuç daima 1 (totoloji) olur."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 3,
+      "q": "Doğruluk değeri her durumda 0 (yanlış) olan p ∧ ¬p gibi bileşik önermelere ne ad verilir?",
+      "s": [
+        "Çelişki",
+        "Totoloji",
+        "Koşullu önerme",
+        "Açık önerme"
+      ],
+      "a": 0,
+      "e": "Bileşenlerinin tüm doğruluk değerleri için sonucu daima 0 olan önermelere çelişki denir."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 3,
+      "q": "p ⊻ q (ya da) önermesi p ≡ 1 ve q ≡ 1 iken hangi değeri alır?",
+      "s": [
+        "0",
+        "1",
+        "p",
+        "q"
+      ],
+      "a": 0,
+      "e": "Ya da bağlacı yalnızca bileşenlerin doğruluk değerleri farklıyken 1 olur; 1 ⊻ 1 ≡ 0."
+    },
+    {
+      "o": "MAT.9.5.3",
+      "d": 2,
+      "q": "\"∃x ∈ ℝ, x² < 0\" açık önermesinin doğruluk değeri nedir?",
+      "s": [
+        "0 (Yanlış)",
+        "1 (Doğru)",
+        "Belirsiz",
+        "x = 0 için doğru"
+      ],
+      "a": 0,
+      "e": "Hiçbir gerçek sayının karesi negatif olamayacağından bu önerme yanlıştır."
+    },
+    {
+      "o": "MAT.9.5.3",
+      "d": 3,
+      "q": "\"∀x ∈ ℤ, x + 1 > 0\" önermesinin değili hangisidir?",
+      "s": [
+        "∃x ∈ ℤ, x + 1 ≤ 0",
+        "∀x ∈ ℤ, x + 1 ≤ 0",
+        "∃x ∈ ℤ, x + 1 < 0",
+        "∃x ∈ ℤ, x + 1 ≥ 0"
+      ],
+      "a": 0,
+      "e": "∀ niceleyicisinin değili ∃, \">\" işaretinin değili ise \"≤\" olur."
+    },
+    {
+      "o": "MAT.9.5.3",
+      "d": 3,
+      "q": "\"Bazı tam sayılar asaldır.\" önermesinin değili hangisidir?",
+      "s": [
+        "Hiçbir tam sayı asal değildir.",
+        "Her tam sayı asaldır.",
+        "Bazı tam sayılar asal değildir.",
+        "Tüm asal sayılar tam sayıdır."
+      ],
+      "a": 0,
+      "e": "\"Bazı (en az bir)\" ifadesinin değili \"hiçbiri\" (her ... değildir) biçimindedir."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 4,
+      "q": "(p ⇒ q) ∧ p önermesi aşağıdakilerden hangisine denktir?",
+      "s": [
+        "p ∧ q",
+        "p ∨ q",
+        "¬p ∧ q",
+        "1"
+      ],
+      "a": 0,
+      "e": "(¬p ∨ q) ∧ p ≡ (¬p ∧ p) ∨ (q ∧ p) ≡ 0 ∨ (p ∧ q) ≡ p ∧ q bulunur."
+    },
+    {
+      "o": "MAT.9.5.2",
+      "d": 4,
+      "q": "p ⇒ (q ∧ ¬q) önermesi aşağıdakilerden hangisine denktir?",
+      "s": [
+        "¬p",
+        "p",
+        "0",
+        "1"
+      ],
+      "a": 0,
+      "e": "q ∧ ¬q ≡ 0 olduğundan p ⇒ 0 ≡ ¬p ∨ 0 ≡ ¬p elde edilir."
+    },
+    {
+      "o": "MAT.9.5.1",
+      "d": 2,
+      "q": "p, q, r önermeleri için (p ∨ q) ⇒ r ≡ 0 ise r önermesinin doğruluk değeri kaçtır?",
+      "s": [
+        "0",
+        "1",
+        "p",
+        "q"
+      ],
+      "a": 0,
+      "e": "Bir koşullu önermenin 0 olması için sonuç (r) mutlaka 0 olmalıdır."
     }
   ],
   "lise-9-matematik-t6": [
@@ -1569,6 +2674,227 @@
       ],
       "a": 0,
       "e": "İlk toplam 5·14 = 70, yeni toplam 6·16 = 96 olmalıdır. Eklenen sayı 96 − 70 = 26."
+    },
+    {
+      "o": "MAT.9.6.1",
+      "d": 1,
+      "q": "3, 5, 8, 8, 11 veri grubunun tepe değeri (modu) kaçtır?",
+      "s": [
+        "8",
+        "7",
+        "5",
+        "11"
+      ],
+      "a": 0,
+      "e": "Veri grubunda en çok tekrar eden sayı 8 olduğu için mod 8 dir."
+    },
+    {
+      "o": "MAT.9.6.1",
+      "d": 2,
+      "q": "2, 6, 9, 12, 16 veri grubunun ortancası (medyanı) kaçtır?",
+      "s": [
+        "9",
+        "8",
+        "10",
+        "6"
+      ],
+      "a": 0,
+      "e": "Küçükten büyüğe sıralı 5 terimli grubun ortasındaki 3. terim 9 dur."
+    },
+    {
+      "o": "MAT.9.6.1",
+      "d": 2,
+      "q": "4, 7, 10, 14 veri grubunun ortancası (medyanı) kaçtır?",
+      "s": [
+        "8,5",
+        "7",
+        "10",
+        "8,75"
+      ],
+      "a": 0,
+      "e": "Çift sayıda veri olduğundan ortadaki iki terimin ortalaması alınır: (7 + 10)/2 = 8,5."
+    },
+    {
+      "o": "MAT.9.6.1",
+      "d": 2,
+      "q": "5, 9, 12, 14, 20 veri grubunun aritmetik ortalaması kaçtır?",
+      "s": [
+        "12",
+        "11",
+        "13",
+        "14"
+      ],
+      "a": 0,
+      "e": "Toplam 5 + 9 + 12 + 14 + 20 = 60 olup 60 / 5 = 12 bulunur."
+    },
+    {
+      "o": "MAT.9.6.1",
+      "d": 3,
+      "q": "Ortalaması 15 olan 4 sayılık veri grubuna 25 sayısı eklenirse yeni ortalama kaç olur?",
+      "s": [
+        "17",
+        "18",
+        "16",
+        "20"
+      ],
+      "a": 0,
+      "e": "İlk 4 sayının toplamı 60 tır; 25 eklenince 85 / 5 = 17 olur."
+    },
+    {
+      "o": "MAT.9.6.2",
+      "d": 2,
+      "q": "6, 11, 14, 19, 25 veri grubunun açıklığı (ranjı) kaçtır?",
+      "s": [
+        "19",
+        "25",
+        "14",
+        "15"
+      ],
+      "a": 0,
+      "e": "Açıklık en büyük veri ile en küçük verinin farkıdır: 25 − 6 = 19."
+    },
+    {
+      "o": "MAT.9.6.2",
+      "d": 3,
+      "q": "Bir veri grubundaki tüm değerler birbirine eşitse standart sapma kaçtır?",
+      "s": [
+        "0",
+        "1",
+        "Ortalamaya eşit",
+        "Veri sayısına eşit"
+      ],
+      "a": 0,
+      "e": "Tüm veriler ortalamaya eşit olduğunda ortalamadan sapma olmadığı için standart sapma 0 olur."
+    },
+    {
+      "o": "MAT.9.6.2",
+      "d": 3,
+      "q": "4, 6, 8 veri grubunun standart sapması kaçtır?",
+      "s": [
+        "2",
+        "√2",
+        "4",
+        "1"
+      ],
+      "a": 0,
+      "e": "Ortalama 6 dır; sapma kareleri toplamı 4 + 0 + 4 = 8; örneklem varyansı 8/(3−1) = 4 ve standart sapma √4 = 2 olur."
+    },
+    {
+      "o": "MAT.9.6.1",
+      "d": 3,
+      "q": "Aşırı büyük veya aşırı küçük uç değerlerden en çok etkilenen merkezi eğilim ölçüsü hangisidir?",
+      "s": [
+        "Aritmetik ortalama",
+        "Medyan",
+        "Mod",
+        "Çeyrekler açıklığı"
+      ],
+      "a": 0,
+      "e": "Aritmetik ortalama tüm değerlerin toplamını kullandığından uç değerlerden en çok etkilenir."
+    },
+    {
+      "o": "MAT.9.6.2",
+      "d": 3,
+      "q": "Bir sınıfta öğrencilerin matematik notlarının standart sapması küçükse bu neyi gösterir?",
+      "s": [
+        "Notlar birbirine yakın ve homojendir",
+        "Sınıf ortalaması çok yüksektir",
+        "En yüksek not 100 dür",
+        "Öğrenci sayısı azdır"
+      ],
+      "a": 0,
+      "e": "Küçük standart sapma, verilerin ortalama etrafında sıkı toplandığını yani grubun homojen olduğunu gösterir."
+    },
+    {
+      "o": "MAT.9.6.1",
+      "d": 3,
+      "q": "2, 2, 5, 5, 9 veri grubunun modları hangileridir?",
+      "s": [
+        "2 ve 5",
+        "Sadece 5",
+        "Sadece 2",
+        "Modu yoktur"
+      ],
+      "a": 0,
+      "e": "2 ve 5 değerleri ikişer kez en çok tekrar ettiği için veri grubu çift modludur (2 ve 5)."
+    },
+    {
+      "o": "MAT.9.6.1",
+      "d": 3,
+      "q": "3, 7, 11, 15, 19 veri grubunun modu için hangisi doğrudur?",
+      "s": [
+        "Modu yoktur",
+        "Modu 11 dir",
+        "Modu 3 tür",
+        "Modu 19 dur"
+      ],
+      "a": 0,
+      "e": "Tüm değerler eşit (birer) kez tekrar ettiğinden bu veri grubunun modu yoktur."
+    },
+    {
+      "o": "MAT.9.6.2",
+      "d": 3,
+      "q": "Sıralı 10, 12, 15, 18, 20, 24, 30 veri grubunun alt çeyreği (Q1) kaçtır?",
+      "s": [
+        "12",
+        "15",
+        "18",
+        "24"
+      ],
+      "a": 0,
+      "e": "Medyan 18 in solundaki alt yarı {10, 12, 15} olup ortancası Q1 = 12 dir."
+    },
+    {
+      "o": "MAT.9.6.2",
+      "d": 3,
+      "q": "Sıralı 10, 12, 15, 18, 20, 24, 30 veri grubunun çeyrekler açıklığı (Q3 − Q1) kaçtır?",
+      "s": [
+        "12",
+        "20",
+        "10",
+        "15"
+      ],
+      "a": 0,
+      "e": "Q1 = 12 ve Q3 = 24 olduğundan çeyrekler açıklığı 24 − 12 = 12 bulunur."
+    },
+    {
+      "o": "MAT.9.6.1",
+      "d": 4,
+      "q": "Bir veri grubundaki her bir sayıya 5 eklenirse aritmetik ortalama ve standart sapma nasıl değişir?",
+      "s": [
+        "Ortalama 5 artar, standart sapma değişmez",
+        "İkisi de 5 artar",
+        "Ortalama değişmez, standart sapma 5 artar",
+        "İkisi de değişmez"
+      ],
+      "a": 0,
+      "e": "Sabit sayı eklemek tüm dağılımı kaydırır: ortalama 5 artar, yayılım (standart sapma) değişmez."
+    },
+    {
+      "o": "MAT.9.6.2",
+      "d": 3,
+      "q": "Bütünün parçalarının yüzdesel oranını göstermek için en uygun grafik türü hangisidir?",
+      "s": [
+        "Daire grafiği",
+        "Çizgi grafiği",
+        "Histogram",
+        "Kutu grafiği"
+      ],
+      "a": 0,
+      "e": "Daire grafiği bir bütün içindeki payları ve yüzdeleri karşılaştırmak için en uygundur."
+    },
+    {
+      "o": "MAT.9.6.1",
+      "d": 4,
+      "q": "Bir sınıftaki 10 kızın boy ortalaması 160 cm, 15 erkeğin boy ortalaması 170 cm ise tüm sınıfın boy ortalaması kaç cm dir?",
+      "s": [
+        "166",
+        "165",
+        "164",
+        "168"
+      ],
+      "a": 0,
+      "e": "Toplam boy (10·160 + 15·170) = 4150; 4150 / 25 = 166 cm bulunur."
     }
   ],
   "lise-9-matematik-t7": [
@@ -1831,6 +3157,227 @@
       ],
       "a": 0,
       "e": "Hem 2'ye hem 3'e bölünenler 6'nın katlarıdır: {6, 12, 18} (3 adet). Olasılık 3/20."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 1,
+      "q": "Hilesiz bir zar atıldığında üst yüze 4 ten büyük bir sayı gelme olasılığı kaçtır?",
+      "s": [
+        "1/3",
+        "1/2",
+        "2/3",
+        "1/6"
+      ],
+      "a": 0,
+      "e": "4 ten büyük sayılar {5, 6} olup 2/6 = 1/3 bulunur."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 2,
+      "q": "Hilesiz bir zar atıldığında asal sayı gelme olasılığı kaçtır?",
+      "s": [
+        "1/2",
+        "1/3",
+        "2/3",
+        "1/6"
+      ],
+      "a": 0,
+      "e": "Zardaki asal sayılar {2, 3, 5} olmak üzere 3/6 = 1/2 dir."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 2,
+      "q": "Bir torbada 4 kırmızı, 6 mavi bilye vardır. Rastgele çekilen bir bilyenin kırmızı olma olasılığı kaçtır?",
+      "s": [
+        "2/5",
+        "3/5",
+        "4/6",
+        "1/4"
+      ],
+      "a": 0,
+      "e": "Toplam 10 bilyeden 4 ü kırmızı olduğundan olasılık 4/10 = 2/5 olur."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 2,
+      "q": "Üç madeni para aynı anda atıldığında örnek uzayın eleman sayısı kaçtır?",
+      "s": [
+        "8",
+        "6",
+        "4",
+        "9"
+      ],
+      "a": 0,
+      "e": "Her para için 2 sonuç olduğundan 2³ = 8 eleman vardır."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 3,
+      "q": "İki hilesiz zar birlikte atıldığında üst yüze gelen sayıların toplamının 7 olma olasılığı kaçtır?",
+      "s": [
+        "1/6",
+        "1/9",
+        "5/36",
+        "7/36"
+      ],
+      "a": 0,
+      "e": "Toplamı 7 olan (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) 6 durum vardır: 6/36 = 1/6."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 3,
+      "q": "İki zar aynı anda atıldığında gelen sayıların aynı olma olasılığı kaçtır?",
+      "s": [
+        "1/6",
+        "1/12",
+        "1/36",
+        "1/3"
+      ],
+      "a": 0,
+      "e": "Aynı gelen 6 çift vardır (1,1)...(6,6): 6/36 = 1/6 bulunur."
+    },
+    {
+      "o": "MAT.9.7.2",
+      "d": 2,
+      "q": "Bir madeni para 200 kez atılmış ve 114 kez tura gelmiştir. Tura gelmesinin deneysel olasılığı kaçtır?",
+      "s": [
+        "0,57",
+        "0,50",
+        "0,43",
+        "0,60"
+      ],
+      "a": 0,
+      "e": "Deneysel olasılık = 114 / 200 = 0,57 dir."
+    },
+    {
+      "o": "MAT.9.7.2",
+      "d": 2,
+      "q": "Bir deney çok sayıda tekrarlandığında deneysel olasılığın hangi değere yaklaşması beklenir?",
+      "s": [
+        "Teorik olasılığa",
+        "Sıfıra",
+        "Bire",
+        "Yarıya"
+      ],
+      "a": 0,
+      "e": "Büyük sayılar yasasına göre tekrar sayısı arttıkça deneysel olasılık teorik olasılığa yaklaşır."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 2,
+      "q": "Bir A olayının gerçekleşme olasılığı 3/8 ise gerçekleşmeme (A′) olasılığı kaçtır?",
+      "s": [
+        "5/8",
+        "3/8",
+        "1/8",
+        "1"
+      ],
+      "a": 0,
+      "e": "P(A) + P(A′) = 1 olduğundan P(A′) = 1 − 3/8 = 5/8 bulunur."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 2,
+      "q": "Gerçekleşmesi imkânsız olan bir olayın olasılığı kaçtır?",
+      "s": [
+        "0",
+        "1",
+        "−1",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "İmkânsız olayın (boş küme) olasılığı daima 0 dır."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 3,
+      "q": "1 den 20 ye kadar numaralandırılmış kartlardan rastgele çekilen bir kartın 5 in katı olma olasılığı kaçtır?",
+      "s": [
+        "1/5",
+        "1/4",
+        "3/20",
+        "1/10"
+      ],
+      "a": 0,
+      "e": "5 in katları {5, 10, 15, 20} olmak üzere 4/20 = 1/5 tir."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 3,
+      "q": "Ayrık iki A ve B olayı için P(A) = 0,3 ve P(B) = 0,4 ise P(A ∪ B) kaçtır?",
+      "s": [
+        "0,7",
+        "0,12",
+        "0,1",
+        "0,58"
+      ],
+      "a": 0,
+      "e": "Ayrık olaylarda P(A ∩ B) = 0 olduğundan P(A ∪ B) = 0,3 + 0,4 = 0,7 olur."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 3,
+      "q": "Üç madeni para birlikte atıldığında en az bir tura gelme olasılığı kaçtır?",
+      "s": [
+        "7/8",
+        "3/8",
+        "1/2",
+        "5/8"
+      ],
+      "a": 0,
+      "e": "Hiç tura gelmeme (YYY) olasılığı 1/8 olduğundan en az bir tura 1 − 1/8 = 7/8 dir."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 3,
+      "q": "\"MATEMATİK\" kelimesinin harflerinden rastgele seçilen bir harfin A olma olasılığı kaçtır?",
+      "s": [
+        "2/9",
+        "1/9",
+        "2/7",
+        "1/3"
+      ],
+      "a": 0,
+      "e": "9 harflik kelimede 2 tane A bulunduğu için olasılık 2/9 olur."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 4,
+      "q": "Bir torbada 3 sarı, 4 yeşil ve 5 beyaz top vardır. Çekilen bir topun beyaz olmama olasılığı kaçtır?",
+      "s": [
+        "7/12",
+        "5/12",
+        "1/3",
+        "2/3"
+      ],
+      "a": 0,
+      "e": "Toplam 12 toptan 7 si beyaz değildir; olasılık 7/12 olur."
+    },
+    {
+      "o": "MAT.9.7.2",
+      "d": 3,
+      "q": "Bir basketbolcu 50 serbest atıştan 38 ini sayıya çevirmiştir. Sonraki atışın isabetli olmasının deneysel olasılığı yüzde kaçtır?",
+      "s": [
+        "%76",
+        "%38",
+        "%62",
+        "%80"
+      ],
+      "a": 0,
+      "e": "38 / 50 = 76 / 100 = %76 bulunur."
+    },
+    {
+      "o": "MAT.9.7.1",
+      "d": 4,
+      "q": "P(A) = 0,5, P(B) = 0,4 ve P(A ∩ B) = 0,15 ise P(A ∪ B) kaçtır?",
+      "s": [
+        "0,75",
+        "0,90",
+        "0,65",
+        "0,85"
+      ],
+      "a": 0,
+      "e": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) = 0,5 + 0,4 − 0,15 = 0,75 olur."
     }
   ]
 }

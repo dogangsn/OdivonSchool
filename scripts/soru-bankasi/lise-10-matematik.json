@@ -259,6 +259,227 @@
       ],
       "a": 0,
       "e": "Ardışık açılar bütünlerdir: 2k + 3k = 180° ⇒ k = 36°. Büyük açı 3·36° = 108°."
+    },
+    {
+      "o": "MAT.10.1.1",
+      "d": 2,
+      "q": "Dik üçgende dar bir x açısı için sin x = 5/13 ise cos x kaçtır?",
+      "s": [
+        "12/13",
+        "5/12",
+        "13/12",
+        "8/13"
+      ],
+      "a": 0,
+      "e": "5-12-13 dik üçgeninde komşu dik kenar 12 olduğundan cos x = 12/13 bulunur."
+    },
+    {
+      "o": "MAT.10.1.1",
+      "d": 2,
+      "q": "sin 45° · cos 45° çarpımının sonucu kaçtır?",
+      "s": [
+        "1/2",
+        "1",
+        "√2/2",
+        "√2"
+      ],
+      "a": 0,
+      "e": "sin 45° = √2/2 ve cos 45° = √2/2 olduğundan çarpım (√2/2)·(√2/2) = 2/4 = 1/2 olur."
+    },
+    {
+      "o": "MAT.10.1.1",
+      "d": 2,
+      "q": "tan 45° + cot 45° işleminin sonucu kaçtır?",
+      "s": [
+        "2",
+        "1",
+        "0",
+        "√2"
+      ],
+      "a": 0,
+      "e": "tan 45° = 1 ve cot 45° = 1 olduğundan toplam 2 dir."
+    },
+    {
+      "o": "MAT.10.1.2",
+      "d": 2,
+      "q": "tan x · cot x çarpımının sonucu (tanımlı olduğu açılarda) kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "sin x",
+        "cos x"
+      ],
+      "a": 0,
+      "e": "cot x = 1 / tan x olduğundan çarpım daima 1 dir."
+    },
+    {
+      "o": "MAT.10.1.2",
+      "d": 3,
+      "q": "(1 − cos²x) / sin x ifadesinin en sade hâli hangisidir?",
+      "s": [
+        "sin x",
+        "cos x",
+        "tan x",
+        "1"
+      ],
+      "a": 0,
+      "e": "1 − cos²x = sin²x olduğundan sin²x / sin x = sin x elde edilir."
+    },
+    {
+      "o": "MAT.10.1.2",
+      "d": 3,
+      "q": "sin x · cot x ifadesi aşağıdakilerden hangisine eşittir?",
+      "s": [
+        "cos x",
+        "sin x",
+        "tan x",
+        "1"
+      ],
+      "a": 0,
+      "e": "cot x = cos x / sin x yazılırsa sin x · (cos x / sin x) = cos x bulunur."
+    },
+    {
+      "o": "MAT.10.1.1",
+      "d": 3,
+      "q": "Dar bir α açısı için tan α = 3/4 ise sin α kaçtır?",
+      "s": [
+        "3/5",
+        "4/5",
+        "3/4",
+        "5/3"
+      ],
+      "a": 0,
+      "e": "3-4-5 dik üçgeninde karşı 3, komşu 4, hipotenüs 5 olduğundan sin α = 3/5 tir."
+    },
+    {
+      "o": "MAT.10.1.2",
+      "d": 3,
+      "q": "(sin x + cos x)² − 2 sin x · cos x ifadesinin değeri kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "2",
+        "sin²x"
+      ],
+      "a": 0,
+      "e": "Kare açılımı sin²x + 2 sin x cos x + cos²x − 2 sin x cos x = sin²x + cos²x = 1 olur."
+    },
+    {
+      "o": "MAT.10.1.3",
+      "d": 2,
+      "q": "sin 20° ifadesi aşağıdaki kosinüs değerlerinden hangisine eşittir?",
+      "s": [
+        "cos 70°",
+        "cos 20°",
+        "cos 160°",
+        "cos 50°"
+      ],
+      "a": 0,
+      "e": "Birbirini 90° ye tamamlayan tümler açılarda sin 20° = cos 70° olur."
+    },
+    {
+      "o": "MAT.10.1.3",
+      "d": 3,
+      "q": "tan 35° · tan 55° çarpımının sonucu kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "√3",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "tan 55° = cot 35° olduğundan tan 35° · cot 35° = 1 bulunur."
+    },
+    {
+      "o": "MAT.10.1.1",
+      "d": 2,
+      "q": "cos 30° · sin 60° işleminin sonucu kaçtır?",
+      "s": [
+        "3/4",
+        "1/4",
+        "√3/2",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "(√3/2) · (√3/2) = 3/4 elde edilir."
+    },
+    {
+      "o": "MAT.10.1.3",
+      "d": 3,
+      "q": "sin²15° + sin²75° toplamının değeri kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "2",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "sin 75° = cos 15° olduğundan sin²15° + cos²15° = 1 bulunur."
+    },
+    {
+      "o": "MAT.10.1.4",
+      "d": 3,
+      "q": "Kenarları 6 cm, 8 cm ve aralarındaki açı 30° olan üçgenin alanı kaç cm² dir?",
+      "s": [
+        "12",
+        "24",
+        "12√3",
+        "6"
+      ],
+      "a": 0,
+      "e": "Alan = (1/2) · 6 · 8 · sin 30° = 24 · (1/2) = 12 cm² olur."
+    },
+    {
+      "o": "MAT.10.1.4",
+      "d": 4,
+      "q": "Bir üçgende a = 6, b = 4 ve aralarındaki C açısı 60° ise c kenarı kaçtır?",
+      "s": [
+        "2√7",
+        "2√13",
+        "√28 + 2",
+        "5"
+      ],
+      "a": 0,
+      "e": "Kosinüs teoreminden c² = 36 + 16 − 2·6·4·(1/2) = 28 ⇒ c = 2√7 bulunur."
+    },
+    {
+      "o": "MAT.10.1.2",
+      "d": 3,
+      "q": "sec x · cos x ifadesinin değeri kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "tan x",
+        "sin x"
+      ],
+      "a": 0,
+      "e": "sec x = 1 / cos x olduğundan sec x · cos x = 1 dir."
+    },
+    {
+      "o": "MAT.10.1.1",
+      "d": 3,
+      "q": "tan 60° / cot 30° işleminin sonucu kaçtır?",
+      "s": [
+        "1",
+        "3",
+        "√3",
+        "1/3"
+      ],
+      "a": 0,
+      "e": "tan 60° = √3 ve cot 30° = √3 olduğundan oran 1 olur."
+    },
+    {
+      "o": "MAT.10.1.4",
+      "d": 4,
+      "q": "Çevrel çemberinin yarıçapı R = 5 cm olan bir üçgende 30° lik açının karşısındaki kenar kaç cm dir?",
+      "s": [
+        "5",
+        "10",
+        "5√3",
+        "2,5"
+      ],
+      "a": 0,
+      "e": "Sinüs teoreminden a / sin 30° = 2R ⇒ a = 2 · 5 · (1/2) = 5 cm bulunur."
     }
   ],
   "lise-10-matematik-t2": [
@@ -521,6 +742,227 @@
       ],
       "a": 0,
       "e": "Medyan yalnızca ortadaki sıraya baktığı için uç (aykırı) değerlerden en az etkilenir."
+    },
+    {
+      "o": "MAT.10.2.1",
+      "d": 1,
+      "q": "İki kategorik değişken arasındaki ilişkiyi özetlemek için kullanılan tabloya ne ad verilir?",
+      "s": [
+        "Çapraz tablo (Kontenjans tablosu)",
+        "Frekans poligonu",
+        "Kutu grafiği",
+        "Serpme diyagramı"
+      ],
+      "a": 0,
+      "e": "İki kategorik değişkenin ortak sıklıkları çapraz tablo ile gösterilir."
+    },
+    {
+      "o": "MAT.10.2.1",
+      "d": 2,
+      "q": "100 öğrenciden 40 ı kitap okuyor, 60 ı okumuyor. Kitap okuyanların marjinal göreli sıklığı kaçtır?",
+      "s": [
+        "0,40",
+        "0,60",
+        "0,25",
+        "40"
+      ],
+      "a": 0,
+      "e": "Marjinal göreli sıklık = 40 / 100 = 0,40 olur."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 2,
+      "q": "Bir çapraz tabloda 80 öğrencinin 20 si hem müzik hem resim seçmişse bu hücrenin ortak yüzdesi kaçtır?",
+      "s": [
+        "%25",
+        "%20",
+        "%40",
+        "%15"
+      ],
+      "a": 0,
+      "e": "20 / 80 = 1/4 = %25 bulunur."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 3,
+      "q": "Bir okulda 50 kızdan 30 u, 50 erkekten 10 u satranç oynuyor. Satranç oynayanlar arasında kızların oranı yüzde kaçtır?",
+      "s": [
+        "%75",
+        "%60",
+        "%30",
+        "%40"
+      ],
+      "a": 0,
+      "e": "Toplam 40 satranç oyuncusunun 30 u kızdır: 30 / 40 = %75."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 3,
+      "q": "Bir ankette 120 kişiden 72 si kahveyi seviyor. Kahveyi sevmeyenlerin oranı yüzde kaçtır?",
+      "s": [
+        "%40",
+        "%60",
+        "%48",
+        "%30"
+      ],
+      "a": 0,
+      "e": "Sevmeyen 48 kişi olup 48 / 120 = 0,40 = %40 bulunur."
+    },
+    {
+      "o": "MAT.10.2.1",
+      "d": 2,
+      "q": "Çapraz tablodaki tüm iç hücrelerin sıklıklarının toplamı neye eşittir?",
+      "s": [
+        "Toplam gözlem (örneklem) sayısına",
+        "Satır sayısına",
+        "Sütun sayısına",
+        "Ortalama değere"
+      ],
+      "a": 0,
+      "e": "İç hücrelerin toplamı tüm katılımcıların toplam sayısını verir."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 3,
+      "q": "60 kişilik bir sınıfta gözlük takan 15 kişi vardır. Gözlüklülerin 9 u kız ise gözlüklü öğrenciler içinde erkek oranı yüzde kaçtır?",
+      "s": [
+        "%40",
+        "%60",
+        "%10",
+        "%25"
+      ],
+      "a": 0,
+      "e": "Gözlüklü erkek sayısı 15 − 9 = 6; 6 / 15 = 0,40 = %40 bulunur."
+    },
+    {
+      "o": "MAT.10.2.1",
+      "d": 2,
+      "q": "Bir çapraz tabloda satır toplamlarının tüm toplama oranına ne ad verilir?",
+      "s": [
+        "Marjinal dağılım",
+        "Koşullu dağılım",
+        "Standart sapma",
+        "Korelasyon"
+      ],
+      "a": 0,
+      "e": "Satır veya sütun kenar toplamlarının genel toplama oranı marjinal dağılımı verir."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 3,
+      "q": "A ve B kategorik değişkenleri bağımsızsa satırlara göre koşullu dağılımlar nasıl olur?",
+      "s": [
+        "Birbirine eşit veya çok yakın olur",
+        "Tamamen sıfır olur",
+        "Her zaman %50 olur",
+        "Ters orantılı olur"
+      ],
+      "a": 0,
+      "e": "Bağımsız değişkenlerde bir değişkenin kategorisi diğerinin yüzdelik dağılımını değiştirmez."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 3,
+      "q": "200 yolcunun 120 si yerli, 80 i yabancıdır. Yerli yolcuların %25 i, yabancıların %50 si cam kenarı seçmiştir. Toplam kaç kişi cam kenarı seçmiştir?",
+      "s": [
+        "70",
+        "60",
+        "80",
+        "75"
+      ],
+      "a": 0,
+      "e": "Yerli: 120·0,25 = 30; yabancı: 80·0,50 = 40; toplam 30 + 40 = 70 kişi."
+    },
+    {
+      "o": "MAT.10.2.1",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi kategorik (nitel) bir değişkendir?",
+      "s": [
+        "Kan grubu",
+        "Boy uzunluğu",
+        "Sınav puanı",
+        "Hava sıcaklığı"
+      ],
+      "a": 0,
+      "e": "Kan grubu sayısal ölçüm değil sınıf/kategori belirttiği için kategorik değişkendir."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 3,
+      "q": "Bir mağazada 40 kadın müşterinin 32 si, 60 erkek müşterinin 30 u kartla ödeme yapmıştır. Kartla ödeme yüzdesi hangi grupta daha yüksektir?",
+      "s": [
+        "Kadın müşterilerde (%80 > %50)",
+        "Erkek müşterilerde (%60 > %40)",
+        "İki grupta eşittir",
+        "Veri yetersizdir"
+      ],
+      "a": 0,
+      "e": "Kadınlarda 32/40 = %80, erkeklerde 30/60 = %50 olduğundan kadınlarda daha yüksektir."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 4,
+      "q": "Bir çapraz tabloda toplam 250 kişi vardır. A kategorisinde 100 kişi, B kategorisinde 150 kişi bulunuyor. A ve B nin kesişiminde 40 kişi varsa A içinde B oranı kaçtır?",
+      "s": [
+        "%40",
+        "%16",
+        "%26,7",
+        "%60"
+      ],
+      "a": 0,
+      "e": "A koşulu altında B oranı 40 / 100 = %40 bulunur."
+    },
+    {
+      "o": "MAT.10.2.1",
+      "d": 2,
+      "q": "İki kategorik değişkeni yan yana karşılaştırmak için en uygun grafik hangisidir?",
+      "s": [
+        "Kümelenmiş (veya yığılmış) sütun grafiği",
+        "Serpme grafiği",
+        "Kutu grafiği",
+        "Nokta bulutu"
+      ],
+      "a": 0,
+      "e": "Kümelenmiş veya %100 yığılmış sütun grafikleri iki kategorik değişkeni karşılaştırmada kullanılır."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 3,
+      "q": "150 öğrencinin 90 ı yüzme biliyor. Yüzme bilenlerin 1/3 ü 10. sınıf öğrencisidir. Tüm okulda 10. sınıf olup yüzme bilenlerin oranı yüzde kaçtır?",
+      "s": [
+        "%20",
+        "%30",
+        "%33",
+        "%15"
+      ],
+      "a": 0,
+      "e": "90 · (1/3) = 30 öğrenci; 30 / 150 = 0,20 = %20 bulunur."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 3,
+      "q": "Bir işletmede 80 çalışanın 24 ü uzaktan çalışıyor. Ofisten çalışanların oranı yüzde kaçtır?",
+      "s": [
+        "%70",
+        "%30",
+        "%64",
+        "%76"
+      ],
+      "a": 0,
+      "e": "Ofisten çalışan 80 − 24 = 56 kişi; 56 / 80 = 0,70 = %70 olur."
+    },
+    {
+      "o": "MAT.10.2.2",
+      "d": 4,
+      "q": "Bir araştırmada A grubunda başarı oranı 18/30, B grubunda 30/50 bulunmuştur. İki grubun başarı oranları için ne söylenebilir?",
+      "s": [
+        "Eşittir (%60)",
+        "B grubu daha yüksektir",
+        "A grubu daha yüksektir",
+        "Karşılaştırılamaz"
+      ],
+      "a": 0,
+      "e": "18/30 = 0,60 ve 30/50 = 0,60 olduğundan iki grubun başarı oranları eşittir."
     }
   ],
   "lise-10-matematik-t3": [
@@ -783,6 +1225,227 @@
       ],
       "a": 0,
       "e": "Katsayılar toplamı P(1) ile bulunur: P(1) = 0⁴ + 3(1) + 2 = 5."
+    },
+    {
+      "o": "MAT.10.3.1",
+      "d": 2,
+      "q": "4a3b dört basamaklı sayısı 5 ile tam bölünebiliyorsa b nin alabileceği değerler hangileridir?",
+      "s": [
+        "0 veya 5",
+        "Sadece 5",
+        "0, 2, 4, 6, 8",
+        "1 veya 5"
+      ],
+      "a": 0,
+      "e": "5 ile bölünebilme kuralına göre birler basamağı 0 veya 5 olmalıdır."
+    },
+    {
+      "o": "MAT.10.3.1",
+      "d": 2,
+      "q": "35a2 sayısı 9 ile tam bölünebiliyorsa a rakamı kaçtır?",
+      "s": [
+        "8",
+        "7",
+        "1",
+        "5"
+      ],
+      "a": 0,
+      "e": "Rakamlar toplamı 3 + 5 + a + 2 = 10 + a; 9 un katı (18) olması için a = 8 olur."
+    },
+    {
+      "o": "MAT.10.3.1",
+      "d": 3,
+      "q": "52473 sayısının 11 ile bölümünden kalan kaçtır?",
+      "s": [
+        "3",
+        "0",
+        "5",
+        "8"
+      ],
+      "a": 0,
+      "e": "Sağdan +,−,+,−,+ işaretleri: 3 − 7 + 4 − 2 + 5 = 3 bulunur."
+    },
+    {
+      "o": "MAT.10.3.1",
+      "d": 3,
+      "q": "Bir doğal sayı 6 ile tam bölünebiliyorsa hangi iki sayıya da mutlaka tam bölünür?",
+      "s": [
+        "2 ve 3",
+        "2 ve 4",
+        "3 ve 4",
+        "3 ve 9"
+      ],
+      "a": 0,
+      "e": "6 = 2 · 3 ve aralarında asal olduğundan 6 ile bölünen her sayı 2 ve 3 e tam bölünür."
+    },
+    {
+      "o": "MAT.10.3.2",
+      "d": 2,
+      "q": "120 sayısının asal çarpanlarına ayrılmış hâli hangisidir?",
+      "s": [
+        "2³ · 3 · 5",
+        "2² · 3² · 5",
+        "2⁴ · 3 · 5",
+        "2³ · 3²"
+      ],
+      "a": 0,
+      "e": "120 = 8 · 15 = 2³ · 3¹ · 5¹ şeklinde yazılır."
+    },
+    {
+      "o": "MAT.10.3.2",
+      "d": 3,
+      "q": "120 sayısının pozitif tam sayı bölenlerinin sayısı kaçtır?",
+      "s": [
+        "16",
+        "12",
+        "18",
+        "24"
+      ],
+      "a": 0,
+      "e": "120 = 2³ · 3¹ · 5¹ olduğundan (3+1)(1+1)(1+1) = 4 · 2 · 2 = 16 bulunur."
+    },
+    {
+      "o": "MAT.10.3.2",
+      "d": 3,
+      "q": "90 sayısının kaç tane asal böleni vardır?",
+      "s": [
+        "3",
+        "4",
+        "12",
+        "2"
+      ],
+      "a": 0,
+      "e": "90 = 2 · 3² · 5 olup asal bölenleri 2, 3 ve 5 olmak üzere 3 tanedir."
+    },
+    {
+      "o": "MAT.10.3.3",
+      "d": 2,
+      "q": "Aralarında asal iki doğal sayının EBOB u kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "Sayıların çarpımı",
+        "Küçük sayı"
+      ],
+      "a": 0,
+      "e": "Aralarında asal sayıların 1 den başka ortak pozitif böleni yoktur; EBOB = 1."
+    },
+    {
+      "o": "MAT.10.3.3",
+      "d": 2,
+      "q": "Aralarında asal iki sayının EKOK u 60 ve sayılardan biri 12 ise diğeri kaçtır?",
+      "s": [
+        "5",
+        "10",
+        "6",
+        "15"
+      ],
+      "a": 0,
+      "e": "Aralarında asal sayıların EKOK u çarpımlarına eşittir: 12 · x = 60 ⇒ x = 5."
+    },
+    {
+      "o": "MAT.10.3.3",
+      "d": 3,
+      "q": "EBOB(a, b) = 6 ve EKOK(a, b) = 72 ise a · b çarpımı kaçtır?",
+      "s": [
+        "432",
+        "78",
+        "12",
+        "216"
+      ],
+      "a": 0,
+      "e": "Her iki pozitif tam sayı için a · b = EBOB(a, b) · EKOK(a, b) = 6 · 72 = 432 olur."
+    },
+    {
+      "o": "MAT.10.3.3",
+      "d": 3,
+      "q": "48 litre zeytinyağı ve 60 litre ayçiçek yağı karıştırılmadan eşit hacimli en büyük şişelere doldurulacaktır. En az kaç şişe gerekir?",
+      "s": [
+        "9",
+        "12",
+        "8",
+        "10"
+      ],
+      "a": 0,
+      "e": "EBOB(48, 60) = 12 litre; şişe sayısı 48/12 + 60/12 = 4 + 5 = 9 olur."
+    },
+    {
+      "o": "MAT.10.3.3",
+      "d": 3,
+      "q": "İki zil sırasıyla 15 ve 20 dakikada bir çalmaktadır. Birlikte çaldıktan en az kaç dakika sonra tekrar birlikte çalarlar?",
+      "s": [
+        "60",
+        "35",
+        "120",
+        "30"
+      ],
+      "a": 0,
+      "e": "EKOK(15, 20) = 60 dakika sonra tekrar birlikte çalarlar."
+    },
+    {
+      "o": "MAT.10.3.1",
+      "d": 3,
+      "q": "4 ile bölünebilme kuralına göre 734a sayısı 4 ile tam bölünüyorsa a nın alabileceği değerler toplamı kaçtır?",
+      "s": [
+        "12",
+        "8",
+        "10",
+        "6"
+      ],
+      "a": 0,
+      "e": "Son iki basamak 4a dörtün katı olmalı: a ∈ {0, 4, 8}; toplam 0 + 4 + 8 = 12 bulunur."
+    },
+    {
+      "o": "MAT.10.3.2",
+      "d": 3,
+      "q": "360 sayısının tam sayı bölenlerinin sayısı (pozitif ve negatif) kaçtır?",
+      "s": [
+        "48",
+        "24",
+        "36",
+        "12"
+      ],
+      "a": 0,
+      "e": "360 = 2³ · 3² · 5¹ ⇒ pozitif bölen 4·3·2 = 24; tam sayı bölen 2 · 24 = 48 olur."
+    },
+    {
+      "o": "MAT.10.3.1",
+      "d": 4,
+      "q": "Bir A sayısı 6 ve 8 ile bölündüğünde her seferinde 3 kalanını veriyor. A nın en küçük iki basamaklı değeri kaçtır?",
+      "s": [
+        "27",
+        "51",
+        "24",
+        "21"
+      ],
+      "a": 0,
+      "e": "EKOK(6, 8) = 24 olduğundan A = 24k + 3; k = 1 için A = 27 bulunur."
+    },
+    {
+      "o": "MAT.10.3.2",
+      "d": 3,
+      "q": "2ⁿ · 3² sayısının 15 tane pozitif böleni varsa n kaçtır?",
+      "s": [
+        "4",
+        "5",
+        "3",
+        "6"
+      ],
+      "a": 0,
+      "e": "(n + 1)(2 + 1) = 15 ⇒ n + 1 = 5 ⇒ n = 4 bulunur."
+    },
+    {
+      "o": "MAT.10.3.3",
+      "d": 4,
+      "q": "Boyutları 18 cm ve 24 cm olan dikdörtgen kartonlardan en az kaç tanesi yan yana getirilerek bir kare oluşturulabilir?",
+      "s": [
+        "12",
+        "6",
+        "18",
+        "24"
+      ],
+      "a": 0,
+      "e": "EKOK(18, 24) = 72 cm kare kenarı olur; (72/18) · (72/24) = 4 · 3 = 12 karton gerekir."
     }
   ],
   "lise-10-matematik-t4": [
@@ -1045,6 +1708,227 @@
       ],
       "a": 0,
       "e": "s(B)^s(A) = 2³ = 8 farklı fonksiyon tanımlanabilir."
+    },
+    {
+      "o": "MAT.10.4.1",
+      "d": 2,
+      "q": "f(x) = x² − 6x + 5 parabolünün tepe noktasının apsisi (r) kaçtır?",
+      "s": [
+        "3",
+        "−3",
+        "6",
+        "5"
+      ],
+      "a": 0,
+      "e": "r = −b / (2a) = −(−6) / 2 = 3 bulunur."
+    },
+    {
+      "o": "MAT.10.4.1",
+      "d": 2,
+      "q": "f(x) = x² − 6x + 5 parabolünün alabileceği en küçük değer kaçtır?",
+      "s": [
+        "−4",
+        "3",
+        "5",
+        "−9"
+      ],
+      "a": 0,
+      "e": "Tepe noktası r = 3 için k = f(3) = 9 − 18 + 5 = −4 olur."
+    },
+    {
+      "o": "MAT.10.4.2",
+      "d": 2,
+      "q": "f(x) = −2x² + 8x − 3 parabolünün kolları hangi yöne bakar?",
+      "s": [
+        "Aşağı",
+        "Yukarı",
+        "Sağa",
+        "Sola"
+      ],
+      "a": 0,
+      "e": "x² katsayısı a = −2 < 0 olduğundan parabolün kolları aşağı doğrudur."
+    },
+    {
+      "o": "MAT.10.4.2",
+      "d": 3,
+      "q": "f(x) = x² − 4x + c parabolü x eksenine teğet ise c kaçtır?",
+      "s": [
+        "4",
+        "2",
+        "−4",
+        "8"
+      ],
+      "a": 0,
+      "e": "Teğetlik koşulu Δ = 0 dır: (−4)² − 4·1·c = 0 ⇒ 16 − 4c = 0 ⇒ c = 4."
+    },
+    {
+      "o": "MAT.10.4.3",
+      "d": 3,
+      "q": "x² − 5x + 6 = 0 denkleminin kökleri toplamı ve çarpımı sırasıyla kaçtır?",
+      "s": [
+        "5 ve 6",
+        "−5 ve 6",
+        "5 ve −6",
+        "6 ve 5"
+      ],
+      "a": 0,
+      "e": "Vieta formüllerinden x₁ + x₂ = −b/a = 5 ve x₁ · x₂ = c/a = 6 bulunur."
+    },
+    {
+      "o": "MAT.10.4.3",
+      "d": 3,
+      "q": "x² − 4x + 7 = 0 denkleminin gerçek sayılardaki kök sayısı kaçtır?",
+      "s": [
+        "0",
+        "1",
+        "2",
+        "Sonsuz"
+      ],
+      "a": 0,
+      "e": "Δ = (−4)² − 4·1·7 = 16 − 28 = −12 < 0 olduğundan gerçek kökü yoktur."
+    },
+    {
+      "o": "MAT.10.4.4",
+      "d": 2,
+      "q": "f(x) = 3x − 9 fonksiyonunun tersi f⁻¹(x) hangisidir?",
+      "s": [
+        "(x + 9) / 3",
+        "(x − 9) / 3",
+        "3x + 9",
+        "x/3 − 9"
+      ],
+      "a": 0,
+      "e": "y = 3x − 9 ⇒ x = (y + 9)/3 olduğundan f⁻¹(x) = (x + 9)/3 olur."
+    },
+    {
+      "o": "MAT.10.4.4",
+      "d": 3,
+      "q": "f(x) = (2x + 1) / (x − 3) fonksiyonunun tersi f⁻¹(x) hangisidir?",
+      "s": [
+        "(3x + 1) / (x − 2)",
+        "(−3x + 1) / (x + 2)",
+        "(2x − 1) / (x + 3)",
+        "(3x − 1) / (x − 2)"
+      ],
+      "a": 0,
+      "e": "a ve d yer ve işaret değiştirir: (3x + 1) / (x − 2) bulunur."
+    },
+    {
+      "o": "MAT.10.4.4",
+      "d": 3,
+      "q": "f(2x − 1) = 4x + 5 ise f⁻¹(13) kaçtır?",
+      "s": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "a": 0,
+      "e": "4x + 5 = 13 ⇒ x = 2; bu durumda 2x − 1 = 3 olduğundan f⁻¹(13) = 3 bulunur."
+    },
+    {
+      "o": "MAT.10.4.5",
+      "d": 2,
+      "q": "f(x) = x² parabolü 3 birim sağa ve 2 birim yukarı ötelenirse yeni denklem hangisi olur?",
+      "s": [
+        "(x − 3)² + 2",
+        "(x + 3)² + 2",
+        "(x − 3)² − 2",
+        "(x + 2)² + 3"
+      ],
+      "a": 0,
+      "e": "Sağa 3 birim için x yerine x − 3, yukarı 2 birim için +2 yazılır."
+    },
+    {
+      "o": "MAT.10.4.5",
+      "d": 3,
+      "q": "f(x) = 2x² − 12x + 7 parabolünün simetri ekseni hangi doğrudur?",
+      "s": [
+        "x = 3",
+        "x = −3",
+        "x = 6",
+        "y = 3"
+      ],
+      "a": 0,
+      "e": "Simetri ekseni x = r = −(−12) / (2·2) = 3 doğrusudur."
+    },
+    {
+      "o": "MAT.10.4.6",
+      "d": 3,
+      "q": "f(x) = √(x − 5) fonksiyonunun gerçek sayılardaki en geniş tanım kümesi hangisidir?",
+      "s": [
+        "[5, ∞)",
+        "(5, ∞)",
+        "(−∞, 5]",
+        "ℝ \\ {5}"
+      ],
+      "a": 0,
+      "e": "Karekök içi negatif olamayacağından x − 5 ≥ 0 ⇒ x ≥ 5 yani [5, ∞) olur."
+    },
+    {
+      "o": "MAT.10.4.6",
+      "d": 3,
+      "q": "f(x) = 5 / (x² − 9) fonksiyonunu tanımsız yapan x değerleri hangileridir?",
+      "s": [
+        "−3 ve 3",
+        "Sadece 3",
+        "0 ve 9",
+        "−9 ve 9"
+      ],
+      "a": 0,
+      "e": "Paydayı sıfır yapan x² − 9 = 0 ⇒ x = −3 ve x = 3 değerleri fonksiyonu tanımsız yapar."
+    },
+    {
+      "o": "MAT.10.4.3",
+      "d": 4,
+      "q": "x² − 7x + 10 = 0 denkleminin kökleri x₁ ve x₂ ise x₁² + x₂² toplamı kaçtır?",
+      "s": [
+        "29",
+        "49",
+        "39",
+        "19"
+      ],
+      "a": 0,
+      "e": "(x₁ + x₂)² − 2x₁x₂ = 7² − 2·10 = 49 − 20 = 29 bulunur."
+    },
+    {
+      "o": "MAT.10.4.2",
+      "d": 3,
+      "q": "x eksenini (−1, 0) ve (3, 0) noktalarında kesen, baş katsayısı 1 olan parabol hangisidir?",
+      "s": [
+        "x² − 2x − 3",
+        "x² + 2x − 3",
+        "x² − 2x + 3",
+        "x² − 3x − 1"
+      ],
+      "a": 0,
+      "e": "f(x) = (x + 1)(x − 3) = x² − 2x − 3 olur."
+    },
+    {
+      "o": "MAT.10.4.4",
+      "d": 3,
+      "q": "Bir fonksiyonun tersinin de fonksiyon olabilmesi için hangi özelliklere sahip olması gerekir?",
+      "s": [
+        "Bire bir ve örten",
+        "Sadece örten",
+        "Sadece bire bir",
+        "Çift fonksiyon"
+      ],
+      "a": 0,
+      "e": "Yalnızca bire bir ve örten fonksiyonların tersi bir fonksiyondur."
+    },
+    {
+      "o": "MAT.10.4.1",
+      "d": 4,
+      "q": "Bir topun t saniye sonraki yüksekliği h(t) = −5t² + 20t metre ise topun ulaşacağı maksimum yükseklik kaç metredir?",
+      "s": [
+        "20",
+        "15",
+        "25",
+        "10"
+      ],
+      "a": 0,
+      "e": "Tepe noktası t = −20 / (2·(−5)) = 2 saniyede h(2) = −20 + 40 = 20 m bulunur."
     }
   ],
   "lise-10-matematik-t5": [
@@ -1307,6 +2191,227 @@
       ],
       "a": 0,
       "e": "Tekrarlı permütasyon: A harfi 2 kez geçtiğinden 4! / 2! = 24 / 2 = 12."
+    },
+    {
+      "o": "MAT.10.5.1",
+      "d": 2,
+      "q": "3 farklı gömlek ve 4 farklı pantolon arasından 1 gömlek ve 1 pantolon kaç farklı şekilde seçilebilir?",
+      "s": [
+        "12",
+        "7",
+        "24",
+        "6"
+      ],
+      "a": 0,
+      "e": "Çarpma yoluyla saymadan 3 · 4 = 12 farklı kombinasyon oluşur."
+    },
+    {
+      "o": "MAT.10.5.1",
+      "d": 2,
+      "q": "A şehrinden B ye 3, B den C ye 5 farklı yol vardır. A dan C ye B üzerinden kaç farklı yolla gidilebilir?",
+      "s": [
+        "15",
+        "8",
+        "12",
+        "25"
+      ],
+      "a": 0,
+      "e": "3 · 5 = 15 farklı güzergâh vardır."
+    },
+    {
+      "o": "MAT.10.5.1",
+      "d": 2,
+      "q": "P(6, 2) permütasyonunun değeri kaçtır?",
+      "s": [
+        "30",
+        "15",
+        "12",
+        "36"
+      ],
+      "a": 0,
+      "e": "P(6, 2) = 6 · 5 = 30 bulunur."
+    },
+    {
+      "o": "MAT.10.5.1",
+      "d": 3,
+      "q": "4! + 3! işleminin sonucu kaçtır?",
+      "s": [
+        "30",
+        "7!",
+        "24",
+        "36"
+      ],
+      "a": 0,
+      "e": "4! = 24 ve 3! = 6 olduğundan toplam 24 + 6 = 30 dur."
+    },
+    {
+      "o": "MAT.10.5.1",
+      "d": 3,
+      "q": "7! / 5! işleminin sonucu kaçtır?",
+      "s": [
+        "42",
+        "2!",
+        "35",
+        "56"
+      ],
+      "a": 0,
+      "e": "7! / 5! = 7 · 6 = 42 bulunur."
+    },
+    {
+      "o": "MAT.10.5.2",
+      "d": 2,
+      "q": "C(7, 2) kombinasyonunun değeri kaçtır?",
+      "s": [
+        "21",
+        "42",
+        "14",
+        "35"
+      ],
+      "a": 0,
+      "e": "C(7, 2) = (7 · 6) / 2 = 21 olur."
+    },
+    {
+      "o": "MAT.10.5.2",
+      "d": 2,
+      "q": "C(9, 7) kombinasyonunun değeri kaçtır?",
+      "s": [
+        "36",
+        "72",
+        "18",
+        "63"
+      ],
+      "a": 0,
+      "e": "Simetriden C(9, 7) = C(9, 2) = (9 · 8) / 2 = 36 bulunur."
+    },
+    {
+      "o": "MAT.10.5.2",
+      "d": 3,
+      "q": "6 elemanlı bir kümenin en az 5 elemanlı kaç tane alt kümesi vardır?",
+      "s": [
+        "7",
+        "6",
+        "15",
+        "21"
+      ],
+      "a": 0,
+      "e": "C(6, 5) + C(6, 6) = 6 + 1 = 7 alt küme vardır."
+    },
+    {
+      "o": "MAT.10.5.2",
+      "d": 3,
+      "q": "Herhangi üçü doğrusal olmayan 6 noktadan kaç farklı doğru geçer?",
+      "s": [
+        "15",
+        "30",
+        "20",
+        "12"
+      ],
+      "a": 0,
+      "e": "İki nokta bir doğru belirlediğinden C(6, 2) = 15 doğru geçer."
+    },
+    {
+      "o": "MAT.10.5.2",
+      "d": 3,
+      "q": "Herhangi üçü doğrusal olmayan 7 noktadan kaç farklı üçgen çizilebilir?",
+      "s": [
+        "35",
+        "21",
+        "42",
+        "70"
+      ],
+      "a": 0,
+      "e": "C(7, 3) = (7 · 6 · 5) / 6 = 35 farklı üçgen çizilebilir."
+    },
+    {
+      "o": "MAT.10.5.1",
+      "d": 3,
+      "q": "{1, 2, 3, 4, 5} kümesinin elemanlarıyla rakamları farklı üç basamaklı kaç sayı yazılabilir?",
+      "s": [
+        "60",
+        "125",
+        "10",
+        "20"
+      ],
+      "a": 0,
+      "e": "5 · 4 · 3 = 60 farklı sayı yazılabilir."
+    },
+    {
+      "o": "MAT.10.5.1",
+      "d": 4,
+      "q": "3 kız ve 2 erkek öğrenci, kızlar yan yana olmak şartıyla bir sıraya kaç farklı şekilde oturabilir?",
+      "s": [
+        "36",
+        "120",
+        "24",
+        "72"
+      ],
+      "a": 0,
+      "e": "Kızlar tek blok sayılır: 3! · 3! = 6 · 6 = 36 farklı dizilim vardır."
+    },
+    {
+      "o": "MAT.10.5.1",
+      "d": 4,
+      "q": "\"KARA\" kelimesinin harflerinin yerleri değiştirilerek anlamlı ya da anlamsız kaç farklı 4 harfli kelime yazılabilir?",
+      "s": [
+        "12",
+        "24",
+        "6",
+        "16"
+      ],
+      "a": 0,
+      "e": "Tekrarlı permütasyondan 4! / 2! = 24 / 2 = 12 kelime yazılır."
+    },
+    {
+      "o": "MAT.10.5.2",
+      "d": 3,
+      "q": "4 doktor ve 5 hemşire arasından 2 doktor ve 2 hemşireden oluşan ekip kaç farklı şekilde seçilebilir?",
+      "s": [
+        "60",
+        "16",
+        "30",
+        "120"
+      ],
+      "a": 0,
+      "e": "C(4, 2) · C(5, 2) = 6 · 10 = 60 ekip oluşturulabilir."
+    },
+    {
+      "o": "MAT.10.5.2",
+      "d": 3,
+      "q": "(x + y)⁵ açılımında kaç tane terim vardır?",
+      "s": [
+        "6",
+        "5",
+        "10",
+        "32"
+      ],
+      "a": 0,
+      "e": "(a + b)ⁿ binom açılımında n + 1 = 5 + 1 = 6 terim bulunur."
+    },
+    {
+      "o": "MAT.10.5.2",
+      "d": 4,
+      "q": "(2x − 1)⁴ açılımında katsayılar toplamı kaçtır?",
+      "s": [
+        "1",
+        "16",
+        "81",
+        "0"
+      ],
+      "a": 0,
+      "e": "Katsayılar toplamı için x = 1 yazılır: (2 − 1)⁴ = 1⁴ = 1 bulunur."
+    },
+    {
+      "o": "MAT.10.5.2",
+      "d": 4,
+      "q": "(x + 2)⁴ açılımında x³ lü terimin katsayısı kaçtır?",
+      "s": [
+        "8",
+        "4",
+        "16",
+        "24"
+      ],
+      "a": 0,
+      "e": "C(4, 1) · x³ · 2¹ = 4 · 2 · x³ = 8x³ olduğundan katsayı 8 dir."
     }
   ],
   "lise-10-matematik-t6": [
@@ -1556,6 +2661,240 @@
       ],
       "a": 0,
       "e": "y − 5 = 2(x − 1) ⇒ y = 2x + 3."
+    },
+    {
+      "o": "MAT.10.6.1",
+      "d": 2,
+      "q": "A(2, −1) ve B(5, 3) noktaları arasındaki uzaklık kaç birimdir?",
+      "s": [
+        "5",
+        "7",
+        "4",
+        "√13"
+      ],
+      "a": 0,
+      "e": "√((5−2)² + (3−(−1))²) = √(9 + 16) = 5 birim bulunur."
+    },
+    {
+      "o": "MAT.10.6.1",
+      "d": 2,
+      "q": "A(−4, 6) noktasının orijine (0, 0) uzaklığı kaç birimdir?",
+      "s": [
+        "2√13",
+        "10",
+        "√20",
+        "2√5"
+      ],
+      "a": 0,
+      "e": "√((−4)² + 6²) = √(16 + 36) = √52 = 2√13 olur."
+    },
+    {
+      "o": "MAT.10.6.1",
+      "d": 2,
+      "q": "A(3, −2) ve B(7, 8) noktalarının orta noktası hangisidir?",
+      "s": [
+        "(5, 3)",
+        "(5, 5)",
+        "(4, 3)",
+        "(10, 6)"
+      ],
+      "a": 0,
+      "e": "Orta nokta ((3+7)/2, (−2+8)/2) = (5, 3) bulunur."
+    },
+    {
+      "o": "MAT.10.6.1",
+      "d": 2,
+      "q": "Köşeleri A(1, 2), B(5, 4) ve C(6, 9) olan ABC üçgeninin ağırlık merkezi hangisidir?",
+      "s": [
+        "(4, 5)",
+        "(6, 7)",
+        "(3, 5)",
+        "(4, 6)"
+      ],
+      "a": 0,
+      "e": "G = ((1+5+6)/3, (2+4+9)/3) = (4, 5) bulunur."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 2,
+      "q": "A(2, 3) ve B(6, 11) noktalarından geçen doğrunun eğimi kaçtır?",
+      "s": [
+        "2",
+        "1/2",
+        "−2",
+        "4"
+      ],
+      "a": 0,
+      "e": "m = (11 − 3) / (6 − 2) = 8 / 4 = 2 olur."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 2,
+      "q": "y = −3x + 7 doğrusunun eğimi kaçtır?",
+      "s": [
+        "−3",
+        "7",
+        "3",
+        "−7/3"
+      ],
+      "a": 0,
+      "e": "y = mx + n biçiminde x katsayısı eğimdir: m = −3."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 2,
+      "q": "2x − 4y + 8 = 0 doğrusunun eğimi kaçtır?",
+      "s": [
+        "1/2",
+        "2",
+        "−1/2",
+        "−2"
+      ],
+      "a": 0,
+      "e": "y = (1/2)x + 2 yazıldığında eğim m = 1/2 bulunur."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 3,
+      "q": "Eğimi 2 olan ve (1, 4) noktasından geçen doğrunun denklemi hangisidir?",
+      "s": [
+        "y = 2x + 2",
+        "y = 2x + 4",
+        "y = 2x − 2",
+        "y = x + 3"
+      ],
+      "a": 0,
+      "e": "y − 4 = 2(x − 1) ⇒ y = 2x + 2 bulunur."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 3,
+      "q": "y = 3x − 1 doğrusuna paralel ve (0, 5) noktasından geçen doğru hangisidir?",
+      "s": [
+        "y = 3x + 5",
+        "y = −3x + 5",
+        "y = (1/3)x + 5",
+        "y = 3x − 5"
+      ],
+      "a": 0,
+      "e": "Paralel doğruların eğimleri eşittir (m = 3); (0, 5) geçtiği için y = 3x + 5 olur."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 3,
+      "q": "y = 2x + 1 doğrusuna dik olan bir doğrunun eğimi kaçtır?",
+      "s": [
+        "−1/2",
+        "1/2",
+        "−2",
+        "2"
+      ],
+      "a": 0,
+      "e": "Dik doğruların eğimleri çarpımı −1 dir: 2 · m₂ = −1 ⇒ m₂ = −1/2."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 3,
+      "q": "x ekseniyle pozitif yönde 45° açı yapan doğrunun eğimi kaçtır?",
+      "s": [
+        "1",
+        "√3",
+        "0",
+        "−1"
+      ],
+      "a": 0,
+      "e": "Eğim eğim açısının tanjantıdır: tan 45° = 1."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 3,
+      "q": "x eksenini (4, 0) ve y eksenini (0, −2) noktasında kesen doğrunun eğimi kaçtır?",
+      "s": [
+        "1/2",
+        "−1/2",
+        "2",
+        "−2"
+      ],
+      "a": 0,
+      "e": "m = (−2 − 0) / (0 − 4) = −2 / −4 = 1/2 bulunur."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 3,
+      "q": "y = 2x + 1 ve y = −x + 7 doğrularının kesim noktası hangisidir?",
+      "s": [
+        "(2, 5)",
+        "(3, 4)",
+        "(1, 3)",
+        "(2, 3)"
+      ],
+      "a": 0,
+      "e": "2x + 1 = −x + 7 ⇒ 3x = 6 ⇒ x = 2 ve y = 5 olduğundan kesim noktası (2, 5) tir."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 4,
+      "q": "A(3, 4) noktasının 3x + 4y − 5 = 0 doğrusuna uzaklığı kaç birimdir?",
+      "s": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "a": 0,
+      "e": "d = |3·3 + 4·4 − 5| / √(3² + 4²) = |20| / 5 = 4 birim bulunur."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 4,
+      "q": "3x − 4y + 2 = 0 ve 3x − 4y − 13 = 0 paralel doğruları arasındaki uzaklık kaç birimdir?",
+      "s": [
+        "3",
+        "5",
+        "15",
+        "2"
+      ],
+      "a": 0,
+      "e": "d = |2 − (−13)| / √(3² + (−4)²) = 15 / 5 = 3 birim bulunur."
+    },
+    {
+      "o": "MAT.10.6.1",
+      "d": 3,
+      "q": "A(−1, 3) ve B(5, 7) noktalarını birleştiren AB doğru parçasını |AC|/|CB| = 1/2 oranında içten bölen C noktası hangisidir?",
+      "s": [
+        "(1, 13/3)",
+        "(2, 5)",
+        "(3, 17/3)",
+        "(0, 4)"
+      ],
+      "a": 0,
+      "e": "x = −1 + (1/3)·6 = 1 ve y = 3 + (1/3)·4 = 13/3 olduğundan C(1, 13/3) bulunur."
+    },
+    {
+      "o": "MAT.10.6.2",
+      "d": 3,
+      "q": "x = 5 doğrusunun eğimi için hangisi doğrudur?",
+      "s": [
+        "Tanımsızdır",
+        "Sıfırdır",
+        "5 tir",
+        "1 dir"
+      ],
+      "a": 0,
+      "e": "y eksenine paralel dikey doğruların eğimi tanımsızdır."
+    },
+    {
+      "o": "MAT.10.6.1",
+      "d": 3,
+      "q": "A(2, k) ve B(2, 9) noktaları arasındaki uzaklık 6 birim ise k nın alabileceği pozitif değerler toplamı kaçtır?",
+      "s": [
+        "18",
+        "15",
+        "12",
+        "3"
+      ],
+      "a": 0,
+      "e": "|9 − k| = 6 ⇒ k = 3 veya k = 15; pozitif değerler toplamı 3 + 15 = 18 olur."
     }
   ],
   "lise-10-matematik-t7": [
@@ -1818,6 +3157,227 @@
       ],
       "a": 0,
       "e": "(3/5) · (2/4) = 6/20 = 3/10."
+    },
+    {
+      "o": "MAT.10.7.1",
+      "d": 2,
+      "q": "P(A ∩ B) = 0,18 ve P(B) = 0,6 ise P(A | B) kaçtır?",
+      "s": [
+        "0,3",
+        "0,18",
+        "0,4",
+        "0,6"
+      ],
+      "a": 0,
+      "e": "P(A | B) = P(A ∩ B) / P(B) = 0,18 / 0,6 = 0,3 bulunur."
+    },
+    {
+      "o": "MAT.10.7.1",
+      "d": 2,
+      "q": "P(A | B) = 0,4 ve P(B) = 0,5 ise P(A ∩ B) kaçtır?",
+      "s": [
+        "0,20",
+        "0,90",
+        "0,80",
+        "0,10"
+      ],
+      "a": 0,
+      "e": "P(A ∩ B) = P(A | B) · P(B) = 0,4 · 0,5 = 0,20 olur."
+    },
+    {
+      "o": "MAT.10.7.1",
+      "d": 3,
+      "q": "Bir zar atılıyor ve gelen sayının 3 ten büyük olduğu biliniyor. Sayının çift olma olasılığı kaçtır?",
+      "s": [
+        "2/3",
+        "1/2",
+        "1/3",
+        "1/6"
+      ],
+      "a": 0,
+      "e": "3 ten büyükler {4, 5, 6} olup ikisi çift ({4, 6}) olduğundan olasılık 2/3 tür."
+    },
+    {
+      "o": "MAT.10.7.1",
+      "d": 3,
+      "q": "Bir zar atılıyor ve gelen sayının tek olduğu biliniyor. Sayının asal olma olasılığı kaçtır?",
+      "s": [
+        "2/3",
+        "1/2",
+        "1/3",
+        "1"
+      ],
+      "a": 0,
+      "e": "Tek sayılar {1, 3, 5}, bunlardan asal olanlar {3, 5} olduğundan 2/3 bulunur."
+    },
+    {
+      "o": "MAT.10.7.1",
+      "d": 3,
+      "q": "İki madeni para atılıyor ve en az birinin tura geldiği biliniyor. İkisinin de tura gelme olasılığı kaçtır?",
+      "s": [
+        "1/3",
+        "1/2",
+        "1/4",
+        "2/3"
+      ],
+      "a": 0,
+      "e": "İndirgenmiş örnek uzay {TT, TY, YT} (3 durum); TT olasılığı 1/3 olur."
+    },
+    {
+      "o": "MAT.10.7.2",
+      "d": 2,
+      "q": "Bağımsız iki A ve B olayı için P(A) = 0,4 ve P(B) = 0,5 ise P(A ∩ B) kaçtır?",
+      "s": [
+        "0,20",
+        "0,90",
+        "0,10",
+        "0,45"
+      ],
+      "a": 0,
+      "e": "Bağımsız olaylarda P(A ∩ B) = P(A) · P(B) = 0,4 · 0,5 = 0,20 dir."
+    },
+    {
+      "o": "MAT.10.7.2",
+      "d": 2,
+      "q": "A ve B bağımsız olaylar ise P(A | B) aşağıdakilerden hangisine eşittir?",
+      "s": [
+        "P(A)",
+        "P(B)",
+        "P(A) · P(B)",
+        "0"
+      ],
+      "a": 0,
+      "e": "Bağımsızlık tanımı gereği B nin gerçekleşmesi A nın olasılığını değiştirmez: P(A | B) = P(A)."
+    },
+    {
+      "o": "MAT.10.7.2",
+      "d": 3,
+      "q": "Bir para ve bir zar birlikte atılıyor. Paranın yazı ve zarın 6 gelme olasılığı kaçtır?",
+      "s": [
+        "1/12",
+        "1/6",
+        "1/8",
+        "2/3"
+      ],
+      "a": 0,
+      "e": "Bağımsız olaylar olduğundan (1/2) · (1/6) = 1/12 bulunur."
+    },
+    {
+      "o": "MAT.10.7.2",
+      "d": 3,
+      "q": "Bir atıcının hedefi vurma olasılığı 0,7 dir. Bağımsız iki atışta da hedefi vurma olasılığı kaçtır?",
+      "s": [
+        "0,49",
+        "0,70",
+        "0,35",
+        "0,91"
+      ],
+      "a": 0,
+      "e": "0,7 · 0,7 = 0,49 bulunur."
+    },
+    {
+      "o": "MAT.10.7.2",
+      "d": 3,
+      "q": "Bir torbada 3 kırmızı, 2 mavi top vardır. Geri koymaksızın art arda çekilen iki topun ikisinin de kırmızı olma olasılığı kaçtır?",
+      "s": [
+        "3/10",
+        "9/25",
+        "2/5",
+        "1/5"
+      ],
+      "a": 0,
+      "e": "İlk çekiş 3/5, ikinci çekiş 2/4 olduğundan (3/5) · (2/4) = 6/20 = 3/10 olur."
+    },
+    {
+      "o": "MAT.10.7.2",
+      "d": 3,
+      "q": "Aynı torbadan (3 kırmızı, 2 mavi) geri koyarak art arda çekilen iki topun ikisinin de kırmızı olma olasılığı kaçtır?",
+      "s": [
+        "9/25",
+        "3/10",
+        "6/25",
+        "2/5"
+      ],
+      "a": 0,
+      "e": "Geri konulduğu için bağımsızdır: (3/5) · (3/5) = 9/25 bulunur."
+    },
+    {
+      "o": "MAT.10.7.1",
+      "d": 3,
+      "q": "Bir sınıfta 12 kız ve 8 erkek vardır. Kızların 6 sı, erkeklerin 2 si gözlüklüdür. Rastgele seçilen gözlüklü bir öğrencinin kız olma olasılığı kaçtır?",
+      "s": [
+        "3/4",
+        "1/2",
+        "3/10",
+        "2/3"
+      ],
+      "a": 0,
+      "e": "Toplam 8 gözlüklüden 6 sı kız olduğu için 6/8 = 3/4 bulunur."
+    },
+    {
+      "o": "MAT.10.7.2",
+      "d": 4,
+      "q": "Ali nin bir soruyu çözme olasılığı 2/3, Veli nin 1/2 dir. İkisinin de soruyu çözememe olasılığı kaçtır?",
+      "s": [
+        "1/6",
+        "1/3",
+        "5/6",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "Çözememe olasılıkları (1/3) ve (1/2) olduğundan (1/3) · (1/2) = 1/6 olur."
+    },
+    {
+      "o": "MAT.10.7.2",
+      "d": 4,
+      "q": "Ali nin bir soruyu çözme olasılığı 2/3, Veli nin 1/2 dir. Sorunun en az biri tarafından çözülme olasılığı kaçtır?",
+      "s": [
+        "5/6",
+        "2/3",
+        "1/2",
+        "1/3"
+      ],
+      "a": 0,
+      "e": "1 − (1/3 · 1/2) = 1 − 1/6 = 5/6 bulunur."
+    },
+    {
+      "o": "MAT.10.7.1",
+      "d": 4,
+      "q": "İki zar atıldığında toplamın 8 olduğu biliniyor. Zarlardan en az birinin 4 gelme olasılığı kaçtır?",
+      "s": [
+        "1/5",
+        "2/5",
+        "1/6",
+        "1/3"
+      ],
+      "a": 0,
+      "e": "Toplamı 8 olan 5 durum {(2,6),(3,5),(4,4),(5,3),(6,2)} içinde 4 içeren yalnızca (4,4) vardır: 1/5."
+    },
+    {
+      "o": "MAT.10.7.2",
+      "d": 3,
+      "q": "P(A) = 0,5, P(B) = 0,4 ve A ile B bağımsız ise P(A ∪ B) kaçtır?",
+      "s": [
+        "0,70",
+        "0,90",
+        "0,20",
+        "0,80"
+      ],
+      "a": 0,
+      "e": "P(A ∩ B) = 0,20 olduğundan P(A ∪ B) = 0,5 + 0,4 − 0,2 = 0,70 olur."
+    },
+    {
+      "o": "MAT.10.7.1",
+      "d": 4,
+      "q": "Bir fabrikada ürünlerin %60 ını A, %40 ını B makinesi üretiyor. A nın %5 i, B nin %10 u kusurludur. Seçilen bir ürünün kusurlu olma olasılığı kaçtır?",
+      "s": [
+        "0,07",
+        "0,15",
+        "0,08",
+        "0,06"
+      ],
+      "a": 0,
+      "e": "Toplam olasılık: 0,60·0,05 + 0,40·0,10 = 0,03 + 0,04 = 0,07 bulunur."
     }
   ]
 }

@@ -259,6 +259,240 @@
       ],
       "a": 0,
       "e": "[0, 180°) aralığında tanjantı 1 olan tek açı 45°'dir."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 2,
+      "q": "Genel terimi aₙ = 3n − 4 olan dizinin 7. terimi kaçtır?",
+      "s": [
+        "17",
+        "21",
+        "14",
+        "25"
+      ],
+      "a": 0,
+      "e": "a₇ = 3(7) − 4 = 21 − 4 = 17 bulunur."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 2,
+      "q": "Genel terimi aₙ = (2n + 1) / (n + 2) olan dizinin 4. terimi kaçtır?",
+      "s": [
+        "3/2",
+        "9/5",
+        "7/6",
+        "2"
+      ],
+      "a": 0,
+      "e": "a₄ = (8 + 1) / (4 + 2) = 9 / 6 = 3/2 olur."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 2,
+      "q": "İlk terimi 4, ortak farkı 5 olan aritmetik dizinin 8. terimi kaçtır?",
+      "s": [
+        "39",
+        "44",
+        "34",
+        "40"
+      ],
+      "a": 0,
+      "e": "a₈ = a₁ + 7d = 4 + 35 = 39 bulunur."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 3,
+      "q": "Bir aritmetik dizide a₃ = 11 ve a₇ = 27 ise ortak fark (d) kaçtır?",
+      "s": [
+        "4",
+        "3",
+        "5",
+        "16"
+      ],
+      "a": 0,
+      "e": "d = (a₇ − a₃) / (7 − 3) = 16 / 4 = 4 bulunur."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 3,
+      "q": "Bir aritmetik dizide a₄ + a₈ = 30 ise a₆ kaçtır?",
+      "s": [
+        "15",
+        "12",
+        "18",
+        "20"
+      ],
+      "a": 0,
+      "e": "a₆, a₄ ve a₈ in aritmetik ortalamasıdır: 30 / 2 = 15."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 3,
+      "q": "İlk terimi 2, ortak farkı 3 olan aritmetik dizinin ilk 10 teriminin toplamı (S₁₀) kaçtır?",
+      "s": [
+        "155",
+        "145",
+        "160",
+        "150"
+      ],
+      "a": 0,
+      "e": "a₁₀ = 2 + 9·3 = 29; S₁₀ = (10/2)·(2 + 29) = 5 · 31 = 155 bulunur."
+    },
+    {
+      "o": "MAT.12.1.2",
+      "d": 2,
+      "q": "İlk terimi 2, ortak çarpanı 3 olan geometrik dizinin 4. terimi kaçtır?",
+      "s": [
+        "54",
+        "18",
+        "162",
+        "24"
+      ],
+      "a": 0,
+      "e": "a₄ = a₁ · r³ = 2 · 3³ = 2 · 27 = 54 olur."
+    },
+    {
+      "o": "MAT.12.1.2",
+      "d": 3,
+      "q": "Pozitif terimli bir geometrik dizide a₂ = 6 ve a₅ = 48 ise ortak çarpan (r) kaçtır?",
+      "s": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "a": 0,
+      "e": "r³ = a₅ / a₂ = 48 / 6 = 8 ⇒ r = 2 bulunur."
+    },
+    {
+      "o": "MAT.12.1.2",
+      "d": 3,
+      "q": "Pozitif terimli bir geometrik dizide a₃ = 4 ve a₇ = 36 ise a₅ kaçtır?",
+      "s": [
+        "12",
+        "20",
+        "16",
+        "18"
+      ],
+      "a": 0,
+      "e": "a₅² = a₃ · a₇ = 4 · 36 = 144 ⇒ a₅ = 12 bulunur."
+    },
+    {
+      "o": "MAT.12.1.2",
+      "d": 3,
+      "q": "İlk terimi 3, ortak çarpanı 2 olan geometrik dizinin ilk 5 teriminin toplamı (S₅) kaçtır?",
+      "s": [
+        "93",
+        "96",
+        "45",
+        "63"
+      ],
+      "a": 0,
+      "e": "S₅ = 3 · (2⁵ − 1) / (2 − 1) = 3 · 31 = 93 olur."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 2,
+      "q": "Sabit dizi olan aₙ = (2n + k) / (n + 3) dizisinde k kaçtır?",
+      "s": [
+        "6",
+        "3",
+        "2",
+        "9"
+      ],
+      "a": 0,
+      "e": "Sabit dizide katsayılar orantılıdır: 2/1 = k/3 ⇒ k = 6 bulunur."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 3,
+      "q": "Fibonacci dizisi 1, 1, 2, 3, 5, 8, ... şeklinde ilerler. Bu dizinin 9. terimi kaçtır?",
+      "s": [
+        "34",
+        "21",
+        "55",
+        "29"
+      ],
+      "a": 0,
+      "e": "7. terim 13, 8. terim 21, 9. terim 13 + 21 = 34 olur."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 3,
+      "q": "1 + 2 + 3 + ... + 20 toplamı kaçtır?",
+      "s": [
+        "210",
+        "200",
+        "190",
+        "220"
+      ],
+      "a": 0,
+      "e": "n(n + 1)/2 = 20 · 21 / 2 = 210 bulunur."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 3,
+      "q": "Genel terimi aₙ = n² − 5n + 4 olan dizinin kaç terimi negatiftir?",
+      "s": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "a": 0,
+      "e": "(n − 1)(n − 4) < 0 ⇒ 1 < n < 4 olduğundan n = 2 ve n = 3 için 2 terim negatiftir."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 3,
+      "q": "x − 1, x + 2 ve 4x − 1 sayıları bir aritmetik dizinin ardışık üç terimi ise x kaçtır?",
+      "s": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "a": 0,
+      "e": "2(x + 2) = (x − 1) + (4x − 1) ⇒ 2x + 4 = 5x − 2 ⇒ 3x = 6 ⇒ x = 2 bulunur."
+    },
+    {
+      "o": "MAT.12.1.2",
+      "d": 3,
+      "q": "2, x, 18 sayıları pozitif terimli bir geometrik dizinin ardışık üç terimi ise x kaçtır?",
+      "s": [
+        "6",
+        "10",
+        "9",
+        "12"
+      ],
+      "a": 0,
+      "e": "x² = 2 · 18 = 36 ⇒ x = 6 bulunur."
+    },
+    {
+      "o": "MAT.12.1.1",
+      "d": 4,
+      "q": "Bir aritmetik dizide ilk n terim toplamı Sₙ = n² + 2n ise dizinin 5. terimi (a₅) kaçtır?",
+      "s": [
+        "11",
+        "35",
+        "9",
+        "13"
+      ],
+      "a": 0,
+      "e": "a₅ = S₅ − S₄ = (25 + 10) − (16 + 8) = 35 − 24 = 11 bulunur."
+    },
+    {
+      "o": "MAT.12.1.2",
+      "d": 4,
+      "q": "Hem aritmetik hem de geometrik dizi olan bir dizi için ne söylenebilir?",
+      "s": [
+        "Sabit dizidir",
+        "Artan dizidir",
+        "Azalan dizidir",
+        "Böyle bir dizi yoktur"
+      ],
+      "a": 0,
+      "e": "Tüm terimleri eşit olan sabit diziler hem d = 0 ile aritmetik hem r = 1 ile geometrik dizidir."
     }
   ],
   "lise-12-matematik-t2": [
@@ -521,6 +755,227 @@
       ],
       "a": 0,
       "e": "Süreklilik için lim(x→a⁻)f(x) = lim(x→a⁺)f(x) = f(a) şartı sağlanmalıdır."
+    },
+    {
+      "o": "MAT.12.1.3",
+      "d": 2,
+      "q": "Aşağıdaki ifadelerden hangisi bir polinomdur?",
+      "s": [
+        "3x² − √2·x + 5",
+        "x⁻¹ + 2x",
+        "√x + 4",
+        "2/x + x²"
+      ],
+      "a": 0,
+      "e": "Polinomda x in tüm üsleri doğal sayı olmalıdır; yalnızca 3x² − √2·x + 5 bu koşulu sağlar."
+    },
+    {
+      "o": "MAT.12.1.3",
+      "d": 2,
+      "q": "P(x) = 4x³ − 2x² + 5x − 3 polinomunun sabit terimi kaçtır?",
+      "s": [
+        "−3",
+        "4",
+        "3",
+        "5"
+      ],
+      "a": 0,
+      "e": "Sabit terim P(0) = −3 tür."
+    },
+    {
+      "o": "MAT.12.1.3",
+      "d": 2,
+      "q": "P(x) = (2x − 1)³ + 4x polinomunun katsayılar toplamı kaçtır?",
+      "s": [
+        "5",
+        "3",
+        "1",
+        "7"
+      ],
+      "a": 0,
+      "e": "Katsayılar toplamı P(1) = (2 − 1)³ + 4 = 1 + 4 = 5 bulunur."
+    },
+    {
+      "o": "MAT.12.1.3",
+      "d": 3,
+      "q": "der[P(x)] = 4 ve der[Q(x)] = 3 ise der[P(x) · Q(x)] kaçtır?",
+      "s": [
+        "7",
+        "12",
+        "4",
+        "1"
+      ],
+      "a": 0,
+      "e": "Çarpımın derecesi derecelerin toplamına eşittir: 4 + 3 = 7."
+    },
+    {
+      "o": "MAT.12.1.3",
+      "d": 3,
+      "q": "der[P(x)] = 5 ise der[P(x²)] kaçtır?",
+      "s": [
+        "10",
+        "7",
+        "25",
+        "5"
+      ],
+      "a": 0,
+      "e": "x yerine x² konulduğunda derece 2 katına çıkar: 5 · 2 = 10."
+    },
+    {
+      "o": "MAT.12.1.4",
+      "d": 2,
+      "q": "P(x) = x³ − 3x² + 2x + 5 polinomunun (x − 2) ile bölümünden kalan kaçtır?",
+      "s": [
+        "5",
+        "1",
+        "−3",
+        "9"
+      ],
+      "a": 0,
+      "e": "Kalan P(2) = 8 − 12 + 4 + 5 = 5 bulunur."
+    },
+    {
+      "o": "MAT.12.1.4",
+      "d": 3,
+      "q": "P(x) = 2x³ + kx − 4 polinomu (x + 1) ile tam bölünüyorsa k kaçtır?",
+      "s": [
+        "−6",
+        "6",
+        "2",
+        "−2"
+      ],
+      "a": 0,
+      "e": "P(−1) = 0 ⇒ −2 − k − 4 = 0 ⇒ k = −6 bulunur."
+    },
+    {
+      "o": "MAT.12.1.4",
+      "d": 3,
+      "q": "P(x) polinomunun (x − 1) ile bölümünden kalan 4, (x − 2) ile bölümünden kalan 7 ise (x − 1)(x − 2) ile bölümünden kalan hangisidir?",
+      "s": [
+        "3x + 1",
+        "3x − 1",
+        "2x + 2",
+        "x + 3"
+      ],
+      "a": 0,
+      "e": "Kalan ax + b ise a + b = 4 ve 2a + b = 7 ⇒ a = 3, b = 1 olduğundan kalan 3x + 1 dir."
+    },
+    {
+      "o": "MAT.12.1.5",
+      "d": 2,
+      "q": "x² − 16 ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+      "s": [
+        "(x − 4)(x + 4)",
+        "(x − 4)²",
+        "(x − 8)(x + 2)",
+        "(x + 4)²"
+      ],
+      "a": 0,
+      "e": "İki kare farkından x² − 4² = (x − 4)(x + 4) olur."
+    },
+    {
+      "o": "MAT.12.1.5",
+      "d": 2,
+      "q": "x² − 7x + 12 ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+      "s": [
+        "(x − 3)(x − 4)",
+        "(x + 3)(x + 4)",
+        "(x − 2)(x − 6)",
+        "(x − 3)(x + 4)"
+      ],
+      "a": 0,
+      "e": "Çarpımları +12, toplamları −7 olan sayılar −3 ve −4 tür."
+    },
+    {
+      "o": "MAT.12.1.5",
+      "d": 3,
+      "q": "x³ − 8 ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+      "s": [
+        "(x − 2)(x² + 2x + 4)",
+        "(x − 2)(x² − 2x + 4)",
+        "(x − 2)³",
+        "(x + 2)(x² − 2x + 4)"
+      ],
+      "a": 0,
+      "e": "İki küp farkı özdeşliğinden a³ − b³ = (a − b)(a² + ab + b²) uygulanır."
+    },
+    {
+      "o": "MAT.12.1.5",
+      "d": 3,
+      "q": "(x² − 9) / (x² − 3x) ifadesinin en sade hâli (x ≠ 0, 3) hangisidir?",
+      "s": [
+        "(x + 3) / x",
+        "(x − 3) / x",
+        "x + 3",
+        "3 / x"
+      ],
+      "a": 0,
+      "e": "[(x − 3)(x + 3)] / [x(x − 3)] = (x + 3) / x bulunur."
+    },
+    {
+      "o": "MAT.12.1.3",
+      "d": 3,
+      "q": "P(x + 1) = x² + 3x − 2 olduğuna göre P(3) kaçtır?",
+      "s": [
+        "8",
+        "16",
+        "4",
+        "10"
+      ],
+      "a": 0,
+      "e": "x + 1 = 3 ⇒ x = 2 yazılır: P(3) = 4 + 6 − 2 = 8 bulunur."
+    },
+    {
+      "o": "MAT.12.1.3",
+      "d": 3,
+      "q": "P(x) = (a − 2)x² + (b + 3)x + c − 1 sıfır polinomu ise a + b + c toplamı kaçtır?",
+      "s": [
+        "0",
+        "2",
+        "−2",
+        "6"
+      ],
+      "a": 0,
+      "e": "Sıfır polinomunda tüm katsayılar 0 dır: a = 2, b = −3, c = 1; toplam 2 − 3 + 1 = 0."
+    },
+    {
+      "o": "MAT.12.1.5",
+      "d": 3,
+      "q": "a + b = 5 ve a · b = 3 ise a² + b² toplamı kaçtır?",
+      "s": [
+        "19",
+        "25",
+        "22",
+        "16"
+      ],
+      "a": 0,
+      "e": "(a + b)² − 2ab = 25 − 6 = 19 bulunur."
+    },
+    {
+      "o": "MAT.12.1.5",
+      "d": 4,
+      "q": "a − b = 4 ve a · b = 5 ise a³ − b³ değeri kaçtır?",
+      "s": [
+        "124",
+        "64",
+        "84",
+        "104"
+      ],
+      "a": 0,
+      "e": "a³ − b³ = (a − b)³ + 3ab(a − b) = 64 + 3·5·4 = 64 + 60 = 124 bulunur."
+    },
+    {
+      "o": "MAT.12.1.4",
+      "d": 4,
+      "q": "P(x) = x⁴ − 2x² + 3 polinomunun (x² − 2) ile bölümünden kalan kaçtır?",
+      "s": [
+        "3",
+        "1",
+        "5",
+        "−1"
+      ],
+      "a": 0,
+      "e": "x² = 2 yazılırsa kalan 2² − 2(2) + 3 = 4 − 4 + 3 = 3 bulunur."
     }
   ],
   "lise-12-matematik-t3": [
@@ -783,6 +1238,227 @@
       ],
       "a": 0,
       "e": "Standart çember denklemi (x − a)² + (y − b)² = r² olduğundan (x − 2)² + (y + 3)² = 25."
+    },
+    {
+      "o": "MAT.12.2.1",
+      "d": 2,
+      "q": "Bir çemberde 110° lik yayı gören merkez açının ölçüsü kaç derecedir?",
+      "s": [
+        "110°",
+        "55°",
+        "220°",
+        "70°"
+      ],
+      "a": 0,
+      "e": "Merkez açının ölçüsü gördüğü yayın ölçüsüne eşittir: 110°."
+    },
+    {
+      "o": "MAT.12.2.1",
+      "d": 2,
+      "q": "Bir çemberde 65° lik çevre açının gördüğü yayın ölçüsü kaç derecedir?",
+      "s": [
+        "130°",
+        "65°",
+        "32,5°",
+        "115°"
+      ],
+      "a": 0,
+      "e": "Çevre açı gördüğü yayın yarısı olduğundan yay 2 · 65° = 130° dir."
+    },
+    {
+      "o": "MAT.12.2.1",
+      "d": 2,
+      "q": "Çemberin bir kirişi ile bu kirişin uç noktasından geçen teğetin oluşturduğu 40° lik teğet-kiriş açının gördüğü yay kaç derecedir?",
+      "s": [
+        "80°",
+        "40°",
+        "20°",
+        "100°"
+      ],
+      "a": 0,
+      "e": "Teğet-kiriş açı gördüğü yayın yarısına eşittir: 2 · 40° = 80°."
+    },
+    {
+      "o": "MAT.12.2.1",
+      "d": 3,
+      "q": "Bir çemberde kesişen iki kirişin oluşturduğu iç açının gördüğü yaylar 70° ve 50° ise bu iç açı kaç derecedir?",
+      "s": [
+        "60°",
+        "10°",
+        "120°",
+        "35°"
+      ],
+      "a": 0,
+      "e": "İç açı gördüğü iki yayın ölçüleri toplamının yarısıdır: (70° + 50°)/2 = 60°."
+    },
+    {
+      "o": "MAT.12.2.1",
+      "d": 3,
+      "q": "Çember dışındaki bir noktadan çizilen iki kesenin oluşturduğu dış açının gördüğü yaylar 130° ve 40° ise bu dış açı kaç derecedir?",
+      "s": [
+        "45°",
+        "85°",
+        "90°",
+        "35°"
+      ],
+      "a": 0,
+      "e": "Dış açı gördüğü yayların farkının yarısıdır: (130° − 40°)/2 = 45°."
+    },
+    {
+      "o": "MAT.12.2.1",
+      "d": 3,
+      "q": "Bir kirişler dörtgeninde karşılıklı iki iç açının ölçüleri toplamı kaç derecedir?",
+      "s": [
+        "180°",
+        "90°",
+        "360°",
+        "270°"
+      ],
+      "a": 0,
+      "e": "Kirişler dörtgeninde karşılıklı açılar bütünler olup toplamları 180° dir."
+    },
+    {
+      "o": "MAT.12.2.2",
+      "d": 2,
+      "q": "Merkezden bir kirişe indirilen dikme, kirişi nasıl böler?",
+      "s": [
+        "İki eşit parçaya böler",
+        "1:2 oranında böler",
+        "Üç eşit parçaya böler",
+        "Değiştirmez"
+      ],
+      "a": 0,
+      "e": "Çember merkezinden kirişe indirilen dikme kirişi daima ortalar."
+    },
+    {
+      "o": "MAT.12.2.2",
+      "d": 3,
+      "q": "Yarıçapı 10 cm olan çemberde merkeze 6 cm uzaklıktaki kirişin uzunluğu kaç cm dir?",
+      "s": [
+        "16",
+        "8",
+        "12",
+        "14"
+      ],
+      "a": 0,
+      "e": "6-8-10 dik üçgeninden kirişin yarısı 8 cm, tamamı 16 cm bulunur."
+    },
+    {
+      "o": "MAT.12.2.2",
+      "d": 3,
+      "q": "Bir çemberde iki kiriş içte kesişiyor. Birinci kirişin parçaları 3 ve 8 cm, ikinci kirişin bir parçası 4 cm ise diğer parçası kaç cm dir?",
+      "s": [
+        "6",
+        "5",
+        "7",
+        "12"
+      ],
+      "a": 0,
+      "e": "İç kuvvetten 3 · 8 = 4 · x ⇒ x = 6 cm bulunur."
+    },
+    {
+      "o": "MAT.12.2.2",
+      "d": 3,
+      "q": "Çember dışındaki P noktasından çembere çizilen teğet uzunluğu |PT| = 6 cm, kesenin dış parçası |PA| = 4 cm ise |PB| tamamı kaç cm dir?",
+      "s": [
+        "9",
+        "5",
+        "8",
+        "10"
+      ],
+      "a": 0,
+      "e": "Dış kuvvetten |PT|² = |PA| · |PB| ⇒ 36 = 4 · |PB| ⇒ |PB| = 9 cm bulunur."
+    },
+    {
+      "o": "MAT.12.2.3",
+      "d": 2,
+      "q": "Yarıçapı 6 cm olan çemberin çevresi kaç π cm dir?",
+      "s": [
+        "12π",
+        "6π",
+        "36π",
+        "18π"
+      ],
+      "a": 0,
+      "e": "Çevre = 2πr = 2π(6) = 12π cm bulunur."
+    },
+    {
+      "o": "MAT.12.2.3",
+      "d": 2,
+      "q": "Yarıçapı 5 cm olan dairenin alanı kaç π cm² dir?",
+      "s": [
+        "25π",
+        "10π",
+        "50π",
+        "15π"
+      ],
+      "a": 0,
+      "e": "Alan = πr² = π(5²) = 25π cm² dir."
+    },
+    {
+      "o": "MAT.12.2.3",
+      "d": 3,
+      "q": "Yarıçapı 6 cm ve merkez açısı 60° olan daire diliminin alanı kaç π cm² dir?",
+      "s": [
+        "6π",
+        "12π",
+        "3π",
+        "36π"
+      ],
+      "a": 0,
+      "e": "Dilim alanı = πr² · (60/360) = 36π / 6 = 6π cm² bulunur."
+    },
+    {
+      "o": "MAT.12.2.3",
+      "d": 3,
+      "q": "Yarıçapı 9 cm olan çemberde 40° lik merkez açının gördüğü yayın uzunluğu kaç π cm dir?",
+      "s": [
+        "2π",
+        "4π",
+        "3π",
+        "π"
+      ],
+      "a": 0,
+      "e": "Yay uzunluğu = 2πr · (40/360) = 18π / 9 = 2π cm olur."
+    },
+    {
+      "o": "MAT.12.2.2",
+      "d": 3,
+      "q": "Bir teğetler dörtgeninin üç kenarı sırasıyla 5, 8 ve 9 cm ise dördüncü kenar (8 in karşısındaki) kaç cm dir?",
+      "s": [
+        "6",
+        "4",
+        "7",
+        "12"
+      ],
+      "a": 0,
+      "e": "Teğetler dörtgeninde karşılıklı kenar toplamları eşittir: 5 + 9 = 8 + x ⇒ x = 6 cm."
+    },
+    {
+      "o": "MAT.12.2.3",
+      "d": 4,
+      "q": "İç yarıçapı 3 cm, dış yarıçapı 5 cm olan daire halkasının alanı kaç π cm² dir?",
+      "s": [
+        "16π",
+        "8π",
+        "25π",
+        "4π"
+      ],
+      "a": 0,
+      "e": "Halka alanı = π(R² − r²) = π(25 − 9) = 16π cm² bulunur."
+    },
+    {
+      "o": "MAT.12.2.1",
+      "d": 3,
+      "q": "Çember dışındaki bir noktadan çembere çizilen iki teğet arasındaki açı 50° ise teğet noktaları arasındaki küçük yay kaç derecedir?",
+      "s": [
+        "130°",
+        "50°",
+        "100°",
+        "140°"
+      ],
+      "a": 0,
+      "e": "Dış teğet açısı ile küçük yayın toplamı 180° dir: 180° − 50° = 130°."
     }
   ],
   "lise-12-matematik-t4": [
@@ -1045,6 +1721,227 @@
       ],
       "a": 0,
       "e": "Pisagor bağıntısından l = √(6² + 8²) = 10 cm."
+    },
+    {
+      "o": "MAT.12.3.1",
+      "d": 2,
+      "q": "Ayrıtları 3, 4 ve 5 cm olan dikdörtgenler prizmasının hacmi kaç cm³ tür?",
+      "s": [
+        "60",
+        "47",
+        "94",
+        "30"
+      ],
+      "a": 0,
+      "e": "Hacim = a · b · c = 3 · 4 · 5 = 60 cm³ bulunur."
+    },
+    {
+      "o": "MAT.12.3.1",
+      "d": 2,
+      "q": "Bir ayrıtı 5 cm olan küpün yüzey alanı kaç cm² dir?",
+      "s": [
+        "150",
+        "125",
+        "100",
+        "75"
+      ],
+      "a": 0,
+      "e": "Küpün yüzey alanı = 6a² = 6 · 25 = 150 cm² bulunur."
+    },
+    {
+      "o": "MAT.12.3.1",
+      "d": 3,
+      "q": "Ayrıtları 2, 3 ve 6 cm olan dikdörtgenler prizmasının cisim köşegeni kaç cm dir?",
+      "s": [
+        "7",
+        "11",
+        "6",
+        "√41"
+      ],
+      "a": 0,
+      "e": "Cisim köşegeni = √(2² + 3² + 6²) = √(4 + 9 + 36) = √49 = 7 cm bulunur."
+    },
+    {
+      "o": "MAT.12.3.1",
+      "d": 2,
+      "q": "Taban yarıçapı 3 cm ve yüksekliği 8 cm olan dik dairesel silindirin hacmi kaç π cm³ tür?",
+      "s": [
+        "72π",
+        "24π",
+        "48π",
+        "36π"
+      ],
+      "a": 0,
+      "e": "V = πr²h = π · 9 · 8 = 72π cm³ olur."
+    },
+    {
+      "o": "MAT.12.3.1",
+      "d": 3,
+      "q": "Taban yarıçapı 4 cm ve yüksekliği 5 cm olan dik dairesel silindirin yanal alanı kaç π cm² dir?",
+      "s": [
+        "40π",
+        "20π",
+        "80π",
+        "32π"
+      ],
+      "a": 0,
+      "e": "Yanal alan = 2πrh = 2π · 4 · 5 = 40π cm² bulunur."
+    },
+    {
+      "o": "MAT.12.3.2",
+      "d": 2,
+      "q": "Taban yarıçapı 3 cm ve yüksekliği 7 cm olan dik dairesel koninin hacmi kaç π cm³ tür?",
+      "s": [
+        "21π",
+        "63π",
+        "42π",
+        "14π"
+      ],
+      "a": 0,
+      "e": "Koni hacmi = (1/3)πr²h = (1/3)π · 9 · 7 = 21π cm³ bulunur."
+    },
+    {
+      "o": "MAT.12.3.2",
+      "d": 3,
+      "q": "Taban yarıçapı 6 cm ve yüksekliği 8 cm olan dik koninin ana doğrusu (l) kaç cm dir?",
+      "s": [
+        "10",
+        "14",
+        "12",
+        "√28"
+      ],
+      "a": 0,
+      "e": "r-h-l dik üçgeninde 6-8-10 dan ana doğru l = 10 cm olur."
+    },
+    {
+      "o": "MAT.12.3.2",
+      "d": 3,
+      "q": "Taban yarıçapı 5 cm ve ana doğrusu 13 cm olan dik koninin yanal alanı kaç π cm² dir?",
+      "s": [
+        "65π",
+        "60π",
+        "130π",
+        "25π"
+      ],
+      "a": 0,
+      "e": "Koninin yanal alanı = πrl = π · 5 · 13 = 65π cm² bulunur."
+    },
+    {
+      "o": "MAT.12.3.2",
+      "d": 3,
+      "q": "Taban ayrıtı 6 cm ve yüksekliği 9 cm olan kare dik piramidin hacmi kaç cm³ tür?",
+      "s": [
+        "108",
+        "324",
+        "162",
+        "54"
+      ],
+      "a": 0,
+      "e": "V = (1/3) · Taban alanı · h = (1/3) · 36 · 9 = 108 cm³ bulunur."
+    },
+    {
+      "o": "MAT.12.3.3",
+      "d": 2,
+      "q": "Yarıçapı 5 cm olan kürenin yüzey alanı kaç π cm² dir?",
+      "s": [
+        "100π",
+        "25π",
+        "50π",
+        "200π"
+      ],
+      "a": 0,
+      "e": "Küre yüzey alanı = 4πr² = 4π · 25 = 100π cm² bulunur."
+    },
+    {
+      "o": "MAT.12.3.3",
+      "d": 2,
+      "q": "Yarıçapı 6 cm olan kürenin hacmi kaç π cm³ tür?",
+      "s": [
+        "288π",
+        "144π",
+        "216π",
+        "36π"
+      ],
+      "a": 0,
+      "e": "V = (4/3)πr³ = (4/3)π · 216 = 288π cm³ olur."
+    },
+    {
+      "o": "MAT.12.3.3",
+      "d": 3,
+      "q": "Yarıçapı 5 cm olan bir küre, merkezinden 3 cm uzaklıkta bir düzlemle kesiliyor. Oluşan kesit dairenin yarıçapı kaç cm dir?",
+      "s": [
+        "4",
+        "3",
+        "2",
+        "√34"
+      ],
+      "a": 0,
+      "e": "3-4-5 dik üçgeninden kesit yarıçapı √(5² − 3²) = 4 cm bulunur."
+    },
+    {
+      "o": "MAT.12.3.1",
+      "d": 3,
+      "q": "Taban yarıçapı ve yüksekliği aynı olan bir silindir ile bir koninin hacimleri oranı (V_silindir / V_koni) kaçtır?",
+      "s": [
+        "3",
+        "2",
+        "4",
+        "1/3"
+      ],
+      "a": 0,
+      "e": "Silindir hacmi πr²h, koni hacmi (1/3)πr²h olduğundan oran 3 tür."
+    },
+    {
+      "o": "MAT.12.3.3",
+      "d": 3,
+      "q": "Yarıçapı 2 katına çıkarılan bir kürenin hacmi kaç katına çıkar?",
+      "s": [
+        "8",
+        "4",
+        "2",
+        "6"
+      ],
+      "a": 0,
+      "e": "Hacim r³ ile orantılı olduğundan 2³ = 8 katına çıkar."
+    },
+    {
+      "o": "MAT.12.3.1",
+      "d": 3,
+      "q": "Hacmi 125 cm³ olan bir küpün cisim köşegeni kaç cm dir?",
+      "s": [
+        "5√3",
+        "5√2",
+        "15",
+        "25"
+      ],
+      "a": 0,
+      "e": "a³ = 125 ⇒ a = 5 cm; küpün cisim köşegeni a√3 = 5√3 cm bulunur."
+    },
+    {
+      "o": "MAT.12.3.2",
+      "d": 4,
+      "q": "Taban ayrıtı 6 cm ve yan yüz yüksekliği 5 cm olan kare dik piramidin yanal alanı kaç cm² dir?",
+      "s": [
+        "60",
+        "120",
+        "96",
+        "30"
+      ],
+      "a": 0,
+      "e": "4 eş ikizkenar üçgen yan yüz: 4 · (6 · 5 / 2) = 60 cm² bulunur."
+    },
+    {
+      "o": "MAT.12.3.3",
+      "d": 4,
+      "q": "Yarıçapı 3 cm olan bir yarım kürenin toplam yüzey alanı (taban dairesi dahil) kaç π cm² dir?",
+      "s": [
+        "27π",
+        "18π",
+        "36π",
+        "9π"
+      ],
+      "a": 0,
+      "e": "Yarım küre kabuğu 2πr² = 18π, taban dairesi πr² = 9π; toplam 27π cm² olur."
     }
   ],
   "lise-12-matematik-t5": [
@@ -1307,6 +2204,227 @@
       ],
       "a": 0,
       "e": "f(x) = x(20−x) = 20x − x² ⇒ f'(x) = 20 − 2x = 0 ⇒ x = 10. Çarpım 10·10 = 100."
+    },
+    {
+      "o": "MAT.12.4.1",
+      "d": 2,
+      "q": "lim (x → 3) (2x² − 5x + 1) değeri kaçtır?",
+      "s": [
+        "4",
+        "10",
+        "−2",
+        "7"
+      ],
+      "a": 0,
+      "e": "Polinomda doğrudan yerine yazılır: 2(9) − 15 + 1 = 4 bulunur."
+    },
+    {
+      "o": "MAT.12.4.1",
+      "d": 2,
+      "q": "lim (x → −1) (x³ + 4x − 2) değeri kaçtır?",
+      "s": [
+        "−7",
+        "−5",
+        "1",
+        "3"
+      ],
+      "a": 0,
+      "e": "(−1)³ + 4(−1) − 2 = −1 − 4 − 2 = −7 bulunur."
+    },
+    {
+      "o": "MAT.12.4.2",
+      "d": 2,
+      "q": "lim (x → 2) (x² − 4) / (x − 2) değeri kaçtır?",
+      "s": [
+        "4",
+        "0",
+        "2",
+        "Tanımsız"
+      ],
+      "a": 0,
+      "e": "0/0 belirsizliği sadeleştirilir: (x − 2)(x + 2)/(x − 2) = x + 2 → 2 + 2 = 4."
+    },
+    {
+      "o": "MAT.12.4.2",
+      "d": 3,
+      "q": "lim (x → 1) (x² + 2x − 3) / (x − 1) değeri kaçtır?",
+      "s": [
+        "4",
+        "2",
+        "0",
+        "3"
+      ],
+      "a": 0,
+      "e": "Pay (x − 1)(x + 3) diye ayrılır; sadeleşince x + 3 → 1 + 3 = 4 olur."
+    },
+    {
+      "o": "MAT.12.4.2",
+      "d": 3,
+      "q": "lim (x → 2) (x³ − 8) / (x − 2) değeri kaçtır?",
+      "s": [
+        "12",
+        "4",
+        "8",
+        "6"
+      ],
+      "a": 0,
+      "e": "(x − 2)(x² + 2x + 4)/(x − 2) → 4 + 4 + 4 = 12 bulunur."
+    },
+    {
+      "o": "MAT.12.4.2",
+      "d": 3,
+      "q": "lim (x → 4) (√x − 2) / (x − 4) değeri kaçtır?",
+      "s": [
+        "1/4",
+        "1/2",
+        "4",
+        "0"
+      ],
+      "a": 0,
+      "e": "x − 4 = (√x − 2)(√x + 2) olduğundan 1 / (√x + 2) → 1 / (2 + 2) = 1/4 olur."
+    },
+    {
+      "o": "MAT.12.4.2",
+      "d": 3,
+      "q": "lim (x → 0) (sin 5x) / x değeri kaçtır?",
+      "s": [
+        "5",
+        "1",
+        "0",
+        "1/5"
+      ],
+      "a": 0,
+      "e": "Temel trigonometrik limitten lim (x→0) sin(ax)/x = a = 5 bulunur."
+    },
+    {
+      "o": "MAT.12.4.2",
+      "d": 3,
+      "q": "lim (x → 0) (tan 3x) / (sin 2x) değeri kaçtır?",
+      "s": [
+        "3/2",
+        "2/3",
+        "6",
+        "1"
+      ],
+      "a": 0,
+      "e": "x → 0 iken katsayılar oranı 3/2 bulunur."
+    },
+    {
+      "o": "MAT.12.4.1",
+      "d": 3,
+      "q": "lim (x → ∞) (3x² + 5x − 1) / (6x² − 2) değeri kaçtır?",
+      "s": [
+        "1/2",
+        "3",
+        "0",
+        "∞"
+      ],
+      "a": 0,
+      "e": "Pay ve paydanın dereceleri eşit olduğundan baş katsayılar oranı 3/6 = 1/2 olur."
+    },
+    {
+      "o": "MAT.12.4.1",
+      "d": 3,
+      "q": "lim (x → ∞) (4x + 7) / (x² + 1) değeri kaçtır?",
+      "s": [
+        "0",
+        "4",
+        "∞",
+        "7"
+      ],
+      "a": 0,
+      "e": "Paydanın derecesi paydan büyük olduğundan x → ∞ iken limit 0 dır."
+    },
+    {
+      "o": "MAT.12.4.3",
+      "d": 2,
+      "q": "Bir f fonksiyonunun x = a noktasında limitinin var olabilmesi için hangi koşul gereklidir?",
+      "s": [
+        "Sağdan ve soldan limitler eşit ve sonlu olmalıdır",
+        "f(a) tanımlı olmalıdır",
+        "f(a) = 0 olmalıdır",
+        "Fonksiyon doğrusal olmalıdır"
+      ],
+      "a": 0,
+      "e": "Limitin varlığı için sağdan ve soldan limitlerin birbirine eşit ve gerçek sayı olması yeterlidir."
+    },
+    {
+      "o": "MAT.12.4.3",
+      "d": 3,
+      "q": "lim (x → 3⁺) |x − 3| / (x − 3) sağdan limiti kaçtır?",
+      "s": [
+        "1",
+        "−1",
+        "0",
+        "3"
+      ],
+      "a": 0,
+      "e": "x > 3 iken |x − 3| = x − 3 olduğundan oran 1 olur."
+    },
+    {
+      "o": "MAT.12.4.3",
+      "d": 3,
+      "q": "lim (x → 3⁻) |x − 3| / (x − 3) soldan limiti kaçtır?",
+      "s": [
+        "−1",
+        "1",
+        "0",
+        "−3"
+      ],
+      "a": 0,
+      "e": "x < 3 iken |x − 3| = −(x − 3) olduğundan oran −1 bulunur."
+    },
+    {
+      "o": "MAT.12.4.4",
+      "d": 2,
+      "q": "f(x) = (x + 2) / (x² − 16) fonksiyonu hangi x değerlerinde süreksizdir?",
+      "s": [
+        "−4 ve 4",
+        "Sadece −2",
+        "0 ve 16",
+        "Her yerde süreklidir"
+      ],
+      "a": 0,
+      "e": "Paydayı sıfır yapan x = −4 ve x = 4 noktalarında fonksiyon tanımsız ve süreksizdir."
+    },
+    {
+      "o": "MAT.12.4.4",
+      "d": 3,
+      "q": "Bir fonksiyonun x = a noktasında sürekli olması için limit değeri neye eşit olmalıdır?",
+      "s": [
+        "f(a) değerine",
+        "Sıfıra",
+        "f′(a) değerine",
+        "a değerine"
+      ],
+      "a": 0,
+      "e": "Süreklilik koşulu: lim (x→a) f(x) = f(a) olmalıdır."
+    },
+    {
+      "o": "MAT.12.4.4",
+      "d": 4,
+      "q": "x < 2 için f(x) = 3x + k, x ≥ 2 için f(x) = x² + 5 olarak tanımlı fonksiyon x = 2 de sürekli ise k kaçtır?",
+      "s": [
+        "3",
+        "5",
+        "1",
+        "9"
+      ],
+      "a": 0,
+      "e": "Soldan limit 6 + k, sağdan limit ve değer 4 + 5 = 9; 6 + k = 9 ⇒ k = 3 bulunur."
+    },
+    {
+      "o": "MAT.12.4.2",
+      "d": 4,
+      "q": "lim (x → 2) (x² + ax − 6) / (x − 2) limiti bir gerçek sayı ise a kaçtır?",
+      "s": [
+        "1",
+        "−1",
+        "3",
+        "2"
+      ],
+      "a": 0,
+      "e": "Payda 0 olduğundan pay da x = 2 de 0 olmalıdır: 4 + 2a − 6 = 0 ⇒ a = 1."
     }
   ],
   "lise-12-matematik-t6": [
@@ -1569,6 +2687,227 @@
       ],
       "a": 0,
       "e": "İntegralin türevi integralin içindeki ifadeyi verir: x² + 5."
+    },
+    {
+      "o": "MAT.12.4.5",
+      "d": 1,
+      "q": "f(x) = 7 sabit fonksiyonunun türevi f′(x) kaçtır?",
+      "s": [
+        "0",
+        "7",
+        "1",
+        "7x"
+      ],
+      "a": 0,
+      "e": "Sabit bir sayının türevi daima 0 dır."
+    },
+    {
+      "o": "MAT.12.4.5",
+      "d": 2,
+      "q": "f(x) = x⁵ − 4x² + 3x − 1 fonksiyonunun türevi f′(x) hangisidir?",
+      "s": [
+        "5x⁴ − 8x + 3",
+        "5x⁴ − 4x + 3",
+        "x⁴ − 8x + 3",
+        "5x⁵ − 8x + 3"
+      ],
+      "a": 0,
+      "e": "Kuvvet kuralıyla (xⁿ)′ = n·xⁿ⁻¹ uygulanır: 5x⁴ − 8x + 3."
+    },
+    {
+      "o": "MAT.12.4.5",
+      "d": 2,
+      "q": "f(x) = 2x³ − 3x + 4 olduğuna göre f′(2) değeri kaçtır?",
+      "s": [
+        "21",
+        "24",
+        "18",
+        "15"
+      ],
+      "a": 0,
+      "e": "f′(x) = 6x² − 3 olup f′(2) = 6(4) − 3 = 21 bulunur."
+    },
+    {
+      "o": "MAT.12.4.5",
+      "d": 2,
+      "q": "f(x) = √x fonksiyonunun türevi f′(x) hangisidir?",
+      "s": [
+        "1 / (2√x)",
+        "2√x",
+        "1 / √x",
+        "−1 / (2√x)"
+      ],
+      "a": 0,
+      "e": "(x^(1/2))′ = (1/2)x^(−1/2) = 1 / (2√x) bulunur."
+    },
+    {
+      "o": "MAT.12.4.5",
+      "d": 3,
+      "q": "f(x) = 1 / x fonksiyonunun türevi f′(x) hangisidir?",
+      "s": [
+        "−1 / x²",
+        "1 / x²",
+        "−1 / x",
+        "ln x"
+      ],
+      "a": 0,
+      "e": "(x⁻¹)′ = −1 · x⁻² = −1 / x² olur."
+    },
+    {
+      "o": "MAT.12.4.6",
+      "d": 3,
+      "q": "f(x) = (2x − 1)(x + 3) fonksiyonu için f′(1) kaçtır?",
+      "s": [
+        "9",
+        "7",
+        "5",
+        "11"
+      ],
+      "a": 0,
+      "e": "Çarpım kuralı: f′(x) = 2(x + 3) + (2x − 1)·1 = 4x + 5 ⇒ f′(1) = 9 bulunur."
+    },
+    {
+      "o": "MAT.12.4.6",
+      "d": 3,
+      "q": "f(x) = (x + 1) / (x − 1) fonksiyonu için f′(2) kaçtır?",
+      "s": [
+        "−2",
+        "2",
+        "−1",
+        "1"
+      ],
+      "a": 0,
+      "e": "Bölüm kuralı: f′(x) = [(x − 1) − (x + 1)] / (x − 1)² = −2 / (x − 1)² ⇒ f′(2) = −2."
+    },
+    {
+      "o": "MAT.12.4.6",
+      "d": 3,
+      "q": "f(x) = (3x − 2)⁴ fonksiyonunun türevi f′(x) hangisidir?",
+      "s": [
+        "12(3x − 2)³",
+        "4(3x − 2)³",
+        "3(3x − 2)³",
+        "12(3x − 2)⁴"
+      ],
+      "a": 0,
+      "e": "Zincir kuralıyla 4(3x − 2)³ · 3 = 12(3x − 2)³ bulunur."
+    },
+    {
+      "o": "MAT.12.4.6",
+      "d": 3,
+      "q": "f(x) = √(x² + 5) olduğuna göre f′(2) kaçtır?",
+      "s": [
+        "2/3",
+        "1/3",
+        "4/3",
+        "2"
+      ],
+      "a": 0,
+      "e": "f′(x) = 2x / (2√(x² + 5)) = x / √(x² + 5) ⇒ f′(2) = 2 / 3 bulunur."
+    },
+    {
+      "o": "MAT.12.4.7",
+      "d": 2,
+      "q": "f(x) = x⁴ − 2x³ + 5x fonksiyonunun ikinci türevi f″(x) hangisidir?",
+      "s": [
+        "12x² − 12x",
+        "4x³ − 6x² + 5",
+        "24x − 12",
+        "12x² − 6x"
+      ],
+      "a": 0,
+      "e": "f′(x) = 4x³ − 6x² + 5 ve f″(x) = 12x² − 12x olur."
+    },
+    {
+      "o": "MAT.12.4.7",
+      "d": 3,
+      "q": "f(x) = x³ + 2x² − x + 6 ise f″(1) kaçtır?",
+      "s": [
+        "10",
+        "6",
+        "8",
+        "12"
+      ],
+      "a": 0,
+      "e": "f′(x) = 3x² + 4x − 1, f″(x) = 6x + 4 ⇒ f″(1) = 10 bulunur."
+    },
+    {
+      "o": "MAT.12.4.5",
+      "d": 3,
+      "q": "lim (h → 0) [f(2 + h) − f(2)] / h ifadesi neye eşittir?",
+      "s": [
+        "f′(2)",
+        "f(2)",
+        "f′(0)",
+        "2·f(2)"
+      ],
+      "a": 0,
+      "e": "Bu limit, türevin x = 2 noktasındaki tanımıdır: f′(2)."
+    },
+    {
+      "o": "MAT.12.4.6",
+      "d": 3,
+      "q": "f(g(x)) bileşke fonksiyonunun x e göre türevi hangisidir?",
+      "s": [
+        "f′(g(x)) · g′(x)",
+        "f′(x) · g′(x)",
+        "f′(g′(x))",
+        "f(g′(x))"
+      ],
+      "a": 0,
+      "e": "Zincir kuralına göre (f ∘ g)′(x) = f′(g(x)) · g′(x) tir."
+    },
+    {
+      "o": "MAT.12.4.5",
+      "d": 3,
+      "q": "f(x) = |x − 3| fonksiyonu x = 3 noktasında türevli midir?",
+      "s": [
+        "Hayır, kırılma (sivri uç) noktası olduğu için türevli değildir",
+        "Evet, türevi 0 dır",
+        "Evet, türevi 1 dir",
+        "Evet, türevi −1 dir"
+      ],
+      "a": 0,
+      "e": "x = 3 te sağ türev +1, sol türev −1 olduğundan kırılma noktasında türev yoktur."
+    },
+    {
+      "o": "MAT.12.4.6",
+      "d": 4,
+      "q": "y = u² + 1 ve u = 3x − 2 ise x = 1 için dy/dx kaçtır?",
+      "s": [
+        "6",
+        "3",
+        "2",
+        "12"
+      ],
+      "a": 0,
+      "e": "dy/dx = (dy/du)·(du/dx) = (2u)·3 = 6u; x = 1 için u = 1 olduğundan sonuç 6 olur."
+    },
+    {
+      "o": "MAT.12.4.5",
+      "d": 3,
+      "q": "Bir hareketlinin konum fonksiyonu s(t) = t³ − 2t² + 5 metre ise t = 2 saniyedeki anlık hızı kaç m/s dir?",
+      "s": [
+        "4",
+        "8",
+        "5",
+        "12"
+      ],
+      "a": 0,
+      "e": "Hız v(t) = s′(t) = 3t² − 4t olup v(2) = 12 − 8 = 4 m/s bulunur."
+    },
+    {
+      "o": "MAT.12.4.7",
+      "d": 4,
+      "q": "Bir hareketlinin konum fonksiyonu s(t) = 2t³ − 3t² + t ise t = 2 saniyedeki ivmesi kaç m/s² dir?",
+      "s": [
+        "18",
+        "12",
+        "24",
+        "6"
+      ],
+      "a": 0,
+      "e": "İvme a(t) = s″(t) = 12t − 6 olduğundan a(2) = 24 − 6 = 18 m/s² olur."
     }
   ],
   "lise-12-matematik-t7": [
@@ -1831,6 +3170,227 @@
       ],
       "a": 0,
       "e": "Kesişim 0 ve 1'dir. ∫₀¹ (x − x²) dx = [x²/2 − x³/3]₀¹ = 1/2 − 1/3 = 1/6."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 2,
+      "q": "f(x) = x² − 4x + 5 eğrisine x = 3 apsisli noktasından çizilen teğetin eğimi kaçtır?",
+      "s": [
+        "2",
+        "−2",
+        "6",
+        "3"
+      ],
+      "a": 0,
+      "e": "Teğetin eğimi f′(3) tür: f′(x) = 2x − 4 ⇒ f′(3) = 2 bulunur."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 3,
+      "q": "f(x) = x³ − 2x eğrisine x = 1 noktasından çizilen teğetin eğimi kaçtır?",
+      "s": [
+        "1",
+        "−1",
+        "3",
+        "2"
+      ],
+      "a": 0,
+      "e": "f′(x) = 3x² − 2 olduğundan f′(1) = 3 − 2 = 1 bulunur."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 3,
+      "q": "f(x) = x² + 1 eğrisine (1, 2) noktasından çizilen teğet doğrusunun denklemi hangisidir?",
+      "s": [
+        "y = 2x",
+        "y = 2x + 1",
+        "y = x + 1",
+        "y = 2x − 1"
+      ],
+      "a": 0,
+      "e": "m = f′(1) = 2; y − 2 = 2(x − 1) ⇒ y = 2x olur."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 3,
+      "q": "f(x) = x² − 6x + 4 fonksiyonu hangi aralıkta azalandır?",
+      "s": [
+        "(−∞, 3)",
+        "(3, ∞)",
+        "(−∞, −3)",
+        "(0, 6)"
+      ],
+      "a": 0,
+      "e": "f′(x) = 2x − 6 < 0 ⇒ x < 3 aralığında azalandır."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 3,
+      "q": "f(x) = x² − 8x + 10 fonksiyonunun yerel minimum noktasının apsisi kaçtır?",
+      "s": [
+        "4",
+        "−4",
+        "8",
+        "−6"
+      ],
+      "a": 0,
+      "e": "f′(x) = 2x − 8 = 0 ⇒ x = 4 te işaret − den + ya geçtiği için yerel minimumdur."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 3,
+      "q": "f(x) = −x² + 6x − 2 fonksiyonunun yerel maksimum değeri kaçtır?",
+      "s": [
+        "7",
+        "3",
+        "9",
+        "5"
+      ],
+      "a": 0,
+      "e": "f′(x) = −2x + 6 = 0 ⇒ x = 3; f(3) = −9 + 18 − 2 = 7 bulunur."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 3,
+      "q": "f(x) = x³ − 3x fonksiyonunun yerel minimum noktasının apsisi kaçtır?",
+      "s": [
+        "1",
+        "−1",
+        "0",
+        "3"
+      ],
+      "a": 0,
+      "e": "f′(x) = 3x² − 3 = 0 ⇒ x = ±1; x = 1 de türev − den + ya geçtiğinden yerel minimumdur."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 3,
+      "q": "f(x) = x³ + 3x + 2 fonksiyonunun kaç tane yerel ekstremum noktası vardır?",
+      "s": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "a": 0,
+      "e": "f′(x) = 3x² + 3 > 0 daima pozitif olduğundan fonksiyon hep artandır; ekstremumu yoktur."
+    },
+    {
+      "o": "MAT.12.4.9",
+      "d": 3,
+      "q": "Toplamları 16 olan iki gerçek sayının çarpımı en çok kaç olabilir?",
+      "s": [
+        "64",
+        "60",
+        "48",
+        "72"
+      ],
+      "a": 0,
+      "e": "P(x) = x(16 − x) = 16x − x²; P′(x) = 16 − 2x = 0 ⇒ x = 8, çarpım 8·8 = 64."
+    },
+    {
+      "o": "MAT.12.4.9",
+      "d": 3,
+      "q": "Çevresi 40 m olan bir dikdörtgenin alanı en çok kaç m² olabilir?",
+      "s": [
+        "100",
+        "80",
+        "96",
+        "120"
+      ],
+      "a": 0,
+      "e": "a + b = 20, A(a) = 20a − a²; A′(a) = 0 ⇒ a = 10, b = 10 (kare) ve alan 100 m²."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 3,
+      "q": "f(x) = x³ fonksiyonunun x = 0 noktası için hangisi doğrudur?",
+      "s": [
+        "f′(0) = 0 olmasına rağmen ekstremum noktası değildir",
+        "Yerel maksimumdur",
+        "Yerel minimumdur",
+        "Türevli değildir"
+      ],
+      "a": 0,
+      "e": "f′(x) = 3x² işareti x = 0 da değişmediği (+, +) için ekstremum oluşmaz."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 4,
+      "q": "f(x) = x³ − 6x² + 9x + 1 fonksiyonunun yerel maksimum noktası hangi x değerindedir?",
+      "s": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "a": 0,
+      "e": "f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3); x = 1 de + dan − ye geçtiğinden yerel maksimumdur."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 3,
+      "q": "Bir eğriye x = a noktasından çizilen teğet x eksenine paralel ise f′(a) kaçtır?",
+      "s": [
+        "0",
+        "1",
+        "−1",
+        "Tanımsız"
+      ],
+      "a": 0,
+      "e": "x eksenine paralel doğruların eğimi 0 olduğundan f′(a) = 0 dır."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 4,
+      "q": "f(x) = x² − 3x eğrisine (2, −2) noktasından çizilen normal doğrusunun eğimi kaçtır?",
+      "s": [
+        "−1",
+        "1",
+        "2",
+        "−1/2"
+      ],
+      "a": 0,
+      "e": "Teğet eğimi f′(2) = 4 − 3 = 1; normal teğete dik olduğundan eğimi −1/1 = −1 dir."
+    },
+    {
+      "o": "MAT.12.4.9",
+      "d": 4,
+      "q": "Pozitif bir x sayısı ile 9/x sayısının toplamı en az kaç olabilir?",
+      "s": [
+        "6",
+        "9",
+        "3",
+        "12"
+      ],
+      "a": 0,
+      "e": "f(x) = x + 9/x ⇒ f′(x) = 1 − 9/x² = 0 ⇒ x = 3; en küçük toplam 3 + 3 = 6 olur."
+    },
+    {
+      "o": "MAT.12.4.8",
+      "d": 3,
+      "q": "f(x) = 2x³ − 3x² − 12x + 5 fonksiyonunun kritik noktalarının apsisleri toplamı kaçtır?",
+      "s": [
+        "1",
+        "−1",
+        "2",
+        "6"
+      ],
+      "a": 0,
+      "e": "f′(x) = 6x² − 6x − 12 = 0 ⇒ x² − x − 2 = 0; kökler toplamı −(−1)/1 = 1 dir."
+    },
+    {
+      "o": "MAT.12.4.9",
+      "d": 4,
+      "q": "f(x) = x² − 4x + 7 fonksiyonunun [0, 3] kapalı aralığındaki mutlak maksimum değeri kaçtır?",
+      "s": [
+        "7",
+        "4",
+        "3",
+        "10"
+      ],
+      "a": 0,
+      "e": "Kritik nokta x = 2 de f(2) = 3; uç noktalar f(0) = 7 ve f(3) = 4 olduğundan mutlak maksimum 7 dir."
     }
   ],
   "lise-12-matematik-t8": [
@@ -2093,6 +3653,227 @@
       ],
       "a": 0,
       "e": "Artış 60.000'dir. 60.000 / 400.000 = 0,15 = %15."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 2,
+      "q": "Bir ürünün fiyatı 200 TL den 250 TL ye çıkarsa yüzde kaç artış olmuştur?",
+      "s": [
+        "%25",
+        "%20",
+        "%50",
+        "%30"
+      ],
+      "a": 0,
+      "e": "Artış oranı = (250 − 200) / 200 = 50 / 200 = %25 bulunur."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 2,
+      "q": "Bir ilçenin nüfusu 40.000 den 36.000 e düşerse yüzde kaç azalış olmuştur?",
+      "s": [
+        "%10",
+        "%11,1",
+        "%4",
+        "%15"
+      ],
+      "a": 0,
+      "e": "Azalış oranı = (40.000 − 36.000) / 40.000 = 4.000 / 40.000 = %10 olur."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 2,
+      "q": "Zaman içindeki değişimleri (örneğin yıllık enflasyon veya sıcaklık trendi) göstermek için en uygun grafik hangisidir?",
+      "s": [
+        "Çizgi grafiği",
+        "Daire grafiği",
+        "Kutu grafiği",
+        "Venn şeması"
+      ],
+      "a": 0,
+      "e": "Zaman serilerindeki artış/azalış eğilimlerini en net çizgi grafiği gösterir."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 2,
+      "q": "Bir grafikte dikey (y) eksen 0 yerine 90 dan başlatılırsa okuyucu üzerinde nasıl bir yanıltıcı etki oluşabilir?",
+      "s": [
+        "Küçük farklar olduğundan çok daha büyük görünür",
+        "Veriler tamamen kaybolur",
+        "Ortalama değişir",
+        "Farklar küçülür"
+      ],
+      "a": 0,
+      "e": "Kesik y-ekseni küçük sayısal farkları görsel olarak abartarak yanıltıcı algı yaratabilir."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 3,
+      "q": "Bir ülkenin ihracatı 1. yıl %20 artmış, 2. yıl %20 azalmıştır. İlk yıla göre toplam değişim nasıldır?",
+      "s": [
+        "%4 azalmıştır",
+        "Değişmemiştir",
+        "%4 artmıştır",
+        "%2 azalmıştır"
+      ],
+      "a": 0,
+      "e": "100 · 1,20 · 0,80 = 96 olduğundan başlangıca göre %4 azalış olur."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 3,
+      "q": "Bir şirketin 2022 geliri 50 milyon TL, 2024 geliri 72 milyon TL ise 2 yıllık toplam büyüme oranı yüzde kaçtır?",
+      "s": [
+        "%44",
+        "%22",
+        "%36",
+        "%40"
+      ],
+      "a": 0,
+      "e": "(72 − 50) / 50 = 22 / 50 = 0,44 = %44 bulunur."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 3,
+      "q": "Hazır veri setinde bazı gözlemlerin boş (eksik) bırakılması durumuna ne ad verilir?",
+      "s": [
+        "Eksik veri (missing data)",
+        "Aykırı değer",
+        "Mod",
+        "Korelasyon"
+      ],
+      "a": 0,
+      "e": "Ölçülemeyen veya kaydedilmemiş hücrelere eksik veri denir; analiz öncesi ele alınmalıdır."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 3,
+      "q": "İki farklı şehrin kaza sayılarını adil karşılaştırmak için ham kaza sayısı yerine hangisini kullanmak daha doğrudur?",
+      "s": [
+        "100.000 kişi başına düşen kaza sayısı",
+        "Sadece toplam kaza sayısı",
+        "Şehrin yüzölçümü",
+        "Posta kodu"
+      ],
+      "a": 0,
+      "e": "Nüfusları farklı bölgeleri karşılaştırırken kişi başına düşen oran (normalize veri) kullanılır."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 3,
+      "q": "Bir ankete yalnızca gönüllü internet kullanıcılarının katılması hangi tür örneklem hatasına yol açabilir?",
+      "s": [
+        "Seçim (yanlılık) hatası",
+        "Yuvarlama hatası",
+        "Birim hatası",
+        "Ölçek hatası"
+      ],
+      "a": 0,
+      "e": "Temsil gücü olmayan gönüllü gruplar örneklemde seçim yanlılığı (selection bias) oluşturur."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 3,
+      "q": "Bir daire grafiğinde %30 luk paya sahip kategorinin merkez açısı kaç derecedir?",
+      "s": [
+        "108°",
+        "90°",
+        "120°",
+        "72°"
+      ],
+      "a": 0,
+      "e": "360° · 0,30 = 108° bulunur."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 3,
+      "q": "Bir veri setinde gelir dağılımı çok çarpık (birkaç aşırı zengin kişi var) ise tipik geliri hangisi daha gerçekçi temsil eder?",
+      "s": [
+        "Medyan (ortanca)",
+        "Aritmetik ortalama",
+        "Açıklık",
+        "En büyük değer"
+      ],
+      "a": 0,
+      "e": "Çarpık dağılımlarda aşırı uç değerlerden etkilenmeyen medyan daha güvenilir bir özet sunar."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 2,
+      "q": "Tablolarda verilerin hangi kaynaktan, ne zaman ve nasıl toplandığını açıklayan bilgilere ne ad verilir?",
+      "s": [
+        "Üst veri (metadata)",
+        "Frekans",
+        "Kalıntı",
+        "Varyans"
+      ],
+      "a": 0,
+      "e": "Veri hakkında kaynak, tarih ve tanım sunan bilgilere üst veri (metadata) denir."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 3,
+      "q": "Bir barajın doluluk oranı ocakta %40 iken nisanda %60 a çıkmıştır. Bu artış kaç yüzde puanıdır?",
+      "s": [
+        "20 yüzde puanı",
+        "50 yüzde puanı",
+        "60 yüzde puanı",
+        "33 yüzde puanı"
+      ],
+      "a": 0,
+      "e": "İki yüzde arasındaki doğrudan fark (60 − 40) 20 yüzde puanı olarak ifade edilir (göreli artış ise %50 dir)."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 3,
+      "q": "Bir okulun 4 yıllık mezun sayıları 120, 150, 180 ve 150 ise yıllık ortalama mezun sayısı kaçtır?",
+      "s": [
+        "150",
+        "160",
+        "145",
+        "155"
+      ],
+      "a": 0,
+      "e": "(120 + 150 + 180 + 150) / 4 = 600 / 4 = 150 bulunur."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 4,
+      "q": "Bir mağazada satışlar her yıl sabit %10 artıyorsa 2 yıl sonunda toplam artış yüzde kaç olur?",
+      "s": [
+        "%21",
+        "%20",
+        "%22",
+        "%19"
+      ],
+      "a": 0,
+      "e": "1,10 · 1,10 = 1,21 olduğundan bileşik artış %21 bulunur."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 3,
+      "q": "Aynı veri setindeki verilerin sınıflara (aralıklara) ayrılmış sıklık dağılımını gösteren bitişik sütunlu grafik hangisidir?",
+      "s": [
+        "Histogram",
+        "Daire grafiği",
+        "Serpme grafiği",
+        "Ağaç diyagramı"
+      ],
+      "a": 0,
+      "e": "Sürekli verilerin sınıf aralıklarındaki dağılımı bitişik sütunlu histogram ile gösterilir."
+    },
+    {
+      "o": "MAT.12.5.1",
+      "d": 4,
+      "q": "Bir araştırmada A şehrinin işsizlik oranı %8, B şehrinin %10 dur. Buna dayanarak B de işsiz kişi sayısının daha fazla olduğu kesin söylenebilir mi?",
+      "s": [
+        "Hayır, şehirlerin işgücü nüfusları bilinmeden söylenemez",
+        "Evet, oran büyükse sayı da mutlaka büyüktür",
+        "Evet, B nin nüfusu daha fazladır",
+        "İki şehirde işsiz sayısı eşittir"
+      ],
+      "a": 0,
+      "e": "Yüzde oranı yüksek olan küçük bir şehirde toplam işsiz sayısı, oranı düşük büyük bir şehirden az olabilir."
     }
   ]
 }
