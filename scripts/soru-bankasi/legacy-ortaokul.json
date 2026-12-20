@@ -1,0 +1,3302 @@
+{
+  "ortaokul-fen-basinc": [
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Birim yüzeye dik olarak etki eden kuvvete ne ad verilir?",
+      "s": [
+        "Basınç",
+        "Ağırlık",
+        "Yoğunluk",
+        "Sürtünme"
+      ],
+      "a": 0,
+      "e": "Basınç, birim yüzey alanına dik olarak uygulanan kuvvettir (P = F / S) ve birimi Pascal dır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Ağırlığı sabit tutulan bir katı cismin temas yüzey alanı artırılırsa zemine uyguladığı basınç nasıl değişir?",
+      "s": [
+        "Azalır",
+        "Artar",
+        "Değişmez",
+        "Sıfır olur"
+      ],
+      "a": 0,
+      "e": "Katı basıncı yüzey alanıyla ters orantılıdır; kar ayakkabıları yüzeyi artırarak basıncı azaltır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Sıvı basıncı hangi iki faktöre bağlıdır?",
+      "s": [
+        "Sıvının derinliği ve yoğunluğu",
+        "Kabın şekli ve sıvı hacmi",
+        "Yüzey alanı ve renk",
+        "Sadece sıvı kütlesi"
+      ],
+      "a": 0,
+      "e": "Sıvı basıncı P = h · d · g formülüne göre yalnızca derinlik ve yoğunluğa bağlıdır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Kapalı bir kaptaki sıvıya uygulanan basıncın sıvının her noktasına aynen iletilmesine ne ad verilir?",
+      "s": [
+        "Pascal Prensibi",
+        "Arşimet Prensibi",
+        "Bernoulli İlkesi",
+        "Ohm Yasası"
+      ],
+      "a": 0,
+      "e": "Hidrolik frenler ve berber koltukları Pascal Prensibi ile çalışır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Açık hava basıncını deniz seviyesinde cıva kullanarak ilk ölçen bilim insanı kimdir?",
+      "s": [
+        "Torricelli",
+        "Newton",
+        "Galileo",
+        "Pasteur"
+      ],
+      "a": 0,
+      "e": "Torricelli deniz seviyesinde 0 °C de açık hava basıncını 76 cmHg olarak ölçmüştür."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 3,
+      "q": "Deniz seviyesinden dağların zirvesine doğru çıkıldıkça açık hava basıncı nasıl değişir?",
+      "s": [
+        "Azalır",
+        "Artar",
+        "Değişmez",
+        "İki katına çıkar"
+      ],
+      "a": 0,
+      "e": "Yükseklere çıkıldıkça üstteki hava tabakası inceldiği için açık hava basıncı azalır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Bıçakların ağzının bilenerek inceltilmesi basıncı nasıl etkiler?",
+      "s": [
+        "Yüzey alanını küçültüp basıncı artırır",
+        "Basıncı azaltır",
+        "Ağırlığı artırır",
+        "Basıncı değiştirmez"
+      ],
+      "a": 0,
+      "e": "Küçük yüzey alanı aynı kuvvetle daha yüksek basınç oluşturur ve kesmeyi kolaylaştırır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 3,
+      "q": "Ağırlığı 60 N ve taban alanı 3 m² olan bir küpün zemine uyguladığı basınç kaç Pascal dır?",
+      "s": [
+        "20 Pa",
+        "180 Pa",
+        "60 Pa",
+        "30 Pa"
+      ],
+      "a": 0,
+      "e": "P = F / S = 60 / 3 = 20 Pa bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 3,
+      "q": "Aynı derinlikte su dolu kap ile zeytinyağı dolu kap karşılaştırıldığında hangisinin tabanındaki sıvı basıncı büyüktür?",
+      "s": [
+        "Su dolu kabın (yoğunluğu büyük olduğu için)",
+        "Zeytinyağı dolu kabın",
+        "İkisi de eşittir",
+        "Kabın rengine bağlıdır"
+      ],
+      "a": 0,
+      "e": "Suyun yoğunluğu zeytinyağından büyük olduğundan aynı derinlikte daha fazla basınç yapar."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Açık hava basıncını ölçen alete ne ad verilir?",
+      "s": [
+        "Barometre",
+        "Termometre",
+        "Dinamometre",
+        "Manometre"
+      ],
+      "a": 0,
+      "e": "Açık hava basıncı barometre, kapalı kaplardaki gaz basıncı ise manometre ile ölçülür."
+    }
+  ],
+  "ortaokul-fen-basit-makineler": [
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Basit makineler hakkında aşağıdakilerden hangisi her zaman doğrudur?",
+      "s": [
+        "İşten veya enerjiden kazanç sağlamaz, iş yapma kolaylığı sağlar",
+        "Yapılan işi yarıya indirir",
+        "Enerji üretir",
+        "Her zaman kuvvetten kazanç sağlar"
+      ],
+      "a": 0,
+      "e": "Basit makineler kuvvetten kazanç sağladığı oranda yoldan kayıp verir; toplam iş değişmez."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Sabit makaranın temel görevi nedir?",
+      "s": [
+        "Kuvvetin yönünü değiştirerek işi kolaylaştırmak",
+        "Kuvvetten 2 kat kazanç sağlamak",
+        "Yoldan kazanç sağlamak",
+        "Yükü hafifletmek"
+      ],
+      "a": 0,
+      "e": "Sabit makarada kuvvet yüke eşittir; sadece ipi aşağı çekerek yükü yukarı kaldırmayı kolaylaştırır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Ağırlığı önemsiz bir hareketli makara ile 80 N luk yükü dengelemek için kaç N kuvvet uygulanmalıdır?",
+      "s": [
+        "40 N",
+        "80 N",
+        "160 N",
+        "20 N"
+      ],
+      "a": 0,
+      "e": "Tek hareketli makara kuvvetten 2 kat kazanç sağlar: 80 / 2 = 40 N."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Destek noktasının kuvvet ile yük arasında bulunduğu kaldıraç örneği hangisidir?",
+      "s": [
+        "Tahterevalli ve makas",
+        "El arabası",
+        "Cımbız",
+        "Maşa"
+      ],
+      "a": 0,
+      "e": "Tahterevalli, makas ve pense desteğin ortada olduğu kaldıraçlardır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Yükün destek ile kuvvet arasında bulunduğu (daima kuvvetten kazanç sağlayan) kaldıraç hangisidir?",
+      "s": [
+        "El arabası ve ceviz kıracağı",
+        "Cımbız",
+        "Tenis raketi",
+        "Olta"
+      ],
+      "a": 0,
+      "e": "El arabasında kuvvet kolu daima yük kolundan uzun olduğundan kuvvetten kazanç sağlanır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Cımbız ve maşa gibi kaldıraçlarda hangi kazanç türü elde edilir?",
+      "s": [
+        "Yoldan kazanç (kuvvetten kayıp)",
+        "Kuvvetten kazanç",
+        "İşten kazanç",
+        "Enerjiden kazanç"
+      ],
+      "a": 0,
+      "e": "Kuvvetin ortada olduğu cımbız ve maşada yük kolu uzun olduğundan yoldan kazanç sağlanır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Eğik düzlemde (rampa) eğim azaltılıp yol uzatıldıkça kuvvet kazancı nasıl değişir?",
+      "s": [
+        "Artar",
+        "Azalır",
+        "Değişmez",
+        "Sıfır olur"
+      ],
+      "a": 0,
+      "e": "Eğik düzlemde kuvvet kazancı L / h oranına eşittir; boy uzadıkça gereken kuvvet azalır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Su kuyularında kovayı çekmek için kullanılan silindir ve koldan oluşan basit makine hangisidir?",
+      "s": [
+        "Çıkrık",
+        "Palanga",
+        "Kama",
+        "Dişli çark"
+      ],
+      "a": 0,
+      "e": "Çıkrıkta kol yarıçapı (R) silindir yarıçapından (r) büyük olduğu için kuvvetten kazanç sağlanır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 3,
+      "q": "Birbirine temas eden iki dişli çarktan biri saat yönünde dönerse diğeri hangi yönde döner?",
+      "s": [
+        "Saat yönünün tersine",
+        "Aynı yönde",
+        "Dönmez",
+        "Yukarı doğru"
+      ],
+      "a": 0,
+      "e": "Dıştan temas eden dişliler birbirine zıt yönlerde döner."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Silindir üzerine sarılmış bir eğik düzlem yapısına sahip basit makine hangisidir?",
+      "s": [
+        "Vida",
+        "Sabit makara",
+        "Cımbız",
+        "El arabası"
+      ],
+      "a": 0,
+      "e": "Vida, silindir çevresine sarılı eğik düzlem (dişler) sayesinde kuvvetten büyük kazanç sağlar."
+    }
+  ],
+  "ortaokul-fen-dna-ve-genetik-kod": [
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 1,
+      "q": "Hücrenin yönetici molekülü olan ve çift zincirli sarmal yapıya sahip molekül hangisidir?",
+      "s": [
+        "DNA",
+        "Protein",
+        "Glikoz",
+        "Yağ"
+      ],
+      "a": 0,
+      "e": "DNA (Deoksiribonükleik asit) kalıtsal bilgileri taşıyan çift sarmallı yönetici moleküldür."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "DNA nın en küçük yapı birimine ne ad verilir?",
+      "s": [
+        "Nükleotid",
+        "Kromozom",
+        "Gen",
+        "Organel"
+      ],
+      "a": 0,
+      "e": "Bir nükleotid fosfat, deoksiriboz şekeri ve bir organik bazdan oluşur."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "DNA molekülünde Adenin (A) bazının karşısına daima hangi baz gelir?",
+      "s": [
+        "Timin (T)",
+        "Guanin (G)",
+        "Sitozin (C)",
+        "Urasil (U)"
+      ],
+      "a": 0,
+      "e": "DNA da eşleşme kuralı A–T ve G–C şeklindedir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Kalıtsal yapıların karmaşıktan basite (büyükten küçüğe) doğru sıralaması hangisidir?",
+      "s": [
+        "Kromozom > DNA > Gen > Nükleotid",
+        "Nükleotid > Gen > DNA > Kromozom",
+        "DNA > Kromozom > Gen > Nükleotid",
+        "Gen > DNA > Kromozom > Nükleotid"
+      ],
+      "a": 0,
+      "e": "KediGeni kodlamasıyla büyükten küçüğe: Kromozom > DNA > Gen > Nükleotid."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "DNA nın görev birimi olan ve belirli bir karakteri (göz rengi vb.) kodlayan parçasına ne denir?",
+      "s": [
+        "Gen",
+        "Fosfat",
+        "Şeker",
+        "Ribozom"
+      ],
+      "a": 0,
+      "e": "DNA nın yapı birimi nükleotid, görev birimi ise gendir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Çekinik bir özelliğin canlıların dış görünüşünde (fenotipinde) ortaya çıkabilmesi için genotipi nasıl olmalıdır?",
+      "s": [
+        "Saf döl çekinik (aa)",
+        "Melez döl (Aa)",
+        "Saf döl baskın (AA)",
+        "Sadece tek alel yeterli"
+      ],
+      "a": 0,
+      "e": "Çekinik alel ancak homozigot (aa) durumda fenotipte etkisini gösterir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 3,
+      "q": "Melez iki bezelyenin (Aa × Aa) çaprazlanması sonucu çekinik fenotipli (aa) birey oluşma olasılığı yüzde kaçtır?",
+      "s": [
+        "%25",
+        "%50",
+        "%75",
+        "%100"
+      ],
+      "a": 0,
+      "e": "AA, Aa, Aa, aa olmak üzere 4 olasılıktan 1 i (%25) çekinik fenotiplidir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "DNA diziliminde meydana gelen kalıcı değişikliklere (örneğin Van kedisinin göz rengi) ne ad verilir?",
+      "s": [
+        "Mutasyon",
+        "Modifikasyon",
+        "Adaptasyon",
+        "Solunum"
+      ],
+      "a": 0,
+      "e": "Genlerin yapısında oluşan kalıcı değişimler mutasyondur; üreme hücrelerindeyse kalıtsaldır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Çevre etkisiyle genlerin işleyişinde meydana gelen ve kalıtsal olmayan değişimlere (bronzlaşma, kas gelişimi) ne denir?",
+      "s": [
+        "Modifikasyon",
+        "Mutasyon",
+        "Doğal seçilim",
+        "Biyoteknoloji"
+      ],
+      "a": 0,
+      "e": "Modifikasyonlar genin yapısını değil işleyişini değiştirir ve sonraki nesle aktarılmaz."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Kutup ayılarının beyaz kürklü olması ve develerin hörgüçlü olması hangi kavrama örnektir?",
+      "s": [
+        "Adaptasyon",
+        "Modifikasyon",
+        "Yapay seçilim",
+        "Fermantasyon"
+      ],
+      "a": 0,
+      "e": "Canlıların yaşadığı ortama uyum sağlayıp hayatta kalma şansını artıran kalıtsal özellikler adaptasyondur."
+    }
+  ],
+  "ortaokul-fen-kuvvet-hareket": [
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 1,
+      "q": "Kuvvetin büyüklüğünü ölçen alet ve kuvvetin birimi hangisidir?",
+      "s": [
+        "Dinamometre – Newton (N)",
+        "Terazi – Kilogram (kg)",
+        "Kronometre – Saniye (s)",
+        "Cetvel – Metre (m)"
+      ],
+      "a": 0,
+      "e": "Kuvvet yaylı dinamometre ile ölçülür ve birimi Newton (N) dur."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Aynı doğrultuda ve aynı yönde etki eden 12 N ile 8 N luk iki kuvvetin bileşkesi kaç N dur?",
+      "s": [
+        "20 N",
+        "4 N",
+        "96 N",
+        "10 N"
+      ],
+      "a": 0,
+      "e": "Aynı yönlü kuvvetlerin bileşkesi toplanarak bulunur: 12 + 8 = 20 N."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Aynı doğrultuda ve zıt yönlerde etki eden 25 N ile 10 N luk kuvvetlerin bileşkesi kaç N dur?",
+      "s": [
+        "15 N",
+        "35 N",
+        "25 N",
+        "10 N"
+      ],
+      "a": 0,
+      "e": "Zıt yönlü kuvvetlerde büyükten küçük çıkarılır: 25 − 10 = 15 N (büyük kuvvet yönünde)."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Bileşke kuvvetin sıfır olduğu dengelenmiş kuvvetler etkisindeki hareketli bir cisim nasıl hareket eder?",
+      "s": [
+        "Sabit süratle hareketine devam eder",
+        "Hemen durur",
+        "Sürekli hızlanır",
+        "Yön değiştirir"
+      ],
+      "a": 0,
+      "e": "Dengelenmiş kuvvetler etkisindeki cisim duruyorsa durur, hareketliyse sabit süratle yoluna devam eder."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "120 km yolu 2 saatte alan bir otomobilin ortalama sürati kaç km/sa dir?",
+      "s": [
+        "60 km/sa",
+        "240 km/sa",
+        "40 km/sa",
+        "80 km/sa"
+      ],
+      "a": 0,
+      "e": "Sürat = Yol / Zaman = 120 / 2 = 60 km/sa bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Yüzeyler arasında hareketi zorlaştıran ve hareket yönüne zıt etki eden kuvvete ne denir?",
+      "s": [
+        "Sürtünme kuvveti",
+        "Kütle çekim kuvveti",
+        "Manyetik kuvvet",
+        "Kaldırma kuvveti"
+      ],
+      "a": 0,
+      "e": "Sürtünme kuvveti temas eden yüzeyler arasında hareketi yavaşlatıcı yönde etki eder."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Aşağıdaki yüzeylerden hangisinde sürtünme kuvveti en azdır?",
+      "s": [
+        "Buzlu yüzey",
+        "Çakıllı yol",
+        "Halı",
+        "Toprak arazi"
+      ],
+      "a": 0,
+      "e": "Pürüzsüz olan buzlu yüzeyde sürtünme kuvveti diğer pürüzlü yüzeylere göre çok daha düşüktür."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Sürat – zaman grafiğinde yatay (zaman eksenine paralel) bir doğru neyi gösterir?",
+      "s": [
+        "Cismin sabit süratle hareket ettiğini",
+        "Cismin durduğunu",
+        "Cismin hızlandığını",
+        "Cismin yavaşladığını"
+      ],
+      "a": 0,
+      "e": "Sürat zaman boyunca değişmediği için grafik yatay çizgi olur; bu sabit süratli harekettir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 3,
+      "q": "Bir cismin sürati 20 m/s ise 5 saniyede kaç metre yol alır?",
+      "s": [
+        "100 m",
+        "4 m",
+        "25 m",
+        "120 m"
+      ],
+      "a": 0,
+      "e": "Alınan yol = Sürat × Zaman = 20 × 5 = 100 m bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Uçakların ve hızlı trenlerin ön kısımlarının sivri tasarlanmasının temel amacı nedir?",
+      "s": [
+        "Hava direncini (sürtünmeyi) azaltmak",
+        "Ağırlığı artırmak",
+        "Sesi artırmak",
+        "Yakıt tüketimini artırmak"
+      ],
+      "a": 0,
+      "e": "Aerodinamik sivri burun tasarımı hava sürtünmesini azaltarak hız ve yakıt tasarrufu sağlar."
+    }
+  ],
+  "ortaokul-fen-madde-ve-endustri": [
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 1,
+      "q": "Periyodik sistemde yatay sıralara periyot, dikey sütunlara ise ne ad verilir?",
+      "s": [
+        "Grup",
+        "Katman",
+        "Element",
+        "Bileşik"
+      ],
+      "a": 0,
+      "e": "Periyodik tabloda 7 periyot (yatay sıra) ve 18 grup (dikey sütun) bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Elektriği ve ısıyı iyi ileten, tel ve levha hâline getirilebilen element sınıfı hangisidir?",
+      "s": [
+        "Metaller",
+        "Ametaller",
+        "Soygazlar",
+        "Asitler"
+      ],
+      "a": 0,
+      "e": "Demir, bakır ve altın gibi metaller parlaktır, işlenebilir ve iyi iletkendir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Periyodik tablonun en sağındaki 8A grubunda yer alan kararlı gazlara ne ad verilir?",
+      "s": [
+        "Soygazlar (Asal gazlar)",
+        "Alkali metaller",
+        "Halojenler",
+        "Yarı metaller"
+      ],
+      "a": 0,
+      "e": "Helyum, Neon ve Argon gibi 8A grubu elementleri kararlı yapıda soygazlardır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Maddenin yalnızca dış görünüşünün değiştiği (erime, kırılma, kesilme) olaylara ne denir?",
+      "s": [
+        "Fiziksel değişim",
+        "Kimyasal değişim",
+        "Yanma tepkimesi",
+        "Çürüme"
+      ],
+      "a": 0,
+      "e": "Fiziksel değişimde maddenin kimliği ve iç yapısı değişmez."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Ekmeğin küflenmesi, demirin paslanması ve kâğıdın yanması hangi tür değişimdir?",
+      "s": [
+        "Kimyasal değişim",
+        "Fiziksel değişim",
+        "Hâl değişimi",
+        "Çözünme"
+      ],
+      "a": 0,
+      "e": "Yeni maddelerin oluştuğu ve iç yapının değiştiği olaylar kimyasal değişimdir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Sulu çözeltilerinde H⁺ iyonu veren ve mavi turnusol kâğıdını kırmızıya çeviren maddeler hangileridir?",
+      "s": [
+        "Asitler",
+        "Bazlar",
+        "Tuzlar",
+        "Saf su"
+      ],
+      "a": 0,
+      "e": "Limon suyu ve sirke gibi asitler pH < 7 değerine sahiptir ve mavi turnusolu kızartır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Sulu çözeltilerinde OH⁻ iyonu veren, ele kayganlık hissi veren ve kırmızı turnusolu maviye çeviren maddeler hangileridir?",
+      "s": [
+        "Bazlar",
+        "Asitler",
+        "Nötr maddeler",
+        "Şekerli su"
+      ],
+      "a": 0,
+      "e": "Sabun ve deterjan gibi bazların pH değeri 7 den büyüktür (7–14)."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "pH ölçeğinde saf suyun (nötr madde) pH değeri kaçtır?",
+      "s": [
+        "7",
+        "0",
+        "14",
+        "1"
+      ],
+      "a": 0,
+      "e": "pH = 7 nötr, 0–7 arası asidik, 7–14 arası bazik ortamı gösterir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 3,
+      "q": "Bir kimyasal tepkimede tepkimeye giren maddelerin toplam kütlesi ile ürünlerin toplam kütlesi arasında nasıl bir ilişki vardır?",
+      "s": [
+        "Toplam kütle daima korunur (eşittir)",
+        "Ürünlerin kütlesi her zaman artar",
+        "Kütle yarıya iner",
+        "Kütle yok olur"
+      ],
+      "a": 0,
+      "e": "Kütlenin Korunumu Kanunu gereği kapalı kapta girenlerin toplam kütlesi ürünlere eşittir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Fosil yakıtların yanması sonucu oluşan SO₂ ve NO₂ gazlarının atmosferde su buharıyla birleşmesi hangi çevre sorununa yol açar?",
+      "s": [
+        "Asit yağmurları",
+        "Deprem",
+        "Tsunami",
+        "Gelgit"
+      ],
+      "a": 0,
+      "e": "SO₂ ve NO₂ gazları yağmur suyunu asitleştirerek toprağa, bitkilere ve tarihî eserlere zarar verir."
+    }
+  ],
+  "ortaokul-fen-mevsimler-ve-iklim": [
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Dünya nın dönme ekseninin yörünge düzlemine göre eğiklik açısı yaklaşık kaç derecedir?",
+      "s": [
+        "23° 27′",
+        "45°",
+        "90°",
+        "15°"
+      ],
+      "a": 0,
+      "e": "Dünya nın 23° 27′ lik eksen eğikliği ve Güneş etrafında dolanması mevsimleri oluşturur."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "21 Haziran tarihinde Güneş ışınları öğle vakti hangi enleme dik açıyla düşer?",
+      "s": [
+        "Yengeç Dönencesi",
+        "Oğlak Dönencesi",
+        "Ekvator",
+        "Kuzey Kutbu"
+      ],
+      "a": 0,
+      "e": "21 Haziran da Güneş ışınları Kuzey Yarım Küre deki Yengeç Dönencesi ne dik düşer."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "21 Aralık tarihinde Kuzey Yarım Küre de hangi durum yaşanır?",
+      "s": [
+        "En uzun gece yaşanır ve kış başlar",
+        "En uzun gündüz yaşanır",
+        "Yaz mevsimi başlar",
+        "Gece ve gündüz eşit olur"
+      ],
+      "a": 0,
+      "e": "21 Aralık ta Güneş ışınları Oğlak Dönencesi ne dik düştüğünden Kuzey de kış ve en uzun gece olur."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "23 Eylül tarihinde tüm dünyada gece ve gündüz süreleri nasıldır?",
+      "s": [
+        "12 saat gece, 12 saat gündüz (eşit)",
+        "Gündüz daha uzundur",
+        "Gece daha uzundur",
+        "Sadece kutuplarda eşittir"
+      ],
+      "a": 0,
+      "e": "21 Mart ve 23 Eylül ekinoks tarihlerinde Güneş ışınları Ekvator a dik düşer ve gece-gündüz eşitlenir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Güneş ışınlarının bir yüzeye dik veya dike yakın açıyla gelmesi o bölgede sıcaklığı nasıl etkiler?",
+      "s": [
+        "Birim yüzeye düşen enerji artar, sıcaklık yükselir",
+        "Sıcaklık düşer",
+        "Gölge boyu uzar",
+        "Enerji azalır"
+      ],
+      "a": 0,
+      "e": "Dik açılı ışınlar dar bir alana yoğunlaştığı için daha fazla ısınma sağlar."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Rüzgârın esme yönü daima nasıldır?",
+      "s": [
+        "Yüksek basınç alanından alçak basınç alanına doğru",
+        "Alçak basınçtan yüksek basınca",
+        "Sıcaktan soğuğa doğru",
+        "Aşağıdan yukarıya doğru"
+      ],
+      "a": 0,
+      "e": "Soğuyan hava alçalır (yüksek basınç), ısınan hava yükselir (alçak basınç); yatay akım yüksekten alçağa eser."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Atmosferdeki su buharının yeryüzüne yakın soğuk cisimler üzerinde buz kristallerine dönüşmesine ne denir?",
+      "s": [
+        "Kırağı",
+        "Çiy",
+        "Dolu",
+        "Sis"
+      ],
+      "a": 0,
+      "e": "Su buharının sıvı hâle geçmeden doğrudan buz kristaline dönüşmesi kırağıdır."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Dar bir alanda kısa süreli ve değişkenlik gösteren atmosfer olaylarına ne ad verilir?",
+      "s": [
+        "Hava olayları",
+        "İklim",
+        "Klimatoloji",
+        "Ekinoks"
+      ],
+      "a": 0,
+      "e": "Hava olayları günlük veya haftalık tahminlerle izlenir; kesinlik taşımaz."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "İklim ile hava olayları arasındaki temel farklardan biri hangisidir?",
+      "s": [
+        "İklim en az 30–35 yıllık ortalama verilerle belirlenir",
+        "İklim her saat değişir",
+        "Hava olaylarını klimatolog inceler",
+        "İklim sadece yağışı inceler"
+      ],
+      "a": 0,
+      "e": "İklim uzun yılların ortalamasıdır ve kolay değişmez; hava olayları kısa sürelidir."
+    },
+    {
+      "o": "LEGACY.ORT.FEN",
+      "d": 2,
+      "q": "Atmosferde CO₂ gibi sera gazlarının artmasıyla dünya ortalama sıcaklığının yükselmesine ne denir?",
+      "s": [
+        "Küresel iklim değişikliği (küresel ısınma)",
+        "Kutuplaşma",
+        "Ekinoks",
+        "Mevsim kayması"
+      ],
+      "a": 0,
+      "e": "Fosil yakıtların aşırı kullanımı sera etkisini güçlendirerek küresel ısınmaya yol açar."
+    }
+  ],
+  "ortaokul-inkilap-ataturkculuk-ve-ilkeler": [
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Devlet yönetiminde egemenliğin millete ait olmasını esas alan Atatürk ilkesi hangisidir?",
+      "s": [
+        "Cumhuriyetçilik",
+        "Devletçilik",
+        "Laiklik",
+        "İnkılapçılık"
+      ],
+      "a": 0,
+      "e": "Cumhuriyetçilik seçme-seçilme hakkını, demokrasiyi ve ulusal egemenliği savunur."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Din ve devlet işlerinin birbirinden ayrılmasını, din ve vicdan özgürlüğünü güvence altına alan ilke hangisidir?",
+      "s": [
+        "Laiklik",
+        "Halkçılık",
+        "Milliyetçilik",
+        "Devletçilik"
+      ],
+      "a": 0,
+      "e": "Laiklik akıl ve bilimi rehber edinir, herkese inanç özgürlüğü tanır."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Toplumda hiçbir kişiye veya sınıfa ayrıcalık tanınmamasını ve kanun önünde eşitliği savunan ilke hangisidir?",
+      "s": [
+        "Halkçılık",
+        "Devletçilik",
+        "İnkılapçılık",
+        "Milliyetçilik"
+      ],
+      "a": 0,
+      "e": "Soyadı Kanunu ve kadınlara siyasi haklar verilmesi Halkçılık ilkesiyle doğrudan ilgilidir."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Özel sektörün gücünün yetmediği büyük sanayi yatırımlarının devlet eliyle yapılmasını öngören ilke hangisidir?",
+      "s": [
+        "Devletçilik",
+        "Cumhuriyetçilik",
+        "Laiklik",
+        "Milliyetçilik"
+      ],
+      "a": 0,
+      "e": "1930 larda Sümerbank, Etibank ve Beş Yıllık Sanayi Planları Devletçilik ilkesi gereği uygulanmıştır."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Çağın gereklerine göre sürekli yenilenmeyi, gelişmeyi ve çağdaş uygarlık düzeyine ulaşmayı hedefleyen ilke hangisidir?",
+      "s": [
+        "İnkılapçılık",
+        "Devletçilik",
+        "Halkçılık",
+        "Cumhuriyetçilik"
+      ],
+      "a": 0,
+      "e": "İnkılapçılık durağanlığı reddeder ve sürekli ilerlemeyi esas alır."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "3 Mart 1924 te kabul edilen ve tüm okulları Millî Eğitim Bakanlığına bağlayan kanun hangisidir?",
+      "s": [
+        "Tevhid-i Tedrisat Kanunu",
+        "Medeni Kanun",
+        "Soyadı Kanunu",
+        "Kabotaj Kanunu"
+      ],
+      "a": 0,
+      "e": "Tevhid-i Tedrisat ile eğitimde birlik ve çağdaşlaşma sağlanmıştır."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "1926 da kabul edilen Türk Medeni Kanunu ile kadınlara aşağıdaki haklardan hangisi tanınmıştır?",
+      "s": [
+        "Miras, boşanma ve meslek seçiminde eşitlik",
+        "Milletvekili seçilme hakkı",
+        "Askerlik zorunluluğu",
+        "Belediye başkanı olma"
+      ],
+      "a": 0,
+      "e": "Medeni Kanun sosyal ve hukuki eşitlik getirmiş; siyasi haklar 1930–1934 te verilmiştir."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Türk denizlerinde yolcu ve yük taşıma hakkını yalnızca Türk vatandaşlarına veren kanun hangisidir?",
+      "s": [
+        "Kabotaj Kanunu (1926)",
+        "Takrir-i Sükûn Kanunu",
+        "Teşvik-i Sanayi Kanunu",
+        "Soyadı Kanunu"
+      ],
+      "a": 0,
+      "e": "1 Temmuz 1926 da yürürlüğe giren Kabotaj Kanunu denizlerde ekonomik bağımsızlığı sağlamıştır."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "1 Kasım 1928 de yapılan Harf İnkılabı nın ardından halka okuma yazma öğretmek için açılan kurumlar hangisidir?",
+      "s": [
+        "Millet Mektepleri",
+        "Köy Enstitüleri",
+        "Darülfünun",
+        "Türk Tarih Kurumu"
+      ],
+      "a": 0,
+      "e": "Millet Mektepleri ile kısa sürede okuryazarlık oranı hızla artırılmıştır."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Türk kadınlarına milletvekili seçme ve seçilme hakkı hangi yılda tanınmıştır?",
+      "s": [
+        "1934",
+        "1923",
+        "1926",
+        "1930"
+      ],
+      "a": 0,
+      "e": "1930 da belediye, 1933 te muhtarlık, 5 Aralık 1934 te ise milletvekili seçme-seçilme hakkı verilmiştir."
+    }
+  ],
+  "ortaokul-inkilap-milli-uyanis": [
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Osmanlı Devleti nin I. Dünya Savaşı ndan çekildiği ve ağır şartlar içeren ateşkes antlaşması hangisidir?",
+      "s": [
+        "Mondros Ateşkes Antlaşması (30 Ekim 1918)",
+        "Mudanya Ateşkes Antlaşması",
+        "Lozan Antlaşması",
+        "Sevr Antlaşması"
+      ],
+      "a": 0,
+      "e": "Mondros un 7. ve 24. maddeleri İtilaf Devletleri ne Anadolu yu işgal bahanesi vermiştir."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Mustafa Kemal in 22 Haziran 1919 da yayımladığı ve Millî Mücadele nin amaç, gerekçe ve yöntemini belirleyen belge hangisidir?",
+      "s": [
+        "Amasya Genelgesi",
+        "Havza Genelgesi",
+        "Erzurum Kongresi",
+        "Misak-ı Millî"
+      ],
+      "a": 0,
+      "e": "\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır\" kararı Amasya Genelgesi ndedir."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "İlk kez \"millî sınırlar içinde vatan bir bütündür, parçalanamaz\" kararının alındığı kongre hangisidir?",
+      "s": [
+        "Erzurum Kongresi",
+        "Sivas Kongresi",
+        "Alaşehir Kongresi",
+        "Pozantı Kongresi"
+      ],
+      "a": 0,
+      "e": "Toplanış bakımından bölgesel, aldığı kararlar bakımından ulusal olan Erzurum Kongresi nde bu ilke benimsenmiştir."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Tüm yararlı cemiyetlerin \"Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti\" adı altında birleştirildiği kongre hangisidir?",
+      "s": [
+        "Sivas Kongresi",
+        "Erzurum Kongresi",
+        "Balıkesir Kongresi",
+        "Amasya Görüşmeleri"
+      ],
+      "a": 0,
+      "e": "4–11 Eylül 1919 Sivas Kongresi nde cemiyetler tek çatı altında toplanmış ve manda-himaye kesin reddedilmiştir."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "İşgallere karşı halkın kendi imkânlarıyla kurduğu düzensiz direniş birliklerine ne ad verilir?",
+      "s": [
+        "Kuvayımilliye",
+        "Düzenli Ordu",
+        "Yeniçeriler",
+        "Tımarlı Sipahiler"
+      ],
+      "a": 0,
+      "e": "Kuvayımilliye birlikleri düşmanı oyalayarak düzenli ordunun kurulmasına zaman kazandırmıştır."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Batı Cephesi nde düzenli ordunun Yunan kuvvetlerine karşı kazandığı ilk askerî zafer hangisidir?",
+      "s": [
+        "I. İnönü Savaşı",
+        "Sakarya Meydan Muharebesi",
+        "Büyük Taarruz",
+        "Kütahya-Eskişehir Savaşları"
+      ],
+      "a": 0,
+      "e": "Ocak 1921 deki I. İnönü Zaferi TBMM ye duyulan güveni artırmış, Londra Konferansı ve Moskova Antlaşması na zemin hazırlamıştır."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Doğu Cephesi nde Kazım Karabekir komutasındaki Türk ordusunun başarısıyla TBMM nin ilk siyasi zaferini getiren antlaşma hangisidir?",
+      "s": [
+        "Gümrü Antlaşması (3 Aralık 1920)",
+        "Ankara Antlaşması",
+        "Kars Antlaşması",
+        "Lozan Antlaşması"
+      ],
+      "a": 0,
+      "e": "Ermenistan ile imzalanan Gümrü Antlaşması, TBMM nin uluslararası alandaki ilk antlaşmasıdır."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Sakarya Meydan Muharebesi nden sonra TBMM tarafından Mustafa Kemal e verilen unvan ve rütbe hangisidir?",
+      "s": [
+        "Gazi unvanı ve Mareşal rütbesi",
+        "Başöğretmen unvanı",
+        "Atatürk soyadı",
+        "Paşa rütbesi"
+      ],
+      "a": 0,
+      "e": "Sakarya Zaferi nin ardından 19 Eylül 1921 de TBMM Mustafa Kemal e Gazilik ve Mareşallik vermiştir."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Millî Mücadele nin askerî safhasını sona erdiren ve Doğu Trakya yı savaşsız kurtaran ateşkes hangisidir?",
+      "s": [
+        "Mudanya Ateşkes Antlaşması (11 Ekim 1922)",
+        "Mondros Ateşkesi",
+        "Ankara Antlaşması",
+        "Gümrü Antlaşması"
+      ],
+      "a": 0,
+      "e": "Büyük Taarruz sonrası imzalanan Mudanya Ateşkesi ile İstanbul ve Boğazlar TBMM yönetimine bırakılmıştır."
+    },
+    {
+      "o": "LEGACY.ORT.INK",
+      "d": 2,
+      "q": "Yeni Türk Devleti nin bağımsızlığının tüm dünyaca tanındığı ve tapu senedi sayılan barış antlaşması hangisidir?",
+      "s": [
+        "Lozan Barış Antlaşması (24 Temmuz 1923)",
+        "Sevr Antlaşması",
+        "Moskova Antlaşması",
+        "Brest-Litovsk Antlaşması"
+      ],
+      "a": 0,
+      "e": "Lozan ile kapitülasyonlar kaldırılmış ve tam bağımsız Türkiye Cumhuriyeti nin temeli atılmıştır."
+    }
+  ],
+  "ortaokul-matematik-carpanlar-katlar": [
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "36 sayısının kaç tane pozitif tam sayı çarpanı (böleni) vardır?",
+      "s": [
+        "9",
+        "6",
+        "8",
+        "12"
+      ],
+      "a": 0,
+      "e": "36 nın çarpanları: 1, 2, 3, 4, 6, 9, 12, 18, 36 olmak üzere 9 tanedir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "48 sayısının asal çarpanları hangileridir?",
+      "s": [
+        "2 ve 3",
+        "2, 3 ve 4",
+        "2 ve 6",
+        "3 ve 5"
+      ],
+      "a": 0,
+      "e": "48 = 2⁴ × 3 olduğundan asal çarpanları yalnızca 2 ve 3 tür."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "EBOB(18, 24) değeri kaçtır?",
+      "s": [
+        "6",
+        "12",
+        "3",
+        "72"
+      ],
+      "a": 0,
+      "e": "18 ve 24 ü tam bölen en büyük sayı 6 dır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "EKOK(12, 15) değeri kaçtır?",
+      "s": [
+        "60",
+        "30",
+        "45",
+        "180"
+      ],
+      "a": 0,
+      "e": "12 ve 15 in en küçük ortak katı 60 tır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?",
+      "s": [
+        "8 ve 15",
+        "12 ve 18",
+        "9 ve 21",
+        "14 ve 35"
+      ],
+      "a": 0,
+      "e": "8 ve 15 in 1 den başka ortak böleni olmadığı için aralarında asaldır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Aralarında asal iki sayının EBOB u ile EKOK unun toplamı, sayılar 5 ve 7 ise kaçtır?",
+      "s": [
+        "36",
+        "35",
+        "12",
+        "13"
+      ],
+      "a": 0,
+      "e": "EBOB(5, 7) = 1 ve EKOK(5, 7) = 35 olduğundan 1 + 35 = 36 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "Bir sınıftaki öğrenciler altışarlı ve sekizerli gruplandığında hiç öğrenci artmıyor. Sınıf mevcudu en az kaçtır?",
+      "s": [
+        "24",
+        "14",
+        "48",
+        "16"
+      ],
+      "a": 0,
+      "e": "EKOK(6, 8) = 24 olduğundan mevcudun en küçük değeri 24 tür."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "30 kg pirinç ve 42 kg bulgur birbirine karıştırılmadan eşit kütleli en büyük poşetlere doldurulacaktır. Bir poşet kaç kg olur?",
+      "s": [
+        "6 kg",
+        "12 kg",
+        "3 kg",
+        "15 kg"
+      ],
+      "a": 0,
+      "e": "EBOB(30, 42) = 6 kg bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "En küçük asal sayı hangisidir?",
+      "s": [
+        "2",
+        "1",
+        "3",
+        "0"
+      ],
+      "a": 0,
+      "e": "1 asal değildir; 2 hem en küçük hem de tek çift asal sayıdır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "Birbirinin tam katı olan 16 ve 48 sayılarının EBOB ve EKOK u sırasıyla kaçtır?",
+      "s": [
+        "16 ve 48",
+        "8 ve 96",
+        "4 ve 48",
+        "16 ve 64"
+      ],
+      "a": 0,
+      "e": "Biri diğerinin katı olan sayılarda EBOB küçük sayıya (16), EKOK büyük sayıya (48) eşittir."
+    }
+  ],
+  "ortaokul-matematik-cebir-ve-ozdeslikler": [
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "3x² − 5x + 7 cebirsel ifadesinin katsayılar toplamı kaçtır?",
+      "s": [
+        "5",
+        "15",
+        "−5",
+        "7"
+      ],
+      "a": 0,
+      "e": "Katsayılar 3, −5 ve 7 olup toplamları 3 − 5 + 7 = 5 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "(x + 4)² özdeşliğinin açılımı hangisidir?",
+      "s": [
+        "x² + 8x + 16",
+        "x² + 16",
+        "x² + 4x + 16",
+        "x² + 8x + 8"
+      ],
+      "a": 0,
+      "e": "Tam kare özdeşliğinden (a + b)² = a² + 2ab + b² ⇒ x² + 8x + 16 olur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "(2x − 3)² özdeşliğinin açılımı hangisidir?",
+      "s": [
+        "4x² − 12x + 9",
+        "4x² − 9",
+        "4x² − 6x + 9",
+        "2x² − 12x + 9"
+      ],
+      "a": 0,
+      "e": "(2x)² − 2(2x)(3) + 3² = 4x² − 12x + 9 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "x² − 25 ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+      "s": [
+        "(x − 5)(x + 5)",
+        "(x − 5)²",
+        "(x + 5)²",
+        "(x − 25)(x + 1)"
+      ],
+      "a": 0,
+      "e": "İki kare farkından x² − 5² = (x − 5)(x + 5) elde edilir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "4a² − 9b² ifadesinin çarpanlarına ayrılmış hâli hangisidir?",
+      "s": [
+        "(2a − 3b)(2a + 3b)",
+        "(4a − 9b)(4a + 9b)",
+        "(2a − 3b)²",
+        "(2a + 3b)²"
+      ],
+      "a": 0,
+      "e": "(2a)² − (3b)² = (2a − 3b)(2a + 3b) olur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "3x(2x − 5) çarpımının sonucu hangisidir?",
+      "s": [
+        "6x² − 15x",
+        "6x² − 5",
+        "5x² − 15x",
+        "6x − 15"
+      ],
+      "a": 0,
+      "e": "Dağılma özelliğiyle 3x·2x − 3x·5 = 6x² − 15x bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "6x² + 9x ifadesinin ortak çarpan parantezine alınmış hâli hangisidir?",
+      "s": [
+        "3x(2x + 3)",
+        "3(2x + 3)",
+        "6x(x + 3)",
+        "x(6x + 3)"
+      ],
+      "a": 0,
+      "e": "Her iki terimin ortak çarpanı 3x tir: 3x(2x + 3)."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "x² + 10x + 25 ifadesi aşağıdakilerden hangisine özdeştir?",
+      "s": [
+        "(x + 5)²",
+        "(x − 5)²",
+        "(x + 5)(x − 5)",
+        "(x + 10)²"
+      ],
+      "a": 0,
+      "e": "Birincinin karesi x², ikincinin karesi 25, çarpımlarının 2 katı 10x olduğundan (x + 5)² dir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "102² − 98² işleminin iki kare farkı kullanarak sonucu kaçtır?",
+      "s": [
+        "800",
+        "400",
+        "200",
+        "1600"
+      ],
+      "a": 0,
+      "e": "(102 − 98)(102 + 98) = 4 · 200 = 800 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "Bir kenarı (x + 3) cm olan karenin alanı kaç cm² dir?",
+      "s": [
+        "x² + 6x + 9",
+        "x² + 9",
+        "4x + 12",
+        "x² + 3x + 9"
+      ],
+      "a": 0,
+      "e": "Karenin alanı (x + 3)² = x² + 6x + 9 cm² bulunur."
+    }
+  ],
+  "ortaokul-matematik-denklemler": [
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 1,
+      "q": "2x + 5 = 17 denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "6",
+        "11",
+        "5",
+        "7"
+      ],
+      "a": 0,
+      "e": "2x = 12 ⇒ x = 6 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "4x − 9 = 15 denkleminin kökü kaçtır?",
+      "s": [
+        "6",
+        "3",
+        "4",
+        "1,5"
+      ],
+      "a": 0,
+      "e": "4x = 24 ⇒ x = 6 olur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "3(x − 2) = 18 denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "8",
+        "6",
+        "4",
+        "7"
+      ],
+      "a": 0,
+      "e": "x − 2 = 6 ⇒ x = 8 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "5x + 4 = 2x + 19 denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "5",
+        "3",
+        "7",
+        "4"
+      ],
+      "a": 0,
+      "e": "3x = 15 ⇒ x = 5 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "x / 3 + 4 = 9 denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "15",
+        "39",
+        "5",
+        "12"
+      ],
+      "a": 0,
+      "e": "x / 3 = 5 ⇒ x = 15 olur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Hangi sayının 3 katının 4 fazlası 28 eder?",
+      "s": [
+        "8",
+        "7",
+        "9",
+        "10"
+      ],
+      "a": 0,
+      "e": "3x + 4 = 28 ⇒ 3x = 24 ⇒ x = 8 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Ardışık üç doğal sayının toplamı 48 ise en büyük sayı kaçtır?",
+      "s": [
+        "17",
+        "16",
+        "15",
+        "18"
+      ],
+      "a": 0,
+      "e": "Ortanca sayı 48 / 3 = 16 olduğundan sayılar 15, 16, 17 ve en büyüğü 17 dir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "(2x − 1) / 3 = 5 denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "8",
+        "7",
+        "9",
+        "6"
+      ],
+      "a": 0,
+      "e": "2x − 1 = 15 ⇒ 2x = 16 ⇒ x = 8 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "Bir annenin yaşı kızının yaşının 4 katıdır. İkisinin yaşları toplamı 45 ise kızı kaç yaşındadır?",
+      "s": [
+        "9",
+        "10",
+        "11",
+        "8"
+      ],
+      "a": 0,
+      "e": "x + 4x = 45 ⇒ 5x = 45 ⇒ x = 9 yaşındadır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "2(x + 3) − (x − 4) = 16 denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "6",
+        "14",
+        "8",
+        "4"
+      ],
+      "a": 0,
+      "e": "2x + 6 − x + 4 = 16 ⇒ x + 10 = 16 ⇒ x = 6 bulunur."
+    }
+  ],
+  "ortaokul-matematik-denklemler-ve-grafikler": [
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "y = 3x − 2 doğrusal denkleminin grafiği (2, a) noktasından geçiyorsa a kaçtır?",
+      "s": [
+        "4",
+        "6",
+        "2",
+        "8"
+      ],
+      "a": 0,
+      "e": "x = 2 için y = 3(2) − 2 = 4 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "y = 4x + 5 doğrusunun eğimi kaçtır?",
+      "s": [
+        "4",
+        "5",
+        "−4",
+        "1/4"
+      ],
+      "a": 0,
+      "e": "y = mx + n biçimindeki doğruda x katsayısı eğimdir: m = 4."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "2x + y = 8 doğrusunun eğimi kaçtır?",
+      "s": [
+        "−2",
+        "2",
+        "8",
+        "−1/2"
+      ],
+      "a": 0,
+      "e": "y = −2x + 8 şeklinde yazıldığında eğim m = −2 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Dikey uzunluğu 6 m ve yatay uzunluğu 15 m olan bir rampanın eğimi yüzde kaçtır?",
+      "s": [
+        "%40",
+        "%25",
+        "%60",
+        "%30"
+      ],
+      "a": 0,
+      "e": "Eğim = 6 / 15 = 2 / 5 = 40 / 100 = %40 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "y = 2x doğrusunun grafiği koordinat sisteminde hangi özel noktadan kesinlikle geçer?",
+      "s": [
+        "Orijin (0, 0)",
+        "(1, 0)",
+        "(0, 2)",
+        "(2, 1)"
+      ],
+      "a": 0,
+      "e": "Sabit terimi olmayan y = mx doğruları daima orijinden (0, 0) geçer."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "x = 4 doğrusu hangi eksene paraleldir?",
+      "s": [
+        "y eksenine",
+        "x eksenine",
+        "Hiçbir eksene",
+        "y = x doğrusuna"
+      ],
+      "a": 0,
+      "e": "x = c biçimindeki doğrular x eksenini dik keser ve y eksenine paraleldir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "y = −3 doğrusu hangi eksene paraleldir?",
+      "s": [
+        "x eksenine",
+        "y eksenine",
+        "Orijinden geçer",
+        "Eğimi tanımsızdır"
+      ],
+      "a": 0,
+      "e": "y = c biçimindeki yatay doğrular x eksenine paraleldir ve eğimleri 0 dır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "3x + 2y = 12 doğrusunun x ve y eksenlerini kestiği noktalar hangileridir?",
+      "s": [
+        "(4, 0) ve (0, 6)",
+        "(6, 0) ve (0, 4)",
+        "(3, 0) ve (0, 2)",
+        "(12, 0) ve (0, 12)"
+      ],
+      "a": 0,
+      "e": "y = 0 için x = 4; x = 0 için y = 6 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "Başlangıçta 20 cm boyunda olan bir fidan her ay 3 cm uzuyorsa t ay sonraki boyu y hangi denklemle ifade edilir?",
+      "s": [
+        "y = 20 + 3t",
+        "y = 20t + 3",
+        "y = 23t",
+        "y = 20 − 3t"
+      ],
+      "a": 0,
+      "e": "Sabit başlangıç 20 cm, aylık artış 3t olduğundan y = 20 + 3t olur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "Koordinat düzleminde A(−3, 5) noktası kaçıncı bölgededir?",
+      "s": [
+        "II. bölge",
+        "I. bölge",
+        "III. bölge",
+        "IV. bölge"
+      ],
+      "a": 0,
+      "e": "x < 0 ve y > 0 olan noktalar II. bölgede yer alır."
+    }
+  ],
+  "ortaokul-matematik-esitsizlikler": [
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 1,
+      "q": "x + 4 > 10 eşitsizliğini sağlayan en küçük tam sayı kaçtır?",
+      "s": [
+        "7",
+        "6",
+        "5",
+        "8"
+      ],
+      "a": 0,
+      "e": "x > 6 olduğundan 6 dan büyük en küçük tam sayı 7 dir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "3x − 5 ≤ 10 eşitsizliğinin çözümü hangisidir?",
+      "s": [
+        "x ≤ 5",
+        "x < 5",
+        "x ≥ 5",
+        "x ≤ 15"
+      ],
+      "a": 0,
+      "e": "3x ≤ 15 ⇒ x ≤ 5 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Bir eşitsizliğin her iki tarafı negatif bir sayı ile çarpılır veya bölünürse eşitsizlik işareti nasıl değişir?",
+      "s": [
+        "Yön değiştirir",
+        "Değişmez",
+        "Eşittir olur",
+        "Sıfırlanır"
+      ],
+      "a": 0,
+      "e": "Negatif sayıyla çarpma/bölmede \"<\" işareti \">\", \"≤\" işareti \"≥\" olur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "−2x > 8 eşitsizliğinin çözümü hangisidir?",
+      "s": [
+        "x < −4",
+        "x > −4",
+        "x < 4",
+        "x > 4"
+      ],
+      "a": 0,
+      "e": "Her iki taraf −2 ye bölünürse yön değişir: x < −4."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "\"Bir asansör en fazla 450 kg yük taşıyabilir\" ifadesinin matematiksel eşitsizliği hangisidir?",
+      "s": [
+        "x ≤ 450",
+        "x < 450",
+        "x ≥ 450",
+        "x > 450"
+      ],
+      "a": 0,
+      "e": "\"En fazla\" ifadesi 450 dahil küçük veya eşit (≤) anlamı taşır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "−3 < x ≤ 2 eşitsizliğini sağlayan kaç farklı tam sayı vardır?",
+      "s": [
+        "5",
+        "4",
+        "6",
+        "3"
+      ],
+      "a": 0,
+      "e": "−2, −1, 0, 1, 2 olmak üzere 5 tam sayı vardır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "4x − 7 < 2x + 5 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+      "s": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
+      "a": 0,
+      "e": "2x < 12 ⇒ x < 6 olduğundan en büyük tam sayı 5 tir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Sayı doğrusunda x ≥ 3 eşitsizliği gösterilirken 3 noktası nasıl işaretlenir?",
+      "s": [
+        "İçi dolu nokta ile ve sağa doğru taranır",
+        "İçi boş nokta ile ve sağa doğru",
+        "İçi dolu nokta ile ve sola doğru",
+        "İçi boş nokta ile ve sola doğru"
+      ],
+      "a": 0,
+      "e": "Eşitlik dahil olduğu için 3 ün içi dolu olur ve büyük değerler için sağa taranır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "−1 ≤ 2x − 3 < 7 eşitsizliğinin çözüm aralığı hangisidir?",
+      "s": [
+        "1 ≤ x < 5",
+        "−2 ≤ x < 2",
+        "1 < x ≤ 5",
+        "2 ≤ x < 10"
+      ],
+      "a": 0,
+      "e": "Her tarafa 3 eklenir: 2 ≤ 2x < 10; 2 ye bölünür: 1 ≤ x < 5."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "5 − x ≤ 9 eşitsizliğini sağlayan en küçük tam sayı kaçtır?",
+      "s": [
+        "−4",
+        "−3",
+        "4",
+        "−5"
+      ],
+      "a": 0,
+      "e": "−x ≤ 4 ⇒ x ≥ −4 olduğundan en küçük tam sayı −4 tür."
+    }
+  ],
+  "ortaokul-matematik-karekoklu-ifadeler": [
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 1,
+      "q": "√81 + √36 işleminin sonucu kaçtır?",
+      "s": [
+        "15",
+        "13",
+        "17",
+        "117"
+      ],
+      "a": 0,
+      "e": "√81 = 9 ve √36 = 6 olduğundan 9 + 6 = 15 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "√72 sayısının a√b şeklinde en sade yazılışı hangisidir?",
+      "s": [
+        "6√2",
+        "3√8",
+        "4√3",
+        "8√2"
+      ],
+      "a": 0,
+      "e": "72 = 36 · 2 olduğundan √72 = 6√2 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "√45 sayısı hangi iki ardışık doğal sayı arasındadır?",
+      "s": [
+        "6 ile 7",
+        "5 ile 6",
+        "7 ile 8",
+        "4 ile 5"
+      ],
+      "a": 0,
+      "e": "√36 < √45 < √49 olduğundan 6 ile 7 arasındadır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "3√5 sayısının katsayısı kök içine alındığında hangisine eşit olur?",
+      "s": [
+        "√45",
+        "√15",
+        "√75",
+        "√25"
+      ],
+      "a": 0,
+      "e": "3² · 5 = 9 · 5 = 45 olduğundan √45 elde edilir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "√12 + √27 işleminin sonucu kaçtır?",
+      "s": [
+        "5√3",
+        "√39",
+        "6√3",
+        "4√3"
+      ],
+      "a": 0,
+      "e": "2√3 + 3√3 = 5√3 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "√2 · √8 işleminin sonucu kaçtır?",
+      "s": [
+        "4",
+        "16",
+        "2√2",
+        "8"
+      ],
+      "a": 0,
+      "e": "√(2 · 8) = √16 = 4 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "√50 / √2 işleminin sonucu kaçtır?",
+      "s": [
+        "5",
+        "25",
+        "√48",
+        "10"
+      ],
+      "a": 0,
+      "e": "√(50 / 2) = √25 = 5 olur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "√0,49 ondalık gösteriminin karekökü kaçtır?",
+      "s": [
+        "0,7",
+        "0,07",
+        "7",
+        "0,49"
+      ],
+      "a": 0,
+      "e": "√(49/100) = 7/10 = 0,7 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Alanı 144 cm² olan bir karenin çevresi kaç cm dir?",
+      "s": [
+        "48 cm",
+        "12 cm",
+        "36 cm",
+        "24 cm"
+      ],
+      "a": 0,
+      "e": "Bir kenarı √144 = 12 cm olup çevresi 4 · 12 = 48 cm dir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "√18 sayısı hangi doğal sayı ile çarpılırsa sonuç bir doğal sayı olur?",
+      "s": [
+        "√2",
+        "√3",
+        "√5",
+        "√6"
+      ],
+      "a": 0,
+      "e": "√18 = 3√2 olduğundan √2 ile çarpılırsa 3 · 2 = 6 doğal sayısı elde edilir."
+    }
+  ],
+  "ortaokul-matematik-kesirler": [
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 1,
+      "q": "2/3 + 1/6 işleminin sonucu kaçtır?",
+      "s": [
+        "5/6",
+        "3/9",
+        "1/2",
+        "3/6"
+      ],
+      "a": 0,
+      "e": "2/3 = 4/6 olduğundan 4/6 + 1/6 = 5/6 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "3/4 − 1/3 işleminin sonucu kaçtır?",
+      "s": [
+        "5/12",
+        "2/1",
+        "1/2",
+        "7/12"
+      ],
+      "a": 0,
+      "e": "Paydalar 12 de eşitlenir: 9/12 − 4/12 = 5/12."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "(3/5) × (10/9) işleminin en sade sonucu kaçtır?",
+      "s": [
+        "2/3",
+        "30/45",
+        "1/3",
+        "3/2"
+      ],
+      "a": 0,
+      "e": "Çapraz sadeleştirme ile (1/1) × (2/3) = 2/3 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "(4/7) ÷ (2/7) işleminin sonucu kaçtır?",
+      "s": [
+        "2",
+        "8/49",
+        "1/2",
+        "4"
+      ],
+      "a": 0,
+      "e": "İkinci kesir ters çevrilip çarpılır: (4/7) × (7/2) = 2 olur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "3/8 kesrinin ondalık gösterimi hangisidir?",
+      "s": [
+        "0,375",
+        "0,38",
+        "0,25",
+        "0,625"
+      ],
+      "a": 0,
+      "e": "Pay ve payda 125 ile genişletilirse 375/1000 = 0,375 olur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "2/5 i 18 olan sayı kaçtır?",
+      "s": [
+        "45",
+        "36",
+        "90",
+        "27"
+      ],
+      "a": 0,
+      "e": "1/5 i 9 olduğundan tamamı 9 × 5 = 45 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "−3/4 + 1/2 işleminin sonucu kaçtır?",
+      "s": [
+        "−1/4",
+        "1/4",
+        "−2/6",
+        "−5/4"
+      ],
+      "a": 0,
+      "e": "−3/4 + 2/4 = −1/4 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "Bir depo suyun önce 1/3 ü, sonra kalanın 1/2 si kullanılıyor. Depoda suyun kaçta kaçı kalmıştır?",
+      "s": [
+        "1/3",
+        "1/6",
+        "1/2",
+        "2/3"
+      ],
+      "a": 0,
+      "e": "1/3 ü gidince 2/3 kalır; 2/3 ün yarısı (1/3) kullanılınca geriye 1/3 kalır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "1 − (2/3) ÷ (4/9) işleminin sonucu kaçtır?",
+      "s": [
+        "−1/2",
+        "1/2",
+        "3/2",
+        "−3/2"
+      ],
+      "a": 0,
+      "e": "Önce bölme yapılır: (2/3)·(9/4) = 3/2; 1 − 3/2 = −1/2 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Aşağıdaki kesirlerden hangisi 3/4 e denk değildir?",
+      "s": [
+        "9/16",
+        "6/8",
+        "12/16",
+        "15/20"
+      ],
+      "a": 0,
+      "e": "3/4 ün pay ve paydası aynı sayıyla çarpıldığında 6/8, 12/16, 15/20 elde edilir; 9/16 denk değildir."
+    }
+  ],
+  "ortaokul-matematik-olasilik-ve-veri": [
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 1,
+      "q": "Bir daire grafiğinde 90° lik dilim tüm verinin yüzde kaçını temsil eder?",
+      "s": [
+        "%25",
+        "%30",
+        "%20",
+        "%50"
+      ],
+      "a": 0,
+      "e": "90° / 360° = 1/4 = %25 tir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Toplam 72 aracın dağılımını gösteren daire grafiğinde 18 otomobil kaç derecelik merkez açı ile gösterilir?",
+      "s": [
+        "90°",
+        "60°",
+        "120°",
+        "45°"
+      ],
+      "a": 0,
+      "e": "18 / 72 = 1/4 olduğundan 360° × (1/4) = 90° olur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Bir torbada 5 mavi, 3 kırmızı, 2 sarı top vardır. Rastgele seçilen bir topun kırmızı olma olasılığı kaçtır?",
+      "s": [
+        "3/10",
+        "1/2",
+        "1/5",
+        "7/10"
+      ],
+      "a": 0,
+      "e": "Toplam 10 toptan 3 ü kırmızı olduğundan olasılık 3/10 dur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "1 den 10 a kadar numaralı kartlardan rastgele çekilen bir kartın asal sayı olma olasılığı kaçtır?",
+      "s": [
+        "2/5",
+        "1/2",
+        "3/10",
+        "3/5"
+      ],
+      "a": 0,
+      "e": "Asal sayılar {2, 3, 5, 7} olmak üzere 4/10 = 2/5 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Kesin bir olayın gerçekleşme olasılığı kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "1/2",
+        "100"
+      ],
+      "a": 0,
+      "e": "Bir olayın olasılığı 0 ile 1 arasındadır; kesin olayın olasılığı 1 dir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Bir olayın olma olasılığı 2/7 ise olmama olasılığı kaçtır?",
+      "s": [
+        "5/7",
+        "2/7",
+        "1/7",
+        "7/2"
+      ],
+      "a": 0,
+      "e": "1 − 2/7 = 5/7 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Bir sınıfta 14 kız ve 10 erkek vardır. Rastgele seçilen öğrencinin erkek olma olasılığı kaçtır?",
+      "s": [
+        "5/12",
+        "7/12",
+        "10/14",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "Toplam 24 öğrenciden 10 u erkek: 10/24 = 5/12."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Hava sıcaklığının bir hafta boyunca günlere göre değişimini göstermek için en uygun grafik hangisidir?",
+      "s": [
+        "Çizgi grafiği",
+        "Daire grafiği",
+        "Sütun grafiği",
+        "Venn şeması"
+      ],
+      "a": 0,
+      "e": "Zamana bağlı sürekli değişimleri çizgi grafiği en iyi gösterir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "Bir torbadaki 16 topun bir kısmı siyah, bir kısmı beyazdır. Beyaz çekme olasılığı 3/8 ise torbada kaç siyah top vardır?",
+      "s": [
+        "10",
+        "6",
+        "8",
+        "12"
+      ],
+      "a": 0,
+      "e": "Beyaz top sayısı 16 × (3/8) = 6 olduğundan siyah top 16 − 6 = 10 tanedir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Hilesiz bir zar atıldığında üst yüze 6 dan büyük bir sayı gelme olasılığı kaçtır?",
+      "s": [
+        "0",
+        "1/6",
+        "1",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "Zarda 6 dan büyük sayı olmadığı için bu imkânsız olaydır ve olasılığı 0 dır."
+    }
+  ],
+  "ortaokul-matematik-ucgenler-ve-pisagor": [
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 1,
+      "q": "Dik kenarları 6 cm ve 8 cm olan dik üçgenin hipotenüsü kaç cm dir?",
+      "s": [
+        "10 cm",
+        "14 cm",
+        "12 cm",
+        "9 cm"
+      ],
+      "a": 0,
+      "e": "6² + 8² = 36 + 64 = 100 ⇒ √100 = 10 cm bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Hipotenüsü 13 cm ve bir dik kenarı 5 cm olan dik üçgenin diğer dik kenarı kaç cm dir?",
+      "s": [
+        "12 cm",
+        "8 cm",
+        "10 cm",
+        "11 cm"
+      ],
+      "a": 0,
+      "e": "5-12-13 özel üçgeninden diğer dik kenar 12 cm dir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Kenar uzunlukları 5 cm ve 9 cm olan bir üçgenin üçüncü kenarı aşağıdakilerden hangisi olamaz?",
+      "s": [
+        "14 cm",
+        "6 cm",
+        "10 cm",
+        "13 cm"
+      ],
+      "a": 0,
+      "e": "Üçgen eşitsizliğine göre 4 < c < 14 olmalıdır; 14 cm olamaz."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Bir üçgende bir köşeyi karşı kenarın orta noktasına birleştiren doğru parçasına ne ad verilir?",
+      "s": [
+        "Kenarortay",
+        "Açıortay",
+        "Yükseklik",
+        "Hipotenüs"
+      ],
+      "a": 0,
+      "e": "Karşı kenarı iki eşit parçaya bölen doğru parçası kenarortaydır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "İkizkenar bir üçgende tepe açısından tabana indirilen yükseklik aynı zamanda hangi görevleri üstlenir?",
+      "s": [
+        "Hem açıortay hem kenarortaydır",
+        "Sadece yüksekliktir",
+        "Sadece kenarortaydır",
+        "Hipotenüstür"
+      ],
+      "a": 0,
+      "e": "İkizkenar üçgende tabana inen dikme (YA-Kİ) hem açıortay hem kenarortaydır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Aşağıdaki kenar uzunluğu üçlülerinden hangisi bir dik üçgen oluşturur?",
+      "s": [
+        "9, 12, 15",
+        "4, 5, 6",
+        "5, 6, 8",
+        "6, 7, 10"
+      ],
+      "a": 0,
+      "e": "9² + 12² = 81 + 144 = 225 = 15² sağlandığı için dik üçgendir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Bir üçgende en büyük iç açının karşısında hangi kenar bulunur?",
+      "s": [
+        "En uzun kenar",
+        "En kısa kenar",
+        "Ortanca kenar",
+        "Yükseklik"
+      ],
+      "a": 0,
+      "e": "Açı-kenar bağıntısına göre büyük açı karşısında uzun kenar yer alır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "Köşegen uzunluğu 10 cm ve bir kenarı 6 cm olan dikdörtgenin alanı kaç cm² dir?",
+      "s": [
+        "48 cm²",
+        "60 cm²",
+        "36 cm²",
+        "28 cm²"
+      ],
+      "a": 0,
+      "e": "6-8-10 üçgeninden diğer kenar 8 cm; alan 6 × 8 = 48 cm² bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 3,
+      "q": "Bir kenarı 4 cm olan karenin köşegen uzunluğu kaç cm dir?",
+      "s": [
+        "4√2 cm",
+        "8 cm",
+        "4√3 cm",
+        "2√2 cm"
+      ],
+      "a": 0,
+      "e": "√(4² + 4²) = √32 = 4√2 cm bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Dik üçgende 90° lik açının karşısındaki en uzun kenara ne ad verilir?",
+      "s": [
+        "Hipotenüs",
+        "Dik kenar",
+        "Kenarortay",
+        "Açıortay"
+      ],
+      "a": 0,
+      "e": "Dik üçgende dik açının karşısındaki kenar hipotenüstür."
+    }
+  ],
+  "ortaokul-matematik-uslu-ifadeler": [
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 1,
+      "q": "2⁵ işleminin sonucu kaçtır?",
+      "s": [
+        "32",
+        "10",
+        "16",
+        "64"
+      ],
+      "a": 0,
+      "e": "2 × 2 × 2 × 2 × 2 = 32 bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "3⁻² ifadesinin eşiti hangisidir?",
+      "s": [
+        "1/9",
+        "−9",
+        "−6",
+        "9"
+      ],
+      "a": 0,
+      "e": "Negatif üs sayıyı ters çevirir: 3⁻² = 1 / 3² = 1/9."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "5⁴ · 5³ işleminin sonucu hangisidir?",
+      "s": [
+        "5⁷",
+        "5¹²",
+        "25⁷",
+        "5¹"
+      ],
+      "a": 0,
+      "e": "Tabanlar aynıysa çarpma işleminde üsler toplanır: 5^(4+3) = 5⁷."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "7⁸ / 7³ işleminin sonucu hangisidir?",
+      "s": [
+        "7⁵",
+        "7¹¹",
+        "1⁵",
+        "7⁴"
+      ],
+      "a": 0,
+      "e": "Tabanlar aynıysa bölmede üsler çıkarılır: 7^(8−3) = 7⁵."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "(2³)⁴ üssün üssü işleminin sonucu hangisidir?",
+      "s": [
+        "2¹²",
+        "2⁷",
+        "8⁴",
+        "2⁶⁴"
+      ],
+      "a": 0,
+      "e": "Üssün üssünde üsler çarpılır: 2^(3·4) = 2¹²."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "45.000.000 sayısının bilimsel gösterimi hangisidir?",
+      "s": [
+        "4,5 × 10⁷",
+        "45 × 10⁶",
+        "0,45 × 10⁸",
+        "4,5 × 10⁶"
+      ],
+      "a": 0,
+      "e": "Bilimsel gösterimde katsayı 1 ≤ a < 10 olmalıdır: 4,5 × 10⁷."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "0,00032 sayısının bilimsel gösterimi hangisidir?",
+      "s": [
+        "3,2 × 10⁻⁴",
+        "32 × 10⁻⁵",
+        "3,2 × 10⁻³",
+        "0,32 × 10⁻³"
+      ],
+      "a": 0,
+      "e": "Virgül 4 basamak sağa kaydırıldığında 3,2 × 10⁻⁴ elde edilir."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "8⁴ sayısı 2 tabanında nasıl yazılır?",
+      "s": [
+        "2¹²",
+        "2⁷",
+        "2¹⁶",
+        "2⁶"
+      ],
+      "a": 0,
+      "e": "8 = 2³ olduğundan (2³)⁴ = 2¹² bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "2⁵ · 5⁵ çarpımı kaç basamaklıdır?",
+      "s": [
+        "6",
+        "5",
+        "10",
+        "7"
+      ],
+      "a": 0,
+      "e": "(2 · 5)⁵ = 10⁵ = 100.000 olup 1 ve beş sıfır ile 6 basamaklıdır."
+    },
+    {
+      "o": "LEGACY.ORT.MAT",
+      "d": 2,
+      "q": "Sıfırdan farklı her sayının sıfırıncı kuvveti (a⁰) kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "a",
+        "−1"
+      ],
+      "a": 0,
+      "e": "a ≠ 0 olmak üzere a⁰ = 1 dir."
+    }
+  ],
+  "ortaokul-turkce-cumlenin-ogeleri": [
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 1,
+      "q": "Cümlede işi, oluşu veya hareketi bildiren ve diğer tüm ögeleri bulmak için soruların yöneltildiği temel öge hangisidir?",
+      "s": [
+        "Yüklem",
+        "Özne",
+        "Nesne",
+        "Zarf tamlayıcısı"
+      ],
+      "a": 0,
+      "e": "Yüklem cümlenin yargısını taşır ve cümlenin temel ögesidir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Öğrenciler bahçede neşeyle oynuyordu.\" cümlesinde \"bahçede\" sözcüğü hangi ögedir?",
+      "s": [
+        "Yer tamlayıcısı (Dolaylı tümleç)",
+        "Özne",
+        "Belirtili nesne",
+        "Zarf tamlayıcısı"
+      ],
+      "a": 0,
+      "e": "\"Nerede oynuyordu?\" sorusunun cevabı olan \"bahçede\" yer tamlayıcısıdır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Annem dün akşam lezzetli bir kek yaptı.\" cümlesinde \"dün akşam\" hangi ögedir?",
+      "s": [
+        "Zarf tamlayıcısı",
+        "Yer tamlayıcısı",
+        "Özne",
+        "Belirtisiz nesne"
+      ],
+      "a": 0,
+      "e": "\"Ne zaman yaptı?\" sorusuna yanıt veren \"dün akşam\" zarf tamlayıcısıdır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Kitabı masanın üzerine bıraktım.\" cümlesinde \"kitabı\" sözcüğü hangi ögedir?",
+      "s": [
+        "Belirtili nesne",
+        "Belirtisiz nesne",
+        "Özne",
+        "Zarf tamlayıcısı"
+      ],
+      "a": 0,
+      "e": "\"Neyi bıraktım?\" sorusunun yanıtı olup -ı belirtme eki aldığından belirtili nesnedir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Yüklemi cümlenin sonunda bulunmayan cümlelere yapı/öge dizilişi bakımından ne ad verilir?",
+      "s": [
+        "Devrik cümle",
+        "Kurallı cümle",
+        "Eksiltili cümle",
+        "İsim cümlesi"
+      ],
+      "a": 0,
+      "e": "Yüklemi başta veya ortada yer alan cümleler devrik cümledir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Hava bugün oldukça serindi.\" cümlesi yükleminin türüne göre nasıl bir cümledir?",
+      "s": [
+        "İsim cümlesi",
+        "Fiil cümlesi",
+        "Devrik cümle",
+        "Soru cümlesi"
+      ],
+      "a": 0,
+      "e": "Yüklem olan \"serindi\" sözcüğü ek fiil almış bir isim olduğu için isim cümlesidir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "İçinde tek yüklem ve en az bir fiilimsi bulunan cümlelere yapısına göre ne ad verilir?",
+      "s": [
+        "Fiilimsi bulunan (birleşik) cümle",
+        "Basit cümle",
+        "Sıralı cümle",
+        "Bağlı cümle"
+      ],
+      "a": 0,
+      "e": "Yan cümleciği fiilimsi ile kurulan cümleler girişik birleşik cümledir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "İki veya daha fazla cümlenin virgül veya noktalı virgülle birbirine bağlanmasıyla oluşan cümle türü hangisidir?",
+      "s": [
+        "Sıralı cümle",
+        "Bağlı cümle",
+        "Tek yüklemli cümle",
+        "Eksiltili cümle"
+      ],
+      "a": 0,
+      "e": "Virgül/noktalı virgülle bağlananlar sıralı, bağlaçla bağlananlar bağlı cümledir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Yarın erkenden yola çıkacağız.\" cümlesinin öznesi nedir?",
+      "s": [
+        "Gizli özne (Biz)",
+        "Yarın",
+        "Yola",
+        "Erkenden"
+      ],
+      "a": 0,
+      "e": "Yüklemdeki kişi ekinden eylemi yapanın \"biz\" olduğu anlaşılır; bu gizli öznedir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 3,
+      "q": "Cümlede yüklemden hemen önce gelen öge genellikle neyi gösterir?",
+      "s": [
+        "Cümlenin vurgulanan ögesini",
+        "Her zaman özneyi",
+        "Sadece yüklemi",
+        "En önemsiz ögeyi"
+      ],
+      "a": 0,
+      "e": "Fiil cümlelerinde yükleme en yakın öge anlamca vurgulanan ögedir."
+    }
+  ],
+  "ortaokul-turkce-dil-bilgisi": [
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 1,
+      "q": "Sözcüğün anlamını veya türünü değiştiren eklere ne ad verilir?",
+      "s": [
+        "Yapım eki",
+        "Çekim eki",
+        "İyelik eki",
+        "Çoğul eki"
+      ],
+      "a": 0,
+      "e": "Göz → gözlük örneğindeki gibi yeni sözcük türeten ekler yapım ekidir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Bir ismin önüne gelerek onu renk, şekil, sayı veya durum bakımından niteleyen/belirten sözcüklere ne denir?",
+      "s": [
+        "Sıfat (Ön ad)",
+        "Zarf (Belirteç)",
+        "Zamir (Adıl)",
+        "Edat"
+      ],
+      "a": 0,
+      "e": "\"Kırmızı elma, üç kitap\" örneklerindeki gibi isimleri niteleyen sözcükler sıfattır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "İsimlerin yerini tutan \"ben, sen, o, bu, kimse\" gibi sözcüklere ne ad verilir?",
+      "s": [
+        "Zamir (Adıl)",
+        "Sıfat",
+        "Fiil",
+        "Bağlaç"
+      ],
+      "a": 0,
+      "e": "İsimlerin yerine kullanılan sözcükler zamirdir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Fiilleri zaman, durum, yer-yön veya miktar bakımından etkileyen sözcük türü hangisidir?",
+      "s": [
+        "Zarf (Belirteç)",
+        "Sıfat",
+        "İsim",
+        "Ünlem"
+      ],
+      "a": 0,
+      "e": "\"Hızlı koştu, yarın gelecek\" örneklerindeki \"hızlı\" ve \"yarın\" zarftır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Kitap\" sözcüğüne \"-ı\" eki gelince \"kitabı\" olması hangi ses olayına örnektir?",
+      "s": [
+        "Ünsüz yumuşaması",
+        "Ünsüz benzeşmesi",
+        "Ünlü düşmesi",
+        "Ünlü daralması"
+      ],
+      "a": 0,
+      "e": "p, ç, t, k sert ünsüzlerinin ünlüyle başlayan ek alınca b, c, d, ğ ye dönüşmesi ünsüz yumuşamasıdır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Burun + u → burnu\" sözcüğünde hangi ses olayı gerçekleşmiştir?",
+      "s": [
+        "Ünlü düşmesi (Hece düşmesi)",
+        "Ünlü türemesi",
+        "Ünsüz türemesi",
+        "Kaynaştırma"
+      ],
+      "a": 0,
+      "e": "İkinci hecedeki dar ünlü (u) düşerek \"burnu\" biçimini almıştır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Sınıf + da → sınıfta\" örneğinde hangi ses olayı vardır?",
+      "s": [
+        "Ünsüz benzeşmesi (sertleşmesi)",
+        "Ünsüz yumuşaması",
+        "Ünlü daralması",
+        "Ulama"
+      ],
+      "a": 0,
+      "e": "Sert ünsüz (f) ile biten sözcüğe gelen d sesi t ye dönüşerek sertleşmiştir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Yapısına göre \"hanımeli\" ve \"bilgisayar\" sözcükleri hangi gruba girer?",
+      "s": [
+        "Birleşik sözcük",
+        "Basit sözcük",
+        "Türemiş sözcük",
+        "Yansıma sözcük"
+      ],
+      "a": 0,
+      "e": "İki sözcüğün birleşerek yeni bir kavramı karşılamasıyla birleşik sözcükler oluşur."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Geliyorum\" fiili hangi zaman kipiyle çekimlenmiştir?",
+      "s": [
+        "Şimdiki zaman (-yor)",
+        "Geniş zaman",
+        "Gelecek zaman",
+        "Görülen geçmiş zaman"
+      ],
+      "a": 0,
+      "e": "-yor eki eylemin şu anda yapılmakta olduğunu bildiren şimdiki zaman kipidir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Tek başına anlamı olmayıp sözcükler arasında ilgi kuran \"gibi, kadar, için\" sözcüklerinin türü nedir?",
+      "s": [
+        "Edat (İlgeç)",
+        "Bağlaç",
+        "Zamir",
+        "Sıfat"
+      ],
+      "a": 0,
+      "e": "Gibi, kadar, için, göre sözcükleri cümlede anlam ilgisi kuran edatlardır."
+    }
+  ],
+  "ortaokul-turkce-fiilimsiler": [
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 1,
+      "q": "Fiil kök veya gövdelerine belirli ekler getirilerek cümlede isim, sıfat veya zarf görevinde kullanılan sözcüklere ne denir?",
+      "s": [
+        "Fiilimsi (Eylemsi)",
+        "Çekimli fiil",
+        "Ek fiil",
+        "Bağlaç"
+      ],
+      "a": 0,
+      "e": "Fiilimsiler fiil anlamını korur ancak kip ve kişi eki almaz; isim-fiil, sıfat-fiil ve zarf-fiil olarak üçe ayrılır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "İsim-fiil (mastar) ekleri hangi kodlama ile hatırlanır?",
+      "s": [
+        "-ma / -ış / -mak (mayışmak)",
+        "-an / -ası / -mez / -ar",
+        "-ken / -alı / -ince / -ip",
+        "-dı / -mış / -acak"
+      ],
+      "a": 0,
+      "e": "İsim-fiil ekleri -ma/-me, -ış/-iş/-uş/-üş ve -mak/-mek tir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Güler yüzlü insanları herkes sever.\" cümlesindeki \"güler\" sözcüğü hangi fiilimsi türündedir?",
+      "s": [
+        "Sıfat-fiil (Ortaç)",
+        "İsim-fiil",
+        "Zarf-fiil",
+        "Çekimli fiil"
+      ],
+      "a": 0,
+      "e": "-er ekini alarak \"yüz\" ismini nitelediği için sıfat-fiildir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Eve gelince hemen ödevlerini yaptı.\" cümlesinde altı çizili \"gelince\" sözcüğü hangi tür fiilimsidir?",
+      "s": [
+        "Zarf-fiil (Bağ-fiil)",
+        "İsim-fiil",
+        "Sıfat-fiil",
+        "Kalıplaşmış isim"
+      ],
+      "a": 0,
+      "e": "-ince eki alarak cümleye zaman anlamı kattığı için zarf-fiildir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Aşağıdaki sözcüklerden hangisi fiilimsi özelliğini yitirip kalıcı isim olmuştur?",
+      "s": [
+        "Dolma ve dondurma",
+        "Okumak",
+        "Koşarak",
+        "Gelen"
+      ],
+      "a": 0,
+      "e": "Dolma, sarma, dondurma, çakmak gibi sözcükler zamanla bir varlığın kalıcı adı hâline gelmiştir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Kitap okumak zihni dinlendirir.\" cümlesindeki \"okumak\" sözcüğü hangi tür fiilimsidir?",
+      "s": [
+        "İsim-fiil",
+        "Sıfat-fiil",
+        "Zarf-fiil",
+        "Çekimli fiil"
+      ],
+      "a": 0,
+      "e": "-mak mastar ekini aldığı için isim-fiildir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Çalışan kazanır.\" cümlesinde \"çalışan\" sözcüğü hangi özelliğe sahiptir?",
+      "s": [
+        "Adlaşmış sıfat-fiil",
+        "Zarf-fiil",
+        "İsim-fiil",
+        "Bağlaç"
+      ],
+      "a": 0,
+      "e": "\"Çalışan insan\" tamlamasındaki isim düşmüş ve \"çalışan\" adlaşmış sıfat-fiil olmuştur."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Gülerek yanımıza yaklaştı.\" cümlesindeki zarf-fiil cümleye hangi anlamı katmıştır?",
+      "s": [
+        "Durum (nasıl?)",
+        "Zaman (ne zaman?)",
+        "Yer",
+        "Sebep"
+      ],
+      "a": 0,
+      "e": "\"Nasıl yaklaştı?\" → \"Gülerek\" olduğundan durum anlamı katar."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 3,
+      "q": "Fiilimsiler hangi ek ile olumsuz yapılabilir?",
+      "s": [
+        "-ma / -me olumsuzluk ekiyle",
+        "değil sözcüğüyle",
+        "-sız ekiyle",
+        "Olumsuz yapılamaz"
+      ],
+      "a": 0,
+      "e": "Okumak → okumamak, gelen → gelmeyen, gülerek → gülmeyerek şeklinde -ma/-me ile olumsuz yapılır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Sıfat-fiil (ortaç) ekleri hangi kodlama ile bilinir?",
+      "s": [
+        "Anası mezar dikecekmiş",
+        "Mayışmak",
+        "Kenyalı asiye",
+        "Fıstıkçı şahap"
+      ],
+      "a": 0,
+      "e": "-an, -ası, -mez, -ar, -dik, -ecek, -miş ekleri sıfat-fiil ekleridir."
+    }
+  ],
+  "ortaokul-turkce-paragraf": [
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 1,
+      "q": "Bir paragrafta yazarın asıl anlatmak istediği ve okura vermek istediği temel yargıya ne denir?",
+      "s": [
+        "Ana düşünce",
+        "Yardımcı düşünce",
+        "Giriş cümlesi",
+        "Örnekleme"
+      ],
+      "a": 0,
+      "e": "Ana düşünce paragrafın tamamını kapsayan temel mesajdır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Bir olayın yer, zaman ve kişi unsurlarıyla hareket hâlinde anlatıldığı anlatım biçimi hangisidir?",
+      "s": [
+        "Öyküleme",
+        "Betimleme",
+        "Açıklama",
+        "Tartışma"
+      ],
+      "a": 0,
+      "e": "Öykülemede olay akışı ve hareket ön plandadır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Bir varlığı veya mekânı okurun zihninde canlandıracak şekilde sözcüklerle resim çizmeye ne ad verilir?",
+      "s": [
+        "Betimleme",
+        "Tartışma",
+        "Öyküleme",
+        "Tanımlama"
+      ],
+      "a": 0,
+      "e": "Betimlemede sıfatlar ve gözleme dayalı ayrıntılar yoğun olarak kullanılır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Yazarın kendi görüşünü savunup karşıt görüşü çürütmeye çalıştığı anlatım biçimi hangisidir?",
+      "s": [
+        "Tartışma",
+        "Öyküleme",
+        "Betimleme",
+        "Açıklama"
+      ],
+      "a": 0,
+      "e": "Tartışmacı anlatımda okurun düşüncesini değiştirmek amaçlanır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Bir kavramın \"Bu nedir?\" sorusuna yanıt verecek biçimde açıklanmasına hangi düşünceyi geliştirme yolu denir?",
+      "s": [
+        "Tanımlama",
+        "Karşılaştırma",
+        "Benzetme",
+        "Örnekleme"
+      ],
+      "a": 0,
+      "e": "\"Tiyatro, sahnede oynanmak için yazılan edebî türdür.\" cümlesi tanımlamaya örnektir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Bir görüşü inandırıcı kılmak için alanında uzman bir kişinin sözüne yer verilmesine ne ad verilir?",
+      "s": [
+        "Tanık gösterme",
+        "Örnekleme",
+        "Benzetme",
+        "Sayısal verilerden yararlanma"
+      ],
+      "a": 0,
+      "e": "Uzman kişinin hem adı hem de sözü doğrudan veya dolaylı aktarılırsa tanık gösterme olur."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Bir paragrafın giriş cümlesi aşağıdakilerden hangisiyle başlayamaz?",
+      "s": [
+        "\"Ancak, çünkü, oysa\" gibi bağlayıcı ifadelerle",
+        "Genel bir yargı cümlesiyle",
+        "Tanım cümlesiyle",
+        "Soru cümlesiyle"
+      ],
+      "a": 0,
+      "e": "Giriş cümlesi kendinden önce başka bir cümle varmış izlenimi veren bağlayıcı sözlerle başlamaz."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "İki varlık veya kavram arasındaki benzerlik ve farklılıkların ortaya konulmasına ne denir?",
+      "s": [
+        "Karşılaştırma",
+        "Tanımlama",
+        "Kişileştirme",
+        "Abartma"
+      ],
+      "a": 0,
+      "e": "\"Roman hikâyeden daha uzun ve ayrıntılıdır.\" cümlesi karşılaştırmadır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Ana düşünceyi desteklemek ve açıklamak için paragrafta kullanılan diğer düşüncelere ne ad verilir?",
+      "s": [
+        "Yardımcı düşünceler",
+        "Başlık",
+        "Giriş sözcüğü",
+        "Anlatıcı"
+      ],
+      "a": 0,
+      "e": "Yardımcı düşünceler ana fikri somutlaştırır ve sınırlarını çizer."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Paragrafta konunun farklı bir yönüne geçildiğinde ne yapılmalıdır?",
+      "s": [
+        "Yeni bir paragrafa (ikinci paragrafa) geçilmelidir",
+        "Paragraf silinmelidir",
+        "Başlık kaldırılmalıdır",
+        "Cümleler kısaltılmalıdır"
+      ],
+      "a": 0,
+      "e": "Her paragraf konunun tek bir yönünü ele alır; yön değişince yeni paragraf başlar."
+    }
+  ],
+  "ortaokul-turkce-paragraf-ve-ana-fikir": [
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Bir paragrafta yazarın \"Yazar bu parçayı niçin yazmış?\" sorusuna verdiği yanıt hangisini buldurur?",
+      "s": [
+        "Ana fikri",
+        "Başlığı",
+        "Örnek sayısını",
+        "Kişi kadrosunu"
+      ],
+      "a": 0,
+      "e": "Yazarın yazma amacı ve okura iletmek istediği ders ana fikirdir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Paragrafta akışı bozan cümle nasıl tespit edilir?",
+      "s": [
+        "Paragrafın genel konusu ve bağlamıyla ilgisiz olan cümle belirlenir",
+        "En kısa cümle seçilir",
+        "İlk cümle daima çıkarılır",
+        "Son cümle daima çıkarılır"
+      ],
+      "a": 0,
+      "e": "Akışı bozan cümle paragraftaki düşünce zincirinden kopuk veya farklı bir konuya geçen cümledir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Kısacası, özetle, demek ki\" gibi ifadeler genellikle paragrafın hangi bölümünde yer alır?",
+      "s": [
+        "Sonuç bölümünde",
+        "Giriş bölümünde",
+        "Başlıkta",
+        "Dipnotta"
+      ],
+      "a": 0,
+      "e": "Özetleyici ve toparlayıcı bağlaçlar genellikle sonuç cümlesinde ana fikri verir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "İstatistik, araştırma yüzdesi ve ölçüm sonuçlarına yer verilmesi hangi düşünceyi geliştirme yoludur?",
+      "s": [
+        "Sayısal verilerden yararlanma",
+        "Benzetme",
+        "Tanık gösterme",
+        "Kişileştirme"
+      ],
+      "a": 0,
+      "e": "Sayısal veriler anlatılan düşüncenin kanıtlanabilirliğini ve inandırıcılığını artırır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Olayları bizzat yaşayan kahramanın \"geldim, gördüm\" diye anlattığı anlatıcı türü hangisidir?",
+      "s": [
+        "Birinci kişi ağzıyla anlatım",
+        "Üçüncü kişi ağzıyla anlatım",
+        "Tanrısal anlatım",
+        "Nesnel anlatım"
+      ],
+      "a": 0,
+      "e": "\"Ben / biz\" zamirleriyle yapılan anlatım birinci kişi ağzıdır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Bir metinde \"O kadar çok ağladı ki gözyaşları sel oldu.\" cümlesinde hangi söz sanatı vardır?",
+      "s": [
+        "Abartma (Mübalağa)",
+        "Kişileştirme",
+        "Konuşturma",
+        "Tezat"
+      ],
+      "a": 0,
+      "e": "Bir durumu olduğundan çok büyük veya küçük göstermek abartmadır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Güneş dağların ardından bize gülümsüyordu.\" cümlesinde hangi söz sanatı yapılmıştır?",
+      "s": [
+        "Kişileştirme (Teşhis)",
+        "Karşıtlık",
+        "Benzetme",
+        "Abartma"
+      ],
+      "a": 0,
+      "e": "İnsana özgü gülümseme özelliği Güneş e aktarıldığı için kişileştirme vardır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Bilgi vermek, bir konuyu öğretmek ve açıklığa kavuşturmak amacıyla kullanılan anlatım biçimi hangisidir?",
+      "s": [
+        "Açıklama",
+        "Öyküleme",
+        "Betimleme",
+        "Tartışma"
+      ],
+      "a": 0,
+      "e": "Ansiklopedi ve ders kitaplarında nesnel bilgi aktarmak için açıklayıcı anlatım kullanılır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Paragrafın başlığı ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "s": [
+        "Kısa, özlü ve metnin tamamını kapsayıcı olmalıdır",
+        "Sadece tek bir ayrıntıdan söz etmelidir",
+        "Uzun bir paragraf olmalıdır",
+        "Metinle ilgisiz olmalıdır"
+      ],
+      "a": 0,
+      "e": "Başlık metnin konusunu ve ana fikrini en özlü biçimde yansıtmalıdır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 3,
+      "q": "Bir parçada birden fazla duyuya (görme, işitme, koklama vb.) seslenen ayrıntılara yer verilmesi neyi güçlendirir?",
+      "s": [
+        "Anlatımın canlılığını ve betimleyici gücünü",
+        "Sadece sayısal doğruluğu",
+        "Cümle kısalığını",
+        "Karşıtlığı"
+      ],
+      "a": 0,
+      "e": "Farklı duyulara hitap etmek okurun sahneyi zihninde somutça yaşamasını sağlar."
+    }
+  ],
+  "ortaokul-turkce-sozcuk-cumle-anlam": [
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 1,
+      "q": "Bir sözcüğün akla gelen ilk, sözlükteki temel anlamına ne ad verilir?",
+      "s": [
+        "Gerçek anlam",
+        "Mecaz anlam",
+        "Terim anlam",
+        "Yan anlam"
+      ],
+      "a": 0,
+      "e": "Sözcüğün herkesçe bilinen ilk anlamı gerçek anlamdır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Bu soğuk davranışları beni çok üzdü.\" cümlesinde \"soğuk\" sözcüğü hangi anlamda kullanılmıştır?",
+      "s": [
+        "Mecaz anlam",
+        "Gerçek anlam",
+        "Terim anlam",
+        "Somut anlam"
+      ],
+      "a": 0,
+      "e": "Sıcaklık değil \"ilgisiz, samimiyetsiz\" anlamında kullanıldığı için mecazdır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Üçgenin iç açıları toplamı 180 derecedir.\" cümlesindeki \"üçgen\" ve \"açı\" hangi anlamlı sözcüklerdir?",
+      "s": [
+        "Terim anlamlı",
+        "Mecaz anlamlı",
+        "Yansıma",
+        "Soyut"
+      ],
+      "a": 0,
+      "e": "Bilim, sanat veya spor dalına özgü özel kavramları karşılayan sözcükler terim anlamlıdır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Sınavı kazanmak için gece gündüz çalıştı.\" cümlesinde hangi anlam ilişkisi vardır?",
+      "s": [
+        "Amaç – sonuç",
+        "Neden – sonuç",
+        "Koşul – sonuç",
+        "Karşılaştırma"
+      ],
+      "a": 0,
+      "e": "\"-mak için\" ifadesi eylemin henüz gerçekleşmemiş hedefini gösterdiğinden amaç-sonuçtur."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Erken uyuduğundan sabah dinç kalktı.\" cümlesinde hangi anlam ilişkisi vardır?",
+      "s": [
+        "Neden – sonuç",
+        "Amaç – sonuç",
+        "Koşul – sonuç",
+        "Öneri"
+      ],
+      "a": 0,
+      "e": "Her iki yargı gerçekleşmiştir ve ilki ikincisinin gerekçesidir: neden-sonuç."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Keşke o gün seni dinleseydim.\" cümlesi hangi duyguyu ifade eder?",
+      "s": [
+        "Pişmanlık",
+        "Hayıflanma",
+        "Küçümseme",
+        "Özlem"
+      ],
+      "a": 0,
+      "e": "Yapılan bir hatadan duyulan üzüntü pişmanlıktır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Bu maçı kesinlikle kazanacağız.\" cümlesi hangi anlam özelliğini taşır?",
+      "s": [
+        "Kesinlik / kararlılık",
+        "Olasılık",
+        "Varsayım",
+        "Endişe"
+      ],
+      "a": 0,
+      "e": "Hiçbir şüphe bırakmayan net bir yargı ifade eder."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "\"Diyelim ki yarın kar yağdı ve okullar tatil oldu.\" cümlesi hangi anlamı taşır?",
+      "s": [
+        "Varsayım",
+        "Ön yargı",
+        "Yakınma",
+        "Eleştiri"
+      ],
+      "a": 0,
+      "e": "Gerçekleşmemiş bir durumu geçici olarak olmuş gibi kabul etmeye varsayım denir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Beş duyu organımızdan herhangi biriyle algılayabildiğimiz varlıkları karşılayan sözcüklere ne denir?",
+      "s": [
+        "Somut anlamlı sözcük",
+        "Soyut anlamlı sözcük",
+        "Mecaz sözcük",
+        "Terim"
+      ],
+      "a": 0,
+      "e": "Masa, ses, rüzgâr, koku somut; sevgi, umut, cesaret soyut anlamlıdır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Anlamca birbirine yakın ama bire bir aynı olmayan \"küsmek – darılmak\" gibi sözcüklere ne denir?",
+      "s": [
+        "Yakın anlamlı sözcükler",
+        "Zıt anlamlı sözcükler",
+        "Eş sesli sözcükler",
+        "Terimler"
+      ],
+      "a": 0,
+      "e": "Kullanım inceliği bulunan yakın anlamlı sözcükler her bağlamda birbirinin yerini tutmaz."
+    }
+  ],
+  "ortaokul-turkce-sozel-mantik": [
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Ali, Burak tan uzun; Cem ise Ali den uzundur. En kısa kişi kimdir?",
+      "s": [
+        "Burak",
+        "Ali",
+        "Cem",
+        "Belirlenemez"
+      ],
+      "a": 0,
+      "e": "Sıralama Cem > Ali > Burak olduğundan en kısa kişi Burak tır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Bir yarışta Elif 2. sırada, Deniz Elif ten hemen sonra, Mert ise Deniz den hemen sonra bitirmiştir. Mert kaçıncı olmuştur?",
+      "s": [
+        "4.",
+        "3.",
+        "5.",
+        "1."
+      ],
+      "a": 0,
+      "e": "Elif 2., Deniz 3., Mert 4. sırada yarışı tamamlamıştır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "Pazartesi, Salı ve Çarşamba günleri sırasıyla Matematik, Fen veya Türkçe dersi vardır. Matematik Pazartesi değil, Fen Çarşamba ise ve Türkçe Salı değilse Matematik hangi gündür?",
+      "s": [
+        "Salı",
+        "Pazartesi",
+        "Çarşamba",
+        "Perşembe"
+      ],
+      "a": 0,
+      "e": "Fen Çarşamba; Türkçe Salı değilse Türkçe Pazartesi, Matematik ise Salı günüdür."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 2,
+      "q": "4 katlı bir binada Ayşe 3. katta, Kerem Ayşe nin bir alt katında, Selin ise en üst kattadır. 1. katta kim oturur (4. kişi Can)?",
+      "s": [
+        "Can",
+        "Kerem",
+        "Selin",
+        "Ayşe"
+      ],
+      "a": 0,
+      "e": "Selin 4., Ayşe 3., Kerem 2. katta olduğundan 1. katta Can oturur."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 3,
+      "q": "Bir rafta soldan sağa 4 kitap vardır: Roman en solda, Şiir en sağda değil, Tarih Roman ın hemen sağındadır. 4. kitap (Gezi) en sağdaysa Şiir kaçıncı sıradadır?",
+      "s": [
+        "3. sırada",
+        "2. sırada",
+        "1. sırada",
+        "4. sırada"
+      ],
+      "a": 0,
+      "e": "1: Roman, 2: Tarih, 4: Gezi olduğuna göre 3. sırada Şiir bulunur."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 3,
+      "q": "Beş kişilik bir kuyrukta Hakan tam ortadadır. Zeynep Hakan ın hemen önündedir. Zeynep baştan kaçıncı sıradadır?",
+      "s": [
+        "2.",
+        "3.",
+        "4.",
+        "1."
+      ],
+      "a": 0,
+      "e": "5 kişinin ortası 3. sıradır (Hakan); hemen önündeki Zeynep 2. sıradadır."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 3,
+      "q": "Bir sınıfta herkes ya satranç ya resim kulübündedir. 3 kişiden Ali satrançta, Ece Ali ile farklı kulüpte, Kaan ise Ece ile aynı kulüptedir. Kaan hangi kulüptedir?",
+      "s": [
+        "Resim",
+        "Satranç",
+        "İkisinde de",
+        "Hiçbirinde"
+      ],
+      "a": 0,
+      "e": "Ali satrançtaysa Ece resimdedir; Kaan Ece ile aynı olduğu için resim kulübündedir."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 3,
+      "q": "A, B, C, D şehirlerinden A, B nin kuzeyinde; C, B nin güneyindedir. Bu üç şehir kuzeyden güneye nasıl sıralanır?",
+      "s": [
+        "A – B – C",
+        "C – B – A",
+        "B – A – C",
+        "A – C – B"
+      ],
+      "a": 0,
+      "e": "Kuzeyde A, ortada B, güneyde C yer alır: A – B – C."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 3,
+      "q": "Üç kutudan kırmızı olan mavi olandan ağır, sarı olan kırmızı olandan ağırdır. Kutuların hafiften ağıra sıralaması nasıldır?",
+      "s": [
+        "Mavi – Kırmızı – Sarı",
+        "Sarı – Kırmızı – Mavi",
+        "Kırmızı – Mavi – Sarı",
+        "Mavi – Sarı – Kırmızı"
+      ],
+      "a": 0,
+      "e": "Sarı > Kırmızı > Mavi olduğundan hafiften ağıra Mavi – Kırmızı – Sarı olur."
+    },
+    {
+      "o": "LEGACY.ORT.TR",
+      "d": 3,
+      "q": "Sözel mantık sorularını çözerken en güvenilir ve hatayı azaltan strateji hangisidir?",
+      "s": [
+        "Verilen kesin bilgileri tablo veya şema hâline getirmek",
+        "Sadece son cümleyi okumak",
+        "Rastgele tahminde bulunmak",
+        "İhtimalleri yazmadan ezberlemek"
+      ],
+      "a": 0,
+      "e": "Kesin öncülleri tabloya yerleştirmek tüm olasılıkları net görmeyi sağlar."
+    }
+  ]
+}

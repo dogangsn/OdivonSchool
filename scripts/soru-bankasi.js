@@ -22,7 +22,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { loadMebCategories, RETIRED_CATEGORY_IDS } = require('./meb-categories');
-const { LEGACY_CATEGORIES } = require('./categories');
+const { LEGACY_CATEGORIES, CATEGORIES } = require('./categories');
 
 const DIR = path.join(__dirname, 'soru-bankasi');
 const BANK = 'odivon';
@@ -42,11 +42,28 @@ function docId(categoryId, prompt) {
   return `${categoryId}_ob_${hash}`;
 }
 
+/** Legacy Firestore category stubs not listed in LEGACY_CATEGORIES (kept for existing Admin catalog). */
+const EXTRA_LEGACY_CATEGORIES = [
+  { id: 'ilkokul-turkce-yazim-kurallari', level: 'ilkokul', subject: 'Türkçe', topic: 'Yazım Kuralları', grades: [] },
+  { id: 'kpss-genel-kultur-cografya', level: 'kpss', subject: 'Genel Kültür', topic: 'Türkiye Coğrafyası', grades: [] },
+  { id: 'kpss-genel-kultur-vatandaslik', level: 'kpss', subject: 'Genel Kültür', topic: 'Vatandaşlık', grades: [] },
+  { id: 'lise-fizik-elektrik', level: 'lise', subject: 'Fizik', topic: 'Elektrik', grades: [] },
+  { id: 'lise-matematik-turev', level: 'lise', subject: 'Matematik', topic: 'Türev', grades: [] },
+  { id: 'lise-tarih-osmanli', level: 'lise', subject: 'Tarih', topic: 'Osmanlı Tarihi', grades: [] },
+  { id: 'ortaokul-fen-kuvvet-hareket', level: 'ortaokul', subject: 'Fen Bilimleri', topic: 'Kuvvet ve Hareket', grades: [] },
+  { id: 'ortaokul-matematik-denklemler', level: 'ortaokul', subject: 'Matematik', topic: 'Denklemler', grades: [] },
+  { id: 'ortaokul-matematik-kesirler', level: 'ortaokul', subject: 'Matematik', topic: 'Kesirler', grades: [] },
+  { id: 'ortaokul-turkce-dil-bilgisi', level: 'ortaokul', subject: 'Türkçe', topic: 'Dil Bilgisi', grades: [] },
+  { id: 'ortaokul-turkce-paragraf', level: 'ortaokul', subject: 'Türkçe', topic: 'Paragraf', grades: [] },
+];
+
 /** Reads and validates every bank file. Returns { questions, errors, stats }. */
 function loadBank() {
-  // MEB themes plus KPSS, which has no MEB themes; its questions use free-form codes like KPSS.GY.
-  const kpss = LEGACY_CATEGORIES.filter((c) => c.level === 'kpss');
-  const categories = new Map([...loadMebCategories(), ...kpss].map((c) => [c.id, c]));
+  // MEB themes plus KPSS and legacy categories so every Firestore category can hold bank questions.
+  const categories = new Map(
+    // CATEGORIES = MEB themes + legacy topics with grades already narrowed to what MEB does not cover.
+    [...CATEGORIES, ...EXTRA_LEGACY_CATEGORIES].map((c) => [c.id, c]),
+  );
   const errors = [];
   const questions = [];
   const seen = new Map();
@@ -85,7 +102,7 @@ function loadBank() {
         if (!Number.isInteger(q.d) || q.d < 1 || q.d > 5) fail('d 1-5 olmalı');
         if (typeof q.e !== 'string' || q.e.trim().length < 20 || q.e.length > 1000)
           fail('açıklama 20-1000 karakter olmalı');
-        if (codes.size ? !codes.has(q.o) : !/^KPSS\.[A-Z.]+$/.test(q.o || ''))
+        if (codes.size ? !codes.has(q.o) : !/^(KPSS|LEGACY)\.[A-Z0-9.]+$/.test(q.o || ''))
           fail(`kazanım kodu bu temada yok: ${q.o}`);
         if (q.s.some((s) => /^(hepsi|hiçbiri|tümü)\b/i.test(s.trim()) && s.length <= 25))
           fail('"hepsi/hiçbiri" seçeneği kullanılmamalı');

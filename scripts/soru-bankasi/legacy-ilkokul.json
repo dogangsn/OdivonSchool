@@ -1,0 +1,2246 @@
+{
+  "ilkokul-fen-besinlerimiz": [
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 1,
+      "q": "Vücudumuzda büyümeyi, gelişmeyi ve yaraların onarılmasını sağlayan temel besin grubu hangisidir?",
+      "s": [
+        "Proteinler",
+        "Karbonhidratlar",
+        "Yağlar",
+        "Su"
+      ],
+      "a": 0,
+      "e": "Proteinler yapıcı ve onarıcı görev üstlenir; et, süt, yumurta ve baklagillerde bol bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 1,
+      "q": "Vücudumuza günlük hareketler için ilk sırada enerji veren besin grubu hangisidir?",
+      "s": [
+        "Karbonhidratlar",
+        "Vitaminler",
+        "Mineraller",
+        "Su"
+      ],
+      "a": 0,
+      "e": "Ekmek, makarna, patates ve tahıllarda bulunan karbonhidratlar başlıca enerji kaynağıdır."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Hastalıklara karşı vücudumuzun direncini artıran düzenleyici besin grubu hangisidir?",
+      "s": [
+        "Vitaminler",
+        "Karbonhidratlar",
+        "Yağlar",
+        "Nişasta"
+      ],
+      "a": 0,
+      "e": "Sebze ve meyvelerde bol bulunan vitaminler bağışıklığı güçlendirir ve düzenleyici görev yapar."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Zeytin, ceviz, fındık ve ayçiçeği gibi besinlerde en çok hangi besin içeriği bulunur?",
+      "s": [
+        "Yağlar",
+        "Proteinler",
+        "Vitaminler",
+        "Su"
+      ],
+      "a": 0,
+      "e": "Zeytin, ceviz ve ayçiçeği bitkisel yağ bakımından zengin, yüksek enerji veren besinlerdir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Kemik ve diş sağlığımız için süt ve yoğurtta bolca bulunan mineral hangisidir?",
+      "s": [
+        "Kalsiyum",
+        "Demir",
+        "İyot",
+        "Sodyum"
+      ],
+      "a": 0,
+      "e": "Süt ürünlerinde bulunan kalsiyum minerali kemiklerin ve dişlerin güçlenmesini sağlar."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Portakal, mandalina ve limon gibi turunçgillerde en çok hangi vitamin bulunur?",
+      "s": [
+        "C vitamini",
+        "D vitamini",
+        "K vitamini",
+        "B12 vitamini"
+      ],
+      "a": 0,
+      "e": "Turunçgiller C vitamini bakımından zengindir ve soğuk algınlığına karşı korur."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 1,
+      "q": "İhtiyacımız olan tüm besin gruplarından yeterli ve ölçülü miktarda tüketmeye ne ad verilir?",
+      "s": [
+        "Dengeli beslenme",
+        "Tek tip beslenme",
+        "Hızlı beslenme",
+        "Aşırı beslenme"
+      ],
+      "a": 0,
+      "e": "Her besin grubundan vücudun gereksinimi kadar almak dengeli beslenmedir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Paketli gıda alırken sağlığımız için ilk olarak neye dikkat etmeliyiz?",
+      "s": [
+        "Son kullanma tarihine ve TSE damgasına",
+        "Paketin rengine",
+        "Reklam müziğine",
+        "Sadece fiyatına"
+      ],
+      "a": 0,
+      "e": "Son kullanma tarihi geçmiş veya ambalajı yırtık ürünler gıda zehirlenmesine yol açabilir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Vücudumuzun yaklaşık %70 ini oluşturan ve tüm besinlerde bulunan düzenleyici madde hangisidir?",
+      "s": [
+        "Su",
+        "Yağ",
+        "Şeker",
+        "Protein"
+      ],
+      "a": 0,
+      "e": "Su, vücut sıcaklığını düzenler ve sindirim dahil tüm yaşamsal olaylarda görev alır."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Aşağıdaki alışkanlıklardan hangisi sağlıklı yaşam için zararlıdır?",
+      "s": [
+        "Sigara ve tütün ürünlerini kullanmak",
+        "Düzenli spor yapmak",
+        "Günde 8 saat uyumak",
+        "Mevsiminde sebze yemek"
+      ],
+      "a": 0,
+      "e": "Sigara ve alkol organlara, özellikle akciğerlere ve kalbe ciddi zarar verir."
+    }
+  ],
+  "ilkokul-fen-kuvvet-ve-hareket": [
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 1,
+      "q": "Duran bir cismi hareket ettiren veya hareketli cismi durduran etkiye ne ad verilir?",
+      "s": [
+        "Kuvvet",
+        "Isı",
+        "Işık",
+        "Ses"
+      ],
+      "a": 0,
+      "e": "İtme ve çekme şeklinde uygulanan etkiye kuvvet denir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 1,
+      "q": "Bir çekmeceyi açarken uyguladığımız kuvvet türü hangisidir?",
+      "s": [
+        "Çekme kuvveti",
+        "İtme kuvveti",
+        "Döndürme kuvveti",
+        "Sıkıştırma kuvveti"
+      ],
+      "a": 0,
+      "e": "Çekmeceyi kendimize doğru hareket ettirdiğimiz için çekme kuvveti uygularız."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Oyun hamuruna bastırdığımızda kuvvetin hangi etkisini gözlemleriz?",
+      "s": [
+        "Şekil değiştirme",
+        "Hızlanma",
+        "Yavaşlama",
+        "Yön değiştirme"
+      ],
+      "a": 0,
+      "e": "Oyun hamuru esnek olmayan bir cisimdir; kuvvet uygulanınca şekli kalıcı olarak değişir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Raketle kendisine gelen tenis topuna vuran sporcu topa kuvvetin hangi etkisini uygular?",
+      "s": [
+        "Yön değiştirme",
+        "Durdurma",
+        "Isıtma",
+        "Eritme"
+      ],
+      "a": 0,
+      "e": "Raket topun hareket doğrultusunu ve yönünü değiştirir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Sünger veya paket lastiği gibi kuvvet kalkınca eski hâline dönen cisimlere ne denir?",
+      "s": [
+        "Esnek cisim",
+        "Sert cisim",
+        "Kırılgan cisim",
+        "Saydam cisim"
+      ],
+      "a": 0,
+      "e": "Kuvvetin etkisi ortadan kalktığında ilk şekline dönen maddeler esnek cisimlerdir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Mıknatıslar aşağıdaki maddelerden hangisini çeker?",
+      "s": [
+        "Demir ataş",
+        "Plastik kalem",
+        "Tahta cetvel",
+        "Cam bardak"
+      ],
+      "a": 0,
+      "e": "Mıknatıslar demir, nikel ve kobalt içeren maddeleri çeker."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "İki mıknatısın aynı kutupları (N–N veya S–S) birbirine yaklaştırılırsa ne olur?",
+      "s": [
+        "Birbirini iter",
+        "Birbirini çeker",
+        "Hiç etkilenmez",
+        "Yapışır"
+      ],
+      "a": 0,
+      "e": "Mıknatıslarda aynı kutuplar birbirini iter, zıt kutuplar (N–S) birbirini çeker."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Bir mıknatıs ortadan ikiye kırılırsa elde edilen parçalar için ne söylenebilir?",
+      "s": [
+        "Her parça yine N ve S kutuplu bir mıknatıs olur",
+        "Mıknatıslık özelliği biter",
+        "Sadece N kutbu kalır",
+        "Sadece S kutbu kalır"
+      ],
+      "a": 0,
+      "e": "Mıknatıs ne kadar küçük parçalara bölünürse bölünsün her parçanın iki kutbu olur."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Yön bulmak için kullanılan pusulanın ibresinde aşağıdakilerden hangisi bulunur?",
+      "s": [
+        "Mıknatıs",
+        "Pil",
+        "Ayna",
+        "Termometre"
+      ],
+      "a": 0,
+      "e": "Pusula ibresi serbest dönebilen küçük bir mıknatıstır ve daima kuzey-güney doğrultusunu gösterir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Hareket hâlindeki bir bisikletin frenine basıldığında hangi hareket gerçekleşir?",
+      "s": [
+        "Yavaşlama hareketi",
+        "Hızlanma hareketi",
+        "Sallanma hareketi",
+        "Dönme hareketi"
+      ],
+      "a": 0,
+      "e": "Fren kuvveti hareket yönüne ters etki ederek bisikleti yavaşlatır ve durdurur."
+    }
+  ],
+  "ilkokul-fen-maddenin-halleri": [
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 1,
+      "q": "Doğada maddenin temel üç hâli hangileridir?",
+      "s": [
+        "Katı, sıvı, gaz",
+        "Sert, yumuşak, esnek",
+        "Sıcak, ılık, soğuk",
+        "Ağır, hafif, saydam"
+      ],
+      "a": 0,
+      "e": "Maddeler doğada katı, sıvı ve gaz olmak üzere üç fiziksel hâlde bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 1,
+      "q": "Belirli bir şekli olan ve konulduğu kabın şeklini almayan madde hâli hangisidir?",
+      "s": [
+        "Katı",
+        "Sıvı",
+        "Gaz",
+        "Buhar"
+      ],
+      "a": 0,
+      "e": "Taş, kalem ve masa gibi katı maddelerin belirli bir şekli ve hacmi vardır."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Akışkan olup konulduğu kabın şeklini alan madde hâli hangisidir?",
+      "s": [
+        "Sıvı",
+        "Katı",
+        "Sert",
+        "Buz"
+      ],
+      "a": 0,
+      "e": "Su, süt ve zeytinyağı gibi sıvı maddeler akışkandır ve kabın doldurdukları kısmının şeklini alır."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Bulunduğu ortamın tamamına yayılabilen madde hâli hangisidir?",
+      "s": [
+        "Gaz",
+        "Katı",
+        "Sıvı",
+        "Buz"
+      ],
+      "a": 0,
+      "e": "Hava, su buharı ve parfüm kokusu gibi gazlar bulundukları kabı tamamen doldurur."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Katı bir maddenin ısı alarak sıvı hâle geçmesine ne ad verilir?",
+      "s": [
+        "Erime",
+        "Donma",
+        "Buharlaşma",
+        "Yoğuşma"
+      ],
+      "a": 0,
+      "e": "Buzun ısı alarak suya dönüşmesi erime olayıdır."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Sıvı bir maddenin ısı vererek katı hâle geçmesine ne denir?",
+      "s": [
+        "Donma",
+        "Erime",
+        "Kaynama",
+        "Süblimleşme"
+      ],
+      "a": 0,
+      "e": "Suyun soğutularak buza dönüşmesi donma olayıdır."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Islak çamaşırların güneşte kuruması hangi hâl değişimine örnektir?",
+      "s": [
+        "Buharlaşma",
+        "Donma",
+        "Erime",
+        "Yoğuşma"
+      ],
+      "a": 0,
+      "e": "Sıvı hâldeki suyun ısı alarak gaz (buhar) hâline geçmesi buharlaşmadır."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Küçük taneli katılar (pirinç, kum, şeker) neden sıvı sayılmaz?",
+      "s": [
+        "Her bir tanesinin belirli bir şekli olduğu için",
+        "Islak olmadıkları için",
+        "Renkli oldukları için",
+        "Çok ağır oldukları için"
+      ],
+      "a": 0,
+      "e": "Taneli katılar yığın hâlinde akabilse de her bir tanesi katı özellik gösterir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Maddelerin kütlesini ölçmek için hangi araç kullanılır?",
+      "s": [
+        "Eşit kollu terazi",
+        "Dereceli silindir",
+        "Termometre",
+        "Cetvel"
+      ],
+      "a": 0,
+      "e": "Kütle, eşit kollu terazi veya dijital terazi ile gram/kilogram cinsinden ölçülür."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Sıvıların hacmini ölçmek için laboratuvarda en çok hangi araç kullanılır?",
+      "s": [
+        "Dereceli silindir",
+        "Dinamometre",
+        "Terazi",
+        "Pusula"
+      ],
+      "a": 0,
+      "e": "Dereceli silindir (ölçekli kap) sıvıların hacmini mililitre veya litre cinsinden ölçer."
+    }
+  ],
+  "ilkokul-fen-yer-kabugu-ve-dunya": [
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 1,
+      "q": "Yer kabuğunun kara tabakasını oluşturan büyük kaya kütlelerine ne ad verilir?",
+      "s": [
+        "Kayaç",
+        "Fosil",
+        "Bulut",
+        "Maden"
+      ],
+      "a": 0,
+      "e": "Yer kabuğu taş, toprak ve büyük kayaçlardan oluşur."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Ekonomik değeri olan ve sanayide kullanılan kayaçlara ne ad verilir?",
+      "s": [
+        "Maden",
+        "Çakıl",
+        "Kum",
+        "Kil"
+      ],
+      "a": 0,
+      "e": "Demir, bakır, altın, kömür ve bor ekonomik değeri yüksek madenlerdir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Milyonlarca yıl önce yaşamış canlıların taşlaşmış kalıntılarına ne denir?",
+      "s": [
+        "Fosil",
+        "Maden",
+        "Kayaç",
+        "Toprak"
+      ],
+      "a": 0,
+      "e": "Fosiller geçmişte yaşamış canlılar ve o dönemin iklimi hakkında bilgi verir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 1,
+      "q": "Dünya kendi ekseni etrafında hangi yönde döner?",
+      "s": [
+        "Batıdan doğuya doğru",
+        "Doğudan batıya doğru",
+        "Kuzeyden güneye doğru",
+        "Güneyden kuzeye doğru"
+      ],
+      "a": 0,
+      "e": "Dünya batıdan doğuya doğru döndüğü için Güneş doğudan doğar, batıdan batar."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 1,
+      "q": "Dünya nın kendi ekseni etrafında bir tam dönmesi sonucu ne oluşur?",
+      "s": [
+        "Gece ve gündüz (1 gün)",
+        "Mevsimler",
+        "1 yıl",
+        "Ay tutulması"
+      ],
+      "a": 0,
+      "e": "Dünya nın kendi ekseni etrafındaki 24 saatlik dönüşü gece ve gündüzü oluşturur."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Dünya nın Güneş etrafında bir tam dolanma süresi ne kadardır?",
+      "s": [
+        "365 gün 6 saat (1 yıl)",
+        "24 saat (1 gün)",
+        "30 gün (1 ay)",
+        "7 gün (1 hafta)"
+      ],
+      "a": 0,
+      "e": "Dünya Güneş etrafındaki dolanmasını 1 yılda (365 gün 6 saatte) tamamlar."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Dünya nın Güneş etrafında dolanma hareketi sonucunda ne oluşur?",
+      "s": [
+        "Mevsimler ve 1 yıl",
+        "Sadece gece",
+        "Sadece gündüz",
+        "Depremler"
+      ],
+      "a": 0,
+      "e": "Dolanma hareketi ve eksen eğikliği yıl içinde mevsimlerin oluşmasını sağlar."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Türkiye nin dünyada en zengin rezervlerine sahip olduğu maden hangisidir?",
+      "s": [
+        "Bor",
+        "Altın",
+        "Elmas",
+        "Platin"
+      ],
+      "a": 0,
+      "e": "Türkiye dünya bor rezervlerinin yaklaşık %70 inden fazlasına sahiptir."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Fosilleri inceleyen bilim dalına ne ad verilir?",
+      "s": [
+        "Paleontoloji",
+        "Astronomi",
+        "Meteoroloji",
+        "Botanik"
+      ],
+      "a": 0,
+      "e": "Fosilleri inceleyen bilim dalı paleontoloji, bilim insanı ise paleontologdur."
+    },
+    {
+      "o": "LEGACY.ILK.FEN",
+      "d": 2,
+      "q": "Her 4 yılda bir 6 saatlik artık sürelerin toplanmasıyla Şubat ayı kaç gün çeker?",
+      "s": [
+        "29 gün",
+        "28 gün",
+        "30 gün",
+        "31 gün"
+      ],
+      "a": 0,
+      "e": "4 · 6 saat = 24 saat (1 gün) eder; bu gün artık yıllarda Şubat ayına eklenir ve 29 gün olur."
+    }
+  ],
+  "ilkokul-matematik-carpma-bolme": [
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "7 × 8 işleminin sonucu kaçtır?",
+      "s": [
+        "56",
+        "54",
+        "48",
+        "64"
+      ],
+      "a": 0,
+      "e": "7 tane 8 in toplamı 56 eder."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "24 × 10 işleminin kısa yoldan sonucu kaçtır?",
+      "s": [
+        "240",
+        "2400",
+        "34",
+        "124"
+      ],
+      "a": 0,
+      "e": "Bir doğal sayıyı 10 ile çarpmak için sağına bir sıfır eklenir: 240."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "15 × 12 işleminin sonucu kaçtır?",
+      "s": [
+        "180",
+        "160",
+        "175",
+        "190"
+      ],
+      "a": 0,
+      "e": "15 × 10 = 150 ve 15 × 2 = 30 olduğundan toplam 180 bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "72 ÷ 8 işleminin sonucu kaçtır?",
+      "s": [
+        "9",
+        "8",
+        "7",
+        "6"
+      ],
+      "a": 0,
+      "e": "8 × 9 = 72 olduğundan 72 ÷ 8 = 9 olur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir bölme işleminde bölen 6 ise kalanın alabileceği en büyük doğal sayı değeri kaçtır?",
+      "s": [
+        "5",
+        "6",
+        "4",
+        "7"
+      ],
+      "a": 0,
+      "e": "Kalan daima bölenden küçük olmalıdır; en büyük kalan 6 − 1 = 5 tir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "85 ÷ 4 işleminde bölüm ve kalan sırasıyla kaçtır?",
+      "s": [
+        "21 ve 1",
+        "20 ve 5",
+        "22 ve 1",
+        "21 ve 2"
+      ],
+      "a": 0,
+      "e": "4 × 21 = 84 olup 85 − 84 = 1 kalanı elde edilir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir kutuda 18 kalem vardır. 6 kutuda toplam kaç kalem bulunur?",
+      "s": [
+        "108",
+        "96",
+        "114",
+        "102"
+      ],
+      "a": 0,
+      "e": "18 × 6 = 108 kalem vardır."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "96 ceviz 4 arkadaşa eşit olarak paylaştırılırsa her birine kaç ceviz düşer?",
+      "s": [
+        "24",
+        "22",
+        "26",
+        "18"
+      ],
+      "a": 0,
+      "e": "96 ÷ 4 = 24 ceviz düşer."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Çarpma işleminde yutan eleman hangi sayıdır?",
+      "s": [
+        "0",
+        "1",
+        "10",
+        "2"
+      ],
+      "a": 0,
+      "e": "Hangi sayı 0 ile çarpılırsa çarpılsın sonuç daima 0 olur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 3,
+      "q": "Bir bölme işleminde bölen 7, bölüm 14 ve kalan 3 ise bölünen sayı kaçtır?",
+      "s": [
+        "101",
+        "98",
+        "95",
+        "104"
+      ],
+      "a": 0,
+      "e": "Bölünen = (Bölen × Bölüm) + Kalan = (7 × 14) + 3 = 98 + 3 = 101 bulunur."
+    }
+  ],
+  "ilkokul-matematik-dogal-sayilar": [
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "4.528 sayısında 5 rakamının basamak değeri kaçtır?",
+      "s": [
+        "500",
+        "5",
+        "50",
+        "5000"
+      ],
+      "a": 0,
+      "e": "5 rakamı yüzler basamağında olduğu için basamak değeri 5 × 100 = 500 dür."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "Üç basamaklı en büyük doğal sayı kaçtır?",
+      "s": [
+        "999",
+        "987",
+        "900",
+        "1000"
+      ],
+      "a": 0,
+      "e": "Üç basamaklı en büyük doğal sayı 999 dur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Rakamları farklı dört basamaklı en küçük doğal sayı hangisidir?",
+      "s": [
+        "1023",
+        "1000",
+        "1234",
+        "1012"
+      ],
+      "a": 0,
+      "e": "Binler basamağı 1, yüzler 0, onlar 2, birler 3 seçilerek 1023 elde edilir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "3.674 sayısının en yakın yüzlüğe yuvarlanmış hâli kaçtır?",
+      "s": [
+        "3.700",
+        "3.600",
+        "3.670",
+        "4.000"
+      ],
+      "a": 0,
+      "e": "Son iki basamak 74 ≥ 50 olduğundan bir üst yüzlüğe (3.700) yuvarlanır."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "482 sayısının en yakın onluğa yuvarlanmış hâli kaçtır?",
+      "s": [
+        "480",
+        "490",
+        "500",
+        "400"
+      ],
+      "a": 0,
+      "e": "Birler basamağı 2 < 5 olduğu için kendi onluğuna (480) yuvarlanır."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "\"Yirmi dört bin altı yüz beş\" şeklinde okunan sayı hangisidir?",
+      "s": [
+        "24.605",
+        "24.650",
+        "24.065",
+        "2.465"
+      ],
+      "a": 0,
+      "e": "Binler bölüğü 24, birler bölüğü 605 olduğundan sayı 24.605 tir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "5 × 1000 + 3 × 100 + 7 × 10 + 2 şeklinde çözümlenen sayı kaçtır?",
+      "s": [
+        "5.372",
+        "5.732",
+        "5.327",
+        "5.072"
+      ],
+      "a": 0,
+      "e": "Basamak değerleri toplandığında 5000 + 300 + 70 + 2 = 5.372 bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "14, 21, 28, 35, ... sayı örüntüsünde sıradaki sayı kaçtır?",
+      "s": [
+        "42",
+        "40",
+        "45",
+        "49"
+      ],
+      "a": 0,
+      "e": "Örüntü her adımda 7 artmaktadır: 35 + 7 = 42."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "7.048 sayısının rakamlarının sayı değerleri toplamı kaçtır?",
+      "s": [
+        "19",
+        "18",
+        "20",
+        "15"
+      ],
+      "a": 0,
+      "e": "7 + 0 + 4 + 8 = 19 bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Aşağıdaki sayılardan hangisi tek doğal sayıdır?",
+      "s": [
+        "3.457",
+        "2.184",
+        "6.090",
+        "8.732"
+      ],
+      "a": 0,
+      "e": "Birler basamağı 1, 3, 5, 7 veya 9 olan sayılar tek sayıdır; 3.457 tektir."
+    }
+  ],
+  "ilkokul-matematik-geometri": [
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "Dört kenarı da eşit uzunlukta ve tüm açıları dik (90°) olan geometrik şekil hangisidir?",
+      "s": [
+        "Kare",
+        "Dikdörtgen",
+        "Üçgen",
+        "Beşgen"
+      ],
+      "a": 0,
+      "e": "Karenin 4 kenarı birbirine eşittir ve her iç açısı 90° dir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "Üç kenarı ve üç köşesi bulunan geometrik şekle ne ad verilir?",
+      "s": [
+        "Üçgen",
+        "Kare",
+        "Çember",
+        "Altıgen"
+      ],
+      "a": 0,
+      "e": "Üç doğru parçasının birleşimiyle oluşan kapalı şekil üçgendir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir küpün toplam kaç tane yüzü vardır?",
+      "s": [
+        "6",
+        "4",
+        "8",
+        "12"
+      ],
+      "a": 0,
+      "e": "Küpün tamamı karesel bölge olan 6 eş yüzü vardır."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir küpün kaç tane köşesi ve kaç tane ayrıtı vardır?",
+      "s": [
+        "8 köşe, 12 ayrıt",
+        "6 köşe, 8 ayrıt",
+        "8 köşe, 6 ayrıt",
+        "12 köşe, 8 ayrıt"
+      ],
+      "a": 0,
+      "e": "Küpün 6 yüzü, 8 köşesi ve 12 ayrıtı bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Ölçüsü 90° den küçük olan açılara ne ad verilir?",
+      "s": [
+        "Dar açı",
+        "Geniş açı",
+        "Dik açı",
+        "Doğru açı"
+      ],
+      "a": 0,
+      "e": "0° ile 90° arasındaki açılar dar açıdır."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Ölçüsü 90° ile 180° arasında olan açılara ne ad verilir?",
+      "s": [
+        "Geniş açı",
+        "Dar açı",
+        "Dik açı",
+        "Tam açı"
+      ],
+      "a": 0,
+      "e": "90° den büyük, 180° den küçük açılar geniş açı olarak adlandırılır."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir kenarı 7 cm olan karenin çevresi kaç cm dir?",
+      "s": [
+        "28",
+        "14",
+        "49",
+        "21"
+      ],
+      "a": 0,
+      "e": "Karenin çevresi 4 × 7 = 28 cm bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Kısa kenarı 5 cm, uzun kenarı 9 cm olan dikdörtgenin çevresi kaç cm dir?",
+      "s": [
+        "28",
+        "14",
+        "45",
+        "24"
+      ],
+      "a": 0,
+      "e": "Çevre = 2 × (5 + 9) = 2 × 14 = 28 cm olur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir karenin kaç tane simetri doğrusu vardır?",
+      "s": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ],
+      "a": 0,
+      "e": "Karenin 2 kenar ortay ve 2 köşegen olmak üzere toplam 4 simetri doğrusu vardır."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Köşesi ve ayrıtı olmayan, tüm yüzeyi eğri olan geometrik cisim hangisidir?",
+      "s": [
+        "Küre",
+        "Küp",
+        "Kare prizma",
+        "Üçgen piramit"
+      ],
+      "a": 0,
+      "e": "Top şeklindeki kürenin köşesi ve ayrıtı yoktur."
+    }
+  ],
+  "ilkokul-matematik-kesirler": [
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "Payı 1 olan kesirlere ne ad verilir?",
+      "s": [
+        "Birim kesir",
+        "Bileşik kesir",
+        "Tam sayılı kesir",
+        "Ondalık kesir"
+      ],
+      "a": 0,
+      "e": "Bir bütünün eş parçalarından yalnızca 1 tanesini gösteren (1/2, 1/5 gibi) kesirler birim kesirdir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "Payı paydasından küçük olan kesirlere ne ad verilir?",
+      "s": [
+        "Basit kesir",
+        "Bileşik kesir",
+        "Tam sayılı kesir",
+        "Bütün kesir"
+      ],
+      "a": 0,
+      "e": "Basit kesirler daima 1 bütünden küçüktür (örneğin 3/5)."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Aşağıdaki kesirlerden hangisi bileşik kesirdir?",
+      "s": [
+        "7/4",
+        "3/8",
+        "1/5",
+        "5/6"
+      ],
+      "a": 0,
+      "e": "Payı paydasına eşit veya paydasından büyük olan 7/4 bir bileşik kesirdir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "3/8 + 2/8 işleminin sonucu kaçtır?",
+      "s": [
+        "5/8",
+        "5/16",
+        "1/8",
+        "6/8"
+      ],
+      "a": 0,
+      "e": "Paydaları eşit kesirlerde paylar toplanır, ortak payda aynen yazılır: 5/8."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "7/9 − 4/9 işleminin sonucu kaçtır?",
+      "s": [
+        "3/9",
+        "3/0",
+        "11/9",
+        "4/9"
+      ],
+      "a": 0,
+      "e": "7 − 4 = 3 olduğundan sonuç 3/9 (sadeleşirse 1/3) olur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "24 elmanın 1/4 ü kaç elma eder?",
+      "s": [
+        "6",
+        "8",
+        "4",
+        "12"
+      ],
+      "a": 0,
+      "e": "24 ÷ 4 = 6 elma bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "30 sayısının 2/5 i kaçtır?",
+      "s": [
+        "12",
+        "6",
+        "15",
+        "10"
+      ],
+      "a": 0,
+      "e": "30 ÷ 5 = 6; 6 × 2 = 12 bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "1/3, 1/7, 1/5 ve 1/9 birim kesirlerinden en büyüğü hangisidir?",
+      "s": [
+        "1/3",
+        "1/7",
+        "1/5",
+        "1/9"
+      ],
+      "a": 0,
+      "e": "Payları eşit (1) olan kesirlerde paydası en küçük olan 1/3 en büyüktür."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "2 tam 1/3 kesrinin bileşik kesir olarak yazılışı hangisidir?",
+      "s": [
+        "7/3",
+        "5/3",
+        "6/3",
+        "8/3"
+      ],
+      "a": 0,
+      "e": "(2 × 3 + 1) / 3 = 7/3 bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir pasta 8 eş dilime ayrılıp 3 dilimi yenirse geriye pastanın kaçta kaçı kalır?",
+      "s": [
+        "5/8",
+        "3/8",
+        "4/8",
+        "6/8"
+      ],
+      "a": 0,
+      "e": "8/8 − 3/8 = 5/8 i geriye kalır."
+    }
+  ],
+  "ilkokul-matematik-olcmeler-ve-paralar": [
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "1 saat kaç dakikadır?",
+      "s": [
+        "60 dakika",
+        "30 dakika",
+        "100 dakika",
+        "24 dakika"
+      ],
+      "a": 0,
+      "e": "1 saat 60 dakikaya, yarım saat ise 30 dakikaya eşittir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "1 metre kaç santimetredir?",
+      "s": [
+        "100 cm",
+        "10 cm",
+        "1000 cm",
+        "50 cm"
+      ],
+      "a": 0,
+      "e": "Uzunluk ölçüsünde 1 metre 100 santimetreye eşittir (1 m = 100 cm)."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "3 kilometre kaç metredir?",
+      "s": [
+        "3.000 m",
+        "300 m",
+        "30 m",
+        "30.000 m"
+      ],
+      "a": 0,
+      "e": "1 km = 1.000 m olduğundan 3 km = 3.000 m bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "2 saat 25 dakika toplam kaç dakikadır?",
+      "s": [
+        "145 dakika",
+        "125 dakika",
+        "155 dakika",
+        "85 dakika"
+      ],
+      "a": 0,
+      "e": "2 × 60 + 25 = 120 + 25 = 145 dakika olur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Saat 14.20 de başlayan bir film 1 saat 45 dakika sürerse saat kaçta biter?",
+      "s": [
+        "16.05",
+        "15.65",
+        "15.55",
+        "16.15"
+      ],
+      "a": 0,
+      "e": "14.20 + 1 saat = 15.20; 15.20 + 45 dk = 16.05 olur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "1 Türk lirası kaç kuruştur?",
+      "s": [
+        "100 kuruş",
+        "50 kuruş",
+        "10 kuruş",
+        "1000 kuruş"
+      ],
+      "a": 0,
+      "e": "1 TL = 100 kuruştur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Tanesi 15 TL olan defterlerden 4 tane alan Ece, 100 TL verirse kaç TL para üstü alır?",
+      "s": [
+        "40 TL",
+        "60 TL",
+        "35 TL",
+        "45 TL"
+      ],
+      "a": 0,
+      "e": "4 × 15 = 60 TL tutar; 100 − 60 = 40 TL para üstü alır."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "2 kilogram 350 gram toplam kaç gramdır?",
+      "s": [
+        "2.350 g",
+        "235 g",
+        "2.035 g",
+        "23.500 g"
+      ],
+      "a": 0,
+      "e": "1 kg = 1.000 g olduğundan 2.000 + 350 = 2.350 g olur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "1 litre su kaç mililitredir?",
+      "s": [
+        "1.000 mL",
+        "100 mL",
+        "500 mL",
+        "10 mL"
+      ],
+      "a": 0,
+      "e": "Sıvı ölçme biriminde 1 L = 1.000 mL dir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "450 cm uzunluğundaki bir ip metre ve santimetre cinsinden nasıl yazılır?",
+      "s": [
+        "4 m 50 cm",
+        "45 m",
+        "4 m 5 cm",
+        "40 m 50 cm"
+      ],
+      "a": 0,
+      "e": "400 cm = 4 m olduğundan 450 cm = 4 m 50 cm dir."
+    }
+  ],
+  "ilkokul-matematik-toplama-cikarma": [
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "348 + 275 işleminin sonucu kaçtır?",
+      "s": [
+        "623",
+        "613",
+        "523",
+        "633"
+      ],
+      "a": 0,
+      "e": "8+5=13 (elde 1), 4+7+1=12 (elde 1), 3+2+1=6 ⇒ 623 bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "700 − 245 işleminin sonucu kaçtır?",
+      "s": [
+        "455",
+        "465",
+        "555",
+        "445"
+      ],
+      "a": 0,
+      "e": "700 − 200 = 500; 500 − 45 = 455 bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "1.450 + 2.380 işleminin sonucu kaçtır?",
+      "s": [
+        "3.830",
+        "3.730",
+        "3.820",
+        "3.930"
+      ],
+      "a": 0,
+      "e": "1.450 + 2.380 = 3.830 olur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "5.000 − 1.625 işleminin sonucu kaçtır?",
+      "s": [
+        "3.375",
+        "3.475",
+        "3.385",
+        "4.375"
+      ],
+      "a": 0,
+      "e": "3.375 + 1.625 = 5.000 olduğundan fark 3.375 tir."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir toplama işleminde toplananlardan biri 265, toplam 610 ise diğer toplanan kaçtır?",
+      "s": [
+        "345",
+        "355",
+        "875",
+        "335"
+      ],
+      "a": 0,
+      "e": "Verilmeyen toplanan = 610 − 265 = 345 bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir çıkarma işleminde eksilen 520, fark 185 ise çıkan sayı kaçtır?",
+      "s": [
+        "335",
+        "345",
+        "705",
+        "325"
+      ],
+      "a": 0,
+      "e": "Çıkan = Eksilen − Fark = 520 − 185 = 335 bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir çıkarma işleminde çıkan 140 ve fark 290 ise eksilen sayı kaçtır?",
+      "s": [
+        "430",
+        "150",
+        "420",
+        "330"
+      ],
+      "a": 0,
+      "e": "Eksilen = Çıkan + Fark = 140 + 290 = 430 olur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Bir okulda 384 kız ve 416 erkek öğrenci vardır. Okulun toplam mevcudu kaçtır?",
+      "s": [
+        "800",
+        "790",
+        "810",
+        "700"
+      ],
+      "a": 0,
+      "e": "384 + 416 = 800 öğrenci bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 2,
+      "q": "Kütüphanedeki 950 kitaptan 278 i ödünç verilmiştir. Rafta kaç kitap kalmıştır?",
+      "s": [
+        "672",
+        "682",
+        "772",
+        "662"
+      ],
+      "a": 0,
+      "e": "950 − 278 = 672 kitap kalmıştır."
+    },
+    {
+      "o": "LEGACY.ILK.MAT",
+      "d": 1,
+      "q": "Toplama işleminde etkisiz eleman hangi sayıdır?",
+      "s": [
+        "0",
+        "1",
+        "10",
+        "2"
+      ],
+      "a": 0,
+      "e": "Bir sayıyı 0 ile topladığımızda sayının değeri değişmez; 0 etkisiz elemandır."
+    }
+  ],
+  "ilkokul-sosyal-birey-ve-toplum": [
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 1,
+      "q": "Türkiye Cumhuriyeti kimlik kartında aşağıdakilerden hangisi yer alır?",
+      "s": [
+        "T.C. kimlik numarası",
+        "Boy uzunluğu",
+        "En sevilen ders",
+        "Ayakkabı numarası"
+      ],
+      "a": 0,
+      "e": "Kimlik kartında ad, soyad, doğum tarihi ve 11 haneli T.C. kimlik numarası bulunur."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 1,
+      "q": "Birleşmiş Milletler Çocuk Hakları Sözleşmesi ne göre kaç yaşın altındaki her birey çocuk sayılır?",
+      "s": [
+        "18",
+        "15",
+        "12",
+        "21"
+      ],
+      "a": 0,
+      "e": "18 yaşından küçük her insan çocuk olarak kabul edilir ve özel haklarla korunur."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Kendimizi karşımızdaki kişinin yerine koyarak onun duygu ve düşüncelerini anlamaya ne ad verilir?",
+      "s": [
+        "Empati",
+        "Hoşgörü",
+        "Ön yargı",
+        "Rekabet"
+      ],
+      "a": 0,
+      "e": "Başkalarının duygularını onların gözünden anlamaya çalışmak empatidir."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi bir çocuğun temel haklarından biridir?",
+      "s": [
+        "Eğitim ve oyun hakkı",
+        "Ağır işlerde çalışma",
+        "Vergi ödeme",
+        "Askerlik yapma"
+      ],
+      "a": 0,
+      "e": "Her çocuğun barınma, beslenme, sağlık, eğitim ve oyun hakkı vardır."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Her insanın parmak izinin ve ilgi alanlarının farklı olması neyi gösterir?",
+      "s": [
+        "Bireysel farklılıkları",
+        "Aynı kişiliğe sahip olduğumuzu",
+        "Fiziksel benzerliği",
+        "Hukuki eşitsizliği"
+      ],
+      "a": 0,
+      "e": "Her birey fiziksel özellikleri, yetenekleri ve ilgileri bakımından eşsizdir."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Bir olayın tarih sırasına göre dizilmesine ne ad verilir?",
+      "s": [
+        "Kronoloji",
+        "Coğrafya",
+        "Biyografi",
+        "Arkeoloji"
+      ],
+      "a": 0,
+      "e": "Yaşamımızdaki veya tarihteki olayları oluş sırasına göre sıralamak kronolojidir."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi okulda bir öğrencinin sorumluluklarından biridir?",
+      "s": [
+        "Ders araç gereçlerini düzenli kullanmak",
+        "Okulun elektrik faturasını ödemek",
+        "Sadece teneffüse çıkmak",
+        "Kurallara uymamak"
+      ],
+      "a": 0,
+      "e": "Derslere zamanında girmek, eşyaları korumak ve kurallara uymak öğrenci sorumluluğudur."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Farklı görüş ve özelliklere sahip insanlara saygı duymaya ne ad verilir?",
+      "s": [
+        "Hoşgörü",
+        "Ön yargı",
+        "Bencillik",
+        "Dışlama"
+      ],
+      "a": 0,
+      "e": "Farklılıklara saygı göstermek toplumsal barışı ve hoşgörüyü güçlendirir."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "İnsanların yaşamlarını sürdürebilmesi için mutlaka karşılanması gerekenlere (beslenme, barınma) ne denir?",
+      "s": [
+        "Temel ihtiyaç",
+        "Lüks istek",
+        "Hobi",
+        "Eğlence"
+      ],
+      "a": 0,
+      "e": "Beslenme, barınma ve giyinme vazgeçilmez temel ihtiyaçlardır."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Okulda sınıf başkanı seçiminin oylama ile yapılması hangi değerle ilgilidir?",
+      "s": [
+        "Demokrasi",
+        "Baskı",
+        "Ayrımcılık",
+        "Ön yargı"
+      ],
+      "a": 0,
+      "e": "Seçme ve seçilme hakkının kullanıldığı oylamalar demokratik kültürün parçasıdır."
+    }
+  ],
+  "ilkokul-sosyal-kultur-ve-miras": [
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 1,
+      "q": "Geçmişten günümüze aktarılan düğün, bayram, halk oyunları ve yemekler neyi oluşturur?",
+      "s": [
+        "Millî kültürümüzü",
+        "Hava durumunu",
+        "Teknolojiyi",
+        "İklimi"
+      ],
+      "a": 0,
+      "e": "Bir topluma özgü gelenek, görenek, sanat ve yemekler o milletin millî kültürünü oluşturur."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Aile büyükleriyle konuşarak ailemizin geçmişini araştırma yöntemine ne ad verilir?",
+      "s": [
+        "Sözlü tarih",
+        "Deney",
+        "Gözlem",
+        "Anket"
+      ],
+      "a": 0,
+      "e": "Aile büyükleriyle yapılan görüşmelerle geçmişi öğrenmek sözlü tarih çalışmasıdır."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 1,
+      "q": "Aşağıdakilerden hangisi geleneksel çocuk oyunlarımızdan biridir?",
+      "s": [
+        "Körebeler ve seksek",
+        "Bilgisayar yarışı",
+        "Tablet satrancı",
+        "Sanal gerçeklik"
+      ],
+      "a": 0,
+      "e": "Körebe, seksek, saklambaç ve beştaş geleneksel çocuk oyunlarımızdandır."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Kurtuluş Savaşı mızda Türk milletine önderlik eden ve Cumhuriyet i kuran lider kimdir?",
+      "s": [
+        "Mustafa Kemal Atatürk",
+        "Fatih Sultan Mehmet",
+        "Mimar Sinan",
+        "Yunus Emre"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal Atatürk, Millî Mücadele yi yöneterek 29 Ekim 1923 te Cumhuriyet i ilan etmiştir."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "TBMM nin açıldığı ve çocuklara armağan edilen millî bayramımız hangisidir?",
+      "s": [
+        "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı",
+        "19 Mayıs Gençlik Bayramı",
+        "30 Ağustos Zafer Bayramı",
+        "29 Ekim Cumhuriyet Bayramı"
+      ],
+      "a": 0,
+      "e": "23 Nisan 1920 de TBMM açılmış ve Atatürk bu günü tüm dünya çocuklarına armağan etmiştir."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "30 Ağustos Zafer Bayramı hangi büyük savaşın anısına kutlanır?",
+      "s": [
+        "Büyük Taarruz (Başkomutanlık Meydan Muharebesi)",
+        "Çanakkale Savaşı",
+        "Malazgirt Savaşı",
+        "Sakarya Savaşı"
+      ],
+      "a": 0,
+      "e": "30 Ağustos 1922 de kazanılan Büyük Taarruz ile düşman yurttan atılmıştır."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Eski dönemlerden kalan tarihî eşyaların korunduğu ve sergilendiği yerlere ne ad verilir?",
+      "s": [
+        "Müze",
+        "Kütüphane",
+        "Fabrika",
+        "Stadyum"
+      ],
+      "a": 0,
+      "e": "Müzeler tarihî ve kültürel mirasımızı koruyarak gelecek nesillere aktarır."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Ege Bölgesi ne özgü geleneksel halk oyunumuz hangisidir?",
+      "s": [
+        "Zeybek",
+        "Horon",
+        "Halay",
+        "Bar"
+      ],
+      "a": 0,
+      "e": "Zeybek Ege nin, Horon Karadeniz in, Halay Doğu ve Güneydoğu nun geleneksel oyunudur."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Atatürk ün 19 Mayıs 1919 da Samsun a çıkmasıyla başlayan süreç hangisidir?",
+      "s": [
+        "Millî Mücadele (Kurtuluş Savaşı)",
+        "Sanayi Devrimi",
+        "Lale Devri",
+        "Tanzimat Dönemi"
+      ],
+      "a": 0,
+      "e": "19 Mayıs 1919 Millî Mücadele nin başlangıç tarihi kabul edilir."
+    },
+    {
+      "o": "LEGACY.ILK.SOS",
+      "d": 2,
+      "q": "Mimar Sinan ın \"ustalık eserim\" dediği Edirne deki tarihî yapı hangisidir?",
+      "s": [
+        "Selimiye Camii",
+        "Topkapı Sarayı",
+        "Galata Kulesi",
+        "Anıtkabir"
+      ],
+      "a": 0,
+      "e": "Edirne deki Selimiye Camii, Mimar Sinan ın ustalık eseri olarak UNESCO Dünya Mirası ndadır."
+    }
+  ],
+  "ilkokul-turkce-atasozleri-deyimler": [
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "Genellikle öğüt veren, uzun deneyimlere dayanan kalıplaşmış sözlere ne ad verilir?",
+      "s": [
+        "Atasözü",
+        "Deyim",
+        "Tekerleme",
+        "Bilmece"
+      ],
+      "a": 0,
+      "e": "Atasözleri atalarımızın gözlemlerine dayanan ve çoğunlukla öğüt veren kalıplaşmış cümlelerdir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "\"Damlaya damlaya göl olur.\" atasözü hangi konuyu vurgular?",
+      "s": [
+        "Tutumluluk ve biriktirmenin önemi",
+        "Acele etmenin zararı",
+        "Yalan söylememek",
+        "Spor yapmak"
+      ],
+      "a": 0,
+      "e": "Küçük birikimlerin zamanla büyük bir varlığa dönüşeceğini anlatır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Etekleri zil çalmak\" deyiminin anlamı hangisidir?",
+      "s": [
+        "Çok sevinmek",
+        "Çok üzülmek",
+        "Çok korkmak",
+        "Çok yorulmak"
+      ],
+      "a": 0,
+      "e": "Etekleri zil çalmak, büyük bir mutluluk ve sevinç duymak anlamında kullanılır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Ağaç yaşken eğilir.\" atasözü neyi anlatır?",
+      "s": [
+        "İnsanlar küçük yaşta daha kolay eğitilir",
+        "Ağaçları kesmemeliyiz",
+        "Yaşlı ağaçlar daha güzeldir",
+        "Ormanları sulamalıyız"
+      ],
+      "a": 0,
+      "e": "Çocukların doğru alışkanlıkları ve eğitimi küçük yaşta kazanmasının kolaylığını vurgular."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Gözden düşmek\" deyimi hangi anlamda kullanılır?",
+      "s": [
+        "Eski değerini ve saygınlığını yitirmek",
+        "Uzağı görememek",
+        "Yüksekten atlamak",
+        "Gözlüğü kaybetmek"
+      ],
+      "a": 0,
+      "e": "Bir kimsenin kusurlu davranışı yüzünden ona duyulan sevgi ve güvenin azalmasıdır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Sakla samanı, gelir zamanı.\" atasözü ne öğütler?",
+      "s": [
+        "Gereksiz sanılan şeyler bile bir gün işe yarayabilir",
+        "Samanları yakmalıyız",
+        "Hayvanları beslemeliyiz",
+        "Zamanı boşa harcamalıyız"
+      ],
+      "a": 0,
+      "e": "İsraftan kaçınmayı ve eldeki eşyaları/kaynakları tutumlu kullanmayı öğütler."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Kulak misafiri olmak\" deyiminin anlamı nedir?",
+      "s": [
+        "Yanında konuşulanları istemeden veya gizlice duymak",
+        "Misafir çağırmak",
+        "Müzik dinlemek",
+        "Kulağı ağrımak"
+      ],
+      "a": 0,
+      "e": "Başkalarının konuşmasını yakında bulunduğu için duymak anlamındadır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Bir elin nesi var, iki elin sesi var.\" atasözü hangi değeri vurgular?",
+      "s": [
+        "İş birliği ve dayanışma",
+        "Yalnız kalma",
+        "Sabırsızlık",
+        "Tembellik"
+      ],
+      "a": 0,
+      "e": "Birlikte çalışmanın ve yardımlaşmanın gücü artırdığını anlatır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Burnundan solumak\" deyimi hangi duyguyu ifade eder?",
+      "s": [
+        "Çok öfkelenmek",
+        "Çok sevinmek",
+        "Üşütmek",
+        "Şaşırmak"
+      ],
+      "a": 0,
+      "e": "Aşırı derecede sinirlenip öfkelenmek anlamında kullanılır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Atasözü ve deyimlerdeki kelimeler eş anlamlılarıyla değiştirilebilir mi?",
+      "s": [
+        "Hayır, kalıplaşmış oldukları için değiştirilemez",
+        "Evet, her zaman değiştirilebilir",
+        "Sadece fiiller değişebilir",
+        "Sadece baş kelimesi değişebilir"
+      ],
+      "a": 0,
+      "e": "Atasözleri ve deyimler kalıplaşmış söz öbekleridir; kelimeleri değiştirilemez."
+    }
+  ],
+  "ilkokul-turkce-es-zit-anlam": [
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "\"Konuk\" sözcüğünün eş anlamlısı (anlamdaşı) hangisidir?",
+      "s": [
+        "Misafir",
+        "Komşu",
+        "Arkadaş",
+        "Yolcu"
+      ],
+      "a": 0,
+      "e": "Konuk ve misafir yazılışları farklı, anlamları aynı olan eş anlamlı sözcüklerdir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "\"Okul\" sözcüğünün eş anlamlısı hangisidir?",
+      "s": [
+        "Mektep",
+        "Sınıf",
+        "Defter",
+        "Kitap"
+      ],
+      "a": 0,
+      "e": "Okul sözcüğünün eş anlamlısı mekteptir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "\"Geniş\" sözcüğünün zıt (karşıt) anlamlısı hangisidir?",
+      "s": [
+        "Dar",
+        "Büyük",
+        "Uzun",
+        "Kısa"
+      ],
+      "a": 0,
+      "e": "Geniş sözcüğünün karşıt anlamlısı dardır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "\"Taze\" sözcüğünün zıt anlamlısı hangisidir?",
+      "s": [
+        "Bayat",
+        "Yeni",
+        "Sıcak",
+        "Temiz"
+      ],
+      "a": 0,
+      "e": "Taze yiyeceğin karşıtı bayat sözcüğüdür."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Yüz\" sözcüğü hem sayı hem de insan çehresi anlamında kullanıldığı için nasıl bir sözcüktür?",
+      "s": [
+        "Eş sesli (sesteş)",
+        "Eş anlamlı",
+        "Zıt anlamlı",
+        "Terim anlamlı"
+      ],
+      "a": 0,
+      "e": "Yazılış ve okunuşları aynı, anlamları tamamen farklı sözcüklere eş sesli (sesteş) denir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Hediye\" sözcüğünün eş anlamlısı hangisidir?",
+      "s": [
+        "Armağan",
+        "Ödül",
+        "Paket",
+        "Sürpriz"
+      ],
+      "a": 0,
+      "e": "Hediye ve armağan eş anlamlı sözcüklerdir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Cömert\" sözcüğünün zıt anlamlısı hangisidir?",
+      "s": [
+        "Cimri",
+        "Zengin",
+        "Fakir",
+        "Çalışkan"
+      ],
+      "a": 0,
+      "e": "Paylaşmayı seven cömert kelimesinin karşıtı cimridir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Bir sözcüğün olumsuzu (örneğin gelmek – gelmemek) onun zıt anlamlısı sayılır mı?",
+      "s": [
+        "Hayır, olumsuz hâl zıt anlam değildir",
+        "Evet, her zaman zıt anlamdır",
+        "Sadece fiillerde zıt anlamdır",
+        "Sadece isimlerde zıt anlamdır"
+      ],
+      "a": 0,
+      "e": "Gelmek sözcüğünün zıttı gitmektir; gelmemek sadece olumsuzudur."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Savaş\" sözcüğünün zıt anlamlısı hangisidir?",
+      "s": [
+        "Barış",
+        "Kavga",
+        "Harp",
+        "Mücadele"
+      ],
+      "a": 0,
+      "e": "Savaşın karşıt anlamlısı barıştır (harp ise eş anlamlısıdır)."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Aşağıdaki sözcüklerden hangisi eş sesli (sesteş) bir sözcüktür?",
+      "s": [
+        "Çay",
+        "Masa",
+        "Kalem",
+        "Defter"
+      ],
+      "a": 0,
+      "e": "Çay hem içecek hem de küçük akarsu anlamına geldiği için eş seslidir."
+    }
+  ],
+  "ilkokul-turkce-okudugunu-anlama": [
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "Bir metnin bize vermek istediği temel mesaja ne ad verilir?",
+      "s": [
+        "Ana fikir",
+        "Başlık",
+        "Özet",
+        "Karakter"
+      ],
+      "a": 0,
+      "e": "Yazarın metni yazma amacı ve okura iletmek istediği temel düşünce ana fikirdir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "Bir metinde en çok üzerinde durulan kavram veya olay neyi belirler?",
+      "s": [
+        "Metnin konusunu",
+        "Metnin sonunu",
+        "Metnin sayfasını",
+        "Metnin yazarını"
+      ],
+      "a": 0,
+      "e": "Metinde ne anlatıldığı sorusunun cevabı metnin konusunu verir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "5N1K sorularından \"Ne zaman?\" sorusu metindeki hangi unsuru bulmamızı sağlar?",
+      "s": [
+        "Zamanı",
+        "Yer bilgisini",
+        "Kahramanı",
+        "Nedeni"
+      ],
+      "a": 0,
+      "e": "\"Ne zaman?\" sorusu olayın gerçekleştiği zamanı belirler."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Ali, yağmur yağdığı için şemsiyesini aldı.\" cümlesinde hangi anlam ilişkisi vardır?",
+      "s": [
+        "Neden – sonuç",
+        "Amaç – sonuç",
+        "Koşul – sonuç",
+        "Karşılaştırma"
+      ],
+      "a": 0,
+      "e": "Şemsiyeyi almasının nedeni yağmurun yağmasıdır; cümle neden-sonuç bildirir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Kitap okumak hayal gücümüzü geliştirir.\" cümlesi aşağıdakilerden hangisine örnektir?",
+      "s": [
+        "Düşünce (bilgi) cümlesi",
+        "Soru cümlesi",
+        "Ünlem cümlesi",
+        "Emir cümlesi"
+      ],
+      "a": 0,
+      "e": "Bir görüş veya bilgi aktaran düz cümledir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"İstanbul, Türkiye nin en kalabalık şehridir.\" cümlesi nesnel mi, öznel midir?",
+      "s": [
+        "Nesnel (kanıtlanabilir)",
+        "Öznel (kişisel görüş)",
+        "Hayal ürünü",
+        "Abartılı"
+      ],
+      "a": 0,
+      "e": "Nüfus verileriyle herkesçe doğrulanabildiği için nesnel bir yargıdır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"En güzel mevsim ilkbahardır.\" cümlesi nesnel mi, öznel midir?",
+      "s": [
+        "Öznel (kişisel beğeni)",
+        "Nesnel (bilimsel)",
+        "Tanım cümlesi",
+        "Neden-sonuç"
+      ],
+      "a": 0,
+      "e": "Kişiden kişiye değişen beğeni içerdiğinden öznel bir yargıdır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Bir metne başlık seçerken en önemli ölçüt nedir?",
+      "s": [
+        "Metnin konusu ve ana fikriyle uyumlu olması",
+        "Çok uzun olması",
+        "Sadece tek harften oluşması",
+        "Metinle ilgisiz olması"
+      ],
+      "a": 0,
+      "e": "İyi bir başlık kısa, dikkat çekici ve metnin içeriğini yansıtan nitelikte olmalıdır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Derslerine düzenli çalışırsan başarılı olursun.\" cümlesinde hangi anlam ilişkisi vardır?",
+      "s": [
+        "Koşul – sonuç",
+        "Neden – sonuç",
+        "Benzetme",
+        "Karşılaştırma"
+      ],
+      "a": 0,
+      "e": "Başarılı olmanın koşulu düzenli çalışmaktır (-sa/-se eki koşul bildirir)."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Kedi, pamuk gibi yumuşacıktı.\" cümlesinde hangi söz sanatı yapılmıştır?",
+      "s": [
+        "Benzetme",
+        "Konuşturma",
+        "Abartma",
+        "Karşıtlık"
+      ],
+      "a": 0,
+      "e": "Kedi, yumuşaklık yönünden pamuğa benzetilmiştir."
+    }
+  ],
+  "ilkokul-turkce-yazim-kurallari": [
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "Özel isimlerin (kişi, şehir, ülke adları) ilk harfi nasıl yazılır?",
+      "s": [
+        "Her zaman büyük harfle",
+        "Sadece cümle başında büyük",
+        "Her zaman küçük harfle",
+        "İsteğe bağlı"
+      ],
+      "a": 0,
+      "e": "Özel isimler cümlenin neresinde olursa olsun büyük harfle başlar."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "Soru eki olan \"mi / mı / mu / mü\" kelimeden nasıl yazılır?",
+      "s": [
+        "Her zaman ayrı yazılır",
+        "Her zaman bitişik yazılır",
+        "Sadece fiillere bitişik yazılır",
+        "Tire ile bağlanır"
+      ],
+      "a": 0,
+      "e": "Soru eki kendisinden önceki sözcükten daima ayrı yazılır (Geldin mi?)."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisinde \"de/da\" nın yazımı doğrudur?",
+      "s": [
+        "Ben de seninle gelmek istiyorum.",
+        "Bende seninle gelmek istiyorum.",
+        "Kitabım okul da kaldı.",
+        "Ev de kimse yoktu."
+      ],
+      "a": 0,
+      "e": "Bağlaç olan \"de\" ayrı (\"Ben de\"), bulunma eki olan \"-da/-de\" bitişik (\"okulda, evde\") yazılır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
+      "s": [
+        "Yalnız",
+        "Yanlız",
+        "Herkez",
+        "Şarz"
+      ],
+      "a": 0,
+      "e": "Doğru yazılışlar: yalnız, herkes, şarj şeklindedir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Belirli bir tarih bildiren ay ve gün adları nasıl yazılır?",
+      "s": [
+        "Büyük harfle başlar (29 Ekim 1923)",
+        "Küçük harfle başlar",
+        "Tırnak içinde yazılır",
+        "Tamamı büyük yazılır"
+      ],
+      "a": 0,
+      "e": "Yanında rakam/tarih bulunan ay ve gün adları büyük harfle başlar."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Aşağıdaki sözcüklerden hangisi doğru yazılmıştır?",
+      "s": [
+        "Herkes",
+        "Herkez",
+        "Kirbit",
+        "Süpriz"
+      ],
+      "a": 0,
+      "e": "Doğru yazılışlar: herkes, kibrit, sürpriz biçimindedir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Kurum ve kuruluş kısaltmaları (TBMM, TDK, MEB) nasıl yazılır?",
+      "s": [
+        "Tamamı büyük harfle ve aralarına nokta konmadan",
+        "Küçük harfle",
+        "Her harf arasına nokta konarak",
+        "Sadece ilk harfi büyük"
+      ],
+      "a": 0,
+      "e": "Büyük harfli kısaltmalarda (T.C. ve T. hariç) nokta kullanılmaz."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "\"Türkçe\" ve \"Ankaralı\" gibi özel adlardan türetilen kelimelere gelen çekim ekleri kesme işaretiyle ayrılır mı?",
+      "s": [
+        "Hayır, ayrılmaz (Türkçenin)",
+        "Evet, ayrılır",
+        "Sadece çoğul eki ayrılır",
+        "Her zaman ayrılır"
+      ],
+      "a": 0,
+      "e": "Yapım eki almış özel adlara gelen çekim ekleri kesme işaretiyle ayrılmaz."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Aşağıdaki birleşik sözcüklerden hangisi doğru yazılmıştır?",
+      "s": [
+        "Birçok",
+        "Bir çok",
+        "Herşey",
+        "Hiç bir"
+      ],
+      "a": 0,
+      "e": "Doğru yazılışlar: birçok (bitişik), her şey (ayrı), hiçbir (bitişik) şeklindedir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Satır sonuna sığmayan sözcükler bölünürken hangi kurala uyulur?",
+      "s": [
+        "Hece sınırından bölünür ve tek harf bırakılmaz",
+        "İstenilen harften bölünür",
+        "Ünlü harfler bölünür",
+        "Özel isimler asla bölünmez"
+      ],
+      "a": 0,
+      "e": "Sözcükler hecelerinden bölünür; satır sonunda veya başında tek harf bırakılmaz."
+    }
+  ],
+  "ilkokul-turkce-yazim-noktalama": [
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "Tamamlanmış düz cümlelerin sonuna hangi noktalama işareti konur?",
+      "s": [
+        "Nokta (.)",
+        "Virgül (,)",
+        "Soru işareti (?)",
+        "Ünlem (!)"
+      ],
+      "a": 0,
+      "e": "Anlamca tamamlanmış bildirme cümlelerinin sonuna nokta konur."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 1,
+      "q": "Sevinç, korku, şaşma ve acı gibi güçlü duyguları anlatan cümlelerin sonuna ne konur?",
+      "s": [
+        "Ünlem işareti (!)",
+        "Nokta (.)",
+        "Virgül (,)",
+        "Noktalı virgül (;)"
+      ],
+      "a": 0,
+      "e": "Duygu ve seslenme bildiren cümlelerin sonuna ünlem işareti konur."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Cümlede birbiri ardınca sıralanan eş görevli sözcükleri ayırmak için hangi işaret kullanılır?",
+      "s": [
+        "Virgül (,)",
+        "İki nokta (:)",
+        "Soru işareti (?)",
+        "Kesme işareti (')"
+      ],
+      "a": 0,
+      "e": "Pazardan elma, armut, muz aldım örneğindeki gibi eş görevli sözcükler virgülle ayrılır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Özel isimlere gelen çekim eklerini ayırmak için hangi işaret kullanılır?",
+      "s": [
+        "Kesme işareti (')",
+        "Kısa çizgi (-)",
+        "Tırnak işareti (\" \")",
+        "Üç nokta (...)"
+      ],
+      "a": 0,
+      "e": "Ankara'ya, Ayşe'nin gibi özel adlara gelen çekim ekleri kesme işaretiyle ayrılır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Sıra bildirmek için sayıların sonuna (1., 2., 3.) hangi işaret konur?",
+      "s": [
+        "Nokta (.)",
+        "Virgül (,)",
+        "İki nokta (:)",
+        "Ünlem (!)"
+      ],
+      "a": 0,
+      "e": "Sayıların yanına konan nokta \"-ıncı/-inci\" sıra anlamı katar."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Kendisiyle ilgili açıklama veya örnek verilecek cümlenin sonuna hangi işaret konur?",
+      "s": [
+        "İki nokta (:)",
+        "Üç nokta (...)",
+        "Soru işareti (?)",
+        "Kısa çizgi (-)"
+      ],
+      "a": 0,
+      "e": "Açıklama, örnek veya karşılıklı konuşma öncesinde iki nokta kullanılır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Anlam olarak tamamlanmamış (eksiltili) cümlelerin sonuna ne konur?",
+      "s": [
+        "Üç nokta (...)",
+        "Nokta (.)",
+        "Soru işareti (?)",
+        "Virgül (,)"
+      ],
+      "a": 0,
+      "e": "Yüklemi söylenmemiş, okurun hayaline bırakılan cümlelerin sonuna üç nokta konur."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Saat ve dakika gösteren sayıları birbirinden ayırmak için TDK kuralına göre hangi işaret konur?",
+      "s": [
+        "Nokta (.)",
+        "İki nokta (:)",
+        "Virgül (,)",
+        "Kısa çizgi (-)"
+      ],
+      "a": 0,
+      "e": "Türkçe yazım kurallarına göre saatler 09.30 şeklinde tek nokta ile yazılır."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Başkasından olduğu gibi aktarılan sözler hangi işaret içine alınır?",
+      "s": [
+        "Tırnak işareti (\" \")",
+        "Yay ayraç ( )",
+        "Kısa çizgi (-)",
+        "Kesme işareti (')"
+      ],
+      "a": 0,
+      "e": "Doğrudan alıntı sözler tırnak işareti içinde gösterilir."
+    },
+    {
+      "o": "LEGACY.ILK.TR",
+      "d": 2,
+      "q": "Metinlerde konuşma çizgisi olarak satır başında hangi işaret kullanılır?",
+      "s": [
+        "Uzun çizgi (—)",
+        "Noktalı virgül (;)",
+        "Üç nokta (...)",
+        "Kesme işareti (')"
+      ],
+      "a": 0,
+      "e": "Karşılıklı konuşmaları göstermek için satır başında uzun çizgi (konuşma çizgisi) kullanılır."
+    }
+  ]
+}

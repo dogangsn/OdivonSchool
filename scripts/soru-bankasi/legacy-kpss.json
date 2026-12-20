@@ -1,0 +1,266 @@
+{
+  "kpss-genel-kultur-cografya": [
+    {
+      "o": "KPSS.GK.COG",
+      "d": 2,
+      "q": "Türkiye nin matematik (mutlak) konumu hangi enlem ve boylamlar arasındadır?",
+      "s": [
+        "36°–42° Kuzey paralelleri, 26°–45° Doğu meridyenleri",
+        "26°–45° Kuzey, 36°–42° Doğu",
+        "30°–45° Kuzey, 20°–40° Doğu",
+        "36°–42° Güney, 26°–45° Batı"
+      ],
+      "a": 0,
+      "e": "Türkiye, Ekvator un kuzeyinde (36°–42° K) ve Greenwich in doğusunda (26°–45° D) yer alır."
+    },
+    {
+      "o": "KPSS.GK.COG",
+      "d": 2,
+      "q": "Türkiye de en doğu ile en batı uç arasındaki yerel saat farkı kaç dakikadır?",
+      "s": [
+        "76 dakika",
+        "60 dakika",
+        "90 dakika",
+        "45 dakika"
+      ],
+      "a": 0,
+      "e": "45° − 26° = 19 meridyen farkı vardır; 19 × 4 dk = 76 dakika yerel saat farkı oluşur."
+    },
+    {
+      "o": "KPSS.GK.COG",
+      "d": 2,
+      "q": "Türkiye nin en yüksek dağı hangisidir?",
+      "s": [
+        "Ağrı Dağı (5.137 m)",
+        "Erciyes Dağı",
+        "Kaçkar Dağı",
+        "Uludağ"
+      ],
+      "a": 0,
+      "e": "Doğu Anadolu daki volkanik Ağrı Dağı, 5.137 m yükseltisiyle Türkiye nin en yüksek noktasıdır."
+    },
+    {
+      "o": "KPSS.GK.COG",
+      "d": 2,
+      "q": "Türkiye nin sınırları içinde doğup yine kendi sınırları içinde denize dökülen en uzun akarsu hangisidir?",
+      "s": [
+        "Kızılırmak",
+        "Fırat",
+        "Sakarya",
+        "Dicle"
+      ],
+      "a": 0,
+      "e": "Kızılırmak (1.355 km), Türkiye sınırları içinde doğup Karadeniz e dökülen en uzun akarsudur."
+    },
+    {
+      "o": "KPSS.GK.COG",
+      "d": 2,
+      "q": "Türkiye nin yüzölçümü bakımından en büyük doğal gölü hangisidir?",
+      "s": [
+        "Van Gölü",
+        "Tuz Gölü",
+        "Beyşehir Gölü",
+        "Eğirdir Gölü"
+      ],
+      "a": 0,
+      "e": "Tektonik ve volkanik set özelliği taşıyan Van Gölü, Türkiye nin en büyük gölüdür."
+    },
+    {
+      "o": "KPSS.GK.COG",
+      "d": 3,
+      "q": "Ege Bölgesi nde dağların kıyıya dik uzanması hangi kıyı tipinin oluşmasını sağlamıştır?",
+      "s": [
+        "Enine kıyı tipi",
+        "Boyuna kıyı tipi",
+        "Fiyort kıyı tipi",
+        "Haliçli kıyı tipi"
+      ],
+      "a": 0,
+      "e": "Kırıklı dağların kıyıya dik uzandığı Ege de girinti çıkıntısı fazla enine kıyı tipi görülür."
+    },
+    {
+      "o": "KPSS.GK.COG",
+      "d": 3,
+      "q": "Türkiye nin en fazla yağış alan ili ve bölümü hangisidir?",
+      "s": [
+        "Rize – Doğu Karadeniz",
+        "Antalya – Akdeniz",
+        "Muğla – Menteşe",
+        "Zonguldak – Batı Karadeniz"
+      ],
+      "a": 0,
+      "e": "Dağların kıyıya paralel ve yüksek uzandığı Doğu Karadeniz deki Rize en çok yağış alan ilimizdir."
+    },
+    {
+      "o": "KPSS.GK.COG",
+      "d": 3,
+      "q": "Seyhan ve Ceyhan nehirlerinin taşıdığı alüvyonlarla oluşan Türkiye nin en büyük delta ovası hangisidir?",
+      "s": [
+        "Çukurova",
+        "Bafra Ovası",
+        "Çarşamba Ovası",
+        "Gediz Deltası"
+      ],
+      "a": 0,
+      "e": "Adana daki Çukurova, Seyhan ve Ceyhan nehirlerinin oluşturduğu en büyük delta ovamızdır."
+    },
+    {
+      "o": "KPSS.GK.COG",
+      "d": 3,
+      "q": "Türkiye de karstik (kireçtaşı) yer şekillerinin en yaygın görüldüğü bölge hangisidir?",
+      "s": [
+        "Akdeniz Bölgesi",
+        "Karadeniz Bölgesi",
+        "Marmara Bölgesi",
+        "Doğu Anadolu Bölgesi"
+      ],
+      "a": 0,
+      "e": "Kalker yapının yaygın olduğu Akdeniz Bölgesi nde (özellikle Teke ve Taşeli) karstik şekiller baskındır."
+    },
+    {
+      "o": "KPSS.GK.COG",
+      "d": 3,
+      "q": "Türkiye de en uzun kara sınırına sahip olduğumuz komşu ülke hangisidir?",
+      "s": [
+        "Suriye",
+        "İran",
+        "Irak",
+        "Yunanistan"
+      ],
+      "a": 0,
+      "e": "Suriye ile olan kara sınırımız (yaklaşık 911 km) Türkiye nin en uzun kara sınırıdır."
+    }
+  ],
+  "kpss-genel-kultur-vatandaslik": [
+    {
+      "o": "KPSS.GK.VAT",
+      "d": 2,
+      "q": "1982 Anayasası na göre yasama yetkisi Türk Milleti adına hangi organa aittir?",
+      "s": [
+        "Türkiye Büyük Millet Meclisi (TBMM)",
+        "Cumhurbaşkanı",
+        "Anayasa Mahkemesi",
+        "Danıştay"
+      ],
+      "a": 0,
+      "e": "Anayasa nın 7. maddesine göre yasama yetkisi TBMM nindir ve bu yetki devredilemez."
+    },
+    {
+      "o": "KPSS.GK.VAT",
+      "d": 2,
+      "q": "1982 Anayasası na göre TBMM toplam kaç milletvekilinden oluşur?",
+      "s": [
+        "600",
+        "550",
+        "450",
+        "500"
+      ],
+      "a": 0,
+      "e": "2017 anayasa değişikliği ile milletvekili sayısı 550 den 600 e çıkarılmıştır."
+    },
+    {
+      "o": "KPSS.GK.VAT",
+      "d": 2,
+      "q": "TBMM genel seçimleri ve Cumhurbaşkanlığı seçimleri kaç yılda bir birlikte yapılır?",
+      "s": [
+        "5 yılda bir",
+        "4 yılda bir",
+        "6 yılda bir",
+        "3 yılda bir"
+      ],
+      "a": 0,
+      "e": "2017 değişikliğinden itibaren her iki seçim 5 yılda bir aynı gün yapılır."
+    },
+    {
+      "o": "KPSS.GK.VAT",
+      "d": 2,
+      "q": "1982 Anayasası na göre değiştirilemez ve değiştirilmesi teklif dahi edilemez maddeler hangileridir?",
+      "s": [
+        "İlk 3 madde (4. madde güvencesiyle)",
+        "İlk 10 madde",
+        "Sadece 1. madde",
+        "İlk 5 madde"
+      ],
+      "a": 0,
+      "e": "Devletin şekli, nitelikleri ve bütünlüğü/bayrağı/marşı/başkenti olan ilk 3 madde değiştirilemez."
+    },
+    {
+      "o": "KPSS.GK.VAT",
+      "d": 2,
+      "q": "Kanunların ve Cumhurbaşkanlığı kararnamelerinin Anayasa ya uygunluğunu denetleyen yüksek mahkeme hangisidir?",
+      "s": [
+        "Anayasa Mahkemesi",
+        "Yargıtay",
+        "Danıştay",
+        "Uyuşmazlık Mahkemesi"
+      ],
+      "a": 0,
+      "e": "Anayasa Mahkemesi norm denetimi ve bireysel başvuruları inceleyen en üst anayasal yargı organıdır."
+    },
+    {
+      "o": "KPSS.GK.VAT",
+      "d": 2,
+      "q": "İdari mahkemelerce verilen kararların son inceleme mercii olan yüksek mahkeme hangisidir?",
+      "s": [
+        "Danıştay",
+        "Yargıtay",
+        "Sayıştay",
+        "Anayasa Mahkemesi"
+      ],
+      "a": 0,
+      "e": "İdari yargının temyiz mercii Danıştay, adli yargının temyiz mercii ise Yargıtay dır."
+    },
+    {
+      "o": "KPSS.GK.VAT",
+      "d": 2,
+      "q": "Türk Medeni Kanunu na göre normal erginlik (rüşt) yaşı kaçtır?",
+      "s": [
+        "18 yaşın doldurulması",
+        "15 yaşın doldurulması",
+        "20 yaşın doldurulması",
+        "21 yaşın doldurulması"
+      ],
+      "a": 0,
+      "e": "Birey 18 yaşını doldurmakla (veya evlenme/mahkeme kararıyla) ergin olur."
+    },
+    {
+      "o": "KPSS.GK.VAT",
+      "d": 3,
+      "q": "Bir kimsenin hak sahibi olabilme ve borç altına girebilme ehliyetine ne ad verilir?",
+      "s": [
+        "Hak ehliyeti",
+        "Fiil ehliyeti",
+        "Ceza ehliyeti",
+        "Siyasi ehliyet"
+      ],
+      "a": 0,
+      "e": "Hak ehliyeti sağ doğmak şartıyla ana rahmine düşüldüğü anda kazanılır."
+    },
+    {
+      "o": "KPSS.GK.VAT",
+      "d": 3,
+      "q": "Türkiye de illerde Cumhurbaşkanı nın temsilcisi ve idari yürütme vasıtası kimdir?",
+      "s": [
+        "Vali",
+        "Belediye Başkanı",
+        "Kaymakam",
+        "Muhtar"
+      ],
+      "a": 0,
+      "e": "İl genel idaresinin başı olan vali yetki genişliği ilkesine sahiptir; ilçede ise kaymakam bulunur."
+    },
+    {
+      "o": "KPSS.GK.VAT",
+      "d": 3,
+      "q": "Normlar hiyerarşisinde en üst sırada yer alan hukuk kuralı hangisidir?",
+      "s": [
+        "Anayasa",
+        "Kanun",
+        "Yönetmelik",
+        "Cumhurbaşkanlığı kararnamesi"
+      ],
+      "a": 0,
+      "e": "Anayasa tüm diğer hukuk kurallarının dayanağı olup hiyerarşinin en tepesindedir."
+    }
+  ]
+}

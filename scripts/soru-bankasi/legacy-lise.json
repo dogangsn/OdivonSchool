@@ -1,0 +1,3698 @@
+{
+  "lise-biyoloji-hucre-ve-organeller": [
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Hücrede protein sentezinin gerçekleştiği zarsız organel hangisidir?",
+      "s": [
+        "Ribozom",
+        "Lizozom",
+        "Golgi aygıtı",
+        "Koful"
+      ],
+      "a": 0,
+      "e": "Ribozom tüm prokaryot ve ökaryot hücrelerde bulunan, protein sentezinden sorumlu zarsız organeldir."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Ökaryot hücrelerde oksijenli solunumla ATP üretiminin temel merkezi olan çift zarlı organel hangisidir?",
+      "s": [
+        "Mitokondri",
+        "Ribozom",
+        "Sentrozom",
+        "Peroksizom"
+      ],
+      "a": 0,
+      "e": "Mitokondri kendi DNA sına sahip çift zarlı organel olup hücresel solunumla ATP üretir."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Bitki hücrelerinde fotosentez olayının gerçekleştiği çift zarlı organel hangisidir?",
+      "s": [
+        "Kloroplast",
+        "Lizozom",
+        "Sentrozom",
+        "Golgi"
+      ],
+      "a": 0,
+      "e": "Kloroplast içerdiği klorofil pigmenti sayesinde ışık enerjisini kimyasal enerjiye dönüştürür."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Hücre zarından küçük moleküllerin çok yoğun ortamdan az yoğun ortama ATP harcanmadan geçmesine ne denir?",
+      "s": [
+        "Difüzyon",
+        "Aktif taşıma",
+        "Endositoz",
+        "Ekzositoz"
+      ],
+      "a": 0,
+      "e": "Difüzyon pasif taşıma çeşididir; enerji (ATP) ve enzim gerektirmez."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Suyun yarı geçirgen zardan az yoğun (hipotonik) ortamdan çok yoğun (hipertonik) ortama geçişine ne ad verilir?",
+      "s": [
+        "Osmoz",
+        "Fagositoz",
+        "Pinositoz",
+        "Aktif taşıma"
+      ],
+      "a": 0,
+      "e": "Suyun özel difüzyonu olan osmoz pasif bir olaydır ve ATP harcanmaz."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 3,
+      "q": "Hücre zarından geçemeyen büyük moleküllerin koful oluşturarak hücre içine alınmasına ne denir?",
+      "s": [
+        "Endositoz",
+        "Ekzositoz",
+        "Basit difüzyon",
+        "Kolaylaştırılmış difüzyon"
+      ],
+      "a": 0,
+      "e": "Endositozda ATP harcanır ve hücre zarının yüzey alanı küçülür (fagositoz ve pinositoz)."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Salgı maddelerinin paketlenmesi, glikoprotein ve glikolipit sentezi hangi organelde gerçekleşir?",
+      "s": [
+        "Golgi aygıtı",
+        "Mitokondri",
+        "Ribozom",
+        "Lökoplast"
+      ],
+      "a": 0,
+      "e": "Golgi aygıtı salgı hücrelerinde bol bulunur ve hücre zarı bileşenlerini düzenler."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Hücre içi sindirimden sorumlu hidroliz enzimlerini taşıyan tek zarlı organel hangisidir?",
+      "s": [
+        "Lizozom",
+        "Kloroplast",
+        "Sentrozom",
+        "Ribozom"
+      ],
+      "a": 0,
+      "e": "Lizozom yaşlanmış organelleri (otofaji) ve fagositozla alınan besinleri sindirir."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 3,
+      "q": "Çok yoğun (hipertonik) bir çözeltiye konulan bitki hücresinde su kaybedip büzülme olayına ne ad verilir?",
+      "s": [
+        "Plazmoliz",
+        "Deplazmoliz",
+        "Turgor",
+        "Hemoliz"
+      ],
+      "a": 0,
+      "e": "Su kaybeden hücre büzülür (plazmoliz); saf suya konursa tekrar şişer (deplazmoliz)."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Prokaryot hücrelerde aşağıdakilerden hangisi kesinlikle bulunmaz?",
+      "s": [
+        "Çekirdek zarı ve zarlı organeller",
+        "Ribozom",
+        "Hücre zarı",
+        "Sitoplazma"
+      ],
+      "a": 0,
+      "e": "Bakteri ve arkeler gibi prokaryotlarda zarlı organel ve çekirdek zarı yoktur; sadece ribozom bulunur."
+    }
+  ],
+  "lise-biyoloji-insan-fizyolojisi": [
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "İnsan sinir sisteminde impuls iletiminin bir nörondan diğerine geçtiği bağlantı bölgesine ne ad verilir?",
+      "s": [
+        "Sinaps",
+        "Akson",
+        "Miyelin",
+        "Dendrit"
+      ],
+      "a": 0,
+      "e": "Sinapslarda impuls iletimi nörotransmitter maddelerle kimyasal olarak gerçekleşir."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Vücut dengesini ve kas koordinasyonunu düzenleyen merkezi sinir sistemi bölümü hangisidir?",
+      "s": [
+        "Beyincik",
+        "Omurilik soğanı",
+        "Hipotalamus",
+        "Talamus"
+      ],
+      "a": 0,
+      "e": "Beyincik kulaktaki yarım daire kanalları ve gözle iş birliği içinde dengeyi sağlar."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Solunum, dolaşım ve yutma gibi yaşamsal refleksleri yöneten \"hayat düğümü\" hangi yapıdır?",
+      "s": [
+        "Omurilik soğanı",
+        "Beyin kabuğu",
+        "Orta beyin",
+        "Pons"
+      ],
+      "a": 0,
+      "e": "Omurilik soğanı yaşamsal iç organ reflekslerinin kontrol merkezidir."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Kan şekerini düşüren ve pankreasın Langerhans adacıklarından salgılanan hormon hangisidir?",
+      "s": [
+        "İnsülin",
+        "Glukagon",
+        "Adrenalin",
+        "Tiroksin"
+      ],
+      "a": 0,
+      "e": "İnsülin kanda artan glikozun hücrelere geçişini ve karaciğerde glikojen olarak depolanmasını sağlar."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "İnsan kalbinde oksijence zengin (temiz) kanı tüm vücuda pompalayan en büyük atardamar hangisidir?",
+      "s": [
+        "Aort",
+        "Akciğer atardamarı",
+        "Üst ana toplardamar",
+        "Kapı toplardamarı"
+      ],
+      "a": 0,
+      "e": "Sol karıncıktan çıkan aort, temiz kanı büyük dolaşımla tüm vücuda dağıtır."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Akciğerlerde gaz alışverişinin (O₂ ve CO₂ difüzyonunun) gerçekleştiği tek katlı epitel keseciklere ne denir?",
+      "s": [
+        "Alveol",
+        "Bronş",
+        "Nefron",
+        "Villus"
+      ],
+      "a": 0,
+      "e": "Memelilere özgü alveoller geniş yüzey alanıyla oksijenin kana geçmesini sağlar."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "İnsanda sindirim ürünlerinin (glikoz, amino asit vb.) büyük çoğunluğunun kana emildiği organ hangisidir?",
+      "s": [
+        "İnce bağırsak",
+        "Mide",
+        "Kalın bağırsak",
+        "Yemek borusu"
+      ],
+      "a": 0,
+      "e": "İnce bağırsaktaki villus ve mikrovilluslar besin monomerlerinin emilim yüzeyini artırır."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Böbreklerin süzme, geri emilim ve salgılama yapan temel yapı ve görev birimine ne ad verilir?",
+      "s": [
+        "Nefron",
+        "Nöron",
+        "Alveol",
+        "Lökosit"
+      ],
+      "a": 0,
+      "e": "Her böbrekte yaklaşık bir milyon nefron kanı süzerek idrar oluşturur."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 3,
+      "q": "Kanda oksijen taşınmasını sağlayan ve yapısında demir bulunduran solunum pigmenti hangisidir?",
+      "s": [
+        "Hemoglobin",
+        "Fibrinojen",
+        "Antikor",
+        "Albümin"
+      ],
+      "a": 0,
+      "e": "Alyuvarlardaki hemoglobin, oksijeni akciğerlerden dokulara tersinir olarak taşır."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 3,
+      "q": "İnsanda çizgili (iskelet) kasların kasılması sırasında aktin ve miyozin iplikçiklerinin boyu nasıl değişir?",
+      "s": [
+        "Değişmez, birbiri üzerinde kayarlar",
+        "İkisi de kısalır",
+        "İkisi de uzar",
+        "Sadece miyozin kısalır"
+      ],
+      "a": 0,
+      "e": "Huxley in kayan iplikler hipotezine göre aktin ve miyozin boyu değişmez; H bandı ve I bandı daralır."
+    }
+  ],
+  "lise-biyoloji-kalitim-ve-genetik": [
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Mendel in kalıtım deneylerinde bezelyeleri seçmesinin başlıca nedenlerinden biri hangisidir?",
+      "s": [
+        "Kısa sürede çok döl vermesi ve kolay çaprazlanabilmesi",
+        "Sadece tek karakter taşıması",
+        "Kromozom sayısının çok büyük olması",
+        "Yalnızca eşeysiz üremesi"
+      ],
+      "a": 0,
+      "e": "Bezelyeler hızlı yetişir, belirgin zıt karakterlere sahiptir ve kendi kendine tozlaşabilir."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "AaBb genotipli (bağımsız genli) bir birey mayozla en fazla kaç çeşit gamet oluşturabilir?",
+      "s": [
+        "4",
+        "2",
+        "8",
+        "16"
+      ],
+      "a": 0,
+      "e": "Gamet çeşidi 2ⁿ formülüyle bulunur; n = 2 heterozigot karakter için 2² = 4 çeşit gamet oluşur."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "İnsanda AB kan grubu kalıtımında A ve B alelleri arasında hangi etkileşim vardır?",
+      "s": [
+        "Eş baskınlık (Kodominans)",
+        "Tam baskınlık",
+        "Çekiniklik",
+        "Eksik baskınlık"
+      ],
+      "a": 0,
+      "e": "A ve B alelleri birbirine üstünlük sağlamaz; AB bireyinin alyuvarlarında her iki antijen de bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 3,
+      "q": "X kromozomuna bağlı çekinik taşınan kırmızı-yeşil renk körlüğü bakımından hasta bir annenin erkek çocuklarının hasta olma olasılığı nedir?",
+      "s": [
+        "%100",
+        "%50",
+        "%25",
+        "%0"
+      ],
+      "a": 0,
+      "e": "Erkek çocuk X kromozomunu daima anneden (Xʳ) alır; hasta anne XʳXʳ olduğundan tüm oğulları XʳY (hasta) olur."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Canlıların sınıflandırılmasında en küçük ve verimli döl verebilen temel taksonomik birim hangisidir?",
+      "s": [
+        "Tür",
+        "Cins",
+        "Aile",
+        "Şube"
+      ],
+      "a": 0,
+      "e": "Ortak atadan gelen, çiftleştiklerinde kısır olmayan (verimli) döller veren bireyler aynı türdür."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Sınıflandırma basamaklarının küçükten büyüğe (türden âleme) doğru sıralaması hangisidir?",
+      "s": [
+        "Tür – Cins – Aile – Takım – Sınıf – Şube – Âlem",
+        "Âlem – Şube – Sınıf – Takım – Aile – Cins – Tür",
+        "Tür – Aile – Cins – Sınıf – Takım – Şube – Âlem",
+        "Cins – Tür – Aile – Takım – Sınıf – Şube – Âlem"
+      ],
+      "a": 0,
+      "e": "\"Türkiye Cumhuriyeti Futbol Takımı Sahada Şut Attı\" kodlamasıyla sıralama hatırlanır."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "İkili adlandırmada (örneğin Pinus nigra) ilk kelime neyi ifade eder?",
+      "s": [
+        "Cins adını",
+        "Tür epitetini",
+        "Aile adını",
+        "Âlem adını"
+      ],
+      "a": 0,
+      "e": "Binomial adlandırmada ilk kelime cins adıdır (büyük harfle başlar), ikinci kelime tamamlayıcı addır."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 3,
+      "q": "AaBb × AaBb dihibrit çaprazlamasında tam baskınlık durumunda fenotip ayrışım oranı kaçtır?",
+      "s": [
+        "9 : 3 : 3 : 1",
+        "3 : 1",
+        "1 : 2 : 1",
+        "1 : 1 : 1 : 1"
+      ],
+      "a": 0,
+      "e": "Bağımsız iki heterozigot karakterin çaprazlanmasında klasik Mendel dihibrit oranı 9:3:3:1 dir."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 2,
+      "q": "Bakteri, arke, protista, mantar, bitki ve hayvanlar olmak üzere canlılar kaç âlemde incelenir?",
+      "s": [
+        "6 âlem",
+        "3 âlem",
+        "4 âlem",
+        "2 âlem"
+      ],
+      "a": 0,
+      "e": "Modern sınıflandırmada canlılar 2 prokaryot (bakteri, arke) ve 4 ökaryot olmak üzere 6 âlemde incelenir."
+    },
+    {
+      "o": "LEGACY.LISE.BIYO",
+      "d": 3,
+      "q": "Bir canlının genotipini belirlemek için çekinik homozigot (aa) bireyle çaprazlanmasına ne ad verilir?",
+      "s": [
+        "Kontrol çaprazlaması",
+        "Kendileştirme",
+        "Dihibrit çaprazlama",
+        "Mutasyon testi"
+      ],
+      "a": 0,
+      "e": "Baskın fenotipli bireyin AA mı Aa mı olduğunu anlamak için aa ile yapılan çaprazlama kontrol çaprazlamasıdır."
+    }
+  ],
+  "lise-edebiyat-divan-ve-halk": [
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Divan edebiyatında nazım birimi çoğunlukla nedir ve hangi ölçü kullanılır?",
+      "s": [
+        "Beyit – Aruz ölçüsü",
+        "Dörtlük – Hece ölçüsü",
+        "Bent – Serbest ölçü",
+        "Dize – Hece ölçüsü"
+      ],
+      "a": 0,
+      "e": "Divan şiirinin temel nazım birimi beyit, ölçüsü ise aruz ölçüsüdür."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Divan edebiyatında aşk, şarap ve güzellik konularını işleyen, 5–15 beyitten oluşan nazım biçimi hangisidir?",
+      "s": [
+        "Gazel",
+        "Kaside",
+        "Mesnevi",
+        "Terkib-i bent"
+      ],
+      "a": 0,
+      "e": "Gazel aa, ba, ca, da kafiye düzeniyle yazılan en yaygın Divan nazım biçimidir."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Din ve devlet büyüklerini övmek amacıyla yazılan 33–99 beyitlik Divan nazım biçimi hangisidir?",
+      "s": [
+        "Kaside",
+        "Gazel",
+        "Rubai",
+        "Tuyuğ"
+      ],
+      "a": 0,
+      "e": "Kaside genellikle nesib/teşbib, girizgâh, methiye, tegazzül, fahriye ve dua bölümlerinden oluşur."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Her beyti kendi arasında kafiyeli (aa, bb, cc) olduğu için uzun hikâyelerin yazıldığı Divan nazım biçimi hangisidir?",
+      "s": [
+        "Mesnevi",
+        "Gazel",
+        "Şarkı",
+        "Murabba"
+      ],
+      "a": 0,
+      "e": "Leyla ile Mecnun ve Hüsn ü Aşk gibi uzun manzum eserler mesnevi biçiminde yazılmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "16. yüzyılda \"Su Kasidesi\" ve \"Leyla vü Mecnun\" eserleriyle tanınan ünlü Divan şairi kimdir?",
+      "s": [
+        "Fuzuli",
+        "Baki",
+        "Nedim",
+        "Nabi"
+      ],
+      "a": 0,
+      "e": "Azeri sahasının büyük şairi Fuzuli, ıstırap ve ilahi aşk şairi olarak bilinir."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Lale Devri nin zevk ve eğlence hayatını, İstanbul güzelliklerini şarkılarıyla anlatan Divan şairi kimdir?",
+      "s": [
+        "Nedim",
+        "Nefi",
+        "Şeyh Galip",
+        "Ahmet Paşa"
+      ],
+      "a": 0,
+      "e": "Nedim mahallileşme akımının ve şarkı nazım biçiminin en büyük ustasıdır."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Âşık tarzı halk edebiyatında 11 li hece ölçüsüyle ve 3–5 dörtlükle söylenen en yaygın nazım biçimi hangisidir?",
+      "s": [
+        "Koşma",
+        "Semai",
+        "Varsağı",
+        "Destan"
+      ],
+      "a": 0,
+      "e": "Koşma, konularına göre güzelleme, koçaklama, taşlama ve ağıt türlerine ayrılır."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Anonim halk edebiyatında 7 li hece ölçüsüyle ve aaxa kafiye düzeniyle söylenen tek dörtlüklük nazım biçimi hangisidir?",
+      "s": [
+        "Mani",
+        "Türkü",
+        "Koşma",
+        "İlahi"
+      ],
+      "a": 0,
+      "e": "Manilerde ilk iki dize doldurma, asıl duygu ise son iki dizede verilir."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "13. yüzyılda sade Türkçesi ve ilahileriyle tasavvuf halk edebiyatının öncüsü olan şair kimdir?",
+      "s": [
+        "Yunus Emre",
+        "Karacaoğlan",
+        "Dadaloğlu",
+        "Köroğlu"
+      ],
+      "a": 0,
+      "e": "Yunus Emre \"Risaletü n-Nushiyye\" ve \"Divan\" eserleriyle insan sevgisini işlemiştir."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "17. yüzyılda doğa ve sevgi temalı güzellemeleriyle tanınan, hiç aruz kullanmamış âşık kimdir?",
+      "s": [
+        "Karacaoğlan",
+        "Âşık Ömer",
+        "Gevheri",
+        "Erzurumlu Emrah"
+      ],
+      "a": 0,
+      "e": "Torosların gezgin şairi Karacaoğlan sade dili ve 8 li/11 li hece şiirleriyle ünlüdür."
+    }
+  ],
+  "lise-edebiyat-paragraf-ve-anlatim": [
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Bir anlatımda gereksiz sözcüklere yer vermeden az sözle çok anlam ifade etme özelliğine ne ad verilir?",
+      "s": [
+        "Özlülük (Yoğunluk)",
+        "Duruluk",
+        "Akıcılık",
+        "Açıklık"
+      ],
+      "a": 0,
+      "e": "Atasözleri ve özdeyişler özlülük ilkesinin en güzel örnekleridir."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Bir metinde okuyucunun farklı anlamlar çıkarmasına yol açmayacak biçimde tek ve net bir anlam taşımasına ne denir?",
+      "s": [
+        "Açıklık",
+        "Özgünlük",
+        "Doğallık",
+        "Sürükleyicilik"
+      ],
+      "a": 0,
+      "e": "Açıklık ilkesine uyan metinlerde anlam belirsizliği bulunmaz."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Bir yazarın başkalarını taklit etmeden kendine özgü üslup ve bakış açısı geliştirmesine ne ad verilir?",
+      "s": [
+        "Özgünlük",
+        "Duruluk",
+        "Yalınlık",
+        "Tutarlılık"
+      ],
+      "a": 0,
+      "e": "Özgünlük, sanatçının eserine kendi imzasını ve benzersizliğini yansıtmasıdır."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Anlatımda süslü söz sanatlarından ve ağır tamlamalardan uzak, sade bir dil kullanılması hangi ilkedir?",
+      "s": [
+        "Yalınlık (Sadelik)",
+        "Yoğunluk",
+        "Akıcılık",
+        "Ulusallık"
+      ],
+      "a": 0,
+      "e": "Yalın anlatım yapmacıksız ve anlaşılır bir dildir."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Metnin okunurken telaffuzu zor ses tekrarlarından arınmış, pürüzsüz ilerlemesi hangi anlatım özelliğidir?",
+      "s": [
+        "Akıcılık",
+        "Açıklık",
+        "Özgünlük",
+        "Evrensellik"
+      ],
+      "a": 0,
+      "e": "Akıcı metinler dil sürçmesine yol açmadan rahatça okunur."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Bir paragrafta yazarın savunduğu görüşü çürütmek için karşıt görüşe değinip eleştirmesi hangi anlatım biçimidir?",
+      "s": [
+        "Tartışmacı anlatım",
+        "Öyküleyici anlatım",
+        "Betimleyici anlatım",
+        "Açıklayıcı anlatım"
+      ],
+      "a": 0,
+      "e": "Tartışmada genellikle \"oysa, buna karşılık, kanımca\" gibi ifadelerle fikir savunulur."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 2,
+      "q": "Paragrafta soyut bir kavramı okurun zihninde canlandırmak için somut bir varlığa benzetmeye ne denir?",
+      "s": [
+        "Somutlama",
+        "Soyutlama",
+        "Alıntılama",
+        "Karşılaştırma"
+      ],
+      "a": 0,
+      "e": "\"Umut, karanlık gecede yanan bir fenerdir.\" cümlesinde somutlama yapılmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 3,
+      "q": "Bir metinde tüm insanlığı ilgilendiren barış, sevgi ve adalet gibi temaların işlenmesi hangi kavramla ifade edilir?",
+      "s": [
+        "Evrensellik",
+        "Yerellik",
+        "Öznellik",
+        "Duruluk"
+      ],
+      "a": 0,
+      "e": "Çağları ve sınırları aşan eserler evrensellik niteliği taşır."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 3,
+      "q": "Cümlede gereksiz eş anlamlı sözcüklerin kullanılması (örneğin \"gizli sır\") hangi anlatım ilkesini bozar?",
+      "s": [
+        "Duruluk",
+        "Özgünlük",
+        "Evrensellik",
+        "Doğallık"
+      ],
+      "a": 0,
+      "e": "Duruluk cümlede gereksiz hiçbir sözcüğün bulunmamasıdır."
+    },
+    {
+      "o": "LEGACY.LISE.EDEB",
+      "d": 3,
+      "q": "Bir sanat eserinin yazılışından yüzlerce yıl sonra bile okunup beğenilmesi hangi kavramla açıklanır?",
+      "s": [
+        "Kalıcılık",
+        "Güncellik",
+        "Yalınlık",
+        "Açıklık"
+      ],
+      "a": 0,
+      "e": "Zamanın yıpratıcı etkisine direnerek gelecek kuşaklara ulaşan eserler kalıcıdır."
+    }
+  ],
+  "lise-fizik-elektrik": [
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Bir iletkenden birim zamanda geçen elektrik yükü miktarına ne ad verilir ve birimi nedir?",
+      "s": [
+        "Akım şiddeti – Amper (A)",
+        "Potansiyel fark – Volt (V)",
+        "Direnç – Ohm (Ω)",
+        "Güç – Watt (W)"
+      ],
+      "a": 0,
+      "e": "I = q / t formülüyle hesaplanan elektrik akımının SI birimi Amper dir."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Ohm Yasası na göre gerilim (V), akım (I) ve direnç (R) arasındaki bağıntı hangisidir?",
+      "s": [
+        "V = I · R",
+        "I = V · R",
+        "R = V · I",
+        "V = R / I"
+      ],
+      "a": 0,
+      "e": "Sabit sıcaklıkta bir iletkenin uçları arasındaki potansiyel farkın akıma oranı sabittir (R = V / I)."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Seri bağlı 4 Ω ve 6 Ω luk iki direncin eşdeğer direnci kaç Ohm dur?",
+      "s": [
+        "10 Ω",
+        "2,4 Ω",
+        "2 Ω",
+        "24 Ω"
+      ],
+      "a": 0,
+      "e": "Seri bağlı dirençler doğrudan toplanır: R_eş = 4 + 6 = 10 Ω."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Paralel bağlı 6 Ω ve 3 Ω luk iki direncin eşdeğer direnci kaç Ohm dur?",
+      "s": [
+        "2 Ω",
+        "9 Ω",
+        "4,5 Ω",
+        "1,5 Ω"
+      ],
+      "a": 0,
+      "e": "1/R_eş = 1/6 + 1/3 = 3/6 = 1/2 ⇒ R_eş = 2 Ω bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Bir elektrik devresinde akım şiddetini ölçen ampermetre devreye nasıl bağlanır?",
+      "s": [
+        "Seri olarak",
+        "Paralel olarak",
+        "Üretece ters olarak",
+        "Açık anahtara paralel"
+      ],
+      "a": 0,
+      "e": "Ampermetrenin iç direnci çok küçüktür ve akımı ölçmek için devreye seri bağlanır; voltmetre ise paralel bağlanır."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Gerilimi 12 V olan bir pil, 4 Ω luk bir dirence bağlanırsa devreden geçen akım kaç Amper olur?",
+      "s": [
+        "3 A",
+        "48 A",
+        "8 A",
+        "0,33 A"
+      ],
+      "a": 0,
+      "e": "I = V / R = 12 / 4 = 3 A bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Bir iletken telin boyu 2 katına çıkarılır, kesit alanı sabit tutulursa elektrik direnci nasıl değişir?",
+      "s": [
+        "2 katına çıkar",
+        "Yarıya iner",
+        "4 katına çıkar",
+        "Değişmez"
+      ],
+      "a": 0,
+      "e": "R = ρ · (L / A) bağıntısına göre direnç boy ile doğru, kesit alanıyla ters orantılıdır."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Uçları arasındaki gerilim 20 V, üzerinden geçen akım 2 A olan bir lambanın elektriksel gücü kaç Watt tır?",
+      "s": [
+        "40 W",
+        "10 W",
+        "22 W",
+        "80 W"
+      ],
+      "a": 0,
+      "e": "Elektriksel güç P = V · I = 20 · 2 = 40 W bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Pozitif (+) ve negatif (−) iki elektrik yükü birbirine yaklaştırıldığında aralarında nasıl bir kuvvet oluşur?",
+      "s": [
+        "Çekme kuvveti",
+        "İtme kuvveti",
+        "Kuvvet oluşmaz",
+        "Yalnızca manyetik kuvvet"
+      ],
+      "a": 0,
+      "e": "Zıt işaretli yükler birbirini çeker, aynı işaretli yükler birbirini iter."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Bir dirençten 3 A akım 10 saniye boyunca geçerse iletkenden geçen toplam elektrik yükü kaç Coulomb dur?",
+      "s": [
+        "30 C",
+        "3,3 C",
+        "13 C",
+        "0,3 C"
+      ],
+      "a": 0,
+      "e": "q = I · t = 3 · 10 = 30 C bulunur."
+    }
+  ],
+  "lise-fizik-elektrik-ve-manyetizma": [
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "İki noktasal yük arasındaki elektrostatik kuvvetin uzaklığın karesiyle ters orantılı olduğunu ifade eden yasa hangisidir?",
+      "s": [
+        "Coulomb Yasası",
+        "Faraday Yasası",
+        "Lenz Yasası",
+        "Hooke Yasası"
+      ],
+      "a": 0,
+      "e": "Coulomb Yasası: F = k · |q₁ · q₂| / d² şeklindedir."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Birim pozitif deneme yüküne (+1 C) etki eden elektrostatik kuvvete ne ad verilir?",
+      "s": [
+        "Elektrik alan (E)",
+        "Elektriksel iş",
+        "Manyetik akı",
+        "Özindüksiyon"
+      ],
+      "a": 0,
+      "e": "Elektrik alan şiddeti E = F / q = k · q / d² olup birimi N/C veya V/m dir."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Düzgün bir paralel levha kondansatörün (sığacın) sığası C hangi bağıntıyla verilir?",
+      "s": [
+        "C = ε · A / d",
+        "C = q · V",
+        "C = I · R",
+        "C = B · v · l"
+      ],
+      "a": 0,
+      "e": "Sığa levhalar arası dielektrik katsayısı (ε) ve alan (A) ile doğru, uzaklık (d) ile ters orantılıdır."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Üzerinden akım geçen sonsuz uzunluktaki düz telin çevresinde oluşan manyetik alanın yönü hangi kural ile bulunur?",
+      "s": [
+        "Sağ el kuralı",
+        "Sol el kuralı",
+        "Snell yasası",
+        "Pascal prensibi"
+      ],
+      "a": 0,
+      "e": "Başparmak akım yönünü gösterirken kıvrılan dört parmak dairesel manyetik alan yönünü verir."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Manyetik alan şiddeti B içine dik giren q yüklü ve v hızlı parçacığa etki eden manyetik kuvvetin büyüklüğü nedir?",
+      "s": [
+        "F = q · v · B",
+        "F = q · E",
+        "F = B · I · L",
+        "F = m · g"
+      ],
+      "a": 0,
+      "e": "Hız vektörü manyetik alana dik ise Lorentz manyetik kuvveti F = qvB dir."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Kapalı bir iletken çerçeveden geçen manyetik akının zamanla değişmesi sonucunda çerçevede ne oluşur?",
+      "s": [
+        "İndüksiyon akımı (emk)",
+        "Sadece statik yük",
+        "Isı yalıtımı",
+        "Kütle artışı"
+      ],
+      "a": 0,
+      "e": "Faraday İndüksiyon Yasası na göre ε = −ΔΦ / Δt şeklinde indüksiyon elektromotor kuvveti oluşur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "İndüksiyon akımının yönünün, kendisini oluşturan manyetik akı değişimine karşı koyacak yönde olduğunu belirten yasa hangisidir?",
+      "s": [
+        "Lenz Yasası",
+        "Ohm Yasası",
+        "Gauss Yasası",
+        "Ampere Yasası"
+      ],
+      "a": 0,
+      "e": "Lenz Yasası enerji korunumunun elektromanyetizmadaki yansımasıdır."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Alternatif akım (AC) gerilimini yükseltmek veya alçaltmak için kullanılan elektromanyetik araç hangisidir?",
+      "s": [
+        "Transformatör",
+        "Diyot",
+        "Reosta",
+        "Ampermetre"
+      ],
+      "a": 0,
+      "e": "Transformatörler karşılıklı indüksiyon prensibiyle yalnızca alternatif akımda çalışır."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "İdeal bir transformatörde primer sarım sayısı 200, sekonder sarım sayısı 600 ve giriş gerilimi 40 V ise çıkış gerilimi kaç V tur?",
+      "s": [
+        "120 V",
+        "40 V",
+        "13,3 V",
+        "240 V"
+      ],
+      "a": 0,
+      "e": "Vp / Vs = Np / Ns ⇒ 40 / Vs = 200 / 600 ⇒ Vs = 120 V bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Bir kondansatörde depolanan elektriksel enerji hangi formülle hesaplanır?",
+      "s": [
+        "E = (1/2) · C · V²",
+        "E = C · V",
+        "E = m · c²",
+        "E = V / C"
+      ],
+      "a": 0,
+      "e": "Sığaçta depolanan enerji E = (1/2)CV² = (1/2)qV bağıntısıyla bulunur."
+    }
+  ],
+  "lise-fizik-is-guc-enerji": [
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 1,
+      "q": "Fizikte bir kuvvetin iş yapabilmesi için temel koşul nedir?",
+      "s": [
+        "Cismin kuvvet doğrultusunda yer değiştirmesi",
+        "Cismin ağır olması",
+        "Cismin sabit durması",
+        "Zamanın kısa olması"
+      ],
+      "a": 0,
+      "e": "İş W = F · Δx tir; yer değiştirme yoksa veya kuvvet harekete dikse iş yapılmaz."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "20 N luk yatay kuvvetle yatay yolda 5 m çekilen bir cisme uygulanan iş kaç Joule dür?",
+      "s": [
+        "100 J",
+        "4 J",
+        "25 J",
+        "15 J"
+      ],
+      "a": 0,
+      "e": "W = F · Δx = 20 · 5 = 100 J bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Birim zamanda yapılan işe ne ad verilir ve SI birimi nedir?",
+      "s": [
+        "Güç – Watt (W)",
+        "Enerji – Joule (J)",
+        "İvme – m/s²",
+        "İtme – N·s"
+      ],
+      "a": 0,
+      "e": "Güç P = W / t olup birimi Joule/saniye yani Watt (W) tır."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Kütlesi 4 kg ve hızı 5 m/s olan bir cismin kinetik enerjisi kaç Joule dür?",
+      "s": [
+        "50 J",
+        "20 J",
+        "100 J",
+        "10 J"
+      ],
+      "a": 0,
+      "e": "Ek = (1/2)mv² = (1/2) · 4 · 25 = 50 J bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Kütlesi 3 kg olan bir cisim yerden 10 m yüksekte tutuluyorsa yer çekimi potansiyel enerjisi kaç Joule dür? (g = 10 m/s²)",
+      "s": [
+        "300 J",
+        "30 J",
+        "150 J",
+        "600 J"
+      ],
+      "a": 0,
+      "e": "Ep = m · g · h = 3 · 10 · 10 = 300 J olur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Sürtünmesiz bir ortamda serbest bırakılan cismin düşüşü sırasında mekanik enerjisi nasıl değişir?",
+      "s": [
+        "Korunur (sabit kalır)",
+        "Sürekli artar",
+        "Sürekli azalır",
+        "Sıfır olur"
+      ],
+      "a": 0,
+      "e": "Sürtünme yoksa potansiyel enerji kinetik enerjiye dönüşür, toplam mekanik enerji sabit kalır."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Yay sabiti k = 200 N/m olan bir yay 0,2 m sıkıştırılırsa yayda depolanan esneklik potansiyel enerjisi kaç Joule olur?",
+      "s": [
+        "4 J",
+        "40 J",
+        "8 J",
+        "20 J"
+      ],
+      "a": 0,
+      "e": "Eyay = (1/2)kx² = (1/2) · 200 · 0,04 = 4 J bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "400 J enerji harcayarak 320 J yararlı iş üreten bir makinenin verimi yüzde kaçtır?",
+      "s": [
+        "%80",
+        "%75",
+        "%85",
+        "%20"
+      ],
+      "a": 0,
+      "e": "Verim = (Yararlı iş / Harcanan enerji) × 100 = (320 / 400) × 100 = %80 dir."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Bir vinç 600 J lük işi 12 saniyede yapıyorsa vincin gücü kaç Watt tır?",
+      "s": [
+        "50 W",
+        "7200 W",
+        "60 W",
+        "40 W"
+      ],
+      "a": 0,
+      "e": "P = W / t = 600 / 12 = 50 W bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Aşağıdaki enerji kaynaklarından hangisi yenilenebilir enerji kaynağıdır?",
+      "s": [
+        "Güneş ve rüzgâr enerjisi",
+        "Kömür",
+        "Petrol",
+        "Doğal gaz"
+      ],
+      "a": 0,
+      "e": "Güneş, rüzgâr, hidroelektrik ve jeotermal yenilenebilir; fosil yakıtlar yenilenemez kaynaklardır."
+    }
+  ],
+  "lise-fizik-kuvvet-ve-hareket": [
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 1,
+      "q": "Konum vektöründeki birim zamandaki değişime (yer değiştirme / zaman) ne ad verilir?",
+      "s": [
+        "Hız",
+        "Sürat",
+        "İvme",
+        "Yol"
+      ],
+      "a": 0,
+      "e": "Hız vektörel (Δx / Δt), sürat ise skaler (alınan yol / zaman) büyüklüktür."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Newton un II. Hareket Yasası (Dinamiğin Temel Prensibi) hangi denklemle ifade edilir?",
+      "s": [
+        "F_net = m · a",
+        "F = k · x",
+        "P = F / S",
+        "W = F · x"
+      ],
+      "a": 0,
+      "e": "Bir cisme etki eden net kuvvet, kütle ile ivmenin çarpımına eşittir."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Sürtünmesiz yatay düzlemde duran 5 kg kütleli cisme 20 N net kuvvet uygulanırsa ivmesi kaç m/s² olur?",
+      "s": [
+        "4 m/s²",
+        "100 m/s²",
+        "0,25 m/s²",
+        "15 m/s²"
+      ],
+      "a": 0,
+      "e": "a = F_net / m = 20 / 5 = 4 m/s² bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Cisimlerin mevcut hareket durumlarını (durma veya sabit hızlı gitme) koruma eğilimine ne ad verilir?",
+      "s": [
+        "Eylemsizlik",
+        "İvme",
+        "Momentum",
+        "Tork"
+      ],
+      "a": 0,
+      "e": "Newton un I. Yasası eylemsizlik prensibidir; net kuvvet sıfırsa hız değişmez."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Newton un III. Yasasına göre etki ve tepki kuvvetleri için aşağıdakilerden hangisi doğrudur?",
+      "s": [
+        "Eşit büyüklükte, zıt yönlü ve farklı cisimlere etki ederler",
+        "Aynı cisme etki ederler",
+        "Aynı yönlüdürler",
+        "Büyüklükleri farklıdır"
+      ],
+      "a": 0,
+      "e": "Etki-tepki çiftleri farklı cisimler üzerine etki ettiği için birbirini dengelemez."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Durgun hâlden 3 m/s² sabit ivmeyle hızlanan bir aracın 4 saniye sonraki hızı kaç m/s olur?",
+      "s": [
+        "12 m/s",
+        "7 m/s",
+        "24 m/s",
+        "6 m/s"
+      ],
+      "a": 0,
+      "e": "v = v₀ + a·t = 0 + 3 · 4 = 12 m/s bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Hava direncinin önemsenmediği ortamda serbest bırakılan bir cisim 3 saniyede kaç metre düşer? (g = 10 m/s²)",
+      "s": [
+        "45 m",
+        "30 m",
+        "90 m",
+        "15 m"
+      ],
+      "a": 0,
+      "e": "h = (1/2)gt² = (1/2) · 10 · 9 = 45 m bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Hız – zaman grafiğinin altında kalan alan hangi fiziksel büyüklüğü verir?",
+      "s": [
+        "Yer değiştirmeyi",
+        "İvmeyi",
+        "Kuvveti",
+        "Kütleyi"
+      ],
+      "a": 0,
+      "e": "v–t grafiğinde eğim ivmeyi, grafiğin altındaki alan ise yer değiştirmeyi verir."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Kütlesi 2 kg olan cisme etki eden yatay sürtünme kuvveti, sürtünme katsayısı k = 0,4 ise kaç Newton dur? (g = 10 m/s²)",
+      "s": [
+        "8 N",
+        "20 N",
+        "4 N",
+        "2 N"
+      ],
+      "a": 0,
+      "e": "Fs = k · N = 0,4 · (2 · 10) = 8 N bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Bir cismin kütlesi ile hızının çarpımına (p = m · v) ne ad verilir?",
+      "s": [
+        "Çizgisel momentum",
+        "Kinetik enerji",
+        "Tork",
+        "Basınç"
+      ],
+      "a": 0,
+      "e": "Dış kuvvetin sıfır olduğu sistemlerde toplam çizgisel momentum daima korunur."
+    }
+  ],
+  "lise-fizik-optik-ve-dalgalar": [
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Bir dalganın ardışık iki tepesi arasındaki uzaklığa ne ad verilir?",
+      "s": [
+        "Dalga boyu (λ)",
+        "Genlik",
+        "Periyot",
+        "Frekans"
+      ],
+      "a": 0,
+      "e": "Dalga boyu λ ile gösterilir ve dalganın bir periyotta aldığı yoldur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Bir kaynağın 1 saniyede ürettiği dalga sayısına ne denir ve birimi nedir?",
+      "s": [
+        "Frekans – Hertz (Hz)",
+        "Periyot – Saniye (s)",
+        "Genlik – Metre (m)",
+        "Hız – m/s"
+      ],
+      "a": 0,
+      "e": "Frekans (f) ile periyot (T) çarpımı daima 1 dir (f · T = 1)."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Dalga boyu 4 m ve frekansı 5 Hz olan bir dalganın yayılma hızı kaç m/s dir?",
+      "s": [
+        "20 m/s",
+        "0,8 m/s",
+        "9 m/s",
+        "1,25 m/s"
+      ],
+      "a": 0,
+      "e": "v = λ · f = 4 · 5 = 20 m/s bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Yayılabilmesi için maddesel ortama ihtiyaç duymayan (boşlukta da yayılabilen) dalga türü hangisidir?",
+      "s": [
+        "Elektromanyetik dalgalar (ışık, radyo vb.)",
+        "Ses dalgaları",
+        "Su dalgaları",
+        "Yay dalgaları"
+      ],
+      "a": 0,
+      "e": "Ses, su ve deprem dalgaları mekanik dalgadır; ışık ise boşlukta c hızıyla yayılır."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Düzlem aynaya normalle 35° açı yaparak gelen bir ışık ışını aynadan normalle kaç derece açı yaparak yansır?",
+      "s": [
+        "35°",
+        "55°",
+        "70°",
+        "90°"
+      ],
+      "a": 0,
+      "e": "Yansıma kanununa göre gelme açısı daima yansıma açısına eşittir: 35°."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Işığın kırıcılık indisi farklı saydam bir ortamdan diğerine geçerken doğrultu değiştirmesine ne denir?",
+      "s": [
+        "Kırılma",
+        "Yansıma",
+        "Kırınım",
+        "Girişim"
+      ],
+      "a": 0,
+      "e": "Işık az yoğun ortamdan çok yoğun ortama geçerken normale yaklaşarak kırılır."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Odak uzaklığı f olan bir çukur aynada merkezdeki (2f) cismin görüntüsü nerede ve nasıl oluşur?",
+      "s": [
+        "Merkezde, gerçek, ters ve cisimle aynı boyda",
+        "Odakta ve noktasal",
+        "Ayna arkasında ve düz",
+        "Sonsuzda"
+      ],
+      "a": 0,
+      "e": "Çukur aynada 2f deki cismin görüntüsü yine 2f de, ters ve eşit boyda oluşur."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Miyop (uzağı net görememe) göz kusuru hangi tür mercekle düzeltilir?",
+      "s": [
+        "Kalın kenarlı (ıraksak) mercek",
+        "İnce kenarlı (yakınsak) mercek",
+        "Düzlem ayna",
+        "Prizma"
+      ],
+      "a": 0,
+      "e": "Miyopta görüntü retinanın önüne düşer; kalın kenarlı mercek ışınları açarak retinaya düşürür."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 2,
+      "q": "Beyaz ışığın cam prizmadan geçerek renklerine ayrılmasında en az ve en çok kırılan renkler sırasıyla hangileridir?",
+      "s": [
+        "Kırmızı en az, mor en çok",
+        "Mor en az, kırmızı en çok",
+        "Sarı en az, yeşil en çok",
+        "Tüm renkler eşit kırılır"
+      ],
+      "a": 0,
+      "e": "Dalga boyu en büyük olan kırmızı en az, dalga boyu en küçük olan mor en çok kırılır."
+    },
+    {
+      "o": "LEGACY.LISE.FIZ",
+      "d": 3,
+      "q": "Ses dalgasının şiddeti (gürlüğü) dalganın hangi özelliğine bağlıdır?",
+      "s": [
+        "Genliğine",
+        "Frekansına",
+        "Dalga boyuna",
+        "Hızına"
+      ],
+      "a": 0,
+      "e": "Sesin yüksekliği (incelik-kalınlık) frekansa, şiddeti ise genliğine bağlıdır."
+    }
+  ],
+  "lise-kimya-atom-ve-periyodik-sistem": [
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 1,
+      "q": "Atomun çekirdeğinde bulunan ve atom numarasını belirleyen pozitif yüklü tanecik hangisidir?",
+      "s": [
+        "Proton",
+        "Elektron",
+        "Nötron",
+        "Foton"
+      ],
+      "a": 0,
+      "e": "Proton sayısı atomun kimliğini belirler ve atom numarasına eşittir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Bir atomun kütle numarası hangi iki taneciğin sayılarının toplamına eşittir?",
+      "s": [
+        "Proton + Nötron",
+        "Proton + Elektron",
+        "Nötron + Elektron",
+        "Sadece proton"
+      ],
+      "a": 0,
+      "e": "Kütle numarası (nükleon sayısı) = Proton sayısı + Nötron sayısıdır."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Proton sayıları aynı, nötron sayıları farklı olan atomlara ne ad verilir?",
+      "s": [
+        "İzotop atomlar",
+        "İzoton atomlar",
+        "İzobar atomlar",
+        "İzoelektronik"
+      ],
+      "a": 0,
+      "e": "İzotop atomların kimyasal özellikleri (nötr hâlde) aynı, fiziksel özellikleri farklıdır."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Elektronların çekirdek çevresinde belirli enerji düzeylerinde (yörüngelerde) bulunduğunu öne süren atom modeli hangisidir?",
+      "s": [
+        "Bohr Atom Modeli",
+        "Dalton Atom Modeli",
+        "Thomson Üzümlü Kek Modeli",
+        "Democritus Modeli"
+      ],
+      "a": 0,
+      "e": "Bohr hidrojen spektrumunu açıklamak için katmanlı (yörüngeli) atom modelini geliştirmiştir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Atom numarası 12 olan Magnezyum (Mg) elementi periyodik sistemde hangi periyot ve gruptadır?",
+      "s": [
+        "3. periyot 2A grubu",
+        "2. periyot 3A grubu",
+        "3. periyot 6A grubu",
+        "4. periyot 2A grubu"
+      ],
+      "a": 0,
+      "e": "Katman dizilimi 2-8-2 olduğundan 3 katman (3. periyot) ve 2 değerlik elektronu (2A) vardır."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Periyodik tabloda aynı periyotta soldan sağa gidildikçe atom yarıçapı genellikle nasıl değişir?",
+      "s": [
+        "Azalır",
+        "Artar",
+        "Değişmez",
+        "İki katına çıkar"
+      ],
+      "a": 0,
+      "e": "Katman sayısı sabit kalırken çekirdek yükü arttığından elektronlar daha güçlü çekilir ve çap küçülür."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Periyodik sistemde elektronegatifliği en yüksek olan element hangisidir?",
+      "s": [
+        "Flor (F)",
+        "Helyum (He)",
+        "Sezyum (Cs)",
+        "Oksijen (O)"
+      ],
+      "a": 0,
+      "e": "7A grubunun en üstündeki Flor (F) bağ elektronlarını çekme gücü en yüksek elementtir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "Gaz hâlindeki nötr bir atomdan 1 elektron koparmak için gereken minimum enerjiye ne ad verilir?",
+      "s": [
+        "Birinci iyonlaşma enerjisi",
+        "Elektron ilgisi",
+        "Elektronegatiflik",
+        "Bağ enerjisi"
+      ],
+      "a": 0,
+      "e": "İyonlaşma enerjisi aynı periyotta genellikle soldan sağa artar, aynı grupta yukarıdan aşağı azalır."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "1A grubu elementlerine (hidrojen hariç) ne ad verilir?",
+      "s": [
+        "Alkali metaller",
+        "Toprak alkali metaller",
+        "Halojenler",
+        "Soygazlar"
+      ],
+      "a": 0,
+      "e": "Lityum, Sodyum ve Potasyum gibi 1A metalleri çok aktif alkali metallerdir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "Elektron dizilimi 1s² 2s² 2p⁶ 3s¹ olan elementin atom numarası kaçtır?",
+      "s": [
+        "11",
+        "10",
+        "12",
+        "9"
+      ],
+      "a": 0,
+      "e": "Üsler toplamı 2 + 2 + 6 + 1 = 11 (Sodyum, Na) bulunur."
+    }
+  ],
+  "lise-kimya-gazlar-ve-cozeltiler": [
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "İdeal gaz denklemi aşağıdakilerden hangisidir?",
+      "s": [
+        "P · V = n · R · T",
+        "P · T = n · R · V",
+        "V = n · R / P",
+        "P / V = n · T"
+      ],
+      "a": 0,
+      "e": "İdeal gazlarda basınç (P), hacim (V), mol (n), gaz sabiti (R) ve Kelvin sıcaklığı (T) arasında PV = nRT geçerlidir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Sabit sıcaklık ve mol sayısında bir gazın basıncı ile hacminin ters orantılı olduğunu ifade eden yasa hangisidir?",
+      "s": [
+        "Boyle – Mariotte Yasası",
+        "Charles Yasası",
+        "Avogadro Yasası",
+        "Dalton Yasası"
+      ],
+      "a": 0,
+      "e": "P₁V₁ = P₂V₂ (sabit n ve T) Boyle Yasası dır."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Normal koşullarda (0 °C ve 1 atm) 1 mol ideal gaz kaç litre hacim kaplar?",
+      "s": [
+        "22,4 L",
+        "24,5 L",
+        "11,2 L",
+        "1 L"
+      ],
+      "a": 0,
+      "e": "NK da (273 K, 1 atm) tüm ideal gazların 1 molü 22,4 L hacim kaplar."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "27 °C sıcaklık Kelvin ölçeğinde kaç K dir?",
+      "s": [
+        "300 K",
+        "273 K",
+        "246 K",
+        "327 K"
+      ],
+      "a": 0,
+      "e": "T(K) = t(°C) + 273 = 27 + 273 = 300 K bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "1 litre çözeltide çözünmüş maddenin mol sayısına ne ad verilir?",
+      "s": [
+        "Molarite (M)",
+        "Molalite (m)",
+        "Kütlece yüzde",
+        "Mol kesri"
+      ],
+      "a": 0,
+      "e": "Molar derişim M = n / V (mol/L) formülüyle hesaplanır."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "0,5 mol NaCl tuzu suda çözülerek 250 mL çözelti hazırlanıyor. Çözeltinin molaritesi kaç M dir?",
+      "s": [
+        "2 M",
+        "0,5 M",
+        "1 M",
+        "4 M"
+      ],
+      "a": 0,
+      "e": "V = 0,25 L olduğundan M = 0,5 / 0,25 = 2 M bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "Saf suya uçucu olmayan bir katı (tuz veya şeker) eklenirse suyun kaynama ve donma noktaları nasıl değişir?",
+      "s": [
+        "Kaynama noktası yükselir, donma noktası düşer",
+        "İkisi de yükselir",
+        "İkisi de düşer",
+        "Değişmez"
+      ],
+      "a": 0,
+      "e": "Koligatif özellikler gereği çözünen tanecikler kaynamayı geciktirir, donmayı zorlaştırır."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "Gazların difüzyon hızlarının mol kütlelerinin kareköküyle ters orantılı olduğunu belirten yasa hangisidir?",
+      "s": [
+        "Graham Difüzyon Yasası",
+        "Henry Yasası",
+        "Hess Yasası",
+        "Raoult Yasası"
+      ],
+      "a": 0,
+      "e": "v₁ / v₂ = √(M₂ / M₁) olduğundan hafif gazlar daha hızlı yayılır."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "Sabit sıcaklıkta 2 M 300 mL çözeltiye 300 mL saf su eklenirse yeni derişim kaç M olur?",
+      "s": [
+        "1 M",
+        "4 M",
+        "0,5 M",
+        "1,5 M"
+      ],
+      "a": 0,
+      "e": "Seyreltmede M₁V₁ = M₂V₂ ⇒ 2 · 300 = M₂ · 600 ⇒ M₂ = 1 M bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Bir gaz karışımının toplam basıncının, bileşen gazların kısmi basınçları toplamına eşit olması hangi yasadır?",
+      "s": [
+        "Dalton Kısmi Basınçlar Yasası",
+        "Boyle Yasası",
+        "Gay-Lussac Yasası",
+        "Avogadro Yasası"
+      ],
+      "a": 0,
+      "e": "P_toplam = P₁ + P₂ + ... ilişkisi Dalton tarafından ortaya konmuştur."
+    }
+  ],
+  "lise-kimya-kimyasal-hesaplamalar": [
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "1 mol maddede bulunan Avogadro sayısı (N_A) yaklaşık kaçtır?",
+      "s": [
+        "6,02 × 10²³",
+        "6,02 × 10²²",
+        "3,01 × 10²³",
+        "1,6 × 10⁻¹⁹"
+      ],
+      "a": 0,
+      "e": "1 mol herhangi bir tanecik topluluğu 6,02 × 10²³ tane tanecik içerir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Mol kütlesi 18 g/mol olan H₂O (su) bileşiğinin 36 gramı kaç moldür?",
+      "s": [
+        "2 mol",
+        "0,5 mol",
+        "1 mol",
+        "3 mol"
+      ],
+      "a": 0,
+      "e": "n = m / M_A = 36 / 18 = 2 mol bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "CO₂ bileşiğinin 1 molünde toplam kaç mol atom vardır?",
+      "s": [
+        "3 mol",
+        "2 mol",
+        "1 mol",
+        "4 mol"
+      ],
+      "a": 0,
+      "e": "1 mol CO₂ içinde 1 mol C ve 2 mol O olmak üzere toplam 3 mol atom bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Kimyasal tepkimelerde toplam kütlenin korunduğunu keşfeden bilim insanı kimdir?",
+      "s": [
+        "Antoine Lavoisier",
+        "John Dalton",
+        "Joseph Proust",
+        "Dmitri Mendeleev"
+      ],
+      "a": 0,
+      "e": "Lavoisier kapalı kapta yaptığı deneylerle Kütlenin Korunumu Kanunu nu bulmuştur."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "N₂ + 3H₂ → 2NH₃ tepkimesinde 2 mol N₂ yeterince H₂ ile tam verimle tepkimeye girerse kaç mol NH₃ oluşur?",
+      "s": [
+        "4 mol",
+        "2 mol",
+        "6 mol",
+        "3 mol"
+      ],
+      "a": 0,
+      "e": "Stokiyometrik oran 1 : 2 olduğundan 2 mol N₂ den 4 mol NH₃ elde edilir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "CH₄ + 2O₂ → CO₂ + 2H₂O tepkimesi hangi tepkime türüne örnektir?",
+      "s": [
+        "Yanma tepkimesi",
+        "Analiz tepkimesi",
+        "Asit-baz tepkimesi",
+        "Çözünme-çökelme"
+      ],
+      "a": 0,
+      "e": "Maddelerin O₂ gazı ile hızlı veya yavaş etkileşimi yanma tepkimesidir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Asit ile bazın tepkimeye girerek tuz ve su oluşturduğu tepkimelere ne ad verilir?",
+      "s": [
+        "Nötralleşme tepkimesi",
+        "Yanma tepkimesi",
+        "Sentez tepkimesi",
+        "Analiz tepkimesi"
+      ],
+      "a": 0,
+      "e": "HCl + NaOH → NaCl + H₂O klasik bir nötralleşme tepkimesidir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "0,5 mol O₂ gazı normal koşullarda kaç litre hacim kaplar?",
+      "s": [
+        "11,2 L",
+        "22,4 L",
+        "44,8 L",
+        "5,6 L"
+      ],
+      "a": 0,
+      "e": "V = n · 22,4 = 0,5 · 22,4 = 11,2 L bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "Tam verimli bir tepkimede ilk önce tamamen tükenen ve ürün miktarını belirleyen maddeye ne ad verilir?",
+      "s": [
+        "Sınırlayıcı bileşen",
+        "Katalizör",
+        "Çözücü",
+        "İndikatör"
+      ],
+      "a": 0,
+      "e": "Sınırlayıcı bileşen bittiğinde tepkime durur; oluşacak ürün miktarı ona göre hesaplanır."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "C = 12, H = 1 g/mol olduğuna göre 0,25 mol CH₄ gazı kaç gramdır?",
+      "s": [
+        "4 g",
+        "16 g",
+        "8 g",
+        "2 g"
+      ],
+      "a": 0,
+      "e": "M_A(CH₄) = 12 + 4 = 16 g/mol; m = 0,25 · 16 = 4 g bulunur."
+    }
+  ],
+  "lise-kimya-organik-kimya": [
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Karbon (C) atomu organik bileşiklerde genellikle kaç tane kovalent bağ yapar?",
+      "s": [
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "a": 0,
+      "e": "Karbonun 4 değerlik elektronu vardır ve oktetini tamamlamak için 4 bağ yapar."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Yalnızca karbon ve hidrojen atomlarından oluşan organik bileşiklere ne ad verilir?",
+      "s": [
+        "Hidrokarbonlar",
+        "Alkoller",
+        "Karboksilik asitler",
+        "Esterler"
+      ],
+      "a": 0,
+      "e": "Alkan, alken, alkin ve aromatik bileşikler hidrokarbon sınıflarıdır."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Doymuş hidrokarbon olan düz zincirli alkanların genel formülü hangisidir?",
+      "s": [
+        "CₙH₂ₙ₊₂",
+        "CₙH₂ₙ",
+        "CₙH₂ₙ₋₂",
+        "CₙHₙ"
+      ],
+      "a": 0,
+      "e": "Tüm karbon-karbon bağları tekli (sigma) olan alkanlar CₙH₂ₙ₊₂ formülüne uyar."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Yapısında en az bir tane karbon-karbon ikili bağı (C=C) içeren hidrokarbon sınıfı hangisidir?",
+      "s": [
+        "Alkenler",
+        "Alkanlar",
+        "Alkinler",
+        "Sikloalkanlar"
+      ],
+      "a": 0,
+      "e": "Alkenler doymamış hidrokarbonlardır ve genel formülleri CₙH₂ₙ dir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Yapısında karbon-karbon üçlü bağı (C≡C) bulunduran en basit alkin (C₂H₂) hangisidir?",
+      "s": [
+        "Etin (Asetilen)",
+        "Eten (Etilen)",
+        "Metan",
+        "Propan"
+      ],
+      "a": 0,
+      "e": "C₂H₂ bileşiği IUPAC adıyla etin, yaygın adıyla asetilendir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Kapalı formülleri aynı, açık (yapı) formülleri farklı olan bileşiklere ne ad verilir?",
+      "s": [
+        "İzomer",
+        "İzotop",
+        "Allotrop",
+        "Polimer"
+      ],
+      "a": 0,
+      "e": "Örneğin bütan ve izobütan (2-metilpropan) aynı C₄H₁₀ formülüne sahip yapı izomerleridir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "Metan (CH₄) molekülünde karbon atomunun yaptığı hibritleşme türü hangisidir?",
+      "s": [
+        "sp³",
+        "sp²",
+        "sp",
+        "sp³d"
+      ],
+      "a": 0,
+      "e": "4 sigma bağı yapan karbon atomu sp³ hibritleşmesi yapar ve düzgün dörtyüzlü geometriye sahiptir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "C₆H₆ kapalı formülüne sahip, halkalı ve konjuge çift bağlı temel aromatik bileşik hangisidir?",
+      "s": [
+        "Benzen",
+        "Siklohekzan",
+        "Toluen",
+        "Fenol"
+      ],
+      "a": 0,
+      "e": "Benzen (C₆H₆) aromatik hidrokarbonların (arenlerin) en temel üyesidir."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 2,
+      "q": "Bir hidrokarbona −OH (hidroksil) grubunun doymuş karbon atomuna bağlanmasıyla oluşan bileşik sınıfı hangisidir?",
+      "s": [
+        "Alkoller",
+        "Aldehitler",
+        "Ketonlar",
+        "Eterler"
+      ],
+      "a": 0,
+      "e": "R−OH yapısındaki etanol (C₂H₅OH) gibi bileşikler alkoldür."
+    },
+    {
+      "o": "LEGACY.LISE.KIM",
+      "d": 3,
+      "q": "Karboksil grubu (−COOH) içeren organik bileşik sınıfı hangisidir?",
+      "s": [
+        "Karboksilik asitler",
+        "Alkoller",
+        "Alkinler",
+        "Aminler"
+      ],
+      "a": 0,
+      "e": "Formik asit (HCOOH) ve asetik asit (CH₃COOH) karboksilik asit örnekleridir."
+    }
+  ],
+  "lise-matematik-bolunebilme-ebob-ekok": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "5 basamaklı 24a16 sayısı 3 ile tam bölünebiliyorsa a nın alabileceği en büyük rakam kaçtır?",
+      "s": [
+        "8",
+        "9",
+        "5",
+        "7"
+      ],
+      "a": 0,
+      "e": "Rakamlar toplamı 13 + a; 3 ün katı için a ∈ {2, 5, 8} olup en büyüğü 8 dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Bir sayı hem 4 hem de 9 ile tam bölünebiliyorsa hangi sayıya kesinlikle tam bölünür?",
+      "s": [
+        "36",
+        "13",
+        "72",
+        "180"
+      ],
+      "a": 0,
+      "e": "4 ve 9 aralarında asal olduğundan çarpımları olan 36 ya tam bölünür."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "723415 sayısının 5 ile bölümünden kalan kaçtır?",
+      "s": [
+        "0",
+        "5",
+        "1",
+        "3"
+      ],
+      "a": 0,
+      "e": "Birler basamağı 5 olduğundan 5 ile tam bölünür ve kalan 0 dır."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "48 ve 64 sayılarının EBOB u kaçtır?",
+      "s": [
+        "16",
+        "8",
+        "32",
+        "12"
+      ],
+      "a": 0,
+      "e": "48 = 16·3 ve 64 = 16·4 olduğundan EBOB(48, 64) = 16 dır."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "EKOK(18, 24) değeri kaçtır?",
+      "s": [
+        "72",
+        "48",
+        "36",
+        "144"
+      ],
+      "a": 0,
+      "e": "18 = 2·3² ve 24 = 2³·3 olduğundan EKOK = 2³·3² = 72 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Ardışık iki pozitif tam sayının (örneğin n ve n + 1) EBOB u her zaman kaçtır?",
+      "s": [
+        "1",
+        "2",
+        "n",
+        "0"
+      ],
+      "a": 0,
+      "e": "Ardışık tam sayılar daima aralarında asaldır, bu yüzden EBOB ları 1 dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Ardışık iki çift doğal sayının (örneğin 14 ve 16) EBOB u kaçtır?",
+      "s": [
+        "2",
+        "1",
+        "4",
+        "8"
+      ],
+      "a": 0,
+      "e": "Ardışık çift pozitif tam sayıların en büyük ortak böleni daima 2 dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "3a4b sayısı 10 ile tam bölündüğüne göre b rakamı kaçtır?",
+      "s": [
+        "0",
+        "5",
+        "2",
+        "4"
+      ],
+      "a": 0,
+      "e": "10 ile tam bölünebilme için birler basamağı mutlaka 0 olmalıdır."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Bir torbadaki bilyeler 4 erli ve 6 şarlı sayıldığında her seferinde 2 bilye artıyor. Torbada en az kaç bilye vardır (2 den fazla)?",
+      "s": [
+        "14",
+        "12",
+        "26",
+        "10"
+      ],
+      "a": 0,
+      "e": "EKOK(4, 6) = 12; 12 + 2 = 14 bilye bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "a ve b pozitif tam sayıları için EBOB(a, b) = 5 ve a · b = 300 ise EKOK(a, b) kaçtır?",
+      "s": [
+        "60",
+        "1500",
+        "30",
+        "15"
+      ],
+      "a": 0,
+      "e": "EBOB · EKOK = a · b ⇒ 5 · EKOK = 300 ⇒ EKOK = 60 bulunur."
+    }
+  ],
+  "lise-matematik-fonksiyonlar": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "A kümesinin her elemanını B kümesinin yalnız bir elemanına eşleyen bağıntıya ne ad verilir?",
+      "s": [
+        "Fonksiyon",
+        "Önerme",
+        "Dizi",
+        "Polinom"
+      ],
+      "a": 0,
+      "e": "Tanım kümesinde açıkta eleman kalmamalı ve her eleman yalnızca tek bir görüntüye gitmelidir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = 3x + 4 olduğuna göre f(−2) değeri kaçtır?",
+      "s": [
+        "−2",
+        "10",
+        "2",
+        "−10"
+      ],
+      "a": 0,
+      "e": "f(−2) = 3(−2) + 4 = −6 + 4 = −2 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = 7 sabit fonksiyonu için f(1) + f(100) toplamı kaçtır?",
+      "s": [
+        "14",
+        "101",
+        "7",
+        "0"
+      ],
+      "a": 0,
+      "e": "Sabit fonksiyonda her x için sonuç 7 olduğundan 7 + 7 = 14 tür."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Birim fonksiyon olan f(x) = (a − 2)x + b + 3 için a + b toplamı kaçtır?",
+      "s": [
+        "0",
+        "3",
+        "−3",
+        "6"
+      ],
+      "a": 0,
+      "e": "Birim fonksiyon f(x) = x olduğundan a − 2 = 1 ⇒ a = 3 ve b + 3 = 0 ⇒ b = −3; toplam 0."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Bir grafiğin fonksiyon grafiği olup olmadığını anlamak için eksenlere paralel hangi test uygulanır?",
+      "s": [
+        "Düşey (dikey) doğru testi",
+        "Yatay doğru testi",
+        "Köşegen testi",
+        "Eğim testi"
+      ],
+      "a": 0,
+      "e": "y eksenine paralel doğrular grafiği en fazla bir noktada kesiyorsa o grafik fonksiyondur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Bir fonksiyonun bire bir olup olmadığını grafiğinden anlamak için hangi test kullanılır?",
+      "s": [
+        "Yatay doğru testi",
+        "Düşey doğru testi",
+        "Orijin testi",
+        "Teğet testi"
+      ],
+      "a": 0,
+      "e": "x eksenine paralel doğrular grafiği en çok bir noktada kesiyorsa fonksiyon bire birdir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = 5x − 10 fonksiyonunun tersi f⁻¹(x) hangisidir?",
+      "s": [
+        "(x + 10) / 5",
+        "(x − 10) / 5",
+        "5x + 10",
+        "x/5 − 10"
+      ],
+      "a": 0,
+      "e": "y = 5x − 10 ⇒ x = (y + 10)/5 olduğundan f⁻¹(x) = (x + 10)/5 tir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "f(x) = x + 3 ve g(x) = 2x − 1 ise (f ∘ g)(4) değeri kaçtır?",
+      "s": [
+        "10",
+        "13",
+        "7",
+        "11"
+      ],
+      "a": 0,
+      "e": "g(4) = 7 ve f(7) = 7 + 3 = 10 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "f(x − 2) = 4x + 1 olduğuna göre f(3) değeri kaçtır?",
+      "s": [
+        "21",
+        "13",
+        "17",
+        "9"
+      ],
+      "a": 0,
+      "e": "x − 2 = 3 ⇒ x = 5 yazılırsa f(3) = 4(5) + 1 = 21 olur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Tanım kümesi 3 elemanlı, değer kümesi 2 elemanlı kaç farklı fonksiyon tanımlanabilir?",
+      "s": [
+        "8",
+        "9",
+        "6",
+        "5"
+      ],
+      "a": 0,
+      "e": "s(B)^s(A) = 2³ = 8 farklı fonksiyon tanımlanabilir."
+    }
+  ],
+  "lise-matematik-integral": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "∫ 3x² dx belirsiz integralinin eşiti hangisidir? (c ∈ ℝ)",
+      "s": [
+        "x³ + c",
+        "6x + c",
+        "3x³ + c",
+        "x² + c"
+      ],
+      "a": 0,
+      "e": "Kuvvet 1 artırılıp yeni kuvvete bölünür: 3 · (x³/3) + c = x³ + c."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "∫ 5 dx belirsiz integralinin eşiti hangisidir?",
+      "s": [
+        "5x + c",
+        "0",
+        "5 + c",
+        "5x² + c"
+      ],
+      "a": 0,
+      "e": "Sabit k sayısının integrali kx + c dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "∫ (4x − 2) dx belirsiz integralinin eşiti hangisidir?",
+      "s": [
+        "2x² − 2x + c",
+        "4x² − 2x + c",
+        "4 + c",
+        "x² − 2x + c"
+      ],
+      "a": 0,
+      "e": "4(x²/2) − 2x + c = 2x² − 2x + c bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "∫₀² 2x dx belirli integralinin değeri kaçtır?",
+      "s": [
+        "4",
+        "2",
+        "8",
+        "6"
+      ],
+      "a": 0,
+      "e": "[x²]₀² = 2² − 0² = 4 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "∫₁³ 3x² dx belirli integralinin değeri kaçtır?",
+      "s": [
+        "26",
+        "27",
+        "18",
+        "24"
+      ],
+      "a": 0,
+      "e": "[x³]₁³ = 3³ − 1³ = 27 − 1 = 26 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "∫ₐᵃ f(x) dx (alt ve üst sınırları eşit olan) belirli integralin değeri daima kaçtır?",
+      "s": [
+        "0",
+        "1",
+        "f(a)",
+        "2a"
+      ],
+      "a": 0,
+      "e": "Alt ve üst sınır eşitse aralık genişliği sıfır olduğundan integral 0 dır."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "d/dx [∫ (x³ + 5x) dx] işleminin sonucu hangisidir?",
+      "s": [
+        "x³ + 5x",
+        "3x² + 5",
+        "x⁴/4 + c",
+        "0"
+      ],
+      "a": 0,
+      "e": "Türev ve belirsiz integral birbirinin ters işlemleri olduğundan integrand aynen çıkar: x³ + 5x."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "∫₀¹ (x + 1) dx belirli integralinin değeri kaçtır?",
+      "s": [
+        "3/2",
+        "1",
+        "2",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "[x²/2 + x]₀¹ = (1/2 + 1) − 0 = 3/2 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "y = 2x doğrusu, x ekseni ve x = 3 doğrusu arasında kalan üçgensel bölgenin alanı belirli integralle kaç birimkaredir?",
+      "s": [
+        "9",
+        "6",
+        "18",
+        "4,5"
+      ],
+      "a": 0,
+      "e": "∫₀³ 2x dx = [x²]₀³ = 9 birimkare bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "∫ 2x(x² + 1)³ dx integralinde u = x² + 1 dönüşümü yapılırsa integral hangisine dönüşür?",
+      "s": [
+        "∫ u³ du",
+        "∫ 2u³ du",
+        "∫ u⁴ du",
+        "∫ (u³/2) du"
+      ],
+      "a": 0,
+      "e": "du = 2x dx olduğundan integral doğrudan ∫ u³ du biçimini alır."
+    }
+  ],
+  "lise-matematik-limit-ve-sureklilik": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "lim (x → 4) (3x − 5) değeri kaçtır?",
+      "s": [
+        "7",
+        "12",
+        "−1",
+        "9"
+      ],
+      "a": 0,
+      "e": "x = 4 doğrudan yerine yazılır: 3(4) − 5 = 7."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "lim (x → 5) (x² − 25) / (x − 5) değeri kaçtır?",
+      "s": [
+        "10",
+        "0",
+        "5",
+        "25"
+      ],
+      "a": 0,
+      "e": "(x − 5)(x + 5)/(x − 5) = x + 5 → 5 + 5 = 10 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "lim (x → 0) (sin 4x) / x değeri kaçtır?",
+      "s": [
+        "4",
+        "1",
+        "0",
+        "1/4"
+      ],
+      "a": 0,
+      "e": "lim (x→0) sin(ax)/x = a olduğundan sonuç 4 tür."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "lim (x → ∞) (5x² + 2x) / (x² − 3) değeri kaçtır?",
+      "s": [
+        "5",
+        "0",
+        "∞",
+        "2"
+      ],
+      "a": 0,
+      "e": "Dereceler eşit olduğu için baş katsayılar oranı 5 / 1 = 5 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = 3 / (x − 7) fonksiyonunun süreksiz olduğu x değeri kaçtır?",
+      "s": [
+        "7",
+        "−7",
+        "3",
+        "0"
+      ],
+      "a": 0,
+      "e": "Paydayı 0 yapan x = 7 noktasında fonksiyon tanımsız ve süreksizdir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "lim (x → 1) (x³ − 1) / (x − 1) değeri kaçtır?",
+      "s": [
+        "3",
+        "1",
+        "0",
+        "2"
+      ],
+      "a": 0,
+      "e": "(x − 1)(x² + x + 1)/(x − 1) → 1 + 1 + 1 = 3 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Bir fonksiyon x = a noktasında tanımlı fakat sağdan ve soldan limitleri farklı ise x = a da limit için ne söylenir?",
+      "s": [
+        "Limit yoktur",
+        "Limit f(a) ya eşittir",
+        "Limit sıfırdır",
+        "Limit sonsuzdur"
+      ],
+      "a": 0,
+      "e": "Sağdan ve soldan limitler eşit değilse o noktada limit yoktur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "lim (x → 9) (√x − 3) / (x − 9) değeri kaçtır?",
+      "s": [
+        "1/6",
+        "1/3",
+        "6",
+        "0"
+      ],
+      "a": 0,
+      "e": "1 / (√x + 3) → 1 / (3 + 3) = 1/6 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Tüm polinom fonksiyonları (örneğin P(x) = x³ − 2x + 1) hangi aralıkta süreklidir?",
+      "s": [
+        "Tüm gerçek sayılarda (−∞, ∞)",
+        "Sadece pozitif sayılarda",
+        "Sadece x ≠ 0 için",
+        "Sadece tam sayılarda"
+      ],
+      "a": 0,
+      "e": "Polinomların paydası veya tanımsızlık noktası olmadığından tüm ℝ de süreklidirler."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "lim (x → 0) (tan 6x) / (3x) değeri kaçtır?",
+      "s": [
+        "2",
+        "6",
+        "3",
+        "1/2"
+      ],
+      "a": 0,
+      "e": "Katsayılar oranından 6 / 3 = 2 bulunur."
+    }
+  ],
+  "lise-matematik-logaritma-ve-diziler": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "log₂ 64 değeri kaçtır?",
+      "s": [
+        "6",
+        "5",
+        "8",
+        "4"
+      ],
+      "a": 0,
+      "e": "2⁶ = 64 olduğundan log₂ 64 = 6 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "log 1000 onluk logaritmasının değeri kaçtır?",
+      "s": [
+        "3",
+        "10",
+        "100",
+        "4"
+      ],
+      "a": 0,
+      "e": "10³ = 1000 olduğundan log₁₀ 1000 = 3 tür."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "log₃ 18 − log₃ 2 işleminin sonucu kaçtır?",
+      "s": [
+        "2",
+        "3",
+        "9",
+        "16"
+      ],
+      "a": 0,
+      "e": "log₃(18 / 2) = log₃ 9 = 2 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "log₅ 25 + ln e işleminin sonucu kaçtır?",
+      "s": [
+        "3",
+        "2",
+        "6",
+        "5"
+      ],
+      "a": 0,
+      "e": "log₅ 25 = 2 ve ln e = 1 olduğundan 2 + 1 = 3 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "log₂(x + 1) = 3 denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "7",
+        "8",
+        "5",
+        "9"
+      ],
+      "a": 0,
+      "e": "x + 1 = 2³ = 8 ⇒ x = 7 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Genel terimi aₙ = 4n − 1 olan dizinin 6. terimi kaçtır?",
+      "s": [
+        "23",
+        "24",
+        "25",
+        "19"
+      ],
+      "a": 0,
+      "e": "a₆ = 4(6) − 1 = 23 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "İlk terimi 3, ortak farkı 4 olan aritmetik dizinin 5. terimi kaçtır?",
+      "s": [
+        "19",
+        "23",
+        "15",
+        "20"
+      ],
+      "a": 0,
+      "e": "a₅ = 3 + 4·4 = 19 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "İlk terimi 5, ortak çarpanı 2 olan geometrik dizinin 4. terimi kaçtır?",
+      "s": [
+        "40",
+        "20",
+        "80",
+        "16"
+      ],
+      "a": 0,
+      "e": "a₄ = 5 · 2³ = 5 · 8 = 40 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Bir aritmetik dizide a₂ = 7 ve a₆ = 23 ise ortak fark kaçtır?",
+      "s": [
+        "4",
+        "3",
+        "5",
+        "16"
+      ],
+      "a": 0,
+      "e": "d = (23 − 7) / (6 − 2) = 16 / 4 = 4 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "logₐ b · log_b a çarpımının değeri (tanımlı olduğu koşullarda) kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "a · b",
+        "a + b"
+      ],
+      "a": 0,
+      "e": "Taban değiştirme kuralından logₐ b = 1 / log_b a olduğundan çarpım 1 dir."
+    }
+  ],
+  "lise-matematik-polinomlar-ve-denklemler": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "P(x) = 5x⁴ − 3x² + 2x − 8 polinomunun derecesi ve baş katsayısı sırasıyla kaçtır?",
+      "s": [
+        "4 ve 5",
+        "5 ve 4",
+        "4 ve −8",
+        "3 ve 5"
+      ],
+      "a": 0,
+      "e": "En büyük üs 4 (derece), x⁴ ün katsayısı 5 (baş katsayı) dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "P(x) = x² − 4x + 7 polinomunun (x − 3) ile bölümünden kalan kaçtır?",
+      "s": [
+        "4",
+        "7",
+        "1",
+        "−2"
+      ],
+      "a": 0,
+      "e": "Kalan P(3) = 9 − 12 + 7 = 4 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "P(x) = 3x³ − 2x + 5 polinomunun katsayılar toplamı kaçtır?",
+      "s": [
+        "6",
+        "5",
+        "10",
+        "0"
+      ],
+      "a": 0,
+      "e": "Katsayılar toplamı P(1) = 3 − 2 + 5 = 6 dır."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "x² − 7x + 10 = 0 ikinci dereceden denkleminin kökleri hangileridir?",
+      "s": [
+        "2 ve 5",
+        "−2 ve −5",
+        "1 ve 10",
+        "−2 ve 5"
+      ],
+      "a": 0,
+      "e": "(x − 2)(x − 5) = 0 ⇒ x₁ = 2 ve x₂ = 5 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "ax² + bx + c = 0 denkleminin diskriminantı Δ = b² − 4ac > 0 ise kökler hakkında ne söylenir?",
+      "s": [
+        "İki farklı gerçek kökü vardır",
+        "Gerçek kökü yoktur",
+        "Çakışık tek kökü vardır",
+        "Kökleri daima pozitiftir"
+      ],
+      "a": 0,
+      "e": "Δ > 0 durumu denklemin birbirinden farklı iki gerçek kökü olduğunu gösterir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "2x² − 10x + 6 = 0 denkleminin kökleri toplamı kaçtır?",
+      "s": [
+        "5",
+        "−5",
+        "10",
+        "3"
+      ],
+      "a": 0,
+      "e": "x₁ + x₂ = −b / a = 10 / 2 = 5 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "3x² + 5x − 12 = 0 denkleminin kökleri çarpımı kaçtır?",
+      "s": [
+        "−4",
+        "4",
+        "−12",
+        "5/3"
+      ],
+      "a": 0,
+      "e": "x₁ · x₂ = c / a = −12 / 3 = −4 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "x² − 6x + m = 0 denkleminin çakışık (eşit) iki kökü varsa m kaçtır?",
+      "s": [
+        "9",
+        "6",
+        "3",
+        "−9"
+      ],
+      "a": 0,
+      "e": "Δ = 0 ⇒ (−6)² − 4·1·m = 0 ⇒ 36 = 4m ⇒ m = 9 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Kökleri 3 ve −4 olan baş katsayısı 1 olan ikinci dereceden denklem hangisidir?",
+      "s": [
+        "x² + x − 12 = 0",
+        "x² − x − 12 = 0",
+        "x² + x + 12 = 0",
+        "x² − 7x + 12 = 0"
+      ],
+      "a": 0,
+      "e": "T = −1, Ç = −12 olduğundan x² − Tx + Ç = x² + x − 12 = 0 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Karmaşık sayılarda i² = −1 olmak üzere i⁶ + i⁴ işleminin sonucu kaçtır?",
+      "s": [
+        "0",
+        "2",
+        "−2",
+        "2i"
+      ],
+      "a": 0,
+      "e": "i⁶ = i² = −1 ve i⁴ = 1 olduğundan −1 + 1 = 0 bulunur."
+    }
+  ],
+  "lise-matematik-problemler": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "a / b = 3 / 5 ve a + b = 40 ise a sayısı kaçtır?",
+      "s": [
+        "15",
+        "25",
+        "12",
+        "18"
+      ],
+      "a": 0,
+      "e": "a = 3k, b = 5k ⇒ 8k = 40 ⇒ k = 5 ⇒ a = 15 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Bir mağazada 250 TL lik bir mont %20 indirimle kaç TL ye satılır?",
+      "s": [
+        "200 TL",
+        "230 TL",
+        "180 TL",
+        "210 TL"
+      ],
+      "a": 0,
+      "e": "250 nin %20 si 50 TL dir; 250 − 50 = 200 TL olur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Saatte 80 km hızla giden bir araç A dan B ye 3 saatte ulaşıyor. Aynı yolu 60 km/sa hızla kaç saatte döner?",
+      "s": [
+        "4 saat",
+        "3,5 saat",
+        "4,5 saat",
+        "5 saat"
+      ],
+      "a": 0,
+      "e": "Yol 80 · 3 = 240 km; 240 / 60 = 4 saatte döner."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Bir işi Ali tek başına 6 günde, Veli 12 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirir?",
+      "s": [
+        "4 gün",
+        "9 gün",
+        "3 gün",
+        "6 gün"
+      ],
+      "a": 0,
+      "e": "1/6 + 1/12 = 3/12 = 1/4 olduğundan birlikte 4 günde bitirirler."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Tuz oranı %20 olan 60 g tuzlu suya 40 g saf su eklenirse yeni tuz oranı yüzde kaç olur?",
+      "s": [
+        "%12",
+        "%15",
+        "%10",
+        "%16"
+      ],
+      "a": 0,
+      "e": "Tuz miktarı 60·0,20 = 12 g; yeni toplam 100 g olduğundan oran 12/100 = %12 dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Bir babanın yaşı oğlunun yaşının 3 katıdır. 6 yıl sonra yaşları toplamı 60 olacağına göre oğlunun bugünkü yaşı kaçtır?",
+      "s": [
+        "12",
+        "14",
+        "10",
+        "15"
+      ],
+      "a": 0,
+      "e": "Bugünkü toplam 60 − 12 = 48 dir; x + 3x = 48 ⇒ x = 12 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Maliyeti 120 TL olan bir ürün %25 kârla kaç TL ye satılır?",
+      "s": [
+        "150 TL",
+        "145 TL",
+        "160 TL",
+        "140 TL"
+      ],
+      "a": 0,
+      "e": "120 nin %25 i 30 TL olduğundan satış fiyatı 120 + 30 = 150 TL dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Bir sınıfta öğrenciler sıralara ikişerli oturunca 6 öğrenci ayakta kalıyor, üçerli oturunca 2 sıra boş kalıyor. Sınıfta kaç sıra vardır?",
+      "s": [
+        "12",
+        "10",
+        "14",
+        "8"
+      ],
+      "a": 0,
+      "e": "2x + 6 = 3(x − 2) ⇒ 2x + 6 = 3x − 6 ⇒ x = 12 sıra bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Aralarında 360 km mesafe bulunan iki araç birbirine doğru 50 km/sa ve 70 km/sa hızla aynı anda hareket ederse kaç saat sonra karşılaşırlar?",
+      "s": [
+        "3 saat",
+        "4 saat",
+        "2,5 saat",
+        "6 saat"
+      ],
+      "a": 0,
+      "e": "Toplam hız 50 + 70 = 120 km/sa; 360 / 120 = 3 saat sonra karşılaşırlar."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "6 işçinin 10 günde bitirdiği bir işi aynı kapasitedeki 15 işçi kaç günde bitirir?",
+      "s": [
+        "4 gün",
+        "5 gün",
+        "6 gün",
+        "25 gün"
+      ],
+      "a": 0,
+      "e": "Ters orantı: 6 · 10 = 15 · x ⇒ x = 60 / 15 = 4 gün bulunur."
+    }
+  ],
+  "lise-matematik-temel-kavramlar": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 1,
+      "q": "İki basamaklı en küçük pozitif tam sayı ile en büyük negatif tam sayının toplamı kaçtır?",
+      "s": [
+        "9",
+        "10",
+        "11",
+        "0"
+      ],
+      "a": 0,
+      "e": "10 + (−1) = 9 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "a ve b doğal sayılar olmak üzere a + b = 12 ise a · b çarpımının en büyük değeri kaçtır?",
+      "s": [
+        "36",
+        "35",
+        "32",
+        "24"
+      ],
+      "a": 0,
+      "e": "Toplam sabitken çarpımın en büyük olması için sayılar birbirine en yakın (6 ve 6) seçilir: 36."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "x ve y pozitif tam sayılar ve x · y = 24 ise x + y toplamının en küçük değeri kaçtır?",
+      "s": [
+        "10",
+        "11",
+        "14",
+        "25"
+      ],
+      "a": 0,
+      "e": "Çarpım sabitken toplamın en küçük olması için sayılar en yakın (4 ve 6) seçilir: 4 + 6 = 10."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Tek bir tam sayı ile çift bir tam sayının çarpımı her zaman nasıl bir sayıdır?",
+      "s": [
+        "Çift sayı",
+        "Tek sayı",
+        "Asal sayı",
+        "Negatif sayı"
+      ],
+      "a": 0,
+      "e": "İçinde 2 çarpanı bulunan çift sayı ile hangi tam sayı çarpılırsa çarpılsın sonuç çifttir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Ardışık 5 tek tam sayının toplamı 65 ise bu sayıların en büyüğü kaçtır?",
+      "s": [
+        "17",
+        "15",
+        "19",
+        "13"
+      ],
+      "a": 0,
+      "e": "Ortanca sayı 65 / 5 = 13 tür; sayılar 9, 11, 13, 15, 17 olup en büyüğü 17 dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "1 + 2 + 3 + ... + 15 toplamı kaçtır?",
+      "s": [
+        "120",
+        "105",
+        "135",
+        "110"
+      ],
+      "a": 0,
+      "e": "n(n + 1)/2 = 15 · 16 / 2 = 120 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "5! / 3! − 2! işleminin sonucu kaçtır?",
+      "s": [
+        "18",
+        "20",
+        "16",
+        "10"
+      ],
+      "a": 0,
+      "e": "5!/3! = 5·4 = 20; 20 − 2 = 18 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Aşağıdaki sayılardan hangisi asal sayıdır?",
+      "s": [
+        "29",
+        "27",
+        "33",
+        "51"
+      ],
+      "a": 0,
+      "e": "29 un 1 ve kendisinden başka pozitif böleni yoktur (27, 33, 51 üçe bölünür)."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "−4² + (−4)² işleminin sonucu kaçtır?",
+      "s": [
+        "0",
+        "32",
+        "−32",
+        "16"
+      ],
+      "a": 0,
+      "e": "−4² = −16 ve (−4)² = +16 olduğundan −16 + 16 = 0 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "İki basamaklı AB sayısı ile BA sayısının toplamı 132 ise A + B toplamı kaçtır?",
+      "s": [
+        "12",
+        "11",
+        "13",
+        "10"
+      ],
+      "a": 0,
+      "e": "(10A + B) + (10B + A) = 11(A + B) = 132 ⇒ A + B = 12 bulunur."
+    }
+  ],
+  "lise-matematik-trigonometri": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "Birim çember üzerinde herhangi bir α açısı için cos²α + sin²α toplamı kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "2",
+        "−1"
+      ],
+      "a": 0,
+      "e": "Birim çember denklemi x² + y² = 1 olduğundan cos²α + sin²α = 1 dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "sin 90° + cos 0° işleminin sonucu kaçtır?",
+      "s": [
+        "2",
+        "1",
+        "0",
+        "−1"
+      ],
+      "a": 0,
+      "e": "sin 90° = 1 ve cos 0° = 1 olduğundan toplam 2 dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "tan 45° + sin 30° işleminin sonucu kaçtır?",
+      "s": [
+        "3/2",
+        "1/2",
+        "2",
+        "√3/2"
+      ],
+      "a": 0,
+      "e": "1 + 1/2 = 3/2 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "cos 180° değeri kaçtır?",
+      "s": [
+        "−1",
+        "1",
+        "0",
+        "−1/2"
+      ],
+      "a": 0,
+      "e": "180° açısı birim çemberde (−1, 0) noktasına karşılık geldiğinden cos 180° = −1 dir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "π / 3 radyanlık açının derece cinsinden ölçüsü kaçtır?",
+      "s": [
+        "60°",
+        "30°",
+        "45°",
+        "90°"
+      ],
+      "a": 0,
+      "e": "180° / 3 = 60° bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "f(x) = 3 sin(2x) + 1 fonksiyonunun alabileceği en büyük değer kaçtır?",
+      "s": [
+        "4",
+        "3",
+        "7",
+        "2"
+      ],
+      "a": 0,
+      "e": "sin(2x) en çok 1 olduğundan 3(1) + 1 = 4 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "sin(2x) yarım açı formülü aşağıdakilerden hangisidir?",
+      "s": [
+        "2 sin x · cos x",
+        "cos²x − sin²x",
+        "2 sin x",
+        "sin²x + cos²x"
+      ],
+      "a": 0,
+      "e": "Sinüs yarım açı özdeşliği sin(2x) = 2 sin x · cos x tir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Dar açılı bir dik üçgende cos x = 4/5 ise tan x kaçtır?",
+      "s": [
+        "3/4",
+        "4/3",
+        "3/5",
+        "5/4"
+      ],
+      "a": 0,
+      "e": "3-4-5 üçgeninde sin x = 3/5 olup tan x = (3/5) / (4/5) = 3/4 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "f(x) = sin(5x) fonksiyonunun esas periyodu kaçtır?",
+      "s": [
+        "2π/5",
+        "π/5",
+        "5π",
+        "2π"
+      ],
+      "a": 0,
+      "e": "Tek kuvvetli sin(ax) in esas periyodu 2π / |a| = 2π/5 tir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "sin 70° · cos 20° + cos 70° · sin 20° işleminin sonucu kaçtır?",
+      "s": [
+        "1",
+        "0",
+        "1/2",
+        "√3/2"
+      ],
+      "a": 0,
+      "e": "Sinüs toplam formülünden sin(70° + 20°) = sin 90° = 1 bulunur."
+    }
+  ],
+  "lise-matematik-turev": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 1,
+      "q": "f(x) = x⁴ fonksiyonunun türevi f′(x) hangisidir?",
+      "s": [
+        "4x³",
+        "x³",
+        "4x⁴",
+        "3x⁴"
+      ],
+      "a": 0,
+      "e": "Kuvvet kuralından (xⁿ)′ = n·xⁿ⁻¹ ⇒ 4x³ bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = 3x² + 5x − 7 fonksiyonunun türevi f′(x) hangisidir?",
+      "s": [
+        "6x + 5",
+        "3x + 5",
+        "6x − 7",
+        "6x² + 5"
+      ],
+      "a": 0,
+      "e": "3·2x + 5 − 0 = 6x + 5 olur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = x³ − 4x + 2 ise f′(2) değeri kaçtır?",
+      "s": [
+        "8",
+        "12",
+        "4",
+        "10"
+      ],
+      "a": 0,
+      "e": "f′(x) = 3x² − 4 ⇒ f′(2) = 3(4) − 4 = 8 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = 10 sabit fonksiyonunun türevi f′(x) kaçtır?",
+      "s": [
+        "0",
+        "10",
+        "1",
+        "10x"
+      ],
+      "a": 0,
+      "e": "Sabit fonksiyonların türevi her noktada 0 dır."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = 2√x fonksiyonunun türevi f′(x) hangisidir?",
+      "s": [
+        "1 / √x",
+        "2 / √x",
+        "√x",
+        "1 / (2√x)"
+      ],
+      "a": 0,
+      "e": "2 · [1 / (2√x)] = 1 / √x bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "f(x) = (x² + 1)(x − 2) ise f′(1) kaçtır?",
+      "s": [
+        "0",
+        "2",
+        "−2",
+        "4"
+      ],
+      "a": 0,
+      "e": "Çarpım kuralı: 2x(x − 2) + (x² + 1)·1 ⇒ x = 1 için 2(−1) + 2 = 0 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "f(x) = (2x + 1)³ fonksiyonunun türevi f′(x) hangisidir?",
+      "s": [
+        "6(2x + 1)²",
+        "3(2x + 1)²",
+        "2(2x + 1)²",
+        "6(2x + 1)³"
+      ],
+      "a": 0,
+      "e": "Zincir kuralından 3(2x + 1)² · 2 = 6(2x + 1)² elde edilir."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "f(x) = x / (x + 1) fonksiyonu için f′(1) kaçtır?",
+      "s": [
+        "1/4",
+        "1/2",
+        "1",
+        "−1/4"
+      ],
+      "a": 0,
+      "e": "Bölüm kuralı: [1·(x + 1) − x·1] / (x + 1)² = 1 / (x + 1)² ⇒ f′(1) = 1/4."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = x³ + 2x² fonksiyonunun ikinci türevi f″(x) hangisidir?",
+      "s": [
+        "6x + 4",
+        "3x² + 4x",
+        "6x",
+        "3x + 4"
+      ],
+      "a": 0,
+      "e": "f′(x) = 3x² + 4x, f″(x) = 6x + 4 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Bir fonksiyon bir noktada türevli ise o noktada aşağıdakilerden hangisi kesinlikle doğrudur?",
+      "s": [
+        "Süreklidir",
+        "Türevi sıfırdır",
+        "Ekstremumu vardır",
+        "Pozitiftir"
+      ],
+      "a": 0,
+      "e": "Türevli her fonksiyon o noktada mutlaka süreklidir (tersi her zaman doğru değildir)."
+    }
+  ],
+  "lise-matematik-turev-uygulamalari": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "y = x² + 3x eğrisine x = 2 apsisli noktasından çizilen teğetin eğimi kaçtır?",
+      "s": [
+        "7",
+        "4",
+        "10",
+        "5"
+      ],
+      "a": 0,
+      "e": "m = f′(2); f′(x) = 2x + 3 ⇒ f′(2) = 7 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = x² − 10x + 3 fonksiyonunun azalan olduğu en geniş aralık hangisidir?",
+      "s": [
+        "(−∞, 5)",
+        "(5, ∞)",
+        "(−∞, 10)",
+        "(0, 5)"
+      ],
+      "a": 0,
+      "e": "f′(x) = 2x − 10 < 0 ⇒ x < 5 aralığında azalandır."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "f(x) = −x² + 8x + 1 fonksiyonunun yerel maksimum noktasının apsisi kaçtır?",
+      "s": [
+        "4",
+        "8",
+        "−4",
+        "17"
+      ],
+      "a": 0,
+      "e": "f′(x) = −2x + 8 = 0 ⇒ x = 4 te yerel maksimum vardır."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "f(x) = x² − 6x + 11 fonksiyonunun yerel minimum değeri kaçtır?",
+      "s": [
+        "2",
+        "3",
+        "11",
+        "−2"
+      ],
+      "a": 0,
+      "e": "f′(x) = 2x − 6 = 0 ⇒ x = 3; f(3) = 9 − 18 + 11 = 2 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Toplamları 20 olan iki gerçek sayının çarpımı en fazla kaç olabilir?",
+      "s": [
+        "100",
+        "96",
+        "80",
+        "120"
+      ],
+      "a": 0,
+      "e": "f(x) = x(20 − x) ⇒ f′(x) = 20 − 2x = 0 ⇒ x = 10; 10 · 10 = 100."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "y = x³ eğrisine (1, 1) noktasından çizilen teğetin denklemi hangisidir?",
+      "s": [
+        "y = 3x − 2",
+        "y = 3x + 1",
+        "y = x + 2",
+        "y = 3x − 1"
+      ],
+      "a": 0,
+      "e": "m = f′(1) = 3; y − 1 = 3(x − 1) ⇒ y = 3x − 2 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Bir aralıkta f′(x) < 0 ise f fonksiyonu bu aralıkta nasıldır?",
+      "s": [
+        "Azalandır",
+        "Artandır",
+        "Sabittir",
+        "Süreksizdir"
+      ],
+      "a": 0,
+      "e": "Birinci türevin negatif olduğu aralıklarda fonksiyon azalandır."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "f(x) = x³ − 12x + 5 fonksiyonunun yerel ekstremum noktalarının apsisleri hangileridir?",
+      "s": [
+        "−2 ve 2",
+        "−4 ve 4",
+        "0 ve 2",
+        "−3 ve 3"
+      ],
+      "a": 0,
+      "e": "f′(x) = 3x² − 12 = 0 ⇒ x² = 4 ⇒ x = −2 ve x = 2 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Çevresi 24 cm olan bir dikdörtgenin alanı en fazla kaç cm² olabilir?",
+      "s": [
+        "36",
+        "32",
+        "24",
+        "48"
+      ],
+      "a": 0,
+      "e": "Kısa ve uzun kenar toplamı 12 cm; kare seçildiğinde (6×6) maksimum alan 36 cm² olur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "Bir hareketlinin yol denklemi s(t) = t² + 4t metre ise t = 3 saniyedeki anlık hızı kaç m/s dir?",
+      "s": [
+        "10 m/s",
+        "21 m/s",
+        "6 m/s",
+        "12 m/s"
+      ],
+      "a": 0,
+      "e": "v(t) = s′(t) = 2t + 4 ⇒ v(3) = 6 + 4 = 10 m/s bulunur."
+    }
+  ],
+  "lise-matematik-uslu-koklu-sayilar": [
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "2⁶ · 4⁻² işleminin sonucu kaçtır?",
+      "s": [
+        "4",
+        "2",
+        "8",
+        "16"
+      ],
+      "a": 0,
+      "e": "4⁻² = 2⁻⁴ olduğundan 2⁶ · 2⁻⁴ = 2² = 4 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "3ˣ = 4 ise 9ˣ değeri kaçtır?",
+      "s": [
+        "16",
+        "8",
+        "12",
+        "64"
+      ],
+      "a": 0,
+      "e": "9ˣ = (3²)ˣ = (3ˣ)² = 4² = 16 olur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "√32 + √18 − √8 işleminin sonucu kaçtır?",
+      "s": [
+        "5√2",
+        "4√2",
+        "6√2",
+        "3√2"
+      ],
+      "a": 0,
+      "e": "4√2 + 3√2 − 2√2 = 5√2 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "6 / √3 kesrinin paydası rasyonel yapıldığında sonucu kaç olur?",
+      "s": [
+        "2√3",
+        "3√3",
+        "6√3",
+        "√3"
+      ],
+      "a": 0,
+      "e": "6√3 / 3 = 2√3 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "(√7 − √3)(√7 + √3) işleminin sonucu kaçtır?",
+      "s": [
+        "4",
+        "10",
+        "√4",
+        "21"
+      ],
+      "a": 0,
+      "e": "İki kare farkından 7 − 3 = 4 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "2ˣ⁺² = 32 denklemini sağlayan x değeri kaçtır?",
+      "s": [
+        "3",
+        "5",
+        "4",
+        "2"
+      ],
+      "a": 0,
+      "e": "32 = 2⁵ olduğundan x + 2 = 5 ⇒ x = 3 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "∛27 + ⁴√16 işleminin sonucu kaçtır?",
+      "s": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ],
+      "a": 0,
+      "e": "∛27 = 3 ve ⁴√16 = 2 olduğundan 3 + 2 = 5 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "5ˣ + 5ˣ + 5ˣ + 5ˣ + 5ˣ = 125 ise x kaçtır?",
+      "s": [
+        "2",
+        "3",
+        "1",
+        "5"
+      ],
+      "a": 0,
+      "e": "5 · 5ˣ = 5ˣ⁺¹ = 5³ ⇒ x + 1 = 3 ⇒ x = 2 bulunur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 3,
+      "q": "√(6 + 2√5) ifadesinin eşiti hangisidir?",
+      "s": [
+        "√5 + 1",
+        "√5 − 1",
+        "√6 + 1",
+        "√3 + √2"
+      ],
+      "a": 0,
+      "e": "5 + 1 = 6 ve 5 · 1 = 5 olduğundan √5 + √1 = √5 + 1 olur."
+    },
+    {
+      "o": "LEGACY.LISE.MAT",
+      "d": 2,
+      "q": "(1/2)⁻³ işleminin sonucu kaçtır?",
+      "s": [
+        "8",
+        "−8",
+        "1/8",
+        "6"
+      ],
+      "a": 0,
+      "e": "Negatif üs tabanı ters çevirir: 2³ = 8 bulunur."
+    }
+  ],
+  "lise-tarih-osmanli": [
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "Osmanlı Beyliği ni 1299 yılında Söğüt ve Domaniç çevresinde kuran hükümdar kimdir?",
+      "s": [
+        "Osman Bey",
+        "Orhan Bey",
+        "I. Murad",
+        "Ertuğrul Gazi"
+      ],
+      "a": 0,
+      "e": "Kayı boyundan Osman Gazi, Bizans sınırında uç beyliği olarak Osmanlı Devleti nin temelini atmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "Osmanlı Devleti nde ilk düzenli ordu (Yaya ve Müsellem) ve ilk medrese hangi padişah döneminde kurulmuştur?",
+      "s": [
+        "Orhan Bey",
+        "Osman Bey",
+        "Yıldırım Bayezid",
+        "I. Mehmed"
+      ],
+      "a": 0,
+      "e": "Orhan Bey döneminde Bursa başkent yapılmış, İznik te ilk medrese açılmış ve devlet teşkilatlanmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "1453 yılında İstanbul u fethederek Orta Çağ ı kapatıp Yeni Çağ ı açan Osmanlı padişahı kimdir?",
+      "s": [
+        "Fatih Sultan Mehmet (II. Mehmed)",
+        "Yavuz Sultan Selim",
+        "Kanuni Sultan Süleyman",
+        "II. Bayezid"
+      ],
+      "a": 0,
+      "e": "İstanbul un fethi ile Bizans İmparatorluğu yıkılmış ve Osmanlı yükselme dönemine girmiştir."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "1516 Mercidabık ve 1517 Ridaniye seferleriyle Memlük Devleti ne son verip Halifeliği Osmanlı ya getiren padişah kimdir?",
+      "s": [
+        "Yavuz Sultan Selim (I. Selim)",
+        "Kanuni Sultan Süleyman",
+        "II. Murad",
+        "III. Selim"
+      ],
+      "a": 0,
+      "e": "Yavuz Sultan Selim Baharat Yolu nu ve kutsal toprakları Osmanlı egemenliğine almıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "1538 Preveze Deniz Savaşı ile Akdeniz i bir Türk gölü hâline getiren ünlü Osmanlı denizcisi kimdir?",
+      "s": [
+        "Barbaros Hayrettin Paşa",
+        "Piri Reis",
+        "Turgut Reis",
+        "Seydi Ali Reis"
+      ],
+      "a": 0,
+      "e": "Kanuni döneminde Barbaros Hayrettin Paşa Haçlı donanmasını yenerek Akdeniz üstünlüğünü sağlamıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "Osmanlı da toprak gelirlerinin hizmet karşılığı görevlilere verildiği ve cebelü asker yetiştirilen sistem hangisidir?",
+      "s": [
+        "Tımar (Dirlik) Sistemi",
+        "İltizam Sistemi",
+        "Devşirme Sistemi",
+        "Millet Sistemi"
+      ],
+      "a": 0,
+      "e": "Tımar sistemi hem tarımsal üretimin sürekliliğini hem de hazineden para çıkmadan ordu beslenmesini sağlamıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "Osmanlı Devleti nde önemli devlet işlerinin görüşülüp karara bağlandığı en yüksek yönetim kurulu hangisidir?",
+      "s": [
+        "Divan-ı Hümayun",
+        "Meclis-i Mebusan",
+        "Ayan Meclisi",
+        "Enderun"
+      ],
+      "a": 0,
+      "e": "Orhan Bey zamanında kurulan Divan-ı Hümayun, Fatih ten itibaren sadrazam başkanlığında toplanmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "Osmanlı Devleti nin Batı da büyük çapta ilk kez toprak kaybettiği 1699 tarihli antlaşma hangisidir?",
+      "s": [
+        "Karlofça Antlaşması",
+        "Zitvatorok Antlaşması",
+        "Bükreş Antlaşması",
+        "Küçük Kaynarca Antlaşması"
+      ],
+      "a": 0,
+      "e": "Karlofça ile Osmanlı da Duraklama Dönemi sona ermiş ve Gerileme Dönemi başlamıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "1839 yılında Gülhane Parkı nda okunarak tüm tebaaya can, mal ve namus güvenliği vadeden belge hangisidir?",
+      "s": [
+        "Tanzimat Fermanı",
+        "Islahat Fermanı",
+        "Sened-i İttifak",
+        "Kanun-i Esasi"
+      ],
+      "a": 0,
+      "e": "Tanzimat Fermanı ile Osmanlı da anayasal hukuk devleti sürecine ilk büyük adım atılmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "1876 yılında ilan edilen Türk tarihinin ilk anayasası hangisidir?",
+      "s": [
+        "Kanun-i Esasi",
+        "Teşkilat-ı Esasiye",
+        "Mecelle",
+        "Sened-i İttifak"
+      ],
+      "a": 0,
+      "e": "II. Abdülhamid döneminde ilan edilen Kanun-i Esasi ile I. Meşrutiyet başlamıştır."
+    }
+  ],
+  "lise-tarih-osmanli-ve-kurtulus": [
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "I. Dünya Savaşı nda Osmanlı Devleti nin İtilaf donanmasını durdurarak büyük zafer kazandığı cephe hangisidir?",
+      "s": [
+        "Çanakkale Cephesi",
+        "Kafkas Cephesi",
+        "Kanal Cephesi",
+        "Hicaz-Yemen Cephesi"
+      ],
+      "a": 0,
+      "e": "Çanakkale Zaferi savaşın süresini uzatmış, Rusya ya yardım gitmesini engellemiş ve Mustafa Kemal i dünyaya tanıtmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "1918 Mondros Ateşkesi nin hangi maddesi İtilaf Devletleri ne güvenliklerini tehlikede gördükleri her yeri işgal hakkı vermiştir?",
+      "s": [
+        "7. madde",
+        "1. madde",
+        "15. madde",
+        "20. madde"
+      ],
+      "a": 0,
+      "e": "7. madde işgallere hukuki kılıf oluşturmuş, 24. madde ise Doğu da Ermeni devleti zeminini hazırlamıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "28 Ocak 1920 de Son Osmanlı Mebusan Meclisi nde kabul edilen ve millî sınırları çizen belge hangisidir?",
+      "s": [
+        "Misak-ı Millî",
+        "Amasya Protokolü",
+        "Sevr Antlaşması",
+        "Sened-i İttifak"
+      ],
+      "a": 0,
+      "e": "Misak-ı Millî nin ilanı üzerine İtilaf Devletleri 16 Mart 1920 de İstanbul u resmen işgal etmiştir."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "23 Nisan 1920 de Ankara da açılan TBMM nin 1921 de kabul ettiği ilk anayasa hangisidir?",
+      "s": [
+        "Teşkilat-ı Esasiye Kanunu (1921 Anayasası)",
+        "Kanun-i Esasi",
+        "1924 Anayasası",
+        "1961 Anayasası"
+      ],
+      "a": 0,
+      "e": "1921 Anayasası nda \"Egemenlik kayıtsız şartsız milletindir\" ilkesi ilk kez anayasal güvenceye alınmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "10 Ağustos 1920 de Osmanlı hükûmetince imzalanan ancak Mebusan Meclisi onaylamadığı için hukuken geçersiz (ölü doğmuş) antlaşma hangisidir?",
+      "s": [
+        "Sevr Antlaşması",
+        "Lozan Antlaşması",
+        "Mudanya Ateşkesi",
+        "Moskova Antlaşması"
+      ],
+      "a": 0,
+      "e": "TBMM Sevr i tanımamış ve imzalayanları vatan haini ilan etmiştir."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "Sakarya Meydan Muharebesi öncesinde ordunun ihtiyaçlarını halktan karşılamak için Mustafa Kemal in yayımladığı emirler hangisidir?",
+      "s": [
+        "Tekalif-i Millîye Emirleri",
+        "Amasya Genelgesi",
+        "Takrir-i Sükûn",
+        "Hıyanet-i Vataniye"
+      ],
+      "a": 0,
+      "e": "7–8 Ağustos 1921 de çıkarılan Tekalif-i Millîye Emirleri topyekûn seferberliğin simgesidir."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "1699 sonrası başlayan Osmanlı geri çekilişini 1921 de durduran ve son savunma savaşı olan muharebe hangisidir?",
+      "s": [
+        "Sakarya Meydan Muharebesi",
+        "I. İnönü Savaşı",
+        "II. İnönü Savaşı",
+        "Büyük Taarruz"
+      ],
+      "a": 0,
+      "e": "22 gün 22 gece süren Sakarya Zaferi nden sonra Türk ordusu taarruz gücüne ulaşmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "26 Ağustos 1922 de başlayıp 30 Ağustos ta kesin zaferle sonuçlanan ve 9 Eylül de İzmir in kurtuluşunu getiren harekât hangisidir?",
+      "s": [
+        "Büyük Taarruz (Başkomutanlık Meydan Muharebesi)",
+        "Sakarya Savaşı",
+        "Kütahya-Eskişehir Savaşı",
+        "Çanakkale Savaşı"
+      ],
+      "a": 0,
+      "e": "\"Ordular! İlk hedefiniz Akdeniz dir. İleri!\" emriyle Anadolu düşman işgalinden tamamen kurtarılmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "1 Kasım 1922 de TBMM tarafından kaldırılarak Osmanlı Devleti nin hukuken sona erdirilmesini sağlayan kurum hangisidir?",
+      "s": [
+        "Saltanat",
+        "Hilafet",
+        "Şeriye Vekâleti",
+        "Divan-ı Hümayun"
+      ],
+      "a": 0,
+      "e": "Lozan Konferansı na ikilik çıkmasını önlemek için 1 Kasım 1922 de saltanat kaldırılmıştır."
+    },
+    {
+      "o": "LEGACY.LISE.TAR",
+      "d": 2,
+      "q": "24 Temmuz 1923 Lozan Barış Antlaşması nda Türkiye heyetine başkanlık eden devlet adamı kimdir?",
+      "s": [
+        "İsmet İnönü",
+        "Fevzi Çakmak",
+        "Rauf Orbay",
+        "Kazım Karabekir"
+      ],
+      "a": 0,
+      "e": "İsmet İnönü başkanlığındaki heyet kapitülasyonların kaldırılmasını ve tam bağımsızlığı dünyaya kabul ettirmiştir."
+    }
+  ]
+}
