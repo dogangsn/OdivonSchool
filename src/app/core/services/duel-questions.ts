@@ -5,7 +5,7 @@ import { LiveQuestion } from '../../models/live';
 import { TeacherContent } from '../../models/classroom';
 import { presetById } from '../../games/math-generator';
 import { poolToLive, quizItemToLive } from '../live-scoring';
-import { DUEL_MAX_QUESTIONS, speedDuelQuestions } from '../duel';
+import { DUEL_MAX_QUESTIONS, preferDuelSized, speedDuelQuestions } from '../duel';
 
 export type DuelSource = 'speed' | 'pool' | 'content';
 
@@ -40,7 +40,9 @@ export class DuelQuestionService {
         title: c?.title ?? '',
       };
     }
-    const pool = await firstValueFrom(this.firestore.questionsForCategory(ref, n));
-    return { questions: pool.map(poolToLive), subject: opts.subject ?? '', title: opts.topic ?? '' };
+    // Konunun tamamı karışık gelir; uzun paragraf soruları sona bırakılır.
+    const pool = await firstValueFrom(this.firestore.questionsForCategory(ref, Number.MAX_SAFE_INTEGER));
+    const questions = preferDuelSized(pool.map(poolToLive), n).slice(0, n);
+    return { questions, subject: opts.subject ?? '', title: opts.topic ?? '' };
   }
 }

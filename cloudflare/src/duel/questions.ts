@@ -8,7 +8,7 @@ import { Firestore, autoId } from '../firestore';
 import type { RoomQuestion } from './logic';
 import type { DuelRoomConfig } from '../../../src/app/models/duel-live';
 import { presetById } from '../../../src/app/games/math-generator';
-import { speedDuelQuestions } from '../../../src/app/core/duel';
+import { isDuelSized, speedDuelQuestions } from '../../../src/app/core/duel';
 
 const POOL_FETCH = 80;
 const CACHE_SECONDS = 6 * 3600;
@@ -137,7 +137,19 @@ export async function buildQuestions(
   }
   const refs = shuffle(config.refs).slice(0, MAX_MIX_CATEGORIES);
   const pools = await Promise.all(refs.map((id) => categoryPool(env, id).catch(() => [] as RoomQuestion[])));
-  const picked = pickBalanced(pools, need, avoid);
+  // 15 saniyede okunamayacak uzun sorular elenir; kısa soru yetmezse oda
+  // açılabilsin diye uzunlar en sona eklenir.
+  const shortPools = pools.map((p) => p.filter(isDuelSized));
+  let picked = pickBalanced(shortPools, need, avoid);
+  if (picked.length < need) {
+    const used = new Set(picked.map((q) => q.id ?? q.prompt));
+    const size = (q: RoomQuestion) => q.prompt.length + q.options.join('').length;
+    const rest = pools
+      .flat()
+      .filter((q) => !isDuelSized(q) && !used.has(q.id ?? q.prompt))
+      .sort((a, b) => size(a) - size(b));
+    picked = picked.concat(rest.slice(0, need - picked.length));
+  }
   // Altın soru olmadan da oynanabilir; asıl sorular eksikse oda kurulmaz.
   if (picked.length < config.count) throw new NotEnoughQuestions(picked.length);
   return picked;

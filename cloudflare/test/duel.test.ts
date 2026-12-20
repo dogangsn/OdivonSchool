@@ -248,3 +248,16 @@ assert.equal(istanbulWeek(Date.parse('2026-01-01T12:00:00Z')), '2026-W01');
 }
 
 console.log('duel tests ok');
+
+// Uzun sorular düelloya gelmez; kısa soru yetmezse en kısa uzunlarla tamamlanır.
+{
+  const { isDuelSized, preferDuelSized, DUEL_MAX_PROMPT_CHARS } = await import('../../src/app/core/duel');
+  const short = { prompt: '3 + 4 kaçtır?', options: ['5', '6', '7', '8'] };
+  const longPrompt = { prompt: 'a'.repeat(DUEL_MAX_PROMPT_CHARS + 1), options: ['1', '2'] };
+  const longOptions = { prompt: 'Hangisi doğrudur?', options: ['x'.repeat(80), 'y'.repeat(80), 'z'.repeat(80)] };
+  assert.equal(isDuelSized(short), true);
+  assert.equal(isDuelSized(longPrompt), false, 'uzun soru kökü');
+  assert.equal(isDuelSized(longOptions), false, 'uzun şıklar');
+  assert.deepEqual(preferDuelSized([longPrompt, short, longOptions], 1), [short]);
+  assert.deepEqual(preferDuelSized([longPrompt, short, longOptions], 2), [short, longPrompt], 'en kısa uzunla tamamlar');
+}
