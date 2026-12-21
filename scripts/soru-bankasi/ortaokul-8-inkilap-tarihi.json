@@ -1,70 +1,1570 @@
 {
   "ortaokul-8-t-c-inkilap-tarihi-ve-ataturkculuk-t1": [
-    {"o": "İTA.8.1.2", "d": 1, "q": "Mustafa Kemal'e \"Kemal\" adını veren kimdir?", "s": ["Matematik öğretmeni Mustafa Efendi", "Babası Ali Rıza Efendi", "Annesi Zübeyde Hanım", "Şemsi Efendi"], "a": 0, "e": "Selanik Askerî Rüştiyesi'ndeki matematik öğretmeni Mustafa Efendi, onun başarısı nedeniyle \"Kemal\" (olgunluk, mükemmellik) adını vermiştir."},
-    {"o": "İTA.8.1.1", "d": 2, "q": "Mustafa Kemal'in doğduğu yıllarda Selanik'in çok kültürlü bir şehir olması onun hangi özelliğinin gelişmesine katkı sağlamıştır?", "s": ["Farklı fikirleri tanıyıp açık görüşlü olmasına", "Sadece askerlikle ilgilenmesine", "Yabancı dil öğrenmemesine", "Dünyadan habersiz kalmasına"], "a": 0, "e": "Selanik farklı kültürlerin bir arada yaşadığı, yeni fikirlerin yayıldığı bir liman şehriydi. Bu ortam Mustafa Kemal'in geniş bir bakış açısı kazanmasına katkı sağladı."},
-    {"o": "İTA.8.1.2", "d": 2, "q": "Mustafa Kemal'in ilk okulu olan ve babasının isteğiyle gittiği modern eğitim veren okul hangisidir?", "s": ["Şemsi Efendi Okulu", "Mahalle Mektebi", "Manastır Askerî İdadisi", "Harbiye"], "a": 0, "e": "Mustafa Kemal annesinin isteğiyle Mahalle Mektebi'ne başlamış, babasının isteğiyle modern eğitim veren Şemsi Efendi Okulu'na geçmiştir."},
-    {"o": "İTA.8.1.3", "d": 2, "q": "\"Benim naçiz vücudum elbet bir gün toprak olacaktır, fakat Türkiye Cumhuriyeti ilelebet payidar kalacaktır.\" sözü Atatürk'ün hangi özelliğini yansıtır?", "s": ["İleri görüşlülüğünü ve vatanseverliğini", "Sanatçı yönünü", "Sporculuğunu", "Kararsızlığını"], "a": 0, "e": "Atatürk bu sözle kendi hayatından çok Cumhuriyet'in geleceğini önemsediğini gösterir; bu, onun vatanseverliğini ve ileri görüşlülüğünü yansıtır."},
-    {"o": "İTA.8.1.1", "d": 3, "q": "Mustafa Kemal'in doğduğu dönemde Osmanlı Devleti'nin genel durumu için hangisi söylenebilir?", "s": ["Toprak kaybeden ve ekonomik sıkıntılar yaşayan bir devletti.", "Dünyanın en güçlü ekonomisine sahipti.", "Hiçbir savaşa girmemişti.", "Sanayi devrimini ilk başlatan devletti."], "a": 0, "e": "XIX. yüzyılın sonunda Osmanlı Devleti toprak kayıpları, dış borçlar ve iç karışıklıklarla zayıflamış bir durumdaydı."},
-    {"o": "İTA.8.1.1", "d": 2, "q": "Mustafa Kemal'in doğduğu yıllarda Avrupa'da yaygınlaşan ve çok uluslu Osmanlı Devleti'ni dağılma tehlikesiyle karşı karşıya bırakan akım hangisidir?", "s": ["Milliyetçilik", "Liberalizm", "Sosyalizm", "Kapitalizm"], "a": 0, "e": "Fransız İhtilali ile yayılan milliyetçilik akımı, farklı milletleri barındıran Osmanlı'da ayrılık hareketlerine yol açmıştır."},
-    {"o": "İTA.8.1.1", "d": 2, "q": "Osmanlı Devleti'nin dış borçlarını ödeyemez hâle gelmesi üzerine 1881'de kurulan ve devletin bazı gelirlerine el koyan kuruluş hangisidir?", "s": ["Düyun-u Umumiye", "Divan-ı Hümayun", "Meclis-i Mebusan", "Ziraat Bankası"], "a": 0, "e": "Düyun-u Umumiye, alacaklı devletlerin Osmanlı gelirlerinin bir kısmına doğrudan el koymasını sağlayan kuruluştur."},
-    {"o": "İTA.8.1.1", "d": 3, "q": "Mustafa Kemal'in doğduğu dönemde Osmanlı ekonomisinin dışa bağımlı olmasının en önemli nedeni hangisidir?", "s": ["Kapitülasyonlar ve alınan dış borçlar", "Sanayinin çok gelişmiş olması", "Tarımın terk edilmesi", "Ticaretin tamamen yasaklanması"], "a": 0, "e": "Yabancılara tanınan ekonomik ayrıcalıklar ve ödenemeyen dış borçlar Osmanlı ekonomisini dışa bağımlı hâle getirmiştir."},
-    {"o": "İTA.8.1.2", "d": 2, "q": "Mustafa Kemal'in Harbiye'den sonra kurmay yüzbaşı olarak mezun olduğu okul hangisidir?", "s": ["Harp Akademisi", "Askerî Rüştiye", "Manastır Askerî İdadisi", "Şemsi Efendi Mektebi"], "a": 0, "e": "Mustafa Kemal 1905'te Harp Akademisi'nden kurmay yüzbaşı rütbesiyle mezun olmuştur."},
-    {"o": "İTA.8.1.2", "d": 2, "q": "Mustafa Kemal'in Trablusgarp Savaşı'nda görev yaptığı ve İtalyanlara karşı başarı kazandığı yer hangisidir?", "s": ["Tobruk", "Anafartalar", "Sakarya", "Dumlupınar"], "a": 0, "e": "Mustafa Kemal, Trablusgarp Savaşı sırasında Tobruk'ta İtalyanlara karşı başarılı bir savunma yürütmüştür."},
-    {"o": "İTA.8.1.2", "d": 3, "q": "Mustafa Kemal'in Manastır Askerî İdadisi'nde okurken Namık Kemal'in şiirlerinden etkilenmesi onun hangi yönünü geliştirmiştir?", "s": ["Vatanseverlik ve hürriyet düşüncesini", "Ticarete olan ilgisini", "Spor yeteneğini", "Müzik bilgisini"], "a": 0, "e": "Vatan ve hürriyet şairi Namık Kemal'in eserleri, Mustafa Kemal'in vatanseverlik ve özgürlük düşüncesini beslemiştir."},
-    {"o": "İTA.8.1.3", "d": 2, "q": "\"Hayatta en hakiki mürşit ilimdir.\" sözü Atatürk'ün hangi kişilik özelliğini yansıtır?", "s": ["Akılcı ve bilime önem veren", "Sabırsız", "Duygusal", "Gösterişe düşkün"], "a": 0, "e": "Bu söz Atatürk'ün yol gösterici olarak bilimi ve aklı benimsediğini gösterir."},
-    {"o": "İTA.8.1.3", "d": 2, "q": "Atatürk'ün Kurtuluş Savaşı'nı planlarken düşmanın gücünü ve kendi imkânlarını dikkatle hesaplaması hangi özelliğini gösterir?", "s": ["İleri görüşlülük ve planlı çalışma", "Aceleci olma", "Bencillik", "Kararsızlık"], "a": 0, "e": "Olayları önceden değerlendirip plan yapması, Atatürk'ün ileri görüşlü ve sistemli çalışan bir lider olduğunu gösterir."},
-    {"o": "İTA.8.1.3", "d": 3, "q": "Atatürk'ün Türkçe ve tarih çalışmaları için Türk Dil Kurumu ile Türk Tarih Kurumunu kurdurması hangi kişilik özelliğiyle ilgilidir?", "s": ["Millî kültüre ve bilime önem vermesi", "Sanattan uzak durması", "Yalnızca askerlikle ilgilenmesi", "Geleneklere karşı olması"], "a": 0, "e": "Bu kurumlar, Atatürk'ün Türk dilini ve tarihini bilimsel yöntemlerle araştırmaya verdiği önemi gösterir."},
-    {"o": "İTA.8.1.2", "d": 2, "q": "Mustafa Kemal'in doğduğu şehir hangisidir?", "s": ["Selanik", "Manastır", "İstanbul", "Sofya"], "a": 0, "e": "Mustafa Kemal 1881 yılında Selanik'te doğmuştur."}
+    {
+      "o": "İTA.8.1.2",
+      "d": 1,
+      "q": "Mustafa Kemal'e \"Kemal\" adını veren kimdir?",
+      "s": [
+        "Matematik öğretmeni Mustafa Efendi",
+        "Babası Ali Rıza Efendi",
+        "Annesi Zübeyde Hanım",
+        "Şemsi Efendi"
+      ],
+      "a": 0,
+      "e": "Selanik Askerî Rüştiyesi'ndeki matematik öğretmeni Mustafa Efendi, onun başarısı nedeniyle \"Kemal\" (olgunluk, mükemmellik) adını vermiştir."
+    },
+    {
+      "o": "İTA.8.1.1",
+      "d": 2,
+      "q": "Mustafa Kemal'in doğduğu yıllarda Selanik'in çok kültürlü bir şehir olması onun hangi özelliğinin gelişmesine katkı sağlamıştır?",
+      "s": [
+        "Farklı fikirleri tanıyıp açık görüşlü olmasına",
+        "Sadece askerlikle ilgilenmesine",
+        "Yabancı dil öğrenmemesine",
+        "Dünyadan habersiz kalmasına"
+      ],
+      "a": 0,
+      "e": "Selanik farklı kültürlerin bir arada yaşadığı, yeni fikirlerin yayıldığı bir liman şehriydi. Bu ortam Mustafa Kemal'in geniş bir bakış açısı kazanmasına katkı sağladı."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 2,
+      "q": "Mustafa Kemal'in ilk okulu olan ve babasının isteğiyle gittiği modern eğitim veren okul hangisidir?",
+      "s": [
+        "Şemsi Efendi Okulu",
+        "Mahalle Mektebi",
+        "Manastır Askerî İdadisi",
+        "Harbiye"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal annesinin isteğiyle Mahalle Mektebi'ne başlamış, babasının isteğiyle modern eğitim veren Şemsi Efendi Okulu'na geçmiştir."
+    },
+    {
+      "o": "İTA.8.1.3",
+      "d": 2,
+      "q": "\"Benim naçiz vücudum elbet bir gün toprak olacaktır, fakat Türkiye Cumhuriyeti ilelebet payidar kalacaktır.\" sözü Atatürk'ün hangi özelliğini yansıtır?",
+      "s": [
+        "İleri görüşlülüğünü ve vatanseverliğini",
+        "Sanatçı yönünü",
+        "Sporculuğunu",
+        "Kararsızlığını"
+      ],
+      "a": 0,
+      "e": "Atatürk bu sözle kendi hayatından çok Cumhuriyet'in geleceğini önemsediğini gösterir; bu, onun vatanseverliğini ve ileri görüşlülüğünü yansıtır."
+    },
+    {
+      "o": "İTA.8.1.1",
+      "d": 3,
+      "q": "Mustafa Kemal'in doğduğu dönemde Osmanlı Devleti'nin genel durumu için hangisi söylenebilir?",
+      "s": [
+        "Toprak kaybeden ve ekonomik sıkıntılar yaşayan bir devletti.",
+        "Dünyanın en güçlü ekonomisine sahipti.",
+        "Hiçbir savaşa girmemişti.",
+        "Sanayi devrimini ilk başlatan devletti."
+      ],
+      "a": 0,
+      "e": "XIX. yüzyılın sonunda Osmanlı Devleti toprak kayıpları, dış borçlar ve iç karışıklıklarla zayıflamış bir durumdaydı."
+    },
+    {
+      "o": "İTA.8.1.1",
+      "d": 2,
+      "q": "Mustafa Kemal'in doğduğu yıllarda Avrupa'da yaygınlaşan ve çok uluslu Osmanlı Devleti'ni dağılma tehlikesiyle karşı karşıya bırakan akım hangisidir?",
+      "s": [
+        "Milliyetçilik",
+        "Liberalizm",
+        "Sosyalizm",
+        "Kapitalizm"
+      ],
+      "a": 0,
+      "e": "Fransız İhtilali ile yayılan milliyetçilik akımı, farklı milletleri barındıran Osmanlı'da ayrılık hareketlerine yol açmıştır."
+    },
+    {
+      "o": "İTA.8.1.1",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin dış borçlarını ödeyemez hâle gelmesi üzerine 1881'de kurulan ve devletin bazı gelirlerine el koyan kuruluş hangisidir?",
+      "s": [
+        "Düyun-u Umumiye",
+        "Divan-ı Hümayun",
+        "Meclis-i Mebusan",
+        "Ziraat Bankası"
+      ],
+      "a": 0,
+      "e": "Düyun-u Umumiye, alacaklı devletlerin Osmanlı gelirlerinin bir kısmına doğrudan el koymasını sağlayan kuruluştur."
+    },
+    {
+      "o": "İTA.8.1.1",
+      "d": 3,
+      "q": "Mustafa Kemal'in doğduğu dönemde Osmanlı ekonomisinin dışa bağımlı olmasının en önemli nedeni hangisidir?",
+      "s": [
+        "Kapitülasyonlar ve alınan dış borçlar",
+        "Sanayinin çok gelişmiş olması",
+        "Tarımın terk edilmesi",
+        "Ticaretin tamamen yasaklanması"
+      ],
+      "a": 0,
+      "e": "Yabancılara tanınan ekonomik ayrıcalıklar ve ödenemeyen dış borçlar Osmanlı ekonomisini dışa bağımlı hâle getirmiştir."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 2,
+      "q": "Mustafa Kemal'in Harbiye'den sonra kurmay yüzbaşı olarak mezun olduğu okul hangisidir?",
+      "s": [
+        "Harp Akademisi",
+        "Askerî Rüştiye",
+        "Manastır Askerî İdadisi",
+        "Şemsi Efendi Mektebi"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal 1905'te Harp Akademisi'nden kurmay yüzbaşı rütbesiyle mezun olmuştur."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 2,
+      "q": "Mustafa Kemal'in Trablusgarp Savaşı'nda görev yaptığı ve İtalyanlara karşı başarı kazandığı yer hangisidir?",
+      "s": [
+        "Tobruk",
+        "Anafartalar",
+        "Sakarya",
+        "Dumlupınar"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal, Trablusgarp Savaşı sırasında Tobruk'ta İtalyanlara karşı başarılı bir savunma yürütmüştür."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 3,
+      "q": "Mustafa Kemal'in Manastır Askerî İdadisi'nde okurken Namık Kemal'in şiirlerinden etkilenmesi onun hangi yönünü geliştirmiştir?",
+      "s": [
+        "Vatanseverlik ve hürriyet düşüncesini",
+        "Ticarete olan ilgisini",
+        "Spor yeteneğini",
+        "Müzik bilgisini"
+      ],
+      "a": 0,
+      "e": "Vatan ve hürriyet şairi Namık Kemal'in eserleri, Mustafa Kemal'in vatanseverlik ve özgürlük düşüncesini beslemiştir."
+    },
+    {
+      "o": "İTA.8.1.3",
+      "d": 2,
+      "q": "\"Hayatta en hakiki mürşit ilimdir.\" sözü Atatürk'ün hangi kişilik özelliğini yansıtır?",
+      "s": [
+        "Akılcı ve bilime önem veren",
+        "Sabırsız",
+        "Duygusal",
+        "Gösterişe düşkün"
+      ],
+      "a": 0,
+      "e": "Bu söz Atatürk'ün yol gösterici olarak bilimi ve aklı benimsediğini gösterir."
+    },
+    {
+      "o": "İTA.8.1.3",
+      "d": 2,
+      "q": "Atatürk'ün Kurtuluş Savaşı'nı planlarken düşmanın gücünü ve kendi imkânlarını dikkatle hesaplaması hangi özelliğini gösterir?",
+      "s": [
+        "İleri görüşlülük ve planlı çalışma",
+        "Aceleci olma",
+        "Bencillik",
+        "Kararsızlık"
+      ],
+      "a": 0,
+      "e": "Olayları önceden değerlendirip plan yapması, Atatürk'ün ileri görüşlü ve sistemli çalışan bir lider olduğunu gösterir."
+    },
+    {
+      "o": "İTA.8.1.3",
+      "d": 3,
+      "q": "Atatürk'ün Türkçe ve tarih çalışmaları için Türk Dil Kurumu ile Türk Tarih Kurumunu kurdurması hangi kişilik özelliğiyle ilgilidir?",
+      "s": [
+        "Millî kültüre ve bilime önem vermesi",
+        "Sanattan uzak durması",
+        "Yalnızca askerlikle ilgilenmesi",
+        "Geleneklere karşı olması"
+      ],
+      "a": 0,
+      "e": "Bu kurumlar, Atatürk'ün Türk dilini ve tarihini bilimsel yöntemlerle araştırmaya verdiği önemi gösterir."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 2,
+      "q": "Mustafa Kemal'in doğduğu şehir hangisidir?",
+      "s": [
+        "Selanik",
+        "Manastır",
+        "İstanbul",
+        "Sofya"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal 1881 yılında Selanik'te doğmuştur."
+    },
+    {
+      "o": "İTA.8.1.1",
+      "d": 2,
+      "q": "1789 Fransız İhtilali'nin dünyaya yaydığı hangi fikir, çok uluslu Osmanlı Devleti'ni en fazla sarsmıştır?",
+      "s": [
+        "Milliyetçilik",
+        "Feodalizm",
+        "Skolastik düşünce",
+        "Merkantilizm"
+      ],
+      "a": 0,
+      "e": "Milliyetçilik akımı, Osmanlı bünyesindeki azınlıkların bağımsızlık için isyan etmesine yol açmıştır."
+    },
+    {
+      "o": "İTA.8.1.1",
+      "d": 2,
+      "q": "Osmanlı Devleti'ni dağılmaktan kurtarmak için din, dil ve ırk ayrımı yapmadan herkesi eşit sayan fikir akımı hangisidir?",
+      "s": [
+        "Osmanlıcılık",
+        "Türkçülük",
+        "İslamcılık",
+        "Batıcılık"
+      ],
+      "a": 0,
+      "e": "Osmanlıcılık, imparatorluk sınırları içindeki tüm unsurları eşit vatandaşlık bağıyla bir arada tutmayı hedeflemiştir."
+    },
+    {
+      "o": "İTA.8.1.1",
+      "d": 3,
+      "q": "1876'da Kanun-i Esasi'nin ilan edilmesiyle Osmanlı Devleti'nde hangi yönetim sistemine geçilmiştir?",
+      "s": [
+        "Meşrutiyet",
+        "Cumhuriyet",
+        "Mutlak monarşi",
+        "Oligarşi"
+      ],
+      "a": 0,
+      "e": "I. Meşrutiyet ile padişahın yanında anayasa ve halkın seçtiği Mebusan Meclisi yönetime katılmıştır."
+    },
+    {
+      "o": "İTA.8.1.1",
+      "d": 2,
+      "q": "Avrupalı devletlere tanınan ve zamanla Osmanlı ekonomisini çökerten ticari ve hukuki ayrıcalıklara ne ad verilir?",
+      "s": [
+        "Kapitülasyon",
+        "Tımar",
+        "İltizam",
+        "Vakıf"
+      ],
+      "a": 0,
+      "e": "Kapitülasyonlar yerli sanayinin rekabet gücünü bitirerek Osmanlı'yı Avrupa'nın açık pazarı hâline getirmiştir."
+    },
+    {
+      "o": "İTA.8.1.1",
+      "d": 3,
+      "q": "Selanik'in önemli bir liman ve demiryolu kenti olması Mustafa Kemal'i hangi yönden etkilemiştir?",
+      "s": [
+        "Avrupa'daki yenilik ve fikirleri yakından izlemesini sağlamıştır",
+        "Tarımsal üretimi öğrenmesini sağlamıştır",
+        "Sadece askerî eğitim almasını zorunlu kılmıştır",
+        "Dış dünyaya kapalı büyümesine yol açmıştır"
+      ],
+      "a": 0,
+      "e": "Selanik'in Avrupa ile güçlü ulaşım ve basın bağları, Mustafa Kemal'in çağdaş düşüncelerle erken tanışmasını sağlamıştır."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 2,
+      "q": "Mustafa Kemal'in ilk görev yeri olan 5. Ordu hangi şehirde bulunuyordu?",
+      "s": [
+        "Şam",
+        "Sofya",
+        "Manastır",
+        "Selanik"
+      ],
+      "a": 0,
+      "e": "1905'te Harp Akademisinden mezun olan Mustafa Kemal, ilk görev yeri olan Şam'daki 5. Ordu'ya atanmıştır."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 2,
+      "q": "Mustafa Kemal'in Şam'da görev yaparken arkadaşlarıyla kurduğu gizli cemiyet hangisidir?",
+      "s": [
+        "Vatan ve Hürriyet Cemiyeti",
+        "İttihat ve Terakki Cemiyeti",
+        "Kilikyalılar Cemiyeti",
+        "Trakya Paşaeli Cemiyeti"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal, 1906'da Şam'da Vatan ve Hürriyet Cemiyetini kurarak özgürlükçü ve teşkilatçı yönünü göstermiştir."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 3,
+      "q": "Mustafa Kemal'in 31 Mart Olayı'nı bastırmak için Selanik'ten İstanbul'a gelen Hareket Ordusu'nda görev alması neyi gösterir?",
+      "s": [
+        "Meşrutiyet ve yenilik yanlısı tutumunu",
+        "Saltanatı mutlaklaştırma isteğini",
+        "Askerlikten ayrılmak istediğini",
+        "Sadece diplomasiyle ilgilendiğini"
+      ],
+      "a": 0,
+      "e": "Hareket Ordusu'nda kurmay başkanı olarak görev alması, meşrutiyet rejimini ve yenilikleri koruma kararlılığını gösterir."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 3,
+      "q": "Mustafa Kemal'in 1913'te Sofya Askerî Ataşesi olarak görev yapması ona hangi alanda deneyim kazandırmıştır?",
+      "s": [
+        "Diplomasi ve parlamenter sistem gözlemi",
+        "Denizcilik stratejisi",
+        "Kafkasya dağ savaşı",
+        "Sömürge yönetimi"
+      ],
+      "a": 0,
+      "e": "Sofya'da yabancı devlet temsilcileriyle ilişkiler kurmuş ve Bulgar parlamentosunu yakından gözlemlemiştir."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 2,
+      "q": "Mustafa Kemal'in Fransızca öğrenmesine ve tarih bilincinin gelişmesine büyük katkı sağlayan lise hangisidir?",
+      "s": [
+        "Manastır Askerî İdadisi",
+        "Selanik Mülkiye Rüştiyesi",
+        "Mahalle Mektebi",
+        "Şemsi Efendi Okulu"
+      ],
+      "a": 0,
+      "e": "Manastır Askerî İdadisinde tarih öğretmeni Kolağası Mehmet Tevfik Bey ve arkadaşları sayesinde fikir dünyası olgunlaşmıştır."
+    },
+    {
+      "o": "İTA.8.1.2",
+      "d": 3,
+      "q": "Mustafa Kemal'in 1910'da Fransa'da katıldığı ve hava gücünün önemini fark ettiği tatbikat hangisidir?",
+      "s": [
+        "Picardie Manevraları",
+        "Çanakkale Tatbikatı",
+        "Balkan Manevraları",
+        "Trablusgarp Harekâtı"
+      ],
+      "a": 0,
+      "e": "Picardie Manevraları'nda uçakların gelecekteki savaşlarda belirleyici olacağını öngörmüştür."
+    },
+    {
+      "o": "İTA.8.1.3",
+      "d": 2,
+      "q": "Mustafa Kemal'in Trablusgarp'a gazeteci kimliğiyle gizlice gidip yerel halkı İtalyanlara karşı örgütlemesi hangi özelliğini gösterir?",
+      "s": [
+        "Vatanseverliği ve teşkilatçılığı",
+        "Kaderci yaklaşımı",
+        "Yalnızca emir beklemesi",
+        "İçe kapanıklığı"
+      ],
+      "a": 0,
+      "e": "Zorlu şartlara rağmen gönüllü olarak cepheye gitmesi vatanseverliğini, halkı birleştirmesi teşkilatçılığını gösterir."
+    },
+    {
+      "o": "İTA.8.1.3",
+      "d": 3,
+      "q": "Mustafa Kemal'in I. Dünya Savaşı'nda Almanya'nın yenileceğini önceden tahmin etmesi hangi kişilik özelliğine örnektir?",
+      "s": [
+        "İleri görüşlülüğü",
+        "Sanatseverliği",
+        "Mütevazılığı",
+        "Çok yönlülüğü"
+      ],
+      "a": 0,
+      "e": "Gelişmeleri doğru analiz ederek gelecekteki sonuçları önceden öngörebilmesi ileri görüşlülüğüdür."
+    },
+    {
+      "o": "İTA.8.1.3",
+      "d": 2,
+      "q": "Mustafa Kemal'in hem askerî stratejist hem devlet adamı hem de geometri kitabı yazarı olması hangi özelliğini yansıtır?",
+      "s": [
+        "Çok yönlülüğü",
+        "Karamsarlığı",
+        "Sadece askerî kimliği",
+        "Gelenekçiliği"
+      ],
+      "a": 0,
+      "e": "Askerlik, siyaset, eğitim ve bilim gibi birçok farklı alanda eser ve liderlik ortaya koyması çok yönlülüğüdür."
+    },
+    {
+      "o": "İTA.8.1.3",
+      "d": 2,
+      "q": "Mustafa Kemal'in \"Ordunun siyasete karışmaması gerekir.\" görüşünü savunması neyi amaçlamıştır?",
+      "s": [
+        "Ordunun disiplinini ve asli görevini korumasını",
+        "Siyasi partilerin kapatılmasını",
+        "Askerliğin tamamen kaldırılmasını",
+        "Savaşların durdurulmasını"
+      ],
+      "a": 0,
+      "e": "Balkan Savaşları'ndaki yenilgide ordudaki siyasi çekişmelerin rolünü görmüş, ordunun siyasetten uzak durmasını savunmuştur."
+    }
   ],
   "ortaokul-8-t-c-inkilap-tarihi-ve-ataturkculuk-t2": [
-    {"o": "İTA.8.2.1", "d": 2, "q": "Birinci Dünya Savaşı'nı başlatan olay hangisidir?", "s": ["Avusturya-Macaristan veliahdının Saraybosna'da öldürülmesi", "Çanakkale Savaşı", "Mondros Ateşkes Antlaşması", "Fransız İhtilali"], "a": 0, "e": "Avusturya-Macaristan veliahdı Franz Ferdinand'ın 1914'te bir Sırp tarafından Saraybosna'da öldürülmesi savaşın görünürdeki nedenidir."},
-    {"o": "İTA.8.2.2", "d": 2, "q": "Osmanlı Devleti Birinci Dünya Savaşı'na hangi grubun yanında katılmıştır?", "s": ["İttifak Devletleri", "İtilaf Devletleri", "Tarafsız devletler", "Balkan Devletleri"], "a": 0, "e": "Osmanlı Devleti, Almanya ve Avusturya-Macaristan'ın bulunduğu İttifak Devletleri grubunda savaşa katılmıştır."},
-    {"o": "İTA.8.2.3", "d": 3, "q": "Çanakkale Cephesi'nde kazanılan zaferin sonuçlarından biri hangisidir?", "s": ["Rusya'ya yardım ulaştırılamaması ve savaşın uzaması", "Osmanlı'nın savaşı kazanması", "İstanbul'un işgal edilmesi", "Mondros'un imzalanması"], "a": 0, "e": "Çanakkale'nin geçilememesiyle İtilaf Devletleri Rusya'ya yardım ulaştıramadı. Bu durum savaşın uzamasına ve Rusya'da ihtilal çıkmasına katkı sağladı."},
-    {"o": "İTA.8.2.3", "d": 2, "q": "Mustafa Kemal'in \"Ben size taarruzu emretmiyorum, ölmeyi emrediyorum!\" sözünü söylediği cephe hangisidir?", "s": ["Çanakkale Cephesi", "Kafkas Cephesi", "Kanal Cephesi", "Irak Cephesi"], "a": 0, "e": "Bu söz, Çanakkale'de Arıburnu'nda (Conkbayırı) düşman ilerleyişini durdurmak için söylenmiştir."},
-    {"o": "İTA.8.2.4", "d": 3, "q": "Birinci Dünya Savaşı'nın sonunda Osmanlı Devleti'nin imzaladığı ateşkes antlaşması hangisidir?", "s": ["Mondros Ateşkes Antlaşması", "Lozan Antlaşması", "Mudanya Ateşkes Antlaşması", "Sevr Antlaşması"], "a": 0, "e": "Osmanlı Devleti 30 Ekim 1918'de Mondros Ateşkes Antlaşması'nı imzalayarak savaştan çekilmiştir."},
-    {"o": "İTA.8.2.1", "d": 2, "q": "Sanayi İnkılabı'nın Birinci Dünya Savaşı'nın çıkmasındaki rolü nedir?", "s": ["Ham madde ve pazar arayışı devletler arasındaki rekabeti artırmıştır", "Devletleri barışa yöneltmiştir", "Sömürgeciliği sona erdirmiştir", "Ticareti tamamen durdurmuştur"], "a": 0, "e": "Sanayileşen devletlerin ham madde ve pazar ihtiyacı sömürge rekabetini artırarak savaşın nedenleri arasında yer almıştır."},
-    {"o": "İTA.8.2.1", "d": 2, "q": "Birinci Dünya Savaşı öncesinde oluşan İtilaf Devletleri bloğunda hangi devletler yer alıyordu?", "s": ["İngiltere, Fransa, Rusya", "Almanya, Avusturya-Macaristan, İtalya", "Almanya, Osmanlı, Bulgaristan", "Japonya, Çin, Amerika"], "a": 0, "e": "İtilaf bloğunu İngiltere, Fransa ve Rusya oluşturuyordu; Almanya ve Avusturya-Macaristan ise İttifak bloğundaydı."},
-    {"o": "İTA.8.2.2", "d": 3, "q": "Osmanlı Devleti'nin Birinci Dünya Savaşı'na girme nedenlerinden biri hangisidir?", "s": ["Kaybettiği toprakları geri almak ve yalnızlıktan kurtulmak", "Sömürge kurmak", "Sanayisini geliştirmek", "Avrupa'ya göç etmek"], "a": 0, "e": "Osmanlı yönetimi, savaşa katılarak kaybedilen toprakları geri almayı ve siyasi yalnızlıktan kurtulmayı amaçlamıştır."},
-    {"o": "İTA.8.2.2", "d": 2, "q": "Osmanlı Devleti'nin Birinci Dünya Savaşı'na fiilen girmesine yol açan olay hangisidir?", "s": ["Yavuz ve Midilli gemilerinin Rus limanlarını bombalaması", "Saraybosna suikastı", "Mondros'un imzalanması", "Çanakkale Zaferi"], "a": 0, "e": "Osmanlı donanmasına katılan Yavuz ve Midilli'nin Rus limanlarını bombalamasıyla Osmanlı savaşa girmiştir."},
-    {"o": "İTA.8.2.3", "d": 2, "q": "Osmanlı Devleti'nin Almanya'nın isteğiyle İngilizlerin sömürge yollarını kesmek amacıyla açtığı cephe hangisidir?", "s": ["Kanal Cephesi", "Kafkas Cephesi", "Galiçya Cephesi", "Çanakkale Cephesi"], "a": 0, "e": "Kanal Cephesi, İngilizlerin Hindistan'a giden yolu olan Süveyş Kanalı'nı ele geçirmek amacıyla açılmıştır."},
-    {"o": "İTA.8.2.3", "d": 3, "q": "Sarıkamış Harekâtı'nda çok sayıda Osmanlı askerinin şehit olmasının temel nedeni nedir?", "s": ["Ağır kış şartları ve yetersiz kıyafet", "Deniz savaşında yenilmek", "Çöl sıcağı", "Salgın hastalığın sadece düşmanı etkilemesi"], "a": 0, "e": "Kafkas Cephesi'ndeki Sarıkamış Harekâtı'nda askerlerin büyük kısmı ağır kış şartları ve donma nedeniyle şehit olmuştur."},
-    {"o": "İTA.8.2.3", "d": 2, "q": "Çanakkale Cephesi'nin açılmasında İtilaf Devletlerinin amaçlarından biri hangisidir?", "s": ["Boğazları ele geçirip Rusya'ya yardım ulaştırmak", "Süveyş Kanalı'nı korumak", "Kafkasya'yı almak", "Yemen'i ele geçirmek"], "a": 0, "e": "İtilaf Devletleri Boğazları alarak müttefikleri Rusya'ya yardım göndermeyi ve Osmanlı'yı savaş dışı bırakmayı amaçlamıştır."},
-    {"o": "İTA.8.2.4", "d": 3, "q": "Birinci Dünya Savaşı sonunda Osmanlı'nın topraklarının büyük kısmını kaybetmesi ve imparatorlukların yıkılması savaşın hangi sonucunu gösterir?", "s": ["Dünyanın siyasi haritasının değişmesini", "Sömürgeciliğin güçlenmemesini", "Hiçbir devletin toprak kaybetmemesini", "Savaşın kısa sürmesini"], "a": 0, "e": "Osmanlı, Rus, Alman ve Avusturya-Macaristan imparatorluklarının yıkılmasıyla dünyanın siyasi haritası değişmiştir."},
-    {"o": "İTA.8.2.4", "d": 2, "q": "Birinci Dünya Savaşı sonrasında barışı korumak amacıyla kurulan uluslararası kuruluş hangisidir?", "s": ["Cemiyet-i Akvam (Milletler Cemiyeti)", "Birleşmiş Milletler", "NATO", "Avrupa Birliği"], "a": 0, "e": "Savaştan sonra dünya barışını korumak amacıyla Milletler Cemiyeti kurulmuştur; BM ise İkinci Dünya Savaşı'ndan sonra kurulmuştur."},
-    {"o": "İTA.8.2.5", "d": 2, "q": "Birinci Dünya Savaşı'nın Türk toplumu üzerindeki etkilerinden biri hangisidir?", "s": ["Çok sayıda insanın şehit olması ve ekonominin çökmesi", "Nüfusun hızla artması", "Sanayinin gelişmesi", "Toprakların genişlemesi"], "a": 0, "e": "Savaş, Türk toplumunda büyük can kayıplarına, yoksulluğa ve ekonomik çöküntüye neden olmuştur."}
+    {
+      "o": "İTA.8.2.1",
+      "d": 2,
+      "q": "Birinci Dünya Savaşı'nı başlatan olay hangisidir?",
+      "s": [
+        "Avusturya-Macaristan veliahdının Saraybosna'da öldürülmesi",
+        "Çanakkale Savaşı",
+        "Mondros Ateşkes Antlaşması",
+        "Fransız İhtilali"
+      ],
+      "a": 0,
+      "e": "Avusturya-Macaristan veliahdı Franz Ferdinand'ın 1914'te bir Sırp tarafından Saraybosna'da öldürülmesi savaşın görünürdeki nedenidir."
+    },
+    {
+      "o": "İTA.8.2.2",
+      "d": 2,
+      "q": "Osmanlı Devleti Birinci Dünya Savaşı'na hangi grubun yanında katılmıştır?",
+      "s": [
+        "İttifak Devletleri",
+        "İtilaf Devletleri",
+        "Tarafsız devletler",
+        "Balkan Devletleri"
+      ],
+      "a": 0,
+      "e": "Osmanlı Devleti, Almanya ve Avusturya-Macaristan'ın bulunduğu İttifak Devletleri grubunda savaşa katılmıştır."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 3,
+      "q": "Çanakkale Cephesi'nde kazanılan zaferin sonuçlarından biri hangisidir?",
+      "s": [
+        "Rusya'ya yardım ulaştırılamaması ve savaşın uzaması",
+        "Osmanlı'nın savaşı kazanması",
+        "İstanbul'un işgal edilmesi",
+        "Mondros'un imzalanması"
+      ],
+      "a": 0,
+      "e": "Çanakkale'nin geçilememesiyle İtilaf Devletleri Rusya'ya yardım ulaştıramadı. Bu durum savaşın uzamasına ve Rusya'da ihtilal çıkmasına katkı sağladı."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 2,
+      "q": "Mustafa Kemal'in \"Ben size taarruzu emretmiyorum, ölmeyi emrediyorum!\" sözünü söylediği cephe hangisidir?",
+      "s": [
+        "Çanakkale Cephesi",
+        "Kafkas Cephesi",
+        "Kanal Cephesi",
+        "Irak Cephesi"
+      ],
+      "a": 0,
+      "e": "Bu söz, Çanakkale'de Arıburnu'nda (Conkbayırı) düşman ilerleyişini durdurmak için söylenmiştir."
+    },
+    {
+      "o": "İTA.8.2.4",
+      "d": 3,
+      "q": "Birinci Dünya Savaşı'nın sonunda Osmanlı Devleti'nin imzaladığı ateşkes antlaşması hangisidir?",
+      "s": [
+        "Mondros Ateşkes Antlaşması",
+        "Lozan Antlaşması",
+        "Mudanya Ateşkes Antlaşması",
+        "Sevr Antlaşması"
+      ],
+      "a": 0,
+      "e": "Osmanlı Devleti 30 Ekim 1918'de Mondros Ateşkes Antlaşması'nı imzalayarak savaştan çekilmiştir."
+    },
+    {
+      "o": "İTA.8.2.1",
+      "d": 2,
+      "q": "Sanayi İnkılabı'nın Birinci Dünya Savaşı'nın çıkmasındaki rolü nedir?",
+      "s": [
+        "Ham madde ve pazar arayışı devletler arasındaki rekabeti artırmıştır",
+        "Devletleri barışa yöneltmiştir",
+        "Sömürgeciliği sona erdirmiştir",
+        "Ticareti tamamen durdurmuştur"
+      ],
+      "a": 0,
+      "e": "Sanayileşen devletlerin ham madde ve pazar ihtiyacı sömürge rekabetini artırarak savaşın nedenleri arasında yer almıştır."
+    },
+    {
+      "o": "İTA.8.2.1",
+      "d": 2,
+      "q": "Birinci Dünya Savaşı öncesinde oluşan İtilaf Devletleri bloğunda hangi devletler yer alıyordu?",
+      "s": [
+        "İngiltere, Fransa, Rusya",
+        "Almanya, Avusturya-Macaristan, İtalya",
+        "Almanya, Osmanlı, Bulgaristan",
+        "Japonya, Çin, Amerika"
+      ],
+      "a": 0,
+      "e": "İtilaf bloğunu İngiltere, Fransa ve Rusya oluşturuyordu; Almanya ve Avusturya-Macaristan ise İttifak bloğundaydı."
+    },
+    {
+      "o": "İTA.8.2.2",
+      "d": 3,
+      "q": "Osmanlı Devleti'nin Birinci Dünya Savaşı'na girme nedenlerinden biri hangisidir?",
+      "s": [
+        "Kaybettiği toprakları geri almak ve yalnızlıktan kurtulmak",
+        "Sömürge kurmak",
+        "Sanayisini geliştirmek",
+        "Avrupa'ya göç etmek"
+      ],
+      "a": 0,
+      "e": "Osmanlı yönetimi, savaşa katılarak kaybedilen toprakları geri almayı ve siyasi yalnızlıktan kurtulmayı amaçlamıştır."
+    },
+    {
+      "o": "İTA.8.2.2",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin Birinci Dünya Savaşı'na fiilen girmesine yol açan olay hangisidir?",
+      "s": [
+        "Yavuz ve Midilli gemilerinin Rus limanlarını bombalaması",
+        "Saraybosna suikastı",
+        "Mondros'un imzalanması",
+        "Çanakkale Zaferi"
+      ],
+      "a": 0,
+      "e": "Osmanlı donanmasına katılan Yavuz ve Midilli'nin Rus limanlarını bombalamasıyla Osmanlı savaşa girmiştir."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin Almanya'nın isteğiyle İngilizlerin sömürge yollarını kesmek amacıyla açtığı cephe hangisidir?",
+      "s": [
+        "Kanal Cephesi",
+        "Kafkas Cephesi",
+        "Galiçya Cephesi",
+        "Çanakkale Cephesi"
+      ],
+      "a": 0,
+      "e": "Kanal Cephesi, İngilizlerin Hindistan'a giden yolu olan Süveyş Kanalı'nı ele geçirmek amacıyla açılmıştır."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 3,
+      "q": "Sarıkamış Harekâtı'nda çok sayıda Osmanlı askerinin şehit olmasının temel nedeni nedir?",
+      "s": [
+        "Ağır kış şartları ve yetersiz kıyafet",
+        "Deniz savaşında yenilmek",
+        "Çöl sıcağı",
+        "Salgın hastalığın sadece düşmanı etkilemesi"
+      ],
+      "a": 0,
+      "e": "Kafkas Cephesi'ndeki Sarıkamış Harekâtı'nda askerlerin büyük kısmı ağır kış şartları ve donma nedeniyle şehit olmuştur."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 2,
+      "q": "Çanakkale Cephesi'nin açılmasında İtilaf Devletlerinin amaçlarından biri hangisidir?",
+      "s": [
+        "Boğazları ele geçirip Rusya'ya yardım ulaştırmak",
+        "Süveyş Kanalı'nı korumak",
+        "Kafkasya'yı almak",
+        "Yemen'i ele geçirmek"
+      ],
+      "a": 0,
+      "e": "İtilaf Devletleri Boğazları alarak müttefikleri Rusya'ya yardım göndermeyi ve Osmanlı'yı savaş dışı bırakmayı amaçlamıştır."
+    },
+    {
+      "o": "İTA.8.2.4",
+      "d": 3,
+      "q": "Birinci Dünya Savaşı sonunda Osmanlı'nın topraklarının büyük kısmını kaybetmesi ve imparatorlukların yıkılması savaşın hangi sonucunu gösterir?",
+      "s": [
+        "Dünyanın siyasi haritasının değişmesini",
+        "Sömürgeciliğin güçlenmemesini",
+        "Hiçbir devletin toprak kaybetmemesini",
+        "Savaşın kısa sürmesini"
+      ],
+      "a": 0,
+      "e": "Osmanlı, Rus, Alman ve Avusturya-Macaristan imparatorluklarının yıkılmasıyla dünyanın siyasi haritası değişmiştir."
+    },
+    {
+      "o": "İTA.8.2.4",
+      "d": 2,
+      "q": "Birinci Dünya Savaşı sonrasında barışı korumak amacıyla kurulan uluslararası kuruluş hangisidir?",
+      "s": [
+        "Cemiyet-i Akvam (Milletler Cemiyeti)",
+        "Birleşmiş Milletler",
+        "NATO",
+        "Avrupa Birliği"
+      ],
+      "a": 0,
+      "e": "Savaştan sonra dünya barışını korumak amacıyla Milletler Cemiyeti kurulmuştur; BM ise İkinci Dünya Savaşı'ndan sonra kurulmuştur."
+    },
+    {
+      "o": "İTA.8.2.5",
+      "d": 2,
+      "q": "Birinci Dünya Savaşı'nın Türk toplumu üzerindeki etkilerinden biri hangisidir?",
+      "s": [
+        "Çok sayıda insanın şehit olması ve ekonominin çökmesi",
+        "Nüfusun hızla artması",
+        "Sanayinin gelişmesi",
+        "Toprakların genişlemesi"
+      ],
+      "a": 0,
+      "e": "Savaş, Türk toplumunda büyük can kayıplarına, yoksulluğa ve ekonomik çöküntüye neden olmuştur."
+    },
+    {
+      "o": "İTA.8.2.1",
+      "d": 2,
+      "q": "I. Dünya Savaşı öncesinde Almanya, Avusturya-Macaristan ve İtalya'nın oluşturduğu blok hangisidir?",
+      "s": [
+        "Üçlü İttifak (Bağlaşma) Devletleri",
+        "Üçlü İtilaf Devletleri",
+        "Balkan Antantı",
+        "Sadabat Paktı"
+      ],
+      "a": 0,
+      "e": "Savaş öncesi Almanya, Avusturya-Macaristan ve İtalya Üçlü İttifak bloğunu kurmuştur (İtalya savaşta taraf değiştirmiştir)."
+    },
+    {
+      "o": "İTA.8.2.1",
+      "d": 2,
+      "q": "Almanya ile Fransa arasındaki hangi kömür ve demir bölgesi I. Dünya Savaşı'nın özel nedenlerinden biridir?",
+      "s": [
+        "Alsas-Loren",
+        "Kırım",
+        "Trablusgarp",
+        "Süveyş"
+      ],
+      "a": 0,
+      "e": "Zengin kömür yataklarına sahip Alsas-Loren bölgesi üzerindeki rekabet Almanya ile Fransa'yı karşı karşıya getirmiştir."
+    },
+    {
+      "o": "İTA.8.2.1",
+      "d": 3,
+      "q": "Rusya'nın Balkanlardaki Slav topluluklarını kendi çatısı altında birleştirme politikasına ne ad verilir?",
+      "s": [
+        "Panslavizm",
+        "Panislamizm",
+        "Sömürgecilik",
+        "Mandacılık"
+      ],
+      "a": 0,
+      "e": "Rusya, Panslavizm politikasıyla Balkanlarda etkinliğini artırmayı ve sıcak denizlere inmeyi hedeflemiştir."
+    },
+    {
+      "o": "İTA.8.2.2",
+      "d": 2,
+      "q": "Almanya'nın Osmanlı Devleti'ni kendi yanında savaşa çekmek istemesinin nedenlerinden biri hangisidir?",
+      "s": [
+        "Yeni cepheler açarak kendi üzerindeki savaş yükünü hafifletmek",
+        "Osmanlı sanayisinden uçak satın almak",
+        "Osmanlı'nın tüm borçlarını silmek",
+        "İngiltere ile barış yapmak"
+      ],
+      "a": 0,
+      "e": "Almanya, Osmanlı'nın jeopolitik konumundan ve halifelik gücünden yararlanıp İtilaf güçlerini bölmeyi amaçlamıştır."
+    },
+    {
+      "o": "İTA.8.2.2",
+      "d": 3,
+      "q": "Osmanlı Devleti I. Dünya Savaşı başladığında ilk olarak hangi adımı atmıştır?",
+      "s": [
+        "Tarafsızlığını ilan edip Boğazları kapattı ve kapitülasyonları tek taraflı kaldırdı",
+        "Hemen İngiltere'ye savaş açtı",
+        "Mondros Ateşkesi'ni imzaladı",
+        "Tüm ordusunu terhis etti"
+      ],
+      "a": 0,
+      "e": "Osmanlı başlangıçta tarafsızlık ilan etmiş, genel seferberlik başlatmış ve kapitülasyonları kaldırdığını duyurmuştur."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin I. Dünya Savaşı'nda açtığı iki taarruz cephesi hangileridir?",
+      "s": [
+        "Kafkas ve Kanal cepheleri",
+        "Çanakkale ve Irak cepheleri",
+        "Suriye ve Hicaz cepheleri",
+        "Galiçya ve Makedonya cepheleri"
+      ],
+      "a": 0,
+      "e": "Kafkas Cephesi Rusya'ya karşı, Kanal Cephesi ise İngiltere'ye karşı açılan taarruz cepheleridir."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 3,
+      "q": "Mustafa Kemal'in Kafkas Cephesi'nde Ruslardan geri aldığı iki şehir hangisidir?",
+      "s": [
+        "Muş ve Bitlis",
+        "Kars ve Ardahan",
+        "İzmir ve Bursa",
+        "Edirne ve Kırklareli"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal 16. Kolordu Komutanı olarak 1916'da Muş ve Bitlis'i Rus işgalinden kurtarmıştır."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 3,
+      "q": "Irak Cephesi'nde Osmanlı ordusunun İngiliz birliklerini esir alarak kazandığı önemli zafer hangisidir?",
+      "s": [
+        "Kut'ül Amare Zaferi",
+        "Sakarya Zaferi",
+        "İnönü Zaferi",
+        "Dumlupınar Zaferi"
+      ],
+      "a": 0,
+      "e": "1916'da Halil Paşa komutasındaki Osmanlı birlikleri Kut'ül Amare'de İngiliz ordusunu teslim almıştır."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 2,
+      "q": "Osmanlı Devleti'nin müttefiklerine yardım amacıyla sınırları dışında savaştığı cepheler hangileridir?",
+      "s": [
+        "Galiçya, Romanya ve Makedonya",
+        "Çanakkale, Irak ve Yemen",
+        "Kafkas, Kanal ve Suriye",
+        "Hicaz, Filistin ve Irak"
+      ],
+      "a": 0,
+      "e": "Galiçya, Romanya ve Makedonya cepheleri Avusturya-Macaristan ve Bulgaristan'a destek için açılan yardım cepheleridir."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 3,
+      "q": "Çanakkale Cephesi'nde düşmanın çıkarma yapacağı yerleri önceden doğru tahmin eden Mustafa Kemal'in başarısı hangi bölgelerde öne çıkmıştır?",
+      "s": [
+        "Anafartalar, Conkbayırı ve Arıburnu",
+        "Sarıkamış ve Erzurum",
+        "Kut'ül Amare ve Basra",
+        "Süveyş ve Sina"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal Arıburnu, Conkbayırı ve Anafartalar'daki üstün komutanlığıyla \"Anafartalar Kahramanı\" olarak tanınmıştır."
+    },
+    {
+      "o": "İTA.8.2.3",
+      "d": 3,
+      "q": "I. Dünya Savaşı'nda Rusya'nın Bolşevik İhtilali sonrası savaştan çekilerek Osmanlı ile imzaladığı antlaşma hangisidir?",
+      "s": [
+        "Brest-Litovsk Antlaşması",
+        "Lozan Antlaşması",
+        "Mudanya Ateşkesi",
+        "Sevr Antlaşması"
+      ],
+      "a": 0,
+      "e": "3 Mart 1918'de imzalanan Brest-Litovsk Antlaşması ile Kars, Ardahan ve Batum Osmanlı'ya geri verilmiştir."
+    },
+    {
+      "o": "İTA.8.2.4",
+      "d": 2,
+      "q": "I. Dünya Savaşı'nın seyrini İtilaf Devletleri lehine değiştiren ve savaşı kısaltan gelişme hangisidir?",
+      "s": [
+        "ABD'nin İtilaf Devletleri yanında savaşa girmesi",
+        "İtalya'nın tarafsız kalması",
+        "Rusya'nın savaşa devam etmesi",
+        "Osmanlı'nın Kanal'ı geçmesi"
+      ],
+      "a": 0,
+      "e": "1917'de ABD'nin savaşa katılması İtilaf Devletlerine büyük askerî ve ekonomik üstünlük sağlamıştır."
+    },
+    {
+      "o": "İTA.8.2.4",
+      "d": 3,
+      "q": "ABD Başkanı Wilson'ın yayımladığı ilkelerde yer alan \"Yenen devletler yenilenlerden toprak ve savaş tazminatı almayacaktır.\" maddesi neyi amaçlamıştır?",
+      "s": [
+        "Kalıcı barışı sağlamak ve İttifak devletlerinin teslim olmasını kolaylaştırmak",
+        "Sömürgeciliği genişletmek",
+        "Yeni savaşlar başlatmak",
+        "Osmanlı sınırlarını büyütmek"
+      ],
+      "a": 0,
+      "e": "Wilson İlkeleri yenilen devletlere güvence vererek ateşkes süreçlerini hızlandırmıştır."
+    },
+    {
+      "o": "İTA.8.2.4",
+      "d": 3,
+      "q": "I. Dünya Savaşı sonunda yenilen devletlerin sömürgecilik yerine hangi yeni ad altında kontrol edilmesine karar verilmiştir?",
+      "s": [
+        "Manda ve himaye",
+        "Meşrutiyet",
+        "Kapitülasyon",
+        "Federasyon"
+      ],
+      "a": 0,
+      "e": "İtilaf Devletleri, Wilson İlkeleri'ne ters düşmemek için sömürgeciliği \"manda ve himaye\" adıyla sürdürmüştür."
+    },
+    {
+      "o": "İTA.8.2.5",
+      "d": 2,
+      "q": "I. Dünya Savaşı'nda yetişmiş genç nüfusun büyük kısmının cephelerde şehit olması ülke içinde hangi sonuca yol açmıştır?",
+      "s": [
+        "Üretimde iş gücü kaybı ve ekonomik sıkıntılar artmıştır",
+        "Sanayi üretimi iki katına çıkmıştır",
+        "Nüfus hızla artmıştır",
+        "Tarım alanları genişlemiştir"
+      ],
+      "a": 0,
+      "e": "Genç ve eğitimli nüfusun kaybı tarım, eğitim ve ekonomide uzun süreli zorluklara neden olmuştur."
+    }
   ],
   "ortaokul-8-t-c-inkilap-tarihi-ve-ataturkculuk-t3": [
-    {"o": "İTA.8.3.1", "d": 2, "q": "Mondros Ateşkes Antlaşması'nın en ağır maddesi olan 7. madde neyi öngörüyordu?", "s": ["İtilaf Devletlerinin güvenliklerini tehdit eden her yeri işgal edebilmesini", "Osmanlı ordusunun büyütülmesini", "Kapitülasyonların kaldırılmasını", "Halifeliğin kaldırılmasını"], "a": 0, "e": "7. maddeye göre İtilaf Devletleri güvenliklerini tehdit eden bir durum olursa herhangi bir stratejik yeri işgal edebilecekti. Bu madde tüm yurdun işgaline zemin hazırladı."},
-    {"o": "İTA.8.3.2", "d": 2, "q": "Millî Mücadele'nin gerekçesi, amacı ve yöntemi ilk kez hangi belgede açıklanmıştır?", "s": ["Amasya Genelgesi", "Misak-ı Millî", "Lozan Antlaşması", "Teşkilat-ı Esasiye"], "a": 0, "e": "22 Haziran 1919'da yayımlanan Amasya Genelgesi'nde \"Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.\" denilerek Millî Mücadele'nin gerekçesi, amacı ve yöntemi belirtilmiştir."},
-    {"o": "İTA.8.3.2", "d": 2, "q": "Mustafa Kemal'in Millî Mücadele'yi başlatmak için Samsun'a çıktığı tarih hangisidir?", "s": ["19 Mayıs 1919", "23 Nisan 1920", "30 Ağustos 1922", "29 Ekim 1923"], "a": 0, "e": "Mustafa Kemal 19 Mayıs 1919'da Samsun'a çıkarak Millî Mücadele'yi başlatmıştır."},
-    {"o": "İTA.8.3.3", "d": 3, "q": "Kurtuluş Savaşı'nı askerî açıdan sona erdiren zafer hangisidir?", "s": ["Büyük Taarruz ve Başkomutanlık Meydan Muharebesi", "I. İnönü Muharebesi", "Sakarya Meydan Muharebesi", "Kütahya-Eskişehir Muharebeleri"], "a": 0, "e": "26 Ağustos 1922'de başlayan Büyük Taarruz ve 30 Ağustos'taki Başkomutanlık Meydan Muharebesi ile Yunan ordusu yenilerek Anadolu'dan çıkarıldı."},
-    {"o": "İTA.8.3.4", "d": 2, "q": "Kurtuluş Savaşı'nda cepheye kağnılarla cephane taşıyan kadınların sembolü olan kahraman kimdir?", "s": ["Şerife Bacı", "Halide Edip", "Nene Hatun", "Kara Fatma"], "a": 0, "e": "Şerife Bacı, kağnısıyla cephane taşırken cephanenin ıslanmaması için üzerindeki örtüyü cephaneye örtmüş ve soğuktan donarak şehit olmuştur."},
-    {"o": "İTA.8.3.1", "d": 2, "q": "Mondros Ateşkes Antlaşması'na karşı Osmanlı yönetiminin (İstanbul Hükûmeti) tutumu nasıldı?", "s": ["İtilaf Devletlerine karşı direnmeyip onlarla iyi geçinmeye çalıştı", "Silahlı mücadele başlattı", "Antlaşmayı hemen tanımadığını açıkladı", "Millî Mücadele'yi destekledi"], "a": 0, "e": "İstanbul Hükûmeti işgallere karşı direnmenin mümkün olmadığını düşünerek İtilaf Devletleriyle iyi geçinmeye çalışmıştır."},
-    {"o": "İTA.8.3.1", "d": 3, "q": "Bazı aydınların Mondros'tan sonra \"Amerikan mandası\" fikrini savunmasının nedeni nedir?", "s": ["Ülkenin tek başına kurtulamayacağını düşünmeleri", "Tam bağımsızlığı en doğru yol olarak görmeleri", "Silahlı direnişi desteklemeleri", "Saltanatı kaldırmak istemeleri"], "a": 0, "e": "Manda yanlıları ülkenin kendi gücüyle kurtulamayacağına inanıyor, güçlü bir devletin himayesini çözüm görüyordu."},
-    {"o": "İTA.8.3.1", "d": 2, "q": "Mustafa Kemal'in Mondros sonrası savunduğu kurtuluş yolu hangisidir?", "s": ["Millî egemenliğe dayalı tam bağımsız yeni bir Türk devleti", "Manda ve himaye", "İtilaf Devletleriyle iş birliği", "Saltanatın güçlendirilmesi"], "a": 0, "e": "Mustafa Kemal, manda ve himayeyi reddederek millî egemenliğe dayalı tam bağımsızlığı savunmuştur."},
-    {"o": "İTA.8.3.2", "d": 2, "q": "Erzurum Kongresi'nin önemi aşağıdakilerden hangisidir?", "s": ["Toplanış bakımından bölgesel, alınan kararlar bakımından millî bir kongre olması", "Yalnızca İstanbul'u ilgilendiren kararlar alması", "Saltanatın kaldırılması kararını alması", "Cumhuriyetin ilan edilmesi"], "a": 0, "e": "Erzurum Kongresi doğu illerinden temsilcilerle toplanmış, ancak tüm vatanı ilgilendiren millî kararlar almıştır."},
-    {"o": "İTA.8.3.2", "d": 2, "q": "Sivas Kongresi'nde bütün millî cemiyetlerin hangi isim altında birleştirilmesi kararlaştırılmıştır?", "s": ["Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti", "Teali İslam Cemiyeti", "Kuva-yı Milliye", "Hilal-i Ahmer"], "a": 0, "e": "Sivas Kongresi'nde millî cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adı altında birleştirilmiştir."},
-    {"o": "İTA.8.3.2", "d": 3, "q": "Son Osmanlı Mebusan Meclisi'nde kabul edilen ve Türk yurdunun sınırlarını belirleyen karar hangisidir?", "s": ["Misak-ı Millî", "Amasya Genelgesi", "Teşkilat-ı Esasiye", "Lozan Antlaşması"], "a": 0, "e": "Misak-ı Millî (Millî Ant), Türk milletinin bağımsızlık ve sınırlarla ilgili kararlarını içeren belgedir."},
-    {"o": "İTA.8.3.3", "d": 2, "q": "23 Nisan 1920'de açılan TBMM'nin en önemli özelliği nedir?", "s": ["Millî egemenliğe dayanan ilk meclis olması", "Padişah tarafından açılması", "İstanbul'da toplanması", "Sadece askerlerden oluşması"], "a": 0, "e": "TBMM, millet adına yetki kullanan ve millî egemenlik ilkesine dayanan ilk meclistir."},
-    {"o": "İTA.8.3.3", "d": 2, "q": "I. İnönü Muharebesi'nin sonuçlarından biri hangisidir?", "s": ["Düzenli ordunun kazandığı ilk zafer olması", "Kurtuluş Savaşı'nın sona ermesi", "Lozan'ın imzalanması", "Saltanatın kaldırılması"], "a": 0, "e": "I. İnönü Muharebesi, TBMM'nin kurduğu düzenli ordunun kazandığı ilk zaferdir."},
-    {"o": "İTA.8.3.3", "d": 3, "q": "Sakarya Meydan Muharebesi'nden sonra Mustafa Kemal'e verilen rütbe ve unvan hangisidir?", "s": ["Mareşallik rütbesi ve gazilik unvanı", "Başkomutanlık", "Paşalık", "Kurmay yüzbaşılık"], "a": 0, "e": "Sakarya Zaferi'nden sonra TBMM, Mustafa Kemal'e mareşallik rütbesi ve gazi unvanı vermiştir."},
-    {"o": "İTA.8.3.4", "d": 2, "q": "Tekalif-i Milliye Emirleri ile halktan ne istenmiştir?", "s": ["Ordunun ihtiyaçlarını karşılamak için malzeme ve yardım", "Vergilerin kaldırılması", "Askerlik görevinin kısaltılması", "Seçimlere katılım"], "a": 0, "e": "Tekalif-i Milliye Emirleri ile halktan ordunun ihtiyaç duyduğu yiyecek, giyecek ve taşıt gibi destekler istenmiştir."}
+    {
+      "o": "İTA.8.3.1",
+      "d": 2,
+      "q": "Mondros Ateşkes Antlaşması'nın en ağır maddesi olan 7. madde neyi öngörüyordu?",
+      "s": [
+        "İtilaf Devletlerinin güvenliklerini tehdit eden her yeri işgal edebilmesini",
+        "Osmanlı ordusunun büyütülmesini",
+        "Kapitülasyonların kaldırılmasını",
+        "Halifeliğin kaldırılmasını"
+      ],
+      "a": 0,
+      "e": "7. maddeye göre İtilaf Devletleri güvenliklerini tehdit eden bir durum olursa herhangi bir stratejik yeri işgal edebilecekti. Bu madde tüm yurdun işgaline zemin hazırladı."
+    },
+    {
+      "o": "İTA.8.3.2",
+      "d": 2,
+      "q": "Millî Mücadele'nin gerekçesi, amacı ve yöntemi ilk kez hangi belgede açıklanmıştır?",
+      "s": [
+        "Amasya Genelgesi",
+        "Misak-ı Millî",
+        "Lozan Antlaşması",
+        "Teşkilat-ı Esasiye"
+      ],
+      "a": 0,
+      "e": "22 Haziran 1919'da yayımlanan Amasya Genelgesi'nde \"Vatanın bütünlüğü, milletin bağımsızlığı tehlikededir.\" denilerek Millî Mücadele'nin gerekçesi, amacı ve yöntemi belirtilmiştir."
+    },
+    {
+      "o": "İTA.8.3.2",
+      "d": 2,
+      "q": "Mustafa Kemal'in Millî Mücadele'yi başlatmak için Samsun'a çıktığı tarih hangisidir?",
+      "s": [
+        "19 Mayıs 1919",
+        "23 Nisan 1920",
+        "30 Ağustos 1922",
+        "29 Ekim 1923"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal 19 Mayıs 1919'da Samsun'a çıkarak Millî Mücadele'yi başlatmıştır."
+    },
+    {
+      "o": "İTA.8.3.3",
+      "d": 3,
+      "q": "Kurtuluş Savaşı'nı askerî açıdan sona erdiren zafer hangisidir?",
+      "s": [
+        "Büyük Taarruz ve Başkomutanlık Meydan Muharebesi",
+        "I. İnönü Muharebesi",
+        "Sakarya Meydan Muharebesi",
+        "Kütahya-Eskişehir Muharebeleri"
+      ],
+      "a": 0,
+      "e": "26 Ağustos 1922'de başlayan Büyük Taarruz ve 30 Ağustos'taki Başkomutanlık Meydan Muharebesi ile Yunan ordusu yenilerek Anadolu'dan çıkarıldı."
+    },
+    {
+      "o": "İTA.8.3.4",
+      "d": 2,
+      "q": "Kurtuluş Savaşı'nda cepheye kağnılarla cephane taşıyan kadınların sembolü olan kahraman kimdir?",
+      "s": [
+        "Şerife Bacı",
+        "Halide Edip",
+        "Nene Hatun",
+        "Kara Fatma"
+      ],
+      "a": 0,
+      "e": "Şerife Bacı, kağnısıyla cephane taşırken cephanenin ıslanmaması için üzerindeki örtüyü cephaneye örtmüş ve soğuktan donarak şehit olmuştur."
+    },
+    {
+      "o": "İTA.8.3.1",
+      "d": 2,
+      "q": "Mondros Ateşkes Antlaşması'na karşı Osmanlı yönetiminin (İstanbul Hükûmeti) tutumu nasıldı?",
+      "s": [
+        "İtilaf Devletlerine karşı direnmeyip onlarla iyi geçinmeye çalıştı",
+        "Silahlı mücadele başlattı",
+        "Antlaşmayı hemen tanımadığını açıkladı",
+        "Millî Mücadele'yi destekledi"
+      ],
+      "a": 0,
+      "e": "İstanbul Hükûmeti işgallere karşı direnmenin mümkün olmadığını düşünerek İtilaf Devletleriyle iyi geçinmeye çalışmıştır."
+    },
+    {
+      "o": "İTA.8.3.1",
+      "d": 3,
+      "q": "Bazı aydınların Mondros'tan sonra \"Amerikan mandası\" fikrini savunmasının nedeni nedir?",
+      "s": [
+        "Ülkenin tek başına kurtulamayacağını düşünmeleri",
+        "Tam bağımsızlığı en doğru yol olarak görmeleri",
+        "Silahlı direnişi desteklemeleri",
+        "Saltanatı kaldırmak istemeleri"
+      ],
+      "a": 0,
+      "e": "Manda yanlıları ülkenin kendi gücüyle kurtulamayacağına inanıyor, güçlü bir devletin himayesini çözüm görüyordu."
+    },
+    {
+      "o": "İTA.8.3.1",
+      "d": 2,
+      "q": "Mustafa Kemal'in Mondros sonrası savunduğu kurtuluş yolu hangisidir?",
+      "s": [
+        "Millî egemenliğe dayalı tam bağımsız yeni bir Türk devleti",
+        "Manda ve himaye",
+        "İtilaf Devletleriyle iş birliği",
+        "Saltanatın güçlendirilmesi"
+      ],
+      "a": 0,
+      "e": "Mustafa Kemal, manda ve himayeyi reddederek millî egemenliğe dayalı tam bağımsızlığı savunmuştur."
+    },
+    {
+      "o": "İTA.8.3.2",
+      "d": 2,
+      "q": "Erzurum Kongresi'nin önemi aşağıdakilerden hangisidir?",
+      "s": [
+        "Toplanış bakımından bölgesel, alınan kararlar bakımından millî bir kongre olması",
+        "Yalnızca İstanbul'u ilgilendiren kararlar alması",
+        "Saltanatın kaldırılması kararını alması",
+        "Cumhuriyetin ilan edilmesi"
+      ],
+      "a": 0,
+      "e": "Erzurum Kongresi doğu illerinden temsilcilerle toplanmış, ancak tüm vatanı ilgilendiren millî kararlar almıştır."
+    },
+    {
+      "o": "İTA.8.3.2",
+      "d": 2,
+      "q": "Sivas Kongresi'nde bütün millî cemiyetlerin hangi isim altında birleştirilmesi kararlaştırılmıştır?",
+      "s": [
+        "Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti",
+        "Teali İslam Cemiyeti",
+        "Kuva-yı Milliye",
+        "Hilal-i Ahmer"
+      ],
+      "a": 0,
+      "e": "Sivas Kongresi'nde millî cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adı altında birleştirilmiştir."
+    },
+    {
+      "o": "İTA.8.3.2",
+      "d": 3,
+      "q": "Son Osmanlı Mebusan Meclisi'nde kabul edilen ve Türk yurdunun sınırlarını belirleyen karar hangisidir?",
+      "s": [
+        "Misak-ı Millî",
+        "Amasya Genelgesi",
+        "Teşkilat-ı Esasiye",
+        "Lozan Antlaşması"
+      ],
+      "a": 0,
+      "e": "Misak-ı Millî (Millî Ant), Türk milletinin bağımsızlık ve sınırlarla ilgili kararlarını içeren belgedir."
+    },
+    {
+      "o": "İTA.8.3.3",
+      "d": 2,
+      "q": "23 Nisan 1920'de açılan TBMM'nin en önemli özelliği nedir?",
+      "s": [
+        "Millî egemenliğe dayanan ilk meclis olması",
+        "Padişah tarafından açılması",
+        "İstanbul'da toplanması",
+        "Sadece askerlerden oluşması"
+      ],
+      "a": 0,
+      "e": "TBMM, millet adına yetki kullanan ve millî egemenlik ilkesine dayanan ilk meclistir."
+    },
+    {
+      "o": "İTA.8.3.3",
+      "d": 2,
+      "q": "I. İnönü Muharebesi'nin sonuçlarından biri hangisidir?",
+      "s": [
+        "Düzenli ordunun kazandığı ilk zafer olması",
+        "Kurtuluş Savaşı'nın sona ermesi",
+        "Lozan'ın imzalanması",
+        "Saltanatın kaldırılması"
+      ],
+      "a": 0,
+      "e": "I. İnönü Muharebesi, TBMM'nin kurduğu düzenli ordunun kazandığı ilk zaferdir."
+    },
+    {
+      "o": "İTA.8.3.3",
+      "d": 3,
+      "q": "Sakarya Meydan Muharebesi'nden sonra Mustafa Kemal'e verilen rütbe ve unvan hangisidir?",
+      "s": [
+        "Mareşallik rütbesi ve gazilik unvanı",
+        "Başkomutanlık",
+        "Paşalık",
+        "Kurmay yüzbaşılık"
+      ],
+      "a": 0,
+      "e": "Sakarya Zaferi'nden sonra TBMM, Mustafa Kemal'e mareşallik rütbesi ve gazi unvanı vermiştir."
+    },
+    {
+      "o": "İTA.8.3.4",
+      "d": 2,
+      "q": "Tekalif-i Milliye Emirleri ile halktan ne istenmiştir?",
+      "s": [
+        "Ordunun ihtiyaçlarını karşılamak için malzeme ve yardım",
+        "Vergilerin kaldırılması",
+        "Askerlik görevinin kısaltılması",
+        "Seçimlere katılım"
+      ],
+      "a": 0,
+      "e": "Tekalif-i Milliye Emirleri ile halktan ordunun ihtiyaç duyduğu yiyecek, giyecek ve taşıt gibi destekler istenmiştir."
+    },
+    {
+      "o": "İTA.8.3.1",
+      "d": 2,
+      "q": "Mondros Ateşkes Antlaşması'nın 24. maddesinde Doğu Anadolu'daki altı ilde (Vilayet-i Sitte) karışıklık çıkarsa işgal edileceği hükmü neyi amaçlamıştır?",
+      "s": [
+        "Doğu Anadolu'da bir Ermeni devleti kurmaya zemin hazırlamayı",
+        "Bölgedeki ticareti geliştirmeyi",
+        "Osmanlı ordusunu güçlendirmeyi",
+        "Bölgeye demiryolu yapmayı"
+      ],
+      "a": 0,
+      "e": "24. madde ile İtilaf Devletleri Doğu Anadolu'nun işgaline hukuki kılıf oluşturmayı hedeflemiştir."
+    },
+    {
+      "o": "İTA.8.3.1",
+      "d": 2,
+      "q": "İzmir'in 15 Mayıs 1919'da Yunanlılar tarafından işgali üzerine düşmana ilk kurşunu atan gazeteci kimdir?",
+      "s": [
+        "Hasan Tahsin",
+        "Sütçü İmam",
+        "Şahin Bey",
+        "Ali Saip Bey"
+      ],
+      "a": 0,
+      "e": "Hukuk-u Beşer gazetesi yazarı Hasan Tahsin, İzmir'de Yunan işgaline karşı ilk kurşunu sıkarak direnişin sembolü olmuştur."
+    },
+    {
+      "o": "İTA.8.3.1",
+      "d": 3,
+      "q": "İşgallere karşı halkın kendi imkânlarıyla oluşturduğu bölgesel silahlı direniş birliklerine ne ad verilir?",
+      "s": [
+        "Kuvayımilliye",
+        "Düzenli Ordu",
+        "Yeniçeri Ocağı",
+        "Nizam-ı Cedid"
+      ],
+      "a": 0,
+      "e": "Osmanlı ordusunun terhis edilmesi üzerine halk vatanı savunmak için Kuvayımilliye birliklerini kurmuştur."
+    },
+    {
+      "o": "İTA.8.3.1",
+      "d": 2,
+      "q": "Adana ve çevresini Fransız ve Ermeni işgaline karşı savunmak için kurulan yararlı cemiyet hangisidir?",
+      "s": [
+        "Kilikyalılar Cemiyeti",
+        "Mavri Mira Cemiyeti",
+        "Pontus Rum Cemiyeti",
+        "Hürriyet ve İtilaf Fırkası"
+      ],
+      "a": 0,
+      "e": "Kilikyalılar Cemiyeti Çukurova (Adana) bölgesinin işgalini engellemek için kurulmuş millî bir cemiyettir."
+    },
+    {
+      "o": "İTA.8.3.2",
+      "d": 2,
+      "q": "Mustafa Kemal'in Samsun'dan sonra geçip işgallere karşı ilk kez mitingler düzenlenmesini istediği yer hangisidir?",
+      "s": [
+        "Havza",
+        "Amasya",
+        "Erzurum",
+        "Sivas"
+      ],
+      "a": 0,
+      "e": "28 Mayıs 1919 Havza Genelgesi ile işgallere karşı protesto mitingleri düzenlenmesi ve millî bilincin uyandırılması istenmiştir."
+    },
+    {
+      "o": "İTA.8.3.2",
+      "d": 3,
+      "q": "Amasya Genelgesi'ndeki \"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\" maddesi neyi ifade eder?",
+      "s": [
+        "Millî Mücadele'nin yöntemini ve ulusal egemenlik mesajını",
+        "Manda yönetiminin kabul edildiğini",
+        "İstanbul Hükûmetinin desteklendiğini",
+        "Sadece askerî yardım beklendiğini"
+      ],
+      "a": 0,
+      "e": "Bu madde kurtuluşun yöntemini açıklarken \"milletin kararı\" vurgusuyla ileride kurulacak ulusal egemenliğe işaret eder."
+    },
+    {
+      "o": "İTA.8.3.2",
+      "d": 3,
+      "q": "Manda ve himayenin ilk kez reddedildiği kongre hangisidir?",
+      "s": [
+        "Erzurum Kongresi",
+        "Balıkesir Kongresi",
+        "Alaşehir Kongresi",
+        "Pozantı Kongresi"
+      ],
+      "a": 0,
+      "e": "Manda ve himaye ilk kez Erzurum Kongresi'nde reddedilmiş, Sivas Kongresi'nde ise kesin olarak gündemden çıkarılmıştır."
+    },
+    {
+      "o": "İTA.8.3.2",
+      "d": 3,
+      "q": "İstanbul Hükûmeti'nin Temsil Heyeti'nin varlığını hukuken ilk kez tanıdığı gelişme hangisidir?",
+      "s": [
+        "Amasya Görüşmeleri",
+        "Havza Genelgesi",
+        "Erzurum Kongresi",
+        "Sevr Antlaşması"
+      ],
+      "a": 0,
+      "e": "Ekim 1919'da yapılan Amasya Görüşmeleri ile İstanbul Hükûmeti Temsil Heyeti'ni resmen muhatap kabul etmiştir."
+    },
+    {
+      "o": "İTA.8.3.2",
+      "d": 2,
+      "q": "Osmanlı Hükûmeti'nin 10 Ağustos 1920'de imzaladığı ancak TBMM'nin reddettiği geçersiz (ölü doğmuş) antlaşma hangisidir?",
+      "s": [
+        "Sevr Antlaşması",
+        "Gümrü Antlaşması",
+        "Kars Antlaşması",
+        "Ankara Antlaşması"
+      ],
+      "a": 0,
+      "e": "Mebusan Meclisi'nin onayından geçmediği için hukuken geçersiz olan Sevr Antlaşması, Türk milletince reddedilmiştir."
+    },
+    {
+      "o": "İTA.8.3.3",
+      "d": 2,
+      "q": "TBMM'nin uluslararası alanda imzaladığı ilk siyasi ve askerî başarı niteliğindeki antlaşma hangisidir?",
+      "s": [
+        "Gümrü Antlaşması",
+        "Lozan Antlaşması",
+        "Moskova Antlaşması",
+        "Ankara Antlaşması"
+      ],
+      "a": 0,
+      "e": "Kazım Karabekir'in Doğu Cephesi zaferi sonrası Ermenistan ile imzalanan Gümrü Antlaşması TBMM'nin ilk diplomatik başarısıdır."
+    },
+    {
+      "o": "İTA.8.3.3",
+      "d": 3,
+      "q": "Fransa'nın TBMM'yi resmen tanıdığı ve Güney Cephesi'ni kapatan 1921 tarihli antlaşma hangisidir?",
+      "s": [
+        "Ankara Antlaşması",
+        "Gümrü Antlaşması",
+        "Brest-Litovsk Antlaşması",
+        "Mondros Ateşkesi"
+      ],
+      "a": 0,
+      "e": "Sakarya Zaferi'nin ardından Fransa ile imzalanan 20 Ekim 1921 Ankara Antlaşması ile Güney Cephesi kapanmıştır."
+    },
+    {
+      "o": "İTA.8.3.3",
+      "d": 3,
+      "q": "I. İnönü Zaferi'nin ardından TBMM'nin ilk anayasası olarak kabul edilen belge hangisidir?",
+      "s": [
+        "Teşkilat-ı Esasiye Kanunu (1921 Anayasası)",
+        "Kanun-i Esasi",
+        "Tanzimat Fermanı",
+        "Islahat Fermanı"
+      ],
+      "a": 0,
+      "e": "20 Ocak 1921'de kabul edilen Teşkilat-ı Esasiye Kanunu, egemenliğin kayıtsız şartsız millete ait olduğunu ilan etmiştir."
+    },
+    {
+      "o": "İTA.8.3.3",
+      "d": 3,
+      "q": "Mustafa Kemal'in \"Hattı müdafaa yoktur, sathı müdafaa vardır. O satıh bütün vatandır.\" emrini verdiği savaş hangisidir?",
+      "s": [
+        "Sakarya Meydan Muharebesi",
+        "I. İnönü Savaşı",
+        "II. İnönü Savaşı",
+        "Başkomutanlık Meydan Muharebesi"
+      ],
+      "a": 0,
+      "e": "Sakarya Meydan Muharebesi'nde uygulanan bu yeni savunma stratejisiyle Yunan ilerleyişi kesin olarak durdurulmuştur."
+    },
+    {
+      "o": "İTA.8.3.4",
+      "d": 2,
+      "q": "Kütahya-Eskişehir Savaşları devam ederken Ankara'da Maarif Kongresi'nin toplanması Atatürk'ün neye verdiği önemi gösterir?",
+      "s": [
+        "Eğitim ve öğretime",
+        "Dış borçlanmaya",
+        "Deniz ticaretine",
+        "Sanayi tesislerine"
+      ],
+      "a": 0,
+      "e": "Savaşın en kritik günlerinde dahi öğretmenlerle Maarif Kongresi'ni toplaması eğitime verilen büyük önemi kanıtlar."
+    },
+    {
+      "o": "İTA.8.3.4",
+      "d": 2,
+      "q": "Kurtuluş Savaşı'nda İnebolu'dan Ankara'ya cephane taşıyan ve tarihe geçen ikmal hattı hangisidir?",
+      "s": [
+        "İstiklal Yolu",
+        "İpek Yolu",
+        "Baharat Yolu",
+        "Kral Yolu"
+      ],
+      "a": 0,
+      "e": "Karadeniz'den İnebolu limanına gelen silah ve cephaneler Kastamonu üzerinden İstiklal Yolu ile Ankara'ya ulaştırılmıştır."
+    }
   ],
   "ortaokul-8-t-c-inkilap-tarihi-ve-ataturkculuk-t4": [
-    {"o": "İTA.8.4.1", "d": 2, "q": "Türkiye Cumhuriyeti'nin bağımsızlığını uluslararası alanda kabul ettiren antlaşma hangisidir?", "s": ["Lozan Barış Antlaşması", "Sevr Antlaşması", "Mondros Ateşkes Antlaşması", "Mudanya Ateşkes Antlaşması"], "a": 0, "e": "24 Temmuz 1923'te imzalanan Lozan Barış Antlaşması ile yeni Türk devletinin bağımsızlığı uluslararası alanda tanındı."},
-    {"o": "İTA.8.4.1", "d": 2, "q": "Saltanat hangi tarihte kaldırılmıştır?", "s": ["1 Kasım 1922", "29 Ekim 1923", "3 Mart 1924", "23 Nisan 1920"], "a": 0, "e": "TBMM, 1 Kasım 1922'de saltanatı kaldırmıştır. Halifelik ise 3 Mart 1924'te kaldırılmıştır."},
-    {"o": "İTA.8.4.2", "d": 2, "q": "1928'de yapılan inkılaplardan hangisi okuma yazma oranını artırmayı amaçlamıştır?", "s": ["Harf İnkılabı", "Şapka Kanunu", "Soyadı Kanunu", "Medeni Kanun"], "a": 0, "e": "Harf İnkılabı ile Türkçenin seslerine daha uygun olan Latin alfabesi kabul edildi; okuma yazma öğrenmek kolaylaştı. Millet Mektepleri de bu amaçla açıldı."},
-    {"o": "İTA.8.4.2", "d": 3, "q": "1934'te çıkarılan Soyadı Kanunu'nun amaçlarından biri hangisidir?", "s": ["Kayıt düzenini sağlamak ve toplumsal eşitliği güçlendirmek", "Kadınlara seçme hakkı vermek", "Halifeliği kaldırmak", "Takvimi değiştirmek"], "a": 0, "e": "Soyadı Kanunu ile resmî işlerde karışıklıklar önlendi; \"paşa, bey, efendi\" gibi unvanlar kaldırılarak eşitlik sağlandı."},
-    {"o": "İTA.8.4.3", "d": 3, "q": "Halifeliğin kaldırılması ve Tevhid-i Tedrisat Kanunu ile en çok ilişkili olan Atatürk ilkesi hangisidir?", "s": ["Laiklik", "Devletçilik", "Halkçılık", "Cumhuriyetçilik"], "a": 0, "e": "Halifeliğin kaldırılması ve eğitimin birleştirilmesi din ve devlet işlerinin ayrılmasını sağlamıştır; bu laiklik ilkesiyle ilgilidir."},
-    {"o": "İTA.8.4.1", "d": 2, "q": "Kurtuluş Savaşı'nın askerî safhasını sona erdiren ve İsmet Paşa'nın katıldığı ateşkes antlaşması hangisidir?", "s": ["Mudanya Ateşkes Antlaşması", "Mondros Ateşkes Antlaşması", "Sevr Antlaşması", "Ankara Antlaşması"], "a": 0, "e": "Büyük Taarruz'dan sonra imzalanan Mudanya Ateşkes Antlaşması ile Kurtuluş Savaşı'nın askerî safhası sona ermiştir."},
-    {"o": "İTA.8.4.1", "d": 2, "q": "Ankara'nın başkent olarak kabul edildiği tarih hangisidir?", "s": ["13 Ekim 1923", "29 Ekim 1923", "23 Nisan 1920", "1 Kasım 1922"], "a": 0, "e": "Ankara, Cumhuriyetin ilanından kısa süre önce 13 Ekim 1923'te başkent olarak kabul edilmiştir."},
-    {"o": "İTA.8.4.1", "d": 3, "q": "Cumhuriyetin ilanıyla hangi sorun çözülmüştür?", "s": ["Devlet başkanlığı ve rejimin adının belirlenmesi", "Musul sorunu", "Boğazlar sorunu", "Hatay sorunu"], "a": 0, "e": "Cumhuriyetin ilanıyla devletin rejimi belirlenmiş ve devlet başkanlığı sorunu çözülmüştür."},
-    {"o": "İTA.8.4.2", "d": 2, "q": "1926'da kabul edilen ve kadın-erkek eşitliğini sağlayan önemli hukuk düzenlemesi hangisidir?", "s": ["Türk Medeni Kanunu", "Tevhid-i Tedrisat Kanunu", "Soyadı Kanunu", "Kabotaj Kanunu"], "a": 0, "e": "Türk Medeni Kanunu ile evlenme, boşanma ve miras gibi konularda kadın-erkek eşitliği sağlanmıştır."},
-    {"o": "İTA.8.4.2", "d": 2, "q": "Tevhid-i Tedrisat Kanunu ile ne yapılmıştır?", "s": ["Bütün eğitim kurumları Millî Eğitim Bakanlığına bağlanmıştır", "Harf İnkılabı yapılmıştır", "Medeni Kanun kabul edilmiştir", "Saltanat kaldırılmıştır"], "a": 0, "e": "1924'teki Tevhid-i Tedrisat Kanunu ile eğitim ve öğretim birleştirilerek tüm okullar Maarif Vekâletine bağlanmıştır."},
-    {"o": "İTA.8.4.2", "d": 3, "q": "Türk kadınına milletvekili seçme ve seçilme hakkının verilmesi hangi alandaki inkılaplardandır?", "s": ["Siyasi ve toplumsal alanda", "Ekonomi alanında", "Eğitim alanında", "Hukuk dışı alanlarda"], "a": 0, "e": "Kadınlara siyasi haklar tanınması toplumsal yapıyı ve siyasi hayatı değiştiren inkılaplardandır."},
-    {"o": "İTA.8.4.2", "d": 2, "q": "1925'te yapılan Şapka Kanunu ve kılık kıyafet düzenlemeleri hangi alandaki inkılaplardandır?", "s": ["Toplumsal alan", "Ekonomi", "Hukuk", "Siyaset"], "a": 0, "e": "Kılık kıyafet düzenlemeleri, toplumsal yaşamın çağdaşlaştırılmasına yönelik inkılaplardandır."},
-    {"o": "İTA.8.4.3", "d": 2, "q": "Saltanatın kaldırılıp Cumhuriyetin ilan edilmesi en çok hangi Atatürk ilkesiyle ilgilidir?", "s": ["Cumhuriyetçilik", "Devletçilik", "Halkçılık", "Laiklik"], "a": 0, "e": "Yönetimin halka ait olduğunu ve seçimle belirlendiğini öngören cumhuriyetçilik ilkesi bu inkılaplarla hayata geçmiştir."},
-    {"o": "İTA.8.4.3", "d": 3, "q": "Ekonomide özel sektörün yetersiz kaldığı alanlarda devletin fabrikalar kurması hangi Atatürk ilkesinin gereğidir?", "s": ["Devletçilik", "Laiklik", "Milliyetçilik", "İnkılapçılık"], "a": 0, "e": "Devletçilik ilkesi, özel girişimin yetersiz kaldığı alanlarda devletin ekonomiye yatırım yapmasını öngörür."},
-    {"o": "İTA.8.4.3", "d": 2, "q": "Soyadı Kanunu ve kanun önünde herkesin eşit sayılması en çok hangi Atatürk ilkesiyle ilgilidir?", "s": ["Halkçılık", "Devletçilik", "Laiklik", "Cumhuriyetçilik"], "a": 0, "e": "Halkçılık ilkesi, toplumda hiçbir sınıfa ayrıcalık tanınmamasını ve herkesin eşit olmasını öngörür."}
+    {
+      "o": "İTA.8.4.1",
+      "d": 2,
+      "q": "Türkiye Cumhuriyeti'nin bağımsızlığını uluslararası alanda kabul ettiren antlaşma hangisidir?",
+      "s": [
+        "Lozan Barış Antlaşması",
+        "Sevr Antlaşması",
+        "Mondros Ateşkes Antlaşması",
+        "Mudanya Ateşkes Antlaşması"
+      ],
+      "a": 0,
+      "e": "24 Temmuz 1923'te imzalanan Lozan Barış Antlaşması ile yeni Türk devletinin bağımsızlığı uluslararası alanda tanındı."
+    },
+    {
+      "o": "İTA.8.4.1",
+      "d": 2,
+      "q": "Saltanat hangi tarihte kaldırılmıştır?",
+      "s": [
+        "1 Kasım 1922",
+        "29 Ekim 1923",
+        "3 Mart 1924",
+        "23 Nisan 1920"
+      ],
+      "a": 0,
+      "e": "TBMM, 1 Kasım 1922'de saltanatı kaldırmıştır. Halifelik ise 3 Mart 1924'te kaldırılmıştır."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 2,
+      "q": "1928'de yapılan inkılaplardan hangisi okuma yazma oranını artırmayı amaçlamıştır?",
+      "s": [
+        "Harf İnkılabı",
+        "Şapka Kanunu",
+        "Soyadı Kanunu",
+        "Medeni Kanun"
+      ],
+      "a": 0,
+      "e": "Harf İnkılabı ile Türkçenin seslerine daha uygun olan Latin alfabesi kabul edildi; okuma yazma öğrenmek kolaylaştı. Millet Mektepleri de bu amaçla açıldı."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 3,
+      "q": "1934'te çıkarılan Soyadı Kanunu'nun amaçlarından biri hangisidir?",
+      "s": [
+        "Kayıt düzenini sağlamak ve toplumsal eşitliği güçlendirmek",
+        "Kadınlara seçme hakkı vermek",
+        "Halifeliği kaldırmak",
+        "Takvimi değiştirmek"
+      ],
+      "a": 0,
+      "e": "Soyadı Kanunu ile resmî işlerde karışıklıklar önlendi; \"paşa, bey, efendi\" gibi unvanlar kaldırılarak eşitlik sağlandı."
+    },
+    {
+      "o": "İTA.8.4.3",
+      "d": 3,
+      "q": "Halifeliğin kaldırılması ve Tevhid-i Tedrisat Kanunu ile en çok ilişkili olan Atatürk ilkesi hangisidir?",
+      "s": [
+        "Laiklik",
+        "Devletçilik",
+        "Halkçılık",
+        "Cumhuriyetçilik"
+      ],
+      "a": 0,
+      "e": "Halifeliğin kaldırılması ve eğitimin birleştirilmesi din ve devlet işlerinin ayrılmasını sağlamıştır; bu laiklik ilkesiyle ilgilidir."
+    },
+    {
+      "o": "İTA.8.4.1",
+      "d": 2,
+      "q": "Kurtuluş Savaşı'nın askerî safhasını sona erdiren ve İsmet Paşa'nın katıldığı ateşkes antlaşması hangisidir?",
+      "s": [
+        "Mudanya Ateşkes Antlaşması",
+        "Mondros Ateşkes Antlaşması",
+        "Sevr Antlaşması",
+        "Ankara Antlaşması"
+      ],
+      "a": 0,
+      "e": "Büyük Taarruz'dan sonra imzalanan Mudanya Ateşkes Antlaşması ile Kurtuluş Savaşı'nın askerî safhası sona ermiştir."
+    },
+    {
+      "o": "İTA.8.4.1",
+      "d": 2,
+      "q": "Ankara'nın başkent olarak kabul edildiği tarih hangisidir?",
+      "s": [
+        "13 Ekim 1923",
+        "29 Ekim 1923",
+        "23 Nisan 1920",
+        "1 Kasım 1922"
+      ],
+      "a": 0,
+      "e": "Ankara, Cumhuriyetin ilanından kısa süre önce 13 Ekim 1923'te başkent olarak kabul edilmiştir."
+    },
+    {
+      "o": "İTA.8.4.1",
+      "d": 3,
+      "q": "Cumhuriyetin ilanıyla hangi sorun çözülmüştür?",
+      "s": [
+        "Devlet başkanlığı ve rejimin adının belirlenmesi",
+        "Musul sorunu",
+        "Boğazlar sorunu",
+        "Hatay sorunu"
+      ],
+      "a": 0,
+      "e": "Cumhuriyetin ilanıyla devletin rejimi belirlenmiş ve devlet başkanlığı sorunu çözülmüştür."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 2,
+      "q": "1926'da kabul edilen ve kadın-erkek eşitliğini sağlayan önemli hukuk düzenlemesi hangisidir?",
+      "s": [
+        "Türk Medeni Kanunu",
+        "Tevhid-i Tedrisat Kanunu",
+        "Soyadı Kanunu",
+        "Kabotaj Kanunu"
+      ],
+      "a": 0,
+      "e": "Türk Medeni Kanunu ile evlenme, boşanma ve miras gibi konularda kadın-erkek eşitliği sağlanmıştır."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 2,
+      "q": "Tevhid-i Tedrisat Kanunu ile ne yapılmıştır?",
+      "s": [
+        "Bütün eğitim kurumları Millî Eğitim Bakanlığına bağlanmıştır",
+        "Harf İnkılabı yapılmıştır",
+        "Medeni Kanun kabul edilmiştir",
+        "Saltanat kaldırılmıştır"
+      ],
+      "a": 0,
+      "e": "1924'teki Tevhid-i Tedrisat Kanunu ile eğitim ve öğretim birleştirilerek tüm okullar Maarif Vekâletine bağlanmıştır."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 3,
+      "q": "Türk kadınına milletvekili seçme ve seçilme hakkının verilmesi hangi alandaki inkılaplardandır?",
+      "s": [
+        "Siyasi ve toplumsal alanda",
+        "Ekonomi alanında",
+        "Eğitim alanında",
+        "Hukuk dışı alanlarda"
+      ],
+      "a": 0,
+      "e": "Kadınlara siyasi haklar tanınması toplumsal yapıyı ve siyasi hayatı değiştiren inkılaplardandır."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 2,
+      "q": "1925'te yapılan Şapka Kanunu ve kılık kıyafet düzenlemeleri hangi alandaki inkılaplardandır?",
+      "s": [
+        "Toplumsal alan",
+        "Ekonomi",
+        "Hukuk",
+        "Siyaset"
+      ],
+      "a": 0,
+      "e": "Kılık kıyafet düzenlemeleri, toplumsal yaşamın çağdaşlaştırılmasına yönelik inkılaplardandır."
+    },
+    {
+      "o": "İTA.8.4.3",
+      "d": 2,
+      "q": "Saltanatın kaldırılıp Cumhuriyetin ilan edilmesi en çok hangi Atatürk ilkesiyle ilgilidir?",
+      "s": [
+        "Cumhuriyetçilik",
+        "Devletçilik",
+        "Halkçılık",
+        "Laiklik"
+      ],
+      "a": 0,
+      "e": "Yönetimin halka ait olduğunu ve seçimle belirlendiğini öngören cumhuriyetçilik ilkesi bu inkılaplarla hayata geçmiştir."
+    },
+    {
+      "o": "İTA.8.4.3",
+      "d": 3,
+      "q": "Ekonomide özel sektörün yetersiz kaldığı alanlarda devletin fabrikalar kurması hangi Atatürk ilkesinin gereğidir?",
+      "s": [
+        "Devletçilik",
+        "Laiklik",
+        "Milliyetçilik",
+        "İnkılapçılık"
+      ],
+      "a": 0,
+      "e": "Devletçilik ilkesi, özel girişimin yetersiz kaldığı alanlarda devletin ekonomiye yatırım yapmasını öngörür."
+    },
+    {
+      "o": "İTA.8.4.3",
+      "d": 2,
+      "q": "Soyadı Kanunu ve kanun önünde herkesin eşit sayılması en çok hangi Atatürk ilkesiyle ilgilidir?",
+      "s": [
+        "Halkçılık",
+        "Devletçilik",
+        "Laiklik",
+        "Cumhuriyetçilik"
+      ],
+      "a": 0,
+      "e": "Halkçılık ilkesi, toplumda hiçbir sınıfa ayrıcalık tanınmamasını ve herkesin eşit olmasını öngörür."
+    },
+    {
+      "o": "İTA.8.4.1",
+      "d": 2,
+      "q": "Lozan Barış Antlaşması ile kesin olarak kaldırılan ve ekonomik bağımsızlığı engelleyen uygulama hangisidir?",
+      "s": [
+        "Kapitülasyonlar",
+        "Aşar vergisi",
+        "Kabotaj hakkı",
+        "Tekalif-i Milliye"
+      ],
+      "a": 0,
+      "e": "Lozan'da kapitülasyonların tamamen kaldırılmasıyla Türkiye tam ekonomik bağımsızlığını kazanmıştır."
+    },
+    {
+      "o": "İTA.8.4.1",
+      "d": 2,
+      "q": "3 Mart 1924'te TBMM'nin kabul ettiği kanunlarla aşağıdakilerden hangisi kaldırılmıştır?",
+      "s": [
+        "Halifelik",
+        "Saltanat",
+        "TBMM",
+        "İstiklal Marşı"
+      ],
+      "a": 0,
+      "e": "3 Mart 1924'te halifelik kaldırılmış, Tevhid-i Tedrisat Kanunu kabul edilmiş ve Şeriye ve Evkaf Vekâleti kapatılmıştır."
+    },
+    {
+      "o": "İTA.8.4.1",
+      "d": 3,
+      "q": "1923'te İzmir İktisat Kongresi'nde kabul edilen ve millî ekonominin ilkelerini belirleyen kararlar bütünü hangisidir?",
+      "s": [
+        "Misak-ı İktisadi",
+        "Misak-ı Millî",
+        "Amasya Genelgesi",
+        "Teşvik-i Sanayi"
+      ],
+      "a": 0,
+      "e": "İzmir İktisat Kongresi'nde kabul edilen Misak-ı İktisadi ile yerli üretim ve ekonomik bağımsızlık hedeflenmiştir."
+    },
+    {
+      "o": "İTA.8.4.1",
+      "d": 3,
+      "q": "Türkiye Cumhuriyeti'nin ilk muhalefet partisi hangisidir?",
+      "s": [
+        "Terakkiperver Cumhuriyet Fırkası",
+        "Serbest Cumhuriyet Fırkası",
+        "Cumhuriyet Halk Fırkası",
+        "İttihat ve Terakki"
+      ],
+      "a": 0,
+      "e": "1924 yılında Kazım Karabekir ve arkadaşları tarafından kurulan Terakkiperver Cumhuriyet Fırkası ilk muhalefet partisidir."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 2,
+      "q": "1928'de yeni Türk harflerinin kabulünden sonra halka okuma yazma öğretmek için açılan kurumlar hangileridir?",
+      "s": [
+        "Millet Mektepleri",
+        "Köy Enstitüleri",
+        "Darülfünun",
+        "Medreseler"
+      ],
+      "a": 0,
+      "e": "Millet Mektepleri ile geniş halk kitlelerine yeni harflerle okuma yazma öğretilmiş, Atatürk Başöğretmen unvanını almıştır."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 2,
+      "q": "1926'da çıkarılan Kabotaj Kanunu ile Türk vatandaşlarına hangi alanda tekel hakkı tanınmıştır?",
+      "s": [
+        "Türk kara sularında yolcu ve yük taşıma",
+        "Demiryolu işletmeciliği",
+        "Hava taşımacılığı",
+        "Maden çıkarma"
+      ],
+      "a": 0,
+      "e": "Kabotaj Kanunu ile Türk denizlerinde ve limanlarında ticaret ve taşımacılık hakkı yalnızca Türk vatandaşlarına verilmiştir."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 2,
+      "q": "1925'te köylünün üzerindeki ağır vergi yükünü kaldırmak için hangi vergi kaldırılmıştır?",
+      "s": [
+        "Aşar vergisi",
+        "Gümrük vergisi",
+        "Gelir vergisi",
+        "Emlak vergisi"
+      ],
+      "a": 0,
+      "e": "Tarımsal üretimden alınan aşar vergisinin kaldırılması köylüyü rahatlatmış ve tarımsal üretimi teşvik etmiştir."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 3,
+      "q": "Takvim, saat, ölçü ve tartı birimlerinde uluslararası standartlara geçilmesinin temel amacı nedir?",
+      "s": [
+        "Avrupa ile ticari ve resmî ilişkilerde kolaylık sağlamak",
+        "Yerel ölçüleri çoğaltmak",
+        "Eski takvimi korumak",
+        "İthalatı tamamen durdurmak"
+      ],
+      "a": 0,
+      "e": "Miladi takvim, uluslararası saat ve metrik sisteme geçiş, hem ülke içi birliği hem de dış ticarette uyumu sağlamıştır."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 2,
+      "q": "1933'te yapılan Üniversite Reformu ile Darülfünun hangi kuruma dönüştürülmüştür?",
+      "s": [
+        "İstanbul Üniversitesi",
+        "Ankara Üniversitesi",
+        "Orta Doğu Teknik Üniversitesi",
+        "Ege Üniversitesi"
+      ],
+      "a": 0,
+      "e": "1933 Üniversite Reformu kapsamında çağdaş yükseköğretim için Darülfünun kapatılıp İstanbul Üniversitesi açılmıştır."
+    },
+    {
+      "o": "İTA.8.4.2",
+      "d": 3,
+      "q": "Türk Medeni Kanunu ile kadınlara aşağıdaki haklardan hangisi verilmiştir?",
+      "s": [
+        "Miras, boşanma ve şahitlikte erkeklerle eşitlik",
+        "Milletvekili seçilme hakkı",
+        "Muhtar seçilme hakkı",
+        "Belediye başkanı olma hakkı"
+      ],
+      "a": 0,
+      "e": "1926 Medeni Kanunu sosyal ve ekonomik haklarda eşitlik sağlamıştır; siyasi haklar 1930-1934 yıllarında verilmiştir."
+    },
+    {
+      "o": "İTA.8.4.3",
+      "d": 2,
+      "q": "Türk Tarih Kurumu ve Türk Dil Kurumunun kurulması en çok hangi Atatürk ilkesiyle ilgilidir?",
+      "s": [
+        "Milliyetçilik",
+        "Devletçilik",
+        "Laiklik",
+        "Cumhuriyetçilik"
+      ],
+      "a": 0,
+      "e": "Millî kültür, tarih ve dil bilincini geliştiren bu kurumlar doğrudan Milliyetçilik ilkesinin gereğidir."
+    },
+    {
+      "o": "İTA.8.4.3",
+      "d": 2,
+      "q": "Aşar vergisinin kaldırılması ve sosyal devlet uygulamaları en çok hangi Atatürk ilkesiyle doğrudan ilişkilidir?",
+      "s": [
+        "Halkçılık",
+        "Laiklik",
+        "Milliyetçilik",
+        "İnkılapçılık"
+      ],
+      "a": 0,
+      "e": "Halkın refahını artırmak, sınıf ayrımını reddetmek ve eşitlik sağlamak Halkçılık ilkesinin temelidir."
+    },
+    {
+      "o": "İTA.8.4.3",
+      "d": 3,
+      "q": "Çağın gereklerine göre sürekli yenilenmeyi, dinamizmi ve ilerlemeyi esas alan Atatürk ilkesi hangisidir?",
+      "s": [
+        "İnkılapçılık",
+        "Devletçilik",
+        "Milliyetçilik",
+        "Halkçılık"
+      ],
+      "a": 0,
+      "e": "İnkılapçılık, yapılan yenilikleri korumakla birlikte akıl ve bilim ışığında sürekli çağdaşlaşmayı öngörür."
+    },
+    {
+      "o": "İTA.8.4.3",
+      "d": 3,
+      "q": "Din ve devlet işlerinin birbirinden ayrılması ile akıl ve bilimin esas alınması hangi Atatürk ilkesinin temelidir?",
+      "s": [
+        "Laiklik",
+        "Devletçilik",
+        "Milliyetçilik",
+        "Halkçılık"
+      ],
+      "a": 0,
+      "e": "Laiklik, devlet yönetiminde ve hukukta akıl ile bilimi esas alır; inanç ve ibadet özgürlüğünü güvence altına alır."
+    },
+    {
+      "o": "İTA.8.4.3",
+      "d": 3,
+      "q": "Birinci Beş Yıllık Sanayi Planı kapsamında Sümerbank ve Etibank'ın kurulması hangi Atatürk ilkesiyle ilgilidir?",
+      "s": [
+        "Devletçilik",
+        "Laiklik",
+        "Cumhuriyetçilik",
+        "Milliyetçilik"
+      ],
+      "a": 0,
+      "e": "Özel sermayenin yetersiz olduğu büyük sanayi yatırımlarının devlet eliyle yapılması Devletçilik ilkesinin uygulamasıdır."
+    }
   ]
 }

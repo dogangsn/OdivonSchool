@@ -129,6 +129,71 @@
       ],
       "a": 0,
       "e": "Metinde kermesin amacının köy okullarına kitap almak olduğu açıkça yazıyor."
+    },
+    {
+      "o": "ENG.7.1.V1",
+      "d": 1,
+      "q": "Students sing songs together in the school ________.",
+      "s": [
+        "choir",
+        "laboratory",
+        "gymnasium",
+        "cafeteria"
+      ],
+      "a": 0,
+      "e": "Öğrencilerin birlikte şarkı söylediği müzik topluluğu korodur (choir)."
+    },
+    {
+      "o": "ENG.7.1.G1",
+      "d": 2,
+      "q": "Yesterday, our drama club ________ a short play for parents.",
+      "s": [
+        "performed",
+        "perform",
+        "performing",
+        "performs"
+      ],
+      "a": 0,
+      "e": "\"Yesterday\" geçmiş zaman bildirdiği için fiilin 2. hâli olan \"performed\" kullanılır."
+    },
+    {
+      "o": "ENG.7.1.V1",
+      "d": 2,
+      "q": "A competition where two teams argue for and against a topic is a ________.",
+      "s": [
+        "debate",
+        "picnic",
+        "parade",
+        "concert"
+      ],
+      "a": 0,
+      "e": "İki takımın bir konuyu savunarak tartıştığı yarışmaya münazara (debate) denir."
+    },
+    {
+      "o": "ENG.7.1.S4",
+      "d": 2,
+      "q": "A: Why don’t you enter the poetry contest?\nB: ________",
+      "s": [
+        "Good idea! I enjoy writing poems.",
+        "I forgot my umbrella.",
+        "It is on the second shelf.",
+        "The bus was late."
+      ],
+      "a": 0,
+      "e": "Şiir yarışmasına katılma önerisine \"Good idea! I enjoy writing poems.\" şeklinde olumlu yanıt verilir."
+    },
+    {
+      "o": "ENG.7.1.R2",
+      "d": 3,
+      "q": "\"The annual Science Fair takes place on 14th April in the main hall. Projects must be submitted by 10th April.\"\nWhat is the deadline for submitting projects?",
+      "s": [
+        "10th April",
+        "14th April",
+        "1st April",
+        "20th April"
+      ],
+      "a": 0,
+      "e": "Metinde projelerin 10 Nisan’a kadar (\"by 10th April\") teslim edilmesi gerektiği belirtilmektedir."
     }
   ],
   "ortaokul-7-ingilizce-t2": [
@@ -261,6 +326,71 @@
       ],
       "a": 0,
       "e": "Metinde çevrim içi testlerin anında geri bildirim vererek öğrenmeyi hızlandırdığı belirtiliyor."
+    },
+    {
+      "o": "ENG.7.2.V1",
+      "d": 1,
+      "q": "Teachers show slides on the wall using a ________.",
+      "s": [
+        "projector",
+        "stapler",
+        "compass",
+        "chalk"
+      ],
+      "a": 0,
+      "e": "Slaytları duvara veya perdeye yansıtmak için projeksiyon cihazı (projector) kullanılır."
+    },
+    {
+      "o": "ENG.7.2.G1",
+      "d": 2,
+      "q": "This new language app is ________ than the old one.",
+      "s": [
+        "more useful",
+        "usefuller",
+        "most useful",
+        "useful"
+      ],
+      "a": 0,
+      "e": "Uzun sıfatların (useful) karşılaştırma derecesi \"more + sıfat\" şeklinde kurulur: \"more useful\"."
+    },
+    {
+      "o": "ENG.7.2.V1",
+      "d": 2,
+      "q": "If you want to listen to audio lessons without disturbing others, wear ________.",
+      "s": [
+        "headphones",
+        "gloves",
+        "boots",
+        "sunglasses"
+      ],
+      "a": 0,
+      "e": "Başkalarını rahatsız etmeden sesli ders dinlemek için kulaklık (headphones) takılır."
+    },
+    {
+      "o": "ENG.7.2.S4",
+      "d": 2,
+      "q": "A: What is the best way to take notes on a tablet?\nB: ________",
+      "s": [
+        "Using a digital pen and folders.",
+        "Turning off the Wi-Fi forever.",
+        "Deleting all your files.",
+        "Printing empty pages."
+      ],
+      "a": 0,
+      "e": "Tablette not almanın en pratik yolu dijital kalem ve klasörler kullanmaktır."
+    },
+    {
+      "o": "ENG.7.2.R3",
+      "d": 3,
+      "q": "\"Virtual reality headsets let history students walk through ancient cities without leaving the classroom.\"\nHow does virtual reality help history students?",
+      "s": [
+        "It lets them explore ancient cities in class",
+        "It writes their essays automatically",
+        "It replaces all school teachers",
+        "It cooks traditional meals"
+      ],
+      "a": 0,
+      "e": "Metne göre sanal gerçeklik başlıkları öğrencilerin sınıftan ayrılmadan antik şehirleri gezmesini sağlar."
     }
   ],
   "ortaokul-7-ingilizce-t3": [
@@ -393,6 +523,71 @@
       ],
       "a": 0,
       "e": "Metinde ruh hâlini iyileştirme, kalbi güçlendirme ve odaklanma geçiyor; bir gecede boy uzaması yok."
+    },
+    {
+      "o": "ENG.7.3.V1",
+      "d": 1,
+      "q": "Eating too much fast food can cause a ________.",
+      "s": [
+        "stomachache",
+        "sunburn",
+        "snowstorm",
+        "rainbow"
+      ],
+      "a": 0,
+      "e": "Çok fazla hazır yiyecek tüketmek karın/mide ağrısına (stomachache) yol açabilir."
+    },
+    {
+      "o": "ENG.7.3.G1",
+      "d": 2,
+      "q": "You look exhausted. You ________ take a short rest.",
+      "s": [
+        "should",
+        "shouldn’t",
+        "mustn’t",
+        "can’t"
+      ],
+      "a": 0,
+      "e": "Çok yorgun görünen birine tavsiye verirken \"should\" (dinlenmelisin) kullanılır."
+    },
+    {
+      "o": "ENG.7.3.V1",
+      "d": 2,
+      "q": "Drinking enough water every day keeps your body ________.",
+      "s": [
+        "hydrated",
+        "bored",
+        "broken",
+        "noisy"
+      ],
+      "a": 0,
+      "e": "Yeterli su içmek vücudun su dengesini korur, yani \"hydrated\" kalmasını sağlar."
+    },
+    {
+      "o": "ENG.7.3.S4",
+      "d": 2,
+      "q": "A: I have a terrible headache after staring at my laptop.\nB: ________",
+      "s": [
+        "You should take a break from screens.",
+        "You should play games for five hours.",
+        "You shouldn’t drink any water.",
+        "You should turn up the brightness."
+      ],
+      "a": 0,
+      "e": "Ekran kaynaklı baş ağrısı için ekranlara mola vermek (\"take a break from screens\") en doğru tavsiyedir."
+    },
+    {
+      "o": "ENG.7.3.R2",
+      "d": 3,
+      "q": "\"Doctors recommend washing hands with soap for at least 20 seconds to prevent infections.\"\nHow long should we wash our hands?",
+      "s": [
+        "For at least 20 seconds",
+        "For 2 seconds",
+        "Once a week",
+        "For 20 minutes"
+      ],
+      "a": 0,
+      "e": "Metinde enfeksiyonları önlemek için ellerin en az 20 saniye (\"at least 20 seconds\") yıkanması önerilmektedir."
     }
   ],
   "ortaokul-7-ingilizce-t4": [
@@ -525,6 +720,71 @@
       ],
       "a": 0,
       "e": "Metinde kuşak farkı olarak mektup yerine anlık mesajlaşma karşılaştırılıyor."
+    },
+    {
+      "o": "ENG.7.4.V1",
+      "d": 1,
+      "q": "Parents and children should ________ each other’s opinions.",
+      "s": [
+        "respect",
+        "ignore",
+        "break",
+        "forget"
+      ],
+      "a": 0,
+      "e": "Aile bireyleri birbirlerinin görüşlerine saygı duymalıdır (\"respect\")."
+    },
+    {
+      "o": "ENG.7.4.G1",
+      "d": 2,
+      "q": "My grandparents didn’t ________ smartphones when they were teenagers.",
+      "s": [
+        "have",
+        "had",
+        "having",
+        "has"
+      ],
+      "a": 0,
+      "e": "Geçmiş zaman olumsuz cümlede \"didn’t\" yardımcı fiilinden sonra fiil yalın hâlde (\"have\") kullanılır."
+    },
+    {
+      "o": "ENG.7.4.V1",
+      "d": 2,
+      "q": "Cooking dinner together on weekends strengthens family ________.",
+      "s": [
+        "bonds",
+        "alarms",
+        "tickets",
+        "traffic"
+      ],
+      "a": 0,
+      "e": "Hafta sonları birlikte yemek yapmak aile bağlarını (\"family bonds\") güçlendirir."
+    },
+    {
+      "o": "ENG.7.4.S4",
+      "d": 2,
+      "q": "A: How can we bridge the generation gap?\nB: ________",
+      "s": [
+        "By spending quality time and listening patiently.",
+        "By never talking to older relatives.",
+        "By arguing about every small thing.",
+        "By staying in separate rooms all day."
+      ],
+      "a": 0,
+      "e": "Kuşak farkını azaltmanın yolu kaliteli zaman geçirmek ve birbirini sabırla dinlemektir."
+    },
+    {
+      "o": "ENG.7.4.R2",
+      "d": 3,
+      "q": "\"Every Friday night is board-game night in our house. Everyone turns off their phones for two hours.\"\nWhat does the family do on Friday nights?",
+      "s": [
+        "They turn off their phones and play board games",
+        "They go to the cinema",
+        "They watch cartoons on their phones",
+        "They clean the garage"
+      ],
+      "a": 0,
+      "e": "Metinde her cuma akşamı telefonları kapatıp kutu oyunları oynadıkları belirtilmektedir."
     }
   ],
   "ortaokul-7-ingilizce-t5": [
@@ -657,6 +917,71 @@
       ],
       "a": 0,
       "e": "Metinde halk kütüphanesinin ücretsiz çalışma odaları ve bilgisayar erişimi sunduğu yazıyor."
+    },
+    {
+      "o": "ENG.7.5.V1",
+      "d": 1,
+      "q": "Where do you go to send a parcel to another city?",
+      "s": [
+        "Post office",
+        "Art gallery",
+        "Cinema",
+        "Bakery"
+      ],
+      "a": 0,
+      "e": "Başka bir şehre paket/koli göndermek için postaneye (\"post office\") gidilir."
+    },
+    {
+      "o": "ENG.7.5.G1",
+      "d": 2,
+      "q": "Rent in a big city is usually ________ than in a village.",
+      "s": [
+        "more expensive",
+        "expensiver",
+        "most expensive",
+        "expensive"
+      ],
+      "a": 0,
+      "e": "\"expensive\" uzun sıfat olduğu için karşılaştırmada \"more expensive\" kullanılır."
+    },
+    {
+      "o": "ENG.7.5.V1",
+      "d": 2,
+      "q": "A building where local government officials manage city services is the ________.",
+      "s": [
+        "municipality",
+        "stadium",
+        "aquarium",
+        "greenhouse"
+      ],
+      "a": 0,
+      "e": "Şehir hizmetlerini yöneten yerel yönetim kurumu belediyedir (municipality)."
+    },
+    {
+      "o": "ENG.7.5.S4",
+      "d": 2,
+      "q": "A: What do you like most about living in a big city?\nB: ________",
+      "s": [
+        "There are lots of museums and cultural events.",
+        "Traffic jams are always terrible.",
+        "Air pollution is very high.",
+        "Streets are too noisy at night."
+      ],
+      "a": 0,
+      "e": "Büyük şehirde yaşamanın en sevilen yönü sorulduğu için müzeler ve kültürel etkinlikler olumlu bir cevaptır."
+    },
+    {
+      "o": "ENG.7.5.R3",
+      "d": 3,
+      "q": "\"Our town built safe bike lanes last year, so more residents now cycle to work instead of driving.\"\nWhat happened after the bike lanes were built?",
+      "s": [
+        "More residents started cycling to work",
+        "Car traffic doubled immediately",
+        "People stopped going to work",
+        "All buses were cancelled"
+      ],
+      "a": 0,
+      "e": "Metne göre güvenli bisiklet yolları yapılınca daha fazla kişi işe bisikletle gitmeye başlamıştır."
     }
   ],
   "ortaokul-7-ingilizce-t6": [
@@ -789,6 +1114,71 @@
       ],
       "a": 0,
       "e": "Metinde Göbeklitepe'nin dünyanın en eski tarihî alanlarından biri olduğu belirtiliyor."
+    },
+    {
+      "o": "ENG.7.6.V1",
+      "d": 1,
+      "q": "What is the capital city of Japan?",
+      "s": [
+        "Tokyo",
+        "Seoul",
+        "Beijing",
+        "Bangkok"
+      ],
+      "a": 0,
+      "e": "Japonya’nın başkenti Tokyo’dur."
+    },
+    {
+      "o": "ENG.7.6.V1",
+      "d": 2,
+      "q": "The Great Pyramids are famous landmarks in ________.",
+      "s": [
+        "Egypt",
+        "Spain",
+        "Brazil",
+        "Canada"
+      ],
+      "a": 0,
+      "e": "Büyük Piramitler Mısır’da (Egypt) bulunan dünyaca ünlü simge yapılardır."
+    },
+    {
+      "o": "ENG.7.6.G1",
+      "d": 2,
+      "q": "My cousin has never ________ to London, but he wants to go next summer.",
+      "s": [
+        "been",
+        "be",
+        "was",
+        "being"
+      ],
+      "a": 0,
+      "e": "Present Perfect tense ile bir yere gitmiş olma deneyimi \"have/has been to\" yapısıyla ifade edilir."
+    },
+    {
+      "o": "ENG.7.6.S4",
+      "d": 2,
+      "q": "A: Which landmark in İstanbul should tourists visit first?\nB: ________",
+      "s": [
+        "They should definitely see Topkapı Palace.",
+        "İstanbul is in North America.",
+        "They shouldn’t take any photos.",
+        "It is a type of winter sport."
+      ],
+      "a": 0,
+      "e": "İstanbul’daki önemli bir tarihî simge yapı olarak Topkapı Sarayı önerisi doğru ve anlamlıdır."
+    },
+    {
+      "o": "ENG.7.6.R2",
+      "d": 3,
+      "q": "\"Wimbledon is the oldest tennis tournament in the world. It is held in London every summer on grass courts.\"\nWhere is Wimbledon held?",
+      "s": [
+        "In London",
+        "In Madrid",
+        "In Tokyo",
+        "In Athens"
+      ],
+      "a": 0,
+      "e": "Metinde Wimbledon tenis turnuvasının her yaz Londra’da (\"in London\") düzenlendiği yazmaktadır."
     }
   ],
   "ortaokul-7-ingilizce-t7": [
@@ -921,6 +1311,71 @@
       ],
       "a": 0,
       "e": "Gönüllüler sahili temizleyip 200 kilodan fazla plastik atık toplamışlardır."
+    },
+    {
+      "o": "ENG.7.7.V1",
+      "d": 1,
+      "q": "Cutting down too many trees in a forest is called ________.",
+      "s": [
+        "deforestation",
+        "recycling",
+        "celebration",
+        "transportation"
+      ],
+      "a": 0,
+      "e": "Ormanların aşırı ağaç kesimiyle yok edilmesi ormansızlaşma (deforestation) olarak adlandırılır."
+    },
+    {
+      "o": "ENG.7.7.G1",
+      "d": 2,
+      "q": "We ________ hunt wild animals; many species are already endangered.",
+      "s": [
+        "mustn’t",
+        "must",
+        "should",
+        "can"
+      ],
+      "a": 0,
+      "e": "Vahşi hayvanların avlanması kesinlikle yasak/yanlış olduğu için \"mustn’t\" kullanılır."
+    },
+    {
+      "o": "ENG.7.7.V1",
+      "d": 2,
+      "q": "The natural home of a plant or an animal is its ________.",
+      "s": [
+        "habitat",
+        "recipe",
+        "schedule",
+        "uniform"
+      ],
+      "a": 0,
+      "e": "Bir bitki veya hayvanın doğal yaşam alanı \"habitat\" olarak adlandırılır."
+    },
+    {
+      "o": "ENG.7.7.S4",
+      "d": 2,
+      "q": "A: How can students help save energy at school?\nB: ________",
+      "s": [
+        "By switching off lights and smart boards after class.",
+        "By leaving all windows open in winter.",
+        "By printing unnecessary pages.",
+        "By keeping taps running."
+      ],
+      "a": 0,
+      "e": "Ders bitiminde ışıkları ve akıllı tahtaları kapatmak okulda enerji tasarrufu sağlar."
+    },
+    {
+      "o": "ENG.7.7.R3",
+      "d": 3,
+      "q": "\"Bees pollinate flowers and crops. Without bees, many fruits and vegetables would be very hard to grow.\"\nWhy are bees important?",
+      "s": [
+        "They help flowers and crops grow by pollinating them",
+        "They build nests in the ocean",
+        "They make plastic bags",
+        "They stop rainfall"
+      ],
+      "a": 0,
+      "e": "Metne göre arılar çiçekleri ve tarım ürünlerini tozlaştırarak (\"pollinate\") meyve-sebze yetişmesini sağlar."
     }
   ],
   "ortaokul-7-ingilizce-t8": [
@@ -1053,6 +1508,71 @@
       ],
       "a": 0,
       "e": "Metinde otonom elektrikli otobüslerin trafik kazalarını ve hava kirliliğini azaltacağı belirtiliyor."
+    },
+    {
+      "o": "ENG.7.8.V1",
+      "d": 1,
+      "q": "A vehicle that carries astronauts into space is a ________.",
+      "s": [
+        "spacecraft",
+        "bicycle",
+        "submarine",
+        "tractor"
+      ],
+      "a": 0,
+      "e": "Astronotları uzaya taşıyan araç uzay aracıdır (spacecraft)."
+    },
+    {
+      "o": "ENG.7.8.G1",
+      "d": 2,
+      "q": "I hope scientists ________ find a cure for all serious diseases in the future.",
+      "s": [
+        "will",
+        "did",
+        "were",
+        "are"
+      ],
+      "a": 0,
+      "e": "\"I hope ...\" ile geleceğe dair umut ve tahmin belirtirken \"will\" kullanılır."
+    },
+    {
+      "o": "ENG.7.8.V1",
+      "d": 2,
+      "q": "Robots that help doctors during delicate surgeries are examples of medical ________.",
+      "s": [
+        "technology",
+        "geography",
+        "poetry",
+        "furniture"
+      ],
+      "a": 0,
+      "e": "Hassas ameliyatlarda doktorlara yardım eden robotlar tıp teknolojisine (\"medical technology\") örnektir."
+    },
+    {
+      "o": "ENG.7.8.S4",
+      "d": 2,
+      "q": "A: What do you think schools will be like in 2080?\nB: ________",
+      "s": [
+        "Students will probably use hologram teachers.",
+        "Schools opened last Monday.",
+        "My bag is very heavy.",
+        "I bought a new pencil."
+      ],
+      "a": 0,
+      "e": "2080 yılındaki okullar hakkında tahmin sorulduğu için \"will probably\" ile gelecek tahmini verilir."
+    },
+    {
+      "o": "ENG.7.8.R2",
+      "d": 3,
+      "q": "\"Solar-powered rovers explore the surface of Mars and send rock samples’ data back to Earth.\"\nHow do Mars rovers get their energy?",
+      "s": [
+        "From solar power",
+        "From coal",
+        "From sea waves",
+        "From petrol stations"
+      ],
+      "a": 0,
+      "e": "Metinde Mars yüzeyini inceleyen araçların güneş enerjisiyle (\"solar-powered\") çalıştığı belirtilmektedir."
     }
   ]
 }

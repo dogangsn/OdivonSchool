@@ -129,6 +129,71 @@
       ],
       "a": 0,
       "e": "Metinde Hana resim çizmeyi sevdiği için sanat kulübünde olduğunu söylüyor."
+    },
+    {
+      "o": "ENG.5.1.V1",
+      "d": 1,
+      "q": "Students read books quietly in the school ________.",
+      "s": [
+        "library",
+        "canteen",
+        "playground",
+        "garden"
+      ],
+      "a": 0,
+      "e": "Öğrencilerin sessizce kitap okuduğu okul bölümü kütüphanedir (library)."
+    },
+    {
+      "o": "ENG.5.1.G1",
+      "d": 2,
+      "q": "A: ________ are you from?\nB: I am from Italy.",
+      "s": [
+        "Where",
+        "What",
+        "When",
+        "Who"
+      ],
+      "a": 0,
+      "e": "Birinin nereli olduğunu sormak için \"Where are you from?\" sorusu kullanılır."
+    },
+    {
+      "o": "ENG.5.1.S4",
+      "d": 2,
+      "q": "A: Nice to meet you!\nB: ________",
+      "s": [
+        "Nice to meet you, too!",
+        "I am ten years old.",
+        "It is Monday today.",
+        "Open your book."
+      ],
+      "a": 0,
+      "e": "\"Tanıştığımıza memnun oldum\" ifadesine \"Nice to meet you, too!\" (Ben de memnun oldum) diye karşılık verilir."
+    },
+    {
+      "o": "ENG.5.1.V1",
+      "d": 2,
+      "q": "We celebrate Republic Day on ________ in Türkiye.",
+      "s": [
+        "29th October",
+        "23rd April",
+        "19th May",
+        "30th August"
+      ],
+      "a": 0,
+      "e": "Cumhuriyet Bayramı (Republic Day) Türkiye’de 29 Ekim’de (29th October) kutlanır."
+    },
+    {
+      "o": "ENG.5.1.R2",
+      "d": 3,
+      "q": "\"Hi, I am Leo from Spain. I speak Spanish and English. I join the music club on Fridays.\"\nWhich languages does Leo speak?",
+      "s": [
+        "Spanish and English",
+        "Turkish and Spanish",
+        "English and French",
+        "Only Spanish"
+      ],
+      "a": 0,
+      "e": "Metinde Leo’nun İspanyolca ve İngilizce konuştuğu (\"I speak Spanish and English\") açıkça belirtilmektedir."
     }
   ],
   "ortaokul-5-ingilizce-t2": [
@@ -261,6 +326,71 @@
       ],
       "a": 0,
       "e": "Öğrenci cuma gününü resim ve müzik dersleri olduğu için sevdiğini belirtiyor."
+    },
+    {
+      "o": "ENG.5.2.V1",
+      "d": 1,
+      "q": "We use a ________ to draw straight lines.",
+      "s": [
+        "ruler",
+        "eraser",
+        "pencil case",
+        "sharpener"
+      ],
+      "a": 0,
+      "e": "Düz çizgi çizmek için cetvel (ruler) kullanılır."
+    },
+    {
+      "o": "ENG.5.2.V1",
+      "d": 1,
+      "q": "Which day comes before Monday?",
+      "s": [
+        "Sunday",
+        "Tuesday",
+        "Friday",
+        "Saturday"
+      ],
+      "a": 0,
+      "e": "Pazartesi (Monday) gününden bir önceki gün Pazar’dır (Sunday)."
+    },
+    {
+      "o": "ENG.5.2.G1",
+      "d": 2,
+      "q": "Our English lesson starts ________ 09:00.",
+      "s": [
+        "at",
+        "on",
+        "in",
+        "under"
+      ],
+      "a": 0,
+      "e": "İngilizcede saatlerin önünde \"at\" edatı kullanılır (at 09:00)."
+    },
+    {
+      "o": "ENG.5.2.S4",
+      "d": 2,
+      "q": "Student: \"________ I go to the board, please?\"\nTeacher: \"Yes, of course.\"",
+      "s": [
+        "May",
+        "Am",
+        "Do",
+        "Are"
+      ],
+      "a": 0,
+      "e": "Sınıfta nazikçe izin isterken \"May I ...?\" veya \"Can I ...?\" kalıbı kullanılır."
+    },
+    {
+      "o": "ENG.5.2.R3",
+      "d": 3,
+      "q": "\"On Thursday, we have Maths, Science and P.E. I wear my trainers because I love running.\"\nWhy does the student wear trainers?",
+      "s": [
+        "Because they have P.E.",
+        "Because they have Maths",
+        "Because it is Sunday",
+        "Because they have Art"
+      ],
+      "a": 0,
+      "e": "Beden eğitimi (P.E.) dersi olduğu ve koşmayı sevdiği için spor ayakkabı (trainers) giymektedir."
     }
   ],
   "ortaokul-5-ingilizce-t3": [
@@ -393,6 +523,71 @@
       ],
       "a": 0,
       "e": "Metinde Deniz'in düz kahverengi saçlı olduğu açıkça yazıyor."
+    },
+    {
+      "o": "ENG.5.3.V1",
+      "d": 1,
+      "q": "We smell flowers with our ________.",
+      "s": [
+        "nose",
+        "knees",
+        "shoulders",
+        "toes"
+      ],
+      "a": 0,
+      "e": "Çiçekleri burnumuzla (nose) koklarız."
+    },
+    {
+      "o": "ENG.5.3.V1",
+      "d": 1,
+      "q": "It is raining outside. Take your ________.",
+      "s": [
+        "umbrella",
+        "sunglasses",
+        "shorts",
+        "swimsuit"
+      ],
+      "a": 0,
+      "e": "Yağmurlu havalarda yanımıza şemsiye (umbrella) alırız."
+    },
+    {
+      "o": "ENG.5.3.G1",
+      "d": 2,
+      "q": "I ________ got brown eyes and wavy hair.",
+      "s": [
+        "have",
+        "has",
+        "am",
+        "is"
+      ],
+      "a": 0,
+      "e": "\"I\" öznesiyle sahiplik bildirirken \"have got\" yapısı kullanılır."
+    },
+    {
+      "o": "ENG.5.3.S4",
+      "d": 2,
+      "q": "A: What does your best friend look like?\nB: ________",
+      "s": [
+        "He is tall with short black hair.",
+        "He gets up at seven.",
+        "He likes playing football.",
+        "He is from Ankara."
+      ],
+      "a": 0,
+      "e": "\"What does ... look like?\" sorusu dış görünüşü sorar; boy ve saç rengiyle cevap verilir."
+    },
+    {
+      "o": "ENG.5.3.R2",
+      "d": 3,
+      "q": "\"Merve wakes up at 7:15, washes her face, and puts on her school uniform before breakfast.\"\nWhat does Merve do right after waking up?",
+      "s": [
+        "She washes her face.",
+        "She goes to bed.",
+        "She plays basketball.",
+        "She watches TV."
+      ],
+      "a": 0,
+      "e": "Metne göre Merve uyandıktan hemen sonra yüzünü yıkar (\"washes her face\")."
     }
   ],
   "ortaokul-5-ingilizce-t4": [
@@ -525,6 +720,71 @@
       ],
       "a": 0,
       "e": "Metinde \"My brother and I play board games\" (kutu oyunları oynarız) deniyor."
+    },
+    {
+      "o": "ENG.5.4.V1",
+      "d": 1,
+      "q": "My father’s mother is my ________.",
+      "s": [
+        "grandmother",
+        "aunt",
+        "sister",
+        "daughter"
+      ],
+      "a": 0,
+      "e": "Babamızın annesi babaannemizdir; İngilizcede \"grandmother\" denir."
+    },
+    {
+      "o": "ENG.5.4.G1",
+      "d": 2,
+      "q": "My parents ________ coffee together every afternoon.",
+      "s": [
+        "drink",
+        "drinks",
+        "drinking",
+        "is drink"
+      ],
+      "a": 0,
+      "e": "Çoğul özne olan \"my parents\" (they) ile geniş zamanda fiil yalın hâlde (drink) kullanılır."
+    },
+    {
+      "o": "ENG.5.4.V1",
+      "d": 2,
+      "q": "Which one is a free-time hobby?",
+      "s": [
+        "Cycling",
+        "Monday",
+        "Kitchen",
+        "Eraser"
+      ],
+      "a": 0,
+      "e": "Bisiklete binmek (cycling) bir boş zaman hobisidir; diğerleri gün, oda ve eşya adıdır."
+    },
+    {
+      "o": "ENG.5.4.S4",
+      "d": 2,
+      "q": "A: Does your brother like swimming?\nB: ________ He goes to the pool every week.",
+      "s": [
+        "Yes, he does.",
+        "No, he doesn’t.",
+        "Yes, I am.",
+        "No, she isn’t."
+      ],
+      "a": 0,
+      "e": "Her hafta havuza gittiğine göre yüzmeyi sevmektedir; \"Does he ...?\" sorusuna \"Yes, he does.\" diye yanıt verilir."
+    },
+    {
+      "o": "ENG.5.4.R2",
+      "d": 3,
+      "q": "\"My grandfather loves taking photos in nature. My aunt enjoys baking cakes on Sundays.\"\nWhat does the aunt enjoy doing?",
+      "s": [
+        "Baking cakes",
+        "Taking photos",
+        "Playing chess",
+        "Riding a horse"
+      ],
+      "a": 0,
+      "e": "Metinde halanın/teyzenin pazar günleri pasta yapmaktan hoşlandığı (\"enjoys baking cakes\") yazmaktadır."
     }
   ],
   "ortaokul-5-ingilizce-t5": [
@@ -657,6 +917,71 @@
       ],
       "a": 0,
       "e": "Metinde bahçenin evin önünde (\"in front of it\") olduğu belirtiliyor."
+    },
+    {
+      "o": "ENG.5.5.V1",
+      "d": 1,
+      "q": "You can buy medicine at the ________.",
+      "s": [
+        "pharmacy",
+        "cinema",
+        "bakery",
+        "toy shop"
+      ],
+      "a": 0,
+      "e": "İlaçlar eczaneden (pharmacy / chemist’s) alınır."
+    },
+    {
+      "o": "ENG.5.5.G1",
+      "d": 2,
+      "q": "________ there a playground near your school?",
+      "s": [
+        "Is",
+        "Are",
+        "Do",
+        "Have"
+      ],
+      "a": 0,
+      "e": "Tekil bir yer (\"a playground\") sorulduğu için \"Is there ...?\" soru kalıbı kullanılır."
+    },
+    {
+      "o": "ENG.5.5.V1",
+      "d": 2,
+      "q": "The bank is ________ the cafe and the bookshop.",
+      "s": [
+        "between",
+        "under",
+        "on",
+        "into"
+      ],
+      "a": 0,
+      "e": "İki yerin arasında olma durumu \"between ... and ...\" yapısıyla ifade edilir."
+    },
+    {
+      "o": "ENG.5.5.S4",
+      "d": 2,
+      "q": "A: How can I get to the train station?\nB: ________",
+      "s": [
+        "Go straight ahead and turn left.",
+        "It is half past four.",
+        "I like trains very much.",
+        "Yes, there is a park."
+      ],
+      "a": 0,
+      "e": "Yol tarifi sorusuna \"Go straight ahead and turn left.\" (Düz git ve sola dön) şeklinde yanıt verilir."
+    },
+    {
+      "o": "ENG.5.5.R3",
+      "d": 3,
+      "q": "\"Our neighbourhood is very peaceful. There is a big park behind our flat, and a grocery store opposite it.\"\nWhere is the park?",
+      "s": [
+        "Behind their flat",
+        "Inside the grocery store",
+        "In front of the school",
+        "Next to the airport"
+      ],
+      "a": 0,
+      "e": "Metinde parkın dairelerinin arkasında olduğu (\"behind our flat\") belirtilmektedir."
     }
   ],
   "ortaokul-5-ingilizce-t6": [
@@ -789,6 +1114,71 @@
       ],
       "a": 0,
       "e": "Ege et yemediği için domates çorbası ve yeşil salata sipariş ediyor."
+    },
+    {
+      "o": "ENG.5.6.V1",
+      "d": 1,
+      "q": "Which one is a dessert?",
+      "s": [
+        "Cake",
+        "Chicken",
+        "Cucumber",
+        "Olive"
+      ],
+      "a": 0,
+      "e": "Kek/pasta (cake) bir tatlıdır (dessert); diğerleri et, sebze ve kahvaltılık ürünlerdir."
+    },
+    {
+      "o": "ENG.5.6.G1",
+      "d": 2,
+      "q": "I would like ________ glass of orange juice, please.",
+      "s": [
+        "a",
+        "an",
+        "some",
+        "many"
+      ],
+      "a": 0,
+      "e": "\"glass\" ünsüz sesle başlayan tekil bir isim olduğu için önünde \"a\" kullanılır."
+    },
+    {
+      "o": "ENG.5.6.S4",
+      "d": 2,
+      "q": "Customer: \"Can I have the bill, please?\"\nWaiter: \"________\"",
+      "s": [
+        "Sure, here you are.",
+        "Good night!",
+        "I am from İzmir.",
+        "Turn right."
+      ],
+      "a": 0,
+      "e": "Müşteri hesabı (\"the bill\") istediğinde garson \"Sure, here you are.\" (Tabii, buyurun) diyerek cevap verir."
+    },
+    {
+      "o": "ENG.5.6.V1",
+      "d": 2,
+      "q": "We cut bread and meat with a ________.",
+      "s": [
+        "knife",
+        "cup",
+        "napkin",
+        "glass"
+      ],
+      "a": 0,
+      "e": "Ekmek ve eti bıçakla (knife) keseriz."
+    },
+    {
+      "o": "ENG.5.6.R2",
+      "d": 3,
+      "q": "\"For breakfast, Kerem eats cheese, eggs and honey. He drinks milk, not tea.\"\nWhat does Kerem drink for breakfast?",
+      "s": [
+        "Milk",
+        "Tea",
+        "Coffee",
+        "Lemonade"
+      ],
+      "a": 0,
+      "e": "Metne göre Kerem kahvaltıda çay değil, süt (\"milk\") içmektedir."
     }
   ],
   "ortaokul-5-ingilizce-t7": [
@@ -921,6 +1311,71 @@
       ],
       "a": 0,
       "e": "Metinde develerin sıcak çöllerde (\"in hot deserts\") yaşadığı yazıyor."
+    },
+    {
+      "o": "ENG.5.7.V1",
+      "d": 1,
+      "q": "Which animal is a farm animal?",
+      "s": [
+        "Cow",
+        "Shark",
+        "Tiger",
+        "Crocodile"
+      ],
+      "a": 0,
+      "e": "İnek (cow) bir çiftlik hayvanıdır; diğerleri vahşi veya deniz hayvanlarıdır."
+    },
+    {
+      "o": "ENG.5.7.G1",
+      "d": 2,
+      "q": "________ a dolphin swim very fast?",
+      "s": [
+        "Can",
+        "Is",
+        "Has",
+        "Does"
+      ],
+      "a": 0,
+      "e": "Yetenek sorarken cümle \"Can\" yardımcı fiili ile başlar (\"Can a dolphin swim...?\")."
+    },
+    {
+      "o": "ENG.5.7.V1",
+      "d": 2,
+      "q": "A very high land with snow on its top is a ________.",
+      "s": [
+        "mountain",
+        "lake",
+        "river",
+        "beach"
+      ],
+      "a": 0,
+      "e": "Zirvesinde kar olabilen çok yüksek yeryüzü şekli dağdır (mountain)."
+    },
+    {
+      "o": "ENG.5.7.S4",
+      "d": 2,
+      "q": "A: Where do lions live?\nB: ________",
+      "s": [
+        "They live in the savanna.",
+        "They are yellow.",
+        "They can fly.",
+        "They eat carrots."
+      ],
+      "a": 0,
+      "e": "Aslanların yaşam alanı sorulduğu için \"They live in the savanna.\" doğru cevaptır."
+    },
+    {
+      "o": "ENG.5.7.R3",
+      "d": 3,
+      "q": "\"Owls sleep during the day and hunt at night. They have big eyes and can see well in the dark.\"\nWhen do owls hunt?",
+      "s": [
+        "At night",
+        "At noon",
+        "In the morning",
+        "Only in summer"
+      ],
+      "a": 0,
+      "e": "Metinde baykuşların gündüz uyuyup gece avlandıkları (\"hunt at night\") belirtilmiştir."
     }
   ],
   "ortaokul-5-ingilizce-t8": [
@@ -1053,6 +1508,71 @@
       ],
       "a": 0,
       "e": "Metinde daha iyi bir gelecek için havayı temiz tutmamız ve daha çok ağaç dikmemiz gerektiği vurgulanıyor."
+    },
+    {
+      "o": "ENG.5.8.V1",
+      "d": 1,
+      "q": "Leaves fall from the trees in ________.",
+      "s": [
+        "autumn",
+        "summer",
+        "spring",
+        "morning"
+      ],
+      "a": 0,
+      "e": "Yaprakların ağaçlardan döküldüğü mevsim sonbahardır (autumn / fall)."
+    },
+    {
+      "o": "ENG.5.8.G1",
+      "d": 2,
+      "q": "My sister ________ going to take a boat tour tomorrow.",
+      "s": [
+        "is",
+        "are",
+        "am",
+        "be"
+      ],
+      "a": 0,
+      "e": "Tekil özne (\"My sister\" / she) ile \"be going to\" gelecek zaman yapısında \"is\" kullanılır."
+    },
+    {
+      "o": "ENG.5.8.V1",
+      "d": 2,
+      "q": "We can see the Moon and bright ________ in the sky at night.",
+      "s": [
+        "stars",
+        "clouds",
+        "trees",
+        "rivers"
+      ],
+      "a": 0,
+      "e": "Gece gökyüzünde Ay ve parlak yıldızları (stars) görürüz."
+    },
+    {
+      "o": "ENG.5.8.S4",
+      "d": 2,
+      "q": "A: Where are you going to go this winter?\nB: ________",
+      "s": [
+        "I am going to go skiing in Uludağ.",
+        "I went to the park yesterday.",
+        "It is sunny and hot.",
+        "I have two brothers."
+      ],
+      "a": 0,
+      "e": "Kış tatili planı \"be going to\" ile sorulduğu için gelecek zamanla verilen Uludağ kayak planı uygundur."
+    },
+    {
+      "o": "ENG.5.8.R2",
+      "d": 3,
+      "q": "\"Next week, Emre is going to visit a science museum and watch a documentary about planets.\"\nWhat is Emre going to watch?",
+      "s": [
+        "A documentary about planets",
+        "A football match",
+        "A cartoon about cats",
+        "A cooking show"
+      ],
+      "a": 0,
+      "e": "Metinde Emre’nin gezegenler hakkında bir belgesel (\"a documentary about planets\") izleyeceği yazmaktadır."
     }
   ]
 }

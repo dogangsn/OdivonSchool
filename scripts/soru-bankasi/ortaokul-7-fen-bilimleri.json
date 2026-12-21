@@ -1,86 +1,1836 @@
 {
   "ortaokul-7-fen-bilimleri-t1": [
-    {"o": "FB.7.1.1", "d": 2, "q": "Dünya'nın atmosferinin dışına yerleştirilerek uzayı gözlemleyen ünlü teleskop hangisidir?", "s": ["Hubble Uzay Teleskobu", "Galileo'nun ilk teleskobu", "Mikroskop", "Periskop"], "a": 0, "e": "Hubble Uzay Teleskobu atmosferin dışında olduğu için atmosferin bozucu etkisi olmadan net gözlem yapar."},
-    {"o": "FB.7.1.1", "d": 2, "q": "İnsanlı uzay araştırmalarının yapıldığı ve astronotların uzun süre kaldığı yapı hangisidir?", "s": ["Uluslararası Uzay İstasyonu", "Uzay sondası", "Yapay uydu", "Gözlemevi"], "a": 0, "e": "Uluslararası Uzay İstasyonu, astronotların aylarca yaşayıp deney yaptığı, Dünya yörüngesindeki bir araştırma yapısıdır."},
-    {"o": "FB.7.1.1", "d": 3, "q": "İnsansız olarak başka gezegenlere gönderilip veri toplayan araçlara ne ad verilir?", "s": ["Uzay sondası", "Uzay mekiği", "Uzay istasyonu", "Yer teleskobu"], "a": 0, "e": "Uzay sondaları insansız araçlardır ve başka gezegen ya da gök cisimleri hakkında bilgi toplar."},
-    {"o": "FB.7.1.2", "d": 2, "q": "Teleskopların gök cisimlerini gözlemlemedeki temel işlevi nedir?", "s": ["Uzaktaki cisimleri daha yakın ve ayrıntılı göstermek", "Gök cisimlerini ısıtmak", "Ses dalgalarını yakalamak", "Cisimlerin kütlesini ölçmek"], "a": 0, "e": "Teleskoplar uzaktaki cisimlerden gelen ışığı toplayarak onları daha yakın ve ayrıntılı gösterir."},
-    {"o": "FB.7.1.3", "d": 2, "q": "Uzay kirliliği nedir?", "s": ["Görevini tamamlamış uydu ve araç parçalarının uzayda birikmesi", "Yıldızların sönmesi", "Gezegenlerin çarpışması", "Ay'ın tozlanması"], "a": 0, "e": "Kullanılmayan uydular, roket parçaları ve araç kalıntıları Dünya yörüngesinde birikerek uzay kirliliğini oluşturur."},
-    {"o": "FB.7.1.3", "d": 3, "q": "Uzay kirliliğinin yol açabileceği en önemli sorun hangisidir?", "s": ["Çalışan uydu ve uzay araçlarına çarparak zarar vermesi", "Dünya'nın ağırlaşması", "Güneş'in sönmesi", "Okyanusların kurumaması"], "a": 0, "e": "Çok hızlı hareket eden kalıntılar çalışan uydulara ve uzay istasyonuna çarparak ciddi hasara yol açabilir."},
-    {"o": "FB.7.1.4", "d": 2, "q": "Yıldızların oluştuğu gaz ve toz bulutlarına ne ad verilir?", "s": ["Bulutsu (nebula)", "Kara delik", "Galaksi", "Süpernova"], "a": 0, "e": "Yıldızlar, uzaydaki gaz ve toz bulutları olan bulutsuların yoğunlaşmasıyla oluşur."},
-    {"o": "FB.7.1.4", "d": 3, "q": "Çok büyük kütleli bir yıldızın yaşamının sonunda büyük bir patlama ile parlamasına ne ad verilir?", "s": ["Süpernova", "Bulutsu", "Takımyıldız", "Kuyruklu yıldız"], "a": 0, "e": "Büyük kütleli yıldızlar ömürlerinin sonunda süpernova adı verilen dev bir patlamayla parlar."},
-    {"o": "FB.7.1.5", "d": 2, "q": "Güneş Sistemi'nin içinde bulunduğu galaksinin adı nedir?", "s": ["Samanyolu", "Andromeda", "Büyük Macellan Bulutu", "Orion"], "a": 0, "e": "Güneş Sistemi, sarmal yapıdaki Samanyolu Galaksisi'nde yer alır."},
-    {"o": "FB.7.1.5", "d": 2, "q": "Yıldız, galaksi ve evren kavramlarını kapsamı küçükten büyüğe sıralayan seçenek hangisidir?", "s": ["Yıldız, galaksi, evren", "Galaksi, yıldız, evren", "Evren, galaksi, yıldız", "Yıldız, evren, galaksi"], "a": 0, "e": "Milyarlarca yıldız bir galaksiyi, milyarlarca galaksi de evreni oluşturur."}
+    {
+      "o": "FB.7.1.1",
+      "d": 2,
+      "q": "Dünya'nın atmosferinin dışına yerleştirilerek uzayı gözlemleyen ünlü teleskop hangisidir?",
+      "s": [
+        "Hubble Uzay Teleskobu",
+        "Galileo'nun ilk teleskobu",
+        "Mikroskop",
+        "Periskop"
+      ],
+      "a": 0,
+      "e": "Hubble Uzay Teleskobu atmosferin dışında olduğu için atmosferin bozucu etkisi olmadan net gözlem yapar."
+    },
+    {
+      "o": "FB.7.1.1",
+      "d": 2,
+      "q": "İnsanlı uzay araştırmalarının yapıldığı ve astronotların uzun süre kaldığı yapı hangisidir?",
+      "s": [
+        "Uluslararası Uzay İstasyonu",
+        "Uzay sondası",
+        "Yapay uydu",
+        "Gözlemevi"
+      ],
+      "a": 0,
+      "e": "Uluslararası Uzay İstasyonu, astronotların aylarca yaşayıp deney yaptığı, Dünya yörüngesindeki bir araştırma yapısıdır."
+    },
+    {
+      "o": "FB.7.1.1",
+      "d": 3,
+      "q": "İnsansız olarak başka gezegenlere gönderilip veri toplayan araçlara ne ad verilir?",
+      "s": [
+        "Uzay sondası",
+        "Uzay mekiği",
+        "Uzay istasyonu",
+        "Yer teleskobu"
+      ],
+      "a": 0,
+      "e": "Uzay sondaları insansız araçlardır ve başka gezegen ya da gök cisimleri hakkında bilgi toplar."
+    },
+    {
+      "o": "FB.7.1.2",
+      "d": 2,
+      "q": "Teleskopların gök cisimlerini gözlemlemedeki temel işlevi nedir?",
+      "s": [
+        "Uzaktaki cisimleri daha yakın ve ayrıntılı göstermek",
+        "Gök cisimlerini ısıtmak",
+        "Ses dalgalarını yakalamak",
+        "Cisimlerin kütlesini ölçmek"
+      ],
+      "a": 0,
+      "e": "Teleskoplar uzaktaki cisimlerden gelen ışığı toplayarak onları daha yakın ve ayrıntılı gösterir."
+    },
+    {
+      "o": "FB.7.1.3",
+      "d": 2,
+      "q": "Uzay kirliliği nedir?",
+      "s": [
+        "Görevini tamamlamış uydu ve araç parçalarının uzayda birikmesi",
+        "Yıldızların sönmesi",
+        "Gezegenlerin çarpışması",
+        "Ay'ın tozlanması"
+      ],
+      "a": 0,
+      "e": "Kullanılmayan uydular, roket parçaları ve araç kalıntıları Dünya yörüngesinde birikerek uzay kirliliğini oluşturur."
+    },
+    {
+      "o": "FB.7.1.3",
+      "d": 3,
+      "q": "Uzay kirliliğinin yol açabileceği en önemli sorun hangisidir?",
+      "s": [
+        "Çalışan uydu ve uzay araçlarına çarparak zarar vermesi",
+        "Dünya'nın ağırlaşması",
+        "Güneş'in sönmesi",
+        "Okyanusların kurumaması"
+      ],
+      "a": 0,
+      "e": "Çok hızlı hareket eden kalıntılar çalışan uydulara ve uzay istasyonuna çarparak ciddi hasara yol açabilir."
+    },
+    {
+      "o": "FB.7.1.4",
+      "d": 2,
+      "q": "Yıldızların oluştuğu gaz ve toz bulutlarına ne ad verilir?",
+      "s": [
+        "Bulutsu (nebula)",
+        "Kara delik",
+        "Galaksi",
+        "Süpernova"
+      ],
+      "a": 0,
+      "e": "Yıldızlar, uzaydaki gaz ve toz bulutları olan bulutsuların yoğunlaşmasıyla oluşur."
+    },
+    {
+      "o": "FB.7.1.4",
+      "d": 3,
+      "q": "Çok büyük kütleli bir yıldızın yaşamının sonunda büyük bir patlama ile parlamasına ne ad verilir?",
+      "s": [
+        "Süpernova",
+        "Bulutsu",
+        "Takımyıldız",
+        "Kuyruklu yıldız"
+      ],
+      "a": 0,
+      "e": "Büyük kütleli yıldızlar ömürlerinin sonunda süpernova adı verilen dev bir patlamayla parlar."
+    },
+    {
+      "o": "FB.7.1.5",
+      "d": 2,
+      "q": "Güneş Sistemi'nin içinde bulunduğu galaksinin adı nedir?",
+      "s": [
+        "Samanyolu",
+        "Andromeda",
+        "Büyük Macellan Bulutu",
+        "Orion"
+      ],
+      "a": 0,
+      "e": "Güneş Sistemi, sarmal yapıdaki Samanyolu Galaksisi'nde yer alır."
+    },
+    {
+      "o": "FB.7.1.5",
+      "d": 2,
+      "q": "Yıldız, galaksi ve evren kavramlarını kapsamı küçükten büyüğe sıralayan seçenek hangisidir?",
+      "s": [
+        "Yıldız, galaksi, evren",
+        "Galaksi, yıldız, evren",
+        "Evren, galaksi, yıldız",
+        "Yıldız, evren, galaksi"
+      ],
+      "a": 0,
+      "e": "Milyarlarca yıldız bir galaksiyi, milyarlarca galaksi de evreni oluşturur."
+    },
+    {
+      "o": "FB.7.1.1",
+      "d": 1,
+      "q": "Türkiye’nin haberleşme amacıyla uzaya gönderdiği uydular hangi adla bilinir?",
+      "s": [
+        "TÜRKSAT",
+        "RASAT",
+        "GÖKTÜRK",
+        "BİLGE"
+      ],
+      "a": 0,
+      "e": "TÜRKSAT uyduları Türkiye’nin haberleşme ve iletişim uydularıdır; RASAT ve GÖKTÜRK ise gözlem uydularıdır."
+    },
+    {
+      "o": "FB.7.1.1",
+      "d": 2,
+      "q": "Uzay mekikleri ile roketler arasındaki en önemli fark nedir?",
+      "s": [
+        "Uzay mekikleri tekrar kullanılabilir",
+        "Roketler astronot taşıyamaz",
+        "Uzay mekikleri atmosfere çıkamaz",
+        "Roketler yakıt kullanmaz"
+      ],
+      "a": 0,
+      "e": "Roketler genellikle tek kullanımlıkken, uzay mekikleri Dünya’ya dönüp tekrar kullanılabilecek şekilde tasarlanmıştır."
+    },
+    {
+      "o": "FB.7.1.2",
+      "d": 2,
+      "q": "Rasathanelerin (gözlemevlerinin) şehir merkezlerinden uzak ve yüksek yerlere kurulmasının temel nedeni nedir?",
+      "s": [
+        "Işık kirliliğinin ve bulutluluğun az olması",
+        "Elektrik enerjisinin daha ucuz olması",
+        "Hava sıcaklığının çok yüksek olması",
+        "Ulaşımın çok kalabalık olması"
+      ],
+      "a": 0,
+      "e": "Gözlemevleri, şehir ışıklarının ve yoğun bulutların gökyüzü gözlemlerini bozmaması için karanlık ve yüksek yerlere kurulur."
+    },
+    {
+      "o": "FB.7.1.2",
+      "d": 3,
+      "q": "Gök cisimlerinden gelen radyo dalgalarını toplayarak inceleyen teleskop türü hangisidir?",
+      "s": [
+        "Radyo teleskobu",
+        "Mercekli teleskop",
+        "Aynalı teleskop",
+        "Kızılötesi mikroskop"
+      ],
+      "a": 0,
+      "e": "Radyo teleskopları görünür ışık yerine gök cisimlerinin yaydığı radyo dalgalarını toplayarak uzayı inceler."
+    },
+    {
+      "o": "FB.7.1.3",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi uzay kirliliğine neden olan unsurlardan biridir?",
+      "s": [
+        "Görevini tamamlamış yapay uydular",
+        "Kuyruklu yıldızların buzları",
+        "Doğal gök taşları",
+        "Güneş’ten gelen ışınlar"
+      ],
+      "a": 0,
+      "e": "Görevini tamamlamış yapay uydular ve roket parçaları Dünya yörüngesinde kalarak uzay kirliliğine yol açar."
+    },
+    {
+      "o": "FB.7.1.3",
+      "d": 3,
+      "q": "Uzay kirliliğini azaltmak için bilim insanlarının geliştirdiği çözümlerden biri hangisidir?",
+      "s": [
+        "Ömrü biten uyduları atmosferde yakarak yok etmek",
+        "Daha fazla tek kullanımlık roket bırakmak",
+        "Yörüngedeki uyduların ışıklarını kapatmak",
+        "Teleskopları deniz altına kurmak"
+      ],
+      "a": 0,
+      "e": "Görevi biten uyduların kontrollü biçimde atmosfere sokulup yanması, yörüngedeki enkaz miktarını azaltır."
+    },
+    {
+      "o": "FB.7.1.4",
+      "d": 2,
+      "q": "Küçük kütleli yıldızlar yaşamlarının sonunda hangi gök cismine dönüşür?",
+      "s": [
+        "Beyaz cüce",
+        "Kara delik",
+        "Nötron yıldızı",
+        "Süpernova"
+      ],
+      "a": 0,
+      "e": "Güneş gibi küçük ve orta kütleli yıldızlar kızıl dev evresinden sonra dış katmanlarını atarak beyaz cüceye dönüşür."
+    },
+    {
+      "o": "FB.7.1.4",
+      "d": 3,
+      "q": "Yıldızların renkleri bize onların hangi özelliği hakkında bilgi verir?",
+      "s": [
+        "Yüzey sıcaklığı",
+        "Dünya’ya uzaklığı",
+        "Uydu sayısı",
+        "Dönme yönü"
+      ],
+      "a": 0,
+      "e": "En sıcak yıldızlar mavi-beyaz, orta sıcaklıktakiler sarı, daha soğuk yıldızlar ise kırmızı renkte görünür."
+    },
+    {
+      "o": "FB.7.1.5",
+      "d": 1,
+      "q": "Gökyüzünde bir arada görünerek hayalî şekiller oluşturan yıldız gruplarına ne ad verilir?",
+      "s": [
+        "Takımyıldız",
+        "Bulutsu",
+        "Uydu",
+        "Kuyruklu yıldız"
+      ],
+      "a": 0,
+      "e": "Büyük Ayı ve Küçük Ayı gibi gökyüzünde belirli şekillere benzetilen yıldız gruplarına takımyıldız denir."
+    },
+    {
+      "o": "FB.7.1.5",
+      "d": 4,
+      "q": "Işık yılı kavramı astronomide hangi büyüklüğü ölçmek için kullanılır?",
+      "s": [
+        "Uzaklık",
+        "Zaman",
+        "Sıcaklık",
+        "Kütle"
+      ],
+      "a": 0,
+      "e": "Işık yılı, ışığın boşlukta bir yılda aldığı yoldur; bu nedenle zaman değil, çok büyük mesafeleri ölçen uzaklık birimidir."
+    }
   ],
   "ortaokul-7-fen-bilimleri-t2": [
-    {"o": "FB.7.2.1", "d": 2, "q": "Fen bilimlerinde iş yapılmış sayılması için hangisi gereklidir?", "s": ["Cisme kuvvet uygulanması ve cismin kuvvet doğrultusunda yol alması", "Yalnızca kuvvet uygulanması", "Yalnızca yorulmak", "Cismin hareketsiz kalması"], "a": 0, "e": "Fiziksel anlamda iş, uygulanan kuvvet doğrultusunda cismin yer değiştirmesiyle yapılır."},
-    {"o": "FB.7.2.1", "d": 2, "q": "Bir öğrenci duvarı saatlerce itiyor ancak duvar yerinden oynamıyor. Fiziksel anlamda yapılan iş için ne söylenebilir?", "s": ["İş yapılmamıştır", "Çok fazla iş yapılmıştır", "İş, itme süresine eşittir", "İş yorgunluğa eşittir"], "a": 0, "e": "Duvar yer değiştirmediği için kuvvet doğrultusunda yol alınmamıştır; bu yüzden fiziksel anlamda iş sıfırdır."},
-    {"o": "FB.7.2.1", "d": 3, "q": "Bir cisme 20 N kuvvet uygulanarak kuvvet doğrultusunda 5 m yol aldırılıyor. Yapılan iş kaç joule'dür?", "s": ["100", "25", "4", "15"], "a": 0, "e": "İş, kuvvet ile kuvvet doğrultusunda alınan yolun çarpımıdır: 20 çarpı 5 eşittir 100 joule."},
-    {"o": "FB.7.2.2", "d": 2, "q": "Hareket hâlindeki cisimlerin sahip olduğu enerjiye ne ad verilir?", "s": ["Kinetik enerji", "Çekim potansiyel enerjisi", "Esneklik potansiyel enerjisi", "Isı enerjisi"], "a": 0, "e": "Hareket eden her cisim, hareketinden dolayı kinetik enerjiye sahiptir."},
-    {"o": "FB.7.2.2", "d": 2, "q": "Kinetik enerji hangi iki faktöre bağlıdır?", "s": ["Kütle ve sürat", "Kütle ve yükseklik", "Sürat ve renk", "Yükseklik ve sıcaklık"], "a": 0, "e": "Bir cismin kinetik enerjisi kütlesi ve sürati arttıkça artar."},
-    {"o": "FB.7.2.2", "d": 3, "q": "Aynı yükseklikteki raflarda bulunan 2 kg ve 5 kg kütleli iki kutudan hangisinin çekim potansiyel enerjisi daha fazladır?", "s": ["5 kg'lık kutunun", "2 kg'lık kutunun", "İkisi eşittir", "Raftaki cisimlerin enerjisi yoktur"], "a": 0, "e": "Çekim potansiyel enerjisi kütle ve yüksekliğe bağlıdır; yükseklik eşitken kütlesi büyük olanın enerjisi fazladır."},
-    {"o": "FB.7.2.2", "d": 2, "q": "Gerilmiş bir yayda depolanan enerjiye ne ad verilir?", "s": ["Esneklik potansiyel enerjisi", "Kinetik enerji", "Ses enerjisi", "Işık enerjisi"], "a": 0, "e": "Gerilen ya da sıkıştırılan esnek cisimlerde depolanan enerjiye esneklik potansiyel enerjisi denir."},
-    {"o": "FB.7.2.3", "d": 2, "q": "Yukarıdan serbest bırakılan bir top yere düşerken hangi enerji dönüşümü olur?", "s": ["Potansiyel enerji kinetik enerjiye dönüşür", "Kinetik enerji potansiyel enerjiye dönüşür", "Işık enerjisi ses enerjisine dönüşür", "Enerji yok olur"], "a": 0, "e": "Top alçaldıkça yüksekliği azalır, sürati artar; yani çekim potansiyel enerjisi kinetik enerjiye dönüşür."},
-    {"o": "FB.7.2.3", "d": 3, "q": "Yere düşüp seken bir topun her sekişte daha az yükseğe çıkmasının nedeni nedir?", "s": ["Enerjinin bir kısmının sürtünme nedeniyle ısı ve ses enerjisine dönüşmesi", "Enerjinin yok olması", "Topun kütlesinin artması", "Yer çekiminin artması"], "a": 0, "e": "Enerji yok olmaz, ancak bir kısmı sürtünme ve çarpma sırasında ısı ve sese dönüştüğü için top daha az yükselir."},
-    {"o": "FB.7.2.3", "d": 2, "q": "Sürtünmeli bir yüzeyde ellerimizi birbirine sürttüğümüzde ellerin ısınmasının nedeni nedir?", "s": ["Kinetik enerjinin sürtünme ile ısı enerjisine dönüşmesi", "Isı enerjisinin kinetik enerjiye dönüşmesi", "Ellerin enerji üretmesi", "Havadan ısı alınması"], "a": 0, "e": "Sürtünme sırasında hareket enerjisinin bir kısmı ısı enerjisine dönüşür ve eller ısınır."}
+    {
+      "o": "FB.7.2.1",
+      "d": 2,
+      "q": "Fen bilimlerinde iş yapılmış sayılması için hangisi gereklidir?",
+      "s": [
+        "Cisme kuvvet uygulanması ve cismin kuvvet doğrultusunda yol alması",
+        "Yalnızca kuvvet uygulanması",
+        "Yalnızca yorulmak",
+        "Cismin hareketsiz kalması"
+      ],
+      "a": 0,
+      "e": "Fiziksel anlamda iş, uygulanan kuvvet doğrultusunda cismin yer değiştirmesiyle yapılır."
+    },
+    {
+      "o": "FB.7.2.1",
+      "d": 2,
+      "q": "Bir öğrenci duvarı saatlerce itiyor ancak duvar yerinden oynamıyor. Fiziksel anlamda yapılan iş için ne söylenebilir?",
+      "s": [
+        "İş yapılmamıştır",
+        "Çok fazla iş yapılmıştır",
+        "İş, itme süresine eşittir",
+        "İş yorgunluğa eşittir"
+      ],
+      "a": 0,
+      "e": "Duvar yer değiştirmediği için kuvvet doğrultusunda yol alınmamıştır; bu yüzden fiziksel anlamda iş sıfırdır."
+    },
+    {
+      "o": "FB.7.2.1",
+      "d": 3,
+      "q": "Bir cisme 20 N kuvvet uygulanarak kuvvet doğrultusunda 5 m yol aldırılıyor. Yapılan iş kaç joule'dür?",
+      "s": [
+        "100",
+        "25",
+        "4",
+        "15"
+      ],
+      "a": 0,
+      "e": "İş, kuvvet ile kuvvet doğrultusunda alınan yolun çarpımıdır: 20 çarpı 5 eşittir 100 joule."
+    },
+    {
+      "o": "FB.7.2.2",
+      "d": 2,
+      "q": "Hareket hâlindeki cisimlerin sahip olduğu enerjiye ne ad verilir?",
+      "s": [
+        "Kinetik enerji",
+        "Çekim potansiyel enerjisi",
+        "Esneklik potansiyel enerjisi",
+        "Isı enerjisi"
+      ],
+      "a": 0,
+      "e": "Hareket eden her cisim, hareketinden dolayı kinetik enerjiye sahiptir."
+    },
+    {
+      "o": "FB.7.2.2",
+      "d": 2,
+      "q": "Kinetik enerji hangi iki faktöre bağlıdır?",
+      "s": [
+        "Kütle ve sürat",
+        "Kütle ve yükseklik",
+        "Sürat ve renk",
+        "Yükseklik ve sıcaklık"
+      ],
+      "a": 0,
+      "e": "Bir cismin kinetik enerjisi kütlesi ve sürati arttıkça artar."
+    },
+    {
+      "o": "FB.7.2.2",
+      "d": 3,
+      "q": "Aynı yükseklikteki raflarda bulunan 2 kg ve 5 kg kütleli iki kutudan hangisinin çekim potansiyel enerjisi daha fazladır?",
+      "s": [
+        "5 kg'lık kutunun",
+        "2 kg'lık kutunun",
+        "İkisi eşittir",
+        "Raftaki cisimlerin enerjisi yoktur"
+      ],
+      "a": 0,
+      "e": "Çekim potansiyel enerjisi kütle ve yüksekliğe bağlıdır; yükseklik eşitken kütlesi büyük olanın enerjisi fazladır."
+    },
+    {
+      "o": "FB.7.2.2",
+      "d": 2,
+      "q": "Gerilmiş bir yayda depolanan enerjiye ne ad verilir?",
+      "s": [
+        "Esneklik potansiyel enerjisi",
+        "Kinetik enerji",
+        "Ses enerjisi",
+        "Işık enerjisi"
+      ],
+      "a": 0,
+      "e": "Gerilen ya da sıkıştırılan esnek cisimlerde depolanan enerjiye esneklik potansiyel enerjisi denir."
+    },
+    {
+      "o": "FB.7.2.3",
+      "d": 2,
+      "q": "Yukarıdan serbest bırakılan bir top yere düşerken hangi enerji dönüşümü olur?",
+      "s": [
+        "Potansiyel enerji kinetik enerjiye dönüşür",
+        "Kinetik enerji potansiyel enerjiye dönüşür",
+        "Işık enerjisi ses enerjisine dönüşür",
+        "Enerji yok olur"
+      ],
+      "a": 0,
+      "e": "Top alçaldıkça yüksekliği azalır, sürati artar; yani çekim potansiyel enerjisi kinetik enerjiye dönüşür."
+    },
+    {
+      "o": "FB.7.2.3",
+      "d": 3,
+      "q": "Yere düşüp seken bir topun her sekişte daha az yükseğe çıkmasının nedeni nedir?",
+      "s": [
+        "Enerjinin bir kısmının sürtünme nedeniyle ısı ve ses enerjisine dönüşmesi",
+        "Enerjinin yok olması",
+        "Topun kütlesinin artması",
+        "Yer çekiminin artması"
+      ],
+      "a": 0,
+      "e": "Enerji yok olmaz, ancak bir kısmı sürtünme ve çarpma sırasında ısı ve sese dönüştüğü için top daha az yükselir."
+    },
+    {
+      "o": "FB.7.2.3",
+      "d": 2,
+      "q": "Sürtünmeli bir yüzeyde ellerimizi birbirine sürttüğümüzde ellerin ısınmasının nedeni nedir?",
+      "s": [
+        "Kinetik enerjinin sürtünme ile ısı enerjisine dönüşmesi",
+        "Isı enerjisinin kinetik enerjiye dönüşmesi",
+        "Ellerin enerji üretmesi",
+        "Havadan ısı alınması"
+      ],
+      "a": 0,
+      "e": "Sürtünme sırasında hareket enerjisinin bir kısmı ısı enerjisine dönüşür ve eller ısınır."
+    },
+    {
+      "o": "FB.7.2.1",
+      "d": 1,
+      "q": "Fiziksel anlamda yapılan işin uluslararası (SI) birimi nedir?",
+      "s": [
+        "Joule (J)",
+        "Newton (N)",
+        "Kilogram (kg)",
+        "Metre (m)"
+      ],
+      "a": 0,
+      "e": "İş, kuvvet (Newton) ile alınan yolun (metre) çarpımıdır ve birimi Joule (J) olarak ifade edilir."
+    },
+    {
+      "o": "FB.7.2.1",
+      "d": 2,
+      "q": "Sırtındaki çantayla düz yolda sabit hızla yürüyen bir öğrenci çanta üzerinde neden fiziksel iş yapmaz?",
+      "s": [
+        "Kuvvet ile hareket doğrultusu birbirine diktir",
+        "Çantanın kütlesi çok küçüktür",
+        "Öğrenci yeterince hızlı yürümez",
+        "Yolda sürtünme kuvveti yoktur"
+      ],
+      "a": 0,
+      "e": "Çantayı yukarı tutan kuvvet dikey, yürüme yönü yataydır; kuvvet ve yol aynı doğrultuda olmadığı için fiziksel iş yapılmaz."
+    },
+    {
+      "o": "FB.7.2.1",
+      "d": 3,
+      "q": "Bir sandığa 15 N kuvvet uygulanarak kuvvet doğrultusunda 4 m yol aldırılıyor. Yapılan iş kaç joule’dür?",
+      "s": [
+        "60 J",
+        "19 J",
+        "30 J",
+        "120 J"
+      ],
+      "a": 0,
+      "e": "İş = Kuvvet × Yol formülüyle 15 N × 4 m = 60 J olarak hesaplanır."
+    },
+    {
+      "o": "FB.7.2.1",
+      "d": 4,
+      "q": "Bir cisme yapılan iş 120 J ve cismin kuvvet doğrultusunda aldığı yol 6 m ise uygulanan kuvvet kaç Newton’dur?",
+      "s": [
+        "20 N",
+        "15 N",
+        "25 N",
+        "720 N"
+      ],
+      "a": 0,
+      "e": "Kuvvet = İş / Yol olduğundan 120 J / 6 m = 20 N bulunur."
+    },
+    {
+      "o": "FB.7.2.2",
+      "d": 2,
+      "q": "Aynı süratle hareket eden bir kamyon ile bir bisikletten hangisinin kinetik enerjisi daha büyüktür?",
+      "s": [
+        "Kütlesi büyük olduğu için kamyonun",
+        "Tekerleği az olduğu için bisikletin",
+        "Süratleri eşit olduğu için ikisinin de eşittir",
+        "Rengi koyu olan aracın"
+      ],
+      "a": 0,
+      "e": "Kinetik enerji kütle ve sürate bağlıdır; süratler eşitken kütlesi daha büyük olan kamyonun kinetik enerjisi fazladır."
+    },
+    {
+      "o": "FB.7.2.2",
+      "d": 2,
+      "q": "Çekim potansiyel enerjisi hangi iki büyüklüğe bağlıdır?",
+      "s": [
+        "Ağırlık (kütle) ve yerden yükseklik",
+        "Sürat ve zaman",
+        "Hacim ve sıcaklık",
+        "Esneklik ve uzunluk"
+      ],
+      "a": 0,
+      "e": "Bir cismin çekim potansiyel enerjisi kütlesi (ağırlığı) ve yerden yüksekliği arttıkça artar."
+    },
+    {
+      "o": "FB.7.2.2",
+      "d": 3,
+      "q": "Aşağıdakilerden hangisi esneklik potansiyel enerjisine sahip değildir?",
+      "s": [
+        "Masada duran taş",
+        "Gerilmiş paket lastiği",
+        "Sıkıştırılmış sarmal yay",
+        "Gerilmiş ok yayı"
+      ],
+      "a": 0,
+      "e": "Esneklik potansiyel enerjisi esnek cisimlerin sıkıştırılması veya gerilmesiyle depolanır; taş esnek bir cisim değildir."
+    },
+    {
+      "o": "FB.7.2.3",
+      "d": 2,
+      "q": "Yukarı doğru dik olarak fırlatılan bir top yükselirken hangi enerji dönüşümü gerçekleşir?",
+      "s": [
+        "Kinetik enerji çekim potansiyel enerjisine dönüşür",
+        "Potansiyel enerji kinetik enerjiye dönüşür",
+        "Isı enerjisi elektrik enerjisine dönüşür",
+        "Esneklik enerjisi ışık enerjisine dönüşür"
+      ],
+      "a": 0,
+      "e": "Top yükseldikçe yavaşlar ve yüksekliği artar; yani kinetik enerjisi çekim potansiyel enerjisine dönüşür."
+    },
+    {
+      "o": "FB.7.2.3",
+      "d": 3,
+      "q": "Hava direncini azaltmak için uçakların ve hızlı trenlerin ön kısımları nasıl tasarlanır?",
+      "s": [
+        "Sivri ve aerodinamik biçimde",
+        "Geniş ve düz duvar biçiminde",
+        "Pürüzlü ve çıkıntılı biçimde",
+        "Ağır ve küp biçiminde"
+      ],
+      "a": 0,
+      "e": "Sivri ve aerodinamik burun tasarımı hava direncini azaltarak enerji kaybını en aza indirir."
+    },
+    {
+      "o": "FB.7.2.3",
+      "d": 4,
+      "q": "Sürtünmesiz bir ortamda sallanan sarkacın en alt noktasından geçerken enerjisi hakkında ne söylenebilir?",
+      "s": [
+        "Kinetik enerjisi en büyük, potansiyel enerjisi en küçüktür",
+        "Potansiyel enerjisi en büyük, kinetik enerjisi sıfırdır",
+        "Toplam enerjisi yarıya iner",
+        "Hem kinetik hem potansiyel enerjisi sıfırdır"
+      ],
+      "a": 0,
+      "e": "Sarkaç en alt noktada en hızlı hâlindedir; bu nedenle kinetik enerjisi maksimum, potansiyel enerjisi minimumdur."
+    }
   ],
   "ortaokul-7-fen-bilimleri-t3": [
-    {"o": "FB.7.3.1", "d": 2, "q": "Besinlerin kimyasal sindiriminin tamamlandığı ve emilimin büyük ölçüde gerçekleştiği organ hangisidir?", "s": ["İnce bağırsak", "Mide", "Yemek borusu", "Kalın bağırsak"], "a": 0, "e": "Besinlerin sindirimi ince bağırsakta tamamlanır ve sindirilen besinler buradan kana emilir."},
-    {"o": "FB.7.3.1", "d": 2, "q": "Safra salgısını üreten organ hangisidir?", "s": ["Karaciğer", "Pankreas", "Mide", "Böbrek"], "a": 0, "e": "Safra karaciğerde üretilir ve yağların küçük damlacıklara ayrılmasını sağlar."},
-    {"o": "FB.7.3.2", "d": 2, "q": "Sindirim sisteminin sağlığı için aşağıdakilerden hangisi doğrudur?", "s": ["Lifli besinler tüketmek ve bol su içmek", "Yemekleri çiğnemeden yutmak", "Çok yağlı yiyecekler tüketmek", "Yemekten hemen sonra koşmak"], "a": 0, "e": "Lifli besinler ve su bağırsakların düzenli çalışmasına yardım eder ve kabızlığı önler."},
-    {"o": "FB.7.3.3", "d": 2, "q": "Kanı kalpten vücuda taşıyan damarlara ne ad verilir?", "s": ["Atardamar", "Toplardamar", "Kılcal damar", "Lenf damarı"], "a": 0, "e": "Atardamarlar kanı kalpten vücut organlarına taşır."},
-    {"o": "FB.7.3.3", "d": 3, "q": "Kanın kalp ile akciğerler arasında dolaşımına ne ad verilir?", "s": ["Küçük kan dolaşımı", "Büyük kan dolaşımı", "Lenf dolaşımı", "Sindirim"], "a": 0, "e": "Küçük kan dolaşımında kan kalpten akciğerlere gider, temizlenir ve tekrar kalbe döner."},
-    {"o": "FB.7.3.4", "d": 2, "q": "Kan bağışının toplum için önemi nedir?", "s": ["Ameliyat ve kazalarda kana ihtiyaç duyan hastaların hayatını kurtarması", "Bağışçının kanının azalarak hasta olması", "Hastanelerin kapanması", "Kan gruplarının değişmesi"], "a": 0, "e": "Bağışlanan kan, ameliyat ve kaza gibi durumlarda kana ihtiyaç duyan insanların yaşamını kurtarır."},
-    {"o": "FB.7.3.5", "d": 2, "q": "Dolaşım sisteminin sağlığını korumak için aşağıdakilerden hangisi yapılmalıdır?", "s": ["Düzenli egzersiz yapmak", "Sigara içmek", "Aşırı tuzlu beslenmek", "Hareketsiz yaşamak"], "a": 0, "e": "Düzenli egzersiz kalbi güçlendirir ve damar sağlığını korur."},
-    {"o": "FB.7.3.6", "d": 2, "q": "Akciğerlerde oksijen ve karbondioksit alışverişinin yapıldığı küçük keseciklere ne ad verilir?", "s": ["Alveol (hava kesecikleri)", "Bronş", "Soluk borusu", "Gırtlak"], "a": 0, "e": "Gaz alışverişi, kılcal damarlarla sarılı alveollerde gerçekleşir."},
-    {"o": "FB.7.3.8", "d": 2, "q": "Kanı süzerek idrar oluşturan boşaltım organı hangisidir?", "s": ["Böbrek", "Mide", "Akciğer", "Kalp"], "a": 0, "e": "Böbrekler kandaki zararlı maddeleri süzer ve idrarı oluşturur."},
-    {"o": "FB.7.3.9", "d": 2, "q": "Boşaltım sisteminin sağlığı için aşağıdakilerden hangisi önemlidir?", "s": ["Yeterli miktarda su içmek", "Tuzu fazla tüketmek", "İdrarı uzun süre tutmak", "Gün boyu hiç su içmemek"], "a": 0, "e": "Yeterli su içmek böbreklerin düzenli çalışmasını sağlar ve böbrek taşı oluşumunu azaltır."}
+    {
+      "o": "FB.7.3.1",
+      "d": 2,
+      "q": "Besinlerin kimyasal sindiriminin tamamlandığı ve emilimin büyük ölçüde gerçekleştiği organ hangisidir?",
+      "s": [
+        "İnce bağırsak",
+        "Mide",
+        "Yemek borusu",
+        "Kalın bağırsak"
+      ],
+      "a": 0,
+      "e": "Besinlerin sindirimi ince bağırsakta tamamlanır ve sindirilen besinler buradan kana emilir."
+    },
+    {
+      "o": "FB.7.3.1",
+      "d": 2,
+      "q": "Safra salgısını üreten organ hangisidir?",
+      "s": [
+        "Karaciğer",
+        "Pankreas",
+        "Mide",
+        "Böbrek"
+      ],
+      "a": 0,
+      "e": "Safra karaciğerde üretilir ve yağların küçük damlacıklara ayrılmasını sağlar."
+    },
+    {
+      "o": "FB.7.3.2",
+      "d": 2,
+      "q": "Sindirim sisteminin sağlığı için aşağıdakilerden hangisi doğrudur?",
+      "s": [
+        "Lifli besinler tüketmek ve bol su içmek",
+        "Yemekleri çiğnemeden yutmak",
+        "Çok yağlı yiyecekler tüketmek",
+        "Yemekten hemen sonra koşmak"
+      ],
+      "a": 0,
+      "e": "Lifli besinler ve su bağırsakların düzenli çalışmasına yardım eder ve kabızlığı önler."
+    },
+    {
+      "o": "FB.7.3.3",
+      "d": 2,
+      "q": "Kanı kalpten vücuda taşıyan damarlara ne ad verilir?",
+      "s": [
+        "Atardamar",
+        "Toplardamar",
+        "Kılcal damar",
+        "Lenf damarı"
+      ],
+      "a": 0,
+      "e": "Atardamarlar kanı kalpten vücut organlarına taşır."
+    },
+    {
+      "o": "FB.7.3.3",
+      "d": 3,
+      "q": "Kanın kalp ile akciğerler arasında dolaşımına ne ad verilir?",
+      "s": [
+        "Küçük kan dolaşımı",
+        "Büyük kan dolaşımı",
+        "Lenf dolaşımı",
+        "Sindirim"
+      ],
+      "a": 0,
+      "e": "Küçük kan dolaşımında kan kalpten akciğerlere gider, temizlenir ve tekrar kalbe döner."
+    },
+    {
+      "o": "FB.7.3.4",
+      "d": 2,
+      "q": "Kan bağışının toplum için önemi nedir?",
+      "s": [
+        "Ameliyat ve kazalarda kana ihtiyaç duyan hastaların hayatını kurtarması",
+        "Bağışçının kanının azalarak hasta olması",
+        "Hastanelerin kapanması",
+        "Kan gruplarının değişmesi"
+      ],
+      "a": 0,
+      "e": "Bağışlanan kan, ameliyat ve kaza gibi durumlarda kana ihtiyaç duyan insanların yaşamını kurtarır."
+    },
+    {
+      "o": "FB.7.3.5",
+      "d": 2,
+      "q": "Dolaşım sisteminin sağlığını korumak için aşağıdakilerden hangisi yapılmalıdır?",
+      "s": [
+        "Düzenli egzersiz yapmak",
+        "Sigara içmek",
+        "Aşırı tuzlu beslenmek",
+        "Hareketsiz yaşamak"
+      ],
+      "a": 0,
+      "e": "Düzenli egzersiz kalbi güçlendirir ve damar sağlığını korur."
+    },
+    {
+      "o": "FB.7.3.6",
+      "d": 2,
+      "q": "Akciğerlerde oksijen ve karbondioksit alışverişinin yapıldığı küçük keseciklere ne ad verilir?",
+      "s": [
+        "Alveol (hava kesecikleri)",
+        "Bronş",
+        "Soluk borusu",
+        "Gırtlak"
+      ],
+      "a": 0,
+      "e": "Gaz alışverişi, kılcal damarlarla sarılı alveollerde gerçekleşir."
+    },
+    {
+      "o": "FB.7.3.8",
+      "d": 2,
+      "q": "Kanı süzerek idrar oluşturan boşaltım organı hangisidir?",
+      "s": [
+        "Böbrek",
+        "Mide",
+        "Akciğer",
+        "Kalp"
+      ],
+      "a": 0,
+      "e": "Böbrekler kandaki zararlı maddeleri süzer ve idrarı oluşturur."
+    },
+    {
+      "o": "FB.7.3.9",
+      "d": 2,
+      "q": "Boşaltım sisteminin sağlığı için aşağıdakilerden hangisi önemlidir?",
+      "s": [
+        "Yeterli miktarda su içmek",
+        "Tuzu fazla tüketmek",
+        "İdrarı uzun süre tutmak",
+        "Gün boyu hiç su içmemek"
+      ],
+      "a": 0,
+      "e": "Yeterli su içmek böbreklerin düzenli çalışmasını sağlar ve böbrek taşı oluşumunu azaltır."
+    },
+    {
+      "o": "FB.7.3.1",
+      "d": 2,
+      "q": "Karbonhidratların kimyasal sindirimi vücudumuzda ilk olarak hangi organda başlar?",
+      "s": [
+        "Ağız",
+        "Mide",
+        "İnce bağırsak",
+        "Yemek borusu"
+      ],
+      "a": 0,
+      "e": "Tükürük sıvısında bulunan enzimler sayesinde karbonhidratların kimyasal sindirimi ağızda başlar."
+    },
+    {
+      "o": "FB.7.3.1",
+      "d": 2,
+      "q": "Proteinlerin kimyasal sindirimi ilk olarak hangi sindirim organında başlar?",
+      "s": [
+        "Mide",
+        "Ağız",
+        "Kalın bağırsak",
+        "Yutak"
+      ],
+      "a": 0,
+      "e": "Mide öz suyundaki enzimler proteinlerin kimyasal sindirimini midede başlatır."
+    },
+    {
+      "o": "FB.7.3.2",
+      "d": 1,
+      "q": "Sindirim sisteminin düzenli çalışması için beslenmemizde hangi tür gıdalara yer vermeliyiz?",
+      "s": [
+        "Lifli sebze ve meyvelere",
+        "Aşırı yağlı kızartmalara",
+        "Çok tuzlu hazır atıştırmalıklara",
+        "Yalnızca şekerli içeceklere"
+      ],
+      "a": 0,
+      "e": "Lifli sebze, meyve ve tam tahıllar bağırsak hareketlerini düzenleyerek sindirim sistemini sağlıklı tutar."
+    },
+    {
+      "o": "FB.7.3.3",
+      "d": 2,
+      "q": "Kanın pıhtılaşmasını sağlayarak yaralanmalarda kan kaybını önleyen kan hücresi hangisidir?",
+      "s": [
+        "Kan pulcukları",
+        "Alyuvarlar",
+        "Akyuvarlar",
+        "Plazma"
+      ],
+      "a": 0,
+      "e": "Kan pulcukları (trombositler) damar yaralanmalarında pıhtı oluşturarak kanamayı durdurur."
+    },
+    {
+      "o": "FB.7.3.3",
+      "d": 3,
+      "q": "Vücudumuza giren mikroplara karşı savaşarak bağışıklığı sağlayan kan hücresi hangisidir?",
+      "s": [
+        "Akyuvarlar",
+        "Alyuvarlar",
+        "Kan pulcukları",
+        "Hemoglobin"
+      ],
+      "a": 0,
+      "e": "Akyuvarlar (lökositler) mikropları yok ederek vücudu enfeksiyonlara karşı korur."
+    },
+    {
+      "o": "FB.7.3.4",
+      "d": 2,
+      "q": "Türkiye’de gönüllü kan bağışını organize eden temel yardım kuruluşu hangisidir?",
+      "s": [
+        "Türk Kızılay",
+        "TEMA Vakfı",
+        "AFAD",
+        "TÜBİTAK"
+      ],
+      "a": 0,
+      "e": "Türk Kızılay, güvenli ve düzenli kan bağışı kampanyalarıyla hastanelerin kan ihtiyacını karşılar."
+    },
+    {
+      "o": "FB.7.3.5",
+      "d": 3,
+      "q": "Aşağıdakilerden hangisi dolaşım sistemi hastalıklarından korunmak için kaçınılması gereken bir durumdur?",
+      "s": [
+        "Hareketsiz yaşam ve sigara kullanımı",
+        "Düzenli yürüyüş yapmak",
+        "Dengeli beslenmek",
+        "Yeterli su içmek"
+      ],
+      "a": 0,
+      "e": "Sigara kullanımı ve hareketsiz yaşam damar tıkanıklığı ve kalp hastalıkları riskini artırır."
+    },
+    {
+      "o": "FB.7.3.6",
+      "d": 2,
+      "q": "Soluk alma sırasında diyafram kası nasıl bir hareket yapar?",
+      "s": [
+        "Kasılarak düzleşir",
+        "Gevşeyerek kubbeleşir",
+        "Hiç hareket etmez",
+        "Yukarı doğru büzülür"
+      ],
+      "a": 0,
+      "e": "Soluk alırken diyafram kası kasılır ve düzleşir; böylece göğüs boşluğunun hacmi artar ve akciğerlere hava dolar."
+    },
+    {
+      "o": "FB.7.3.7",
+      "d": 2,
+      "q": "Solunum sisteminin sağlığını korumak için aşağıdakilerden hangisi doğru bir davranıştır?",
+      "s": [
+        "Burundan nefes almak ve ortamı sık sık havalandırmak",
+        "Kapalı ve dumanlı ortamlarda uzun süre kalmak",
+        "Ağızdan sürekli hızlı nefes almak",
+        "Tozlu ortamlarda maske takmamak"
+      ],
+      "a": 0,
+      "e": "Burundaki kıllar ve mukus havayı temizleyip ısıtır; ortamın havalandırılması da solunum yollarını korur."
+    },
+    {
+      "o": "FB.7.3.8",
+      "d": 3,
+      "q": "Böbreklerde oluşan idrarı idrar kesesine (mesaneye) taşıyan boşaltım yapısı hangisidir?",
+      "s": [
+        "Üreter (idrar borusu)",
+        "Üretra (idrar kanalı)",
+        "Soluk borusu",
+        "Yemek borusu"
+      ],
+      "a": 0,
+      "e": "Üreterler böbreklerde süzülerek oluşan idrarı idrar kesesine taşır; üretra ise idrarı vücut dışına atar."
+    }
   ],
   "ortaokul-7-fen-bilimleri-t4": [
-    {"o": "FB.7.4.1", "d": 2, "q": "Işığın bir ortamdan başka bir ortama geçerken doğrultu değiştirmesine ne ad verilir?", "s": ["Kırılma", "Yansıma", "Soğurulma", "Gölge oluşumu"], "a": 0, "e": "Işığın farklı yoğunluktaki ortamlara geçerken yön değiştirmesine kırılma denir."},
-    {"o": "FB.7.4.1", "d": 2, "q": "Su dolu bir bardağa konulan kalemin kırık görünmesinin nedeni nedir?", "s": ["Işığın sudan havaya geçerken kırılması", "Kalemin gerçekten kırılması", "Işığın yansıması", "Suyun rengi"], "a": 0, "e": "Kalemden gelen ışık sudan havaya geçerken kırıldığı için kalem kırık görünür."},
-    {"o": "FB.7.4.1", "d": 3, "q": "Işık ortam değiştirirken hangi durumda kırılmaz?", "s": ["Yüzeye dik (normal doğrultusunda) geldiğinde", "Havadan suya eğik geldiğinde", "Sudan havaya eğik geldiğinde", "Havadan cama eğik geldiğinde"], "a": 0, "e": "Yüzeye dik gelen ışık doğrultusunu değiştirmeden diğer ortama geçer; yalnızca eğik gelen ışık kırılır."},
-    {"o": "FB.7.4.2", "d": 2, "q": "Kenarları ince, ortası kalın olan merceğe ne ad verilir?", "s": ["İnce kenarlı (yakınsak) mercek", "Kalın kenarlı (ıraksak) mercek", "Düz ayna", "Prizma"], "a": 0, "e": "Ortası kalın, kenarları ince olan mercekler ışığı bir noktada toplar; bunlara ince kenarlı mercek denir."},
-    {"o": "FB.7.4.2", "d": 2, "q": "Kalın kenarlı merceklerin ışığa etkisi nedir?", "s": ["Işığı dağıtır", "Işığı bir noktada toplar", "Işığı yansıtır", "Işığı yok eder"], "a": 0, "e": "Kalın kenarlı mercekler üzerine gelen paralel ışınları dağıtır, bu yüzden ıraksak mercek olarak da adlandırılır."},
-    {"o": "FB.7.4.2", "d": 3, "q": "Güneş ışınları bir büyüteçle bir kâğıt üzerinde toplandığında kâğıdın yanmasının nedeni nedir?", "s": ["İnce kenarlı merceğin ışınları bir noktada toplaması", "Kalın kenarlı merceğin ışınları dağıtması", "Merceğin ışık üretmesi", "Kâğıdın kendiliğinden tutuşması"], "a": 0, "e": "Büyüteç ince kenarlı mercektir; Güneş ışınlarını tek noktada toplayarak orada yüksek sıcaklık oluşturur."},
-    {"o": "FB.7.4.3", "d": 2, "q": "Miyop (uzağı göremeyen) gözlerin düzeltilmesinde hangi mercek kullanılır?", "s": ["Kalın kenarlı mercek", "İnce kenarlı mercek", "Düz cam", "Çukur ayna"], "a": 0, "e": "Miyopide görüntü retinanın önüne düşer; kalın kenarlı mercek ışığı dağıtarak görüntünün retinaya düşmesini sağlar."},
-    {"o": "FB.7.4.3", "d": 2, "q": "Hipermetrop (yakını göremeyen) gözlerin düzeltilmesinde hangi mercek kullanılır?", "s": ["İnce kenarlı mercek", "Kalın kenarlı mercek", "Tümsek ayna", "Düz ayna"], "a": 0, "e": "Hipermetropide görüntü retinanın arkasına düşer; ince kenarlı mercek ışığı toplayarak görüntüyü retinaya getirir."},
-    {"o": "FB.7.4.3", "d": 2, "q": "Aşağıdaki araçlardan hangisinde mercek kullanılmaz?", "s": ["Düz ayna", "Mikroskop", "Fotoğraf makinesi", "Dürbün"], "a": 0, "e": "Mikroskop, fotoğraf makinesi ve dürbünde mercekler bulunur; düz ayna ise yansıtıcı bir yüzeydir."},
-    {"o": "FB.7.4.1", "d": 3, "q": "Havuzun dibinin olduğundan daha sığ görünmesinin nedeni nedir?", "s": ["Işığın sudan havaya geçerken kırılması", "Suyun ışığı soğurması", "Havuzun dibinin ışık üretmesi", "Işığın düz aynada yansıması"], "a": 0, "e": "Havuzun dibinden gelen ışık sudan havaya geçerken kırılır; göz bu ışığı daha yukarıdan geliyormuş gibi algılar."}
+    {
+      "o": "FB.7.4.1",
+      "d": 2,
+      "q": "Işığın bir ortamdan başka bir ortama geçerken doğrultu değiştirmesine ne ad verilir?",
+      "s": [
+        "Kırılma",
+        "Yansıma",
+        "Soğurulma",
+        "Gölge oluşumu"
+      ],
+      "a": 0,
+      "e": "Işığın farklı yoğunluktaki ortamlara geçerken yön değiştirmesine kırılma denir."
+    },
+    {
+      "o": "FB.7.4.1",
+      "d": 2,
+      "q": "Su dolu bir bardağa konulan kalemin kırık görünmesinin nedeni nedir?",
+      "s": [
+        "Işığın sudan havaya geçerken kırılması",
+        "Kalemin gerçekten kırılması",
+        "Işığın yansıması",
+        "Suyun rengi"
+      ],
+      "a": 0,
+      "e": "Kalemden gelen ışık sudan havaya geçerken kırıldığı için kalem kırık görünür."
+    },
+    {
+      "o": "FB.7.4.1",
+      "d": 3,
+      "q": "Işık ortam değiştirirken hangi durumda kırılmaz?",
+      "s": [
+        "Yüzeye dik (normal doğrultusunda) geldiğinde",
+        "Havadan suya eğik geldiğinde",
+        "Sudan havaya eğik geldiğinde",
+        "Havadan cama eğik geldiğinde"
+      ],
+      "a": 0,
+      "e": "Yüzeye dik gelen ışık doğrultusunu değiştirmeden diğer ortama geçer; yalnızca eğik gelen ışık kırılır."
+    },
+    {
+      "o": "FB.7.4.2",
+      "d": 2,
+      "q": "Kenarları ince, ortası kalın olan merceğe ne ad verilir?",
+      "s": [
+        "İnce kenarlı (yakınsak) mercek",
+        "Kalın kenarlı (ıraksak) mercek",
+        "Düz ayna",
+        "Prizma"
+      ],
+      "a": 0,
+      "e": "Ortası kalın, kenarları ince olan mercekler ışığı bir noktada toplar; bunlara ince kenarlı mercek denir."
+    },
+    {
+      "o": "FB.7.4.2",
+      "d": 2,
+      "q": "Kalın kenarlı merceklerin ışığa etkisi nedir?",
+      "s": [
+        "Işığı dağıtır",
+        "Işığı bir noktada toplar",
+        "Işığı yansıtır",
+        "Işığı yok eder"
+      ],
+      "a": 0,
+      "e": "Kalın kenarlı mercekler üzerine gelen paralel ışınları dağıtır, bu yüzden ıraksak mercek olarak da adlandırılır."
+    },
+    {
+      "o": "FB.7.4.2",
+      "d": 3,
+      "q": "Güneş ışınları bir büyüteçle bir kâğıt üzerinde toplandığında kâğıdın yanmasının nedeni nedir?",
+      "s": [
+        "İnce kenarlı merceğin ışınları bir noktada toplaması",
+        "Kalın kenarlı merceğin ışınları dağıtması",
+        "Merceğin ışık üretmesi",
+        "Kâğıdın kendiliğinden tutuşması"
+      ],
+      "a": 0,
+      "e": "Büyüteç ince kenarlı mercektir; Güneş ışınlarını tek noktada toplayarak orada yüksek sıcaklık oluşturur."
+    },
+    {
+      "o": "FB.7.4.3",
+      "d": 2,
+      "q": "Miyop (uzağı göremeyen) gözlerin düzeltilmesinde hangi mercek kullanılır?",
+      "s": [
+        "Kalın kenarlı mercek",
+        "İnce kenarlı mercek",
+        "Düz cam",
+        "Çukur ayna"
+      ],
+      "a": 0,
+      "e": "Miyopide görüntü retinanın önüne düşer; kalın kenarlı mercek ışığı dağıtarak görüntünün retinaya düşmesini sağlar."
+    },
+    {
+      "o": "FB.7.4.3",
+      "d": 2,
+      "q": "Hipermetrop (yakını göremeyen) gözlerin düzeltilmesinde hangi mercek kullanılır?",
+      "s": [
+        "İnce kenarlı mercek",
+        "Kalın kenarlı mercek",
+        "Tümsek ayna",
+        "Düz ayna"
+      ],
+      "a": 0,
+      "e": "Hipermetropide görüntü retinanın arkasına düşer; ince kenarlı mercek ışığı toplayarak görüntüyü retinaya getirir."
+    },
+    {
+      "o": "FB.7.4.3",
+      "d": 2,
+      "q": "Aşağıdaki araçlardan hangisinde mercek kullanılmaz?",
+      "s": [
+        "Düz ayna",
+        "Mikroskop",
+        "Fotoğraf makinesi",
+        "Dürbün"
+      ],
+      "a": 0,
+      "e": "Mikroskop, fotoğraf makinesi ve dürbünde mercekler bulunur; düz ayna ise yansıtıcı bir yüzeydir."
+    },
+    {
+      "o": "FB.7.4.1",
+      "d": 3,
+      "q": "Havuzun dibinin olduğundan daha sığ görünmesinin nedeni nedir?",
+      "s": [
+        "Işığın sudan havaya geçerken kırılması",
+        "Suyun ışığı soğurması",
+        "Havuzun dibinin ışık üretmesi",
+        "Işığın düz aynada yansıması"
+      ],
+      "a": 0,
+      "e": "Havuzun dibinden gelen ışık sudan havaya geçerken kırılır; göz bu ışığı daha yukarıdan geliyormuş gibi algılar."
+    },
+    {
+      "o": "FB.7.4.1",
+      "d": 2,
+      "q": "Işık az yoğun ortamdan (hava) çok yoğun ortama (su) eğik olarak geçerken nasıl kırılır?",
+      "s": [
+        "Normale yaklaşarak kırılır",
+        "Normalden uzaklaşarak kırılır",
+        "Hiç kırılmadan geçer",
+        "Tamamen geri yansır"
+      ],
+      "a": 0,
+      "e": "Işık az yoğun ortamdan çok yoğun ortama geçerken sürati azalır ve yüzeyin normaline yaklaşarak kırılır."
+    },
+    {
+      "o": "FB.7.4.1",
+      "d": 3,
+      "q": "Işık çok yoğun ortamdan (cam) az yoğun ortama (hava) eğik olarak geçerken sürati nasıl değişir?",
+      "s": [
+        "Artar ve normalden uzaklaşır",
+        "Azalır ve normale yaklaşır",
+        "Değişmez ve düz ilerler",
+        "Sıfır olur ve durur"
+      ],
+      "a": 0,
+      "e": "Işık çok yoğun ortamdan az yoğun ortama geçerken hızlanır ve normalden uzaklaşarak kırılır."
+    },
+    {
+      "o": "FB.7.4.1",
+      "d": 3,
+      "q": "Sudan havaya bakan bir balık, havadaki bir kuşu gerçek konumuna göre nasıl görür?",
+      "s": [
+        "Olduğundan daha uzakta",
+        "Olduğundan daha yakında",
+        "Tam gerçek yerinde",
+        "Ters ve bulanık"
+      ],
+      "a": 0,
+      "e": "Çok yoğun ortamdan az yoğun ortamdaki bir cisme bakıldığında cisim olduğundan daha uzakta görünür."
+    },
+    {
+      "o": "FB.7.4.2",
+      "d": 1,
+      "q": "İnce kenarlı merceğe asal eksene paralel gelen ışık ışınları kırıldıktan sonra nerede toplanır?",
+      "s": [
+        "Odak noktasında",
+        "Merceğin kenarında",
+        "Işık kaynağının arkasında",
+        "Hiçbir noktada toplanmaz"
+      ],
+      "a": 0,
+      "e": "İnce kenarlı (yakınsak) mercekler asal eksene paralel gelen ışınları odak noktasında toplar."
+    },
+    {
+      "o": "FB.7.4.2",
+      "d": 2,
+      "q": "Kenarları kalın, ortası ince olan mercek çeşidine ne ad verilir?",
+      "s": [
+        "Kalın kenarlı (ıraksak) mercek",
+        "İnce kenarlı (yakınsak) mercek",
+        "Çukur ayna",
+        "Düzlem ayna"
+      ],
+      "a": 0,
+      "e": "Ortası ince, kenarları kalın olan mercekler kalın kenarlı (ıraksak) mercek olarak adlandırılır."
+    },
+    {
+      "o": "FB.7.4.2",
+      "d": 3,
+      "q": "Kalın kenarlı merceğe asal eksene paralel gönderilen ışınlar kırıldıktan sonra nasıl ilerler?",
+      "s": [
+        "Uzantıları odak noktasından geçecek şekilde dağılır",
+        "Odak noktasında birleşir",
+        "Hiç yön değiştirmeden geçer",
+        "Geriye doğru yansır"
+      ],
+      "a": 0,
+      "e": "Kalın kenarlı mercek ışınları dağıtır; kırılan ışınların uzantıları merceğin önündeki odak noktasında kesişir."
+    },
+    {
+      "o": "FB.7.4.3",
+      "d": 2,
+      "q": "Ormanlık alanlarda bırakılan kırık cam şişelerin yangına yol açabilmesinin nedeni nedir?",
+      "s": [
+        "İnce kenarlı mercek gibi güneş ışığını tek noktada toplaması",
+        "Camın kendiliğinden alev alması",
+        "Kalın kenarlı mercek gibi ışığı dağıtması",
+        "Camın toprağı soğutması"
+      ],
+      "a": 0,
+      "e": "Su dolu veya kavisli cam parçaları ince kenarlı mercek gibi davranıp güneş ışınlarını odaklayarak kuru otları tutuşturabilir."
+    },
+    {
+      "o": "FB.7.4.3",
+      "d": 2,
+      "q": "Mikroskop ve büyüteçlerde küçük cisimleri büyük görmek için temel olarak hangi mercek kullanılır?",
+      "s": [
+        "İnce kenarlı mercek",
+        "Kalın kenarlı mercek",
+        "Düz cam levha",
+        "Opak plastik"
+      ],
+      "a": 0,
+      "e": "İnce kenarlı mercekler yakınındaki cisimlerin düz ve büyük görüntüsünü oluşturduğu için büyüteç ve mikroskoplarda kullanılır."
+    },
+    {
+      "o": "FB.7.4.3",
+      "d": 3,
+      "q": "Kapı dürbünlerinde dışarıdaki geniş alanı görebilmek için hangi mercek türünden yararlanılır?",
+      "s": [
+        "Kalın kenarlı mercek",
+        "Yalnızca düz cam",
+        "Sadece prizma",
+        "Çukur ayna"
+      ],
+      "a": 0,
+      "e": "Kalın kenarlı mercek cisimleri olduğundan küçük göstererek daha geniş bir görüş alanı sağlar."
+    },
+    {
+      "o": "FB.7.4.1",
+      "d": 4,
+      "q": "Işığın kırılmasının temel fiziksel sebebi aşağıdakilerden hangisidir?",
+      "s": [
+        "Işığın farklı saydam ortamlarda farklı süratle yayılması",
+        "Işığın renk değiştirmesi",
+        "Işığın kütlesinin artması",
+        "Ortamların sıcaklığının eşit olması"
+      ],
+      "a": 0,
+      "e": "Saydam ortamların yoğunlukları farklı olduğundan ışığın sürati değişir ve bu da kırılmaya yol açar."
+    }
   ],
   "ortaokul-7-fen-bilimleri-t5": [
-    {"o": "FB.7.5.1", "d": 2, "q": "Atomun çekirdeğinde bulunan tanecikler hangileridir?", "s": ["Proton ve nötron", "Elektron ve proton", "Yalnızca elektron", "Elektron ve nötron"], "a": 0, "e": "Atom çekirdeğinde pozitif yüklü protonlar ve yüksüz nötronlar bulunur; elektronlar çekirdeğin çevresindedir."},
-    {"o": "FB.7.5.1", "d": 2, "q": "Negatif (-) yüklü atom altı tanecik hangisidir?", "s": ["Elektron", "Proton", "Nötron", "Çekirdek"], "a": 0, "e": "Elektronlar negatif yüklüdür ve çekirdeğin etrafındaki katmanlarda bulunur."},
-    {"o": "FB.7.5.2", "d": 3, "q": "Atom modellerinin zaman içinde değişmesi bilimsel bilginin hangi özelliğini gösterir?", "s": ["Yeni kanıtlarla değişebilir ve gelişebilir", "Hiçbir zaman değişmez", "Yalnızca tek bir kişiye aittir", "Deney gerektirmez"], "a": 0, "e": "Yeni deneyler ve kanıtlar ortaya çıktıkça atom modelleri geliştirilmiştir; bu bilimsel bilginin değişebilir olduğunu gösterir."},
-    {"o": "FB.7.5.3", "d": 2, "q": "İki hidrojen atomu ile bir oksijen atomunun birleşmesiyle oluşan molekül hangisidir?", "s": ["Su (H₂O)", "Karbondioksit (CO₂)", "Oksijen (O₂)", "Tuz (NaCl)"], "a": 0, "e": "Su molekülü iki hidrojen ve bir oksijen atomundan oluşur; formülü H₂O'dur."},
-    {"o": "FB.7.5.4", "d": 2, "q": "Tek cins atomdan oluşan saf maddelere ne ad verilir?", "s": ["Element", "Bileşik", "Karışım", "Çözelti"], "a": 0, "e": "Aynı cins atomlardan oluşan saf maddelere element denir."},
-    {"o": "FB.7.5.4", "d": 2, "q": "Aşağıdakilerden hangisi bir bileşiktir?", "s": ["Su", "Demir", "Oksijen gazı", "Altın"], "a": 0, "e": "Su, hidrojen ve oksijen atomlarının belirli oranda birleşmesiyle oluşan bir bileşiktir; diğerleri elementtir."},
-    {"o": "FB.7.5.5", "d": 2, "q": "\"Na\" sembolü hangi elemente aittir?", "s": ["Sodyum", "Azot", "Neon", "Nikel"], "a": 0, "e": "Na, sodyum elementinin sembolüdür; azotun sembolü N, neonunki Ne'dir."},
-    {"o": "FB.7.5.6", "d": 3, "q": "Periyodik tabloda yatay sıralara ne ad verilir?", "s": ["Periyot", "Grup", "Sütun", "Blok"], "a": 0, "e": "Periyodik tabloda yatay sıralar periyot, dikey sütunlar ise grup olarak adlandırılır."},
-    {"o": "FB.7.5.8", "d": 2, "q": "Aşağıdakilerden hangisi homojen bir karışımdır?", "s": ["Şekerli su", "Zeytinyağı ve su", "Kum ve çakıl", "Ayran"], "a": 0, "e": "Şekerli suyun her yerinde özellikler aynıdır ve bileşenleri ayırt edilemez; bu yüzden homojen karışımdır."},
-    {"o": "FB.7.5.9", "d": 3, "q": "Şekerin suda daha hızlı çözünmesi için aşağıdakilerden hangisi yapılabilir?", "s": ["Suyu ısıtıp karıştırmak", "Suyu soğutmak", "Şekeri büyük kalıplar hâlinde atmak", "Karışımı hiç karıştırmamak"], "a": 0, "e": "Sıcaklığın artması, karıştırma ve şekerin toz hâlinde olması çözünme hızını artırır."}
+    {
+      "o": "FB.7.5.1",
+      "d": 2,
+      "q": "Atomun çekirdeğinde bulunan tanecikler hangileridir?",
+      "s": [
+        "Proton ve nötron",
+        "Elektron ve proton",
+        "Yalnızca elektron",
+        "Elektron ve nötron"
+      ],
+      "a": 0,
+      "e": "Atom çekirdeğinde pozitif yüklü protonlar ve yüksüz nötronlar bulunur; elektronlar çekirdeğin çevresindedir."
+    },
+    {
+      "o": "FB.7.5.1",
+      "d": 2,
+      "q": "Negatif (-) yüklü atom altı tanecik hangisidir?",
+      "s": [
+        "Elektron",
+        "Proton",
+        "Nötron",
+        "Çekirdek"
+      ],
+      "a": 0,
+      "e": "Elektronlar negatif yüklüdür ve çekirdeğin etrafındaki katmanlarda bulunur."
+    },
+    {
+      "o": "FB.7.5.2",
+      "d": 3,
+      "q": "Atom modellerinin zaman içinde değişmesi bilimsel bilginin hangi özelliğini gösterir?",
+      "s": [
+        "Yeni kanıtlarla değişebilir ve gelişebilir",
+        "Hiçbir zaman değişmez",
+        "Yalnızca tek bir kişiye aittir",
+        "Deney gerektirmez"
+      ],
+      "a": 0,
+      "e": "Yeni deneyler ve kanıtlar ortaya çıktıkça atom modelleri geliştirilmiştir; bu bilimsel bilginin değişebilir olduğunu gösterir."
+    },
+    {
+      "o": "FB.7.5.3",
+      "d": 2,
+      "q": "İki hidrojen atomu ile bir oksijen atomunun birleşmesiyle oluşan molekül hangisidir?",
+      "s": [
+        "Su (H₂O)",
+        "Karbondioksit (CO₂)",
+        "Oksijen (O₂)",
+        "Tuz (NaCl)"
+      ],
+      "a": 0,
+      "e": "Su molekülü iki hidrojen ve bir oksijen atomundan oluşur; formülü H₂O'dur."
+    },
+    {
+      "o": "FB.7.5.4",
+      "d": 2,
+      "q": "Tek cins atomdan oluşan saf maddelere ne ad verilir?",
+      "s": [
+        "Element",
+        "Bileşik",
+        "Karışım",
+        "Çözelti"
+      ],
+      "a": 0,
+      "e": "Aynı cins atomlardan oluşan saf maddelere element denir."
+    },
+    {
+      "o": "FB.7.5.4",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi bir bileşiktir?",
+      "s": [
+        "Su",
+        "Demir",
+        "Oksijen gazı",
+        "Altın"
+      ],
+      "a": 0,
+      "e": "Su, hidrojen ve oksijen atomlarının belirli oranda birleşmesiyle oluşan bir bileşiktir; diğerleri elementtir."
+    },
+    {
+      "o": "FB.7.5.5",
+      "d": 2,
+      "q": "\"Na\" sembolü hangi elemente aittir?",
+      "s": [
+        "Sodyum",
+        "Azot",
+        "Neon",
+        "Nikel"
+      ],
+      "a": 0,
+      "e": "Na, sodyum elementinin sembolüdür; azotun sembolü N, neonunki Ne'dir."
+    },
+    {
+      "o": "FB.7.5.6",
+      "d": 3,
+      "q": "Periyodik tabloda yatay sıralara ne ad verilir?",
+      "s": [
+        "Periyot",
+        "Grup",
+        "Sütun",
+        "Blok"
+      ],
+      "a": 0,
+      "e": "Periyodik tabloda yatay sıralar periyot, dikey sütunlar ise grup olarak adlandırılır."
+    },
+    {
+      "o": "FB.7.5.8",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi homojen bir karışımdır?",
+      "s": [
+        "Şekerli su",
+        "Zeytinyağı ve su",
+        "Kum ve çakıl",
+        "Ayran"
+      ],
+      "a": 0,
+      "e": "Şekerli suyun her yerinde özellikler aynıdır ve bileşenleri ayırt edilemez; bu yüzden homojen karışımdır."
+    },
+    {
+      "o": "FB.7.5.9",
+      "d": 3,
+      "q": "Şekerin suda daha hızlı çözünmesi için aşağıdakilerden hangisi yapılabilir?",
+      "s": [
+        "Suyu ısıtıp karıştırmak",
+        "Suyu soğutmak",
+        "Şekeri büyük kalıplar hâlinde atmak",
+        "Karışımı hiç karıştırmamak"
+      ],
+      "a": 0,
+      "e": "Sıcaklığın artması, karıştırma ve şekerin toz hâlinde olması çözünme hızını artırır."
+    },
+    {
+      "o": "FB.7.5.2",
+      "d": 2,
+      "q": "Atomu içi dolu, parçalanamaz berk küre olarak tanımlayan ilk bilimsel atom modeli kime aittir?",
+      "s": [
+        "John Dalton",
+        "Niels Bohr",
+        "Ernest Rutherford",
+        "J. J. Thomson"
+      ],
+      "a": 0,
+      "e": "John Dalton, atomları içi dolu ve bölünemez küreler olarak tanımlayarak ilk bilimsel atom modelini ortaya koymuştur."
+    },
+    {
+      "o": "FB.7.5.2",
+      "d": 3,
+      "q": "Atomu üzümlü keke benzeterek negatif yüklerin pozitif küre içinde dağıldığını öne süren bilim insanı kimdir?",
+      "s": [
+        "J. J. Thomson",
+        "John Dalton",
+        "Democritus",
+        "Niels Bohr"
+      ],
+      "a": 0,
+      "e": "Thomson, elektronu keşfettikten sonra atomu pozitif yüklü kek içinde dağılmış negatif yüklü üzümlere benzetmiştir."
+    },
+    {
+      "o": "FB.7.5.3",
+      "d": 2,
+      "q": "Aynı cins iki oksijen atomunun birleşmesiyle oluşan O₂ molekülü hangi madde sınıfına girer?",
+      "s": [
+        "Element molekülü",
+        "Bileşik molekülü",
+        "Heterojen karışım",
+        "Çözelti"
+      ],
+      "a": 0,
+      "e": "Aynı cins atomlardan oluşan moleküller (O₂, H₂, N₂ gibi) element molekülü olarak sınıflandırılır."
+    },
+    {
+      "o": "FB.7.5.5",
+      "d": 1,
+      "q": "Periyodik tabloda \"C\" sembolü hangi elementi gösterir?",
+      "s": [
+        "Karbon",
+        "Kalsiyum",
+        "Klor",
+        "Bakır"
+      ],
+      "a": 0,
+      "e": "Karbon elementinin sembolü C’dir. Kalsiyum Ca, Klor Cl, Bakır ise Cu sembolüyle gösterilir."
+    },
+    {
+      "o": "FB.7.5.5",
+      "d": 2,
+      "q": "Periyodik tablodaki ilk 18 elementten \"Mg\" sembolüyle gösterilen element hangisidir?",
+      "s": [
+        "Magnezyum",
+        "Mangan",
+        "Cıva",
+        "Azot"
+      ],
+      "a": 0,
+      "e": "Mg sembolü atom numarası 12 olan magnezyum elementine aittir."
+    },
+    {
+      "o": "FB.7.5.6",
+      "d": 2,
+      "q": "Periyodik tabloda dikey sütunlara ne ad verilir?",
+      "s": [
+        "Grup",
+        "Periyot",
+        "Katman",
+        "Çekirdek"
+      ],
+      "a": 0,
+      "e": "Periyodik tabloda yatay sıralara periyot, dikey sütunlara ise grup denir."
+    },
+    {
+      "o": "FB.7.5.7",
+      "d": 2,
+      "q": "Sofra tuzu olarak bilinen sodyum klorür bileşiğinin formülü hangisidir?",
+      "s": [
+        "NaCl",
+        "H₂O",
+        "CO₂",
+        "NH₃"
+      ],
+      "a": 0,
+      "e": "Sodyum (Na) ve klor (Cl) elementlerinden oluşan sofra tuzunun formülü NaCl’dir."
+    },
+    {
+      "o": "FB.7.5.7",
+      "d": 3,
+      "q": "Formülü CO₂ olan bileşiğin adı nedir?",
+      "s": [
+        "Karbondioksit",
+        "Karbonmonoksit",
+        "Amonyak",
+        "Hidrojen klorür"
+      ],
+      "a": 0,
+      "e": "Bir karbon ve iki oksijen atomundan oluşan CO₂ bileşiği karbondioksit olarak adlandırılır."
+    },
+    {
+      "o": "FB.7.5.10",
+      "d": 2,
+      "q": "Zeytinyağı ve su gibi birbiri içinde çözünmeyen sıvı karışımları ayırmak için hangi yöntem kullanılır?",
+      "s": [
+        "Yoğunluk farkı (ayırma hunisi)",
+        "Buharlaştırma",
+        "Mıknatısla ayırma",
+        "Eleme"
+      ],
+      "a": 0,
+      "e": "Zeytinyağı ve su yoğunlukları farklı olduğu için ayırma hunisi kullanılarak birbirinden ayrılır."
+    },
+    {
+      "o": "FB.7.5.10",
+      "d": 3,
+      "q": "Tuzlu sudan tuzu katı hâlde geri elde etmek için hangi ayırma yöntemi uygundur?",
+      "s": [
+        "Buharlaştırma",
+        "Süzme",
+        "Mıknatısla ayırma",
+        "Ayırma hunisi"
+      ],
+      "a": 0,
+      "e": "Tuz suda çözündüğü için süzülemez; su buharlaştırıldığında kapta katı tuz kalır."
+    }
   ],
   "ortaokul-7-fen-bilimleri-t6": [
-    {"o": "FB.7.6.1", "d": 2, "q": "Saçımızı taradıktan sonra tarağın küçük kâğıt parçalarını çekmesinin nedeni nedir?", "s": ["Tarağın sürtünme ile elektriklenmesi", "Tarağın mıknatıs olması", "Kâğıdın ağırlığının azalması", "Havanın tarağı itmesi"], "a": 0, "e": "Tarak saça sürtündüğünde elektrik yükü kazanır ve küçük kâğıt parçalarını çeker."},
-    {"o": "FB.7.6.1", "d": 2, "q": "Fırtınalı havalarda görülen şimşek ve yıldırım hangi olayın sonucudur?", "s": ["Bulutlarda biriken elektrik yüklerinin boşalması", "Güneş ışınlarının kırılması", "Rüzgârın sesinin yansıması", "Yağmur damlalarının donması"], "a": 0, "e": "Bulutlarda biriken elektrik yükleri bulutlar arasında ya da bulutla yer arasında boşaldığında şimşek ve yıldırım oluşur."},
-    {"o": "FB.7.6.2", "d": 2, "q": "Yüklü bir cismin yüksüz bir cisme dokundurularak onu yüklemesine ne ad verilir?", "s": ["Dokunma ile elektriklenme", "Sürtünme ile elektriklenme", "Etki ile elektriklenme", "Topraklama"], "a": 0, "e": "Yüklü bir cisim yüksüz cisme dokunduğunda yüklerin bir kısmı aktarılır; buna dokunma ile elektriklenme denir."},
-    {"o": "FB.7.6.2", "d": 3, "q": "Yüklü bir cisim yüksüz bir cisme dokunmadan yaklaştırıldığında yüksüz cismin yüklerinin yer değiştirmesine ne ad verilir?", "s": ["Etki (tesir) ile elektriklenme", "Dokunma ile elektriklenme", "Sürtünme ile elektriklenme", "Yalıtma"], "a": 0, "e": "Dokunma olmadan yalnızca yaklaştırma sonucu yüklerin cisim içinde yer değiştirmesine etki ile elektriklenme denir."},
-    {"o": "FB.7.6.3", "d": 2, "q": "Aynı cins elektrik yüküyle yüklü iki cisim birbirine yaklaştırıldığında ne olur?", "s": ["Birbirlerini iterler", "Birbirlerini çekerler", "Hiçbir etkileşim olmaz", "Yükleri sıfırlanır"], "a": 0, "e": "Aynı cins yükler birbirini iter, zıt cins yükler ise birbirini çeker."},
-    {"o": "FB.7.6.3", "d": 2, "q": "Proton sayısı elektron sayısına eşit olan cisimler hangi gruptadır?", "s": ["Nötr (yüksüz)", "Pozitif yüklü", "Negatif yüklü", "Mıknatıslı"], "a": 0, "e": "Proton ve elektron sayıları eşit olan cisimlerde yükler birbirini dengeler; bu cisimler nötrdür."},
-    {"o": "FB.7.6.3", "d": 3, "q": "Bir cisim elektron kaybederse yükü nasıl olur?", "s": ["Pozitif yüklü olur", "Negatif yüklü olur", "Nötr kalır", "Mıknatıs olur"], "a": 0, "e": "Elektron kaybeden cisimde proton sayısı elektron sayısından fazla olur ve cisim pozitif yüklenir."},
-    {"o": "FB.7.6.1", "d": 2, "q": "Yüksek binaların tepesine paratoner takılmasının amacı nedir?", "s": ["Yıldırımın elektrik yükünü güvenle toprağa iletmek", "Binayı aydınlatmak", "Rüzgârı durdurmak", "Elektrik üretmek"], "a": 0, "e": "Paratoner, yıldırımın elektrik yükünü bina yerine kendi üzerinden toprağa ileterek binayı korur."},
-    {"o": "FB.7.6.2", "d": 2, "q": "Yün kazağı çıkarırken çıtırtı sesi duyulmasının nedeni nedir?", "s": ["Sürtünme ile oluşan elektrik yüklerinin boşalması", "Kazağın yırtılması", "Havadaki nemin donması", "Kazağın mıknatıslanması"], "a": 0, "e": "Kazak saça ve tene sürtünürken elektriklenir; biriken yükler boşalırken küçük kıvılcımlar ve çıtırtı oluşur."},
-    {"o": "FB.7.6.1", "d": 3, "q": "Elektroskop ne amaçla kullanılır?", "s": ["Bir cismin elektrik yüklü olup olmadığını anlamak", "Sıcaklığı ölçmek", "Kuvveti ölçmek", "Işığın şiddetini ölçmek"], "a": 0, "e": "Elektroskop, yaprakçıklarının açılıp kapanmasıyla bir cismin yüklü olup olmadığını gösteren araçtır."}
+    {
+      "o": "FB.7.6.1",
+      "d": 2,
+      "q": "Saçımızı taradıktan sonra tarağın küçük kâğıt parçalarını çekmesinin nedeni nedir?",
+      "s": [
+        "Tarağın sürtünme ile elektriklenmesi",
+        "Tarağın mıknatıs olması",
+        "Kâğıdın ağırlığının azalması",
+        "Havanın tarağı itmesi"
+      ],
+      "a": 0,
+      "e": "Tarak saça sürtündüğünde elektrik yükü kazanır ve küçük kâğıt parçalarını çeker."
+    },
+    {
+      "o": "FB.7.6.1",
+      "d": 2,
+      "q": "Fırtınalı havalarda görülen şimşek ve yıldırım hangi olayın sonucudur?",
+      "s": [
+        "Bulutlarda biriken elektrik yüklerinin boşalması",
+        "Güneş ışınlarının kırılması",
+        "Rüzgârın sesinin yansıması",
+        "Yağmur damlalarının donması"
+      ],
+      "a": 0,
+      "e": "Bulutlarda biriken elektrik yükleri bulutlar arasında ya da bulutla yer arasında boşaldığında şimşek ve yıldırım oluşur."
+    },
+    {
+      "o": "FB.7.6.2",
+      "d": 2,
+      "q": "Yüklü bir cismin yüksüz bir cisme dokundurularak onu yüklemesine ne ad verilir?",
+      "s": [
+        "Dokunma ile elektriklenme",
+        "Sürtünme ile elektriklenme",
+        "Etki ile elektriklenme",
+        "Topraklama"
+      ],
+      "a": 0,
+      "e": "Yüklü bir cisim yüksüz cisme dokunduğunda yüklerin bir kısmı aktarılır; buna dokunma ile elektriklenme denir."
+    },
+    {
+      "o": "FB.7.6.2",
+      "d": 3,
+      "q": "Yüklü bir cisim yüksüz bir cisme dokunmadan yaklaştırıldığında yüksüz cismin yüklerinin yer değiştirmesine ne ad verilir?",
+      "s": [
+        "Etki (tesir) ile elektriklenme",
+        "Dokunma ile elektriklenme",
+        "Sürtünme ile elektriklenme",
+        "Yalıtma"
+      ],
+      "a": 0,
+      "e": "Dokunma olmadan yalnızca yaklaştırma sonucu yüklerin cisim içinde yer değiştirmesine etki ile elektriklenme denir."
+    },
+    {
+      "o": "FB.7.6.3",
+      "d": 2,
+      "q": "Aynı cins elektrik yüküyle yüklü iki cisim birbirine yaklaştırıldığında ne olur?",
+      "s": [
+        "Birbirlerini iterler",
+        "Birbirlerini çekerler",
+        "Hiçbir etkileşim olmaz",
+        "Yükleri sıfırlanır"
+      ],
+      "a": 0,
+      "e": "Aynı cins yükler birbirini iter, zıt cins yükler ise birbirini çeker."
+    },
+    {
+      "o": "FB.7.6.3",
+      "d": 2,
+      "q": "Proton sayısı elektron sayısına eşit olan cisimler hangi gruptadır?",
+      "s": [
+        "Nötr (yüksüz)",
+        "Pozitif yüklü",
+        "Negatif yüklü",
+        "Mıknatıslı"
+      ],
+      "a": 0,
+      "e": "Proton ve elektron sayıları eşit olan cisimlerde yükler birbirini dengeler; bu cisimler nötrdür."
+    },
+    {
+      "o": "FB.7.6.3",
+      "d": 3,
+      "q": "Bir cisim elektron kaybederse yükü nasıl olur?",
+      "s": [
+        "Pozitif yüklü olur",
+        "Negatif yüklü olur",
+        "Nötr kalır",
+        "Mıknatıs olur"
+      ],
+      "a": 0,
+      "e": "Elektron kaybeden cisimde proton sayısı elektron sayısından fazla olur ve cisim pozitif yüklenir."
+    },
+    {
+      "o": "FB.7.6.1",
+      "d": 2,
+      "q": "Yüksek binaların tepesine paratoner takılmasının amacı nedir?",
+      "s": [
+        "Yıldırımın elektrik yükünü güvenle toprağa iletmek",
+        "Binayı aydınlatmak",
+        "Rüzgârı durdurmak",
+        "Elektrik üretmek"
+      ],
+      "a": 0,
+      "e": "Paratoner, yıldırımın elektrik yükünü bina yerine kendi üzerinden toprağa ileterek binayı korur."
+    },
+    {
+      "o": "FB.7.6.2",
+      "d": 2,
+      "q": "Yün kazağı çıkarırken çıtırtı sesi duyulmasının nedeni nedir?",
+      "s": [
+        "Sürtünme ile oluşan elektrik yüklerinin boşalması",
+        "Kazağın yırtılması",
+        "Havadaki nemin donması",
+        "Kazağın mıknatıslanması"
+      ],
+      "a": 0,
+      "e": "Kazak saça ve tene sürtünürken elektriklenir; biriken yükler boşalırken küçük kıvılcımlar ve çıtırtı oluşur."
+    },
+    {
+      "o": "FB.7.6.1",
+      "d": 3,
+      "q": "Elektroskop ne amaçla kullanılır?",
+      "s": [
+        "Bir cismin elektrik yüklü olup olmadığını anlamak",
+        "Sıcaklığı ölçmek",
+        "Kuvveti ölçmek",
+        "Işığın şiddetini ölçmek"
+      ],
+      "a": 0,
+      "e": "Elektroskop, yaprakçıklarının açılıp kapanmasıyla bir cismin yüklü olup olmadığını gösteren araçtır."
+    },
+    {
+      "o": "FB.7.6.1",
+      "d": 2,
+      "q": "Topraklama işleminin temel amacı nedir?",
+      "s": [
+        "Cisimdeki fazla elektrik yükünü toprağa aktararak nötrlemek",
+        "Cismi daha fazla elektrikle yüklemek",
+        "Elektrik akımını hızlandırmak",
+        "Cisimleri mıknatısa dönüştürmek"
+      ],
+      "a": 0,
+      "e": "Topraklama, yüklü cisimlerin toprağa bağlanarak fazla yükten arındırılmasını ve güvenliğin sağlanmasını sağlar."
+    },
+    {
+      "o": "FB.7.6.1",
+      "d": 2,
+      "q": "Günlük hayatta elektrostatik elektriklenmeden yararlanılan alanlardan biri hangisidir?",
+      "s": [
+        "Fotokopi makineleri ve oto boyama",
+        "Termometre ile sıcaklık ölçümü",
+        "Pusula ile yön bulma",
+        "Saat sarkacı yapımı"
+      ],
+      "a": 0,
+      "e": "Fotokopi makinelerinde tonerin kâğıda tutunması ve araçların düzgün boyanmasında elektriklenmeden yararlanılır."
+    },
+    {
+      "o": "FB.7.6.2",
+      "d": 2,
+      "q": "Cam çubuk ipek kumaşa sürtüldüğünde yük dağılımı nasıl olur?",
+      "s": [
+        "Cam çubuk (+), ipek kumaş (–) yüklenir",
+        "Cam çubuk (–), ipek kumaş (+) yüklenir",
+        "Her ikisi de (+) yüklenir",
+        "Her ikisi de nötr kalır"
+      ],
+      "a": 0,
+      "e": "Sürtünme sırasında cam çubuktan ipek kumaşa elektron geçer; cam (+), ipek kumaş (–) yükle yüklenir."
+    },
+    {
+      "o": "FB.7.6.2",
+      "d": 2,
+      "q": "Ebonit (plastik) çubuk yün kumaşa sürtüldüğünde hangi cisim negatif (–) yükle yüklenir?",
+      "s": [
+        "Ebonit çubuk",
+        "Yün kumaş",
+        "Her ikisi de pozitif yüklenir",
+        "İkisi de yüklenmez"
+      ],
+      "a": 0,
+      "e": "Yün kumaştan ebonit çubuğa elektron geçişi olur; böylece ebonit çubuk negatif (–), yün kumaş pozitif (+) yüklenir."
+    },
+    {
+      "o": "FB.7.6.2",
+      "d": 3,
+      "q": "Dokunma ile elektriklenmede birbirine dokundurulan iki özdeş iletken kürenin son yükleri nasıl olur?",
+      "s": [
+        "Aynı cins yükü eşit paylaşırlar",
+        "Zıt cins yükle yüklenirler",
+        "Biri daima nötr kalır",
+        "Yükleri hiç değişmez"
+      ],
+      "a": 0,
+      "e": "Özdeş iki iletken küre dokundurulduğunda toplam net yükü eşit olarak paylaşır ve aynı cins yükle yüklenir."
+    },
+    {
+      "o": "FB.7.6.2",
+      "d": 4,
+      "q": "Elektriklenme olaylarında atomun hangi parçacığı hareket ederek yük alışverişi yapar?",
+      "s": [
+        "Elektronlar",
+        "Protonlar",
+        "Nötronlar",
+        "Atom çekirdeği"
+      ],
+      "a": 0,
+      "e": "Protonlar çekirdekte sabit kaldığı için katı cisimlerde yük alışverişi yalnızca elektronların hareketiyle gerçekleşir."
+    },
+    {
+      "o": "FB.7.6.3",
+      "d": 1,
+      "q": "Zıt cins elektrik yüküne sahip iki cisim birbirine yaklaştırıldığında ne olur?",
+      "s": [
+        "Birbirini çeker",
+        "Birbirini iter",
+        "Hiç etkileşmez",
+        "İkisi de anında nötr olur"
+      ],
+      "a": 0,
+      "e": "Pozitif (+) ve negatif (–) gibi zıt elektrik yükleri birbirini çeker, aynı yükler ise birbirini iter."
+    },
+    {
+      "o": "FB.7.6.3",
+      "d": 2,
+      "q": "Negatif (–) yüklü bir cismin yapısında proton ve elektron sayıları nasıl karşılaştırılır?",
+      "s": [
+        "Elektron sayısı proton sayısından fazladır",
+        "Proton sayısı elektron sayısından fazladır",
+        "Proton ve elektron sayısı eşittir",
+        "Hiç proton bulunmaz"
+      ],
+      "a": 0,
+      "e": "Bir cisimde negatif yüklerin (elektron) sayısı pozitif yüklerden (proton) fazlaysa cisim negatif yüklüdür."
+    },
+    {
+      "o": "FB.7.6.3",
+      "d": 3,
+      "q": "Nötr bir elektroskobun topuzuna pozitif (+) yüklü bir çubuk dokundurulduğunda yapraklarda ne gözlenir?",
+      "s": [
+        "Yapraklar pozitif yüklenir ve açılır",
+        "Yapraklar hiç hareket etmez",
+        "Yapraklar birbirine yapışır",
+        "Yapraklar negatif yüklenir"
+      ],
+      "a": 0,
+      "e": "Pozitif yüklü çubuk elektroskoptan elektron çeker; yapraklar pozitif yükle yüklenip birbirini iterek açılır."
+    },
+    {
+      "o": "FB.7.6.3",
+      "d": 4,
+      "q": "Pozitif (+) yüklü bir cisim yüksüz bir metal küreye yaklaştırıldığında (dokundurulmadan) kürede ne olur?",
+      "s": [
+        "Kürenin yakın ucunda (–), uzak ucunda (+) yükler toplanır",
+        "Kürenin tamamı (+) yüklenir",
+        "Kürenin tamamı (–) yüklenir",
+        "Kürede hiçbir yük hareketi olmaz"
+      ],
+      "a": 0,
+      "e": "Etki ile elektriklenmede (+) yüklü cisim küredeki elektronları kendine çeker; yakın uç (–), uzak uç (+) olur."
+    }
   ],
   "ortaokul-7-fen-bilimleri-t7": [
-    {"o": "FB.7.7.1", "d": 2, "q": "Besin zincirinin ilk halkasında hangi canlılar bulunur?", "s": ["Üreticiler (bitkiler)", "Etçiller", "Ayrıştırıcılar", "Otçullar"], "a": 0, "e": "Besin zinciri, fotosentezle kendi besinini üreten üreticilerle başlar."},
-    {"o": "FB.7.7.1", "d": 2, "q": "\"Ot → Çekirge → Kurbağa → Yılan\" besin zincirinde birincil tüketici hangisidir?", "s": ["Çekirge", "Ot", "Kurbağa", "Yılan"], "a": 0, "e": "Birincil tüketici, üreticiyle beslenen canlıdır; bu zincirde otla beslenen çekirge birincil tüketicidir."},
-    {"o": "FB.7.7.1", "d": 3, "q": "Bir ekosistemde kurbağaların sayısı aniden azalırsa kısa sürede çekirge sayısı nasıl değişir?", "s": ["Artar", "Azalır", "Değişmez", "Sıfıra iner"], "a": 0, "e": "Çekirgeleri yiyen kurbağalar azalınca çekirgeler daha az avlanır ve sayıları artar."},
-    {"o": "FB.7.7.1", "d": 2, "q": "Ölü canlıları parçalayarak maddelerin toprağa geri dönmesini sağlayan canlılar hangileridir?", "s": ["Ayrıştırıcılar (bakteri ve mantarlar)", "Üreticiler", "Etçiller", "Otçullar"], "a": 0, "e": "Bakteri ve mantarlar ölü canlıları ayrıştırarak maddeleri toprağa geri kazandırır."},
-    {"o": "FB.7.7.1", "d": 3, "q": "Besin zincirinde enerji aktarımıyla ilgili hangisi doğrudur?", "s": ["Bir halkadan diğerine geçerken enerjinin bir kısmı kaybolur", "Her halkada enerji artar", "Enerji yalnızca son halkada bulunur", "Enerji hiç aktarılmaz"], "a": 0, "e": "Canlılar aldıkları enerjinin bir kısmını yaşamsal faaliyetlerde harcar; bu yüzden üst halkalara geçen enerji azalır."},
-    {"o": "FB.7.7.2", "d": 2, "q": "Evde enerji tasarrufu için aşağıdakilerden hangisi yapılmalıdır?", "s": ["Enerji verimliliği yüksek (A sınıfı) cihazlar kullanmak", "Boş odalarda ışıkları açık bırakmak", "Buzdolabının kapağını uzun süre açık tutmak", "Televizyonu bekleme modunda bırakmak"], "a": 0, "e": "Enerji verimliliği yüksek cihazlar aynı işi daha az enerjiyle yapar ve tasarruf sağlar."},
-    {"o": "FB.7.7.2", "d": 2, "q": "Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?", "s": ["Rüzgâr", "Kömür", "Petrol", "Doğal gaz"], "a": 0, "e": "Rüzgâr tükenmeyen, sürekli yenilenen bir enerji kaynağıdır; kömür, petrol ve doğal gaz fosil yakıttır."},
-    {"o": "FB.7.7.2", "d": 3, "q": "Fosil yakıtların tasarruflu kullanılması gerekir; çünkü:", "s": ["Oluşmaları milyonlarca yıl sürer ve tükenebilirler", "Çok hızlı yenilenirler", "Çevreye hiç zarar vermezler", "Sınırsız miktarda bulunurlar"], "a": 0, "e": "Fosil yakıtlar çok uzun sürede oluşur ve tükenebilir; ayrıca yanmaları çevreyi kirletir."},
-    {"o": "FB.7.7.2", "d": 2, "q": "Toplu taşıma araçlarının kullanılmasının çevreye katkısı nedir?", "s": ["Yakıt tüketimini ve hava kirliliğini azaltması", "Trafiği artırması", "Daha fazla yakıt harcanması", "Hava kirliliğini artırması"], "a": 0, "e": "Toplu taşıma, tek tek araç kullanımına göre kişi başına daha az yakıt harcar ve daha az kirlilik oluşturur."},
-    {"o": "FB.7.7.2", "d": 2, "q": "Damla sulama yönteminin tarımda kullanılmasının en önemli faydası nedir?", "s": ["Suyun tasarruflu kullanılması", "Toprağın tuzlanması", "Daha çok su harcanması", "Bitkilerin kuruması"], "a": 0, "e": "Damla sulamada su doğrudan bitkinin köküne verildiği için çok daha az su harcanır."}
+    {
+      "o": "FB.7.7.1",
+      "d": 2,
+      "q": "Besin zincirinin ilk halkasında hangi canlılar bulunur?",
+      "s": [
+        "Üreticiler (bitkiler)",
+        "Etçiller",
+        "Ayrıştırıcılar",
+        "Otçullar"
+      ],
+      "a": 0,
+      "e": "Besin zinciri, fotosentezle kendi besinini üreten üreticilerle başlar."
+    },
+    {
+      "o": "FB.7.7.1",
+      "d": 2,
+      "q": "\"Ot → Çekirge → Kurbağa → Yılan\" besin zincirinde birincil tüketici hangisidir?",
+      "s": [
+        "Çekirge",
+        "Ot",
+        "Kurbağa",
+        "Yılan"
+      ],
+      "a": 0,
+      "e": "Birincil tüketici, üreticiyle beslenen canlıdır; bu zincirde otla beslenen çekirge birincil tüketicidir."
+    },
+    {
+      "o": "FB.7.7.1",
+      "d": 3,
+      "q": "Bir ekosistemde kurbağaların sayısı aniden azalırsa kısa sürede çekirge sayısı nasıl değişir?",
+      "s": [
+        "Artar",
+        "Azalır",
+        "Değişmez",
+        "Sıfıra iner"
+      ],
+      "a": 0,
+      "e": "Çekirgeleri yiyen kurbağalar azalınca çekirgeler daha az avlanır ve sayıları artar."
+    },
+    {
+      "o": "FB.7.7.1",
+      "d": 2,
+      "q": "Ölü canlıları parçalayarak maddelerin toprağa geri dönmesini sağlayan canlılar hangileridir?",
+      "s": [
+        "Ayrıştırıcılar (bakteri ve mantarlar)",
+        "Üreticiler",
+        "Etçiller",
+        "Otçullar"
+      ],
+      "a": 0,
+      "e": "Bakteri ve mantarlar ölü canlıları ayrıştırarak maddeleri toprağa geri kazandırır."
+    },
+    {
+      "o": "FB.7.7.1",
+      "d": 3,
+      "q": "Besin zincirinde enerji aktarımıyla ilgili hangisi doğrudur?",
+      "s": [
+        "Bir halkadan diğerine geçerken enerjinin bir kısmı kaybolur",
+        "Her halkada enerji artar",
+        "Enerji yalnızca son halkada bulunur",
+        "Enerji hiç aktarılmaz"
+      ],
+      "a": 0,
+      "e": "Canlılar aldıkları enerjinin bir kısmını yaşamsal faaliyetlerde harcar; bu yüzden üst halkalara geçen enerji azalır."
+    },
+    {
+      "o": "FB.7.7.2",
+      "d": 2,
+      "q": "Evde enerji tasarrufu için aşağıdakilerden hangisi yapılmalıdır?",
+      "s": [
+        "Enerji verimliliği yüksek (A sınıfı) cihazlar kullanmak",
+        "Boş odalarda ışıkları açık bırakmak",
+        "Buzdolabının kapağını uzun süre açık tutmak",
+        "Televizyonu bekleme modunda bırakmak"
+      ],
+      "a": 0,
+      "e": "Enerji verimliliği yüksek cihazlar aynı işi daha az enerjiyle yapar ve tasarruf sağlar."
+    },
+    {
+      "o": "FB.7.7.2",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi yenilenebilir enerji kaynağıdır?",
+      "s": [
+        "Rüzgâr",
+        "Kömür",
+        "Petrol",
+        "Doğal gaz"
+      ],
+      "a": 0,
+      "e": "Rüzgâr tükenmeyen, sürekli yenilenen bir enerji kaynağıdır; kömür, petrol ve doğal gaz fosil yakıttır."
+    },
+    {
+      "o": "FB.7.7.2",
+      "d": 3,
+      "q": "Fosil yakıtların tasarruflu kullanılması gerekir; çünkü:",
+      "s": [
+        "Oluşmaları milyonlarca yıl sürer ve tükenebilirler",
+        "Çok hızlı yenilenirler",
+        "Çevreye hiç zarar vermezler",
+        "Sınırsız miktarda bulunurlar"
+      ],
+      "a": 0,
+      "e": "Fosil yakıtlar çok uzun sürede oluşur ve tükenebilir; ayrıca yanmaları çevreyi kirletir."
+    },
+    {
+      "o": "FB.7.7.2",
+      "d": 2,
+      "q": "Toplu taşıma araçlarının kullanılmasının çevreye katkısı nedir?",
+      "s": [
+        "Yakıt tüketimini ve hava kirliliğini azaltması",
+        "Trafiği artırması",
+        "Daha fazla yakıt harcanması",
+        "Hava kirliliğini artırması"
+      ],
+      "a": 0,
+      "e": "Toplu taşıma, tek tek araç kullanımına göre kişi başına daha az yakıt harcar ve daha az kirlilik oluşturur."
+    },
+    {
+      "o": "FB.7.7.2",
+      "d": 2,
+      "q": "Damla sulama yönteminin tarımda kullanılmasının en önemli faydası nedir?",
+      "s": [
+        "Suyun tasarruflu kullanılması",
+        "Toprağın tuzlanması",
+        "Daha çok su harcanması",
+        "Bitkilerin kuruması"
+      ],
+      "a": 0,
+      "e": "Damla sulamada su doğrudan bitkinin köküne verildiği için çok daha az su harcanır."
+    },
+    {
+      "o": "FB.7.7.1",
+      "d": 1,
+      "q": "Besin zincirindeki temel enerji kaynağı aşağıdakilerden hangisidir?",
+      "s": [
+        "Güneş",
+        "Toprak",
+        "Rüzgâr",
+        "Okyanus dalgaları"
+      ],
+      "a": 0,
+      "e": "Üreticiler Güneş enerjisini kullanarak besin üretir; bu enerji besin zinciri boyunca diğer canlılara aktarılır."
+    },
+    {
+      "o": "FB.7.7.1",
+      "d": 2,
+      "q": "Üreticiler kendi besinlerini hangi olay sonucunda üretirler?",
+      "s": [
+        "Fotosentez",
+        "Solunum",
+        "Boşaltım",
+        "Buharlaşma"
+      ],
+      "a": 0,
+      "e": "Yeşil bitkiler, algler ve bazı bakteriler Güneş ışığı yardımıyla fotosentez yaparak kendi besinlerini üretir."
+    },
+    {
+      "o": "FB.7.7.1",
+      "d": 2,
+      "q": "Besin piramidinde tabandan tepeye doğru çıkıldıkça biyokütle (toplam canlı kütlesi) nasıl değişir?",
+      "s": [
+        "Azalır",
+        "Artar",
+        "Değişmez",
+        "Önce artar sonra sabit kalır"
+      ],
+      "a": 0,
+      "e": "Enerji her basamakta azaldığı için besin piramidinde yukarı çıkıldıkça toplam biyokütle de azalır."
+    },
+    {
+      "o": "FB.7.7.1",
+      "d": 3,
+      "q": "Besin piramidinde tabandan tepeye doğru gidildikçe canlı dokularında biriken zararlı madde (biyolojik birikim) nasıl değişir?",
+      "s": [
+        "Artar",
+        "Azalır",
+        "Sıfırlanır",
+        "Hiç değişmez"
+      ],
+      "a": 0,
+      "e": "Zehirli maddeler parçalanmadan üst basamaklara taşındığı için piramidin tepesindeki canlılarda daha fazla birikir."
+    },
+    {
+      "o": "FB.7.7.1",
+      "d": 3,
+      "q": "Ayrıştırıcı canlılar (mantar ve bazı bakteriler) besin piramidinin hangi basamağında görev yapar?",
+      "s": [
+        "Tüm basamaklarda yer alır",
+        "Yalnızca en üst basamakta",
+        "Yalnızca üreticilerle birlikte",
+        "Sadece suda yaşayan canlılarda"
+      ],
+      "a": 0,
+      "e": "Ayrıştırıcılar tüm basamaklardaki ölü canlıları parçalayarak madde döngüsüne katıldıkları için her basamakta etkilidir."
+    },
+    {
+      "o": "FB.7.7.2",
+      "d": 1,
+      "q": "Aşağıdakilerden hangisi yenilenemez (tükenebilir) enerji kaynağıdır?",
+      "s": [
+        "Doğal gaz",
+        "Güneş enerjisi",
+        "Rüzgâr enerjisi",
+        "Jeotermal enerji"
+      ],
+      "a": 0,
+      "e": "Doğal gaz, kömür ve petrol fosil yakıtlardır; oluşumları milyonlarca yıl sürdüğü için yenilenemez kaynaklardır."
+    },
+    {
+      "o": "FB.7.7.2",
+      "d": 2,
+      "q": "Geri dönüşüm kutularına atılan kâğıt, cam ve metallerin yeniden işlenmesi hangi faydayı sağlar?",
+      "s": [
+        "Doğal kaynakların korunması ve enerji tasarrufu",
+        "Atık miktarının iki katına çıkması",
+        "Daha fazla orman kesilmesi",
+        "Hava kirliliğinin artması"
+      ],
+      "a": 0,
+      "e": "Geri dönüşüm ham madde ve enerji tüketimini azaltır, çöp miktarını düşürerek çevreyi korur."
+    },
+    {
+      "o": "FB.7.7.2",
+      "d": 2,
+      "q": "Binalarda ısı yalıtımı yapılmasının temel yararı nedir?",
+      "s": [
+        "Isınma ve soğutma için harcanan yakıtı azaltmak",
+        "Binaların elektrik tüketimini artırmak",
+        "Odaların güneş almasını engellemek",
+        "Su tüketimini çoğaltmak"
+      ],
+      "a": 0,
+      "e": "Isı yalıtımı ısı kaybını önleyerek kışın ısınma, yazın soğutma için harcanan enerjiyi ciddi ölçüde azaltır."
+    },
+    {
+      "o": "FB.7.7.2",
+      "d": 3,
+      "q": "Ekolojik ayak izini küçültmek isteyen bir öğrencinin yapabileceği en uygun davranış hangisidir?",
+      "s": [
+        "Kısa mesafelerde yürümek ve gereksiz elektrikli aletleri kapatmak",
+        "Her gün tek kullanımlık plastik şişe almak",
+        "Kıyafetleri yıkamadan çöpe atmak",
+        "Odadaki lambaları gece boyu açık bırakmak"
+      ],
+      "a": 0,
+      "e": "Yürümek, bisiklete binmek ve enerji tasarrufu yapmak karbon salımını ve ekolojik ayak izini azaltır."
+    },
+    {
+      "o": "FB.7.7.2",
+      "d": 4,
+      "q": "Sürdürülebilir kalkınma anlayışının temel hedefi nedir?",
+      "s": [
+        "Bugünün ihtiyaçlarını gelecek nesillerin kaynaklarını tüketmeden karşılamak",
+        "Tüm doğal kaynakları en kısa sürede tüketmek",
+        "Sanayi üretimini tamamen durdurmak",
+        "Yalnızca fosil yakıt kullanımını artırmak"
+      ],
+      "a": 0,
+      "e": "Sürdürülebilir kalkınma, doğal dengeleri koruyarak gelecek kuşakların da ihtiyaçlarını karşılayabilmesini amaçlar."
+    }
   ]
 }

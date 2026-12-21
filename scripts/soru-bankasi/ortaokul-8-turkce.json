@@ -259,6 +259,149 @@
       ],
       "a": 0,
       "e": "Dondurma, dolma, sarma, çakmak gibi sözcükler bir varlığın kalıcı adı olmuştur."
+    },
+    {
+      "o": "T.D.8.1",
+      "d": 2,
+      "q": "\"Gülerek sınıfa girdi.\" cümlesindeki fiilimsinin türü hangisidir?",
+      "s": [
+        "Zarf-fiil",
+        "Sıfat-fiil",
+        "İsim-fiil",
+        "Çekimli fiil"
+      ],
+      "a": 0,
+      "e": "\"Gül-erek\" sözcüğü \"-erek\" zarf-fiil ekini alarak eylemin nasıl yapıldığını belirtmiştir."
+    },
+    {
+      "o": "T.D.8.2",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde sıfat-fiil adlaşmıştır?",
+      "s": [
+        "Tanıdıkları düğüne davet ettik.",
+        "Koşan çocuk birden durdu.",
+        "Kırık vazoyu çöpe attı.",
+        "Okuduğu kitabı arkadaşına verdi."
+      ],
+      "a": 0,
+      "e": "\"Tanıdıkları\" sözcüğü önündeki isim (kişileri) düştüğü için adlaşmış sıfat-fiil olmuştur."
+    },
+    {
+      "o": "T.D.8.4",
+      "d": 3,
+      "q": "\"Dolma\" sözcüğü aşağıdaki cümlelerin hangisinde kalıcı isim olarak kullanılmıştır?",
+      "s": [
+        "Annem akşam için biber dolması yaptı.",
+        "Havuzun dolması iki saat sürdü.",
+        "Salonun hızla dolması bizi sevindirdi.",
+        "Sepetin meyveyle dolması uzun sürmedi."
+      ],
+      "a": 0,
+      "e": "Biber dolması bir yemeğin adı olduğu için fiilimsi özelliğini yitirip kalıcı isim olmuştur."
+    },
+    {
+      "o": "T.D.8.1",
+      "d": 3,
+      "q": "\"Yağmur dinince dışarı çıkıp yürüyüş yaptık.\" cümlesinde kaç tane fiilimsi vardır?",
+      "s": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "a": 0,
+      "e": "\"Dinince\" (zarf-fiil), \"çıkıp\" (zarf-fiil) ve \"yürüyüş\" (isim-fiil) olmak üzere 3 fiilimsi vardır."
+    },
+    {
+      "o": "T.O.8.4",
+      "d": 2,
+      "q": "\"Sınav sonuçları açıklanınca etekleri zil çaldı.\" cümlesindeki deyimin anlamı nedir?",
+      "s": [
+        "Çok sevinmek",
+        "Çok korkmak",
+        "Öfkelenmek",
+        "Şaşırmak"
+      ],
+      "a": 0,
+      "e": "\"Etekleri zil çalmak\" deyimi aşırı derecede sevinmek ve coşkulanmak anlamında kullanılır."
+    },
+    {
+      "o": "T.O.8.4",
+      "d": 2,
+      "q": "\"Bu işte parmağı olduğunu herkes biliyor.\" cümlesinde \"parmağı olmak\" deyimi hangi anlamdadır?",
+      "s": [
+        "Bir olayda gizlice etkisi veya katkısı bulunmak",
+        "Elini yaralamak",
+        "Bir şeyi işaret etmek",
+        "İşi tek başına bitirmek"
+      ],
+      "a": 0,
+      "e": "\"Parmağı olmak\" bir olayın gerçekleşmesinde dolaylı veya gizli rolü bulunmak demektir."
+    },
+    {
+      "o": "T.O.8.5",
+      "d": 2,
+      "q": "\"Kitap okumak, insanın kelime dağarcığını geliştirir ve farklı bakış açıları kazanmasını sağlar.\" cümlesinin ana düşüncesi nedir?",
+      "s": [
+        "Okumanın zihinsel ve dilsel katkıları vardır",
+        "Kitaplar yalnızca bilgi verir",
+        "Herkes aynı kitabı okumalıdır",
+        "Kelime dağarcığı sadece konuşarak gelişir"
+      ],
+      "a": 0,
+      "e": "Cümle, kitap okumanın hem dil becerisini hem de düşünme ufkunu genişlettiğini vurgulamaktadır."
+    },
+    {
+      "o": "T.O.8.20",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde koşul-sonuç ilişkisi vardır?",
+      "s": [
+        "Düzenli çalışırsan hedeflediğin okulu kazanırsın.",
+        "Hava soğuduğu için kalın montunu giydi.",
+        "Erken kalkmak üzere alarm kurdu.",
+        "Kitabı bitirip kütüphaneye iade etti."
+      ],
+      "a": 0,
+      "e": "\"Çalışırsan\" eylemi hedefe ulaşmanın şartını (koşulunu) belirttiği için koşul-sonuç cümlesidir."
+    },
+    {
+      "o": "T.O.8.20",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde amaç-sonuç ilişkisi vardır?",
+      "s": [
+        "İngilizcesini geliştirmek için kursa yazıldı.",
+        "Yorgun olduğundan erkenden uyudu.",
+        "Yağmur yağınca maç ertelendi.",
+        "Yemek tuzlu olduğu için kimse yemedi."
+      ],
+      "a": 0,
+      "e": "Kursa yazılmanın hedefi \"İngilizcesini geliştirmek\" olduğundan amaç-sonuç ilişkisi kurulmuştur."
+    },
+    {
+      "o": "T.Y.8.21",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisinde \"ki\" bağlacının yazımı DOĞRUDUR?",
+      "s": [
+        "Öyle hızlı koştu ki kimse yetişemedi.",
+        "Evde ki hesap çarşıya uymadı.",
+        "Sokakta ki kedilere mama verdik.",
+        "Baktımki herkes çoktan gitmiş."
+      ],
+      "a": 0,
+      "e": "Bağlaç olan \"ki\" ayrı yazılır (\"koştu ki\"); sıfat yapan \"-ki\" bitişik (\"evdeki\", \"sokaktaki\"), bağlaç \"baktım ki\" ayrı yazılmalıdır."
+    },
+    {
+      "o": "T.Y.8.21",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde noktalı virgül (;) doğru kullanılmıştır?",
+      "s": [
+        "Pazardan elma, armut; manavdan domates, biber aldım.",
+        "Sabah; erkenden okula gittim.",
+        "Kitabımı okudum; ve uyudum.",
+        "Öğretmen; öğrencilere soru sordu."
+      ],
+      "a": 0,
+      "e": "Cümle içinde virgüllerle ayrılmış tür veya takımları birbirinden ayırmak için noktalı virgül kullanılır."
     }
   ],
   "ortaokul-8-turkce-t2": [
@@ -521,6 +664,149 @@
       ],
       "a": 0,
       "e": "Tek yüklem + fiilimsi yapısı girişik birleşik cümledir."
+    },
+    {
+      "o": "T.D.8.1",
+      "d": 2,
+      "q": "\"Kardeşim dün akşam ödevlerini bitirdi.\" cümlesinde \"dün akşam\" hangi ögedir?",
+      "s": [
+        "Zarf tamlayıcısı",
+        "Yer tamlayıcısı",
+        "Belirtili nesne",
+        "Özne"
+      ],
+      "a": 0,
+      "e": "Yükleme sorulan \"Ne zaman?\" sorusunun cevabı olan \"dün akşam\" zarf tamlayıcısıdır."
+    },
+    {
+      "o": "T.D.8.3",
+      "d": 3,
+      "q": "\"Bu güzel şarkıyı okul korosu seslendirdi.\" cümlesinde \"bu güzel şarkıyı\" hangi ögedir?",
+      "s": [
+        "Belirtili nesne",
+        "Belirtisiz nesne",
+        "Özne",
+        "Yer tamlayıcısı"
+      ],
+      "a": 0,
+      "e": "Yükleme sorulan \"Neyi?\" sorusuna cevap veren ve -ı belirtme eki alan öge belirtili nesnedir."
+    },
+    {
+      "o": "T.D.8.8",
+      "d": 3,
+      "q": "\"Yarın sabah tüm ekip Ankara'ya gidecek.\" cümlesinde vurgu hangi öge üzerindedir?",
+      "s": [
+        "Yer tamlayıcısı",
+        "Zarf tamlayıcısı",
+        "Özne",
+        "Yüklem"
+      ],
+      "a": 0,
+      "e": "Fiil cümlelerinde vurgu yüklemden hemen önceki ögededir; \"Ankara'ya\" yer tamlayıcısıdır."
+    },
+    {
+      "o": "T.D.8.1",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerden hangisi yükleminin türüne göre isim cümlesidir?",
+      "s": [
+        "Bugün hava oldukça serindi.",
+        "Çocuklar parkta top oynadı.",
+        "Rüzgâr yaprakları savurdu.",
+        "Yolcular treni bekliyordu."
+      ],
+      "a": 0,
+      "e": "\"Serindi\" sözcüğü ek fiil almış bir isim soylu yüklem olduğundan isim cümlesidir."
+    },
+    {
+      "o": "T.D.8.3",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerden hangisi anlamca olumlu, biçimce olumsuz bir cümledir?",
+      "s": [
+        "Sizi anlamıyor değilim.",
+        "Bugün okula gitmedi.",
+        "Ne aradı ne sordu.",
+        "Hava bugün çok güzel."
+      ],
+      "a": 0,
+      "e": "\"Anlamıyor değilim\" ifadesinde iki olumsuzluk (\"-mıyor\" ve \"değil\") vardır ancak anlam \"anlıyorum\" yani olumludur."
+    },
+    {
+      "o": "T.O.8.21",
+      "d": 2,
+      "q": "\"İnce\" sözcüğü aşağıdaki cümlelerin hangisinde mecaz anlamda kullanılmıştır?",
+      "s": [
+        "Çok ince düşünceli bir arkadaştı.",
+        "İnce bir ip bulup paketi bağladı.",
+        "Üzerine ince bir ceket aldı.",
+        "İnce dilimlenmiş ekmekleri dizdi."
+      ],
+      "a": 0,
+      "e": "\"İnce düşünceli\" ifadesinde \"ince\" sözcüğü kibar, nazik ve duyarlı anlamıyla mecazdır."
+    },
+    {
+      "o": "T.O.8.21",
+      "d": 3,
+      "q": "\"Çekmek\" sözcüğü hangisinde \"katlanmak, dayanmak\" anlamında kullanılmıştır?",
+      "s": [
+        "Yıllarca gurbet hasreti çekti.",
+        "Sandalyeyi masaya doğru çekti.",
+        "Bankadan bir miktar para çekti.",
+        "Fotoğrafçı hepimizin resmini çekti."
+      ],
+      "a": 0,
+      "e": "\"Hasret çekmek\" deyiminde çekmek sözcüğü sıkıntıya katlanmak ve yaşamak anlamındadır."
+    },
+    {
+      "o": "T.O.8.7",
+      "d": 2,
+      "q": "\"Geleneklerimiz, geçmişten bugüne kurduğumuz en sağlam köprüdür.\" cümlesinden hangi çıkarım yapılabilir?",
+      "s": [
+        "Gelenekler kuşaklar arasında kültürel bağ kurar",
+        "Gelenekler zamanla tamamen unutulur",
+        "Sadece eski köprüler değerlidir",
+        "Geçmişle bugün arasında bağ yoktur"
+      ],
+      "a": 0,
+      "e": "Köprü benzetmesiyle geleneklerin geçmişi bugüne taşıyan kültürel bir bağ olduğu anlatılmıştır."
+    },
+    {
+      "o": "T.O.8.8",
+      "d": 3,
+      "q": "\"Bir toplumun türküleri, o toplumun sevincini ve kederini saklayan canlı bir hafızadır.\" Bu cümlede asıl vurgulanan nedir?",
+      "s": [
+        "Türkülerin toplumun ortak duygularını yaşattığı",
+        "Türkülerin yalnızca düğünlerde söylendiği",
+        "Müziğin sadece eğlence aracı olduğu",
+        "Hafızanın yalnızca yazılı eserlerle korunduğu"
+      ],
+      "a": 0,
+      "e": "Türkülerin toplumsal acı ve sevinçleri nesilden nesile aktaran kültürel bir bellek olduğu vurgulanmıştır."
+    },
+    {
+      "o": "T.Y.8.21",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisinde kısaltmanın yazımı YANLIŞTIR?",
+      "s": [
+        "THY'na yeni uçaklar alındı.",
+        "TDK'nin sözlüğünden baktım.",
+        "TBMM'de yeni yasa görüşüldü.",
+        "TÜBİTAK'ın yarışmasına katıldı."
+      ],
+      "a": 0,
+      "e": "Büyük harfli kısaltmalara gelen ekler son harfin okunuşuna göre gelir: \"THY'ye\" olmalıdır."
+    },
+    {
+      "o": "T.O.8.15",
+      "d": 2,
+      "q": "Bir metinde en sık tekrarlanan ve metnin odak noktasını yansıtan kavramlara ne ad verilir?",
+      "s": [
+        "Anahtar kelimeler",
+        "Bağlaçlar",
+        "Ünlemler",
+        "Zamirler"
+      ],
+      "a": 0,
+      "e": "Anahtar kelimeler, metnin konusunu ve ana düşüncesini özetleyen temel kavramlardır."
     }
   ],
   "ortaokul-8-turkce-t3": [
@@ -783,6 +1069,149 @@
       ],
       "a": 0,
       "e": "Edilgen cümlede işten etkilenen \"Mektup\" sözde öznedir."
+    },
+    {
+      "o": "T.D.8.1",
+      "d": 2,
+      "q": "\"Sokaklar sabaha kadar yıkandı.\" cümlesinin yüklemi öznesine göre hangi çatıdadır?",
+      "s": [
+        "Edilgen",
+        "Etken",
+        "Geçişli",
+        "İsim cümlesi"
+      ],
+      "a": 0,
+      "e": "Yıkama işini yapan belli değildir, \"-n\" edilgenlik eki vardır ve \"sokaklar\" sözde öznedir."
+    },
+    {
+      "o": "T.D.8.6",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisi nesnesine göre GEÇİŞSİZDİR?",
+      "s": [
+        "Bütün gece mışıl mışıl uyudu.",
+        "Kardeşine yeni bir kalem aldı.",
+        "Masadaki bardakları topladı.",
+        "Mektubu dikkatlice okudu."
+      ],
+      "a": 0,
+      "e": "\"Onu uyudu\" denemediği için nesne alamayan \"uyudu\" fiili geçişsizdir."
+    },
+    {
+      "o": "T.D.8.17",
+      "d": 3,
+      "q": "\"Dün akşamki maç çok heyecanlıydı.\" cümlesinde neden çatı özelliği aranmaz?",
+      "s": [
+        "Yüklemi isim soylu olduğu için",
+        "Devrik cümle olduğu için",
+        "Özne gizli olduğu için",
+        "Soru anlamı taşıdığı için"
+      ],
+      "a": 0,
+      "e": "Fiilde çatı özelliği yalnızca yüklemi çekimli fiil olan cümlelerde aranır; \"heyecanlıydı\" isimdir."
+    },
+    {
+      "o": "T.D.8.6",
+      "d": 3,
+      "q": "\"Öğrenciler bahçeye fidan dikti.\" cümlesi özne ve nesnesine göre nasıl sınıflandırılır?",
+      "s": [
+        "Etken - Geçişli",
+        "Edilgen - Geçişsiz",
+        "Etken - Geçişsiz",
+        "Edilgen - Geçişli"
+      ],
+      "a": 0,
+      "e": "İşi yapan belli (\"öğrenciler\") olduğu için etken, nesne (\"fidan\") aldığı için geçişlidir."
+    },
+    {
+      "o": "T.O.8.18",
+      "d": 2,
+      "q": "\"Karadeniz Bölgesi, İç Anadolu'ya göre yıl boyunca çok daha fazla yağış alır.\" cümlesinde hangi düşünceyi geliştirme yolu vardır?",
+      "s": [
+        "Karşılaştırma",
+        "Tanımlama",
+        "Tanık gösterme",
+        "Sayısal verilerden yararlanma"
+      ],
+      "a": 0,
+      "e": "İki bölgenin yağış miktarı \"göre\" ve \"daha fazla\" ifadeleriyle kıyaslandığı için karşılaştırma vardır."
+    },
+    {
+      "o": "T.O.8.18",
+      "d": 3,
+      "q": "\"Türkiye'de en çok orman varlığına sahip iller arasında Antalya, Kastamonu ve Muğla yer alır.\" cümlesinde hangi yol kullanılmıştır?",
+      "s": [
+        "Örneklendirme",
+        "Tanık gösterme",
+        "Benzetme",
+        "Tanımlama"
+      ],
+      "a": 0,
+      "e": "Orman varlığı fazla olan illere somut isimler verilerek düşünce örneklendirilmiştir."
+    },
+    {
+      "o": "T.O.8.17",
+      "d": 2,
+      "q": "Şiirde dize sonlarındaki yazılışları aynı fakat anlam ve görevleri farklı ses benzerliğine ne ad verilir?",
+      "s": [
+        "Kafiye (uyak)",
+        "Redif",
+        "Ölçü",
+        "Dörtlük"
+      ],
+      "a": 0,
+      "e": "Görevleri aynı ekler redif, görevleri farklı ses benzerlikleri ise kafiye (uyak) olarak adlandırılır."
+    },
+    {
+      "o": "T.O.8.12",
+      "d": 2,
+      "q": "\"Su israfını önlemek, gelecek nesillere yaşanabilir bir dünya bırakmanın ilk adımıdır.\" cümlesinden hangisi çıkarılabilir?",
+      "s": [
+        "Tasarruf, gelecek kuşakların yaşam kalitesini korur",
+        "Su kaynakları sınırsızdır",
+        "İsraf yalnızca sanayide olur",
+        "Gelecek nesiller suya ihtiyaç duymaz"
+      ],
+      "a": 0,
+      "e": "Cümle, bugün yapılan su tasarrufunun yarının dünyasını güvence altına aldığını belirtmektedir."
+    },
+    {
+      "o": "T.O.8.16",
+      "d": 2,
+      "q": "Bir paragrafta yazarın öne sürdüğü düşünceyi örneklerle ve açıklamalarla desteklediği bölüm hangisidir?",
+      "s": [
+        "Gelişme bölümü",
+        "Giriş bölümü",
+        "Sonuç bölümü",
+        "Başlık"
+      ],
+      "a": 0,
+      "e": "Gelişme bölümünde girişte tanıtılan konu ayrıntılandırılır, örneklenir ve kanıtlanır."
+    },
+    {
+      "o": "T.O.8.4",
+      "d": 2,
+      "q": "\"Bu ormandaki flora, yüzlerce endemik bitki türünü içeriyor.\" cümlesinde \"flora\" ne anlama gelir?",
+      "s": [
+        "Bir bölgedeki bitki örtüsü",
+        "Bir bölgedeki hayvan topluluğu",
+        "Toprak tabakası",
+        "Yer altı suları"
+      ],
+      "a": 0,
+      "e": "Flora bir bölgede yetişen bitkilerin tamamını, fauna ise hayvan varlığını ifade eder."
+    },
+    {
+      "o": "T.Y.8.21",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde sayıların yazımı YANLIŞTIR?",
+      "s": [
+        "Sınavda 2'şer kişilik sıralarda oturduk.",
+        "Yarışmada 3'üncü oldu.",
+        "Saat 14.30'da tören başlayacak.",
+        "Kitabın on beşinci sayfasını açtı."
+      ],
+      "a": 0,
+      "e": "Üleştirme sayıları rakamla değil yazıyla yazılır: \"ikişer\" şeklinde olmalıdır."
     }
   ],
   "ortaokul-8-turkce-t4": [
@@ -1045,6 +1474,149 @@
       ],
       "a": 0,
       "e": "Ankara'ya, Atatürk'ün gibi kullanımlarda kesme işareti konur."
+    },
+    {
+      "o": "T.O.8.19",
+      "d": 2,
+      "q": "\"Bir of çeksem karşıki dağlar yıkılır.\" dizesinde hangi söz sanatı vardır?",
+      "s": [
+        "Abartma (mübalağa)",
+        "Konuşturma",
+        "Benzetme",
+        "Tezat"
+      ],
+      "a": 0,
+      "e": "Bir ah çekmekle dağların yıkılması olayın gerçek sınırların çok ötesinde büyütülmesi yani abartmadır."
+    },
+    {
+      "o": "T.O.8.19",
+      "d": 2,
+      "q": "\"Ağlarım hatıra geldikçe gülüştüklerimiz.\" dizesinde hangi söz sanatı öne çıkar?",
+      "s": [
+        "Tezat (karşıtlık)",
+        "Konuşturma",
+        "Kişileştirme",
+        "Benzetme"
+      ],
+      "a": 0,
+      "e": "\"Ağlamak\" ve \"gülüşmek\" gibi birbirine zıt iki durum bir arada kullanılarak tezat sanatı yapılmıştır."
+    },
+    {
+      "o": "T.O.8.19",
+      "d": 3,
+      "q": "\"Yalnızlık, akşam rüzgârıyla fısıldaşıyordu.\" cümlesinde hangi söz sanatı kullanılmıştır?",
+      "s": [
+        "Kişileştirme (teşhis)",
+        "Abartma",
+        "Tezat",
+        "Kinaye"
+      ],
+      "a": 0,
+      "e": "İnsana özgü \"fısıldaşma\" özelliği rüzgâra ve yalnızlığa aktarılarak kişileştirme yapılmıştır."
+    },
+    {
+      "o": "T.O.8.13",
+      "d": 2,
+      "q": "Bir hikâyede olayları yaşayan kişi değil de dışarıdan her şeyi gözlemleyen ve bilen anlatıcı hangisidir?",
+      "s": [
+        "Üçüncü kişi anlatıcı",
+        "Birinci kişi anlatıcı",
+        "İkinci kişi anlatıcı",
+        "Kahraman anlatıcı"
+      ],
+      "a": 0,
+      "e": "Olayları \"yaptı, gitti, düşündü\" biçiminde aktaran anlatıcı üçüncü kişi anlatıcıdır."
+    },
+    {
+      "o": "T.O.8.13",
+      "d": 2,
+      "q": "Türk edebiyatında İslamiyet öncesi sözlü dönem destanlarından biri hangisidir?",
+      "s": [
+        "Alper Tunga Destanı",
+        "İlyada Destanı",
+        "Gılgamış Destanı",
+        "Kalevala Destanı"
+      ],
+      "a": 0,
+      "e": "Alper Tunga Destanı, Saka Türklerine ait İslamiyet öncesi önemli bir Türk destanıdır."
+    },
+    {
+      "o": "T.D.8.1",
+      "d": 3,
+      "q": "\"Hava karardı, sokak lambaları yandı.\" cümlesi yapısına göre nasıl bir cümledir?",
+      "s": [
+        "Sıralı cümle",
+        "Basit cümle",
+        "Fiilimsi bulunan cümle",
+        "Bağlı cümle"
+      ],
+      "a": 0,
+      "e": "İki ayrı yüklemi (\"karardı\" ve \"yandı\") virgülle birbirine bağlandığı için sıralı cümledir."
+    },
+    {
+      "o": "T.D.8.2",
+      "d": 3,
+      "q": "\"Çalışkan öğrenciler her zaman başarılı olur.\" cümlesi yapısına göre hangisidir?",
+      "s": [
+        "Tek yüklemli (basit) cümle",
+        "Fiilimsi bulunan (birleşik) cümle",
+        "Sıralı cümle",
+        "Bağlı cümle"
+      ],
+      "a": 0,
+      "e": "Cümlede tek bir yüklem vardır ve içinde fiilimsi bulunmadığından basit cümledir."
+    },
+    {
+      "o": "T.D.8.13",
+      "d": 2,
+      "q": "Ünlü bir kişinin kendi yaşam öyküsünü kendi kaleminden anlattığı yazı türü hangisidir?",
+      "s": [
+        "Otobiyografi",
+        "Biyografi",
+        "Fıkra",
+        "Deneme"
+      ],
+      "a": 0,
+      "e": "Kişinin kendi hayatını yazmasına otobiyografi, başkasının hayatını yazmasına biyografi denir."
+    },
+    {
+      "o": "T.O.8.23",
+      "d": 3,
+      "q": "Bir metni özetlerken aşağıdakilerden hangisi YAPILMAMALIDIR?",
+      "s": [
+        "Metinde olmayan yeni olaylar eklemek",
+        "Ana düşünceyi korumak",
+        "Gereksiz ayrıntıları çıkarmak",
+        "Kendi cümleleriyle kısa aktarmak"
+      ],
+      "a": 0,
+      "e": "Özet, metnin aslına sadık kalınarak gereksiz detayların ayıklanmasıdır; yeni bilgi eklenmez."
+    },
+    {
+      "o": "T.Y.8.21",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımı DOĞRUDUR?",
+      "s": [
+        "Yarın Van Gölü'nü gezmeye gideceğiz.",
+        "Yaz tatilinde ağrı dağına tırmandılar.",
+        "Türkiye'nin Güneyi yazın çok sıcak olur.",
+        "Türkçe dersinde ingilizce kelimeler konuştuk."
+      ],
+      "a": 0,
+      "e": "Özel ada dâhil göl, dağ adları büyük harfle başlar (\"Van Gölü'nü\"); dil adları da büyük yazılır."
+    },
+    {
+      "o": "T.D.8.2",
+      "d": 2,
+      "q": "Cümlede tamamlanmamış ifadelerin sonuna hangi noktalama işareti konur?",
+      "s": [
+        "Üç nokta (...)",
+        "Nokta (.)",
+        "Noktalı virgül (;)",
+        "İki nokta (:)"
+      ],
+      "a": 0,
+      "e": "Anlamca tamamlanmamış (eksiltili) cümlelerin sonuna üç nokta konur."
     }
   ],
   "ortaokul-8-turkce-t5": [
@@ -1307,6 +1879,149 @@
       ],
       "a": 0,
       "e": "Doğrudan anlatım cümleleri tırnak içinde gösterilir."
+    },
+    {
+      "o": "DYS.KY.8.4",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerden hangisi kanıtlanabilirlik açısından NESNELDİR?",
+      "s": [
+        "Yazarın son romanı üç yüz yirmi sayfadan oluşuyor.",
+        "Bu film yılın en etkileyici yapımıydı.",
+        "Sergideki tablolar büyüleyici bir atmosfere sahipti.",
+        "Şairin son şiirleri eskisi kadar samimi değil."
+      ],
+      "a": 0,
+      "e": "Romanın sayfa sayısı herkesçe ölçülüp doğrulanabilen nesnel bir bilgidir."
+    },
+    {
+      "o": "DYS.KY.8.4",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerden hangisi kişisel görüş (öznellik) içerir?",
+      "s": [
+        "Türk müziğinin en huzur verici çalgısı neydir.",
+        "Ney, kamıştan yapılan üflemeli bir çalgıdır.",
+        "Konser saat 20.00'de kültür merkezinde başladı.",
+        "Sergide kırk beş sanatçının eseri yer aldı."
+      ],
+      "a": 0,
+      "e": "\"En huzur verici\" ifadesi kişiden kişiye değişen öznel bir değerlendirmedir."
+    },
+    {
+      "o": "T.O.8.4",
+      "d": 2,
+      "q": "\"Yönetmen, son filminde ince eleyip sık dokumuş.\" cümlesindeki deyimin anlamı nedir?",
+      "s": [
+        "Her ayrıntıyı büyük bir titizlikle incelemek",
+        "İşi aceleye getirip hemen bitirmek",
+        "Kumaş dokumak",
+        "Başkalarının fikirlerini reddetmek"
+      ],
+      "a": 0,
+      "e": "\"İnce eleyip sık dokumak\" bir işi en küçük ayrıntısına kadar özenle ele almak demektir."
+    },
+    {
+      "o": "T.O.8.5",
+      "d": 2,
+      "q": "\"Karagöz ve Hacivat, deriden kesilen tasvirlerin perdeye yansıtılmasıyla oynanan geleneksel gölge oyunumuzdur.\" Metinde ne tanımlanmıştır?",
+      "s": [
+        "Gölge oyununun ne olduğu",
+        "Tiyatro binalarının tarihi",
+        "Modern sinema teknikleri",
+        "Kukla yapımının maliyeti"
+      ],
+      "a": 0,
+      "e": "Cümle, Karagöz ve Hacivat üzerinden geleneksel gölge oyununun tanımını yapmaktadır."
+    },
+    {
+      "o": "T.O.8.8",
+      "d": 3,
+      "q": "\"Sanatçı, yalnızca kendi çağını değil gelecek yüzyılları da aydınlatan bir fenerdir.\" sözüyle ne vurgulanmıştır?",
+      "s": [
+        "Sanat eserlerinin kalıcı ve yol gösterici olduğu",
+        "Sanatın sadece geçmişi anlattığı",
+        "Fenerlerin sanat eseri sayıldığı",
+        "Sanatçıların yalnız yaşadığı"
+      ],
+      "a": 0,
+      "e": "Gelecek yüzyılları aydınlatma ifadesi sanatın zamana direnen kalıcı ve rehber etkisini vurgular."
+    },
+    {
+      "o": "T.O.8.9",
+      "d": 3,
+      "q": "Bir metinde yazar duygularını samimi bir dille, kanıtlama kaygısı olmadan paylaşıyorsa bu metnin türü hangisidir?",
+      "s": [
+        "Deneme",
+        "Haber yazısı",
+        "Biyografi",
+        "Tutanak"
+      ],
+      "a": 0,
+      "e": "Deneme, yazarın herhangi bir konudaki kişisel düşüncelerini kanıtlama amacı gütmeden içtenlikle yazdığı türdür."
+    },
+    {
+      "o": "T.D.8.5",
+      "d": 2,
+      "q": "Aşağıdaki birleşik sözcüklerden hangisi YANLIŞ yazılmıştır?",
+      "s": [
+        "Herkez",
+        "Birçok",
+        "Hiçbir",
+        "Biraz"
+      ],
+      "a": 0,
+      "e": "Sözcüğün doğru yazımı \"herkes\"tir; \"herkez\" biçimi yazım yanlışıdır."
+    },
+    {
+      "o": "T.D.8.5",
+      "d": 3,
+      "q": "Aşağıdaki birleşik fiillerden hangisi ses olayı olduğu için bitişik yazılmıştır?",
+      "s": [
+        "Hissetmek",
+        "Fark etmek",
+        "Terk etmek",
+        "Yardım etmek"
+      ],
+      "a": 0,
+      "e": "\"His + etmek\" birleşirken ünsüz türemesi (\"s\" türemesi) gerçekleştiği için \"hissetmek\" bitişik yazılır."
+    },
+    {
+      "o": "T.D.8.4",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisinde \"mi\" soru ekinin yazımı YANLIŞTIR?",
+      "s": [
+        "Ödevini zamanında bitirdinmi?",
+        "Bu kitabı daha önce okudun mu?",
+        "Güzel mi güzel bir bahçesi vardı.",
+        "Yarın bizimle sinemaya geliyor musun?"
+      ],
+      "a": 0,
+      "e": "Soru eki \"mi/mı/mu/mü\" kendisinden önceki sözcükten daima ayrı yazılır: \"bitirdin mi?\""
+    },
+    {
+      "o": "T.D.8.6",
+      "d": 2,
+      "q": "Cümle içinde ara sözleri veya ara cümleleri ayırmak için virgül dışında hangi işaret kullanılır?",
+      "s": [
+        "Kısa çizgi (-)",
+        "Soru işareti (?)",
+        "Ünlem (!)",
+        "Kesme işareti (')"
+      ],
+      "a": 0,
+      "e": "Ara söz ve ara cümlelerin başına ve sonuna ya iki virgül ya da iki kısa çizgi konur."
+    },
+    {
+      "o": "T.O.8.2",
+      "d": 3,
+      "q": "\"Başarı, planlı çalışmanın doğal sonucudur.\" cümlesinin öznesi hangisidir?",
+      "s": [
+        "Başarı",
+        "Planlı çalışmanın",
+        "Doğal sonucudur",
+        "Planlı"
+      ],
+      "a": 0,
+      "e": "Yüklem \"planlı çalışmanın doğal sonucudur\" isim tamlamasıdır; \"Ne?\" sorusunun cevabı olan \"Başarı\" öznedir."
     }
   ],
   "ortaokul-8-turkce-t6": [
@@ -1569,6 +2284,136 @@
       ],
       "a": 0,
       "e": "İki yüklem \"ve\" bağlacıyla bağlandığı için bağlı cümledir."
+    },
+    {
+      "o": "T.D.8.16",
+      "d": 3,
+      "q": "\"Gereksiz yere boşuna zaman kaybetmeyelim.\" cümlesindeki anlatım bozukluğunun nedeni nedir?",
+      "s": [
+        "Gereksiz sözcük kullanımı",
+        "Özne-yüklem uyumsuzluğu",
+        "Çatı uyuşmazlığı",
+        "Tamlama yanlışı"
+      ],
+      "a": 0,
+      "e": "\"Gereksiz yere\" ve \"boşuna\" aynı anlamı taşıdığı için biri cümleden çıkarılmalıdır."
+    },
+    {
+      "o": "T.D.8.16",
+      "d": 3,
+      "q": "\"Eminim ki bu akşam kesinlikle kar yağabilir.\" cümlesindeki anlatım bozukluğunun nedeni nedir?",
+      "s": [
+        "Anlamca çelişen sözcüklerin birlikte kullanımı",
+        "Nesne eksikliği",
+        "Ek fiil eksikliği",
+        "Sözcüğün yanlış yerde kullanımı"
+      ],
+      "a": 0,
+      "e": "\"Eminim ki / kesinlikle\" kesinlik bildirirken \"yağabilir\" olasılık bildirir; ikisi bir arada çelişki yaratır."
+    },
+    {
+      "o": "T.D.8.16",
+      "d": 3,
+      "q": "\"Çok suda durduğu için üşüttü.\" cümlesindeki anlatım bozukluğu nasıl giderilir?",
+      "s": [
+        "\"Suda çok durduğu için üşüttü.\" yapılarak",
+        "\"Çok\" kelimesini iki kez yazarak",
+        "\"İçin\" yerine \"fakat\" koyarak",
+        "Yüklemi çoğul yaparak"
+      ],
+      "a": 0,
+      "e": "Sözcük yanlış yerde kullanılmıştır; kastedilen suyun çokluğu değil, suda uzun süre kalmaktır."
+    },
+    {
+      "o": "T.D.8.16",
+      "d": 4,
+      "q": "\"Sınıfın kapısını açıp içeri girildi.\" cümlesindeki anlatım bozukluğunun nedeni nedir?",
+      "s": [
+        "Çatı uyuşmazlığı",
+        "Gereksiz sözcük",
+        "Mantık hatası",
+        "Anlam belirsizliği"
+      ],
+      "a": 0,
+      "e": "\"Açıp\" etken, \"girildi\" edilgendir; ikisi de etken (\"açıp girdi\") veya edilgen (\"açılıp girildi\") olmalıdır."
+    },
+    {
+      "o": "T.O.8.26",
+      "d": 3,
+      "q": "\"Bu telefon çok pahalı olduğuna göre piyasadaki en kaliteli telefon budur.\" düşüncesindeki mantık hatası nedir?",
+      "s": [
+        "Fiyatın tek başına kalite kanıtı sayılması",
+        "Telefonun ekran boyutunun verilmemesi",
+        "Karşılaştırma yapılmaması",
+        "Öznel sıfat kullanılmaması"
+      ],
+      "a": 0,
+      "e": "Yüksek fiyat her zaman en yüksek kalite anlamına gelmez; bu yargı geçersiz bir genellemedir."
+    },
+    {
+      "o": "T.O.8.25",
+      "d": 2,
+      "q": "Bir bilimsel yazının güvenilirliğini kontrol ederken aşağıdakilerden hangisine bakılmalıdır?",
+      "s": [
+        "Yazarın uzmanlığına ve kaynakçasına",
+        "Sayfa rengine",
+        "Yazının sadece başlığının uzunluğuna",
+        "Sosyal medyadaki beğeni sayısına"
+      ],
+      "a": 0,
+      "e": "Bilimsel kaynaklarda yazarın alan uzmanlığı, yayınlandığı kurum ve kaynakça temel güvenilirlik ölçütüdür."
+    },
+    {
+      "o": "T.O.8.27",
+      "d": 2,
+      "q": "Bir tartışma ortamında karşı tarafın fikrine katılmayan bir öğrenci nasıl davranmalıdır?",
+      "s": [
+        "Saygılı bir dille kendi gerekçelerini sunmalıdır",
+        "Karşı tarafın sözünü sürekli kesmelidir",
+        "Kişisel eleştirilerde bulunmalıdır",
+        "Tartışmayı hemen terk etmelidir"
+      ],
+      "a": 0,
+      "e": "Sağlıklı iletişimde farklı görüşler nezaket kuralları içinde ve kanıtlara dayalı olarak ifade edilir."
+    },
+    {
+      "o": "T.D.8.15",
+      "d": 3,
+      "q": "Bir sütun grafiğinde 2022'de 40, 2023'te 60, 2024'te 50 kitap okunduğu gösteriliyor. Grafikle ilgili hangi yorum doğrudur?",
+      "s": [
+        "En fazla kitap 2023 yılında okunmuştur",
+        "Kitap sayısı her yıl düzenli artmıştır",
+        "2024'te 2022'den az kitap okunmuştur",
+        "Üç yılda toplam 120 kitap okunmuştur"
+      ],
+      "a": 0,
+      "e": "Değerler 40, 60 ve 50 olduğundan en yüksek sayı 2023 yılına aittir; toplam 150 kitaptır."
+    },
+    {
+      "o": "T.Y.8.21",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisinde kesme işareti DOĞRU kullanılmıştır?",
+      "s": [
+        "Atatürk'ün sözleri bize yol gösterir.",
+        "Türkçe'nin kurallarını iyi öğrendik.",
+        "Ankaralı'lar etkinliğe yoğun ilgi gösterdi.",
+        "Avrupalı'ların seyahat notları okundu."
+      ],
+      "a": 0,
+      "e": "Özel ada gelen çekim eki kesme ile ayrılır (\"Atatürk'ün\"); yapım eki (\"Türkçe\", \"Ankaralı\", \"Avrupalı\") geldikten sonra kesme konmaz."
+    },
+    {
+      "o": "T.O.8.28",
+      "d": 2,
+      "q": "Okuduğu bir metnin ana fikrini kendi cümleleriyle ifade edebilen öğrenci hangi beceriyi geliştirmiş olur?",
+      "s": [
+        "Okuduğunu anlama ve yorumlama",
+        "Hızlı ezberleme",
+        "Sadece sesli okuma",
+        "Kopyalayarak yazma"
+      ],
+      "a": 0,
+      "e": "Metni kendi sözcükleriyle özetleyip ana fikrini bulmak derinlemesine anlama ve yorumlama becerisidir."
     }
   ]
 }

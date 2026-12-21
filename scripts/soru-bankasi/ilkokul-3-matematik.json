@@ -1,74 +1,1574 @@
 {
   "ilkokul-3-matematik-t1": [
-    { "o": "MAT.3.1.1", "d": 2, "q": "Bir kütüphanede 100'lük 4 kutu, 10'luk 7 deste ve 5 tane tek kitap var. Kütüphanede toplam kaç kitap vardır?", "s": ["475", "457", "745", "4705"], "a": 0, "e": "4 yüzlük = 400, 7 onluk = 70, 5 birlik = 5. Hepsini toplarız: 400 + 70 + 5 = 475." },
-    { "o": "MAT.3.1.4", "d": 2, "q": "Ayşe 250'den başlayarak geriye doğru 25'er ritmik sayıyor: 250, 225, 200, ... Ayşe'nin söyleyeceği beşinci sayı kaçtır?", "s": ["175", "150", "125", "100"], "a": 1, "e": "Her adımda 25 azaltırız: 250, 225, 200, 175, 150. Beşinci sayı 150'dir." },
-    { "o": "MAT.3.1.5", "d": 1, "q": "Hangisi çift sayıdır?", "s": ["347", "519", "865", "732"], "a": 3, "e": "Birler basamağı 0, 2, 4, 6 veya 8 olan sayılar çifttir. 732'nin birler basamağı 2 olduğu için çift sayıdır." },
-    { "o": "MAT.3.1.6", "d": 3, "q": "Bir tek sayı ile bir çift sayı toplandığında sonuç her zaman nasıl bir sayıdır?", "s": ["Çift", "Tek", "Sıfır", "Bazen tek bazen çift"], "a": 1, "e": "Örneklere bakalım: 3 + 4 = 7, 5 + 2 = 7, 9 + 6 = 15. Tek ile çiftin toplamı her zaman tektir." },
-    { "o": "MAT.3.1.3", "d": 2, "q": "386 sayısının en yakın onluğu kaçtır?", "s": ["380", "400", "390", "300"], "a": 2, "e": "386 sayısı 380 ile 390 arasındadır. Birler basamağı 6, yani 5 ve 5'ten büyük olduğu için yukarı yuvarlarız: 390." },
-    { "o": "MAT.3.1.2", "d": 2, "q": "607 sayısında 0 rakamı hangi basamaktadır ve ne anlama gelir?", "s": ["Onlar basamağında, hiç onluk olmadığını gösterir.", "Yüzler basamağında, hiç yüzlük olmadığını gösterir.", "Birler basamağında, hiç birlik olmadığını gösterir.", "Sayıda 0 rakamı yoktur."], "a": 0, "e": "607 = 6 yüzlük + 0 onluk + 7 birlik. 0 onlar basamağındadır, onluk olmadığını gösterir." },
-    { "o": "MAT.3.1.3", "d": 3, "q": "742 sayısının en yakın yüzlüğü kaçtır?", "s": ["700", "800", "740", "750"], "a": 0, "e": "742, 700'e 42; 800'e 58 uzaklıktadır. 700'e daha yakın olduğu için en yakın yüzlük 700'dür." },
-    { "o": "MAT.3.1.5", "d": 2, "q": "Hangisi tek sayıdır?", "s": ["437", "250", "618", "994"], "a": 0, "e": "Birler basamağı 1, 3, 5, 7 veya 9 olan sayılar tektir. 437'nin birler basamağı 7'dir." },
-    { "o": "MAT.3.1.6", "d": 4, "q": "İki tek sayı toplandığında sonuç nasıl bir sayı olur?", "s": ["Her zaman çift", "Her zaman tek", "Bazen tek bazen çift", "Her zaman 10'dan büyük"], "a": 0, "e": "Örneğin 3 + 5 = 8, 7 + 9 = 16. İki tek sayının toplamı her zaman çifttir." },
-    { "o": "MAT.3.1.7", "d": 4, "q": "Örüntü: 4, 9, 14, 19, ... Bu örüntünün 7. terimi kaçtır?", "s": ["34", "29", "39", "24"], "a": 0, "e": "Her adımda 5 artıyor: 4, 9, 14, 19, 24, 29, 34. 7. terim 34'tür." }
+    {
+      "o": "MAT.3.1.1",
+      "d": 2,
+      "q": "Bir kütüphanede 100'lük 4 kutu, 10'luk 7 deste ve 5 tane tek kitap var. Kütüphanede toplam kaç kitap vardır?",
+      "s": [
+        "475",
+        "457",
+        "745",
+        "4705"
+      ],
+      "a": 0,
+      "e": "4 yüzlük = 400, 7 onluk = 70, 5 birlik = 5. Hepsini toplarız: 400 + 70 + 5 = 475."
+    },
+    {
+      "o": "MAT.3.1.4",
+      "d": 2,
+      "q": "Ayşe 250'den başlayarak geriye doğru 25'er ritmik sayıyor: 250, 225, 200, ... Ayşe'nin söyleyeceği beşinci sayı kaçtır?",
+      "s": [
+        "175",
+        "150",
+        "125",
+        "100"
+      ],
+      "a": 1,
+      "e": "Her adımda 25 azaltırız: 250, 225, 200, 175, 150. Beşinci sayı 150'dir."
+    },
+    {
+      "o": "MAT.3.1.5",
+      "d": 1,
+      "q": "Hangisi çift sayıdır?",
+      "s": [
+        "347",
+        "519",
+        "865",
+        "732"
+      ],
+      "a": 3,
+      "e": "Birler basamağı 0, 2, 4, 6 veya 8 olan sayılar çifttir. 732'nin birler basamağı 2 olduğu için çift sayıdır."
+    },
+    {
+      "o": "MAT.3.1.6",
+      "d": 3,
+      "q": "Bir tek sayı ile bir çift sayı toplandığında sonuç her zaman nasıl bir sayıdır?",
+      "s": [
+        "Çift",
+        "Tek",
+        "Sıfır",
+        "Bazen tek bazen çift"
+      ],
+      "a": 1,
+      "e": "Örneklere bakalım: 3 + 4 = 7, 5 + 2 = 7, 9 + 6 = 15. Tek ile çiftin toplamı her zaman tektir."
+    },
+    {
+      "o": "MAT.3.1.3",
+      "d": 2,
+      "q": "386 sayısının en yakın onluğu kaçtır?",
+      "s": [
+        "380",
+        "400",
+        "390",
+        "300"
+      ],
+      "a": 2,
+      "e": "386 sayısı 380 ile 390 arasındadır. Birler basamağı 6, yani 5 ve 5'ten büyük olduğu için yukarı yuvarlarız: 390."
+    },
+    {
+      "o": "MAT.3.1.2",
+      "d": 2,
+      "q": "607 sayısında 0 rakamı hangi basamaktadır ve ne anlama gelir?",
+      "s": [
+        "Onlar basamağında, hiç onluk olmadığını gösterir.",
+        "Yüzler basamağında, hiç yüzlük olmadığını gösterir.",
+        "Birler basamağında, hiç birlik olmadığını gösterir.",
+        "Sayıda 0 rakamı yoktur."
+      ],
+      "a": 0,
+      "e": "607 = 6 yüzlük + 0 onluk + 7 birlik. 0 onlar basamağındadır, onluk olmadığını gösterir."
+    },
+    {
+      "o": "MAT.3.1.3",
+      "d": 3,
+      "q": "742 sayısının en yakın yüzlüğü kaçtır?",
+      "s": [
+        "700",
+        "800",
+        "740",
+        "750"
+      ],
+      "a": 0,
+      "e": "742, 700'e 42; 800'e 58 uzaklıktadır. 700'e daha yakın olduğu için en yakın yüzlük 700'dür."
+    },
+    {
+      "o": "MAT.3.1.5",
+      "d": 2,
+      "q": "Hangisi tek sayıdır?",
+      "s": [
+        "437",
+        "250",
+        "618",
+        "994"
+      ],
+      "a": 0,
+      "e": "Birler basamağı 1, 3, 5, 7 veya 9 olan sayılar tektir. 437'nin birler basamağı 7'dir."
+    },
+    {
+      "o": "MAT.3.1.6",
+      "d": 4,
+      "q": "İki tek sayı toplandığında sonuç nasıl bir sayı olur?",
+      "s": [
+        "Her zaman çift",
+        "Her zaman tek",
+        "Bazen tek bazen çift",
+        "Her zaman 10'dan büyük"
+      ],
+      "a": 0,
+      "e": "Örneğin 3 + 5 = 8, 7 + 9 = 16. İki tek sayının toplamı her zaman çifttir."
+    },
+    {
+      "o": "MAT.3.1.7",
+      "d": 4,
+      "q": "Örüntü: 4, 9, 14, 19, ... Bu örüntünün 7. terimi kaçtır?",
+      "s": [
+        "34",
+        "29",
+        "39",
+        "24"
+      ],
+      "a": 0,
+      "e": "Her adımda 5 artıyor: 4, 9, 14, 19, 24, 29, 34. 7. terim 34'tür."
+    },
+    {
+      "o": "MAT.3.1.1",
+      "d": 1,
+      "q": "\"Üç yüz doksan dört\" sayısının rakamlarla yazılışı hangisidir?",
+      "s": [
+        "394",
+        "349",
+        "309",
+        "934"
+      ],
+      "a": 0,
+      "e": "3 yüzlük, 9 onluk ve 4 birlikten oluşan sayı 394 şeklinde yazılır."
+    },
+    {
+      "o": "MAT.3.1.2",
+      "d": 1,
+      "q": "548 sayısında 4 rakamının basamak değeri kaçtır?",
+      "s": [
+        "40",
+        "4",
+        "400",
+        "48"
+      ],
+      "a": 0,
+      "e": "4 rakamı onlar basamağında olduğu için basamak değeri 4 x 10 = 40'tır."
+    },
+    {
+      "o": "MAT.3.1.2",
+      "d": 2,
+      "q": "8 yüzlük, 0 onluk ve 6 birlikten oluşan sayı hangisidir?",
+      "s": [
+        "806",
+        "860",
+        "608",
+        "86"
+      ],
+      "a": 0,
+      "e": "Yüzler basamağı 8, onlar basamağı 0, birler basamağı 6 olan sayı 806'dır."
+    },
+    {
+      "o": "MAT.3.1.3",
+      "d": 2,
+      "q": "624 sayısının en yakın onluğa yuvarlanmış hâli kaçtır?",
+      "s": [
+        "620",
+        "630",
+        "600",
+        "625"
+      ],
+      "a": 0,
+      "e": "Birler basamağı 4 (5'ten küçük) olduğu için sayı kendi onluğuna yuvarlanır ve 620 olur."
+    },
+    {
+      "o": "MAT.3.1.3",
+      "d": 2,
+      "q": "478, 487, 408, 480 sayılarından en küçüğü hangisidir?",
+      "s": [
+        "408",
+        "478",
+        "480",
+        "487"
+      ],
+      "a": 0,
+      "e": "Yüzler basamağı aynı olan bu sayılardan onlar basamağı 0 olan 408 en küçüktür."
+    },
+    {
+      "o": "MAT.3.1.4",
+      "d": 2,
+      "q": "Altışar ileriye ritmik sayarken 36'dan sonra söylenen iki sayı hangileridir?",
+      "s": [
+        "42 ve 48",
+        "40 ve 46",
+        "42 ve 46",
+        "44 ve 50"
+      ],
+      "a": 0,
+      "e": "36 + 6 = 42 ve 42 + 6 = 48 olduğu için sıradaki iki sayı 42 ve 48'dir."
+    },
+    {
+      "o": "MAT.3.1.5",
+      "d": 1,
+      "q": "Aşağıdaki sayılardan hangisi çift sayıdır?",
+      "s": [
+        "416",
+        "325",
+        "709",
+        "841"
+      ],
+      "a": 0,
+      "e": "Birler basamağı 0, 2, 4, 6, 8 olan sayılar çift sayıdır; 416'nın birler basamağı 6'dır."
+    },
+    {
+      "o": "MAT.3.1.6",
+      "d": 3,
+      "q": "İki çift sayının toplamı her zaman nasıl bir sayı olur?",
+      "s": [
+        "Çift sayı",
+        "Tek sayı",
+        "Bazen tek bazen çift",
+        "Sıfır"
+      ],
+      "a": 0,
+      "e": "Örneğin 4 + 6 = 10 veya 12 + 8 = 20; iki çift sayının toplamı her zaman çift sayıdır."
+    },
+    {
+      "o": "MAT.3.1.7",
+      "d": 3,
+      "q": "60, 53, 46, 39, ... örüntüsünde sıradaki sayı kaçtır?",
+      "s": [
+        "32",
+        "31",
+        "33",
+        "30"
+      ],
+      "a": 0,
+      "e": "Örüntü her adımda 7 azalıyor; 39 - 7 = 32 olur."
+    },
+    {
+      "o": "MAT.3.1.8",
+      "d": 2,
+      "q": "Bir kavanozun yarısında 30 bilye vardır. Kavanoz tamamen doldurulursa içinde yaklaşık kaç bilye olur?",
+      "s": [
+        "60",
+        "30",
+        "90",
+        "45"
+      ],
+      "a": 0,
+      "e": "Yarısı 30 bilye alan kavanozun tamamı iki yarım kadar, yani yaklaşık 30 + 30 = 60 bilye alır."
+    }
   ],
   "ilkokul-3-matematik-t2": [
-    { "o": "MAT.3.1.9", "d": 2, "q": "Bir bütün çikolatanın yarısı kesir olarak nasıl gösterilir?", "s": ["1/4", "2/1", "1/2", "1/3"], "a": 2, "e": "Yarım, bir bütünün 2 eş parçasından biridir. Kesir olarak 1/2 diye gösterilir. 1/4 ise çeyrektir." },
-    { "o": "MAT.3.1.13", "d": 2, "q": "1 haftada kaç gün vardır ve 2 hafta kaç gün eder?", "s": ["7 gün, 14 gün", "5 gün, 10 gün", "7 gün, 21 gün", "10 gün, 20 gün"], "a": 0, "e": "1 hafta 7 gündür. 2 hafta 7 + 7 = 14 gün eder." },
-    { "o": "MAT.3.1.13", "d": 2, "q": "1 yıl kaç aydır?", "s": ["10", "12", "30", "52"], "a": 1, "e": "1 yıl 12 aydır. 1 yılda yaklaşık 52 hafta ve 365 gün vardır." },
-    { "o": "MAT.3.1.14", "d": 2, "q": "Hangisinin yapılması yaklaşık 1 dakika sürer?", "s": ["Dişlerini fırçalamak", "Okulda bir ders saati", "Bir gece uyumak", "Bir yaz tatili"], "a": 0, "e": "Diş fırçalamak birkaç dakika kadar sürer. Bir ders saati 40 dakika, bir gece uykusu yaklaşık 9-10 saat, yaz tatili ise yaklaşık 3 aydır." },
-    { "o": "MAT.3.1.15", "d": 2, "q": "2 metre kaç santimetredir?", "s": ["20 santimetre", "200 santimetre", "2000 santimetre", "12 santimetre"], "a": 1, "e": "1 metre 100 santimetredir. 2 metre = 100 + 100 = 200 santimetre." },
-    { "o": "MAT.3.1.10", "d": 2, "q": "Bir kek 5 eş parçaya bölünüyor. Bir parçası hangi kesirle gösterilir?", "s": ["1/5", "5/1", "1/4", "5/5"], "a": 0, "e": "Bütün 5 eş parçaya bölünür, 1 parça alınır. Pay 1, payda 5 olur: 1/5." },
-    { "o": "MAT.3.1.11", "d": 3, "q": "3/8 kesrinde payda neyi gösterir?", "s": ["Bütünün kaç eş parçaya bölündüğünü", "Kaç parçanın alındığını", "Parçaların rengini", "Bütünün kaç tane olduğunu"], "a": 0, "e": "Payda, bütünün kaç eş parçaya bölündüğünü gösterir. Pay ise alınan parça sayısıdır." },
-    { "o": "MAT.3.1.12", "d": 3, "q": "Analog saatte akrep 4'ü, yelkovan 6'yı gösteriyor. Saat kaçtır?", "s": ["4.30", "6.20", "4.06", "6.04"], "a": 0, "e": "Akrep saati, yelkovan dakikayı gösterir. Yelkovan 6'da ise 30 dakikadır: saat 4.30." },
-    { "o": "MAT.3.1.13", "d": 3, "q": "Bir film 90 dakika sürüyor. Bu süre kaç saat kaç dakikadır?", "s": ["1 saat 30 dakika", "1 saat 50 dakika", "9 saat", "2 saat 10 dakika"], "a": 0, "e": "1 saat 60 dakikadır. 90 - 60 = 30. Film 1 saat 30 dakika sürer." },
-    { "o": "MAT.3.1.15", "d": 4, "q": "Bir paket 2 kilogram 300 gramdır. Bu paket kaç gramdır?", "s": ["2300 gram", "230 gram", "2003 gram", "5 gram"], "a": 0, "e": "1 kilogram 1000 gramdır. 2 kg = 2000 g; 2000 + 300 = 2300 gram." }
+    {
+      "o": "MAT.3.1.9",
+      "d": 2,
+      "q": "Bir bütün çikolatanın yarısı kesir olarak nasıl gösterilir?",
+      "s": [
+        "1/4",
+        "2/1",
+        "1/2",
+        "1/3"
+      ],
+      "a": 2,
+      "e": "Yarım, bir bütünün 2 eş parçasından biridir. Kesir olarak 1/2 diye gösterilir. 1/4 ise çeyrektir."
+    },
+    {
+      "o": "MAT.3.1.13",
+      "d": 2,
+      "q": "1 haftada kaç gün vardır ve 2 hafta kaç gün eder?",
+      "s": [
+        "7 gün, 14 gün",
+        "5 gün, 10 gün",
+        "7 gün, 21 gün",
+        "10 gün, 20 gün"
+      ],
+      "a": 0,
+      "e": "1 hafta 7 gündür. 2 hafta 7 + 7 = 14 gün eder."
+    },
+    {
+      "o": "MAT.3.1.13",
+      "d": 2,
+      "q": "1 yıl kaç aydır?",
+      "s": [
+        "10",
+        "12",
+        "30",
+        "52"
+      ],
+      "a": 1,
+      "e": "1 yıl 12 aydır. 1 yılda yaklaşık 52 hafta ve 365 gün vardır."
+    },
+    {
+      "o": "MAT.3.1.14",
+      "d": 2,
+      "q": "Hangisinin yapılması yaklaşık 1 dakika sürer?",
+      "s": [
+        "Dişlerini fırçalamak",
+        "Okulda bir ders saati",
+        "Bir gece uyumak",
+        "Bir yaz tatili"
+      ],
+      "a": 0,
+      "e": "Diş fırçalamak birkaç dakika kadar sürer. Bir ders saati 40 dakika, bir gece uykusu yaklaşık 9-10 saat, yaz tatili ise yaklaşık 3 aydır."
+    },
+    {
+      "o": "MAT.3.1.15",
+      "d": 2,
+      "q": "2 metre kaç santimetredir?",
+      "s": [
+        "20 santimetre",
+        "200 santimetre",
+        "2000 santimetre",
+        "12 santimetre"
+      ],
+      "a": 1,
+      "e": "1 metre 100 santimetredir. 2 metre = 100 + 100 = 200 santimetre."
+    },
+    {
+      "o": "MAT.3.1.10",
+      "d": 2,
+      "q": "Bir kek 5 eş parçaya bölünüyor. Bir parçası hangi kesirle gösterilir?",
+      "s": [
+        "1/5",
+        "5/1",
+        "1/4",
+        "5/5"
+      ],
+      "a": 0,
+      "e": "Bütün 5 eş parçaya bölünür, 1 parça alınır. Pay 1, payda 5 olur: 1/5."
+    },
+    {
+      "o": "MAT.3.1.11",
+      "d": 3,
+      "q": "3/8 kesrinde payda neyi gösterir?",
+      "s": [
+        "Bütünün kaç eş parçaya bölündüğünü",
+        "Kaç parçanın alındığını",
+        "Parçaların rengini",
+        "Bütünün kaç tane olduğunu"
+      ],
+      "a": 0,
+      "e": "Payda, bütünün kaç eş parçaya bölündüğünü gösterir. Pay ise alınan parça sayısıdır."
+    },
+    {
+      "o": "MAT.3.1.12",
+      "d": 3,
+      "q": "Analog saatte akrep 4'ü, yelkovan 6'yı gösteriyor. Saat kaçtır?",
+      "s": [
+        "4.30",
+        "6.20",
+        "4.06",
+        "6.04"
+      ],
+      "a": 0,
+      "e": "Akrep saati, yelkovan dakikayı gösterir. Yelkovan 6'da ise 30 dakikadır: saat 4.30."
+    },
+    {
+      "o": "MAT.3.1.13",
+      "d": 3,
+      "q": "Bir film 90 dakika sürüyor. Bu süre kaç saat kaç dakikadır?",
+      "s": [
+        "1 saat 30 dakika",
+        "1 saat 50 dakika",
+        "9 saat",
+        "2 saat 10 dakika"
+      ],
+      "a": 0,
+      "e": "1 saat 60 dakikadır. 90 - 60 = 30. Film 1 saat 30 dakika sürer."
+    },
+    {
+      "o": "MAT.3.1.15",
+      "d": 4,
+      "q": "Bir paket 2 kilogram 300 gramdır. Bu paket kaç gramdır?",
+      "s": [
+        "2300 gram",
+        "230 gram",
+        "2003 gram",
+        "5 gram"
+      ],
+      "a": 0,
+      "e": "1 kilogram 1000 gramdır. 2 kg = 2000 g; 2000 + 300 = 2300 gram."
+    },
+    {
+      "o": "MAT.3.1.9",
+      "d": 1,
+      "q": "Bir bütün elmanın çeyreği kesir olarak nasıl gösterilir?",
+      "s": [
+        "1/4",
+        "1/2",
+        "1/3",
+        "4/1"
+      ],
+      "a": 0,
+      "e": "Çeyrek, bir bütünün 4 eş parçasından 1'i olduğu için 1/4 şeklinde gösterilir."
+    },
+    {
+      "o": "MAT.3.1.10",
+      "d": 1,
+      "q": "Bir pizza 6 eş dilime ayrıldı. Bu dilimlerden her biri hangi birim kesri gösterir?",
+      "s": [
+        "1/6",
+        "6/1",
+        "1/3",
+        "2/6"
+      ],
+      "a": 0,
+      "e": "6 eş parçadan 1 parçası 1/6 birim kesri ile gösterilir."
+    },
+    {
+      "o": "MAT.3.1.11",
+      "d": 2,
+      "q": "5/7 kesrinde pay kaçtır ve neyi ifade eder?",
+      "s": [
+        "5'tir, bütünden alınan eş parça sayısını gösterir",
+        "7'dir, bütünden alınan eş parça sayısını gösterir",
+        "5'tir, bütünün kaç eş parçaya bölündüğünü gösterir",
+        "7'dir, bütünün yarısını gösterir"
+      ],
+      "a": 0,
+      "e": "Kesir çizgisinin üstündeki sayı paydır (5) ve eş parçalardan kaç tanesinin alındığını gösterir."
+    },
+    {
+      "o": "MAT.3.1.12",
+      "d": 2,
+      "q": "Dijital saat 14:15'i gösterdiğinde saat okunuşu hangisidir?",
+      "s": [
+        "Öğleden sonra ikiyi çeyrek geçiyor",
+        "Öğleden sonra ikiye çeyrek var",
+        "Öğleden sonra dördü çeyrek geçiyor",
+        "Gece ikiyi çeyrek geçiyor"
+      ],
+      "a": 0,
+      "e": "14:00 öğleden sonra 2'yi, 15 dakika ise çeyrek geçmeyi ifade eder."
+    },
+    {
+      "o": "MAT.3.1.12",
+      "d": 3,
+      "q": "Analog saatte yelkovan 9'u, akrep 7'ye çok yakın bir yeri gösteriyor. Saat kaçtır?",
+      "s": [
+        "06:45",
+        "07:45",
+        "07:15",
+        "06:15"
+      ],
+      "a": 0,
+      "e": "Yelkovan 9'dayken çeyrek var (45. dakika) demektir; akrep 7'ye yakınsa saat 7'ye çeyrek var yani 06:45'tir."
+    },
+    {
+      "o": "MAT.3.1.13",
+      "d": 2,
+      "q": "2 saat 20 dakika toplam kaç dakikadır?",
+      "s": [
+        "140 dakika",
+        "120 dakika",
+        "80 dakika",
+        "220 dakika"
+      ],
+      "a": 0,
+      "e": "1 saat 60 dakikadır. 2 saat = 120 dakika; 120 + 20 = 140 dakika eder."
+    },
+    {
+      "o": "MAT.3.1.14",
+      "d": 1,
+      "q": "Aşağıdaki olaylardan hangisi yaklaşık 1 saat sürer?",
+      "s": [
+        "Bir futbol maçının bir devresi ve arası",
+        "Göz kırpmak",
+        "Bir bardak su içmek",
+        "Ayakkabı bağlamak"
+      ],
+      "a": 0,
+      "e": "Göz kırpmak, su içmek ve ayakkabı bağlamak saniyeler sürerken maçın bir devresi ve devre arası yaklaşık 1 saat sürer."
+    },
+    {
+      "o": "MAT.3.1.15",
+      "d": 2,
+      "q": "3 metre 45 santimetre toplam kaç santimetredir?",
+      "s": [
+        "345 cm",
+        "3045 cm",
+        "75 cm",
+        "354 cm"
+      ],
+      "a": 0,
+      "e": "1 metre 100 santimetredir. 3 m = 300 cm; 300 + 45 = 345 cm olur."
+    },
+    {
+      "o": "MAT.3.1.16",
+      "d": 2,
+      "q": "Kumbarasında 4 tane 50 kuruş ve 2 tane 1 TL olan Deniz'in toplam kaç TL'si vardır?",
+      "s": [
+        "4 TL",
+        "3 TL",
+        "5 TL",
+        "6 TL"
+      ],
+      "a": 0,
+      "e": "4 tane 50 kuruş 200 kuruş yani 2 TL eder. 2 TL + 2 TL = 4 TL olur."
+    },
+    {
+      "o": "MAT.3.1.16",
+      "d": 3,
+      "q": "50 TL ile tanesi 12 TL olan hikâye kitaplarından 3 tane alan Ece'ye kaç TL para üstü kalır?",
+      "s": [
+        "14 TL",
+        "16 TL",
+        "24 TL",
+        "12 TL"
+      ],
+      "a": 0,
+      "e": "3 kitap 3 x 12 = 36 TL tutar. 50 - 36 = 14 TL para üstü kalır."
+    }
   ],
   "ilkokul-3-matematik-t3": [
-    { "o": "MAT.3.2.2", "d": 2, "q": "Bir okulda 348 kız ve 275 erkek öğrenci var. Okulda toplam kaç öğrenci vardır?", "s": ["513", "623", "613", "73"], "a": 1, "e": "Basamakları alt alta toplarız: birler 8 + 5 = 13 (3 yaz, 1 elde), onlar 4 + 7 + 1 = 12 (2 yaz, 1 elde), yüzler 3 + 2 + 1 = 6. Sonuç 623." },
-    { "o": "MAT.3.2.2", "d": 2, "q": "500 - 236 işleminin sonucu kaçtır?", "s": ["374", "264", "336", "274"], "a": 1, "e": "500'den 236 çıkarırken onluk bozarız: 500 - 236 = 264. Kontrol: 264 + 236 = 500." },
-    { "o": "MAT.3.2.3", "d": 2, "q": "49 x 4 işleminin sonucunu tahmin etmek için 49'u en yakın onluğa yuvarlayan Can hangi tahmini yapar?", "s": ["Yaklaşık 160", "Yaklaşık 200", "Yaklaşık 400", "Yaklaşık 100"], "a": 1, "e": "49 en yakın onluğa yuvarlanınca 50 olur. 50 x 4 = 200. Gerçek sonuç 196'dır, tahmin buna çok yakındır." },
-    { "o": "MAT.3.2.3", "d": 2, "q": "Zihinden hesapla: 80 ÷ 4 = ?", "s": ["20", "40", "84", "320"], "a": 0, "e": "8 ÷ 4 = 2 olduğunu biliyoruz. 80, 8 onluktur; 8 onluk ÷ 4 = 2 onluk = 20." },
-    { "o": "MAT.3.2.7", "d": 3, "q": "\"Bir kutuda 6 sıra ve her sırada 8 yumurta var.\" Bu bilgiyle hangi problem yapılandırılırsa çözümü 6 x 8 ile bulunur?", "s": ["Kutuda toplam kaç yumurta vardır?", "Bir sırada kaç yumurta eksiktir?", "Kutuda kaç sıra vardır?", "Yumurtalar kaç lira eder?"], "a": 0, "e": "6 sırada 8'er yumurta varsa toplam yumurta sayısı 6 x 8 = 48'dir. Bu yüzden doğru problem \"Kutuda toplam kaç yumurta vardır?\" sorusudur." },
-    { "o": "MAT.3.2.1", "d": 3, "q": "298 + 403 işleminin sonucu yaklaşık kaçtır?", "s": ["700", "600", "800", "500"], "a": 0, "e": "298 yaklaşık 300, 403 yaklaşık 400'dür. 300 + 400 = 700. Gerçek sonuç 701'dir." },
-    { "o": "MAT.3.2.4", "d": 3, "q": "7 x 8 = 56 olduğuna göre 56 ÷ 7 kaçtır?", "s": ["8", "7", "49", "63"], "a": 0, "e": "Çarpma ve bölme ters işlemlerdir. 7 x 8 = 56 ise 56 ÷ 7 = 8'dir." },
-    { "o": "MAT.3.2.6", "d": 4, "q": "Bir kırtasiyeci 6 kutu kalem aldı. Her kutuda 12 kalem var. 20 kalemi sattı. Kaç kalemi kaldı?", "s": ["52", "72", "92", "62"], "a": 0, "e": "Toplam kalem 6 x 12 = 72'dir. 72 - 20 = 52 kalem kalır." },
-    { "o": "MAT.3.2.5", "d": 4, "q": "\"Bir sayı seç, 3 ile çarp, sonra 4 ekle.\" Ali 5 sayısını seçti. Ali hangi sonucu bulur?", "s": ["19", "27", "12", "23"], "a": 0, "e": "5 x 3 = 15, 15 + 4 = 19." },
-    { "o": "MAT.3.2.8", "d": 4, "q": "36 ÷ 4 = 3 x ___ eşitliğinde boş yere hangi sayı gelir?", "s": ["3", "9", "4", "12"], "a": 0, "e": "36 ÷ 4 = 9'dur. 3 x 3 = 9 olduğu için boş yere 3 gelir." }
+    {
+      "o": "MAT.3.2.2",
+      "d": 2,
+      "q": "Bir okulda 348 kız ve 275 erkek öğrenci var. Okulda toplam kaç öğrenci vardır?",
+      "s": [
+        "513",
+        "623",
+        "613",
+        "73"
+      ],
+      "a": 1,
+      "e": "Basamakları alt alta toplarız: birler 8 + 5 = 13 (3 yaz, 1 elde), onlar 4 + 7 + 1 = 12 (2 yaz, 1 elde), yüzler 3 + 2 + 1 = 6. Sonuç 623."
+    },
+    {
+      "o": "MAT.3.2.2",
+      "d": 2,
+      "q": "500 - 236 işleminin sonucu kaçtır?",
+      "s": [
+        "374",
+        "264",
+        "336",
+        "274"
+      ],
+      "a": 1,
+      "e": "500'den 236 çıkarırken onluk bozarız: 500 - 236 = 264. Kontrol: 264 + 236 = 500."
+    },
+    {
+      "o": "MAT.3.2.3",
+      "d": 2,
+      "q": "49 x 4 işleminin sonucunu tahmin etmek için 49'u en yakın onluğa yuvarlayan Can hangi tahmini yapar?",
+      "s": [
+        "Yaklaşık 160",
+        "Yaklaşık 200",
+        "Yaklaşık 400",
+        "Yaklaşık 100"
+      ],
+      "a": 1,
+      "e": "49 en yakın onluğa yuvarlanınca 50 olur. 50 x 4 = 200. Gerçek sonuç 196'dır, tahmin buna çok yakındır."
+    },
+    {
+      "o": "MAT.3.2.3",
+      "d": 2,
+      "q": "Zihinden hesapla: 80 ÷ 4 = ?",
+      "s": [
+        "20",
+        "40",
+        "84",
+        "320"
+      ],
+      "a": 0,
+      "e": "8 ÷ 4 = 2 olduğunu biliyoruz. 80, 8 onluktur; 8 onluk ÷ 4 = 2 onluk = 20."
+    },
+    {
+      "o": "MAT.3.2.7",
+      "d": 3,
+      "q": "\"Bir kutuda 6 sıra ve her sırada 8 yumurta var.\" Bu bilgiyle hangi problem yapılandırılırsa çözümü 6 x 8 ile bulunur?",
+      "s": [
+        "Kutuda toplam kaç yumurta vardır?",
+        "Bir sırada kaç yumurta eksiktir?",
+        "Kutuda kaç sıra vardır?",
+        "Yumurtalar kaç lira eder?"
+      ],
+      "a": 0,
+      "e": "6 sırada 8'er yumurta varsa toplam yumurta sayısı 6 x 8 = 48'dir. Bu yüzden doğru problem \"Kutuda toplam kaç yumurta vardır?\" sorusudur."
+    },
+    {
+      "o": "MAT.3.2.1",
+      "d": 3,
+      "q": "298 + 403 işleminin sonucu yaklaşık kaçtır?",
+      "s": [
+        "700",
+        "600",
+        "800",
+        "500"
+      ],
+      "a": 0,
+      "e": "298 yaklaşık 300, 403 yaklaşık 400'dür. 300 + 400 = 700. Gerçek sonuç 701'dir."
+    },
+    {
+      "o": "MAT.3.2.4",
+      "d": 3,
+      "q": "7 x 8 = 56 olduğuna göre 56 ÷ 7 kaçtır?",
+      "s": [
+        "8",
+        "7",
+        "49",
+        "63"
+      ],
+      "a": 0,
+      "e": "Çarpma ve bölme ters işlemlerdir. 7 x 8 = 56 ise 56 ÷ 7 = 8'dir."
+    },
+    {
+      "o": "MAT.3.2.6",
+      "d": 4,
+      "q": "Bir kırtasiyeci 6 kutu kalem aldı. Her kutuda 12 kalem var. 20 kalemi sattı. Kaç kalemi kaldı?",
+      "s": [
+        "52",
+        "72",
+        "92",
+        "62"
+      ],
+      "a": 0,
+      "e": "Toplam kalem 6 x 12 = 72'dir. 72 - 20 = 52 kalem kalır."
+    },
+    {
+      "o": "MAT.3.2.5",
+      "d": 4,
+      "q": "\"Bir sayı seç, 3 ile çarp, sonra 4 ekle.\" Ali 5 sayısını seçti. Ali hangi sonucu bulur?",
+      "s": [
+        "19",
+        "27",
+        "12",
+        "23"
+      ],
+      "a": 0,
+      "e": "5 x 3 = 15, 15 + 4 = 19."
+    },
+    {
+      "o": "MAT.3.2.8",
+      "d": 4,
+      "q": "36 ÷ 4 = 3 x ___ eşitliğinde boş yere hangi sayı gelir?",
+      "s": [
+        "3",
+        "9",
+        "4",
+        "12"
+      ],
+      "a": 0,
+      "e": "36 ÷ 4 = 9'dur. 3 x 3 = 9 olduğu için boş yere 3 gelir."
+    },
+    {
+      "o": "MAT.3.2.1",
+      "d": 1,
+      "q": "Zihinden hesapla: 450 + 300 = ?",
+      "s": [
+        "750",
+        "650",
+        "700",
+        "850"
+      ],
+      "a": 0,
+      "e": "4 yüzlüğe 3 yüzlük eklenince 7 yüzlük olur; 700 + 50 = 750 elde edilir."
+    },
+    {
+      "o": "MAT.3.2.1",
+      "d": 2,
+      "q": "612 - 295 işleminin sonucunu sayıları en yakın yüzlüğe yuvarlayarak tahmin eden Mert kaç bulur?",
+      "s": [
+        "300",
+        "400",
+        "200",
+        "350"
+      ],
+      "a": 0,
+      "e": "612 sayısı 600'e, 295 sayısı 300'e yuvarlanır; 600 - 300 = 300 tahmini bulunur."
+    },
+    {
+      "o": "MAT.3.2.2",
+      "d": 2,
+      "q": "467 + 285 işleminin sonucu kaçtır?",
+      "s": [
+        "752",
+        "742",
+        "652",
+        "762"
+      ],
+      "a": 0,
+      "e": "Birler 7+5=12, onlar 6+8+1=15, yüzler 4+2+1=7 olduğundan sonuç 752'dir."
+    },
+    {
+      "o": "MAT.3.2.2",
+      "d": 2,
+      "q": "704 - 358 işleminin sonucu kaçtır?",
+      "s": [
+        "346",
+        "356",
+        "446",
+        "336"
+      ],
+      "a": 0,
+      "e": "Onluk ve yüzlük bozularak çıkarma yapıldığında 704 - 358 = 346 bulunur."
+    },
+    {
+      "o": "MAT.3.2.3",
+      "d": 1,
+      "q": "Zihinden hesapla: 24 x 10 = ?",
+      "s": [
+        "240",
+        "204",
+        "34",
+        "2 400"
+      ],
+      "a": 0,
+      "e": "Bir sayıyı 10 ile kısa yoldan çarpmak için sonuna bir sıfır eklenir: 240."
+    },
+    {
+      "o": "MAT.3.2.4",
+      "d": 2,
+      "q": "28 x 6 işleminin sonucu kaçtır?",
+      "s": [
+        "168",
+        "158",
+        "148",
+        "178"
+      ],
+      "a": 0,
+      "e": "20 x 6 = 120 ve 8 x 6 = 48; toplamları 120 + 48 = 168 olur."
+    },
+    {
+      "o": "MAT.3.2.4",
+      "d": 3,
+      "q": "75 ÷ 5 işleminin sonucu kaçtır?",
+      "s": [
+        "15",
+        "14",
+        "16",
+        "13"
+      ],
+      "a": 0,
+      "e": "7'de 5 bir kez var (kalan 2), 25'te 5 beş kez var; bölüm 15'tir."
+    },
+    {
+      "o": "MAT.3.2.5",
+      "d": 2,
+      "q": "\"8 sayısını 4 ile çarp, sonuca 10 ekle.\" yönergesini uygulayan Defne kaç bulur?",
+      "s": [
+        "42",
+        "32",
+        "22",
+        "48"
+      ],
+      "a": 0,
+      "e": "Önce 8 x 4 = 32, sonra 32 + 10 = 42 bulunur."
+    },
+    {
+      "o": "MAT.3.2.6",
+      "d": 3,
+      "q": "Bir fırıncı sabah 48, öğleden sonra 36 ekmek pişirdi. Ekmeklerin 59'unu sattı. Kaç ekmek kaldı?",
+      "s": [
+        "25",
+        "23",
+        "27",
+        "35"
+      ],
+      "a": 0,
+      "e": "Toplam 48 + 36 = 84 ekmek pişirilmiştir. 84 - 59 = 25 ekmek kalmıştır."
+    },
+    {
+      "o": "MAT.3.2.8",
+      "d": 3,
+      "q": "9 x 4 = 20 + ___ eşitliğinde boş yere hangi sayı gelmelidir?",
+      "s": [
+        "16",
+        "14",
+        "18",
+        "12"
+      ],
+      "a": 0,
+      "e": "Sol taraf 9 x 4 = 36'dır. 20 + 16 = 36 olduğundan boş yere 16 yazılmalıdır."
+    }
   ],
   "ilkokul-3-matematik-t4": [
-    { "o": "MAT.3.3.1", "d": 2, "q": "Bir küpün kaç yüzü vardır?", "s": ["4", "6", "8", "12"], "a": 1, "e": "Küpün 6 yüzü, 8 köşesi ve 12 ayrıtı vardır. Tüm yüzleri eş karelerdir." },
-    { "o": "MAT.3.3.2", "d": 1, "q": "5 kenarı olan çokgene ne ad verilir?", "s": ["Dörtgen", "Beşgen", "Altıgen", "Üçgen"], "a": 1, "e": "Çokgenler kenar sayılarına göre adlandırılır: 3 kenarlı üçgen, 4 kenarlı dörtgen, 5 kenarlı beşgen, 6 kenarlı altıgen." },
-    { "o": "MAT.3.3.4", "d": 2, "q": "Kenar uzunlukları 5 cm, 3 cm, 5 cm ve 3 cm olan bir dikdörtgenin çevre uzunluğu kaç santimetredir?", "s": ["8", "15", "16", "13"], "a": 2, "e": "Çevre uzunluğu tüm kenarların toplamıdır: 5 + 3 + 5 + 3 = 16 cm." },
-    { "o": "MAT.3.3.5", "d": 2, "q": "Hangisi yaklaşık 1 litre sıvı alır?", "s": ["Bir çay kaşığı", "Bir büyük şişe süt", "Bir küvet", "Bir yüksük"], "a": 1, "e": "Market raflarındaki büyük süt şişeleri genellikle 1 litredir. Çay kaşığı ve yüksük çok az, küvet ise çok daha fazla sıvı alır." },
-    { "o": "MAT.3.3.3", "d": 2, "q": "Kareli kâğıda kenar uzunlukları eşit, 4 kenarlı ve 4 dik köşeli bir şekil çizen Elif hangi şekli çizmiştir?", "s": ["Dikdörtgen", "Kare", "Üçgen", "Beşgen"], "a": 1, "e": "4 kenarı eşit ve 4 köşesi dik olan şekil karedir. Dikdörtgende yalnızca karşılıklı kenarlar eşittir." },
-    { "o": "MAT.3.3.1", "d": 3, "q": "Bir kare prizmanın kaç köşesi vardır?", "s": ["8", "6", "12", "4"], "a": 0, "e": "Kare prizmanın altta 4, üstte 4 olmak üzere 8 köşesi vardır." },
-    { "o": "MAT.3.3.1", "d": 3, "q": "Küpün kaç ayrıtı vardır?", "s": ["12", "8", "6", "4"], "a": 0, "e": "Küpün altında 4, üstünde 4 ve yan taraflarında 4 olmak üzere 12 ayrıtı vardır." },
-    { "o": "MAT.3.3.2", "d": 2, "q": "6 kenarı olan şekle ne ad verilir?", "s": ["Altıgen", "Beşgen", "Dörtgen", "Sekizgen"], "a": 0, "e": "Şekiller kenar sayılarına göre adlandırılır. 6 kenarlı şekil altıgendir." },
-    { "o": "MAT.3.3.4", "d": 3, "q": "Bir kenarı 7 cm olan karenin çevre uzunluğu kaç cm'dir?", "s": ["28", "14", "21", "49"], "a": 0, "e": "Karenin 4 kenarı eşittir. 7 + 7 + 7 + 7 = 28 cm." },
-    { "o": "MAT.3.3.5", "d": 3, "q": "Bir kova yaklaşık ne kadar su alır?", "s": ["10 litre", "10 mililitre", "100 litre", "1 mililitre"], "a": 0, "e": "Evde kullanılan bir kova yaklaşık 10 litre su alır. Mililitre çok küçük miktarlar için kullanılır." }
+    {
+      "o": "MAT.3.3.1",
+      "d": 2,
+      "q": "Bir küpün kaç yüzü vardır?",
+      "s": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "a": 1,
+      "e": "Küpün 6 yüzü, 8 köşesi ve 12 ayrıtı vardır. Tüm yüzleri eş karelerdir."
+    },
+    {
+      "o": "MAT.3.3.2",
+      "d": 1,
+      "q": "5 kenarı olan çokgene ne ad verilir?",
+      "s": [
+        "Dörtgen",
+        "Beşgen",
+        "Altıgen",
+        "Üçgen"
+      ],
+      "a": 1,
+      "e": "Çokgenler kenar sayılarına göre adlandırılır: 3 kenarlı üçgen, 4 kenarlı dörtgen, 5 kenarlı beşgen, 6 kenarlı altıgen."
+    },
+    {
+      "o": "MAT.3.3.4",
+      "d": 2,
+      "q": "Kenar uzunlukları 5 cm, 3 cm, 5 cm ve 3 cm olan bir dikdörtgenin çevre uzunluğu kaç santimetredir?",
+      "s": [
+        "8",
+        "15",
+        "16",
+        "13"
+      ],
+      "a": 2,
+      "e": "Çevre uzunluğu tüm kenarların toplamıdır: 5 + 3 + 5 + 3 = 16 cm."
+    },
+    {
+      "o": "MAT.3.3.5",
+      "d": 2,
+      "q": "Hangisi yaklaşık 1 litre sıvı alır?",
+      "s": [
+        "Bir çay kaşığı",
+        "Bir büyük şişe süt",
+        "Bir küvet",
+        "Bir yüksük"
+      ],
+      "a": 1,
+      "e": "Market raflarındaki büyük süt şişeleri genellikle 1 litredir. Çay kaşığı ve yüksük çok az, küvet ise çok daha fazla sıvı alır."
+    },
+    {
+      "o": "MAT.3.3.3",
+      "d": 2,
+      "q": "Kareli kâğıda kenar uzunlukları eşit, 4 kenarlı ve 4 dik köşeli bir şekil çizen Elif hangi şekli çizmiştir?",
+      "s": [
+        "Dikdörtgen",
+        "Kare",
+        "Üçgen",
+        "Beşgen"
+      ],
+      "a": 1,
+      "e": "4 kenarı eşit ve 4 köşesi dik olan şekil karedir. Dikdörtgende yalnızca karşılıklı kenarlar eşittir."
+    },
+    {
+      "o": "MAT.3.3.1",
+      "d": 3,
+      "q": "Bir kare prizmanın kaç köşesi vardır?",
+      "s": [
+        "8",
+        "6",
+        "12",
+        "4"
+      ],
+      "a": 0,
+      "e": "Kare prizmanın altta 4, üstte 4 olmak üzere 8 köşesi vardır."
+    },
+    {
+      "o": "MAT.3.3.1",
+      "d": 3,
+      "q": "Küpün kaç ayrıtı vardır?",
+      "s": [
+        "12",
+        "8",
+        "6",
+        "4"
+      ],
+      "a": 0,
+      "e": "Küpün altında 4, üstünde 4 ve yan taraflarında 4 olmak üzere 12 ayrıtı vardır."
+    },
+    {
+      "o": "MAT.3.3.2",
+      "d": 2,
+      "q": "6 kenarı olan şekle ne ad verilir?",
+      "s": [
+        "Altıgen",
+        "Beşgen",
+        "Dörtgen",
+        "Sekizgen"
+      ],
+      "a": 0,
+      "e": "Şekiller kenar sayılarına göre adlandırılır. 6 kenarlı şekil altıgendir."
+    },
+    {
+      "o": "MAT.3.3.4",
+      "d": 3,
+      "q": "Bir kenarı 7 cm olan karenin çevre uzunluğu kaç cm'dir?",
+      "s": [
+        "28",
+        "14",
+        "21",
+        "49"
+      ],
+      "a": 0,
+      "e": "Karenin 4 kenarı eşittir. 7 + 7 + 7 + 7 = 28 cm."
+    },
+    {
+      "o": "MAT.3.3.5",
+      "d": 3,
+      "q": "Bir kova yaklaşık ne kadar su alır?",
+      "s": [
+        "10 litre",
+        "10 mililitre",
+        "100 litre",
+        "1 mililitre"
+      ],
+      "a": 0,
+      "e": "Evde kullanılan bir kova yaklaşık 10 litre su alır. Mililitre çok küçük miktarlar için kullanılır."
+    },
+    {
+      "o": "MAT.3.3.1",
+      "d": 1,
+      "q": "Hangi geometrik cismin hiç köşesi ve ayrıtı yoktur?",
+      "s": [
+        "Küre",
+        "Küp",
+        "Kare prizma",
+        "Üçgen prizma"
+      ],
+      "a": 0,
+      "e": "Küre tamamen yuvarlak yüzeylidir; köşesi ve ayrıtı bulunmaz."
+    },
+    {
+      "o": "MAT.3.3.1",
+      "d": 2,
+      "q": "Bir üçgen prizmanın kaç köşesi vardır?",
+      "s": [
+        "6",
+        "8",
+        "5",
+        "9"
+      ],
+      "a": 0,
+      "e": "Üçgen prizmanın alt tabanında 3, üst tabanında 3 olmak üzere toplam 6 köşesi vardır."
+    },
+    {
+      "o": "MAT.3.3.1",
+      "d": 2,
+      "q": "Bir dikdörtgenler prizmasının kaç ayrıtı vardır?",
+      "s": [
+        "12",
+        "8",
+        "6",
+        "10"
+      ],
+      "a": 0,
+      "e": "Dikdörtgenler prizmasının 6 yüzü, 8 köşesi ve 12 ayrıtı vardır."
+    },
+    {
+      "o": "MAT.3.3.2",
+      "d": 1,
+      "q": "8 kenarı olan geometrik şekle ne ad verilir?",
+      "s": [
+        "Sekizgen",
+        "Altıgen",
+        "Yedigen",
+        "Beşgen"
+      ],
+      "a": 0,
+      "e": "Çokgenler kenar sayılarına göre adlandırılır; 8 kenarlı şekil sekizgendir."
+    },
+    {
+      "o": "MAT.3.3.2",
+      "d": 2,
+      "q": "Üçgen, dörtgen ve beşgen şekillerinin toplam kaç kenarı vardır?",
+      "s": [
+        "12",
+        "11",
+        "13",
+        "10"
+      ],
+      "a": 0,
+      "e": "Üçgenin 3, dörtgenin 4 ve beşgenin 5 kenarı vardır; 3 + 4 + 5 = 12 kenar eder."
+    },
+    {
+      "o": "MAT.3.3.3",
+      "d": 2,
+      "q": "Cetvel kullanarak karşılıklı kenarları 6 cm ve 4 cm, tüm köşeleri dik olan şekli çizen Ali hangi şekli çizmiştir?",
+      "s": [
+        "Dikdörtgen",
+        "Kare",
+        "Eşkenar üçgen",
+        "Çember"
+      ],
+      "a": 0,
+      "e": "Karşılıklı kenarları eşit (6 cm ve 4 cm) ve köşeleri dik olan dörtgen dikdörtgendir."
+    },
+    {
+      "o": "MAT.3.3.4",
+      "d": 2,
+      "q": "Kenar uzunlukları 6 cm, 8 cm ve 10 cm olan bir üçgenin çevresi kaç santimetredir?",
+      "s": [
+        "24 cm",
+        "22 cm",
+        "20 cm",
+        "26 cm"
+      ],
+      "a": 0,
+      "e": "Üçgenin çevresi üç kenarının toplamıdır: 6 + 8 + 10 = 24 cm."
+    },
+    {
+      "o": "MAT.3.3.4",
+      "d": 3,
+      "q": "Bir kenarı 4 cm olan eşkenar beşgenin çevre uzunluğu kaç santimetredir?",
+      "s": [
+        "20 cm",
+        "16 cm",
+        "24 cm",
+        "9 cm"
+      ],
+      "a": 0,
+      "e": "Beşgenin 5 kenarı vardır; her kenar 4 cm ise çevresi 5 x 4 = 20 cm olur."
+    },
+    {
+      "o": "MAT.3.3.5",
+      "d": 1,
+      "q": "Aşağıdakilerden hangisi 1 litreden DAHA AZ sıvı alır?",
+      "s": [
+        "Bir çay bardağı",
+        "Bir damacana",
+        "Bir büyük kova",
+        "Bir akvaryum"
+      ],
+      "a": 0,
+      "e": "Bir çay bardağı yaklaşık 100 mililitre alır, bu da 1 litreden oldukça azdır."
+    },
+    {
+      "o": "MAT.3.3.5",
+      "d": 3,
+      "q": "Her biri yarım litre süt alan 6 şişe süt toplam kaç litre eder?",
+      "s": [
+        "3 litre",
+        "6 litre",
+        "2 litre",
+        "4 litre"
+      ],
+      "a": 0,
+      "e": "2 yarım litre 1 litre eder. 6 yarım litre ise 6 ÷ 2 = 3 litre eder."
+    }
   ],
   "ilkokul-3-matematik-t5": [
-    { "o": "MAT.3.3.6", "d": 2, "q": "Hangi harfin hem yatay hem dikey simetri doğrusu vardır?", "s": ["H", "A", "K", "E"], "a": 0, "e": "H harfi hem dikey hem yatay çizgiyle katlanınca iki yarısı çakışır. A sadece dikey, E ve K sadece yatay simetriye sahiptir." },
-    { "o": "MAT.3.3.7", "d": 2, "q": "Dikey simetri doğrusunun sol tarafında 3 kare sola uzanan bir çizgi var. Şekli tamamlamak için sağ tarafa ne çizilmelidir?", "s": ["3 kare sağa uzanan bir çizgi", "3 kare sola uzanan bir çizgi", "6 kare sağa uzanan bir çizgi", "3 kare yukarı uzanan bir çizgi"], "a": 0, "e": "Simetrik şekilde doğrunun iki yanı ayna görüntüsüdür. Solda 3 kare sola uzanan çizgi, sağda 3 kare sağa uzanan çizgiyle tamamlanır." },
-    { "o": "MAT.3.3.8", "d": 3, "q": "Kareli kâğıtta dikey simetri doğrusunun solundaki bir nokta doğruya 2 kare uzaklıkta. Bu noktanın simetriği için hangi yönerge doğrudur?", "s": ["Doğrunun sağında, doğruya 2 kare uzaklıkta, aynı hizada", "Doğrunun solunda, 4 kare uzaklıkta", "Doğrunun üstünde", "Doğrunun sağında, 4 kare uzaklıkta"], "a": 0, "e": "Simetrik nokta, simetri doğrusuna aynı uzaklıkta ve doğrunun öbür tarafında olur. 2 kare soldaki noktanın simetriği 2 kare sağdadır." },
-    { "o": "MAT.3.3.6", "d": 2, "q": "Eşkenar üçgenin kaç simetri doğrusu vardır?", "s": ["1", "2", "3", "0"], "a": 2, "e": "Eşkenar üçgenin 3 kenarı eşittir. Her köşeden karşı kenarın ortasına çizilen doğru bir simetri doğrusudur; toplam 3 tane vardır." },
-    { "o": "MAT.3.3.7", "d": 2, "q": "Bir kelebek resminin sadece sol kanadı çizilmiş. Resmi simetrik tamamlamak için sağ kanat nasıl çizilmelidir?", "s": ["Sol kanadın ayna görüntüsü olarak", "Sol kanattan daha küçük", "Sol kanadın ters çevrilmiş hali olarak yukarıda", "Farklı biçimde"], "a": 0, "e": "Simetrik bir şekli tamamlarken diğer yarıyı simetri doğrusuna göre ayna görüntüsü olarak çizeriz. Böylece iki kanat çakışır." },
-    { "o": "MAT.3.3.6", "d": 3, "q": "Bir karenin kaç simetri doğrusu vardır?", "s": ["4", "2", "1", "8"], "a": 0, "e": "Karenin 2 köşegeni ve kenarların orta noktalarından geçen 2 doğrusu olmak üzere 4 simetri doğrusu vardır." },
-    { "o": "MAT.3.3.6", "d": 3, "q": "Hangi şeklin birden çok simetri doğrusu vardır?", "s": ["Dikdörtgen", "Ç harfi", "Kalp", "Ok işareti"], "a": 0, "e": "Dikdörtgenin yatay ve dikey olmak üzere 2 simetri doğrusu vardır. Diğerlerinin en fazla 1 tane vardır." },
-    { "o": "MAT.3.3.7", "d": 3, "q": "Dikey simetri doğrusunun solunda doğruya 4 kare uzaklıkta bir nokta var. Simetriği nerede olmalıdır?", "s": ["Doğrunun sağında, doğruya 4 kare uzaklıkta", "Doğrunun solunda, 8 kare uzaklıkta", "Doğrunun üzerinde", "Doğrunun sağında, 2 kare uzaklıkta"], "a": 0, "e": "Simetrik nokta, doğrunun öbür yanında ve doğruya aynı uzaklıkta olur." },
-    { "o": "MAT.3.3.8", "d": 4, "q": "Simetri doğrusunun solunda \"2 kare yukarı, 3 kare sola\" kodlanmış bir çizgi var. Sağ taraftaki simetriği nasıl kodlanır?", "s": ["2 kare yukarı, 3 kare sağa", "2 kare aşağı, 3 kare sola", "3 kare yukarı, 2 kare sağa", "2 kare yukarı, 3 kare sola"], "a": 0, "e": "Dikey simetride yukarı-aşağı yönü aynı kalır, sağ ve sol yer değiştirir." },
-    { "o": "MAT.3.3.6", "d": 2, "q": "Hangi harfin simetri doğrusu yoktur?", "s": ["F", "A", "H", "O"], "a": 0, "e": "F harfini hiçbir doğruyla iki eş yarıya ayıramayız. A, H ve O harflerinin simetri doğrusu vardır." }
+    {
+      "o": "MAT.3.3.6",
+      "d": 2,
+      "q": "Hangi harfin hem yatay hem dikey simetri doğrusu vardır?",
+      "s": [
+        "H",
+        "A",
+        "K",
+        "E"
+      ],
+      "a": 0,
+      "e": "H harfi hem dikey hem yatay çizgiyle katlanınca iki yarısı çakışır. A sadece dikey, E ve K sadece yatay simetriye sahiptir."
+    },
+    {
+      "o": "MAT.3.3.7",
+      "d": 2,
+      "q": "Dikey simetri doğrusunun sol tarafında 3 kare sola uzanan bir çizgi var. Şekli tamamlamak için sağ tarafa ne çizilmelidir?",
+      "s": [
+        "3 kare sağa uzanan bir çizgi",
+        "3 kare sola uzanan bir çizgi",
+        "6 kare sağa uzanan bir çizgi",
+        "3 kare yukarı uzanan bir çizgi"
+      ],
+      "a": 0,
+      "e": "Simetrik şekilde doğrunun iki yanı ayna görüntüsüdür. Solda 3 kare sola uzanan çizgi, sağda 3 kare sağa uzanan çizgiyle tamamlanır."
+    },
+    {
+      "o": "MAT.3.3.8",
+      "d": 3,
+      "q": "Kareli kâğıtta dikey simetri doğrusunun solundaki bir nokta doğruya 2 kare uzaklıkta. Bu noktanın simetriği için hangi yönerge doğrudur?",
+      "s": [
+        "Doğrunun sağında, doğruya 2 kare uzaklıkta, aynı hizada",
+        "Doğrunun solunda, 4 kare uzaklıkta",
+        "Doğrunun üstünde",
+        "Doğrunun sağında, 4 kare uzaklıkta"
+      ],
+      "a": 0,
+      "e": "Simetrik nokta, simetri doğrusuna aynı uzaklıkta ve doğrunun öbür tarafında olur. 2 kare soldaki noktanın simetriği 2 kare sağdadır."
+    },
+    {
+      "o": "MAT.3.3.6",
+      "d": 2,
+      "q": "Eşkenar üçgenin kaç simetri doğrusu vardır?",
+      "s": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "a": 2,
+      "e": "Eşkenar üçgenin 3 kenarı eşittir. Her köşeden karşı kenarın ortasına çizilen doğru bir simetri doğrusudur; toplam 3 tane vardır."
+    },
+    {
+      "o": "MAT.3.3.7",
+      "d": 2,
+      "q": "Bir kelebek resminin sadece sol kanadı çizilmiş. Resmi simetrik tamamlamak için sağ kanat nasıl çizilmelidir?",
+      "s": [
+        "Sol kanadın ayna görüntüsü olarak",
+        "Sol kanattan daha küçük",
+        "Sol kanadın ters çevrilmiş hali olarak yukarıda",
+        "Farklı biçimde"
+      ],
+      "a": 0,
+      "e": "Simetrik bir şekli tamamlarken diğer yarıyı simetri doğrusuna göre ayna görüntüsü olarak çizeriz. Böylece iki kanat çakışır."
+    },
+    {
+      "o": "MAT.3.3.6",
+      "d": 3,
+      "q": "Bir karenin kaç simetri doğrusu vardır?",
+      "s": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ],
+      "a": 0,
+      "e": "Karenin 2 köşegeni ve kenarların orta noktalarından geçen 2 doğrusu olmak üzere 4 simetri doğrusu vardır."
+    },
+    {
+      "o": "MAT.3.3.6",
+      "d": 3,
+      "q": "Hangi şeklin birden çok simetri doğrusu vardır?",
+      "s": [
+        "Dikdörtgen",
+        "Ç harfi",
+        "Kalp",
+        "Ok işareti"
+      ],
+      "a": 0,
+      "e": "Dikdörtgenin yatay ve dikey olmak üzere 2 simetri doğrusu vardır. Diğerlerinin en fazla 1 tane vardır."
+    },
+    {
+      "o": "MAT.3.3.7",
+      "d": 3,
+      "q": "Dikey simetri doğrusunun solunda doğruya 4 kare uzaklıkta bir nokta var. Simetriği nerede olmalıdır?",
+      "s": [
+        "Doğrunun sağında, doğruya 4 kare uzaklıkta",
+        "Doğrunun solunda, 8 kare uzaklıkta",
+        "Doğrunun üzerinde",
+        "Doğrunun sağında, 2 kare uzaklıkta"
+      ],
+      "a": 0,
+      "e": "Simetrik nokta, doğrunun öbür yanında ve doğruya aynı uzaklıkta olur."
+    },
+    {
+      "o": "MAT.3.3.8",
+      "d": 4,
+      "q": "Simetri doğrusunun solunda \"2 kare yukarı, 3 kare sola\" kodlanmış bir çizgi var. Sağ taraftaki simetriği nasıl kodlanır?",
+      "s": [
+        "2 kare yukarı, 3 kare sağa",
+        "2 kare aşağı, 3 kare sola",
+        "3 kare yukarı, 2 kare sağa",
+        "2 kare yukarı, 3 kare sola"
+      ],
+      "a": 0,
+      "e": "Dikey simetride yukarı-aşağı yönü aynı kalır, sağ ve sol yer değiştirir."
+    },
+    {
+      "o": "MAT.3.3.6",
+      "d": 2,
+      "q": "Hangi harfin simetri doğrusu yoktur?",
+      "s": [
+        "F",
+        "A",
+        "H",
+        "O"
+      ],
+      "a": 0,
+      "e": "F harfini hiçbir doğruyla iki eş yarıya ayıramayız. A, H ve O harflerinin simetri doğrusu vardır."
+    },
+    {
+      "o": "MAT.3.3.6",
+      "d": 1,
+      "q": "Aşağıdaki harflerden hangisinin dikey simetri doğrusu vardır?",
+      "s": [
+        "A",
+        "F",
+        "G",
+        "J"
+      ],
+      "a": 0,
+      "e": "A harfi ortasından dikey bir çizgiyle katlandığında sağ ve sol yarısı tam üst üste gelir."
+    },
+    {
+      "o": "MAT.3.3.6",
+      "d": 2,
+      "q": "Bir dikdörtgenin kaç tane simetri doğrusu vardır?",
+      "s": [
+        "2",
+        "1",
+        "4",
+        "0"
+      ],
+      "a": 0,
+      "e": "Dikdörtgenin biri yatay, biri dikey olmak üzere toplam 2 simetri doğrusu vardır."
+    },
+    {
+      "o": "MAT.3.3.6",
+      "d": 2,
+      "q": "Aşağıdaki harflerden hangisinin hem yatay hem dikey simetri doğrusu vardır?",
+      "s": [
+        "X",
+        "A",
+        "E",
+        "V"
+      ],
+      "a": 0,
+      "e": "X harfi hem yatay hem de dikey ortadan katlandığında eş parçalar oluşturur."
+    },
+    {
+      "o": "MAT.3.3.6",
+      "d": 3,
+      "q": "Bir çemberin (dairenin) simetri doğrusu sayısı hakkında hangisi doğrudur?",
+      "s": [
+        "Merkezinden geçen çok sayıda (sonsuz) simetri doğrusu vardır",
+        "Sadece 2 simetri doğrusu vardır",
+        "Sadece 4 simetri doğrusu vardır",
+        "Hiç simetri doğrusu yoktur"
+      ],
+      "a": 0,
+      "e": "Çemberin merkezinden geçen her doğru çemberi iki eş yarıma böler; bu nedenle çok sayıda simetri doğrusu vardır."
+    },
+    {
+      "o": "MAT.3.3.7",
+      "d": 1,
+      "q": "Yatay simetri doğrusunun üst tarafında doğruya bitişik bir üçgen çizilmiş. Alt tarafa ne çizilmelidir?",
+      "s": [
+        "Doğruya bitişik, tepesi aşağı bakan eş bir üçgen",
+        "Doğruya bitişik bir kare",
+        "Doğrudan 3 kare uzakta bir üçgen",
+        "Tepesi yukarı bakan daha küçük bir üçgen"
+      ],
+      "a": 0,
+      "e": "Yatay simetri doğrusunda şeklin alt taraftaki görüntüsü doğruya aynı uzaklıkta ve ters yöne bakan eş şekil olur."
+    },
+    {
+      "o": "MAT.3.3.7",
+      "d": 2,
+      "q": "Dikey simetri doğrusunun sağında, doğruya 3 kare uzaklıkta bir yıldız var. Sol taraftaki simetriği nerededir?",
+      "s": [
+        "Doğrunun solunda, 3 kare uzaklıkta",
+        "Doğrunun solunda, 6 kare uzaklıkta",
+        "Doğrunun sağında, 3 kare uzaklıkta",
+        "Doğrunun tam üzerinde"
+      ],
+      "a": 0,
+      "e": "Simetrik şekiller simetri doğrusunun karşı tarafında ve doğruya eşit uzaklıkta bulunur."
+    },
+    {
+      "o": "MAT.3.3.7",
+      "d": 2,
+      "q": "Bir kalp resminin sadece sağ yarısı verilmiştir. Şekli tamamlamak için sol yarısı nasıl çizilmelidir?",
+      "s": [
+        "Sağ yarısının ayna görüntüsü şeklinde ve aynı boyutta",
+        "Sağ yarısından daha büyük boyutta",
+        "Sağ yarısıyla aynı yöne bakacak şekilde",
+        "Sadece düz bir çizgi çekilerek"
+      ],
+      "a": 0,
+      "e": "Simetrik şeklin diğer yarısı aynı boyutta ve simetri doğrusuna göre ayna görüntüsü şeklinde çizilir."
+    },
+    {
+      "o": "MAT.3.3.8",
+      "d": 2,
+      "q": "Dikey simetri doğrusunun solunda \"2 kare sola\" gidilerek çizilen çizginin sağdaki simetriği hangi yönergeyle çizilir?",
+      "s": [
+        "2 kare sağa",
+        "2 kare sola",
+        "2 kare yukarı",
+        "2 kare aşağı"
+      ],
+      "a": 0,
+      "e": "Dikey simetri doğrusuna göre sola giden yönün simetriği sağa doğru aynı kare sayısıdır."
+    },
+    {
+      "o": "MAT.3.3.8",
+      "d": 3,
+      "q": "Yatay simetri doğrusunun üstünde \"3 kare yukarı, 2 kare sağa\" kodlanan çizginin alt taraftaki simetriği nasıl kodlanır?",
+      "s": [
+        "3 kare aşağı, 2 kare sağa",
+        "3 kare yukarı, 2 kare sola",
+        "3 kare aşağı, 2 kare sola",
+        "2 kare aşağı, 3 kare sağa"
+      ],
+      "a": 0,
+      "e": "Yatay simetride yukarı-aşağı yönü tersine döner (yukarı -> aşağı), sağ-sol yönü ise değişmez."
+    },
+    {
+      "o": "MAT.3.3.8",
+      "d": 3,
+      "q": "Dikey simetri doğrusunun sağında \"1 kare aşağı, 4 kare sağa\" çizilen yolun soldaki simetriği hangisidir?",
+      "s": [
+        "1 kare aşağı, 4 kare sola",
+        "1 kare yukarı, 4 kare sola",
+        "1 kare aşağı, 4 kare sağa",
+        "4 kare aşağı, 1 kare sola"
+      ],
+      "a": 0,
+      "e": "Dikey simetride aşağı-yukarı yönü aynı kalır, sağa gitme yönü ise sola döner."
+    }
   ],
   "ilkokul-3-matematik-t6": [
-    { "o": "MAT.3.4.1", "d": 2, "q": "Bir sıklık tablosunda öğrencilerin okuduğu kitap sayıları: Ali 12, Ece 15, Can 9, Selin 15. En çok kitap okuyanlar kimlerdir?", "s": ["Ali ve Can", "Ece ve Selin", "Sadece Ece", "Sadece Can"], "a": 1, "e": "En büyük sayı 15'tir ve hem Ece hem Selin 15 kitap okumuştur. Bu yüzden en çok kitap okuyanlar Ece ve Selin'dir." },
-    { "o": "MAT.3.4.1", "d": 2, "q": "Bir sütun grafiğinde \"Pazartesi: 20, Salı: 35, Çarşamba: 25\" atık pil toplandığı görülüyor. Üç günde toplam kaç atık pil toplanmıştır?", "s": ["60", "70", "80", "55"], "a": 2, "e": "Günlük sayıları toplarız: 20 + 35 + 25 = 80 atık pil." },
-    { "o": "MAT.3.4.1", "d": 3, "q": "Sınıf gezisi için oylama yapıldı: Müze 9, Hayvanat bahçesi 14, Planetaryum 7 oy aldı. Öğretmen gezi yerini çoğunluğa göre seçecek. Hangi karar doğrudur?", "s": ["Müzeye gidilmelidir.", "Planetaryuma gidilmelidir.", "Hayvanat bahçesine gidilmelidir.", "Gezi iptal edilmelidir."], "a": 2, "e": "Veriye dayalı karar verirken en çok oy alanı seçeriz. En çok oyu (14) hayvanat bahçesi almıştır." },
-    { "o": "MAT.3.4.1", "d": 2, "q": "Bir şekil grafiğinde her ★ 5 öğrenciyi gösteriyor. \"Futbol\" satırında 4 tane ★ var. Futbolu kaç öğrenci seçmiştir?", "s": ["4", "9", "20", "45"], "a": 2, "e": "Her yıldız 5 öğrenci olduğuna göre 4 yıldız 4 x 5 = 20 öğrenciyi gösterir." },
-    { "o": "MAT.3.4.1", "d": 2, "q": "Bir tabloya göre sınıftaki 28 öğrencinin 16'sı servisle geliyor, kalanı yürüyerek geliyor. Yürüyerek gelen kaç öğrenci vardır?", "s": ["12", "16", "44", "14"], "a": 0, "e": "Toplam öğrenciden servisle gelenleri çıkarırız: 28 - 16 = 12 öğrenci yürüyerek gelir." },
-    { "o": "MAT.3.4.1", "d": 3, "q": "Bir sütun grafiğinde Pazartesi 18, Salı 24, Çarşamba 15 kitap okunmuştur. En çok ve en az kitap okunan günler arasındaki fark kaçtır?", "s": ["9", "6", "3", "57"], "a": 0, "e": "En çok Salı (24), en az Çarşamba (15) okunmuştur. 24 - 15 = 9." },
-    { "o": "MAT.3.4.1", "d": 3, "q": "Bir şekil grafiğinde her 🍎 2 öğrenciyi gösteriyor. \"Elma\" satırında 6 tane 🍎 var. Elmayı kaç öğrenci seçmiştir?", "s": ["12", "6", "8", "3"], "a": 0, "e": "Her resim 2 öğrenci olduğuna göre 6 x 2 = 12 öğrenci elmayı seçmiştir." },
-    { "o": "MAT.3.4.1", "d": 2, "q": "Sınıfın en çok hangi sporu sevdiğini öğrenmek için hangi soru sorulmalıdır?", "s": ["En sevdiğin spor hangisidir?", "Kaç yaşındasın?", "Okula nasıl geliyorsun?", "En sevdiğin renk nedir?"], "a": 0, "e": "Araştırma sorusu öğrenmek istediğimiz bilgiyle ilgili olmalıdır." },
-    { "o": "MAT.3.4.1", "d": 4, "q": "Sınıfta 30 öğrenci var. 12 öğrenci futbol, 9 öğrenci voleybol seçti, kalanlar basketbol seçti. Basketbolu kaç öğrenci seçti?", "s": ["9", "12", "21", "18"], "a": 0, "e": "Futbol ve voleybolu seçenler 12 + 9 = 21 kişidir. 30 - 21 = 9 öğrenci basketbolu seçmiştir." },
-    { "o": "MAT.3.4.1", "d": 4, "q": "Okul bahçesine dikilecek ağaç için oylamada çam 14, çınar 14, ıhlamur 8 oy aldı. Okul nasıl bir karar vermelidir?", "s": ["Çam ile çınar arasında yeniden oylama yapılmalıdır.", "Ihlamur dikilmelidir.", "Hiç ağaç dikilmemelidir.", "Çam en çok oyu aldığı için dikilmelidir."], "a": 0, "e": "Çam ve çınar eşit oy almıştır. Karar vermek için bu ikisi arasında yeniden oylama yapmak uygundur." }
+    {
+      "o": "MAT.3.4.1",
+      "d": 2,
+      "q": "Bir sıklık tablosunda öğrencilerin okuduğu kitap sayıları: Ali 12, Ece 15, Can 9, Selin 15. En çok kitap okuyanlar kimlerdir?",
+      "s": [
+        "Ali ve Can",
+        "Ece ve Selin",
+        "Sadece Ece",
+        "Sadece Can"
+      ],
+      "a": 1,
+      "e": "En büyük sayı 15'tir ve hem Ece hem Selin 15 kitap okumuştur. Bu yüzden en çok kitap okuyanlar Ece ve Selin'dir."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 2,
+      "q": "Bir sütun grafiğinde \"Pazartesi: 20, Salı: 35, Çarşamba: 25\" atık pil toplandığı görülüyor. Üç günde toplam kaç atık pil toplanmıştır?",
+      "s": [
+        "60",
+        "70",
+        "80",
+        "55"
+      ],
+      "a": 2,
+      "e": "Günlük sayıları toplarız: 20 + 35 + 25 = 80 atık pil."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 3,
+      "q": "Sınıf gezisi için oylama yapıldı: Müze 9, Hayvanat bahçesi 14, Planetaryum 7 oy aldı. Öğretmen gezi yerini çoğunluğa göre seçecek. Hangi karar doğrudur?",
+      "s": [
+        "Müzeye gidilmelidir.",
+        "Planetaryuma gidilmelidir.",
+        "Hayvanat bahçesine gidilmelidir.",
+        "Gezi iptal edilmelidir."
+      ],
+      "a": 2,
+      "e": "Veriye dayalı karar verirken en çok oy alanı seçeriz. En çok oyu (14) hayvanat bahçesi almıştır."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 2,
+      "q": "Bir şekil grafiğinde her ★ 5 öğrenciyi gösteriyor. \"Futbol\" satırında 4 tane ★ var. Futbolu kaç öğrenci seçmiştir?",
+      "s": [
+        "4",
+        "9",
+        "20",
+        "45"
+      ],
+      "a": 2,
+      "e": "Her yıldız 5 öğrenci olduğuna göre 4 yıldız 4 x 5 = 20 öğrenciyi gösterir."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 2,
+      "q": "Bir tabloya göre sınıftaki 28 öğrencinin 16'sı servisle geliyor, kalanı yürüyerek geliyor. Yürüyerek gelen kaç öğrenci vardır?",
+      "s": [
+        "12",
+        "16",
+        "44",
+        "14"
+      ],
+      "a": 0,
+      "e": "Toplam öğrenciden servisle gelenleri çıkarırız: 28 - 16 = 12 öğrenci yürüyerek gelir."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 3,
+      "q": "Bir sütun grafiğinde Pazartesi 18, Salı 24, Çarşamba 15 kitap okunmuştur. En çok ve en az kitap okunan günler arasındaki fark kaçtır?",
+      "s": [
+        "9",
+        "6",
+        "3",
+        "57"
+      ],
+      "a": 0,
+      "e": "En çok Salı (24), en az Çarşamba (15) okunmuştur. 24 - 15 = 9."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 3,
+      "q": "Bir şekil grafiğinde her 🍎 2 öğrenciyi gösteriyor. \"Elma\" satırında 6 tane 🍎 var. Elmayı kaç öğrenci seçmiştir?",
+      "s": [
+        "12",
+        "6",
+        "8",
+        "3"
+      ],
+      "a": 0,
+      "e": "Her resim 2 öğrenci olduğuna göre 6 x 2 = 12 öğrenci elmayı seçmiştir."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 2,
+      "q": "Sınıfın en çok hangi sporu sevdiğini öğrenmek için hangi soru sorulmalıdır?",
+      "s": [
+        "En sevdiğin spor hangisidir?",
+        "Kaç yaşındasın?",
+        "Okula nasıl geliyorsun?",
+        "En sevdiğin renk nedir?"
+      ],
+      "a": 0,
+      "e": "Araştırma sorusu öğrenmek istediğimiz bilgiyle ilgili olmalıdır."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 4,
+      "q": "Sınıfta 30 öğrenci var. 12 öğrenci futbol, 9 öğrenci voleybol seçti, kalanlar basketbol seçti. Basketbolu kaç öğrenci seçti?",
+      "s": [
+        "9",
+        "12",
+        "21",
+        "18"
+      ],
+      "a": 0,
+      "e": "Futbol ve voleybolu seçenler 12 + 9 = 21 kişidir. 30 - 21 = 9 öğrenci basketbolu seçmiştir."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 4,
+      "q": "Okul bahçesine dikilecek ağaç için oylamada çam 14, çınar 14, ıhlamur 8 oy aldı. Okul nasıl bir karar vermelidir?",
+      "s": [
+        "Çam ile çınar arasında yeniden oylama yapılmalıdır.",
+        "Ihlamur dikilmelidir.",
+        "Hiç ağaç dikilmemelidir.",
+        "Çam en çok oyu aldığı için dikilmelidir."
+      ],
+      "a": 0,
+      "e": "Çam ve çınar eşit oy almıştır. Karar vermek için bu ikisi arasında yeniden oylama yapmak uygundur."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 1,
+      "q": "Bir sıklık tablosunda sevilen renkler: Mavi 11, Kırmızı 8, Yeşil 14. En az sevilen renk hangisidir?",
+      "s": [
+        "Kırmızı",
+        "Mavi",
+        "Yeşil",
+        "Mavi ve Kırmızı"
+      ],
+      "a": 0,
+      "e": "Tablodaki en küçük sayı 8 olduğu için en az sevilen renk kırmızıdır."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 1,
+      "q": "Bir çetele tablosunda \"Kedi\" karşısında 2 tane beşlik grup ve 3 tek çizgi var. Kediyi kaç öğrenci seçmiştir?",
+      "s": [
+        "13",
+        "10",
+        "8",
+        "15"
+      ],
+      "a": 0,
+      "e": "2 beşlik grup 10 eder; 3 tek çizgi eklenince 10 + 3 = 13 öğrenci olur."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 2,
+      "q": "Bir nesne grafiğinde her kitap resmi 4 öğrenciyi gösteriyor. \"Masal\" satırında 5 resim varsa masalı kaç öğrenci seçmiştir?",
+      "s": [
+        "20",
+        "9",
+        "16",
+        "24"
+      ],
+      "a": 0,
+      "e": "Her resim 4 öğrenciyi gösterdiği için 5 x 4 = 20 öğrenci masal seçmiştir."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 2,
+      "q": "Bir sütun grafiğinde satılan dondurmalar: Çilekli 16, Çikolatalı 22, Limonlu 12. Toplam kaç dondurma satılmıştır?",
+      "s": [
+        "50",
+        "48",
+        "52",
+        "40"
+      ],
+      "a": 0,
+      "e": "Üç çeşidin toplamı 16 + 22 + 12 = 50 dondurma eder."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 2,
+      "q": "Bir sınıfta en sevilen mevsim soruldu: Yaz 15, İlkbahar 9, Kış 6, Sonbahar 4. Yazı seçenler kışı seçenlerden kaç fazladır?",
+      "s": [
+        "9",
+        "6",
+        "11",
+        "8"
+      ],
+      "a": 0,
+      "e": "Yaz (15) ile kış (6) arasındaki fark 15 - 6 = 9 öğrencidir."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 2,
+      "q": "Bir şekil grafiğinde her ⚽ 3 golü gösteriyor. 3-A sınıfı 18 gol attığına göre grafiğe kaç ⚽ çizilmelidir?",
+      "s": [
+        "6",
+        "5",
+        "9",
+        "15"
+      ],
+      "a": 0,
+      "e": "Her sembol 3 golü temsil ettiği için 18 ÷ 3 = 6 sembol çizilmelidir."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 3,
+      "q": "Sınıf başkanlığı seçiminde Efe 13, Ela 17, Mert 6 oy aldı. Sınıfta oy kullanmayan yoksa sınıf mevcudu kaçtır?",
+      "s": [
+        "36",
+        "30",
+        "34",
+        "38"
+      ],
+      "a": 0,
+      "e": "Tüm oyların toplamı 13 + 17 + 6 = 36 olduğu için sınıf mevcudu 36'dır."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 3,
+      "q": "Bir kantinde bir günde 24 tost, 18 simit ve 30 poğaça satıldı. Kantinci ertesi gün en çok hangisinden hazırlamalıdır?",
+      "s": [
+        "Poğaça",
+        "Tost",
+        "Simit",
+        "Üçünden de 10'ar tane"
+      ],
+      "a": 0,
+      "e": "En çok talep gören ürün 30 satışla poğaça olduğundan en fazla poğaça hazırlanmalıdır."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 3,
+      "q": "32 kişilik sınıfta 14 kişi müziği, 10 kişi resmi, kalanlar ise satrancı seçti. Satrancı kaç öğrenci seçmiştir?",
+      "s": [
+        "8",
+        "6",
+        "10",
+        "12"
+      ],
+      "a": 0,
+      "e": "Müzik ve resmi seçenler 14 + 10 = 24 kişidir. Kalanlar 32 - 24 = 8 öğrencidir."
+    },
+    {
+      "o": "MAT.3.4.1",
+      "d": 3,
+      "q": "Hangi soru bir sınıfta veri toplamak için uygun bir araştırma sorusudur?",
+      "s": [
+        "Sınıfımızdaki öğrencilerin en sevdiği meyve hangisidir?",
+        "Türkiye'nin başkenti neresidir?",
+        "Bir yıl kaç aydır?",
+        "5 kere 4 kaç eder?"
+      ],
+      "a": 0,
+      "e": "Araştırma sorusu farklı kişilerden değişken yanıtlar almayı ve veri toplamayı gerektirir; tek kesin cevabı olan sorular araştırma sorusu değildir."
+    }
   ]
 }

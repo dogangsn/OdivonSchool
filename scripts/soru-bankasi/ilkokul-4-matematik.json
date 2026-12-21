@@ -1,86 +1,1836 @@
 {
   "ilkokul-4-matematik-t1": [
-    { "o": "MAT.4.1.1", "d": 2, "q": "\"İki yüz on beş bin altı yüz yedi\" sayısının rakamlarla yazılışı hangisidir?", "s": ["215 607", "215 670", "250 607", "21 567"], "a": 0, "e": "Önce binler bölüğü yazılır: 215 bin. Sonra birler bölüğü: altı yüz yedi = 607. Sayı 215 607'dir." },
-    { "o": "MAT.4.1.2", "d": 2, "q": "348 925 sayısında 4 rakamının basamak değeri kaçtır?", "s": ["4", "400", "4 000", "40 000"], "a": 3, "e": "348 925 sayısında 4 rakamı on binler basamağındadır. Basamak değeri 4 x 10 000 = 40 000'dir." },
-    { "o": "MAT.4.1.3", "d": 2, "q": "46 782 sayısı en yakın bine yuvarlanırsa hangi sayı elde edilir?", "s": ["46 000", "47 000", "46 800", "50 000"], "a": 1, "e": "En yakın bine yuvarlarken yüzler basamağına bakarız. Yüzler basamağı 7, yani 5 veya daha büyük olduğu için yukarı yuvarlanır: 47 000." },
-    { "o": "MAT.4.1.4", "d": 2, "q": "12 500'den başlayarak biner ileriye ritmik sayan bir öğrenci 16 500'e ulaşmak için kaç sayı daha söylemelidir?", "s": ["3", "4", "5", "40"], "a": 1, "e": "12 500'den sonra biner ileri sayarız: 13 500, 14 500, 15 500, 16 500. 16 500'e ulaşmak için 4 sayı söylenir." },
-    { "o": "MAT.4.1.5", "d": 3, "q": "Bir örüntü 7, 12, 17, 22, ... şeklinde devam ediyor. Bu örüntünün 10. terimi kaçtır?", "s": ["47", "52", "57", "50"], "a": 1, "e": "Örüntü 5'er artıyor. 1. terim 7'dir; 10. terime kadar 9 kez 5 eklenir: 7 + 9 x 5 = 7 + 45 = 52." },
-    { "o": "MAT.4.1.2", "d": 3, "q": "507 340 sayısında 7 rakamının basamak değeri kaçtır?", "s": ["7 000", "700", "70 000", "7"], "a": 0, "e": "507 340 sayısında 7 binler basamağındadır. Basamak değeri 7 000'dir." },
-    { "o": "MAT.4.1.1", "d": 2, "q": "\"Yüz iki bin otuz\" sayısının rakamla yazılışı hangisidir?", "s": ["102 030", "120 030", "102 300", "100 230"], "a": 0, "e": "Yüz iki bin 102 000, otuz 30'dur. 102 000 + 30 = 102 030." },
-    { "o": "MAT.4.1.3", "d": 3, "q": "Hangi sıralama küçükten büyüğe doğrudur?", "s": ["45 099 < 45 909 < 54 090", "45 909 < 45 099 < 54 090", "54 090 < 45 909 < 45 099", "45 099 < 54 090 < 45 909"], "a": 0, "e": "Önce on binler, sonra binler, sonra yüzler basamakları karşılaştırılır. 45 099 en küçük, 54 090 en büyüktür." },
-    { "o": "MAT.4.1.4", "d": 3, "q": "Yüzer geriye ritmik sayıyoruz: 3 400, 3 300, 3 200, ... Bu sayıda 5. söylenen sayı hangisidir?", "s": ["3 000", "3 100", "2 900", "3 500"], "a": 0, "e": "3 400, 3 300, 3 200, 3 100, 3 000. Beşinci sayı 3 000'dir." },
-    { "o": "MAT.4.1.5", "d": 4, "q": "Bir örüntüde 1. adımda 2, 2. adımda 5, 3. adımda 8 kare vardır. 10. adımda kaç kare olur?", "s": ["29", "30", "32", "26"], "a": 0, "e": "Her adımda 3 kare ekleniyor. 10. adım: 2 + 9 x 3 = 29." }
+    {
+      "o": "MAT.4.1.1",
+      "d": 2,
+      "q": "\"İki yüz on beş bin altı yüz yedi\" sayısının rakamlarla yazılışı hangisidir?",
+      "s": [
+        "215 607",
+        "215 670",
+        "250 607",
+        "21 567"
+      ],
+      "a": 0,
+      "e": "Önce binler bölüğü yazılır: 215 bin. Sonra birler bölüğü: altı yüz yedi = 607. Sayı 215 607'dir."
+    },
+    {
+      "o": "MAT.4.1.2",
+      "d": 2,
+      "q": "348 925 sayısında 4 rakamının basamak değeri kaçtır?",
+      "s": [
+        "4",
+        "400",
+        "4 000",
+        "40 000"
+      ],
+      "a": 3,
+      "e": "348 925 sayısında 4 rakamı on binler basamağındadır. Basamak değeri 4 x 10 000 = 40 000'dir."
+    },
+    {
+      "o": "MAT.4.1.3",
+      "d": 2,
+      "q": "46 782 sayısı en yakın bine yuvarlanırsa hangi sayı elde edilir?",
+      "s": [
+        "46 000",
+        "47 000",
+        "46 800",
+        "50 000"
+      ],
+      "a": 1,
+      "e": "En yakın bine yuvarlarken yüzler basamağına bakarız. Yüzler basamağı 7, yani 5 veya daha büyük olduğu için yukarı yuvarlanır: 47 000."
+    },
+    {
+      "o": "MAT.4.1.4",
+      "d": 2,
+      "q": "12 500'den başlayarak biner ileriye ritmik sayan bir öğrenci 16 500'e ulaşmak için kaç sayı daha söylemelidir?",
+      "s": [
+        "3",
+        "4",
+        "5",
+        "40"
+      ],
+      "a": 1,
+      "e": "12 500'den sonra biner ileri sayarız: 13 500, 14 500, 15 500, 16 500. 16 500'e ulaşmak için 4 sayı söylenir."
+    },
+    {
+      "o": "MAT.4.1.5",
+      "d": 3,
+      "q": "Bir örüntü 7, 12, 17, 22, ... şeklinde devam ediyor. Bu örüntünün 10. terimi kaçtır?",
+      "s": [
+        "47",
+        "52",
+        "57",
+        "50"
+      ],
+      "a": 1,
+      "e": "Örüntü 5'er artıyor. 1. terim 7'dir; 10. terime kadar 9 kez 5 eklenir: 7 + 9 x 5 = 7 + 45 = 52."
+    },
+    {
+      "o": "MAT.4.1.2",
+      "d": 3,
+      "q": "507 340 sayısında 7 rakamının basamak değeri kaçtır?",
+      "s": [
+        "7 000",
+        "700",
+        "70 000",
+        "7"
+      ],
+      "a": 0,
+      "e": "507 340 sayısında 7 binler basamağındadır. Basamak değeri 7 000'dir."
+    },
+    {
+      "o": "MAT.4.1.1",
+      "d": 2,
+      "q": "\"Yüz iki bin otuz\" sayısının rakamla yazılışı hangisidir?",
+      "s": [
+        "102 030",
+        "120 030",
+        "102 300",
+        "100 230"
+      ],
+      "a": 0,
+      "e": "Yüz iki bin 102 000, otuz 30'dur. 102 000 + 30 = 102 030."
+    },
+    {
+      "o": "MAT.4.1.3",
+      "d": 3,
+      "q": "Hangi sıralama küçükten büyüğe doğrudur?",
+      "s": [
+        "45 099 < 45 909 < 54 090",
+        "45 909 < 45 099 < 54 090",
+        "54 090 < 45 909 < 45 099",
+        "45 099 < 54 090 < 45 909"
+      ],
+      "a": 0,
+      "e": "Önce on binler, sonra binler, sonra yüzler basamakları karşılaştırılır. 45 099 en küçük, 54 090 en büyüktür."
+    },
+    {
+      "o": "MAT.4.1.4",
+      "d": 3,
+      "q": "Yüzer geriye ritmik sayıyoruz: 3 400, 3 300, 3 200, ... Bu sayıda 5. söylenen sayı hangisidir?",
+      "s": [
+        "3 000",
+        "3 100",
+        "2 900",
+        "3 500"
+      ],
+      "a": 0,
+      "e": "3 400, 3 300, 3 200, 3 100, 3 000. Beşinci sayı 3 000'dir."
+    },
+    {
+      "o": "MAT.4.1.5",
+      "d": 4,
+      "q": "Bir örüntüde 1. adımda 2, 2. adımda 5, 3. adımda 8 kare vardır. 10. adımda kaç kare olur?",
+      "s": [
+        "29",
+        "30",
+        "32",
+        "26"
+      ],
+      "a": 0,
+      "e": "Her adımda 3 kare ekleniyor. 10. adım: 2 + 9 x 3 = 29."
+    },
+    {
+      "o": "MAT.4.1.1",
+      "d": 1,
+      "q": "\"Seksen dört bin beş yüz on iki\" sayısının rakamlarla yazılışı hangisidir?",
+      "s": [
+        "84 512",
+        "84 521",
+        "804 512",
+        "84 052"
+      ],
+      "a": 0,
+      "e": "Binler bölüğünde 84, birler bölüğünde 512 olduğu için sayı 84 512 olarak yazılır."
+    },
+    {
+      "o": "MAT.4.1.1",
+      "d": 2,
+      "q": "405 070 sayısının okunuşu hangisidir?",
+      "s": [
+        "Dört yüz beş bin yetmiş",
+        "Dört yüz elli bin yetmiş",
+        "Dört yüz beş bin yedi yüz",
+        "Kırk beş bin yetmiş"
+      ],
+      "a": 0,
+      "e": "Binler bölüğü 405 (dört yüz beş bin), birler bölüğü 070 (yetmiş) şeklinde okunur."
+    },
+    {
+      "o": "MAT.4.1.2",
+      "d": 1,
+      "q": "629 148 sayısında yüz binler basamağındaki rakam kaçtır?",
+      "s": [
+        "6",
+        "2",
+        "9",
+        "1"
+      ],
+      "a": 0,
+      "e": "Altı basamaklı 629 148 sayısında en soldaki basamak yüz binler basamağıdır ve rakamı 6'dır."
+    },
+    {
+      "o": "MAT.4.1.2",
+      "d": 3,
+      "q": "700 000 + 30 000 + 500 + 8 şeklinde çözümlenen sayı hangisidir?",
+      "s": [
+        "730 508",
+        "703 508",
+        "730 580",
+        "735 008"
+      ],
+      "a": 0,
+      "e": "7 yüz binlik, 3 on binlik, 0 binlik, 5 yüzlük, 0 onluk ve 8 birlik 730 508 sayısını oluşturur."
+    },
+    {
+      "o": "MAT.4.1.3",
+      "d": 2,
+      "q": "73 460 sayısı en yakın yüzlüğe yuvarlandığında hangi sayı elde edilir?",
+      "s": [
+        "73 500",
+        "73 400",
+        "73 000",
+        "74 000"
+      ],
+      "a": 0,
+      "e": "Onlar basamağındaki rakam 6 olduğu için (5 veya daha büyük) sayı yukarı yuvarlanır ve 73 500 olur."
+    },
+    {
+      "o": "MAT.4.1.3",
+      "d": 2,
+      "q": "28 450, 28 540, 28 054, 28 405 sayılarından en büyüğü hangisidir?",
+      "s": [
+        "28 540",
+        "28 450",
+        "28 405",
+        "28 054"
+      ],
+      "a": 0,
+      "e": "Binler bölüğü aynı olan bu sayılarda yüzler basamağı 5 olan 28 540 en büyük sayıdır."
+    },
+    {
+      "o": "MAT.4.1.4",
+      "d": 1,
+      "q": "4 200'den başlayarak yüzer ileriye sayarken 4 500'den hemen sonra hangi sayı söylenir?",
+      "s": [
+        "4 600",
+        "4 510",
+        "5 500",
+        "4 400"
+      ],
+      "a": 0,
+      "e": "Yüzer ileriye ritmik saymada her adımda 100 eklenir; 4 500 + 100 = 4 600 olur."
+    },
+    {
+      "o": "MAT.4.1.4",
+      "d": 3,
+      "q": "9 800'den başlayarak biner geriye ritmik sayıldığında 4. söylenen sayı kaçtır?",
+      "s": [
+        "6 800",
+        "5 800",
+        "7 800",
+        "6 700"
+      ],
+      "a": 0,
+      "e": "Sırasıyla 9 800 (1.), 8 800 (2.), 7 800 (3.), 6 800 (4.) söylenir."
+    },
+    {
+      "o": "MAT.4.1.5",
+      "d": 2,
+      "q": "95, 88, 81, 74, ... şeklinde azalan örüntünün sonraki terimi kaçtır?",
+      "s": [
+        "67",
+        "66",
+        "68",
+        "65"
+      ],
+      "a": 0,
+      "e": "Örüntü her adımda 7 azalmaktadır; 74 - 7 = 67 olur."
+    },
+    {
+      "o": "MAT.4.1.5",
+      "d": 3,
+      "q": "1. adımda 4, 2. adımda 9, 3. adımda 14 nokta olan örüntünün 6. adımında kaç nokta vardır?",
+      "s": [
+        "29",
+        "24",
+        "34",
+        "28"
+      ],
+      "a": 0,
+      "e": "Her adımda 5 artar: 4, 9, 14, 19, 24, 29. Altıncı adımda 29 nokta olur."
+    }
   ],
   "ilkokul-4-matematik-t2": [
-    { "o": "MAT.4.1.6", "d": 2, "q": "7/4 kesri nasıl bir kesirdir ve tam sayılı kesir olarak nasıl yazılır?", "s": ["Bileşik kesirdir, 1 3/4", "Basit kesirdir, 1 3/4", "Bileşik kesirdir, 3 1/4", "Basit kesirdir, 7 1/4"], "a": 0, "e": "Payı paydasından büyük olan kesir bileşik kesirdir. 7/4 içinde 1 tane 4/4 (bir bütün) ve 3/4 vardır: 1 3/4." },
-    { "o": "MAT.4.1.9", "d": 2, "q": "Hangi sıralama doğrudur?", "s": ["2/9 < 5/9 < 7/9", "7/9 < 5/9 < 2/9", "5/9 < 2/9 < 7/9", "2/9 < 7/9 < 5/9"], "a": 0, "e": "Paydaları eşit kesirlerde payı büyük olan kesir daha büyüktür. Paylar 2 < 5 < 7 olduğundan 2/9 < 5/9 < 7/9." },
-    { "o": "MAT.4.1.11", "d": 2, "q": "3/8 + 4/8 işleminin sonucu kaçtır?", "s": ["7/16", "7/8", "1/8", "12/8"], "a": 1, "e": "Paydaları eşit kesirler toplanırken paylar toplanır, payda aynen yazılır: 3/8 + 4/8 = 7/8. Paydaları toplamak yaygın bir hatadır." },
-    { "o": "MAT.4.1.11", "d": 2, "q": "9/10 - 4/10 işleminin sonucu kaçtır?", "s": ["5/0", "5/20", "5/10", "13/10"], "a": 2, "e": "Paydaları eşit kesirlerde çıkarma yaparken payları çıkarır, paydayı aynen yazarız: 9/10 - 4/10 = 5/10." },
-    { "o": "MAT.4.1.10", "d": 3, "q": "Bir sınıftaki 24 öğrencinin 3/8'i gözlük takıyor. Gözlük takan kaç öğrenci vardır?", "s": ["3", "8", "9", "16"], "a": 2, "e": "Önce 24'ü 8 eş parçaya böleriz: 24 ÷ 8 = 3. Sonra 3 parçayı alırız: 3 x 3 = 9 öğrenci." },
-    { "o": "MAT.4.1.7", "d": 3, "q": "Hangi kesir 1/2'ye denktir?", "s": ["3/6", "2/3", "1/4", "3/5"], "a": 0, "e": "3/6 kesrinde pay, paydanın yarısıdır. Bu yüzden 3/6 = 1/2'dir." },
-    { "o": "MAT.4.1.8", "d": 3, "q": "Birim kesirlerden hangisi en büyüktür?", "s": ["1/3", "1/5", "1/8", "1/10"], "a": 0, "e": "Birim kesirlerde payda küçüldükçe parça büyür. En küçük payda 3 olduğu için 1/3 en büyüktür." },
-    { "o": "MAT.4.1.10", "d": 4, "q": "Bir sayının 1/4'ü 9'dur. Bu sayının tamamı kaçtır?", "s": ["36", "13", "27", "9"], "a": 0, "e": "Dört eş parçadan biri 9 ise tamamı 4 x 9 = 36'dır." },
-    { "o": "MAT.4.1.12", "d": 4, "q": "Bir pastanın 2/8'ini Ali, 3/8'ini Ece yedi. Pastanın kaçta kaçı kaldı?", "s": ["3/8", "5/8", "1/8", "5/16"], "a": 0, "e": "Yenen kısım 2/8 + 3/8 = 5/8'dir. Kalan 8/8 - 5/8 = 3/8'dir." },
-    { "o": "MAT.4.1.13", "d": 3, "q": "3 kilometre kaç metredir?", "s": ["3 000 metre", "300 metre", "30 metre", "30 000 metre"], "a": 0, "e": "1 kilometre 1 000 metredir. 3 x 1 000 = 3 000 metre." }
+    {
+      "o": "MAT.4.1.6",
+      "d": 2,
+      "q": "7/4 kesri nasıl bir kesirdir ve tam sayılı kesir olarak nasıl yazılır?",
+      "s": [
+        "Bileşik kesirdir, 1 3/4",
+        "Basit kesirdir, 1 3/4",
+        "Bileşik kesirdir, 3 1/4",
+        "Basit kesirdir, 7 1/4"
+      ],
+      "a": 0,
+      "e": "Payı paydasından büyük olan kesir bileşik kesirdir. 7/4 içinde 1 tane 4/4 (bir bütün) ve 3/4 vardır: 1 3/4."
+    },
+    {
+      "o": "MAT.4.1.9",
+      "d": 2,
+      "q": "Hangi sıralama doğrudur?",
+      "s": [
+        "2/9 < 5/9 < 7/9",
+        "7/9 < 5/9 < 2/9",
+        "5/9 < 2/9 < 7/9",
+        "2/9 < 7/9 < 5/9"
+      ],
+      "a": 0,
+      "e": "Paydaları eşit kesirlerde payı büyük olan kesir daha büyüktür. Paylar 2 < 5 < 7 olduğundan 2/9 < 5/9 < 7/9."
+    },
+    {
+      "o": "MAT.4.1.11",
+      "d": 2,
+      "q": "3/8 + 4/8 işleminin sonucu kaçtır?",
+      "s": [
+        "7/16",
+        "7/8",
+        "1/8",
+        "12/8"
+      ],
+      "a": 1,
+      "e": "Paydaları eşit kesirler toplanırken paylar toplanır, payda aynen yazılır: 3/8 + 4/8 = 7/8. Paydaları toplamak yaygın bir hatadır."
+    },
+    {
+      "o": "MAT.4.1.11",
+      "d": 2,
+      "q": "9/10 - 4/10 işleminin sonucu kaçtır?",
+      "s": [
+        "5/0",
+        "5/20",
+        "5/10",
+        "13/10"
+      ],
+      "a": 2,
+      "e": "Paydaları eşit kesirlerde çıkarma yaparken payları çıkarır, paydayı aynen yazarız: 9/10 - 4/10 = 5/10."
+    },
+    {
+      "o": "MAT.4.1.10",
+      "d": 3,
+      "q": "Bir sınıftaki 24 öğrencinin 3/8'i gözlük takıyor. Gözlük takan kaç öğrenci vardır?",
+      "s": [
+        "3",
+        "8",
+        "9",
+        "16"
+      ],
+      "a": 2,
+      "e": "Önce 24'ü 8 eş parçaya böleriz: 24 ÷ 8 = 3. Sonra 3 parçayı alırız: 3 x 3 = 9 öğrenci."
+    },
+    {
+      "o": "MAT.4.1.7",
+      "d": 3,
+      "q": "Hangi kesir 1/2'ye denktir?",
+      "s": [
+        "3/6",
+        "2/3",
+        "1/4",
+        "3/5"
+      ],
+      "a": 0,
+      "e": "3/6 kesrinde pay, paydanın yarısıdır. Bu yüzden 3/6 = 1/2'dir."
+    },
+    {
+      "o": "MAT.4.1.8",
+      "d": 3,
+      "q": "Birim kesirlerden hangisi en büyüktür?",
+      "s": [
+        "1/3",
+        "1/5",
+        "1/8",
+        "1/10"
+      ],
+      "a": 0,
+      "e": "Birim kesirlerde payda küçüldükçe parça büyür. En küçük payda 3 olduğu için 1/3 en büyüktür."
+    },
+    {
+      "o": "MAT.4.1.10",
+      "d": 4,
+      "q": "Bir sayının 1/4'ü 9'dur. Bu sayının tamamı kaçtır?",
+      "s": [
+        "36",
+        "13",
+        "27",
+        "9"
+      ],
+      "a": 0,
+      "e": "Dört eş parçadan biri 9 ise tamamı 4 x 9 = 36'dır."
+    },
+    {
+      "o": "MAT.4.1.12",
+      "d": 4,
+      "q": "Bir pastanın 2/8'ini Ali, 3/8'ini Ece yedi. Pastanın kaçta kaçı kaldı?",
+      "s": [
+        "3/8",
+        "5/8",
+        "1/8",
+        "5/16"
+      ],
+      "a": 0,
+      "e": "Yenen kısım 2/8 + 3/8 = 5/8'dir. Kalan 8/8 - 5/8 = 3/8'dir."
+    },
+    {
+      "o": "MAT.4.1.13",
+      "d": 3,
+      "q": "3 kilometre kaç metredir?",
+      "s": [
+        "3 000 metre",
+        "300 metre",
+        "30 metre",
+        "30 000 metre"
+      ],
+      "a": 0,
+      "e": "1 kilometre 1 000 metredir. 3 x 1 000 = 3 000 metre."
+    },
+    {
+      "o": "MAT.4.1.6",
+      "d": 1,
+      "q": "Aşağıdaki kesirlerden hangisi basit kesirdir?",
+      "s": [
+        "5/9",
+        "9/9",
+        "11/8",
+        "1 tam 2/5"
+      ],
+      "a": 0,
+      "e": "Payı paydasından küçük olan kesirler basit kesirdir; 5 < 9 olduğu için 5/9 basit kesirdir."
+    },
+    {
+      "o": "MAT.4.1.6",
+      "d": 2,
+      "q": "2 tam 1/3 tam sayılı kesrinin bileşik kesir olarak yazılışı hangisidir?",
+      "s": [
+        "7/3",
+        "6/3",
+        "5/3",
+        "8/3"
+      ],
+      "a": 0,
+      "e": "Tam kısım ile payda çarpılıp pay eklenir: (2 x 3) + 1 = 7, payda 3 kalır ve 7/3 elde edilir."
+    },
+    {
+      "o": "MAT.4.1.7",
+      "d": 2,
+      "q": "Aşağıdaki kesirlerden hangisi 2/3 kesrine denktir?",
+      "s": [
+        "6/9",
+        "4/9",
+        "3/6",
+        "6/12"
+      ],
+      "a": 0,
+      "e": "2/3 kesrinin pay ve paydası 3 ile genişletildiğinde (2x3)/(3x3) = 6/9 denk kesri elde edilir."
+    },
+    {
+      "o": "MAT.4.1.8",
+      "d": 1,
+      "q": "1/3, 1/7, 1/5, 1/10 birim kesirlerinden en küçüğü hangisidir?",
+      "s": [
+        "1/10",
+        "1/3",
+        "1/5",
+        "1/7"
+      ],
+      "a": 0,
+      "e": "Birim kesirlerde payda büyüdükçe kesrin değeri küçülür; bu nedenle en küçük kesir 1/10'dur."
+    },
+    {
+      "o": "MAT.4.1.9",
+      "d": 2,
+      "q": "4/12, 9/12, 2/12, 7/12 kesirlerinin büyükten küçüğe sıralanışı hangisidir?",
+      "s": [
+        "9/12 > 7/12 > 4/12 > 2/12",
+        "2/12 > 4/12 > 7/12 > 9/12",
+        "9/12 > 4/12 > 7/12 > 2/12",
+        "7/12 > 9/12 > 4/12 > 2/12"
+      ],
+      "a": 0,
+      "e": "Paydaları eşit kesirlerde payı büyük olan kesir daha büyüktür: 9 > 7 > 4 > 2."
+    },
+    {
+      "o": "MAT.4.1.10",
+      "d": 2,
+      "q": "35 cevizin 2/5'ini yiyen Kerem kaç ceviz yemiştir?",
+      "s": [
+        "14",
+        "7",
+        "21",
+        "10"
+      ],
+      "a": 0,
+      "e": "35'in 1/5'i 35 ÷ 5 = 7'dir. 2/5'i ise 7 x 2 = 14 ceviz eder."
+    },
+    {
+      "o": "MAT.4.1.10",
+      "d": 3,
+      "q": "3/7'si 15 olan sayının tamamı kaçtır?",
+      "s": [
+        "35",
+        "45",
+        "21",
+        "28"
+      ],
+      "a": 0,
+      "e": "3 parçası 15 ise 1 parçası 15 ÷ 3 = 5 olur. Tamamı 7 parça olduğundan 5 x 7 = 35'tir."
+    },
+    {
+      "o": "MAT.4.1.11",
+      "d": 1,
+      "q": "5/12 + 4/12 işleminin sonucu kaçtır?",
+      "s": [
+        "9/12",
+        "9/24",
+        "1/12",
+        "8/12"
+      ],
+      "a": 0,
+      "e": "Paydaları eşit kesirler toplanırken paylar toplanır (5 + 4 = 9), ortak payda (12) aynen yazılır."
+    },
+    {
+      "o": "MAT.4.1.12",
+      "d": 3,
+      "q": "Bir su deposunun 7/10'u doludur. Depodaki suyun 4/10'u kullanılırsa deponun kaçta kaçı dolu kalır?",
+      "s": [
+        "3/10",
+        "4/10",
+        "2/10",
+        "11/10"
+      ],
+      "a": 0,
+      "e": "7/10'dan 4/10 çıkarıldığında (7 - 4)/10 = 3/10 dolu kalır."
+    },
+    {
+      "o": "MAT.4.1.13",
+      "d": 2,
+      "q": "4 kilogram 250 gram kaç gram eder?",
+      "s": [
+        "4 250 g",
+        "425 g",
+        "4 025 g",
+        "42 500 g"
+      ],
+      "a": 0,
+      "e": "1 kilogram 1 000 gramdır. 4 kg = 4 000 g; 4 000 + 250 = 4 250 gram eder."
+    }
   ],
   "ilkokul-4-matematik-t3": [
-    { "o": "MAT.4.2.4", "d": 2, "q": "Zihinden hesapla: 36 x 100 = ?", "s": ["360", "3 600", "36 000", "3 060"], "a": 1, "e": "Bir sayıyı 100 ile çarparken sayının sağına iki sıfır ekleriz: 36 x 100 = 3 600." },
-    { "o": "MAT.4.2.4", "d": 2, "q": "Zihinden hesapla: 4 500 ÷ 10 = ?", "s": ["45", "450", "4 500", "45 000"], "a": 1, "e": "Sonu sıfırla biten bir sayıyı 10'a bölerken sağdaki bir sıfırı sileriz: 4 500 ÷ 10 = 450." },
-    { "o": "MAT.4.2.5", "d": 2, "q": "Bir okulda 12 sınıf var ve her sınıfta 26 öğrenci okuyor. Okulda toplam kaç öğrenci vardır?", "s": ["38", "302", "312", "322"], "a": 2, "e": "12 x 26 = (10 x 26) + (2 x 26) = 260 + 52 = 312 öğrenci." },
-    { "o": "MAT.4.2.7", "d": 3, "q": "Bir kırtasiyeci 15 lira olan defterlerden 8 tane sattı ve 200 lira aldı. Müşteriye kaç lira para üstü vermelidir?", "s": ["80", "120", "185", "95"], "a": 0, "e": "Önce defterlerin tutarını buluruz: 8 x 15 = 120 lira. Sonra para üstünü: 200 - 120 = 80 lira." },
-    { "o": "MAT.4.2.8", "d": 3, "q": "\"Bir çiftçi 156 yumurtayı 12'şerli kolilere yerleştiriyor.\" Bu bilgiyle hangi soru sorulursa çözümü 156 ÷ 12 işlemiyle bulunur?", "s": ["Çiftçi kaç koli kullanır?", "Her kolide kaç yumurta vardır?", "Çiftçinin kaç tavuğu vardır?", "Yumurtalar kaç liradır?"], "a": 0, "e": "Toplam yumurtayı bir kolideki yumurta sayısına bölersek koli sayısını buluruz: 156 ÷ 12 = 13 koli." },
-    { "o": "MAT.4.2.1", "d": 3, "q": "Zihinden hesapla: 498 + 250 = ?", "s": ["748", "738", "758", "648"], "a": 0, "e": "498'i 500 yapıp 2 çıkarırız: 500 + 250 = 750, 750 - 2 = 748." },
-    { "o": "MAT.4.2.2", "d": 3, "q": "5 004 - 1 997 işleminin sonucu kaçtır?", "s": ["3 007", "3 017", "4 007", "3 107"], "a": 0, "e": "5 004 - 2 000 = 3 004. 2 000 yerine 1 997 çıkardığımız için 3 ekleriz: 3 007." },
-    { "o": "MAT.4.2.3", "d": 3, "q": "52 x 19 işleminin sonucu yaklaşık kaçtır?", "s": ["1 000", "100", "500", "10 000"], "a": 0, "e": "52 yaklaşık 50, 19 yaklaşık 20'dir. 50 x 20 = 1 000. Gerçek sonuç 988'dir." },
-    { "o": "MAT.4.2.4", "d": 3, "q": "Zihinden hesapla: 25 x 8 = ?", "s": ["200", "180", "250", "208"], "a": 0, "e": "25 x 4 = 100'dür. 8, 4'ün iki katı olduğu için 25 x 8 = 200." },
-    { "o": "MAT.4.2.7", "d": 4, "q": "Bir otobüs bir seferde 45 yolcu taşıyor. 360 yolcuyu taşımak için en az kaç sefer yapmalıdır?", "s": ["8", "9", "7", "45"], "a": 0, "e": "360 ÷ 45 = 8. Otobüs 8 seferde 360 yolcuyu taşır." }
+    {
+      "o": "MAT.4.2.4",
+      "d": 2,
+      "q": "Zihinden hesapla: 36 x 100 = ?",
+      "s": [
+        "360",
+        "3 600",
+        "36 000",
+        "3 060"
+      ],
+      "a": 1,
+      "e": "Bir sayıyı 100 ile çarparken sayının sağına iki sıfır ekleriz: 36 x 100 = 3 600."
+    },
+    {
+      "o": "MAT.4.2.4",
+      "d": 2,
+      "q": "Zihinden hesapla: 4 500 ÷ 10 = ?",
+      "s": [
+        "45",
+        "450",
+        "4 500",
+        "45 000"
+      ],
+      "a": 1,
+      "e": "Sonu sıfırla biten bir sayıyı 10'a bölerken sağdaki bir sıfırı sileriz: 4 500 ÷ 10 = 450."
+    },
+    {
+      "o": "MAT.4.2.5",
+      "d": 2,
+      "q": "Bir okulda 12 sınıf var ve her sınıfta 26 öğrenci okuyor. Okulda toplam kaç öğrenci vardır?",
+      "s": [
+        "38",
+        "302",
+        "312",
+        "322"
+      ],
+      "a": 2,
+      "e": "12 x 26 = (10 x 26) + (2 x 26) = 260 + 52 = 312 öğrenci."
+    },
+    {
+      "o": "MAT.4.2.7",
+      "d": 3,
+      "q": "Bir kırtasiyeci 15 lira olan defterlerden 8 tane sattı ve 200 lira aldı. Müşteriye kaç lira para üstü vermelidir?",
+      "s": [
+        "80",
+        "120",
+        "185",
+        "95"
+      ],
+      "a": 0,
+      "e": "Önce defterlerin tutarını buluruz: 8 x 15 = 120 lira. Sonra para üstünü: 200 - 120 = 80 lira."
+    },
+    {
+      "o": "MAT.4.2.8",
+      "d": 3,
+      "q": "\"Bir çiftçi 156 yumurtayı 12'şerli kolilere yerleştiriyor.\" Bu bilgiyle hangi soru sorulursa çözümü 156 ÷ 12 işlemiyle bulunur?",
+      "s": [
+        "Çiftçi kaç koli kullanır?",
+        "Her kolide kaç yumurta vardır?",
+        "Çiftçinin kaç tavuğu vardır?",
+        "Yumurtalar kaç liradır?"
+      ],
+      "a": 0,
+      "e": "Toplam yumurtayı bir kolideki yumurta sayısına bölersek koli sayısını buluruz: 156 ÷ 12 = 13 koli."
+    },
+    {
+      "o": "MAT.4.2.1",
+      "d": 3,
+      "q": "Zihinden hesapla: 498 + 250 = ?",
+      "s": [
+        "748",
+        "738",
+        "758",
+        "648"
+      ],
+      "a": 0,
+      "e": "498'i 500 yapıp 2 çıkarırız: 500 + 250 = 750, 750 - 2 = 748."
+    },
+    {
+      "o": "MAT.4.2.2",
+      "d": 3,
+      "q": "5 004 - 1 997 işleminin sonucu kaçtır?",
+      "s": [
+        "3 007",
+        "3 017",
+        "4 007",
+        "3 107"
+      ],
+      "a": 0,
+      "e": "5 004 - 2 000 = 3 004. 2 000 yerine 1 997 çıkardığımız için 3 ekleriz: 3 007."
+    },
+    {
+      "o": "MAT.4.2.3",
+      "d": 3,
+      "q": "52 x 19 işleminin sonucu yaklaşık kaçtır?",
+      "s": [
+        "1 000",
+        "100",
+        "500",
+        "10 000"
+      ],
+      "a": 0,
+      "e": "52 yaklaşık 50, 19 yaklaşık 20'dir. 50 x 20 = 1 000. Gerçek sonuç 988'dir."
+    },
+    {
+      "o": "MAT.4.2.4",
+      "d": 3,
+      "q": "Zihinden hesapla: 25 x 8 = ?",
+      "s": [
+        "200",
+        "180",
+        "250",
+        "208"
+      ],
+      "a": 0,
+      "e": "25 x 4 = 100'dür. 8, 4'ün iki katı olduğu için 25 x 8 = 200."
+    },
+    {
+      "o": "MAT.4.2.7",
+      "d": 4,
+      "q": "Bir otobüs bir seferde 45 yolcu taşıyor. 360 yolcuyu taşımak için en az kaç sefer yapmalıdır?",
+      "s": [
+        "8",
+        "9",
+        "7",
+        "45"
+      ],
+      "a": 0,
+      "e": "360 ÷ 45 = 8. Otobüs 8 seferde 360 yolcuyu taşır."
+    },
+    {
+      "o": "MAT.4.2.1",
+      "d": 1,
+      "q": "Zihinden hesapla: 340 + 260 = ?",
+      "s": [
+        "600",
+        "500",
+        "590",
+        "610"
+      ],
+      "a": 0,
+      "e": "Yüzlükleri toplarsak 300 + 200 = 500, onlukları toplarsak 40 + 60 = 100; toplam 500 + 100 = 600 olur."
+    },
+    {
+      "o": "MAT.4.2.2",
+      "d": 2,
+      "q": "3 475 + 2 846 işleminin sonucu kaçtır?",
+      "s": [
+        "6 321",
+        "6 221",
+        "5 321",
+        "6 311"
+      ],
+      "a": 0,
+      "e": "Basamaklar elde verilerek toplandığında 3 475 + 2 846 = 6 321 bulunur."
+    },
+    {
+      "o": "MAT.4.2.2",
+      "d": 2,
+      "q": "6 210 - 2 745 işleminin sonucu kaçtır?",
+      "s": [
+        "3 465",
+        "3 565",
+        "4 465",
+        "3 475"
+      ],
+      "a": 0,
+      "e": "Onluk bozarak çıkarma yapıldığında 6 210 - 2 745 = 3 465 elde edilir."
+    },
+    {
+      "o": "MAT.4.2.3",
+      "d": 2,
+      "q": "298 ÷ 6 işleminin tahmini sonucu, 298 en yakın yüzlüğe yuvarlandığında kaç olur?",
+      "s": [
+        "50",
+        "40",
+        "60",
+        "30"
+      ],
+      "a": 0,
+      "e": "298 en yakın yüzlüğe yuvarlanınca 300 olur; 300 ÷ 6 = 50 tahmini sonucu bulunur."
+    },
+    {
+      "o": "MAT.4.2.4",
+      "d": 1,
+      "q": "Zihinden hesapla: 72 x 10 = ?",
+      "s": [
+        "720",
+        "7 200",
+        "702",
+        "82"
+      ],
+      "a": 0,
+      "e": "Bir doğal sayıyı 10 ile kısa yoldan çarpmak için sayının sağına bir sıfır eklenir: 720."
+    },
+    {
+      "o": "MAT.4.2.5",
+      "d": 2,
+      "q": "24 x 15 işleminin sonucu kaçtır?",
+      "s": [
+        "360",
+        "340",
+        "350",
+        "380"
+      ],
+      "a": 0,
+      "e": "24 x 10 = 240 ve 24 x 5 = 120; toplamları 240 + 120 = 360 eder."
+    },
+    {
+      "o": "MAT.4.2.5",
+      "d": 3,
+      "q": "378 ÷ 9 işleminin sonucu kaçtır?",
+      "s": [
+        "42",
+        "41",
+        "43",
+        "38"
+      ],
+      "a": 0,
+      "e": "37'de 9 dört kez vardır (36), kalan 1 ile 8 inerek 18 olur; 18 ÷ 9 = 2. Bölüm 42'dir."
+    },
+    {
+      "o": "MAT.4.2.6",
+      "d": 2,
+      "q": "\"12 sayısını 4 ile çarp, bulduğun sonuçtan 18 çıkar.\" yönergesinin sonucu kaçtır?",
+      "s": [
+        "30",
+        "28",
+        "32",
+        "66"
+      ],
+      "a": 0,
+      "e": "Önce 12 x 4 = 48 bulunur, ardından 48 - 18 = 30 elde edilir."
+    },
+    {
+      "o": "MAT.4.2.7",
+      "d": 3,
+      "q": "Bir çiftçi 145 kg elmayı 5 kg'lık kasalara doldurup her kasayı 30 TL'ye sattı. Toplam kaç TL kazandı?",
+      "s": [
+        "870 TL",
+        "840 TL",
+        "900 TL",
+        "725 TL"
+      ],
+      "a": 0,
+      "e": "Kasa sayısı 145 ÷ 5 = 29'dur. Toplam gelir 29 x 30 = 870 TL olur."
+    },
+    {
+      "o": "MAT.4.2.9",
+      "d": 3,
+      "q": "48 ÷ 6 = 20 - ___ eşitliğinde boş yere hangi sayı gelmelidir?",
+      "s": [
+        "12",
+        "8",
+        "14",
+        "10"
+      ],
+      "a": 0,
+      "e": "Sol taraf 48 ÷ 6 = 8'dir. 20 - 12 = 8 olduğu için boş yere 12 gelmelidir."
+    }
   ],
   "ilkokul-4-matematik-t4": [
-    { "o": "MAT.4.3.1", "d": 2, "q": "Açınımı 6 eş kareden oluşan bir kâğıt katlanınca hangi geometrik cisim oluşur?", "s": ["Küp", "Silindir", "Üçgen prizma", "Koni"], "a": 0, "e": "Küpün 6 yüzü vardır ve hepsi eş karedir. Bu yüzden 6 eş kareden oluşan açınım katlanınca küp oluşur." },
-    { "o": "MAT.4.3.2", "d": 2, "q": "Üç kenarının uzunluğu da birbirine eşit olan üçgene ne ad verilir?", "s": ["Eşkenar üçgen", "İkizkenar üçgen", "Çeşitkenar üçgen", "Dik üçgen"], "a": 0, "e": "Üçgenler kenarlarına göre adlandırılır: Üç kenarı eşitse eşkenar, iki kenarı eşitse ikizkenar, hiçbir kenarı eşit değilse çeşitkenar üçgendir." },
-    { "o": "MAT.4.3.2", "d": 2, "q": "Kare ile dikdörtgenin ortak özelliği hangisidir?", "s": ["Dört köşesinin de dik açı olması", "Dört kenarının da her zaman eşit olması", "Üç kenarının olması", "Hiç köşesinin olmaması"], "a": 0, "e": "Kare ve dikdörtgenin 4 kenarı ve 4 dik açısı vardır. Ancak karede bütün kenarlar eşitken, dikdörtgende yalnızca karşılıklı kenarlar eşittir." },
-    { "o": "MAT.4.3.3", "d": 2, "q": "Bir bahçenin çevresini ölçmek için en uygun araç hangisidir?", "s": ["Şerit metre", "Gönye", "İletki", "Terazi"], "a": 0, "e": "Uzun mesafeleri ölçmek için şerit metre kullanılır. İletki açı ölçer, terazi kütle ölçer, gönye ise dik açı çizmeye yarar." },
-    { "o": "MAT.4.3.4", "d": 3, "q": "Bir masanın üstü 24 tane eş defterle boşluksuz kaplanıyor. Aynı masa defterden daha büyük olan eş kitaplarla kaplanırsa kitap sayısı için ne söylenebilir?", "s": ["24'ten az olur.", "24'ten fazla olur.", "Tam 24 olur.", "Masa kaplanamaz."], "a": 0, "e": "Alanı ölçerken büyük birim kullanırsak daha az sayıda birim gerekir. Kitaplar defterden büyük olduğu için 24'ten az kitap yeter." },
-    { "o": "MAT.4.3.1", "d": 3, "q": "Açınımında 2 kare ve 4 dikdörtgen bulunan cisim hangisidir?", "s": ["Kare prizma", "Küp", "Üçgen prizma", "Silindir"], "a": 0, "e": "Kare prizmanın alt ve üst yüzleri kare, yan yüzleri dikdörtgendir." },
-    { "o": "MAT.4.3.2", "d": 3, "q": "İki kenarı eşit, üçüncü kenarı farklı olan üçgene ne ad verilir?", "s": ["İkizkenar üçgen", "Eşkenar üçgen", "Çeşitkenar üçgen", "Dik kenar üçgen"], "a": 0, "e": "İki kenarı eşit üçgen ikizkenar, üç kenarı eşit üçgen eşkenar, kenarları farklı üçgen çeşitkenardır." },
-    { "o": "MAT.4.3.2", "d": 4, "q": "Kenarları 4 cm, 6 cm ve 7 cm olan bir üçgen hangi türdedir?", "s": ["Çeşitkenar üçgen", "Eşkenar üçgen", "İkizkenar üçgen", "Kare"], "a": 0, "e": "Üç kenarın uzunlukları birbirinden farklıdır. Bu üçgen çeşitkenar üçgendir." },
-    { "o": "MAT.4.3.3", "d": 3, "q": "Kısa kenarı 8 cm, uzun kenarı 12 cm olan dikdörtgenin çevre uzunluğu kaç cm'dir?", "s": ["40", "20", "96", "32"], "a": 0, "e": "Çevre = 8 + 12 + 8 + 12 = 40 cm." },
-    { "o": "MAT.4.3.4", "d": 4, "q": "Bir masa 15 eş defterle boşluksuz kaplanıyor. Daha büyük bir defter kullanılırsa kaç defter gerekir?", "s": ["15'ten az", "15'ten çok", "Yine 15", "30"], "a": 0, "e": "Alan ölçerken birim büyüdükçe gereken birim sayısı azalır." }
+    {
+      "o": "MAT.4.3.1",
+      "d": 2,
+      "q": "Açınımı 6 eş kareden oluşan bir kâğıt katlanınca hangi geometrik cisim oluşur?",
+      "s": [
+        "Küp",
+        "Silindir",
+        "Üçgen prizma",
+        "Koni"
+      ],
+      "a": 0,
+      "e": "Küpün 6 yüzü vardır ve hepsi eş karedir. Bu yüzden 6 eş kareden oluşan açınım katlanınca küp oluşur."
+    },
+    {
+      "o": "MAT.4.3.2",
+      "d": 2,
+      "q": "Üç kenarının uzunluğu da birbirine eşit olan üçgene ne ad verilir?",
+      "s": [
+        "Eşkenar üçgen",
+        "İkizkenar üçgen",
+        "Çeşitkenar üçgen",
+        "Dik üçgen"
+      ],
+      "a": 0,
+      "e": "Üçgenler kenarlarına göre adlandırılır: Üç kenarı eşitse eşkenar, iki kenarı eşitse ikizkenar, hiçbir kenarı eşit değilse çeşitkenar üçgendir."
+    },
+    {
+      "o": "MAT.4.3.2",
+      "d": 2,
+      "q": "Kare ile dikdörtgenin ortak özelliği hangisidir?",
+      "s": [
+        "Dört köşesinin de dik açı olması",
+        "Dört kenarının da her zaman eşit olması",
+        "Üç kenarının olması",
+        "Hiç köşesinin olmaması"
+      ],
+      "a": 0,
+      "e": "Kare ve dikdörtgenin 4 kenarı ve 4 dik açısı vardır. Ancak karede bütün kenarlar eşitken, dikdörtgende yalnızca karşılıklı kenarlar eşittir."
+    },
+    {
+      "o": "MAT.4.3.3",
+      "d": 2,
+      "q": "Bir bahçenin çevresini ölçmek için en uygun araç hangisidir?",
+      "s": [
+        "Şerit metre",
+        "Gönye",
+        "İletki",
+        "Terazi"
+      ],
+      "a": 0,
+      "e": "Uzun mesafeleri ölçmek için şerit metre kullanılır. İletki açı ölçer, terazi kütle ölçer, gönye ise dik açı çizmeye yarar."
+    },
+    {
+      "o": "MAT.4.3.4",
+      "d": 3,
+      "q": "Bir masanın üstü 24 tane eş defterle boşluksuz kaplanıyor. Aynı masa defterden daha büyük olan eş kitaplarla kaplanırsa kitap sayısı için ne söylenebilir?",
+      "s": [
+        "24'ten az olur.",
+        "24'ten fazla olur.",
+        "Tam 24 olur.",
+        "Masa kaplanamaz."
+      ],
+      "a": 0,
+      "e": "Alanı ölçerken büyük birim kullanırsak daha az sayıda birim gerekir. Kitaplar defterden büyük olduğu için 24'ten az kitap yeter."
+    },
+    {
+      "o": "MAT.4.3.1",
+      "d": 3,
+      "q": "Açınımında 2 kare ve 4 dikdörtgen bulunan cisim hangisidir?",
+      "s": [
+        "Kare prizma",
+        "Küp",
+        "Üçgen prizma",
+        "Silindir"
+      ],
+      "a": 0,
+      "e": "Kare prizmanın alt ve üst yüzleri kare, yan yüzleri dikdörtgendir."
+    },
+    {
+      "o": "MAT.4.3.2",
+      "d": 3,
+      "q": "İki kenarı eşit, üçüncü kenarı farklı olan üçgene ne ad verilir?",
+      "s": [
+        "İkizkenar üçgen",
+        "Eşkenar üçgen",
+        "Çeşitkenar üçgen",
+        "Dik kenar üçgen"
+      ],
+      "a": 0,
+      "e": "İki kenarı eşit üçgen ikizkenar, üç kenarı eşit üçgen eşkenar, kenarları farklı üçgen çeşitkenardır."
+    },
+    {
+      "o": "MAT.4.3.2",
+      "d": 4,
+      "q": "Kenarları 4 cm, 6 cm ve 7 cm olan bir üçgen hangi türdedir?",
+      "s": [
+        "Çeşitkenar üçgen",
+        "Eşkenar üçgen",
+        "İkizkenar üçgen",
+        "Kare"
+      ],
+      "a": 0,
+      "e": "Üç kenarın uzunlukları birbirinden farklıdır. Bu üçgen çeşitkenar üçgendir."
+    },
+    {
+      "o": "MAT.4.3.3",
+      "d": 3,
+      "q": "Kısa kenarı 8 cm, uzun kenarı 12 cm olan dikdörtgenin çevre uzunluğu kaç cm'dir?",
+      "s": [
+        "40",
+        "20",
+        "96",
+        "32"
+      ],
+      "a": 0,
+      "e": "Çevre = 8 + 12 + 8 + 12 = 40 cm."
+    },
+    {
+      "o": "MAT.4.3.4",
+      "d": 4,
+      "q": "Bir masa 15 eş defterle boşluksuz kaplanıyor. Daha büyük bir defter kullanılırsa kaç defter gerekir?",
+      "s": [
+        "15'ten az",
+        "15'ten çok",
+        "Yine 15",
+        "30"
+      ],
+      "a": 0,
+      "e": "Alan ölçerken birim büyüdükçe gereken birim sayısı azalır."
+    },
+    {
+      "o": "MAT.4.3.1",
+      "d": 1,
+      "q": "Açınımında 6 dikdörtgen yüz bulunan geometrik cisim hangisidir?",
+      "s": [
+        "Dikdörtgenler prizması",
+        "Küp",
+        "Üçgen prizma",
+        "Silindir"
+      ],
+      "a": 0,
+      "e": "Dikdörtgenler prizmasının tüm yüzleri (6 yüzü) dikdörtgen şeklindedir."
+    },
+    {
+      "o": "MAT.4.3.1",
+      "d": 2,
+      "q": "Açınımında 2 üçgen ve 3 dikdörtgen yüz bulunan geometrik cisim hangisidir?",
+      "s": [
+        "Üçgen prizma",
+        "Kare prizma",
+        "Koni",
+        "Küp"
+      ],
+      "a": 0,
+      "e": "Üçgen prizmanın tabanları 2 eş üçgen, yan yüzleri ise 3 dikdörtgenden oluşur."
+    },
+    {
+      "o": "MAT.4.3.2",
+      "d": 1,
+      "q": "Kenar uzunlukları 5 cm, 5 cm ve 5 cm olan üçgen hangi türdedir?",
+      "s": [
+        "Eşkenar üçgen",
+        "İkizkenar üçgen",
+        "Çeşitkenar üçgen",
+        "Dik üçgen"
+      ],
+      "a": 0,
+      "e": "Üç kenar uzunluğu da birbirine eşit olan üçgenlere eşkenar üçgen denir."
+    },
+    {
+      "o": "MAT.4.3.2",
+      "d": 2,
+      "q": "Kenar uzunlukları 6 cm, 6 cm ve 9 cm olan üçgen hangi türdedir?",
+      "s": [
+        "İkizkenar üçgen",
+        "Eşkenar üçgen",
+        "Çeşitkenar üçgen",
+        "Kare üçgen"
+      ],
+      "a": 0,
+      "e": "İki kenar uzunluğu eşit (6 cm), üçüncü kenarı farklı (9 cm) olan üçgen ikizkenar üçgendir."
+    },
+    {
+      "o": "MAT.4.3.2",
+      "d": 3,
+      "q": "Kareyi dikdörtgenden ayıran en temel özellik hangisidir?",
+      "s": [
+        "Dört kenarının da eşit uzunlukta olması",
+        "Dört köşesinin bulunması",
+        "Karşılıklı kenarlarının paralel olması",
+        "Dört açısının da dik olması"
+      ],
+      "a": 0,
+      "e": "Her iki şeklin 4 köşesi ve 4 dik açısı vardır; karede tüm kenarlar eşitken dikdörtgende sadece karşılıklı kenarlar eşittir."
+    },
+    {
+      "o": "MAT.4.3.3",
+      "d": 1,
+      "q": "Bir kenar uzunluğu 9 cm olan karenin çevre uzunluğu kaç cm'dir?",
+      "s": [
+        "36 cm",
+        "18 cm",
+        "27 cm",
+        "81 cm"
+      ],
+      "a": 0,
+      "e": "Karenin 4 eşit kenarı olduğundan çevresi 4 x 9 = 36 cm'dir."
+    },
+    {
+      "o": "MAT.4.3.3",
+      "d": 2,
+      "q": "Çevre uzunluğu 48 cm olan bir karenin bir kenarı kaç cm'dir?",
+      "s": [
+        "12 cm",
+        "16 cm",
+        "24 cm",
+        "8 cm"
+      ],
+      "a": 0,
+      "e": "Karenin dört kenarı eşit olduğu için bir kenar uzunluğu 48 ÷ 4 = 12 cm bulunur."
+    },
+    {
+      "o": "MAT.4.3.3",
+      "d": 3,
+      "q": "Kenar uzunlukları 14 cm, 11 cm ve 9 cm olan üçgenin çevresi kaç cm'dir?",
+      "s": [
+        "34 cm",
+        "32 cm",
+        "36 cm",
+        "25 cm"
+      ],
+      "a": 0,
+      "e": "Üçgenin çevresi kenar uzunluklarının toplamıdır: 14 + 11 + 9 = 34 cm."
+    },
+    {
+      "o": "MAT.4.3.4",
+      "d": 2,
+      "q": "Bir dikdörtgen şekil, her biri 1 birimkare olan 5 satır ve 4 sütun kareyle kaplanıyor. Şeklin alanı kaç birimkaredir?",
+      "s": [
+        "20 birimkare",
+        "9 birimkare",
+        "18 birimkare",
+        "25 birimkare"
+      ],
+      "a": 0,
+      "e": "5 satırda her satırda 4 birimkare varsa toplam alan 5 x 4 = 20 birimkare olur."
+    },
+    {
+      "o": "MAT.4.3.4",
+      "d": 3,
+      "q": "Bir halının alanı 30 eş karo ile kaplanıyor. Aynı halı, bu karoların yarısı büyüklüğündeki karolarla kaplanırsa kaç karo gerekir?",
+      "s": [
+        "60",
+        "15",
+        "30",
+        "45"
+      ],
+      "a": 0,
+      "e": "Kullanılan birim yarıya indiğinde aynı alanı kaplamak için iki katı kadar, yani 30 x 2 = 60 karo gerekir."
+    }
   ],
   "ilkokul-4-matematik-t5": [
-    { "o": "MAT.4.3.5", "d": 2, "q": "Bir kapı menteşesi etrafında dönerek açıldığında kapı ile duvar arasında oluşan şekil neyi gösterir?", "s": ["Bir açıyı", "Bir daireyi", "Bir üçgeni", "Bir doğru parçasını"], "a": 0, "e": "Açı, bir noktadan çıkan iki ışın arasındaki açıklıktır ve bir dönme miktarı olarak düşünülebilir. Kapının dönmesi bir açı oluşturur." },
-    { "o": "MAT.4.3.6", "d": 2, "q": "Ali ve Ayşe aynı açıyı farklı büyüklükteki silgilerle ölçünce farklı sonuçlar buldu. Herkesin aynı sonucu bulması için ne kullanılmalıdır?", "s": ["İletki", "Cetvel", "Terazi", "Termometre"], "a": 0, "e": "Standart olmayan araçlarla yapılan ölçümler kişiden kişiye değişir. Açıları ölçmek için standart araç olan iletki kullanılır." },
-    { "o": "MAT.4.3.7", "d": 2, "q": "Dik açıdan daha küçük olan açıya ne ad verilir?", "s": ["Dar açı", "Geniş açı", "Doğru açı", "Tam açı"], "a": 0, "e": "Açılar dik açıya göre sınıflandırılır: Dik açıdan küçükse dar açı, dik açıdan büyükse geniş açıdır." },
-    { "o": "MAT.4.3.7", "d": 2, "q": "Saat tam 3'ü gösterdiğinde akrep ile yelkovan arasında hangi açı oluşur?", "s": ["Dik açı", "Dar açı", "Geniş açı", "Açı oluşmaz."], "a": 0, "e": "Saat 3'te yelkovan 12'yi, akrep 3'ü gösterir. Bu iki çubuk arasında bir dik açı oluşur." },
-    { "o": "MAT.4.3.5", "d": 3, "q": "Bir çocuk yüzü kuzeye dönükken sağa doğru çeyrek tur döndü. Şimdi hangi yöne bakmaktadır?", "s": ["Doğuya", "Batıya", "Güneye", "Yine kuzeye"], "a": 0, "e": "Çeyrek tur dönmek bir dik açı kadar dönmektir. Kuzeye bakan biri sağa çeyrek tur dönerse doğuya bakar." },
-    { "o": "MAT.4.3.5", "d": 3, "q": "Yüzü kuzeye dönük olan Ece yarım tur dönerse hangi yöne bakar?", "s": ["Güney", "Doğu", "Batı", "Kuzey"], "a": 0, "e": "Yarım tur dönen kişi tam ters yöne bakar. Kuzeyin tersi güneydir." },
-    { "o": "MAT.4.3.6", "d": 3, "q": "Açıları ölçerken neden açıölçer kullanırız?", "s": ["Herkesin aynı ölçüyü bulabilmesi için", "Açılar renkli göründüğü için", "Açıların uzunluğunu ölçmek için", "Açıları silmek için"], "a": 0, "e": "Silgi veya kalemle ölçüm kişiden kişiye değişir. Açıölçer standart bir araçtır ve herkes aynı sonucu bulur." },
-    { "o": "MAT.4.3.7", "d": 2, "q": "Dik açıdan büyük olan açıya ne ad verilir?", "s": ["Geniş açı", "Dar açı", "Dik açı", "Kapalı açı"], "a": 0, "e": "Dik açıdan küçük olan açı dar, büyük olan açı geniş açıdır." },
-    { "o": "MAT.4.3.7", "d": 3, "q": "Saat 2'yi gösterirken akrep ile yelkovan arasındaki açı hangi türdedir?", "s": ["Dar açı", "Geniş açı", "Dik açı", "Doğru açı"], "a": 0, "e": "Saat 3'te akrep ile yelkovan dik açı yapar. Saat 2'de açı daha küçüktür, yani dar açıdır." },
-    { "o": "MAT.4.3.5", "d": 4, "q": "Bir kapı tamamen kapalıyken çeyrek tur açılıyor. Kapı ile duvar arasında nasıl bir açı oluşur?", "s": ["Dik açı", "Dar açı", "Geniş açı", "Açı oluşmaz"], "a": 0, "e": "Çeyrek tur dönme dik açı oluşturur." }
+    {
+      "o": "MAT.4.3.5",
+      "d": 2,
+      "q": "Bir kapı menteşesi etrafında dönerek açıldığında kapı ile duvar arasında oluşan şekil neyi gösterir?",
+      "s": [
+        "Bir açıyı",
+        "Bir daireyi",
+        "Bir üçgeni",
+        "Bir doğru parçasını"
+      ],
+      "a": 0,
+      "e": "Açı, bir noktadan çıkan iki ışın arasındaki açıklıktır ve bir dönme miktarı olarak düşünülebilir. Kapının dönmesi bir açı oluşturur."
+    },
+    {
+      "o": "MAT.4.3.6",
+      "d": 2,
+      "q": "Ali ve Ayşe aynı açıyı farklı büyüklükteki silgilerle ölçünce farklı sonuçlar buldu. Herkesin aynı sonucu bulması için ne kullanılmalıdır?",
+      "s": [
+        "İletki",
+        "Cetvel",
+        "Terazi",
+        "Termometre"
+      ],
+      "a": 0,
+      "e": "Standart olmayan araçlarla yapılan ölçümler kişiden kişiye değişir. Açıları ölçmek için standart araç olan iletki kullanılır."
+    },
+    {
+      "o": "MAT.4.3.7",
+      "d": 2,
+      "q": "Dik açıdan daha küçük olan açıya ne ad verilir?",
+      "s": [
+        "Dar açı",
+        "Geniş açı",
+        "Doğru açı",
+        "Tam açı"
+      ],
+      "a": 0,
+      "e": "Açılar dik açıya göre sınıflandırılır: Dik açıdan küçükse dar açı, dik açıdan büyükse geniş açıdır."
+    },
+    {
+      "o": "MAT.4.3.7",
+      "d": 2,
+      "q": "Saat tam 3'ü gösterdiğinde akrep ile yelkovan arasında hangi açı oluşur?",
+      "s": [
+        "Dik açı",
+        "Dar açı",
+        "Geniş açı",
+        "Açı oluşmaz."
+      ],
+      "a": 0,
+      "e": "Saat 3'te yelkovan 12'yi, akrep 3'ü gösterir. Bu iki çubuk arasında bir dik açı oluşur."
+    },
+    {
+      "o": "MAT.4.3.5",
+      "d": 3,
+      "q": "Bir çocuk yüzü kuzeye dönükken sağa doğru çeyrek tur döndü. Şimdi hangi yöne bakmaktadır?",
+      "s": [
+        "Doğuya",
+        "Batıya",
+        "Güneye",
+        "Yine kuzeye"
+      ],
+      "a": 0,
+      "e": "Çeyrek tur dönmek bir dik açı kadar dönmektir. Kuzeye bakan biri sağa çeyrek tur dönerse doğuya bakar."
+    },
+    {
+      "o": "MAT.4.3.5",
+      "d": 3,
+      "q": "Yüzü kuzeye dönük olan Ece yarım tur dönerse hangi yöne bakar?",
+      "s": [
+        "Güney",
+        "Doğu",
+        "Batı",
+        "Kuzey"
+      ],
+      "a": 0,
+      "e": "Yarım tur dönen kişi tam ters yöne bakar. Kuzeyin tersi güneydir."
+    },
+    {
+      "o": "MAT.4.3.6",
+      "d": 3,
+      "q": "Açıları ölçerken neden açıölçer kullanırız?",
+      "s": [
+        "Herkesin aynı ölçüyü bulabilmesi için",
+        "Açılar renkli göründüğü için",
+        "Açıların uzunluğunu ölçmek için",
+        "Açıları silmek için"
+      ],
+      "a": 0,
+      "e": "Silgi veya kalemle ölçüm kişiden kişiye değişir. Açıölçer standart bir araçtır ve herkes aynı sonucu bulur."
+    },
+    {
+      "o": "MAT.4.3.7",
+      "d": 2,
+      "q": "Dik açıdan büyük olan açıya ne ad verilir?",
+      "s": [
+        "Geniş açı",
+        "Dar açı",
+        "Dik açı",
+        "Kapalı açı"
+      ],
+      "a": 0,
+      "e": "Dik açıdan küçük olan açı dar, büyük olan açı geniş açıdır."
+    },
+    {
+      "o": "MAT.4.3.7",
+      "d": 3,
+      "q": "Saat 2'yi gösterirken akrep ile yelkovan arasındaki açı hangi türdedir?",
+      "s": [
+        "Dar açı",
+        "Geniş açı",
+        "Dik açı",
+        "Doğru açı"
+      ],
+      "a": 0,
+      "e": "Saat 3'te akrep ile yelkovan dik açı yapar. Saat 2'de açı daha küçüktür, yani dar açıdır."
+    },
+    {
+      "o": "MAT.4.3.5",
+      "d": 4,
+      "q": "Bir kapı tamamen kapalıyken çeyrek tur açılıyor. Kapı ile duvar arasında nasıl bir açı oluşur?",
+      "s": [
+        "Dik açı",
+        "Dar açı",
+        "Geniş açı",
+        "Açı oluşmaz"
+      ],
+      "a": 0,
+      "e": "Çeyrek tur dönme dik açı oluşturur."
+    },
+    {
+      "o": "MAT.4.3.5",
+      "d": 1,
+      "q": "Aşağıdakilerden hangisi günlük yaşamda dönme hareketiyle açı oluşmasına örnektir?",
+      "s": [
+        "Makasın kollarının açılması",
+        "Asansörün yukarı çıkması",
+        "Trenin düz rayda gitmesi",
+        "Topun yere düşmesi"
+      ],
+      "a": 0,
+      "e": "Makasın kolları bir sabit nokta (vida) etrafında dönerek açıldığında aralarında açı oluşur."
+    },
+    {
+      "o": "MAT.4.3.5",
+      "d": 2,
+      "q": "Yüzü doğuya dönük olan Ali, sağa doğru çeyrek tur dönerse hangi yöne bakar?",
+      "s": [
+        "Güney",
+        "Kuzey",
+        "Batı",
+        "Doğu"
+      ],
+      "a": 0,
+      "e": "Doğuya bakan biri sağa doğru çeyrek tur (dik açı kadar) döndüğünde güney yönüne bakar."
+    },
+    {
+      "o": "MAT.4.3.5",
+      "d": 3,
+      "q": "Bir çocuk yüzü batıya dönükken tam tur dönerse hangi yöne bakar?",
+      "s": [
+        "Batı",
+        "Doğu",
+        "Kuzey",
+        "Güney"
+      ],
+      "a": 0,
+      "e": "Tam tur dönmek başlangıç yönüne geri dönmek demektir; çocuk yine batıya bakar."
+    },
+    {
+      "o": "MAT.4.3.6",
+      "d": 1,
+      "q": "Açıyı ölçmek için kullanılan standart ölçme aracı hangisidir?",
+      "s": [
+        "Açıölçer (iletki)",
+        "Termometre",
+        "Terazi",
+        "Kronometre"
+      ],
+      "a": 0,
+      "e": "Açıların ölçüsü standart olarak açıölçer (iletki) ile derece cinsinden ölçülür."
+    },
+    {
+      "o": "MAT.4.3.6",
+      "d": 2,
+      "q": "Açının ölçüsünü ifade etmek için kullanılan standart birim hangisidir?",
+      "s": [
+        "Derece",
+        "Santimetre",
+        "Gram",
+        "Litre"
+      ],
+      "a": 0,
+      "e": "Açı ölçüleri standart olarak derece (°) birimiyle ifade edilir."
+    },
+    {
+      "o": "MAT.4.3.6",
+      "d": 3,
+      "q": "Sınıftaki öğrenciler aynı açıyı gönye ve açıölçerle ölçtüğünde neden aynı sonuca ulaşırlar?",
+      "s": [
+        "Standart ölçme aracı kullandıkları için",
+        "Kâğıtları aynı renk olduğu için",
+        "Aynı kalemle çizdikleri için",
+        "Açıyı tahmin ettikleri için"
+      ],
+      "a": 0,
+      "e": "Standart ölçme araçları herkesin aynı ölçüyü bulmasını sağlar."
+    },
+    {
+      "o": "MAT.4.3.7",
+      "d": 1,
+      "q": "Bir defterin köşesindeki açı hangi tür açıya örnektir?",
+      "s": [
+        "Dik açı",
+        "Dar açı",
+        "Geniş açı",
+        "Doğru açı"
+      ],
+      "a": 0,
+      "e": "Dikdörtgen biçimindeki defterlerin köşeleri 90 derecelik dik açı oluşturur."
+    },
+    {
+      "o": "MAT.4.3.7",
+      "d": 2,
+      "q": "Saat tam 5'i gösterdiğinde akrep ile yelkovan arasındaki küçük açı hangi türdedir?",
+      "s": [
+        "Geniş açı",
+        "Dar açı",
+        "Dik açı",
+        "Doğru açı"
+      ],
+      "a": 0,
+      "e": "Saat 3'te dik açı oluşur; saat 5'te açıklık dik açıdan büyük olduğu için geniş açı oluşur."
+    },
+    {
+      "o": "MAT.4.3.7",
+      "d": 2,
+      "q": "Ölçüsü 45 derece olan bir açı hangi tür açıdır?",
+      "s": [
+        "Dar açı",
+        "Dik açı",
+        "Geniş açı",
+        "Doğru açı"
+      ],
+      "a": 0,
+      "e": "Ölçüsü dik açıdan (90°) küçük olan açılara dar açı denir; 45° dar açıdır."
+    },
+    {
+      "o": "MAT.4.3.7",
+      "d": 3,
+      "q": "Ölçüsü 125 derece olan bir açı, dik açı ile karşılaştırıldığında hangi türdedir?",
+      "s": [
+        "Geniş açı",
+        "Dar açı",
+        "Dik açı",
+        "Doğru açı"
+      ],
+      "a": 0,
+      "e": "125° ölçüsü 90°'den büyük ve 180°'den küçük olduğundan geniş açıdır."
+    }
   ],
   "ilkokul-4-matematik-t6": [
-    { "o": "MAT.4.3.8", "d": 2, "q": "Bir dikdörtgenin kaç tane simetri doğrusu vardır?", "s": ["2", "4", "1", "0"], "a": 0, "e": "Dikdörtgen hem dikey hem yatay ortasından katlanınca iki yarısı çakışır. Köşegenler ise simetri doğrusu değildir. Bu yüzden 2 simetri doğrusu vardır." },
-    { "o": "MAT.4.3.9", "d": 2, "q": "Kareli kâğıtta dikey simetri doğrusunun 3 kare solunda bir nokta var. Bu noktanın simetriği nerededir?", "s": ["Doğrunun 3 kare sağında, aynı hizada", "Doğrunun 6 kare sağında", "Doğrunun 3 kare solunda", "Doğrunun üzerinde"], "a": 0, "e": "Simetrik noktalar simetri doğrusuna eşit uzaklıktadır ve doğrunun iki farklı tarafındadır. Soldaki 3 kare uzaktaki noktanın simetriği 3 kare sağdadır." },
-    { "o": "MAT.4.3.10", "d": 3, "q": "Bir çizim robotuna şu kod veriliyor: \"4 kare ileri git, sağa dön\" komutunu 4 kez tekrarla. Robot hangi şekli çizer?", "s": ["Kare", "Üçgen", "Dikdörtgen", "Daire"], "a": 0, "e": "Robot her seferinde 4 kare gidip sağa dik açıyla döner. Bunu 4 kez yapınca kenarları eşit 4 kenarlı bir şekil, yani kare çizer." },
-    { "o": "MAT.4.3.8", "d": 2, "q": "Hangi nesne doğruya göre simetriktir?", "s": ["Bir gözlük", "Bir anahtar", "Bir ayakkabı teki", "Tek kolu kalkık bir oyuncak"], "a": 0, "e": "Gözlüğün ortasından dikey bir doğru çizersek iki yarısı birbirinin aynısıdır. Bu yüzden gözlük simetriktir." },
-    { "o": "MAT.4.3.10", "d": 3, "q": "Bir robota \"3 kare ileri, sağa dön, 2 kare ileri, sağa dön\" komutları 2 kez tekrarlatılıyor. Robot hangi şekli çizer?", "s": ["Dikdörtgen", "Kare", "Üçgen", "Beşgen"], "a": 0, "e": "Robot karşılıklı kenarları 3 ve 2 kare olan, 4 köşesi dik açılı bir şekil çizer. Bu şekil dikdörtgendir." },
-    { "o": "MAT.4.3.8", "d": 3, "q": "Hangi trafik işaretinin dikey simetri doğrusu vardır?", "s": ["Dur levhası (sekizgen)", "Sağa dön oku", "Sola dön oku", "Ters Z biçimli viraj işareti"], "a": 0, "e": "Düzgün sekizgen dikey bir doğruyla iki eş parçaya ayrılır. Ok ve viraj işaretleri dikey olarak simetrik değildir." },
-    { "o": "MAT.4.3.9", "d": 3, "q": "Simetri doğrusunun bir yanında 3 kare uzunluğunda yatay bir çizgi var. Simetriği nasıl olmalıdır?", "s": ["Öbür yanda, aynı uzaklıkta 3 kare uzunluğunda", "Öbür yanda 6 kare uzunluğunda", "Aynı yanda 3 kare uzunluğunda", "Öbür yanda 1 kare uzunluğunda"], "a": 0, "e": "Simetride şeklin boyu değişmez. Simetrik parça doğrunun öbür yanında, aynı uzaklıkta yer alır." },
-    { "o": "MAT.4.3.10", "d": 4, "q": "Bir robota \"2 kare ileri, sağa dön\" kodu 4 kez veriliyor. Robot hangi şekli çizer?", "s": ["Kare", "Üçgen", "Dikdörtgen", "Düz çizgi"], "a": 0, "e": "Robot 4 kez 2 kare gidip sağa döner. Dört eş kenar ve dört dik köşe bir kare oluşturur." },
-    { "o": "MAT.4.3.10", "d": 4, "q": "Robot \"3 ileri, sağa dön, 1 ileri, sağa dön\" kodunu 2 kez uygularsa hangi şekli çizer?", "s": ["Dikdörtgen", "Kare", "Üçgen", "Altıgen"], "a": 0, "e": "Karşılıklı kenarlar 3 ve 1 kare olur. Dört dik köşesi ve iki farklı kenar uzunluğu olan şekil dikdörtgendir." },
-    { "o": "MAT.4.3.8", "d": 3, "q": "İkizkenar (eşkenar olmayan) bir üçgenin kaç simetri doğrusu vardır?", "s": ["1", "3", "2", "0"], "a": 0, "e": "İkizkenar üçgenin tek simetri doğrusu, eşit kenarların birleştiği köşeden karşı kenarın ortasına iner." }
+    {
+      "o": "MAT.4.3.8",
+      "d": 2,
+      "q": "Bir dikdörtgenin kaç tane simetri doğrusu vardır?",
+      "s": [
+        "2",
+        "4",
+        "1",
+        "0"
+      ],
+      "a": 0,
+      "e": "Dikdörtgen hem dikey hem yatay ortasından katlanınca iki yarısı çakışır. Köşegenler ise simetri doğrusu değildir. Bu yüzden 2 simetri doğrusu vardır."
+    },
+    {
+      "o": "MAT.4.3.9",
+      "d": 2,
+      "q": "Kareli kâğıtta dikey simetri doğrusunun 3 kare solunda bir nokta var. Bu noktanın simetriği nerededir?",
+      "s": [
+        "Doğrunun 3 kare sağında, aynı hizada",
+        "Doğrunun 6 kare sağında",
+        "Doğrunun 3 kare solunda",
+        "Doğrunun üzerinde"
+      ],
+      "a": 0,
+      "e": "Simetrik noktalar simetri doğrusuna eşit uzaklıktadır ve doğrunun iki farklı tarafındadır. Soldaki 3 kare uzaktaki noktanın simetriği 3 kare sağdadır."
+    },
+    {
+      "o": "MAT.4.3.10",
+      "d": 3,
+      "q": "Bir çizim robotuna şu kod veriliyor: \"4 kare ileri git, sağa dön\" komutunu 4 kez tekrarla. Robot hangi şekli çizer?",
+      "s": [
+        "Kare",
+        "Üçgen",
+        "Dikdörtgen",
+        "Daire"
+      ],
+      "a": 0,
+      "e": "Robot her seferinde 4 kare gidip sağa dik açıyla döner. Bunu 4 kez yapınca kenarları eşit 4 kenarlı bir şekil, yani kare çizer."
+    },
+    {
+      "o": "MAT.4.3.8",
+      "d": 2,
+      "q": "Hangi nesne doğruya göre simetriktir?",
+      "s": [
+        "Bir gözlük",
+        "Bir anahtar",
+        "Bir ayakkabı teki",
+        "Tek kolu kalkık bir oyuncak"
+      ],
+      "a": 0,
+      "e": "Gözlüğün ortasından dikey bir doğru çizersek iki yarısı birbirinin aynısıdır. Bu yüzden gözlük simetriktir."
+    },
+    {
+      "o": "MAT.4.3.10",
+      "d": 3,
+      "q": "Bir robota \"3 kare ileri, sağa dön, 2 kare ileri, sağa dön\" komutları 2 kez tekrarlatılıyor. Robot hangi şekli çizer?",
+      "s": [
+        "Dikdörtgen",
+        "Kare",
+        "Üçgen",
+        "Beşgen"
+      ],
+      "a": 0,
+      "e": "Robot karşılıklı kenarları 3 ve 2 kare olan, 4 köşesi dik açılı bir şekil çizer. Bu şekil dikdörtgendir."
+    },
+    {
+      "o": "MAT.4.3.8",
+      "d": 3,
+      "q": "Hangi trafik işaretinin dikey simetri doğrusu vardır?",
+      "s": [
+        "Dur levhası (sekizgen)",
+        "Sağa dön oku",
+        "Sola dön oku",
+        "Ters Z biçimli viraj işareti"
+      ],
+      "a": 0,
+      "e": "Düzgün sekizgen dikey bir doğruyla iki eş parçaya ayrılır. Ok ve viraj işaretleri dikey olarak simetrik değildir."
+    },
+    {
+      "o": "MAT.4.3.9",
+      "d": 3,
+      "q": "Simetri doğrusunun bir yanında 3 kare uzunluğunda yatay bir çizgi var. Simetriği nasıl olmalıdır?",
+      "s": [
+        "Öbür yanda, aynı uzaklıkta 3 kare uzunluğunda",
+        "Öbür yanda 6 kare uzunluğunda",
+        "Aynı yanda 3 kare uzunluğunda",
+        "Öbür yanda 1 kare uzunluğunda"
+      ],
+      "a": 0,
+      "e": "Simetride şeklin boyu değişmez. Simetrik parça doğrunun öbür yanında, aynı uzaklıkta yer alır."
+    },
+    {
+      "o": "MAT.4.3.10",
+      "d": 4,
+      "q": "Bir robota \"2 kare ileri, sağa dön\" kodu 4 kez veriliyor. Robot hangi şekli çizer?",
+      "s": [
+        "Kare",
+        "Üçgen",
+        "Dikdörtgen",
+        "Düz çizgi"
+      ],
+      "a": 0,
+      "e": "Robot 4 kez 2 kare gidip sağa döner. Dört eş kenar ve dört dik köşe bir kare oluşturur."
+    },
+    {
+      "o": "MAT.4.3.10",
+      "d": 4,
+      "q": "Robot \"3 ileri, sağa dön, 1 ileri, sağa dön\" kodunu 2 kez uygularsa hangi şekli çizer?",
+      "s": [
+        "Dikdörtgen",
+        "Kare",
+        "Üçgen",
+        "Altıgen"
+      ],
+      "a": 0,
+      "e": "Karşılıklı kenarlar 3 ve 1 kare olur. Dört dik köşesi ve iki farklı kenar uzunluğu olan şekil dikdörtgendir."
+    },
+    {
+      "o": "MAT.4.3.8",
+      "d": 3,
+      "q": "İkizkenar (eşkenar olmayan) bir üçgenin kaç simetri doğrusu vardır?",
+      "s": [
+        "1",
+        "3",
+        "2",
+        "0"
+      ],
+      "a": 0,
+      "e": "İkizkenar üçgenin tek simetri doğrusu, eşit kenarların birleştiği köşeden karşı kenarın ortasına iner."
+    },
+    {
+      "o": "MAT.4.3.8",
+      "d": 1,
+      "q": "Aşağıdaki harflerden hangisinin yatay simetri doğrusu vardır?",
+      "s": [
+        "E",
+        "A",
+        "M",
+        "T"
+      ],
+      "a": 0,
+      "e": "E harfi ortasından yatay bir çizgiyle katlandığında üst ve alt yarısı tam üst üste gelir."
+    },
+    {
+      "o": "MAT.4.3.8",
+      "d": 2,
+      "q": "Aşağıdaki geometrik şekillerden hangisinin simetri doğrusu sayısı en fazladır?",
+      "s": [
+        "Kare",
+        "Dikdörtgen",
+        "İkizkenar üçgen",
+        "Çeşitkenar üçgen"
+      ],
+      "a": 0,
+      "e": "Karenin 4, dikdörtgenin 2, ikizkenar üçgenin 1, çeşitkenar üçgenin 0 simetri doğrusu vardır."
+    },
+    {
+      "o": "MAT.4.3.8",
+      "d": 2,
+      "q": "Çeşitkenar bir üçgenin kaç tane simetri doğrusu vardır?",
+      "s": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "a": 0,
+      "e": "Tüm kenarları farklı uzunlukta olan çeşitkenar üçgen katlandığında eş parçalar oluşmaz; simetri doğrusu yoktur."
+    },
+    {
+      "o": "MAT.4.3.9",
+      "d": 2,
+      "q": "Kareli kâğıtta yatay simetri doğrusunun 4 kare yukarısındaki bir noktanın simetriği nerededir?",
+      "s": [
+        "Doğrunun 4 kare aşağısında",
+        "Doğrunun 4 kare sağında",
+        "Doğrunun 2 kare aşağısında",
+        "Doğrunun 4 kare yukarısında"
+      ],
+      "a": 0,
+      "e": "Yatay simetri doğrusuna göre simetrik nokta, doğrunun karşı tarafında (aşağısında) ve aynı uzaklıkta (4 kare) olur."
+    },
+    {
+      "o": "MAT.4.3.9",
+      "d": 2,
+      "q": "Dikey simetri doğrusuna göre sol tarafta çizilen \"L\" harfinin sağ taraftaki simetriği nasıl görünür?",
+      "s": [
+        "Yatay çizgisi sola bakan ters L gibi",
+        "Aynı yöne bakan L gibi",
+        "Baş aşağı dönmüş L gibi",
+        "Düz bir çizgi gibi"
+      ],
+      "a": 0,
+      "e": "Dikey simetri ayna görüntüsü oluşturur; sağa uzanan yatay kısım simetride sola uzanır."
+    },
+    {
+      "o": "MAT.4.3.9",
+      "d": 3,
+      "q": "Bir nokta simetri doğrusunun tam üzerinde ise bu noktanın simetriği nerededir?",
+      "s": [
+        "Kendi üzerindedir",
+        "Doğrunun 1 kare sağındadır",
+        "Doğrunun 1 kare solundadır",
+        "Simetriği yoktur"
+      ],
+      "a": 0,
+      "e": "Simetri doğrusuna uzaklığı 0 olan bir noktanın simetriği yine kendisidir."
+    },
+    {
+      "o": "MAT.4.3.10",
+      "d": 2,
+      "q": "Kareli zeminde bir robot \"5 kare doğuya, 5 kare kuzeye, 5 kare batıya, 5 kare güneye\" giderse hangi şekli çizer?",
+      "s": [
+        "Kare",
+        "Üçgen",
+        "Dikdörtgen",
+        "Çember"
+      ],
+      "a": 0,
+      "e": "Dört kenarı da 5 kare uzunluğunda ve dik açılı kapalı şekil bir karedir."
+    },
+    {
+      "o": "MAT.4.3.10",
+      "d": 2,
+      "q": "Bir robot \"6 kare doğuya, 3 kare güneye, 6 kare batıya, 3 kare kuzeye\" giderse çizdiği şeklin çevresi kaç karedir?",
+      "s": [
+        "18 kare",
+        "9 kare",
+        "12 kare",
+        "15 kare"
+      ],
+      "a": 0,
+      "e": "Robotun izlediği yolun toplam uzunluğu 6 + 3 + 6 + 3 = 18 karedir."
+    },
+    {
+      "o": "MAT.4.3.10",
+      "d": 3,
+      "q": "Bir çizim robotu bir kenarı 3 kare olan kare çizmek istiyor. \"3 kare ileri, sağa dön\" komutunu kaç kez tekrarlamalıdır?",
+      "s": [
+        "4 kez",
+        "3 kez",
+        "2 kez",
+        "6 kez"
+      ],
+      "a": 0,
+      "e": "Karenin 4 eş kenarı ve 4 dik köşesi olduğu için bu komut 4 kez tekrarlanmalıdır."
+    },
+    {
+      "o": "MAT.4.3.10",
+      "d": 3,
+      "q": "Robot kareli zeminde başlangıçtan 2 kare kuzeye, 4 kare doğuya gidiyor. Başlangıca en kısa dik yoldan dönmek için hangi komutu uygulamalıdır?",
+      "s": [
+        "4 kare batıya, 2 kare güneye",
+        "4 kare doğuya, 2 kare kuzeye",
+        "2 kare batıya, 4 kare güneye",
+        "4 kare güneye, 2 kare doğuya"
+      ],
+      "a": 0,
+      "e": "Başlangıca dönmek için yapılan hareketlerin ters yönünde aynı kare sayısı kadar gidilir: 4 batı, 2 güney."
+    }
   ],
   "ilkokul-4-matematik-t7": [
-    { "o": "MAT.4.4.1", "d": 1, "q": "İçinde sadece kırmızı bilyeler olan bir torbadan bakmadan çekilen bilyenin mavi olması nasıl bir olaydır?", "s": ["İmkânsız", "Kesin", "Olabilir", "Çok olası"], "a": 0, "e": "Torbada hiç mavi bilye olmadığı için mavi bilye çekmek imkânsızdır. Kırmızı bilye çekmek ise kesindir." },
-    { "o": "MAT.4.4.1", "d": 2, "q": "Bir zar atıldığında üst yüze 4 gelmesi nasıl bir olaydır?", "s": ["Olabilir", "Kesin", "İmkânsız", "Her zaman olur"], "a": 0, "e": "Zarın yüzlerinde 1'den 6'ya kadar sayılar vardır. 4 gelebilir ama başka bir sayı da gelebilir; bu yüzden olay \"olabilir\"dir." },
-    { "o": "MAT.4.4.2", "d": 2, "q": "4-A sınıfında 14, 4-B sınıfında 18 öğrenci kitap okuma yarışmasına katıldı. İki sınıftan toplam kaç öğrenci katılmıştır?", "s": ["32", "4", "28", "30"], "a": 0, "e": "İki veri grubunu toplarız: 14 + 18 = 32 öğrenci." },
-    { "o": "MAT.4.4.2", "d": 3, "q": "İki sınıfa en sevdikleri spor soruldu. 4-A: Futbol 12, Voleybol 8. 4-B: Futbol 6, Voleybol 14. İki sınıf birlikte turnuva yapacaksa hangi spor seçilmelidir?", "s": ["Voleybol, toplam 22 oyla", "Futbol, toplam 18 oyla", "Futbol, toplam 22 oyla", "Voleybol, toplam 18 oyla"], "a": 0, "e": "İki grubun verilerini birleştiririz: Futbol 12 + 6 = 18, Voleybol 8 + 14 = 22. Voleybol daha çok oy aldığı için seçilmelidir." },
-    { "o": "MAT.4.4.1", "d": 2, "q": "Hangisi kesin bir olaydır?", "s": ["Yarın Güneş'in doğması", "Bugün yağmur yağması", "Yazı tura atınca tura gelmesi", "Zar atınca 6 gelmesi"], "a": 0, "e": "Güneş her gün doğar; bu kesin bir olaydır. Yağmur yağması, tura gelmesi ve 6 gelmesi ise olabilir olaylardır." },
-    { "o": "MAT.4.4.1", "d": 2, "q": "\"Yarın güneş doğudan doğacak.\" Bu olay nasıl bir olaydır?", "s": ["Kesin", "İmkânsız", "Olabilir", "Az olası"], "a": 0, "e": "Güneş her gün doğudan doğar. Bu olay kesindir." },
-    { "o": "MAT.4.4.1", "d": 3, "q": "Bir torbada 4 mavi ve 4 sarı bilye var. Bakmadan çekilen bilyenin yeşil olması nasıl bir olaydır?", "s": ["İmkânsız", "Kesin", "Olabilir", "Çok olası"], "a": 0, "e": "Torbada yeşil bilye yoktur. Bu yüzden yeşil bilye çekmek imkânsızdır." },
-    { "o": "MAT.4.4.1", "d": 3, "q": "Bir zar atıldığında üst yüze çift sayı gelmesi nasıl bir olaydır?", "s": ["Olabilir", "Kesin", "İmkânsız", "Hiç olmaz"], "a": 0, "e": "Zarda 2, 4 ve 6 çifttir ama 1, 3 ve 5 de gelebilir. Bu olay olabilir." },
-    { "o": "MAT.4.4.2", "d": 4, "q": "4-A'da 16, 4-B'de 20 öğrenci kitap fuarına gitmek istiyor. Her otobüse 12 öğrenci biniyor. Kaç otobüs gerekir?", "s": ["3", "2", "4", "36"], "a": 0, "e": "Toplam 16 + 20 = 36 öğrenci. 36 ÷ 12 = 3 otobüs gerekir." },
-    { "o": "MAT.4.4.2", "d": 4, "q": "İki sınıfa en sevdikleri meyve soruldu. 4-A: Elma 8, Muz 10. 4-B: Elma 12, Muz 7. İki sınıfta toplam en çok hangi meyve seçilmiştir?", "s": ["Elma, 20 öğrenci", "Muz, 17 öğrenci", "Muz, 20 öğrenci", "İkisi eşit"], "a": 0, "e": "Elma 8 + 12 = 20, muz 10 + 7 = 17 öğrenci. En çok elma seçilmiştir." }
+    {
+      "o": "MAT.4.4.1",
+      "d": 1,
+      "q": "İçinde sadece kırmızı bilyeler olan bir torbadan bakmadan çekilen bilyenin mavi olması nasıl bir olaydır?",
+      "s": [
+        "İmkânsız",
+        "Kesin",
+        "Olabilir",
+        "Çok olası"
+      ],
+      "a": 0,
+      "e": "Torbada hiç mavi bilye olmadığı için mavi bilye çekmek imkânsızdır. Kırmızı bilye çekmek ise kesindir."
+    },
+    {
+      "o": "MAT.4.4.1",
+      "d": 2,
+      "q": "Bir zar atıldığında üst yüze 4 gelmesi nasıl bir olaydır?",
+      "s": [
+        "Olabilir",
+        "Kesin",
+        "İmkânsız",
+        "Her zaman olur"
+      ],
+      "a": 0,
+      "e": "Zarın yüzlerinde 1'den 6'ya kadar sayılar vardır. 4 gelebilir ama başka bir sayı da gelebilir; bu yüzden olay \"olabilir\"dir."
+    },
+    {
+      "o": "MAT.4.4.2",
+      "d": 2,
+      "q": "4-A sınıfında 14, 4-B sınıfında 18 öğrenci kitap okuma yarışmasına katıldı. İki sınıftan toplam kaç öğrenci katılmıştır?",
+      "s": [
+        "32",
+        "4",
+        "28",
+        "30"
+      ],
+      "a": 0,
+      "e": "İki veri grubunu toplarız: 14 + 18 = 32 öğrenci."
+    },
+    {
+      "o": "MAT.4.4.2",
+      "d": 3,
+      "q": "İki sınıfa en sevdikleri spor soruldu. 4-A: Futbol 12, Voleybol 8. 4-B: Futbol 6, Voleybol 14. İki sınıf birlikte turnuva yapacaksa hangi spor seçilmelidir?",
+      "s": [
+        "Voleybol, toplam 22 oyla",
+        "Futbol, toplam 18 oyla",
+        "Futbol, toplam 22 oyla",
+        "Voleybol, toplam 18 oyla"
+      ],
+      "a": 0,
+      "e": "İki grubun verilerini birleştiririz: Futbol 12 + 6 = 18, Voleybol 8 + 14 = 22. Voleybol daha çok oy aldığı için seçilmelidir."
+    },
+    {
+      "o": "MAT.4.4.1",
+      "d": 2,
+      "q": "Hangisi kesin bir olaydır?",
+      "s": [
+        "Yarın Güneş'in doğması",
+        "Bugün yağmur yağması",
+        "Yazı tura atınca tura gelmesi",
+        "Zar atınca 6 gelmesi"
+      ],
+      "a": 0,
+      "e": "Güneş her gün doğar; bu kesin bir olaydır. Yağmur yağması, tura gelmesi ve 6 gelmesi ise olabilir olaylardır."
+    },
+    {
+      "o": "MAT.4.4.1",
+      "d": 2,
+      "q": "\"Yarın güneş doğudan doğacak.\" Bu olay nasıl bir olaydır?",
+      "s": [
+        "Kesin",
+        "İmkânsız",
+        "Olabilir",
+        "Az olası"
+      ],
+      "a": 0,
+      "e": "Güneş her gün doğudan doğar. Bu olay kesindir."
+    },
+    {
+      "o": "MAT.4.4.1",
+      "d": 3,
+      "q": "Bir torbada 4 mavi ve 4 sarı bilye var. Bakmadan çekilen bilyenin yeşil olması nasıl bir olaydır?",
+      "s": [
+        "İmkânsız",
+        "Kesin",
+        "Olabilir",
+        "Çok olası"
+      ],
+      "a": 0,
+      "e": "Torbada yeşil bilye yoktur. Bu yüzden yeşil bilye çekmek imkânsızdır."
+    },
+    {
+      "o": "MAT.4.4.1",
+      "d": 3,
+      "q": "Bir zar atıldığında üst yüze çift sayı gelmesi nasıl bir olaydır?",
+      "s": [
+        "Olabilir",
+        "Kesin",
+        "İmkânsız",
+        "Hiç olmaz"
+      ],
+      "a": 0,
+      "e": "Zarda 2, 4 ve 6 çifttir ama 1, 3 ve 5 de gelebilir. Bu olay olabilir."
+    },
+    {
+      "o": "MAT.4.4.2",
+      "d": 4,
+      "q": "4-A'da 16, 4-B'de 20 öğrenci kitap fuarına gitmek istiyor. Her otobüse 12 öğrenci biniyor. Kaç otobüs gerekir?",
+      "s": [
+        "3",
+        "2",
+        "4",
+        "36"
+      ],
+      "a": 0,
+      "e": "Toplam 16 + 20 = 36 öğrenci. 36 ÷ 12 = 3 otobüs gerekir."
+    },
+    {
+      "o": "MAT.4.4.2",
+      "d": 4,
+      "q": "İki sınıfa en sevdikleri meyve soruldu. 4-A: Elma 8, Muz 10. 4-B: Elma 12, Muz 7. İki sınıfta toplam en çok hangi meyve seçilmiştir?",
+      "s": [
+        "Elma, 20 öğrenci",
+        "Muz, 17 öğrenci",
+        "Muz, 20 öğrenci",
+        "İkisi eşit"
+      ],
+      "a": 0,
+      "e": "Elma 8 + 12 = 20, muz 10 + 7 = 17 öğrenci. En çok elma seçilmiştir."
+    },
+    {
+      "o": "MAT.4.4.1",
+      "d": 1,
+      "q": "Bir haftanın 7 gün olması nasıl bir olaydır?",
+      "s": [
+        "Kesin olay",
+        "İmkânsız olay",
+        "Olabilir olay",
+        "Şans olayı"
+      ],
+      "a": 0,
+      "e": "Bir hafta her zaman 7 gündür, bu yüzden gerçekleşmesi kesin olan bir olaydır."
+    },
+    {
+      "o": "MAT.4.4.1",
+      "d": 1,
+      "q": "Sadece 1'den 6'ya kadar rakamlar bulunan bir zar atıldığında üst yüze 8 gelmesi nasıl bir olaydır?",
+      "s": [
+        "İmkânsız olay",
+        "Kesin olay",
+        "Olabilir olay",
+        "Eşit olasılıklı olay"
+      ],
+      "a": 0,
+      "e": "Standart bir zarda 8 yüzü bulunmadığı için 8 gelmesi imkânsız olaydır."
+    },
+    {
+      "o": "MAT.4.4.1",
+      "d": 2,
+      "q": "Havaya atılan bir madeni paranın yazı gelmesi nasıl bir olaydır?",
+      "s": [
+        "Olabilir olay",
+        "Kesin olay",
+        "İmkânsız olay",
+        "Zorunlu olay"
+      ],
+      "a": 0,
+      "e": "Madeni para yazı veya tura gelebileceği için yazı gelmesi olabilir bir olaydır."
+    },
+    {
+      "o": "MAT.4.4.1",
+      "d": 2,
+      "q": "İçinde 5 kırmızı ve 3 mavi top olan torbadan bakmadan çekilen topun kırmızı veya mavi olması nasıl bir olaydır?",
+      "s": [
+        "Kesin olay",
+        "İmkânsız olay",
+        "Olabilir olay",
+        "Rastgele olmayan olay"
+      ],
+      "a": 0,
+      "e": "Torbada yalnızca kırmızı ve mavi toplar olduğundan çekilen top kesinlikle bu iki renkten biri olur."
+    },
+    {
+      "o": "MAT.4.4.1",
+      "d": 3,
+      "q": "Bir torbada sadece elma ve armut şekerleri vardır. Hangisi bu torbadan bakmadan şeker çekme deneyi için imkânsız olaydır?",
+      "s": [
+        "Çilekli şeker gelmesi",
+        "Elmalı şeker gelmesi",
+        "Armutlu şeker gelmesi",
+        "Meyveli şeker gelmesi"
+      ],
+      "a": 0,
+      "e": "Torbada çilekli şeker bulunmadığı için çilekli şeker çekilmesi imkânsızdır."
+    },
+    {
+      "o": "MAT.4.4.2",
+      "d": 2,
+      "q": "4-A sınıfında 15, 4-B sınıfında 12 öğrenci satranç kulübüne yazıldı. 4-A'dan katılanlar 4-B'den kaç kişi fazladır?",
+      "s": [
+        "3",
+        "2",
+        "4",
+        "27"
+      ],
+      "a": 0,
+      "e": "İki sınıf arasındaki fark 15 - 12 = 3 öğrencidir."
+    },
+    {
+      "o": "MAT.4.4.2",
+      "d": 2,
+      "q": "Bir araştırmada 4-A sınıfında 9 kız, 11 erkek; 4-B sınıfında 12 kız, 10 erkek var. İki sınıfta toplam kaç kız öğrenci vardır?",
+      "s": [
+        "21",
+        "20",
+        "22",
+        "19"
+      ],
+      "a": 0,
+      "e": "İki sınıftaki kız öğrenci sayısı 9 + 12 = 21'dir."
+    },
+    {
+      "o": "MAT.4.4.2",
+      "d": 2,
+      "q": "Okul kütüphanesinden pazartesi 24, salı 31, çarşamba 25 kitap ödünç alındı. Üç günde toplam kaç kitap alınmıştır?",
+      "s": [
+        "80",
+        "75",
+        "85",
+        "70"
+      ],
+      "a": 0,
+      "e": "Üç günde alınan kitapların toplamı 24 + 31 + 25 = 80'dir."
+    },
+    {
+      "o": "MAT.4.4.2",
+      "d": 3,
+      "q": "İki sınıfa gezi tercihi soruldu. 4-A: Müze 11, Bilim Merkezi 9. 4-B: Müze 7, Bilim Merkezi 15. Ortak gezide nereye gidilmelidir?",
+      "s": [
+        "Bilim Merkezi (24 oy)",
+        "Müze (18 oy)",
+        "Bilim Merkezi (15 oy)",
+        "Müze (20 oy)"
+      ],
+      "a": 0,
+      "e": "Toplam oylar: Müze 11 + 7 = 18, Bilim Merkezi 9 + 15 = 24. Çoğunlukla Bilim Merkezi seçilmelidir."
+    },
+    {
+      "o": "MAT.4.4.2",
+      "d": 3,
+      "q": "Bir tabloda 4-A'nın bir haftada topladığı atık kâğıt 18 kg, 4-B'nin 26 kg'dır. İki sınıfın toplamı 50 kg hedefinden kaç kg eksiktir?",
+      "s": [
+        "6 kg",
+        "8 kg",
+        "4 kg",
+        "12 kg"
+      ],
+      "a": 0,
+      "e": "İki sınıf toplam 18 + 26 = 44 kg toplamıştır. 50 - 44 = 6 kg eksiktir."
+    }
   ]
 }
