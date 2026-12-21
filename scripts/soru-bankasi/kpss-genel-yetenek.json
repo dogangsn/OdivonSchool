@@ -649,6 +649,656 @@
       ],
       "a": 0,
       "e": "Kuzeyden güneye doğru sıralama X - Y - T - Z olduğundan en güneydeki şehir Z'dir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Dört raftan oluşan kitaplıkta Tarih en alttadır. Roman, Şiir'in hemen üstündedir. Bilim, en üst raftadır. Şiir kaçıncı raftadır?",
+      "s": [
+        "2. rafta",
+        "1. rafta",
+        "3. rafta",
+        "4. rafta"
+      ],
+      "a": 0,
+      "e": "1. raf Tarih, 4. raf Bilim'dir. Kalan 2 ve 3. raflarda Roman, Şiir'in üstünde olduğuna göre Şiir 2. rafta, Roman 3. raftadır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Mert, Selin, Kaan ve Ece'den biri piyano, biri keman, biri gitar, biri flüt çalıyor. Mert yaylı çalmaz, Kaan gitar çalar, Selin flüt çalar. Ece ne çalar?",
+      "s": [
+        "Keman",
+        "Piyano",
+        "Gitar",
+        "Flüt"
+      ],
+      "a": 0,
+      "e": "Kaan gitar, Selin flüt çalıyor. Geriye piyano ve keman kalır. Mert yaylı (keman) çalmadığına göre piyano çalar, Ece keman çalar."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 2,
+      "q": "\"Tüm mühendisler matematik bilir. Bazı şairler mühendistir.\" yargılarından hangisi kesinlikle çıkarılır?",
+      "s": [
+        "Bazı şairler matematik bilir.",
+        "Tüm şairler matematik bilir.",
+        "Hiçbir mühendis şair değildir.",
+        "Matematik bilen herkes mühendistir."
+      ],
+      "a": 0,
+      "e": "Mühendis olan şairler, tüm mühendisler matematik bildiği için mutlaka matematik bilir; yani bazı şairler matematik bilir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Beş sporcu A, B, C, D, E koşuyu bitirmiştir. A, B'den önce; C, E'den sonra; D, A'dan önce; E, B'den sonra bitirmiştir. Sonuncu kimdir?",
+      "s": [
+        "C",
+        "E",
+        "B",
+        "A"
+      ],
+      "a": 0,
+      "e": "Sıralama D > A > B > E > C biçimindedir. Dolayısıyla yarışı sonuncu bitiren sporcu C'dir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "\"Elektrik kesilirse asansör durur.\" önermesi doğruysa ve asansör çalışıyorsa aşağıdakilerden hangisi kesindir?",
+      "s": [
+        "Elektrik kesilmemiştir.",
+        "Elektrik kesilmiştir.",
+        "Jeneratör bozulmuştur.",
+        "Asansör arızalıdır."
+      ],
+      "a": 0,
+      "e": "Koşullu önermenin karşıt tersine göre sonuç gerçekleşmediyse (asansör durmadıysa) koşul da gerçekleşmemiştir; elektrik kesilmemiştir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Haftanın ilk dört gününde birer sunum vardır: P, R, S, T. R salı günüdür. T, P'den hemen önce; S ise perşembe değildir. P hangi gündür?",
+      "s": [
+        "Perşembe",
+        "Pazartesi",
+        "Çarşamba",
+        "Salı"
+      ],
+      "a": 0,
+      "e": "R salı günüdür. T-P ardışık ikilisi yalnızca çarşamba-perşembe günlerine sığar. S pazartesi, T çarşamba, P perşembedir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 4,
+      "q": "A, B, C, D, E dairesel masada oturuyor. A'nın hemen sağında B, B'nin hemen sağında C var. D, E ile C arasında ise A'nın hemen solunda kim oturur?",
+      "s": [
+        "E",
+        "D",
+        "C",
+        "B"
+      ],
+      "a": 0,
+      "e": "Saat yönünün tersine (sağa doğru) sıralama A - B - C - D - E şeklindedir. Dairede E'den sonra A geldiğinden A'nın hemen solunda E vardır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir toplantıya katılan X, Y, Z'den ikisi doğru, biri yalan söylüyor. X: \"Y yalancıdır.\" Y: \"Z yalancıdır.\" Z: \"X doğrucudur.\" Yalancı kimdir?",
+      "s": [
+        "Y",
+        "X",
+        "Z",
+        "İkisi birden"
+      ],
+      "a": 0,
+      "e": "Y yalancıysa X doğru (Y yalancıdır), Z doğru (X doğrucudur) ve Y'nin sözü yanlış olur. İki doğru bir yanlış koşulu yalnızca Y yalancı iken sağlanır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 2,
+      "q": "Bir kargo firması paketleri ağırlığına göre hafiften ağıra diziyor: K < L, M < K, N > L. En ağır paket hangisidir?",
+      "s": [
+        "N",
+        "L",
+        "K",
+        "M"
+      ],
+      "a": 0,
+      "e": "Küçükten büyüğe sıralama M < K < L < N biçimindedir. Bu durumda en ağır paket N'dir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Üç şehir (İzmir, Bursa, Konya) üç günde (Cuma, Cumartesi, Pazar) gezilecektir. İzmir cumadan sonra, Konya Bursa'dan önce, Bursa pazar günüdür. Cuma hangi şehir gezilir?",
+      "s": [
+        "Konya",
+        "İzmir",
+        "Bursa",
+        "Belirlenemez"
+      ],
+      "a": 0,
+      "e": "Bursa pazardır. İzmir cumadan sonra olduğuna göre cumartesidir. Geriye kalan cuma günü Konya gezilir ve Konya Bursa'dan önce koşulu sağlanır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 4,
+      "q": "Altı katlı binanın her katında bir ofis vardır. Muhasebe 1. katta, Hukuk 6. kattadır. Ar-Ge, Pazarlama'nın iki kat üstünde; İK ise Ar-Ge'nin hemen üstündedir. Pazarlama kaçıncı kattadır?",
+      "s": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "a": 0,
+      "e": "Boş katlar 2, 3, 4, 5'tir. Pazarlama = p ise Ar-Ge = p+2 ve İK = p+3 olur. p+3 <= 5 için p = 2 olmalıdır. Pazarlama 2, Ar-Ge 4, İK 5. kattadır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 2,
+      "q": "Zeynep'in annesi, Hakan'ın kız kardeşidir. Buna göre Hakan, Zeynep'in nesidir?",
+      "s": [
+        "Dayısı",
+        "Amcası",
+        "Eniştesi",
+        "Kuzeni"
+      ],
+      "a": 0,
+      "e": "Zeynep'in annesinin erkek kardeşi olan Hakan, Zeynep'in dayısıdır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Kuzeye bakan bir kişi önce 90° sağa, sonra 180° geriye, ardından 90° sola dönüyor. Son durumda hangi yöne bakmaktadır?",
+      "s": [
+        "Güney",
+        "Kuzey",
+        "Doğu",
+        "Batı"
+      ],
+      "a": 0,
+      "e": "Kuzeyden 90° sağa Doğu, 180° geriye Batı, Batıdan 90° sola Güney yönüne dönülmüş olur."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "\"Sınava düzenli çalışmayan kazanamaz.\" önermesine göre sınavı kazanan bir öğrenci hakkında hangisi kesinlikle doğrudur?",
+      "s": [
+        "Sınava düzenli çalışmıştır.",
+        "Sınavda birinci olmuştur.",
+        "Kurs desteği almıştır.",
+        "Tüm soruları çözmüştür."
+      ],
+      "a": 0,
+      "e": "Düzenli çalışmayan kazanamıyorsa, kazanmış olan bir öğrencinin mutlaka düzenli çalışmış olması gerekir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir otoparkta yan yana 5 araç var: Kırmızı en solda, Mavi tam ortada, Sarı Mavinin hemen sağında, Beyaz en sağda değil. Yeşil araç kaçıncı sıradadır?",
+      "s": [
+        "5",
+        "2",
+        "4",
+        "3"
+      ],
+      "a": 0,
+      "e": "1: Kırmızı, 3: Mavi, 4: Sarı. Geriye 2 ve 5 kalır. Beyaz 5'te değilse 2'dedir; dolayısıyla Yeşil 5. sıradadır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 4,
+      "q": "Dört takımlı ligde her takım diğerleriyle birer maç yapıyor. A takımı tüm maçlarını kazanmış, B takımı yalnızca A'ya yenilmiş, C takımı D'yi yenmiştir. D kaç galibiyet almıştır?",
+      "s": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "a": 0,
+      "e": "A 3 galibiyet (B, C, D'yi yendi). B 2 galibiyet (C ve D'yi yendi). C 1 galibiyet (D'yi yendi). D tüm maçlarını kaybettiğinden 0 galibiyet alır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "KALEM sözcüğü 12345 diye kodlanıyorsa, ELMA sözcüğünün kodu aşağıdakilerden hangisidir?",
+      "s": [
+        "4352",
+        "4253",
+        "3452",
+        "4325"
+      ],
+      "a": 0,
+      "e": "K=1, A=2, L=3, E=4, M=5 eşleşmesine göre E=4, L=3, M=5, A=2 olur; yani ELMA = 4352'dir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Ali, Veli, Can ve Demir'in boyları farklıdır. Ali, Veli'den kısa; Demir, Veli'den uzun; Can ise Demir'den uzundur. En kısa kişi kimdir?",
+      "s": [
+        "Ali",
+        "Veli",
+        "Demir",
+        "Can"
+      ],
+      "a": 0,
+      "e": "Kısadan uzuna sıralama Ali < Veli < Demir < Can biçimindedir. Dolayısıyla en kısa kişi Ali'dir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir kütüphanede 4 masa vardır. 1. masada yalnızca hukuk kitapları, 2. masada tıp veya tarih, 3. masada yalnızca edebiyat vardır. Tıp kitabı 4. masada değilse nerededir?",
+      "s": [
+        "2. masada",
+        "1. masada",
+        "3. masada",
+        "4. masada"
+      ],
+      "a": 0,
+      "e": "1. masada yalnızca hukuk, 3. masada yalnızca edebiyat var. Tıp 4. masada da olmadığına göre 2. masadadır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 4,
+      "q": "Beş kişilik kuyrukta Seda baştan 2., Kerem sondan 2. sıradadır. Arda, Seda ile Kerem'in tam ortasındadır. Tunç en öndeyse Melis kaçıncı sıradadır?",
+      "s": [
+        "5",
+        "3",
+        "4",
+        "1"
+      ],
+      "a": 0,
+      "e": "1: Tunç, 2: Seda, 3: Arda, 4: Kerem (sondan 2.). Geriye kalan 5. sıra Melis'indir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 2,
+      "q": "\"Hiçbir sürüngen memeli değildir. Tüm yılanlar sürüngendir.\" öncüllerinden hangisi kesinlikle çıkarılır?",
+      "s": [
+        "Hiçbir yılan memeli değildir.",
+        "Bazı memeliler yılandır.",
+        "Tüm sürüngenler yılandır.",
+        "Bazı yılanlar memelidir."
+      ],
+      "a": 0,
+      "e": "Yılanlar sürüngenler kümesinin alt kümesi, sürüngenler ise memelilerle ayrık olduğundan hiçbir yılan memeli olamaz."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Dört arkadaş (Efe, Bora, Nil, Ada) sinema veya tiyatroya gidecek. Efe ile Bora aynı yere gider. Nil sinemaya gider. Yalnızca iki kişi tiyatroya gidiyorsa Ada nereye gider?",
+      "s": [
+        "Sinemaya",
+        "Tiyatroya",
+        "İkisine de",
+        "Belirlenemez"
+      ],
+      "a": 0,
+      "e": "Yalnızca iki kişi tiyatroya gidiyor ve Nil sinemada. Efe ile Bora aynı yere gittiğinden tiyatroya giden ikili Efe ve Bora olmalıdır; bu durumda Ada sinemaya gider."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir hastanede nöbet sırası Pazartesi'den Cuma'ya: Dr. A, Dr. B, Dr. C, Dr. D, Dr. E. Dr. C çarşamba nöbetçisidir. Dr. A, Dr. C'den hemen önce; Dr. E en son gündür. Dr. B pazartesi değilse perşembe kim nöbetçidir?",
+      "s": [
+        "Dr. B",
+        "Dr. D",
+        "Dr. A",
+        "Dr. E"
+      ],
+      "a": 0,
+      "e": "Salı: Dr. A, Çarşamba: Dr. C, Cuma: Dr. E. Boş günler Pazartesi ve Perşembe. Dr. B pazartesi değilse perşembedir, Dr. D pazartesidir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Üç kapıdan birinin arkasında ödül var. 1. kapı: \"Ödül 3'tedir.\" 2. kapı: \"Ödül 2'de değildir.\" 3. kapı: \"Ödül 3'te değildir.\" Yalnızca biri doğruysa ödül nerededir?",
+      "s": [
+        "2. kapıda",
+        "1. kapıda",
+        "3. kapıda",
+        "Belirlenemez"
+      ],
+      "a": 0,
+      "e": "Ödül 2'deyse 1. yanlış, 2. yanlış, 3. doğru (yalnızca 1 doğru). Ödül 1'de veya 3'teyse iki ifade doğru olur. Dolayısıyla ödül 2. kapıdadır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir okulda A, B, C, D şubelerinin öğrenci sayıları farklıdır. A > B, C > D ve B > C'dir. Öğrenci sayısı en fazla olan ikinci şube hangisidir?",
+      "s": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ],
+      "a": 0,
+      "e": "Sıralama A > B > C > D şeklindedir. En fazla öğrenci A'da, ikinci sırada B şubesindedir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 4,
+      "q": "Bir menüde çorba (Mercimek, Ezogelin) ve ana yemek (Köfte, Tavuk, Balık) vardır. Ezogelin alan balık almaz. Köfte alan mercimek alır. Balık seçen bir müşteri hangi çorbayı almıştır?",
+      "s": [
+        "Mercimek",
+        "Ezogelin",
+        "Çorba almamıştır",
+        "İkisinden biri"
+      ],
+      "a": 0,
+      "e": "Ezogelin alan balık alamayacağına göre, balık seçen müşteri Ezogelin seçmemiş, dolayısıyla Mercimek çorbası almıştır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 2,
+      "q": "\"Hava soğuksa kalın giyinirim. Kalın giyinirsem üşümem.\" diyen biri üşüdüyse hangisi kesindir?",
+      "s": [
+        "Hava soğuk değildir.",
+        "Kalın giyinmiştir.",
+        "Hava soğuktur.",
+        "Hasta olmuştur."
+      ],
+      "a": 0,
+      "e": "Zincir kuralıyla: Hava soğuk -> Kalın giyinirim -> Üşümem. Üşüdüyse kalın giyinmemiştir ve dolayısıyla hava soğuk değildir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Dört kutu (Sarı, Mavi, Mor, Gri) soldan sağa dizilmiştir. Mor, Mavinin hemen solundadır. Sarı en sağdadır. Gri en solda değilse soldan ikinci kutu hangisidir?",
+      "s": [
+        "Mavi",
+        "Mor",
+        "Gri",
+        "Sarı"
+      ],
+      "a": 0,
+      "e": "4. kutu Sarı'dır. Mor-Mavi bitişik ikilisi 1-2 veya 2-3 olabilir. Gri 1'de olamayacağına göre Gri 3'tedir; Mor 1., Mavi 2. kutudur."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Ahmet, Burcu, Cemil, Derya ve Emre bir asansöre biniyor. Ahmet 3. katta, Emre en üst olan 6. katta iniyor. Burcu, Ahmet'ten bir kat aşağıda; Cemil, Burcu'dan bir kat aşağıda iniyor. Cemil kaçıncı katta iner?",
+      "s": [
+        "1",
+        "2",
+        "4",
+        "5"
+      ],
+      "a": 0,
+      "e": "Ahmet 3. kat, Burcu 3-1 = 2. kat, Cemil 2-1 = 1. katta iner."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 4,
+      "q": "Altı kişi (K, L, M, N, P, R) ikişerli 3 takıma ayrılıyor. K ile L aynı takımdadır. M ile N farklı takımlardadır. P, M ile aynı takımdaysa R kiminle aynı takımdadır?",
+      "s": [
+        "N",
+        "K",
+        "L",
+        "P"
+      ],
+      "a": 0,
+      "e": "Takım 1: K-L, Takım 2: M-P. Geriye kalan N ve R aynı takımda (Takım 3) olmak zorundadır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 2,
+      "q": "Bugün salı ise 16 gün sonra haftanın hangi günü olur?",
+      "s": [
+        "Perşembe",
+        "Çarşamba",
+        "Cuma",
+        "Pazartesi"
+      ],
+      "a": 0,
+      "e": "16 = 2 × 7 + 2 olduğundan salıdan 2 gün sonrası perşembedir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir sınavda puan sıralaması şöyledir: Sema > Oğuz, Oğuz > Pelin, Tarık > Sema, Umut < Pelin. Ortanca (3.) sırada kim vardır?",
+      "s": [
+        "Oğuz",
+        "Sema",
+        "Pelin",
+        "Tarık"
+      ],
+      "a": 0,
+      "e": "Büyükten küçüğe sıralama: Tarık > Sema > Oğuz > Pelin > Umut. Beş kişi arasında 3. (ortanca) kişi Oğuz'dur."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir fabrikada üretilen X, Y, Z, W ürünlerinden Y en ucuzdur. W, X'ten pahalı; Z, W'den ucuz ama X'ten pahalıdır. En pahalı ürün hangisidir?",
+      "s": [
+        "W",
+        "Z",
+        "X",
+        "Y"
+      ],
+      "a": 0,
+      "e": "Fiyat sıralaması Y < X < Z < W biçimindedir. Dolayısıyla en pahalı ürün W'dir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "\"Bazı kitaplar sıkıcıdır. Tüm romanlar kitaptır.\" öncüllerine göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+      "s": [
+        "Her roman bir kitaptır.",
+        "Bazı romanlar sıkıcıdır.",
+        "Hiçbir roman sıkıcı değildir.",
+        "Tüm sıkıcı şeyler romandır."
+      ],
+      "a": 0,
+      "e": "İkinci önerme doğrudan her romanın kitap olduğunu söyler. Sıkıcı kitapların roman olup olmadığı ise belirsizdir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 4,
+      "q": "Bir rafta 5 dosya soldan sağa dizili: A, B, C, D, E. C ile D arasında yalnızca B var. A en solda, E ise C'nin hemen solundaysa en sağdaki dosya hangisidir?",
+      "s": [
+        "D",
+        "C",
+        "B",
+        "E"
+      ],
+      "a": 0,
+      "e": "A 1. sıradadır. E, C'nin hemen solunda (E-C) ve C ile D arasında B (C-B-D) olduğuna göre tek olası dizilim A - E - C - B - D'dir. En sağda D vardır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Dört kişi (Ali, Can, Efe, Mert) kırmızı veya mavi şapka takıyor. Ali ile Efe farklı renk, Can ile Mert aynı renk takıyor. Toplam 3 mavi şapka varsa Mert hangi renk takar?",
+      "s": [
+        "Mavi",
+        "Kırmızı",
+        "Belirlenemez",
+        "Şapka takmaz"
+      ],
+      "a": 0,
+      "e": "Ali ve Efe farklı renkte olduğuna göre aralarında 1 kırmızı, 1 mavi vardır. Toplam 3 mavi olması için Can ve Mert'in ikisi de mavi takmalıdır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir trende 1'den 4'e numaralı vagonlar vardır. Yemekli vagon 1. değil. Yataklı vagon yemekliden hemen sonra. Yük vagonu 4. ise yemekli vagon kaçıncıdır?",
+      "s": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "a": 0,
+      "e": "4. vagon yük vagonudur. Yemekli 1. olamaz; 3. olursa yataklı 4. olmak zorunda kalır ki dolu. Dolayısıyla yemekli 2., yataklı 3. vagondur."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 2,
+      "q": "Bir saatte akrep 3'ü, yelkovan 12'yi gösterirken saat 2 saat 30 dakika ileri alınırsa yeni saat kaç olur?",
+      "s": [
+        "05.30",
+        "05.00",
+        "04.30",
+        "06.30"
+      ],
+      "a": 0,
+      "e": "03.00'ten 2 saat 30 dakika sonrası 05.30'dur."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir sınıfta 4 öğrenci (Eda, Fırat, Gizem, Halil) A veya B grubundadır. Eda ile Gizem aynı gruptadır. Fırat A grubundadır. Her grupta iki kişi varsa Halil hangi gruptadır?",
+      "s": [
+        "A",
+        "B",
+        "Belirlenemez",
+        "Her ikisinde"
+      ],
+      "a": 0,
+      "e": "Her grupta 2 kişi vardır. Fırat A'da olduğundan Eda ile Gizem ikilisi A'ya sığmaz, B grubundadır. Bu durumda Halil A grubundadır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 4,
+      "q": "Bir şifrede her harf alfabede kendisinden 2 sonraki harfle değiştiriliyor (A->C, B->Ç...). Buna göre \"BAK\" sözcüğü nasıl şifrelenir? (Türk alfabesi: A B C Ç D E F G Ğ H I İ J K L M)",
+      "s": [
+        "ÇCM",
+        "ÇCL",
+        "DCN",
+        "ÇDM"
+      ],
+      "a": 0,
+      "e": "Türk alfabesinde B -> C, Ç (2 sonraki Ç); A -> B, C (C); K -> L, M (M). Dolayısıyla BAK -> ÇCM olur."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Beş kent (A, B, C, D, E) tek bir doğrusal yol üzerindedir. B, A ile C arasındadır. D, C'den sonra; E ise A'dan öncedir. Yolun bir ucundan diğerine 3. kent hangisidir?",
+      "s": [
+        "B",
+        "A",
+        "C",
+        "D"
+      ],
+      "a": 0,
+      "e": "Doğrusal dizilim E - A - B - C - D (veya tam tersi D - C - B - A - E) biçimindedir. Her iki yönden de 3. (ortadaki) kent B'dir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "\"Eğer tren gecikirse toplantıya yetişemem. Toplantıya yetiştim.\" diyen bir kişi için hangisi kesindir?",
+      "s": [
+        "Tren gecikmemiştir.",
+        "Tren gecikmiştir.",
+        "Taksiye binmiştir.",
+        "Toplantı ertelenmiştir."
+      ],
+      "a": 0,
+      "e": "Tren gecikseydi yetişemeyecekti; yetiştiğine göre tren gecikmemiştir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Üç kardeşten (Aslı, Berk, Ceren) Aslı en büyük değildir, Berk en küçük değildir ve Berk, Ceren'den küçüktür. En büyük kardeş kimdir?",
+      "s": [
+        "Ceren",
+        "Berk",
+        "Aslı",
+        "Belirlenemez"
+      ],
+      "a": 0,
+      "e": "Berk < Ceren olduğundan Berk en büyük olamaz; Aslı da en büyük değildir. Dolayısıyla en büyük kardeş Ceren'dir (Aslı < Berk < Ceren)."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 4,
+      "q": "Bir kafede 4 müşteri çay, kahve, limonata veya soda içiyor. Çay içen gözlüklüdür. Kahve içen şapkalıdır. Murat gözlüksüz ve şapkasızdır. Ayşe çay içmiyorsa Murat ne içiyor olamaz?",
+      "s": [
+        "Çay veya kahve",
+        "Limonata veya soda",
+        "Yalnızca soda",
+        "Yalnızca limonata"
+      ],
+      "a": 0,
+      "e": "Murat gözlüksüz olduğu için çay içemez, şapkasız olduğu için kahve içemez; dolayısıyla çay veya kahve içiyor olamaz."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir kutuda yalnızca kırmızı, mavi ve yeşil toplar var. Kırmızı top sayısı maviden fazla, yeşilden azdır. Toplam 12 top varsa mavi top en fazla kaç tane olabilir?",
+      "s": [
+        "3",
+        "4",
+        "2",
+        "5"
+      ],
+      "a": 0,
+      "e": "M < K < Y ve M + K + Y = 12. M = 4 olsa K >= 5, Y >= 6 toplam >= 15 olur (olmaz). M = 3 için K = 4, Y = 5 (toplam 12) sağlanır. En fazla 3'tür."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Dört dil bilenlerin katıldığı kursta: İngilizce bilen herkes Almanca bilir. Fransızca bilen kimse Almanca bilmez. Buna göre hangisi kesindir?",
+      "s": [
+        "İngilizce bilen kimse Fransızca bilmez.",
+        "Almanca bilen herkes İngilizce bilir.",
+        "Bazı İngilizce bilenler Fransızca bilir.",
+        "Fransızca bilen herkes İngilizce bilir."
+      ],
+      "a": 0,
+      "e": "İngilizce ⊂ Almanca ve Fransızca ∩ Almanca = ∅ olduğundan İngilizce ∩ Fransızca = ∅ olur; İngilizce bilen kimse Fransızca bilmez."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir galeride 5 tablo yan yana asılıdır. Doğa tablosu tam ortadadır. Portre en soldadır. Soyut tablo Doğa'nın hemen sağındadır. Natürmort en sağda değilse 2. sırada hangi tablo vardır?",
+      "s": [
+        "Natürmort",
+        "Soyut",
+        "Portre",
+        "Doğa"
+      ],
+      "a": 0,
+      "e": "1: Portre, 3: Doğa, 4: Soyut. Boş yerler 2 ve 5'tir. Natürmort 5'te olamayacağına göre 2. sıradadır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 2,
+      "q": "Ayşe'nin babasının tek oğlunun adı Emre'dir. Buna göre Emre, Ayşe'nin nesidir?",
+      "s": [
+        "Erkek kardeşi",
+        "Babası",
+        "Amcası",
+        "Kuzeni"
+      ],
+      "a": 0,
+      "e": "Ayşe'nin babasının tek oğlu olan Emre, Ayşe'nin erkek kardeşidir."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 3,
+      "q": "Bir kasa şifresi 4 farklı rakamdan oluşuyor: 2, 5, 7, 9. İlk rakam çift, son rakam 5'ten büyük ve 9 değildir. İkinci rakam 5 ise üçüncü rakam kaçtır?",
+      "s": [
+        "9",
+        "7",
+        "5",
+        "2"
+      ],
+      "a": 0,
+      "e": "İlk rakam çift (2), son rakam 5'ten büyük ve 9 değil (7), ikinci rakam 5 ise kalan tek rakam 9 üçüncü sıradadır."
+    },
+    {
+      "o": "KPSS.GY.SOZEL",
+      "d": 4,
+      "q": "A, B, C, D dört dersten sınava giriyor. A, B'den yüksek; C, D'den yüksek; D, A'dan yüksek not almıştır. En düşük notu kim almıştır?",
+      "s": [
+        "B",
+        "A",
+        "D",
+        "C"
+      ],
+      "a": 0,
+      "e": "Not sıralaması C > D > A > B biçimindedir. Dolayısıyla en düşük notu B almıştır."
     }
   ],
   "kpss-genel-yetenek-paragraf": [
@@ -1301,6 +1951,656 @@
       ],
       "a": 0,
       "e": "Bilgiye hızlı erişimin tek başına yetmediği, bilginin doğruluğunu süzgeçten geçirme görevinin yine insanda olduğu vurgulanmaktadır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 2,
+      "q": "\"Gerçek okur, kitabı yalnızca bilgi toplamak için değil, kendi düşüncelerini sınamak için okur.\" cümlesinin ana fikri nedir?",
+      "s": [
+        "Nitelikli okuma eleştirel düşünmeyi besler.",
+        "Kitap okumak yalnızca bilgi edinme aracıdır.",
+        "Her kitap okura aynı faydayı sağlar.",
+        "Okuma alışkanlığı çocuklukta kazanılır."
+      ],
+      "a": 0,
+      "e": "Cümlede gerçek okurun bilgiyle yetinmeyip kendi düşüncelerini sınadığı, yani eleştirel bir okuma yaptığı vurgulanmaktadır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 2,
+      "q": "\"Sabahın ilk ışıkları vadiye dökülürken sis perdesi usulca aralandı; çam kokusu rüzgârla yayıldı.\" cümlesinde hangi anlatım biçimi ağır basar?",
+      "s": [
+        "Betimleme",
+        "Tartışma",
+        "Açıklama",
+        "Tanık gösterme"
+      ],
+      "a": 0,
+      "e": "Görme ve koklama duyularına seslenen ayrıntılarla bir doğa manzarası zihinde canlandırıldığı için betimleme kullanılmıştır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Kimi eleştirmenler öykünün romana hazırlık olduğunu savunur; oysa öykü, az sözle derin dünyalar kuran bağımsız bir türdür.\" parçasında hangi anlatım biçimi vardır?",
+      "s": [
+        "Tartışma",
+        "Öyküleme",
+        "Betimleme",
+        "Tanımlama"
+      ],
+      "a": 0,
+      "e": "Yazar, yaygın bir görüşü (öykünün romana hazırlık olması) 'oysa' bağlacıyla çürütüp kendi tezini savunduğu için tartışma biçimini kullanmıştır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 2,
+      "q": "\"Eleştiri, bir sanat yapıtının güçlü ve zayıf yönlerini nesnel ölçütlerle ortaya koyan yazı türüdür.\" cümlesinde hangi düşünceyi geliştirme yolu vardır?",
+      "s": [
+        "Tanımlama",
+        "Benzetme",
+        "Örnekleme",
+        "Sayısal verilerden yararlanma"
+      ],
+      "a": 0,
+      "e": "'Eleştiri nedir?' sorusuna kesin ve açıklayıcı bir yanıt verildiği için tanımlama yapılmıştır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Dil, yaşayan bir organizma gibidir; kullanılmayan sözcükler zamanla dökülür, yeni kavramlar filizlenir.\" cümlesinde hangi düşünceyi geliştirme yolu öne çıkar?",
+      "s": [
+        "Benzetme",
+        "Tanık gösterme",
+        "Sayısal veri",
+        "Tanımlama"
+      ],
+      "a": 0,
+      "e": "Dil, 'gibi' edatı ve dökülme/filizlenme imgeleriyle canlı bir organizmaya benzetilmiştir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Başarı, yetenekten çok süreklilik ister. Mozart bile çocukluğundan beri her gün saatlerce çalışmıştır.\" parçasında Mozart'tan söz edilmesinin amacı nedir?",
+      "s": [
+        "Örnekleme yapmak",
+        "Tanımlama yapmak",
+        "Karşılaştırma yapmak",
+        "Betimleme yapmak"
+      ],
+      "a": 0,
+      "e": "Başarının süreklilik gerektirdiği düşüncesini somutlaştırmak için Mozart örnek olarak verilmiştir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Zamanı verimli kullanmak, çok iş yapmak değil doğru işi seçmektir. Çünkü önemsiz işlerle dolan günler üretkenlik getirmez.\" parçasından hangisi çıkarılabilir?",
+      "s": [
+        "Öncelik belirlemek verimliliğin temelidir.",
+        "Çok çalışan herkes verimlidir.",
+        "Plan yapmak zaman kaybına yol açar.",
+        "Tüm işler aynı derecede önemlidir."
+      ],
+      "a": 0,
+      "e": "Parçada doğru işi seçmenin ve önemsiz işlerden kaçınmanın, yani öncelik belirlemenin verimlilik için temel olduğu vurgulanır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"(1) Kentler hızla büyüyor. (2) Yeşil alanlar daralıyor. (3) Çocuklar doğadan kopuyor. (4) Bu yıl buğday rekoltesi arttı.\" Akışı bozan cümle hangisidir?",
+      "s": [
+        "4",
+        "1",
+        "2",
+        "3"
+      ],
+      "a": 0,
+      "e": "İlk üç cümle kentleşme ve doğadan kopuş üzerinedir; 4. cümle tarımsal üretime geçerek anlam akışını bozmaktadır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Geçmişte mektuplar haftalarca beklenirdi; bugün iletiler saniyeler içinde ulaşıyor.\" cümlesinde hangi düşünceyi geliştirme yolu vardır?",
+      "s": [
+        "Karşılaştırma",
+        "Tanık gösterme",
+        "Tanımlama",
+        "Kişileştirme"
+      ],
+      "a": 0,
+      "e": "Geçmişteki mektup iletişimi ile bugünkü hızlı iletişim süresi kıyaslandığı için karşılaştırma yapılmıştır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Bilim insanı yanılmaktan korkmaz; zaten Popper da 'Yanlışlanamayan kuram bilimsel değildir.' der.\" cümlesinde hangi yol kullanılmıştır?",
+      "s": [
+        "Tanık gösterme",
+        "Benzetme",
+        "Öyküleme",
+        "Betimleme"
+      ],
+      "a": 0,
+      "e": "Düşünceyi desteklemek için alanında otorite bir ismin (Popper) doğrudan sözüne yer verilmesi tanık göstermedir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 2,
+      "q": "\"2024 verilerine göre kütüphane üyelerinin %62'si 25 yaş altındadır.\" cümlesi hangi düşünceyi geliştirme yoluna örnektir?",
+      "s": [
+        "Sayısal verilerden yararlanma",
+        "Benzetme",
+        "Tanık gösterme",
+        "Tanımlama"
+      ],
+      "a": 0,
+      "e": "İstatistiksel yüzde ve yıl verisi kullanılarak düşünce somutlaştırıldığı için sayısal verilerden yararlanılmıştır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Teknoloji iletişimi hızlandırdı; ---- derin sohbetlerin yerini kısa mesajlar aldı.\" boşluğuna anlam akışına göre hangisi getirilmelidir?",
+      "s": [
+        "ancak",
+        "çünkü",
+        "üstelik",
+        "böylece"
+      ],
+      "a": 0,
+      "e": "İlk bölüm olumlu bir gelişme, ikinci bölüm olumsuz bir sonuç bildirdiğinden karşıtlık kuran 'ancak' bağlacı uygundur."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"İyi bir çevirmen yalnızca sözcükleri değil, iki kültür arasındaki duygu köprüsünü de taşır.\" yargısından aşağıdakilerden hangisi çıkarılamaz?",
+      "s": [
+        "Çeviri yalnızca sözlük bilgisiyle yapılır.",
+        "Çevirmen kültürel incelikleri bilmelidir.",
+        "Sözcük aktarımı tek başına yetersizdir.",
+        "Duygu aktarımı çevirinin parçasıdır."
+      ],
+      "a": 0,
+      "e": "Cümle çevirinin sözcüklerden ibaret olmadığını söyler; dolayısıyla 'yalnızca sözlük bilgisiyle yapılır' yargısı çıkarılamaz."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Sanatçı, çağının tanığıdır ama salt bir kamera değildir; gördüğünü kendi süzgecinden geçirerek yeniden kurar.\" parçanın ana düşüncesi nedir?",
+      "s": [
+        "Sanat, gerçeği öznel bir yorumla dönüştürür.",
+        "Sanatçı gerçeği olduğu gibi kopyalamalıdır.",
+        "Sanat çağından tamamen bağımsız olmalıdır.",
+        "Fotoğrafçılık sanattan daha gerçekçidir."
+      ],
+      "a": 0,
+      "e": "Sanatçının salt bir kamera olmayıp gördüğünü kendi süzgecinden geçirmesi, gerçeği öznel yorumla dönüştürdüğünü gösterir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"(1) Uyku, belleği pekiştirir. (2) Yetersiz uyku dikkati dağıtır. (3) Beslenme alışkanlıkları da sağlığı etkiler. (4) Düzenli kahvaltı gün boyu enerji verir.\" İkinci paragraf kaçıncı cümleyle başlar?",
+      "s": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "a": 0,
+      "e": "1 ve 2. cümleler uyku üzerinedir; 3. cümleyle birlikte konu beslenme alışkanlıklarına geçtiği için ikinci paragraf 3 ile başlar."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 2,
+      "q": "\"Kapıyı yavaşça araladı, koridorda ayak seslerini dinledi ve merdivenlerden hızla indi.\" cümlesinde hangi anlatım biçimi kullanılmıştır?",
+      "s": [
+        "Öyküleme",
+        "Açıklama",
+        "Tartışma",
+        "Tanımlama"
+      ],
+      "a": 0,
+      "e": "Birbirini izleyen hareketler ve olay akışı aktarıldığı için öyküleme biçimi kullanılmıştır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Bir sorunla karşılaştığınızda ilk tepkiniz suçlu aramaksa, çözüm üretmeye çok uzaksınız demektir.\" sözüyle ne vurgulanmaktadır?",
+      "s": [
+        "Suçlayıcı tutum çözüm bulmayı engeller.",
+        "Her sorunun mutlaka bir sorumlusu vardır.",
+        "Sorunları görmezden gelmek en iyisidir.",
+        "İlk tepkiler her zaman doğru sonucu verir."
+      ],
+      "a": 0,
+      "e": "Suçlu aramaya odaklanmanın çözüm üretmekten uzaklaştırdığı, yani suçlayıcı tutumun çözümü engellediği vurgulanmaktadır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Çok bilen değil, bildiğini yaşamına uygulayan kişi bilgedir.\" cümlesi aşağıdakilerden hangisiyle anlamca en yakındır?",
+      "s": [
+        "Bilgi, eyleme dönüştüğünde değer kazanır.",
+        "Bilgelik yalnızca çok kitap okumakla olur.",
+        "Deneyim, bilgiden tamamen bağımsızdır.",
+        "Az bilgi her zaman daha faydalıdır."
+      ],
+      "a": 0,
+      "e": "Bilginin yaşamda uygulanması, onun eyleme dönüştüğünde değer kazanması anlamına gelir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Güneş enerjisi, fotovoltaik paneller aracılığıyla güneş ışığını doğrudan elektrik akımına dönüştüren yenilenebilir bir kaynaktır.\" cümlesinin anlatım biçimi nedir?",
+      "s": [
+        "Açıklama",
+        "Öyküleme",
+        "Betimleme",
+        "Tartışma"
+      ],
+      "a": 0,
+      "e": "Okura nesnel ve teknik bilgi vermek amacıyla yazıldığı için açıklama biçimi kullanılmıştır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Yazar, romanında karakterleri siyah-beyaz çizmekten kaçınmış; her kahramana insani zaaflar da eklemiştir.\" cümlesinde yazarın hangi yönü övülmektedir?",
+      "s": [
+        "Karakterleri gerçekçi ve çok boyutlu kurması",
+        "Olay örgüsünü çok kısa tutması",
+        "Sadece tarihî konuları işlemesi",
+        "Dilinin son derece süslü olması"
+      ],
+      "a": 0,
+      "e": "Siyah-beyaz (tek boyutlu) çizimden kaçınıp insani zaaflar eklemek, karakterlerin gerçekçi ve çok boyutlu olduğunu gösterir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Yalnızca alkış bekleyen sanatçı, zamanla kendi sesini kaybeder ve kalabalığın yankısına dönüşür.\" cümlesinden hangisi çıkarılabilir?",
+      "s": [
+        "Beğenilme kaygısı özgünlüğü zedeler.",
+        "Sanatçı halkın tepkisini daima izlemelidir.",
+        "Alkışlanan eserler her zaman kalıcıdır.",
+        "Özgünlük ancak yalnızlıkla mümkündür."
+      ],
+      "a": 0,
+      "e": "Alkış uğruna kendi sesini kaybetmek, beğenilme kaygısının sanatçının özgünlüğünü zedelediğini anlatır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Hata yapmayan insan yoktur; farkı yaratan, hatadan ders çıkarıp aynı yanlışı yinelememektir.\" parçası hangi soruya yanıt olabilir?",
+      "s": [
+        "İnsanları hataları karşısında birbirinden ayıran nedir?",
+        "Hata yapmamak için hangi yöntem izlenmelidir?",
+        "Başarılı insanlar neden hiç hata yapmaz?",
+        "Ders çalışırken hangi hatalar yapılır?"
+      ],
+      "a": 0,
+      "e": "Parça herkesin hata yaptığını, farkı yaratanın ise hatadan ders çıkarmak olduğunu belirterek bu soruyu yanıtlar."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Tarih, yalnızca geçmişteki savaşların dökümü değildir; bugünü anlamamıza yarayan bir pusuladır.\" cümlesinde tarih için ne söylenebilir?",
+      "s": [
+        "Günümüzü yorumlamada yol göstericidir.",
+        "Yalnızca askerî olayları incelemelidir.",
+        "Geleceği kesin biçimde öngörür.",
+        "Geçmişe bağlı kalmayı zorunlu kılar."
+      ],
+      "a": 0,
+      "e": "Tarihin 'bugünü anlamamıza yarayan bir pusula' olması, günümüzü yorumlamada yol gösterici olduğu anlamına gelir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 4,
+      "q": "\"(1) Müze gezmek kültürel belleği besler. (2) Özellikle çocuklar görerek daha kalıcı öğrenir. (3) Bilet fiyatları geçen ay güncellendi. (4) Bu yüzden okul gezileri müzelere yönlendirilmelidir.\" Akışı bozan cümle hangisidir?",
+      "s": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "a": 0,
+      "e": "1, 2 ve 4. cümleler müzelerin eğitsel işlevi üzerinedir; 3. cümle bilet fiyatlarına değinerek akışı bozar."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Önyargı, insanın gözüne taktığı renkli bir cam gibidir; neye baksa o rengi görür.\" cümlesinde vurgulanan düşünce nedir?",
+      "s": [
+        "Önyargı, gerçeği nesnel görmeyi engeller.",
+        "Her insanın bakış açısı birbirinin aynıdır.",
+        "Önyargılar deneyimleri zenginleştirir.",
+        "Gözlem yapmak önyargıyı tamamen yok eder."
+      ],
+      "a": 0,
+      "e": "Renkli cam benzetmesiyle önyargının insanın her şeyi kendi kalıbı içinde görmesine, yani nesnelliği yitirmesine yol açtığı anlatılır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Bir dilde sözcük sayısı azaldıkça o dilde düşünme sınırları da daralır.\" yargısı aşağıdakilerden hangisini destekler?",
+      "s": [
+        "Söz varlığı düşünce derinliğini doğrudan etkiler.",
+        "Az sözcükle konuşmak zekâ göstergesidir.",
+        "Düşünme süreci dilden tamamen bağımsızdır.",
+        "Yabancı sözcükler dili her zaman geliştirir."
+      ],
+      "a": 0,
+      "e": "Sözcük sayısının azalmasıyla düşünme sınırlarının daralması, söz varlığı ile düşünce derinliği arasında doğrudan bağ olduğunu gösterir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Klasik eserler her kuşakta yeniden okunur; çünkü değişen çağlara rağmen insanın temel sorularına dokunur.\" cümlesine göre klasiklerin kalıcılık nedeni nedir?",
+      "s": [
+        "Evrensel ve zamansız insan sorunlarını işlemesi",
+        "Çok eski dönemlerde yazılmış olması",
+        "Okul müfredatlarında zorunlu tutulması",
+        "Dilinin son derece sade olması"
+      ],
+      "a": 0,
+      "e": "Değişen çağlara rağmen insanın temel sorularına dokunması, klasiklerin evrensel ve zamansız oluşunu ifade eder."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Araştırmalar, düzenli yürüyüşün stresi azalttığını gösteriyor; ---- zihinsel odaklanmayı da güçlendiriyor.\" boşluğuna hangisi getirilmelidir?",
+      "s": [
+        "üstelik",
+        "fakat",
+        "oysa",
+        "buna karşın"
+      ],
+      "a": 0,
+      "e": "Her iki yargı da yürüyüşün olumlu etkisini pekiştirdiği için ekleme/pekiştirme bağlacı olan 'üstelik' uygundur."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Bir yazarın üslubu, ne anlattığından çok nasıl anlattığında gizlidir.\" cümlesine göre üslup nedir?",
+      "s": [
+        "Anlatım biçimi ve dil kullanım tarzı",
+        "Eserde seçilen konu ve mekân",
+        "Kitabın sayfa sayısı ve baskı kalitesi",
+        "Okurun esere verdiği puan"
+      ],
+      "a": 0,
+      "e": "'Nasıl anlattığı' ifadesi doğrudan yazarın anlatım biçimini ve dil kullanım tarzını (üslubunu) tanımlar."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Dinlemeyi bilmeyen bir konuşmacı, yalnızca kendi sesine âşık biridir; iletişim kuramaz.\" cümlesinden hangisi çıkarılır?",
+      "s": [
+        "Etkili iletişim karşılıklı dinlemeyi gerektirir.",
+        "İyi konuşmacılar hiç susmamalıdır.",
+        "Dinlemek konuşmaktan daha kolaydır.",
+        "İletişimde beden dili sözcükten önemsizdir."
+      ],
+      "a": 0,
+      "e": "Dinlemeden iletişim kurulamayacağı belirtildiğinden etkili iletişimin karşılıklı dinlemeyi gerektirdiği çıkarılır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Gelenek, külü saklamak değil ateşi canlı tutmaktır.\" özdeyişiyle ne anlatılmak istenmektedir?",
+      "s": [
+        "Geleneği özünü koruyarak çağa uyarlamak gerekir.",
+        "Geçmişin her biçimi hiç değiştirilmeden korunmalıdır.",
+        "Gelenekler modern yaşamda tamamen terk edilmelidir.",
+        "Eski eserler müzelerde saklanmalıdır."
+      ],
+      "a": 0,
+      "e": "Külü saklamak şekilciliği, ateşi canlı tutmak ise geleneğin yaşayan özünü geleceğe taşımayı simgeler."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Deneme türü, kesin kanıtlara ulaşma iddiası taşımaz; yazarın kendisiyle sohbet eder gibi özgürce düşünmesidir.\" parçasından deneme için hangisi söylenemez?",
+      "s": [
+        "Bilimsel kanıtlama zorunluluğu vardır.",
+        "Öznel bir anlatıma sahiptir.",
+        "Samimi bir üslup taşır.",
+        "Yazarın özgür düşüncelerini yansıtır."
+      ],
+      "a": 0,
+      "e": "Parçada denemenin 'kesin kanıtlara ulaşma iddiası taşımadığı' açıkça belirtildiği için bilimsel kanıtlama zorunluluğu söylenemez."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 4,
+      "q": "\"(1) Kuraklık tarımı tehdit ediyor. (2) Baraj doluluk oranları düşüyor. (3) Damla sulama su tasarrufu sağlar. (4) Bu yöntem geleneksel sulamaya göre %50 daha az su harcar.\" İkinci paragraf nereden başlar?",
+      "s": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "a": 0,
+      "e": "1 ve 2. cümleler kuraklık sorununu, 3 ve 4. cümleler ise çözüm olarak damla sulama yöntemini ele aldığından ikinci paragraf 3'ten başlar."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Hızlı karar vermek bazen fırsat kazandırır ama düşünülmeden atılan adımlar daha büyük kayıplara yol açabilir.\" parçasında yazarın tutumu nasıldır?",
+      "s": [
+        "Temkinli ve dengeli",
+        "Tamamen karamsar",
+        "Aşırı aceleci",
+        "Alaycı ve küçümseyici"
+      ],
+      "a": 0,
+      "e": "Yazar hızlı kararın hem olumlu hem olumsuz yönünü dengeli biçimde değerlendirerek temkinli bir tutum sergilemektedir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Kent mimarisinde yalnızca beton yığınlarına yer vermek, insanın ruhsal gereksinimlerini yok saymaktır.\" cümlesinde yakınılan durum nedir?",
+      "s": [
+        "Yapılaşmada insan psikolojisinin gözetilmemesi",
+        "İnşaat malzemelerinin pahalı olması",
+        "Tarihî binaların çok yer kaplaması",
+        "Kırsal nüfusun hızla artması"
+      ],
+      "a": 0,
+      "e": "Betonlaşmanın insanın ruhsal gereksinimlerini yok saydığı belirtilerek mimaride insan psikolojisinin ihmal edilmesinden yakınılmaktadır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Bilimsel ilerleme, eski doğruların sorgulanmasıyla başlar; dogmaların olduğu yerde keşif filizlenmez.\" parçasının ana fikri nedir?",
+      "s": [
+        "Eleştirel sorgulama bilimsel gelişmenin motorudur.",
+        "Eski bilgiler her zaman yanlıştır.",
+        "Bilim insanları geçmiş çalışmaları reddetmelidir.",
+        "Keşifler yalnızca rastlantı sonucu ortaya çıkar."
+      ],
+      "a": 0,
+      "e": "Eski doğruları sorgulamanın ilerlemeyi başlattığı ve dogmanın keşfi engellediği ifade edilerek eleştirel sorgulamanın önemi vurgulanır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Söz uçar, yazı kalır; ancak niteliksiz yazılar da zamanın eleğinden geçemez.\" cümlesinden hangisi çıkarılır?",
+      "s": [
+        "Kalıcılık için yazılı olmak yetmez, nitelik de gerekir.",
+        "Yazılı her metin sonsuza dek yaşar.",
+        "Sözlü kültür yazılı kültürden daha kalıcıdır.",
+        "Zamanla tüm yazılar unutulmaya mahkûmdur."
+      ],
+      "a": 0,
+      "e": "Yazının kalıcı olduğu ama niteliksizse eleneceği söylendiğinden kalıcılık için niteliğin şart olduğu çıkarılır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Eğitimde ezber yerine merakı uyandırmak gerekir; çünkü merak eden öğrenci bilgiye kendi çabasıyla ulaşır.\" parçasında temel amaç nedir?",
+      "s": [
+        "Öğrenmede merak ve araştırma isteğini öne çıkarmak",
+        "Ezber yönteminin hızını övmek",
+        "Öğretmenlerin rolünü önemsiz göstermek",
+        "Sınav sistemlerini tamamen kaldırmak"
+      ],
+      "a": 0,
+      "e": "Ezberin karşısına merakı koyarak öğrencinin kendi çabasıyla öğrenmesini sağlayan merak duygusunun önemi savunulmaktadır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Bir toplumun gelişmişliği yalnızca ekonomik göstergelerle değil, sanata ve bilime verdiği değerle de ölçülür.\" yargısı neyi savunur?",
+      "s": [
+        "Gelişmişlik çok boyutlu bir kavramdır.",
+        "Ekonomi gelişmişlikte hiç rol oynamaz.",
+        "Sanat, bilimden daha önemli bir ölçüttür.",
+        "Zengin ülkeler her zaman kültürlüdür."
+      ],
+      "a": 0,
+      "e": "Ekonominin yanı sıra sanat ve bilimin de ölçüt sayılması, gelişmişliğin çok boyutlu olduğunu savunur."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Kısa öyküde fazladan tek bir sözcük bile metnin dengesini bozar; bu yönüyle şiire benzer.\" cümlesinde öykünün hangi özelliği vurgulanmıştır?",
+      "s": [
+        "Yoğunluk ve tutumlu dil kullanımı",
+        "Uzun betimlemelere yer vermesi",
+        "Uyak ve ölçü zorunluluğu taşıması",
+        "Birden fazla olay örgüsü içermesi"
+      ],
+      "a": 0,
+      "e": "Fazla sözcüğe tahammülünün olmaması ve şiire benzetilmesi, kısa öykünün yoğun ve tutumlu dil yapısını vurgular."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Empati, karşındakine hak vermek değil, onun dünyasını kendi gözleriyle görebilmektir.\" cümlesinde empatiyle ilgili hangi ayrım yapılmıştır?",
+      "s": [
+        "Anlamak ile onaylamak arasındaki fark",
+        "Sevmek ile saygı duymak arasındaki fark",
+        "Dinlemek ile konuşmak arasındaki fark",
+        "Üzülmek ile sevinmek arasındaki fark"
+      ],
+      "a": 0,
+      "e": "Empatinin hak vermek (onaylamak) değil, karşındakinin bakış açısını kavramak (anlamak) olduğu vurgulanmaktadır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Gündelik hayatın telaşı içinde küçük güzellikleri fark edemiyoruz; oysa mutluluk çoğu kez o ayrıntılarda saklıdır.\" parçasının iletisi nedir?",
+      "s": [
+        "Farkındalıkla yaşamak küçük anlardan mutluluk duymayı sağlar.",
+        "Mutluluk yalnızca büyük başarılara bağlıdır.",
+        "Gündelik telaş insanı daha üretken kılar.",
+        "Ayrıntılara takılmak yaşamı zorlaştırır."
+      ],
+      "a": 0,
+      "e": "Telaş yüzünden kaçırılan küçük ayrıntıların mutluluk kaynağı olduğu vurgulanarak farkındalık önerilmektedir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 4,
+      "q": "\"(1) Arılar bitkilerin tozlaşmasını sağlar. (2) Tarımsal üretimin büyük kısmı arılara bağlıdır. (3) Bal, kahvaltıda sık tüketilen bir besindir. (4) Arı popülasyonundaki azalma gıda güvenliğini riske atar.\" Akışı bozan cümle hangisidir?",
+      "s": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "a": 0,
+      "e": "1, 2 ve 4. cümleler arıların ekosistem ve tarımdaki kritik rolü üzerinedir; 3. cümle balın tüketim alışkanlığına geçerek akışı bozar."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"İyi bir lider, sorun çıktığında en önde durur; başarı geldiğinde ise ekibini öne çıkarır.\" cümlesinde liderin hangi niteliği öne çıkarılmaktadır?",
+      "s": [
+        "Sorumluluk alması ve başarıyı paylaşması",
+        "Tüm işleri tek başına yapması",
+        "Ekibini sürekli denetlemesi",
+        "Riskli kararlardan kaçınması"
+      ],
+      "a": 0,
+      "e": "Sorunda önde durmak sorumluluk almayı, başarıda ekibi öne çıkarmak ise başarıyı paylaşmayı ifade eder."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Okuduğunu özetleyebilen öğrenci, metni gerçekten kavramış demektir.\" cümlesinden aşağıdakilerden hangisi çıkarılır?",
+      "s": [
+        "Özetleme becerisi anlamanın göstergesidir.",
+        "Uzun metinler asla özetlenemez.",
+        "Özet çıkaran öğrenciler sınavda tam puan alır.",
+        "Anlamak için metni ezberlemek şarttır."
+      ],
+      "a": 0,
+      "e": "Özetleyebilmenin kavramanın ölçütü olarak sunulması, özetleme becerisinin anlamanın göstergesi olduğunu ortaya koyar."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Müzik, sözcüklerin yetmediği yerde başlar ve farklı dilleri konuşan insanları aynı duyguda buluşturur.\" cümlesinde müziğin hangi özelliği vurgulanmıştır?",
+      "s": [
+        "Evrensel bir anlatım gücü olması",
+        "Sözlü eserlerden daha eski olması",
+        "Yalnızca eğitimli kişilere hitap etmesi",
+        "Her kültürde aynı çalgılarla yapılması"
+      ],
+      "a": 0,
+      "e": "Farklı dilleri konuşanları ortak duyguda buluşturması, müziğin evrensel anlatım gücünü vurgular."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Doğayı koruma bilinci yasaklarla değil, çocuk yaşta verilen sevgiyle kalıcı olur.\" yargısıyla ne anlatılmak istenmektedir?",
+      "s": [
+        "Çevre duyarlılığı erken yaşta içselleştirilmelidir.",
+        "Çevre yasaları tamamen gereksizdir.",
+        "Yetişkinler doğayı koruyamaz.",
+        "Yasaklar her sorunu kökten çözer."
+      ],
+      "a": 0,
+      "e": "Kalıcılığın dışsal yasaklardan ziyade çocuklukta kazandırılan sevgi ve içselleştirmeyle sağlanacağı anlatılmaktadır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Eleştiriye kapalı olan kişi, kendi eksiklerini göremez ve gelişim kapısını kendi eliyle kapatır.\" parçasında vurgulanmak istenen nedir?",
+      "s": [
+        "Yapıcı eleştirilere açık olmak kişisel gelişimi besler.",
+        "Her eleştiri mutlaka doğru ve haklıdır.",
+        "İnsan kendi eksiklerini başkalarından daha iyi bilir.",
+        "Eleştiri yapmak kırıcı bir davranıştır."
+      ],
+      "a": 0,
+      "e": "Eleştiriye kapalı olmanın gelişimi engellediği belirtilerek eleştiriye açık olmanın gelişim için gerekliliği vurgulanmaktadır."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Sabır, pasif bir bekleyiş değil; zorluklar karşısında amacından sapmadan çalışmayı sürdürmektir.\" cümlesinde sabır nasıl tanımlanmaktadır?",
+      "s": [
+        "Kararlı ve aktif bir direnç",
+        "Olaylara tepkisiz kalma hâli",
+        "Zamanın geçmesini beklemek",
+        "Hedefleri sürekli ertelemek"
+      ],
+      "a": 0,
+      "e": "Pasif bekleyiş olmayıp zorluklara rağmen çalışmayı sürdürmek, sabrın kararlı ve aktif bir direnç olduğunu gösterir."
+    },
+    {
+      "o": "KPSS.GY.PARAGRAF",
+      "d": 3,
+      "q": "\"Bir kitabın kapağına bakıp içeriği hakkında hüküm vermek, yüzeye takılıp derinliği kaçırmaktır.\" cümlesi hangi uyarıyı içerir?",
+      "s": [
+        "Dış görünüşe dayalı acele yargılardan kaçınılmalıdır.",
+        "Kitap kapakları özenle tasarlanmalıdır.",
+        "İyi kitapların kapakları her zaman sadedir.",
+        "Okurlar kitap seçerken yalnızca başlığa bakmalıdır."
+      ],
+      "a": 0,
+      "e": "Kapağa bakıp hüküm vermenin derinliği kaçırmak olduğu belirtilerek dış görünüşe dayalı acele yargılardan kaçınılması uyarısı yapılır."
     }
   ],
   "kpss-genel-yetenek-dil-bilgisi": [
@@ -1953,6 +3253,656 @@
       ],
       "a": 0,
       "e": "Cümle içinde virgüllerle ayrılmış tür veya takımları birbirinden ayırmak için noktalı virgül kullanılır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 2,
+      "q": "Aşağıdaki sözcüklerin hangisinde ünlü düşmesi vardır?",
+      "s": [
+        "Aklı",
+        "Yolu",
+        "Sesi",
+        "Gözü"
+      ],
+      "a": 0,
+      "e": "'Akıl' sözcüğü ünlüyle başlayan '-ı' ekini aldığında ikinci hecedeki 'ı' ünlüsü düşerek 'aklı' olur."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 2,
+      "q": "Aşağıdaki sözcüklerin hangisinde ünsüz yumuşaması (değişimi) vardır?",
+      "s": [
+        "Kitabı",
+        "Sepeti",
+        "Anıtı",
+        "Hukuku"
+      ],
+      "a": 0,
+      "e": "'Kitap' sözcüğünün sonundaki sert 'p' ünsüzü, ünlüyle başlayan ek alınca yumuşayarak 'b'ye dönüşür (kitabı)."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisinde ünsüz sertleşmesine uğramış bir sözcük vardır?",
+      "s": [
+        "Öğrenciler sınıfta sessizce bekledi.",
+        "Bahçede renkli çiçekler açtı.",
+        "Yolda eski bir dostla karşılaştım.",
+        "Evde sıcak çay demledik."
+      ],
+      "a": 0,
+      "e": "'Sınıf' sözcüğü sert 'f' ünsüzüyle bittiği için '-da' bulunma eki sertleşerek '-ta' olmuştur (sınıfta)."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Bizi neden hiç aramıyorsun?\" cümlesindeki 'aramıyorsun' sözcüğünde hangi ses olayı vardır?",
+      "s": [
+        "Ünlü daralması",
+        "Ünlü düşmesi",
+        "Ünsüz yumuşaması",
+        "Ünsüz türemesi"
+      ],
+      "a": 0,
+      "e": "'Ara-ma-yor' olumsuzluk ekinin sonundaki geniş 'a' ünlüsü, '-yor' eki gelince daralarak 'ı'ya dönüşmüştür."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki sözcüklerin hangisinde ünsüz türemesi vardır?",
+      "s": [
+        "Hissetmek",
+        "Sessiz",
+        "Cadde",
+        "Madde"
+      ],
+      "a": 0,
+      "e": "'His + etmek' birleşiminde araya bir 's' ünsüzü türeyerek 'hissetmek' biçimini almıştır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisinde 'de/da'nın yazımı yanlıştır?",
+      "s": [
+        "Bu konuda sende haklısın.",
+        "Evde kimse kalmamıştı.",
+        "Toplantıya o da katıldı.",
+        "Masada iki dosya duruyor."
+      ],
+      "a": 0,
+      "e": "'Sen de haklısın' cümlesindeki 'de' bağlaçtır ve ayrı yazılmalıdır; bitişik yazılması yanlıştır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde 'ki'nin yazımı doğrudur?",
+      "s": [
+        "Duydum ki sınavı kazanmışsın.",
+        "Evde ki hesap çarşıya uymaz.",
+        "Madem ki geldin, otur biraz.",
+        "Benim ki daha yeni alındı."
+      ],
+      "a": 0,
+      "e": "Fiilden sonra gelen 'ki' bağlaçtır ve ayrı yazılır (Duydum ki). 'Evdeki', 'mademki' ve 'benimki' bitişik yazılmalıdır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki birleşik sözcüklerden hangisinin yazımı yanlıştır?",
+      "s": [
+        "Herkez",
+        "Hiçbir",
+        "Birçok",
+        "Herhangi"
+      ],
+      "a": 0,
+      "e": "Sözcüğün doğru yazımı 'herkes'tir; 'herkez' biçimindeki yazım yanlıştır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımıyla ilgili yazım yanlışı vardır?",
+      "s": [
+        "Tuz gölü Türkiye'nin en büyük ikinci gölüdür.",
+        "Ankara Kalesi'ni gezdik.",
+        "Ağrı Dağı doğudadır.",
+        "TBMM 23 Nisan 1920'de açıldı."
+      ],
+      "a": 0,
+      "e": "Yer adlarında ilk isimden sonra gelen deniz, nehir, göl, dağ tür adları büyük harfle başlar: 'Tuz Gölü' yazılmalıdır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki kısaltmalara getirilen eklerden hangisinin yazımı doğrudur?",
+      "s": [
+        "TDK'nin",
+        "TDK'nın",
+        "THY'nın",
+        "kg'dan"
+      ],
+      "a": 0,
+      "e": "Türkçede 'k' harfi 'ke' okunduğu için 'TDK'nin' doğrudur. 'THY'nin' ve 'kg'den' (kilogramdan) şeklinde yazılmalıdır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 2,
+      "q": "\"Ali, yarın sabah erken kalkacak.\" cümlesinde virgül hangi görevde kullanılmıştır?",
+      "s": [
+        "Uzun cümlede veya yüklemden uzak düşen özneyi ayırmak",
+        "Eş görevli sözcükleri ayırmak",
+        "Sıralı cümleleri ayırmak",
+        "Ara sözü belirtmek"
+      ],
+      "a": 0,
+      "e": "'Ali' öznesi yüklemden uzak düştüğü için anlam karışıklığını önlemek ve özneyi belirtmek amacıyla virgül konmuştur."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Pazardan elma, armut; manavdan ıspanak, pırasa aldım.\" cümlesinde noktalı virgül hangi görevde kullanılmıştır?",
+      "s": [
+        "Virgüllerle ayrılmış tür ve takımları birbirinden ayırmak",
+        "Soru cümlesini sonlandırmak",
+        "Alıntı sözü göstermek",
+        "Ara sözü belirtmek"
+      ],
+      "a": 0,
+      "e": "Meyveler ve sebzeler gibi kendi içinde virgülle ayrılmış iki takımı birbirinden ayırmak için noktalı virgül kullanılmıştır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki sözcüklerden hangisinde kesme işareti yanlış kullanılmıştır?",
+      "s": [
+        "Türkçe'nin",
+        "Ankara'ya",
+        "1923'te",
+        "Atatürk'ün"
+      ],
+      "a": 0,
+      "e": "Özel adlara getirilen yapım ekleri ve bunlardan sonra gelen çekim ekleri kesme işaretiyle ayrılmaz: 'Türkçenin' olmalıdır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 2,
+      "q": "Aşağıdaki sözcüklerden hangisi yapısına göre türemiştir?",
+      "s": [
+        "Gözlük",
+        "Evler",
+        "Masada",
+        "Kitabım"
+      ],
+      "a": 0,
+      "e": "'Göz' köküne '-lük' yapım eki gelerek yeni bir sözcük türetilmiştir. Diğerleri yalnızca çekim eki almış basit sözcüklerdir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki sözcüklerden hangisi hem yapım hem çekim eki almıştır?",
+      "s": [
+        "Bilgiler",
+        "Defterler",
+        "Kalemim",
+        "Okuldan"
+      ],
+      "a": 0,
+      "e": "'Bil-' köküne '-gi' yapım eki ve '-ler' çoğul (çekim) eki gelmiştir. Diğer sözcüklerde yalnızca çekim eki vardır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 2,
+      "q": "\"Kırmızı elmalar sepette duruyor.\" cümlesinde 'kırmızı' sözcüğünün türü nedir?",
+      "s": [
+        "Niteleme sıfatı",
+        "Durum zarfı",
+        "Belgisiz zamir",
+        "Soyut isim"
+      ],
+      "a": 0,
+      "e": "'Kırmızı' sözcüğü 'elmalar' ismini renk bakımından nitelediği için niteleme sıfatıdır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Bu kitap benim, şunu rafa koy.\" cümlesinde 'şunu' sözcüğünün türü nedir?",
+      "s": [
+        "İşaret zamiri",
+        "İşaret sıfatı",
+        "Kişi zamiri",
+        "Belgisiz sıfat"
+      ],
+      "a": 0,
+      "e": "'Şunu' sözcüğü bir ismin yerini işaret yoluyla tuttuğu ve çekim eki aldığı için işaret zamiridir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 2,
+      "q": "\"Öğrenciler sessizce salona girdi.\" cümlesinde 'sessizce' sözcüğü hangi türdedir?",
+      "s": [
+        "Durum zarfı",
+        "Zaman zarfı",
+        "Niteleme sıfatı",
+        "Miktar zarfı"
+      ],
+      "a": 0,
+      "e": "'Nasıl girdi?' sorusuna yanıt vererek fiilin yapılış durumunu belirttiği için durum zarfıdır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Senin gibi çalışkan birini görmedim.\" cümlesinde 'gibi' sözcüğünün türü nedir?",
+      "s": [
+        "Edat",
+        "Bağlaç",
+        "Zarf",
+        "Zamir"
+      ],
+      "a": 0,
+      "e": "'Gibi' sözcüğü tek başına anlamı olmayıp benzerlik ilgisi kuran bir edattır (ilgeç)."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde 'ile' bağlaç görevindedir?",
+      "s": [
+        "Defter ile kalem masadaydı.",
+        "Okula otobüs ile gitti.",
+        "Bıçak ile ekmeği kesti.",
+        "Büyük bir sevinç ile koştu."
+      ],
+      "a": 0,
+      "e": "'İle' yerine 've' konulabiliyorsa bağlaçtır: 'Defter ve kalem masadaydı.' Diğerlerinde araç/durum ilgisi kuran edattır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Koşan çocuk birden durdu.\" cümlesinde 'koşan' sözcüğü hangi fiilimsi türündedir?",
+      "s": [
+        "Sıfat-fiil",
+        "İsim-fiil",
+        "Zarf-fiil",
+        "Çekimli fiil"
+      ],
+      "a": 0,
+      "e": "'Koş-' fiiline '-an' sıfat-fiil eki gelerek 'çocuk' ismini nitelemiştir; sıfat-fiildir (ortaç)."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Kitap okumak ufkumuzu genişletir.\" cümlesinde 'okumak' sözcüğü hangi fiilimsi türündedir?",
+      "s": [
+        "İsim-fiil",
+        "Sıfat-fiil",
+        "Zarf-fiil",
+        "Yardımcı fiil"
+      ],
+      "a": 0,
+      "e": "'Oku-' fiiline '-mak' isim-fiil (mastar) eki gelerek adlaşmış bir fiilimsi oluşturmuştur."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Eve gelince hemen ders çalıştı.\" cümlesinde 'gelince' sözcüğü hangi fiilimsi türündedir?",
+      "s": [
+        "Zarf-fiil",
+        "Sıfat-fiil",
+        "İsim-fiil",
+        "Ek fiil"
+      ],
+      "a": 0,
+      "e": "'Gel-' fiiline '-ince' zarf-fiil (bağ-fiil) eki gelerek zaman anlamı katmıştır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde ek fiil, ismi yüklem yapma görevindedir?",
+      "s": [
+        "Bu şehir kışın çok sakindir.",
+        "Dün akşam kitap okuyordu.",
+        "Yarın mutlaka gelecekmiş.",
+        "Erken çıkarsan yetişirsin."
+      ],
+      "a": 0,
+      "e": "'Sakin' isim soylu sözcüğü '-dir' ek fiilini alarak yüklem olmuştur. Diğerlerinde ek fiil basit zamanlı fiili birleşik zamanlı yapmıştır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Dün akşam bütün ev temizlendi.\" cümlesinin yüklemi öznesine göre hangi çatıdadır?",
+      "s": [
+        "Edilgen",
+        "Etken",
+        "Dönüşlü",
+        "İşteş"
+      ],
+      "a": 0,
+      "e": "Temizleme işini yapan gerçek özne belli değildir; 'bütün ev' sözde öznedir ve fiil '-n' eki almıştır. Çatı edilgendir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Çocuklar bahçede neşeyle gülüştü.\" cümlesinin yüklemi öznesine göre hangi çatıdadır?",
+      "s": [
+        "İşteş",
+        "Edilgen",
+        "Dönüşlü",
+        "Oldurgan"
+      ],
+      "a": 0,
+      "e": "'Gülüş-' fiili '-ş' ekiyle eylemin birden fazla kişi tarafından birlikte yapıldığını bildirdiği için işteş çatılıdır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Öğretmen, öğrencilere yeni kitapları dağıttı.\" cümlesinin öge dizilişi hangisidir?",
+      "s": [
+        "Özne - Dolaylı Tümleç - Belirtili Nesne - Yüklem",
+        "Özne - Belirtili Nesne - Dolaylı Tümleç - Yüklem",
+        "Özne - Zarf Tümleci - Belirtisiz Nesne - Yüklem",
+        "Dolaylı Tümleç - Özne - Nesne - Yüklem"
+      ],
+      "a": 0,
+      "e": "Kim dağıttı? Öğretmen (Özne). Kime? öğrencilere (Dolaylı Tümleç). Neyi? yeni kitapları (Belirtili Nesne). Dağıttı (Yüklem)."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Dün gece şiddetli yağmur yağdı.\" cümlesinde 'dün gece' hangi ögedir?",
+      "s": [
+        "Zarf tümleci",
+        "Dolaylı tümleç",
+        "Özne",
+        "Belirtisiz nesne"
+      ],
+      "a": 0,
+      "e": "'Ne zaman yağdı?' sorusuna yanıt verdiği için 'dün gece' zarf tümlecidir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Güneş doğdu, kuşlar ötmeye başladı.\" cümlesi yapısına göre nasıl bir cümledir?",
+      "s": [
+        "Sıralı cümle",
+        "Basit cümle",
+        "Girişik birleşik cümle",
+        "Bağlı cümle"
+      ],
+      "a": 0,
+      "e": "İki ayrı yüklemli cümle virgülle birbirine bağlandığı için yapısına göre sıralı cümledir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Yağmur yağınca piknik iptal edildi.\" cümlesi yapısına göre nedir?",
+      "s": [
+        "Girişik birleşik cümle",
+        "Basit cümle",
+        "Sıralı cümle",
+        "Bağlı cümle"
+      ],
+      "a": 0,
+      "e": "Tek yüklem bulunan cümlede 'yağınca' zarf-fiili yan cümlecik oluşturduğu için girişik birleşik cümledir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Hava çok soğuktu ama yürüyüşe çıktık.\" cümlesi yapısına göre nedir?",
+      "s": [
+        "Bağlı cümle",
+        "Sıralı cümle",
+        "Basit cümle",
+        "Şartlı birleşik cümle"
+      ],
+      "a": 0,
+      "e": "İki ayrı cümle 'ama' bağlacıyla birbirine bağlandığı için bağlı cümledir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Büyük ihtimalle yarın kesinlikle kar yağacak.\" cümlesindeki anlatım bozukluğunun nedeni nedir?",
+      "s": [
+        "Anlamca çelişen sözcüklerin birlikte kullanılması",
+        "Gereksiz sözcük kullanımı",
+        "Özne-yüklem uyumsuzluğu",
+        "Tamlama yanlışı"
+      ],
+      "a": 0,
+      "e": "'Büyük ihtimalle' olasılık, 'kesinlikle' ise kesinlik bildirir; anlamca çelişen ifadeler aynı cümlede kullanılamaz."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Kardeşimle birlikte karşılıklı mektuplaştık.\" cümlesindeki anlatım bozukluğunun nedeni nedir?",
+      "s": [
+        "Gereksiz sözcük kullanımı",
+        "Sözcüğün yanlış anlamda kullanımı",
+        "Öge eksikliği",
+        "Mantık hatası"
+      ],
+      "a": 0,
+      "e": "'Mektuplaşmak' zaten karşılıklı yapılan işteş bir eylemdir; 'karşılıklı' sözcüğünün kullanılması gereksizdir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Bahçeye yeni fidanlar ektik.\" cümlesindeki anlatım bozukluğunun nedeni nedir?",
+      "s": [
+        "Sözcüğün yanlış anlamda kullanılması",
+        "Özne eksikliği",
+        "Ek yanlışlığı",
+        "Sıralama hatası"
+      ],
+      "a": 0,
+      "e": "Tohum 'ekilir', fidan ise 'dikilir'. 'Ektik' yerine 'diktik' kullanılmalıdır; sözcük yanlış anlamda kullanılmıştır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 4,
+      "q": "\"Herkes onu seviyor ama kimse ona güvenmiyordu.\" yerine \"Herkes onu seviyor, hiç güvenmiyordu.\" denirse hangi anlatım bozukluğu oluşur?",
+      "s": [
+        "Özne eksikliği",
+        "Nesne eksikliği",
+        "Yüklem eksikliği",
+        "Zarf tümleci eksikliği"
+      ],
+      "a": 0,
+      "e": "'Herkes' olumlu yükleme uyar; 'hiç güvenmiyordu' olumsuz yüklemi için 'kimse' öznesi gereklidir. Özne eksikliği oluşur."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Askeri ve devlet okulları yeni döneme hazır.\" cümlesindeki anlatım bozukluğu aşağıdakilerden hangisidir?",
+      "s": [
+        "Tamlama yanlışı",
+        "Çatı uyuşmazlığı",
+        "Sözcük sırası yanlışı",
+        "Anlam belirsizliği"
+      ],
+      "a": 0,
+      "e": "'Askerî okullar' sıfat tamlaması, 'devlet okulları' isim tamlamasıdır; ortak tamlanana bağlanamaz ('askerî okullar ve devlet okulları' olmalı)."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde isim tamlaması vardır?",
+      "s": [
+        "Kapının kolu kırılmış.",
+        "Yüksek dağlar karlıydı.",
+        "Hızlı tren zamanında geldi.",
+        "Küçük çocuk gülümsedi."
+      ],
+      "a": 0,
+      "e": "'Kapının kolu' hem tamlayanı (-ın) hem tamlananı (-u) ek almış belirtili isim tamlamasıdır. Diğerleri sıfat tamlamasıdır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Okul bahçesi bugün çok kalabalıktı.\" cümlesindeki 'okul bahçesi' hangi tamlama türüdür?",
+      "s": [
+        "Belirtisiz isim tamlaması",
+        "Belirtili isim tamlaması",
+        "Zincirleme isim tamlaması",
+        "Sıfat tamlaması"
+      ],
+      "a": 0,
+      "e": "Tamlayan (okul) ek almayıp yalnızca tamlanan (bahçe-si) iyelik eki aldığı için belirtisiz isim tamlamasıdır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde ulama vardır?",
+      "s": [
+        "Dün akşam erken uyudum.",
+        "Evde sıcak çay içtik.",
+        "Kuşlar gökyüzünde uçtu.",
+        "Kardeşim okulda kaldı."
+      ],
+      "a": 0,
+      "e": "Ünsüzle biten sözcükten sonra ünlüyle başlayan sözcük gelince ulama olur: 'Dün akşam' ve 'akşam erken' ikililerinde ulama vardır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki sözcüklerden hangisi kurallı birleşik fiildir?",
+      "s": [
+        "Yazıverdi",
+        "Yardım etti",
+        "Hasta oldu",
+        "Fark etti"
+      ],
+      "a": 0,
+      "e": "'Yazıverdi' (-iver-) tezlik bildiren kurallı birleşik fiildir. Diğerleri yardımcı fiille kurulan birleşik fiillerdir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 2,
+      "q": "\"Gelmelisin\" fiili hangi kiple çekimlenmiştir?",
+      "s": [
+        "Gereklilik kipi",
+        "İstek kipi",
+        "Şart kipi",
+        "Emir kipi"
+      ],
+      "a": 0,
+      "e": "'-meli/-malı' eki fiile gereklilik anlamı katan gereklilik kipidir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde nesnesine göre geçişsiz bir fiil vardır?",
+      "s": [
+        "Bebek mışıl mışıl uyudu.",
+        "Ali yeni bir araba aldı.",
+        "Mektubu dikkatle okudu.",
+        "Camları sabah sildi."
+      ],
+      "a": 0,
+      "e": "'Uyu-' fiili 'onu' nesnesini alamadığı için geçişsizdir. 'Almak, okumak, silmek' nesne alabilen geçişli fiillerdir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki cümlelerin hangisinde devrik cümle örneği vardır?",
+      "s": [
+        "Bekliyorum seni rıhtımda her akşam.",
+        "Rıhtımda her akşam seni bekliyorum.",
+        "Akşamları yürüyüş yapmak güzeldir.",
+        "Yarın sabah toplantı başlayacak."
+      ],
+      "a": 0,
+      "e": "Yüklem olan 'bekliyorum' cümlenin sonunda değil başında yer aldığı için devrik cümledir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"İkişer\" üleştirme sayısının yazıyla değil rakamla yazılması (2'şer) hakkında ne söylenebilir?",
+      "s": [
+        "Yanlıştır, üleştirme sayıları yalnızca yazıyla yazılır.",
+        "Doğrudur, her iki yazım da geçerlidir.",
+        "Yalnızca resmî yazılarda rakamla yazılır.",
+        "Kesme işareti konmazsa doğrudur."
+      ],
+      "a": 0,
+      "e": "TDK Yazım Kılavuzu'na göre üleştirme sayıları rakamla değil mutlaka yazıyla (ikişer, beşer) yazılır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Soru eki 'mı/mi' kendinden önceki sözcükten ayrı, kendinden sonraki eklerle bitişik yazılır.\" kuralına göre hangisi doğrudur?",
+      "s": [
+        "Gelecek misiniz?",
+        "Gelecekmisiniz?",
+        "Gelecek mi siniz?",
+        "Gelecekmi siniz?"
+      ],
+      "a": 0,
+      "e": "'mi' soru eki 'gelecek'ten ayrı, '-siniz' kişi ekiyle bitişik yazılır: 'Gelecek misiniz?'"
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Dün gördüğüm evin bahçesi çok genişti.\" cümlesinde kaç tane fiilimsi vardır?",
+      "s": [
+        "1",
+        "2",
+        "3",
+        "0"
+      ],
+      "a": 0,
+      "e": "Cümlede yalnızca 'gördüğüm' (-dük) sıfat-fiili vardır; başka fiilimsi bulunmamaktadır."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "Aşağıdaki sözcüklerin hangisinde kaynaştırma ünsüzü vardır?",
+      "s": [
+        "Kapısı",
+        "Evi",
+        "Yolu",
+        "Sözü"
+      ],
+      "a": 0,
+      "e": "'Kapı' ünlüyle bittiği için '-ı' iyelik eki gelirken araya 's' kaynaştırma ünsüzü girmiştir (kapısı)."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Kendi\" sözcüğü hangi zamir türüne girer?",
+      "s": [
+        "Dönüşlülük zamiri",
+        "Belgisiz zamir",
+        "İşaret zamiri",
+        "Soru zamiri"
+      ],
+      "a": 0,
+      "e": "'Kendi' sözcüğü özneyi pekiştiren veya eylemin özneye döndüğünü gösteren dönüşlülük zamiridir."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 3,
+      "q": "\"Ne kadar güzel bir gün!\" cümlesinin sonuna hangi noktalama işareti konmalıdır?",
+      "s": [
+        "Ünlem işareti",
+        "Soru işareti",
+        "Noktalı virgül",
+        "İki nokta"
+      ],
+      "a": 0,
+      "e": "Beğeni ve coşku duygusu bildiren bir ünlem cümlesi olduğu için sonuna ünlem işareti (!) konur."
+    },
+    {
+      "o": "KPSS.GY.DILBILGISI",
+      "d": 4,
+      "q": "\"Çalışmalarımız aralıksız sürüyor.\" cümlesinde 'aralıksız' sözcüğünün türü ve ögesi nedir?",
+      "s": [
+        "Durum zarfı / Zarf tümleci",
+        "Niteleme sıfatı / Özne",
+        "İsim / Belirtisiz nesne",
+        "Zaman zarfı / Dolaylı tümleç"
+      ],
+      "a": 0,
+      "e": "'Nasıl sürüyor?' sorusunu yanıtladığı için tür olarak durum zarfı, cümle ögesi olarak zarf tümlecidir."
     }
   ],
   "kpss-genel-yetenek-sayisal-mantik": [
@@ -2605,6 +4555,656 @@
       ],
       "a": 0,
       "e": "Aranan sayıya 2 eklendiğinde hem 4'e hem 5'e (yani 20'ye) tam bölünür. 50'den küçük en büyük değer 40 - 2 = 38'dir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 2,
+      "q": "4, 9, 19, 39, 79, ? sayı dizisinde soru işareti yerine hangi sayı gelmelidir?",
+      "s": [
+        "159",
+        "149",
+        "158",
+        "161"
+      ],
+      "a": 0,
+      "e": "Her terim bir öncekinin 2 katının 1 fazlasıdır: 4×2+1=9, 9×2+1=19, 19×2+1=39, 39×2+1=79, 79×2+1 = 159."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 2,
+      "q": "2, 6, 12, 20, 30, ? dizisinde soru işareti yerine hangi sayı gelmelidir?",
+      "s": [
+        "42",
+        "40",
+        "44",
+        "38"
+      ],
+      "a": 0,
+      "e": "Artış miktarları sırasıyla +4, +6, +8, +10, +12 şeklindedir. 30 + 12 = 42 (veya n(n+1) formülünden 6×7 = 42)."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "a ⊕ b = 2a + 3b - 1 olarak tanımlanıyor. Buna göre 4 ⊕ 5 işleminin sonucu kaçtır?",
+      "s": [
+        "22",
+        "23",
+        "21",
+        "19"
+      ],
+      "a": 0,
+      "e": "4 ⊕ 5 = 2(4) + 3(5) - 1 = 8 + 15 - 1 = 22."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "x ★ y = x² - y² + xy işlemi veriliyor. 5 ★ 3 işleminin sonucu kaçtır?",
+      "s": [
+        "31",
+        "25",
+        "16",
+        "34"
+      ],
+      "a": 0,
+      "e": "5 ★ 3 = 5² - 3² + 5×3 = 25 - 9 + 15 = 31."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "1, 1, 2, 3, 5, 8, 13, 21, ? dizisinde bir sonraki terim kaçtır?",
+      "s": [
+        "34",
+        "32",
+        "33",
+        "35"
+      ],
+      "a": 0,
+      "e": "Fibonacci dizisinde her terim kendisinden önceki iki terimin toplamıdır: 13 + 21 = 34."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir kurala göre 12 -> 3, 25 -> 7, 48 -> 12, 79 -> ? olmaktadır. Soru işareti yerine ne gelmelidir?",
+      "s": [
+        "16",
+        "15",
+        "17",
+        "14"
+      ],
+      "a": 0,
+      "e": "Kural sayının rakamları toplamıdır: 1+2=3, 2+5=7, 4+8=12. Dolayısıyla 7+9 = 16."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir torbada 5 kırmızı, 4 mavi ve 6 yeşil top vardır. Torbadan bakmadan en az kaç top çekilirse kesinlikle her renkten en az bir top çekilmiş olur?",
+      "s": [
+        "12",
+        "11",
+        "10",
+        "13"
+      ],
+      "a": 0,
+      "e": "En kötü durumda en çok olan iki renk tamamen biter: 6 yeşil + 5 kırmızı = 11 top. 12. top kesinlikle mavi olur."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir kutuda 7 siyah, 5 beyaz çorap vardır. Karanlıkta bakmadan en az kaç çorap alınırsa kesinlikle aynı renkten bir çift oluşur?",
+      "s": [
+        "3",
+        "2",
+        "6",
+        "8"
+      ],
+      "a": 0,
+      "e": "Yalnızca 2 renk olduğundan güvercin yuvası ilkesiyle 3 çorap alındığında en az ikisi kesinlikle aynı renktedir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "5, 10, 8, 16, 14, 28, ? sayı dizisinde soru işareti yerine hangi sayı gelmelidir?",
+      "s": [
+        "26",
+        "56",
+        "30",
+        "24"
+      ],
+      "a": 0,
+      "e": "Kural sırasıyla ×2 ve -2 şeklindedir: 5×2=10, 10-2=8, 8×2=16, 16-2=14, 14×2=28, 28-2 = 26."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "100, 96, 88, 76, 60, ? dizisinde bir sonraki sayı kaçtır?",
+      "s": [
+        "40",
+        "44",
+        "42",
+        "36"
+      ],
+      "a": 0,
+      "e": "Azalışlar sırasıyla -4, -8, -12, -16 şeklindedir. Bir sonraki azalış -20 olur: 60 - 20 = 40."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 4,
+      "q": "Bir saat her saatte 4 dakika geri kalmaktadır. 08.00'de doğru ayarlanan bu saat, gerçekte 14.00 olduğunda kaçı gösterir?",
+      "s": [
+        "13.36",
+        "13.40",
+        "13.32",
+        "14.24"
+      ],
+      "a": 0,
+      "e": "08.00 ile 14.00 arası 6 saattir. 6 × 4 = 24 dakika geri kalır. 14.00 - 24 dk = 13.36."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "1'den 50'ye kadar (dahil) olan tam sayılar yazılırken 5 rakamı toplam kaç kez kullanılır?",
+      "s": [
+        "6",
+        "5",
+        "7",
+        "15"
+      ],
+      "a": 0,
+      "e": "5 rakamı geçen sayılar: 5, 15, 25, 35, 45, 50. Her birinde birer kez olmak üzere toplam 6 kez kullanılır."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 4,
+      "q": "Bir merdivenin basamaklarını ikişer çıkıp üçer inen bir kişi toplam 25 adım atıyor. Merdiven kaç basamaklıdır?",
+      "s": [
+        "30",
+        "24",
+        "36",
+        "42"
+      ],
+      "a": 0,
+      "e": "Basamak sayısı x olsun. x/2 + x/3 = 25 => 5x/6 = 25 => x = 30 basamaktır."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "A = {1, 2, 3, 4, 5} kümesinin elemanlarıyla rakamları farklı kaç tane üç basamaklı sayı yazılabilir?",
+      "s": [
+        "60",
+        "125",
+        "20",
+        "120"
+      ],
+      "a": 0,
+      "e": "Yüzler basamağına 5, onlar basamağına 4, birler basamağına 3 seçenek vardır: 5 × 4 × 3 = 60."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir odada 6 kişi birbirleriyle birer kez tokalaşırsa toplam kaç tokalaşma gerçekleşir?",
+      "s": [
+        "15",
+        "30",
+        "12",
+        "21"
+      ],
+      "a": 0,
+      "e": "6 kişiden 2'li kombinasyon C(6, 2) = (6 × 5) / 2 = 15 tokalaşma gerçekleşir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "İki zar birlikte atıldığında üst yüze gelen sayıların toplamının 9 olma olasılığı kaçtır?",
+      "s": [
+        "1/9",
+        "1/6",
+        "1/12",
+        "5/36"
+      ],
+      "a": 0,
+      "e": "Toplamı 9 olan ikililer: (3,6), (4,5), (5,4), (6,3) yani 4 durum. Tüm durumlar 36 olduğundan 4/36 = 1/9."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir kurbağa 10 metrelik kuyudan gündüz 3 m tırmanıp gece 2 m kayıyor. Kurbağa kuyudan kaçıncı gün çıkar?",
+      "s": [
+        "8",
+        "10",
+        "9",
+        "7"
+      ],
+      "a": 0,
+      "e": "İlk 7 günde günde net 1 m yükselerek 7 m'ye ulaşır. 8. gün gündüz 3 m tırmanıp 10 m'ye ulaşır ve çıkar."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "3×3'lük bir kareler tablosunda toplam kaç tane kare vardır (1×1, 2×2 ve 3×3 boyutlu)?",
+      "s": [
+        "14",
+        "9",
+        "13",
+        "15"
+      ],
+      "a": 0,
+      "e": "1×1 boyutlu 9, 2×2 boyutlu 4 ve 3×3 boyutlu 1 kare vardır. Toplam 9 + 4 + 1 = 14 kare."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir şifre makinesi 34 -> 12, 52 -> 10, 63 -> 18, 74 -> ? çıktısını veriyor. Soru işareti kaçtır?",
+      "s": [
+        "28",
+        "11",
+        "24",
+        "32"
+      ],
+      "a": 0,
+      "e": "Kural iki basamağın çarpımıdır: 3×4=12, 5×2=10, 6×3=18. Dolayısıyla 7×4 = 28."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 4,
+      "q": "Bir dizide terimler a_n = 3n - 2 kuralıyla veriliyor. Bu dizinin ilk 10 teriminin toplamı kaçtır?",
+      "s": [
+        "145",
+        "150",
+        "135",
+        "160"
+      ],
+      "a": 0,
+      "e": "a_1 = 1 ve a_10 = 28'dir. Aritmetik dizi toplamı = (1 + 28) × 10 / 2 = 29 × 5 = 145."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "2, 3, 5, 7, 11, 13, 17, ? asal sayılar dizisinde bir sonraki terim kaçtır?",
+      "s": [
+        "19",
+        "21",
+        "23",
+        "18"
+      ],
+      "a": 0,
+      "e": "17'den sonraki en küçük asal sayı 19'dur."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir kenarı 3 birim olan boyalı büyük küp, 1 birimlik 27 küçük küpe bölünüyor. Hiçbir yüzü boyalı olmayan kaç küçük küp vardır?",
+      "s": [
+        "1",
+        "6",
+        "8",
+        "12"
+      ],
+      "a": 0,
+      "e": "İç kısımda kalan boyasız küp sayısı (n - 2)³ = (3 - 2)³ = 1 tanedir (tam merkezdeki küp)."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 4,
+      "q": "Bir kenarı 4 birim olan boyalı büyük küp, 1 birimlik 64 küçük küpe ayrılıyor. Tam olarak 3 yüzü boyalı kaç küçük küp vardır?",
+      "s": [
+        "8",
+        "12",
+        "24",
+        "16"
+      ],
+      "a": 0,
+      "e": "Bir küpün yalnızca köşelerindeki küçük küplerin 3 yüzü boyalıdır. Küpün 8 köşesi olduğundan yanıt 8'dir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir dizide 4, 9, 16, 25, 36, ? şeklinde ilerleyen örüntünün bir sonraki terimi nedir?",
+      "s": [
+        "49",
+        "45",
+        "48",
+        "64"
+      ],
+      "a": 0,
+      "e": "Terimler sırasıyla 2², 3², 4², 5², 6²'dir. Bir sonraki terim 7² = 49'dur."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir ağaç dikme kampanyasında 60 metrelik düz yolun tek kenarına başa ve sona da dikilmek üzere 5'er metre arayla kaç ağaç dikilir?",
+      "s": [
+        "13",
+        "12",
+        "11",
+        "14"
+      ],
+      "a": 0,
+      "e": "Aralık sayısı 60 / 5 = 12'dir. Başta ve sonda da ağaç olduğundan 12 + 1 = 13 ağaç dikilir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir kütüğü 4 parçaya ayırmak 12 dakika sürüyorsa, aynı kütüğü 7 parçaya ayırmak kaç dakika sürer?",
+      "s": [
+        "24",
+        "21",
+        "28",
+        "18"
+      ],
+      "a": 0,
+      "e": "4 parça için 3 kesim yapılır; her kesim 12/3 = 4 dk sürer. 7 parça için 6 kesim gerekir: 6 × 4 = 24 dakika."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 4,
+      "q": "AB iki basamaklı sayısının rakamları yer değiştirildiğinde sayı 27 artıyor. B - A farkı kaçtır?",
+      "s": [
+        "3",
+        "2",
+        "4",
+        "9"
+      ],
+      "a": 0,
+      "e": "BA - AB = 27 => (10B + A) - (10A + B) = 9(B - A) = 27 => B - A = 3."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir terazide 2 elma 3 eriğe, 1 erik 4 kiraza denktir. Buna göre 4 elma kaç kiraza denktir?",
+      "s": [
+        "24",
+        "18",
+        "12",
+        "32"
+      ],
+      "a": 0,
+      "e": "2 elma = 3 erik ise 4 elma = 6 eriktir. 1 erik = 4 kiraz olduğundan 6 erik = 6 × 4 = 24 kirazdır."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir yarışmada her doğru cevap +5 puan, her yanlış cevap -2 puandır. 20 sorunun tamamını yanıtlayıp 65 puan alan aday kaç doğru yapmıştır?",
+      "s": [
+        "15",
+        "14",
+        "16",
+        "13"
+      ],
+      "a": 0,
+      "e": "Doğru sayısı d ise yanlış 20-d olur. 5d - 2(20 - d) = 65 => 7d - 40 = 65 => 7d = 105 => d = 15."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "4 kişilik bir ailede herkes diğerlerine birer hediye alırsa toplam kaç hediye alınmış olur?",
+      "s": [
+        "12",
+        "6",
+        "16",
+        "8"
+      ],
+      "a": 0,
+      "e": "Her kişi kendisi dışındaki 3 kişiye hediye alır: 4 × 3 = 12 hediye."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Saat 04.00 iken akrep ile yelkovan arasındaki küçük açı kaç derecedir?",
+      "s": [
+        "120°",
+        "90°",
+        "150°",
+        "100°"
+      ],
+      "a": 0,
+      "e": "Saatte her bir saat aralığı 360° / 12 = 30°'dir. 4 saat aralığı 4 × 30° = 120° olur."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 4,
+      "q": "f(x + 1) = f(x) + 3 ve f(1) = 4 olduğuna göre f(8) kaçtır?",
+      "s": [
+        "25",
+        "24",
+        "28",
+        "22"
+      ],
+      "a": 0,
+      "e": "Her adımda 3 artar. f(8) = f(1) + 7 × 3 = 4 + 21 = 25."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "A, B, C rakamları için A + B = 13 ve B + C = 11 ise A - C farkı kaçtır?",
+      "s": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "a": 0,
+      "e": "İlk denklemden ikinci denklem çıkarılırsa (A + B) - (B + C) = A - C = 13 - 11 = 2 bulunur."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir öğrenci 5 günde bir nöbet tutmaktadır. İlk nöbetini pazartesi tuttuğuna göre 4. nöbetini hangi gün tutar?",
+      "s": [
+        "Salı",
+        "Çarşamba",
+        "Pazartesi",
+        "Perşembe"
+      ],
+      "a": 0,
+      "e": "1. nöbet ile 4. nöbet arasında 3 aralık yani 3 × 5 = 15 gün vardır. 15 mod 7 = 1; pazartesiden 1 gün sonra salıdır."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "1, 4, 2, 8, 4, 16, 8, ? dizisinde soru işareti yerine ne gelmelidir?",
+      "s": [
+        "32",
+        "16",
+        "24",
+        "12"
+      ],
+      "a": 0,
+      "e": "Kural ×4, ÷2 şeklinde tekrarlanır: 1×4=4, 4÷2=2, 2×4=8, 8÷2=4, 4×4=16, 16÷2=8, 8×4 = 32."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir kasa 1'den 9'a kadar rakamlarla 3 farklı rakamlı şifre kabul ediyor. İlk rakam tek, son rakam 4 ise kaç farklı şifre oluşturulabilir?",
+      "s": [
+        "35",
+        "40",
+        "28",
+        "45"
+      ],
+      "a": 0,
+      "e": "Son rakam 4 (1 seçenek). İlk rakam 1,3,5,7,9 (5 seçenek). Ortadaki rakam kalan 7 rakamdan biri (7 seçenek). Toplam 5 × 7 × 1 = 35."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 4,
+      "q": "Bir sınıfta 18 kişi matematikten, 15 kişi Türkçeden geçmiştir. Her ikisinden geçen 7, ikisinden de kalan 4 kişi varsa sınıf mevcudu kaçtır?",
+      "s": [
+        "30",
+        "33",
+        "26",
+        "37"
+      ],
+      "a": 0,
+      "e": "s(M ∪ T) = 18 + 15 - 7 = 26. İkisinden de kalan 4 kişi eklenince sınıf mevcudu 26 + 4 = 30 olur."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Rakamları toplamı 7 olan kaç tane iki basamaklı doğal sayı vardır?",
+      "s": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "a": 0,
+      "e": "Bu sayılar 16, 25, 34, 43, 52, 61 ve 70 olmak üzere toplam 7 tanedir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "a ▽ b = (a + b) / (a - b) işlemi veriliyor. 7 ▽ 5 işleminin sonucu kaçtır?",
+      "s": [
+        "6",
+        "5",
+        "4",
+        "12"
+      ],
+      "a": 0,
+      "e": "7 ▽ 5 = (7 + 5) / (7 - 5) = 12 / 2 = 6."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir masada 3×4 = 12 birim karelik çikolata vardır. Her kırmada tek bir parçayı çizgi boyunca ikiye bölerek 12 tekli kare elde etmek için en az kaç kırma gerekir?",
+      "s": [
+        "11",
+        "12",
+        "10",
+        "7"
+      ],
+      "a": 0,
+      "e": "Her kırma toplam parça sayısını 1 artırır. 1 parçadan 12 parçaya ulaşmak için her zaman 12 - 1 = 11 kırma gerekir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 4,
+      "q": "Bir sayı makinesi girilen sayı çiftse 2'ye bölüyor, tekse 3 ile çarpıp 1 ekliyor. 7 sayısı girilirse 3 adım sonra hangi sayı elde edilir?",
+      "s": [
+        "34",
+        "11",
+        "22",
+        "17"
+      ],
+      "a": 0,
+      "e": "1. adım: 7 tek -> 3×7 + 1 = 22. 2. adım: 22 çift -> 22 / 2 = 11. 3. adım: 11 tek -> 3×11 + 1 = 34."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir rafta 4 farklı matematik ve 3 farklı tarih kitabı vardır. Bir matematik ve bir tarih kitabı kaç farklı şekilde seçilebilir?",
+      "s": [
+        "12",
+        "7",
+        "24",
+        "6"
+      ],
+      "a": 0,
+      "e": "Çarpma yoluyla sayma kuralından 4 × 3 = 12 farklı seçim yapılabilir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "3, 6, 11, 18, 27, ? sayı dizisinde soru işareti yerine hangi sayı gelmelidir?",
+      "s": [
+        "38",
+        "36",
+        "39",
+        "40"
+      ],
+      "a": 0,
+      "e": "Artışlar ardışık tek sayılardır: +3, +5, +7, +9, +11. Dolayısıyla 27 + 11 = 38."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir para 3 kez art arda atıldığında en az bir kez tura gelme olasılığı kaçtır?",
+      "s": [
+        "7/8",
+        "3/4",
+        "1/2",
+        "5/8"
+      ],
+      "a": 0,
+      "e": "Hiç tura gelmeme (hepsi yazı) olasılığı (1/2)³ = 1/8'dir. En az bir tura gelme olasılığı 1 - 1/8 = 7/8'dir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 4,
+      "q": "5 kişinin katıldığı bir koşuda ilk 3 derece (1., 2., 3.) kaç farklı şekilde oluşabilir?",
+      "s": [
+        "60",
+        "15",
+        "120",
+        "20"
+      ],
+      "a": 0,
+      "e": "Permütasyon P(5, 3) = 5 × 4 × 3 = 60 farklı sıralama oluşabilir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir kurala göre (2, 3) -> 13, (3, 4) -> 25, (5, 12) -> 169 ise (6, 8) -> ? kaçtır?",
+      "s": [
+        "100",
+        "48",
+        "14",
+        "64"
+      ],
+      "a": 0,
+      "e": "Kural iki sayının kareleri toplamıdır: 2²+3²=13, 3²+4²=25, 5²+12²=169. Dolayısıyla 6²+8² = 36+64 = 100."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "İki basamaklı kaç tane doğal sayı 5 ile tam bölünür?",
+      "s": [
+        "18",
+        "19",
+        "20",
+        "17"
+      ],
+      "a": 0,
+      "e": "10'dan 95'e kadar 5'in katları: (95 - 10)/5 + 1 = 85/5 + 1 = 17 + 1 = 18 tanedir."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir sayı dizisinin ilk 5 teriminin ortalaması 14'tür. Diziye 26 sayısı eklenirse yeni ortalama kaç olur?",
+      "s": [
+        "16",
+        "15",
+        "17",
+        "18"
+      ],
+      "a": 0,
+      "e": "İlk 5 terimin toplamı 5 × 14 = 70'tir. 26 eklenince toplam 96 olur; 6 terimin ortalaması 96 / 6 = 16'dır."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 4,
+      "q": "Bir ızgarada (0,0) noktasından yalnızca sağa veya yukarı hareket ederek (3,2) noktasına kaç farklı en kısa yoldan gidilebilir?",
+      "s": [
+        "10",
+        "6",
+        "12",
+        "8"
+      ],
+      "a": 0,
+      "e": "Toplam 3 sağ + 2 yukarı = 5 adım atılır. Tekrarlı permütasyonla 5! / (3! × 2!) = 120 / 12 = 10 yol vardır."
+    },
+    {
+      "o": "KPSS.GY.SAYISAL",
+      "d": 3,
+      "q": "Bir torbadan rastgele seçilen 1'den 20'ye kadar numaralı kartlardan birinin 3 veya 5'in katı olma olasılığı kaçtır?",
+      "s": [
+        "9/20",
+        "1/2",
+        "2/5",
+        "11/20"
+      ],
+      "a": 0,
+      "e": "3'ün katları {3,6,9,12,15,18} (6 adet), 5'in katları {5,10,15,20} (4 adet), kesişim {15} (1 adet). Toplam 6+4-1 = 9 kart; olasılık 9/20."
     }
   ],
   "kpss-genel-yetenek-temel-matematik": [
@@ -3257,6 +5857,656 @@
       ],
       "a": 0,
       "e": "f⁻¹(11) = a ise f(a) = 11 demektir. 3a - 4 = 11 denkleminden 3a = 15 ve a = 5 bulunur."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 2,
+      "q": "24 ÷ 6 × 2 + 5 × 3 - 4 işleminin sonucu kaçtır?",
+      "s": [
+        "19",
+        "13",
+        "21",
+        "17"
+      ],
+      "a": 0,
+      "e": "İşlem önceliğine göre 24 ÷ 6 = 4, 4 × 2 = 8; 5 × 3 = 15. Sonuç: 8 + 15 - 4 = 19."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 2,
+      "q": "(2/3 + 1/4) ÷ (11/6) işleminin sonucu kaçtır?",
+      "s": [
+        "1/2",
+        "2/3",
+        "3/4",
+        "1"
+      ],
+      "a": 0,
+      "e": "2/3 + 1/4 = 11/12. (11/12) ÷ (11/6) = (11/12) × (6/11) = 6/12 = 1/2."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 2,
+      "q": "0,36 / 0,04 + 0,48 / 0,12 işleminin sonucu kaçtır?",
+      "s": [
+        "13",
+        "11",
+        "12",
+        "14"
+      ],
+      "a": 0,
+      "e": "0,36 / 0,04 = 36 / 4 = 9 ve 0,48 / 0,12 = 48 / 12 = 4. Toplam 9 + 4 = 13."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 2,
+      "q": "(2⁵ × 4³) / 8² işleminin sonucu kaçtır?",
+      "s": [
+        "32",
+        "16",
+        "64",
+        "8"
+      ],
+      "a": 0,
+      "e": "2⁵ × (2²)³ / (2³)² = 2⁵ × 2⁶ / 2⁶ = 2⁵ = 32."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "3^(x+1) + 3^x = 36 olduğuna göre x kaçtır?",
+      "s": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "a": 0,
+      "e": "3^x (3 + 1) = 36 => 4 × 3^x = 36 => 3^x = 9 = 3² => x = 2."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 2,
+      "q": "√48 + √27 - √12 işleminin sonucu kaçtır?",
+      "s": [
+        "5√3",
+        "4√3",
+        "6√3",
+        "3√3"
+      ],
+      "a": 0,
+      "e": "√48 = 4√3, √27 = 3√3, √12 = 2√3. İşlem: 4√3 + 3√3 - 2√3 = 5√3."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "6 / (√5 - √2) kesrinin paydası rasyonel yapıldığında aşağıdakilerden hangisi elde edilir?",
+      "s": [
+        "2(√5 + √2)",
+        "3(√5 + √2)",
+        "√5 + √2",
+        "2(√5 - √2)"
+      ],
+      "a": 0,
+      "e": "Pay ve payda (√5 + √2) ile çarpılır: 6(√5 + √2) / (5 - 2) = 6(√5 + √2) / 3 = 2(√5 + √2)."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "a + b = 9 ve a·b = 14 olduğuna göre a² + b² kaçtır?",
+      "s": [
+        "53",
+        "67",
+        "81",
+        "49"
+      ],
+      "a": 0,
+      "e": "(a + b)² = a² + 2ab + b² => 81 = a² + b² + 28 => a² + b² = 53."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "(x² - 16) / (x² - 7x + 12) ifadesinin en sade biçimi nedir? (x ≠ 3, 4)",
+      "s": [
+        "(x + 4) / (x - 3)",
+        "(x - 4) / (x - 3)",
+        "(x + 4) / (x + 3)",
+        "(x - 4) / (x + 3)"
+      ],
+      "a": 0,
+      "e": "Pay = (x - 4)(x + 4), payda = (x - 4)(x - 3). (x - 4) sadeleşince (x + 4) / (x - 3) kalır."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "|2x - 5| = 9 denklemini sağlayan x değerlerinin toplamı kaçtır?",
+      "s": [
+        "5",
+        "7",
+        "2",
+        "9"
+      ],
+      "a": 0,
+      "e": "2x - 5 = 9 => x = 7 ve 2x - 5 = -9 => x = -2. Toplamları 7 + (-2) = 5."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "3x - 7 < 14 eşitsizliğini sağlayan en büyük tam sayı kaçtır?",
+      "s": [
+        "6",
+        "7",
+        "5",
+        "8"
+      ],
+      "a": 0,
+      "e": "3x < 21 => x < 7. Bu eşitsizliği sağlayan en büyük tam sayı 6'dır."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 2,
+      "q": "a / b = 3 / 5 ve a + b = 64 olduğuna göre b - a farkı kaçtır?",
+      "s": [
+        "16",
+        "24",
+        "8",
+        "32"
+      ],
+      "a": 0,
+      "e": "a = 3k, b = 5k ise 8k = 64 => k = 8. Fark b - a = 2k = 16."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "Dört basamaklı 4A52 sayısı 9 ile tam bölünebildiğine göre A rakamı kaçtır?",
+      "s": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "a": 0,
+      "e": "9 ile bölünebilme kuralına göre rakamlar toplamı 4 + A + 5 + 2 = 11 + A, 9'un katı olmalıdır. A = 7 (toplam 18)."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "36 ve 48 sayılarının EBOB ile EKOK toplamı kaçtır?",
+      "s": [
+        "156",
+        "144",
+        "132",
+        "168"
+      ],
+      "a": 0,
+      "e": "EBOB(36, 48) = 12 ve EKOK(36, 48) = 144'tür. Toplamları 12 + 144 = 156."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "(8! - 7!) / 6! işleminin sonucu kaçtır?",
+      "s": [
+        "49",
+        "56",
+        "42",
+        "35"
+      ],
+      "a": 0,
+      "e": "8! - 7! = 7!(8 - 1) = 7 × 7! = 7 × 7 × 6!. 6! ile bölünce 7 × 7 = 49 bulunur."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 2,
+      "q": "2(x - 3) + 5 = 3x - 7 denkleminin kökü kaçtır?",
+      "s": [
+        "6",
+        "4",
+        "8",
+        "5"
+      ],
+      "a": 0,
+      "e": "2x - 6 + 5 = 3x - 7 => 2x - 1 = 3x - 7 => x = 6."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "2x + y = 13 ve x - y = 5 denklem sisteminde x · y çarpımı kaçtır?",
+      "s": [
+        "6",
+        "12",
+        "18",
+        "10"
+      ],
+      "a": 0,
+      "e": "Denklemler taraf tarafa toplanırsa 3x = 18 => x = 6. x - y = 5 => y = 1. Çarpım x·y = 6."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "A = {1, 2, 3, 4} ve B = {3, 4, 5, 6} kümeleri için s(A ∪ B) - s(A ∩ B) kaçtır?",
+      "s": [
+        "4",
+        "6",
+        "2",
+        "5"
+      ],
+      "a": 0,
+      "e": "A ∪ B = {1,2,3,4,5,6} (6 eleman), A ∩ B = {3,4} (2 eleman). Fark 6 - 2 = 4."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "f(x) = 3x - 4 ve g(x) = x + 5 fonksiyonları için (f ∘ g)(2) kaçtır?",
+      "s": [
+        "17",
+        "15",
+        "7",
+        "21"
+      ],
+      "a": 0,
+      "e": "g(2) = 2 + 5 = 7. f(7) = 3(7) - 4 = 21 - 4 = 17."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "f(x) = 2x + 7 fonksiyonunun tersi f⁻¹(15) kaçtır?",
+      "s": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "a": 0,
+      "e": "2x + 7 = 15 => 2x = 8 => x = 4 olduğundan f⁻¹(15) = 4'tür."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "72 sayısının kaç tane pozitif tam sayı böleni vardır?",
+      "s": [
+        "12",
+        "10",
+        "8",
+        "14"
+      ],
+      "a": 0,
+      "e": "72 = 2³ × 3². Pozitif bölen sayısı = (3 + 1)(2 + 1) = 4 × 3 = 12."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "Ardışık 5 tek sayının toplamı 85 ise bu sayıların en büyüğü kaçtır?",
+      "s": [
+        "21",
+        "19",
+        "23",
+        "17"
+      ],
+      "a": 0,
+      "e": "Ortanca sayı 85 / 5 = 17'dir. Sayılar 13, 15, 17, 19, 21 olup en büyüğü 21'dir."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "x ve y pozitif tam sayılar, x·y = 24 olduğuna göre x + y toplamı en az kaç olabilir?",
+      "s": [
+        "10",
+        "11",
+        "14",
+        "25"
+      ],
+      "a": 0,
+      "e": "Çarpımı sabit olan pozitif sayıların toplamı sayılar birbirine en yakınken en küçük olur: 4 × 6 = 24 => 4 + 6 = 10."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "(-2)³ + (-3)² - (-1)⁴ işleminin sonucu kaçtır?",
+      "s": [
+        "0",
+        "2",
+        "-2",
+        "16"
+      ],
+      "a": 0,
+      "e": "(-2)³ = -8, (-3)² = 9, (-1)⁴ = 1. İşlem: -8 + 9 - 1 = 0."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "1 + 2 + 3 + ... + 20 toplamı kaçtır?",
+      "s": [
+        "210",
+        "200",
+        "220",
+        "190"
+      ],
+      "a": 0,
+      "e": "Gauss toplam formülü n(n+1)/2 = 20 × 21 / 2 = 210."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "Bir bölme işleminde bölen 7, bölüm 11 ise bölünen sayı en fazla kaç olabilir?",
+      "s": [
+        "83",
+        "77",
+        "84",
+        "82"
+      ],
+      "a": 0,
+      "e": "Kalan en fazla bölenin 1 eksiği yani 6 olabilir. Bölünen = 7 × 11 + 6 = 77 + 6 = 83."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "x² - 5x + 6 = 0 denkleminin köklerinin kareleri toplamı kaçtır?",
+      "s": [
+        "13",
+        "25",
+        "11",
+        "19"
+      ],
+      "a": 0,
+      "e": "(x - 2)(x - 3) = 0 olduğundan kökler 2 ve 3'tür. Kareleri toplamı 2² + 3² = 4 + 9 = 13."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "5^a = 3 olduğuna göre 25^a + 5^(a+1) ifadesinin değeri kaçtır?",
+      "s": [
+        "24",
+        "18",
+        "21",
+        "27"
+      ],
+      "a": 0,
+      "e": "25^a = (5^a)² = 3² = 9 ve 5^(a+1) = 5 × 5^a = 5 × 3 = 15. Toplam 9 + 15 = 24."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "a = 0,2 ve b = 0,05 olduğuna göre a/b + b/a kaçtır?",
+      "s": [
+        "4,25",
+        "4,5",
+        "5,25",
+        "4,05"
+      ],
+      "a": 0,
+      "e": "a/b = 0,2 / 0,05 = 4 ve b/a = 1/4 = 0,25. Toplam 4 + 0,25 = 4,25."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "4, 6 ve 9 ile bölündüğünde her seferinde 2 kalanını veren en küçük pozitif tam sayı (2'den büyük) kaçtır?",
+      "s": [
+        "38",
+        "36",
+        "74",
+        "20"
+      ],
+      "a": 0,
+      "e": "EKOK(4, 6, 9) = 36'dır. 2 kalanı vermesi için 36 + 2 = 38 olmalıdır."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 4,
+      "q": "x < 0 < y olmak üzere |x - y| + |y| - |x| ifadesinin eşiti nedir?",
+      "s": [
+        "2y",
+        "2x",
+        "0",
+        "2y - 2x"
+      ],
+      "a": 0,
+      "e": "x - y < 0 olduğundan |x - y| = y - x; |y| = y; |x| = -x. İfade = (y - x) + y - (-x) = 2y."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "A ve B aralarında asal iki sayıdır. EKOK(A, B) = 60 ve A = 12 ise B kaçtır?",
+      "s": [
+        "5",
+        "10",
+        "15",
+        "4"
+      ],
+      "a": 0,
+      "e": "Aralarında asal sayıların EKOK'u çarpımlarına eşittir: A × B = 60 => 12 × B = 60 => B = 5."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "(1 - 1/2)(1 - 1/3)(1 - 1/4)...(1 - 1/10) çarpımının sonucu kaçtır?",
+      "s": [
+        "1/10",
+        "1/9",
+        "9/10",
+        "1/5"
+      ],
+      "a": 0,
+      "e": "(1/2)(2/3)(3/4)...(9/10) çarpımında çapraz terimler sadeleşir ve sonuç 1/10 kalır."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "Bir sayının 3/5'i 42 ise bu sayının 2/7'si kaçtır?",
+      "s": [
+        "20",
+        "18",
+        "24",
+        "15"
+      ],
+      "a": 0,
+      "e": "3x/5 = 42 => x = 70. Bu sayının 2/7'si = 70 × (2/7) = 20."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "0,333... (devirli) + 0,666... (devirli) işleminin sonucu kaçtır?",
+      "s": [
+        "1",
+        "0,9",
+        "1,1",
+        "9/10"
+      ],
+      "a": 0,
+      "e": "0,3̄ = 3/9 = 1/3 ve 0,6̄ = 6/9 = 2/3. Toplam 1/3 + 2/3 = 1."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "√(0,49) + √(0,16) - √(0,09) işleminin sonucu kaçtır?",
+      "s": [
+        "0,8",
+        "0,7",
+        "0,9",
+        "1,1"
+      ],
+      "a": 0,
+      "e": "√0,49 = 0,7; √0,16 = 0,4; √0,09 = 0,3. İşlem: 0,7 + 0,4 - 0,3 = 0,8."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "2^(x-1) = 1/16 olduğuna göre x kaçtır?",
+      "s": [
+        "-3",
+        "-4",
+        "-5",
+        "3"
+      ],
+      "a": 0,
+      "e": "1/16 = 2⁻⁴ olduğundan x - 1 = -4 => x = -3."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "x + 1/x = 5 olduğuna göre x² + 1/x² kaçtır?",
+      "s": [
+        "23",
+        "25",
+        "27",
+        "21"
+      ],
+      "a": 0,
+      "e": "Her iki yanın karesi alınırsa x² + 2 + 1/x² = 25 => x² + 1/x² = 23."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "Bir 3 elemanlı kümenin kendisi hariç (öz) alt küme sayısı kaçtır?",
+      "s": [
+        "7",
+        "8",
+        "6",
+        "9"
+      ],
+      "a": 0,
+      "e": "Alt küme sayısı 2³ = 8, öz alt küme sayısı 2³ - 1 = 7'dir."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "a/2 = b/3 = c/4 ve 2a + b - c = 15 ise b kaçtır?",
+      "s": [
+        "15",
+        "10",
+        "20",
+        "12"
+      ],
+      "a": 0,
+      "e": "a = 2k, b = 3k, c = 4k. 4k + 3k - 4k = 15 => 3k = 15 => k = 5. b = 3k = 15."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "56 sayısının asal çarpanlarının toplamı kaçtır?",
+      "s": [
+        "9",
+        "11",
+        "14",
+        "13"
+      ],
+      "a": 0,
+      "e": "56 = 2³ × 7¹. Farklı asal çarpanları 2 ve 7'dir; toplamları 2 + 7 = 9."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "123456 sayısının 11 ile bölümünden kalan kaçtır?",
+      "s": [
+        "3",
+        "0",
+        "5",
+        "8"
+      ],
+      "a": 0,
+      "e": "Sağdan (+ - + - + -) işaretle: (6 + 4 + 2) - (5 + 3 + 1) = 12 - 9 = 3."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "∛27 + ⁴√16 - √25 işleminin sonucu kaçtır?",
+      "s": [
+        "0",
+        "2",
+        "1",
+        "-1"
+      ],
+      "a": 0,
+      "e": "∛27 = 3, ⁴√16 = 2, √25 = 5. Sonuç: 3 + 2 - 5 = 0."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 4,
+      "q": "-2 < x < 5 ve -3 < y < 4 olduğuna göre x - y ifadesinin alabileceği en büyük tam sayı değeri kaçtır?",
+      "s": [
+        "7",
+        "8",
+        "6",
+        "9"
+      ],
+      "a": 0,
+      "e": "-4 < -y < 3. Taraf tarafa toplanırsa -6 < x - y < 8. En büyük tam sayı değeri 7'dir."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "Bir sayının 4 fazlasının 3 katı, aynı sayının 5 katının 2 eksiğine eşitse bu sayı kaçtır?",
+      "s": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "a": 0,
+      "e": "3(x + 4) = 5x - 2 => 3x + 12 = 5x - 2 => 2x = 14 => x = 7."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "x² - y² = 35 ve x - y = 5 olduğuna göre x kaçtır?",
+      "s": [
+        "6",
+        "7",
+        "5",
+        "4"
+      ],
+      "a": 0,
+      "e": "(x - y)(x + y) = 35 => 5(x + y) = 35 => x + y = 7. x - y = 5 ile toplanırsa 2x = 12 => x = 6."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "P(x) = x³ - 2x² + 4x - 5 polinomunun (x - 2) ile bölümünden kalan kaçtır?",
+      "s": [
+        "3",
+        "5",
+        "1",
+        "-1"
+      ],
+      "a": 0,
+      "e": "Kalan P(2) = 2³ - 2(2²) + 4(2) - 5 = 8 - 8 + 8 - 5 = 3."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "12! sayısının sonunda kaç tane sıfır vardır?",
+      "s": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "a": 0,
+      "e": "Sondaki sıfır sayısı 5 çarpanı kadardır: ⌊12 / 5⌋ = 2 tane sıfır vardır."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "log₂(32) + log₃(9) işleminin sonucu kaçtır?",
+      "s": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "a": 0,
+      "e": "log₂(2⁵) = 5 ve log₃(3²) = 2. Toplam 5 + 2 = 7."
+    },
+    {
+      "o": "KPSS.GY.TEMELMAT",
+      "d": 3,
+      "q": "100 ile 200 arasında 15 ile tam bölünebilen kaç tane tam sayı vardır?",
+      "s": [
+        "7",
+        "6",
+        "8",
+        "5"
+      ],
+      "a": 0,
+      "e": "İlk kat 105 (7×15), son kat 195 (13×15). Terim sayısı 13 - 7 + 1 = 7 tanedir."
     }
   ],
   "kpss-genel-yetenek-problemler": [
@@ -3909,6 +7159,656 @@
       ],
       "a": 0,
       "e": "İlk kullanımdan sonra 2/3 su kalır, bunun yarısı gidince 1/3 su kalır. 1/3'ü 40 litre olan depo 120 litredir."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 2,
+      "q": "Bir sınıftaki 32 öğrencinin 3/8'i erkektir. Buna göre sınıfta kaç kız öğrenci vardır?",
+      "s": [
+        "20",
+        "12",
+        "18",
+        "22"
+      ],
+      "a": 0,
+      "e": "Erkek sayısı 32 × 3/8 = 12'dir. Kız öğrenci sayısı 32 - 12 = 20'dir."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir baba 38, oğlu 10 yaşındadır. Kaç yıl sonra babanın yaşı oğlunun yaşının 3 katı olur?",
+      "s": [
+        "4",
+        "5",
+        "6",
+        "3"
+      ],
+      "a": 0,
+      "e": "x yıl sonra 38 + x = 3(10 + x) => 38 + x = 30 + 3x => 2x = 8 => x = 4 yıl."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Maliyet fiyatı 250 TL olan bir gömlek %24 kârla kaç TL'ye satılır?",
+      "s": [
+        "310",
+        "300",
+        "320",
+        "295"
+      ],
+      "a": 0,
+      "e": "Kâr = 250 × 24/100 = 60 TL. Satış fiyatı = 250 + 60 = 310 TL."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Etiket fiyatı 400 TL olan bir ceket önce %20, ardından indirimli fiyat üzerinden %10 daha indirilirse son fiyatı kaç TL olur?",
+      "s": [
+        "288",
+        "280",
+        "292",
+        "300"
+      ],
+      "a": 0,
+      "e": "İlk indirim sonrası 400 × 0,80 = 320 TL. İkinci indirim sonrası 320 × 0,90 = 288 TL."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir işi Ahmet 12 günde, Burak 24 günde bitiriyor. İkisi birlikte bu işi kaç günde bitirirler?",
+      "s": [
+        "8",
+        "6",
+        "9",
+        "10"
+      ],
+      "a": 0,
+      "e": "1/12 + 1/24 = 3/24 = 1/8 olduğundan birlikte 8 günde bitirirler."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Boş bir havuzu A musluğu 6 saatte dolduruyor, B musluğu dolu havuzu 12 saatte boşaltıyor. İkisi birlikte açılırsa boş havuz kaç saatte dolar?",
+      "s": [
+        "12",
+        "8",
+        "10",
+        "18"
+      ],
+      "a": 0,
+      "e": "1/6 - 1/12 = 1/12 olduğundan havuz 12 saatte dolar."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "A ve B kentleri arası 420 km'dir. Saatte 80 km ve 60 km hızla birbirine doğru aynı anda hareket eden iki araç kaç saat sonra karşılaşır?",
+      "s": [
+        "3",
+        "4",
+        "2,5",
+        "3,5"
+      ],
+      "a": 0,
+      "e": "Hızlar toplamı 80 + 60 = 140 km/sa. Karşılaşma süresi = 420 / 140 = 3 saat."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Aralarında 90 km mesafe bulunan iki araçtan arkadaki 100 km/sa, öndeki 70 km/sa hızla aynı yönde hareket ediyor. Arkadaki araç öndekine kaç saatte yetişir?",
+      "s": [
+        "3",
+        "2",
+        "4",
+        "3,5"
+      ],
+      "a": 0,
+      "e": "Hızlar farkı 100 - 70 = 30 km/sa. Yetişme süresi = 90 / 30 = 3 saat."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Tuz oranı %20 olan 60 litre tuzlu suya 20 litre saf su eklenirse yeni karışımın tuz oranı yüzde kaç olur?",
+      "s": [
+        "15",
+        "12",
+        "16",
+        "18"
+      ],
+      "a": 0,
+      "e": "Tuz miktarı = 60 × 0,20 = 12 L. Toplam karışım 60 + 20 = 80 L. Yeni oran = 12 / 80 = 0,15 = %15."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Şeker oranı %30 olan 40 gram şekerli su ile şeker oranı %50 olan 60 gram şekerli su karıştırılıyor. Yeni karışımın şeker oranı yüzde kaçtır?",
+      "s": [
+        "42",
+        "40",
+        "44",
+        "38"
+      ],
+      "a": 0,
+      "e": "Toplam şeker = 40×0,30 + 60×0,50 = 12 + 30 = 42 g. Toplam kütle = 100 g. Oran %42."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir araç A'dan B'ye 60 km/sa hızla gidip 40 km/sa hızla dönüyor. Gidiş-dönüşteki ortalama hızı kaç km/sa'tir?",
+      "s": [
+        "48",
+        "50",
+        "45",
+        "52"
+      ],
+      "a": 0,
+      "e": "Harmonik ortalama: 2 × 60 × 40 / (60 + 40) = 4800 / 100 = 48 km/sa."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir sayının 1/3'ü ile 1/4'ünün toplamı 21 olduğuna göre bu sayı kaçtır?",
+      "s": [
+        "36",
+        "48",
+        "24",
+        "42"
+      ],
+      "a": 0,
+      "e": "x/3 + x/4 = 7x/12 = 21 => x = 21 × 12 / 7 = 36."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir öğrenci parasının önce 2/5'ini, sonra kalanın 1/3'ünü harcıyor. Geriye 80 TL kaldığına göre başlangıçta kaç TL'si vardı?",
+      "s": [
+        "200",
+        "180",
+        "240",
+        "160"
+      ],
+      "a": 0,
+      "e": "İlk harcamadan sonra 3/5 kalır. Kalanın 1/3'ü harcanınca (3/5)×(2/3) = 2/5 kalır. 2x/5 = 80 => x = 200 TL."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir çubuğun bir ucundan 1/6'sı kesildiğinde orta noktası 5 cm kayıyor. Çubuğun ilk boyu kaç cm'dir?",
+      "s": [
+        "60",
+        "30",
+        "48",
+        "72"
+      ],
+      "a": 0,
+      "e": "Kesilen parçanın yarısı kadar orta nokta kayar. Kesilen = 2 × 5 = 10 cm. Çubuğun 1/6'sı 10 cm ise tamamı 60 cm'dir."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Ali ile Veli'nin bugünkü yaşları toplamı 44'tür. 5 yıl sonra yaşları toplamı kaç olur?",
+      "s": [
+        "54",
+        "49",
+        "52",
+        "50"
+      ],
+      "a": 0,
+      "e": "İki kişinin her biri 5 yaş büyüyeceğinden yaşlar toplamı 44 + 2 × 5 = 54 olur."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 4,
+      "q": "Bir annenin yaşı iki çocuğunun yaşları toplamının 3 katıdır. 4 yıl sonra annenin yaşı çocukların yaşları toplamının 2 katı olacağına göre anne bugün kaç yaşındadır?",
+      "s": [
+        "36",
+        "32",
+        "30",
+        "42"
+      ],
+      "a": 0,
+      "e": "Çocuklar toplamı x, anne 3x. 4 yıl sonra 3x + 4 = 2(x + 8) => 3x + 4 = 2x + 16 => x = 12. Anne = 3 × 12 = 36."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "%15 zararla 340 TL'ye satılan bir ürünün maliyet fiyatı kaç TL'dir?",
+      "s": [
+        "400",
+        "380",
+        "420",
+        "390"
+      ],
+      "a": 0,
+      "e": "Maliyetin %85'i 340 TL'dir: 0,85x = 340 => x = 340 / 0,85 = 400 TL."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir satıcı 5 tanesini 40 TL'ye aldığı kalemlerin 4 tanesini 48 TL'ye satıyor. Satıcının kâr oranı yüzde kaçtır?",
+      "s": [
+        "50",
+        "40",
+        "25",
+        "60"
+      ],
+      "a": 0,
+      "e": "Alış birim fiyatı = 40/5 = 8 TL, satış birim fiyatı = 48/4 = 12 TL. Kâr = 4 TL; oran 4/8 = %50."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Aynı kapasitedeki 6 işçi bir işi 10 günde bitiriyorsa, bu işçilerden 4'ü aynı işi kaç günde bitirir?",
+      "s": [
+        "15",
+        "12",
+        "18",
+        "14"
+      ],
+      "a": 0,
+      "e": "Ters orantı: 6 × 10 = 4 × x => x = 60 / 4 = 15 gün."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 4,
+      "q": "Uzunluğu 200 m olan bir tren, 72 km/sa sabit hızla 400 m uzunluğundaki bir tüneli kaç saniyede tamamen geçer?",
+      "s": [
+        "30",
+        "20",
+        "25",
+        "35"
+      ],
+      "a": 0,
+      "e": "72 km/sa = 72000 / 3600 = 20 m/sn. Alınacak toplam yol = 200 + 400 = 600 m. Süre = 600 / 20 = 30 saniye."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir dikdörtgenin uzun kenarı %20 artırılıp kısa kenarı %20 azaltılırsa alanı nasıl değişir?",
+      "s": [
+        "%4 azalır",
+        "Değişmez",
+        "%4 artar",
+        "%10 azalır"
+      ],
+      "a": 0,
+      "e": "1,2 × 0,8 = 0,96 olduğundan alan başlangıç alanının %96'sına düşer; yani %4 azalır."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir kümeste tavuk ve tavşanlardan oluşan toplam 25 hayvan vardır. Toplam ayak sayısı 70 olduğuna göre tavşan sayısı kaçtır?",
+      "s": [
+        "10",
+        "15",
+        "12",
+        "8"
+      ],
+      "a": 0,
+      "e": "Tavşan t, tavuk 25-t. 4t + 2(25 - t) = 70 => 2t + 50 = 70 => 2t = 20 => t = 10."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir sınıfta öğrenciler sıralara 2'şerli oturursa 6 öğrenci ayakta kalıyor, 3'erli oturursa 2 sıra boş kalıyor. Sınıfta kaç sıra vardır?",
+      "s": [
+        "12",
+        "10",
+        "14",
+        "11"
+      ],
+      "a": 0,
+      "e": "Sıra sayısı s olsun. 2s + 6 = 3(s - 2) => 2s + 6 = 3s - 6 => s = 12 sıra."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir kitapçıdaki kitapların %40'ı roman, %35'i bilim, kalan 50 kitap ise tarihtir. Kitapçıda toplam kaç kitap vardır?",
+      "s": [
+        "200",
+        "250",
+        "180",
+        "220"
+      ],
+      "a": 0,
+      "e": "Tarih kitapları %100 - (%40 + %35) = %25'tir. %25'i 50 olan toplam kitap sayısı 50 × 4 = 200'dür."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Yıllık %20 basit faizle bankaya yatırılan 5000 TL, 3 yıl sonunda kaç TL faiz getirir?",
+      "s": [
+        "3000",
+        "2500",
+        "3500",
+        "2000"
+      ],
+      "a": 0,
+      "e": "Basit faiz = Anapara × Oran × Süre / 100 = 5000 × 20 × 3 / 100 = 3000 TL."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Çevresi 600 m olan dairesel bir pistte aynı noktadan zıt yönde 18 m/dk ve 12 m/dk hızla koşan iki sporcu kaç dakika sonra ilk kez karşılaşır?",
+      "s": [
+        "20",
+        "15",
+        "25",
+        "30"
+      ],
+      "a": 0,
+      "e": "Hızlar toplamı 18 + 12 = 30 m/dk. Karşılaşma süresi = 600 / 30 = 20 dakika."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Yaş üzüm kurutulunca ağırlığının %25'ini kaybetmektedir. 60 kg kuru üzüm elde etmek için kaç kg yaş üzüm gerekir?",
+      "s": [
+        "80",
+        "75",
+        "85",
+        "72"
+      ],
+      "a": 0,
+      "e": "Yaş üzümün %75'i kuru üzümdür: 0,75x = 60 => x = 60 / 0,75 = 80 kg."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir telin 2/7'si kesilince geriye 35 metre tel kalıyor. Telin kesilmeden önceki uzunluğu kaç metredir?",
+      "s": [
+        "49",
+        "42",
+        "56",
+        "45"
+      ],
+      "a": 0,
+      "e": "Kalan kısım 5/7'dir. 5x/7 = 35 => x = 35 × 7 / 5 = 49 metre."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 4,
+      "q": "Bir işi Ali tek başına 15 günde, Veli 10 günde yapabiliyor. Ali 3 gün tek başına çalıştıktan sonra Veli de katılıyor. Kalan iş birlikte kaç günde biter?",
+      "s": [
+        "4,8",
+        "5",
+        "4",
+        "4,5"
+      ],
+      "a": 0,
+      "e": "Ali 3 günde 3/15 = 1/5'ini yapar; kalan iş 4/5'tir. Birlikte günde 1/15 + 1/10 = 1/6 iş yaparlar. Süre = (4/5) / (1/6) = 24/5 = 4,8 gün."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir kargo firması ilk 2 kg için 30 TL, sonraki her 1 kg için 8 TL ücret almaktadır. 7 kg'lık bir paket için kaç TL ödenir?",
+      "s": [
+        "70",
+        "62",
+        "78",
+        "66"
+      ],
+      "a": 0,
+      "e": "İlk 2 kg = 30 TL, kalan 5 kg = 5 × 8 = 40 TL. Toplam = 30 + 40 = 70 TL."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir aracın deposu doluyken 720 km yol gidebilmektedir. Depoda yakıtın 3/8'i kaldığında araç kaç km daha gidebilir?",
+      "s": [
+        "270",
+        "240",
+        "300",
+        "280"
+      ],
+      "a": 0,
+      "e": "720 × (3/8) = 90 × 3 = 270 km."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir aile aylık 36.000 TL gelirinin 9.000 TL'sini kiraya ayırıyor. Daire grafiğinde kira diliminin merkez açısı kaç derecedir?",
+      "s": [
+        "90°",
+        "75°",
+        "120°",
+        "60°"
+      ],
+      "a": 0,
+      "e": "9.000 / 36.000 = 1/4 olduğundan merkez açı 360° × 1/4 = 90°'dir."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir mağazada 3 al 2 öde kampanyası yapılmaktadır. Bu kampanyada gerçek indirim oranı yaklaşık yüzde kaçtır?",
+      "s": [
+        "33,3",
+        "25",
+        "50",
+        "20"
+      ],
+      "a": 0,
+      "e": "3 ürün fiyatına 2 ürün parası ödendiğinden 1/3 indirim yapılır; 100 / 3 ≈ %33,3."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir fabrika günde 8 saat çalışarak 15 günde 600 parça üretiyor. Günde 10 saat çalışarak 12 günde aynı hızla kaç parça üretir?",
+      "s": [
+        "600",
+        "540",
+        "720",
+        "480"
+      ],
+      "a": 0,
+      "e": "İlk toplam saat 8 × 15 = 120 saat. İkinci toplam saat 10 × 12 = 120 saat. Çalışma süresi aynı olduğundan yine 600 parça üretir."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Alkol oranı %40 olan 50 L karışımdan kaç litre saf alkol eklenirse alkol oranı %50 olur?",
+      "s": [
+        "10",
+        "15",
+        "20",
+        "12"
+      ],
+      "a": 0,
+      "e": "Başta 20 L alkol var. (20 + x) / (50 + x) = 1/2 => 40 + 2x = 50 + x => x = 10 litre."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir baba parasını 6 ve 9 yaşlarındaki iki oğluna yaşlarıyla doğru orantılı olarak paylaştırıyor. Büyük oğlan 450 TL aldığına göre toplam para kaç TL'dir?",
+      "s": [
+        "750",
+        "700",
+        "800",
+        "650"
+      ],
+      "a": 0,
+      "e": "9k = 450 => k = 50. Toplam para (6 + 9)k = 15 × 50 = 750 TL."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir okulda 5 öğretmenin yaş ortalaması 34'tür. Okula 46 yaşında bir öğretmen daha katılırsa yeni yaş ortalaması kaç olur?",
+      "s": [
+        "36",
+        "35",
+        "37",
+        "38"
+      ],
+      "a": 0,
+      "e": "5 öğretmenin yaş toplamı 5 × 34 = 170. Yeni toplam 170 + 46 = 216. Yeni ortalama 216 / 6 = 36."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir bisikletli 45 km'lik yolu saatte 15 km hızla gidip, dönüşte hızını %50 artırırsa toplam yolculuk kaç saat sürer?",
+      "s": [
+        "5",
+        "4,5",
+        "6",
+        "5,5"
+      ],
+      "a": 0,
+      "e": "Gidiş = 45/15 = 3 saat. Dönüş hızı 15 × 1,5 = 22,5 km/sa; dönüş süresi 45/22,5 = 2 saat. Toplam 3 + 2 = 5 saat."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir sınavda 4 yanlış 1 doğruyu götürmektedir. 60 soruluk sınavda 48 doğru ve 12 yanlış yapan öğrencinin net sayısı kaçtır?",
+      "s": [
+        "45",
+        "44",
+        "46",
+        "42"
+      ],
+      "a": 0,
+      "e": "12 yanlış / 4 = 3 doğru götürür. Net = 48 - 3 = 45."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir kitap 240 sayfadır. İlk gün 1/4'ünü, ikinci gün kalanın 1/3'ünü okuyan bir öğrenci iki günde toplam kaç sayfa okumuştur?",
+      "s": [
+        "120",
+        "100",
+        "140",
+        "110"
+      ],
+      "a": 0,
+      "e": "İlk gün 240/4 = 60 sayfa (180 sayfa kalır). İkinci gün 180/3 = 60 sayfa. Toplam 60 + 60 = 120 sayfa."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "3 kg elma ve 2 kg armut 130 TL, 2 kg elma ve 3 kg armut 120 TL'dir. 1 kg elma ile 1 kg armutun toplam fiyatı kaç TL'dir?",
+      "s": [
+        "50",
+        "45",
+        "55",
+        "60"
+      ],
+      "a": 0,
+      "e": "İki denklem toplanırsa 5(elma + armut) = 250 TL => elma + armut = 50 TL."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 4,
+      "q": "Bir sepetteki yumurtaların %10'u kırılmıştır. Kalan yumurtaların maliyeti birim başına yaklaşık yüzde kaç artmıştır?",
+      "s": [
+        "11,1",
+        "10",
+        "9,1",
+        "12,5"
+      ],
+      "a": 0,
+      "e": "100 yumurta 100 TL olsun (tanesi 1 TL). 90 yumurta kalınca tanesi 100/90 = 10/9 TL olur. Artış 1/9 ≈ %11,1."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir su deposunun 2/5'i doludur. Depoya 45 litre su eklendiğinde deponun 7/10'u doluyor. Deponun tamamı kaç litredir?",
+      "s": [
+        "150",
+        "120",
+        "180",
+        "140"
+      ],
+      "a": 0,
+      "e": "7/10 - 2/5 = 7/10 - 4/10 = 3/10. Deponun 3/10'u 45 L ise tamamı 45 × 10 / 3 = 150 litredir."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir işçinin maaşına %25 zam yapıldığında maaşı 25.000 TL oluyor. Zam öncesi maaşı kaç TL idi?",
+      "s": [
+        "20.000",
+        "18.750",
+        "21.000",
+        "19.500"
+      ],
+      "a": 0,
+      "e": "1,25x = 25.000 => x = 25.000 / 1,25 = 20.000 TL."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "A kentinden B kentine 5 saatte giden bir araç, hızını saatte 20 km artırırsa aynı yolu 4 saatte alıyor. A ile B arası kaç km'dir?",
+      "s": [
+        "400",
+        "360",
+        "320",
+        "450"
+      ],
+      "a": 0,
+      "e": "5v = 4(v + 20) => 5v = 4v + 80 => v = 80 km/sa. Yol = 5 × 80 = 400 km."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir otoparkta 24 araç vardır. Otomobillerin sayısı motosikletlerin sayısının 3 katı olduğuna göre otoparkta kaç motosiklet vardır?",
+      "s": [
+        "6",
+        "8",
+        "4",
+        "18"
+      ],
+      "a": 0,
+      "e": "Motosiklet m, otomobil 3m. 4m = 24 => m = 6."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir terzi 18 metrelik kumaştan her biri 1,5 metre olan en fazla kaç parça kesebilir?",
+      "s": [
+        "12",
+        "10",
+        "14",
+        "11"
+      ],
+      "a": 0,
+      "e": "18 / 1,5 = 180 / 15 = 12 parça."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir ürünün alış fiyatının 4 katı, satış fiyatının 3 katına eşittir. Bu satıştaki kâr oranı yaklaşık yüzde kaçtır?",
+      "s": [
+        "33,3",
+        "25",
+        "40",
+        "20"
+      ],
+      "a": 0,
+      "e": "4A = 3S => A = 3k, S = 4k. Kâr = k; oran = k / 3k = 1/3 ≈ %33,3."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 4,
+      "q": "Can'ın 3 yıl önceki yaşı, 5 yıl sonraki yaşının yarısına eşittir. Can bugün kaç yaşındadır?",
+      "s": [
+        "11",
+        "10",
+        "12",
+        "13"
+      ],
+      "a": 0,
+      "e": "x - 3 = (x + 5) / 2 => 2x - 6 = x + 5 => x = 11."
+    },
+    {
+      "o": "KPSS.GY.PROBLEM",
+      "d": 3,
+      "q": "Bir bahçede 40 elma, 35 armut ve 25 kiraz ağacı vardır. Elma ağaçları bahçedeki tüm ağaçların yüzde kaçıdır?",
+      "s": [
+        "40",
+        "35",
+        "45",
+        "50"
+      ],
+      "a": 0,
+      "e": "Toplam ağaç sayısı 40 + 35 + 25 = 100'dür. Elma ağaçları 40/100 = %40'tır."
     }
   ],
   "kpss-genel-yetenek-geometri": [
@@ -4561,6 +8461,656 @@
       ],
       "a": 0,
       "e": "Doğru eksenleri (3, 0) ve (0, -6) noktalarında keser; dik kenarları 3 ve 6 olan üçgenin alanı (3 × 6)/2 = 9 birimkaredir."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 2,
+      "q": "Bütünleri kendisinin 4 katı olan açının ölçüsü kaç derecedir?",
+      "s": [
+        "36°",
+        "45°",
+        "30°",
+        "40°"
+      ],
+      "a": 0,
+      "e": "x + 4x = 180° => 5x = 180° => x = 36°."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 2,
+      "q": "Bir üçgenin iç açıları 2, 3 ve 4 sayılarıyla orantılıdır. En büyük iç açısı kaç derecedir?",
+      "s": [
+        "80°",
+        "60°",
+        "90°",
+        "75°"
+      ],
+      "a": 0,
+      "e": "2k + 3k + 4k = 180° => 9k = 180° => k = 20°. En büyük açı 4k = 80°."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 2,
+      "q": "Dik kenarları 5 cm ve 12 cm olan bir dik üçgenin hipotenüsü kaç cm'dir?",
+      "s": [
+        "13",
+        "15",
+        "14",
+        "17"
+      ],
+      "a": 0,
+      "e": "Pisagor bağıntısından √(5² + 12²) = √(25 + 144) = √169 = 13 cm (5-12-13 özel üçgeni)."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 2,
+      "q": "Tabanı 14 cm ve bu tabana ait yüksekliği 9 cm olan üçgenin alanı kaç cm²'dir?",
+      "s": [
+        "63",
+        "126",
+        "56",
+        "72"
+      ],
+      "a": 0,
+      "e": "Üçgenin alanı = (taban × yükseklik) / 2 = (14 × 9) / 2 = 63 cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir kenarı 8 cm olan eşkenar üçgenin alanı kaç cm²'dir?",
+      "s": [
+        "16√3",
+        "32√3",
+        "8√3",
+        "24√3"
+      ],
+      "a": 0,
+      "e": "Eşkenar üçgen alanı = a²√3 / 4 = 64√3 / 4 = 16√3 cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "30°-60°-90° dik üçgeninde hipotenüs 12 cm ise 60°'nin karşısındaki kenar kaç cm'dir?",
+      "s": [
+        "6√3",
+        "6",
+        "6√2",
+        "4√3"
+      ],
+      "a": 0,
+      "e": "30°'nin karşısı hipotenüsün yarısı 6 cm, 60°'nin karşısı bunun √3 katı 6√3 cm'dir."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "İki kenar uzunluğu 6 cm ve 11 cm olan bir üçgenin üçüncü kenarı tam sayı olarak en fazla kaç cm olabilir?",
+      "s": [
+        "16",
+        "17",
+        "15",
+        "12"
+      ],
+      "a": 0,
+      "e": "Üçgen eşitsizliğine göre 11 - 6 < x < 11 + 6 => 5 < x < 17. En büyük tam sayı 16'dır."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Benzerlik oranı 2/5 olan iki üçgenin alanları oranı kaçtır?",
+      "s": [
+        "4/25",
+        "2/5",
+        "8/125",
+        "4/10"
+      ],
+      "a": 0,
+      "e": "Benzer üçgenlerin alanları oranı benzerlik oranının karesine eşittir: (2/5)² = 4/25."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Düzgün bir sekizgenin bir iç açısı kaç derecedir?",
+      "s": [
+        "135°",
+        "120°",
+        "140°",
+        "144°"
+      ],
+      "a": 0,
+      "e": "Bir dış açı 360° / 8 = 45°'dir. İç açı = 180° - 45° = 135°."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "İç açıları toplamı 900° olan konveks çokgen kaç kenarlıdır?",
+      "s": [
+        "7",
+        "6",
+        "8",
+        "9"
+      ],
+      "a": 0,
+      "e": "(n - 2) × 180° = 900° => n - 2 = 5 => n = 7 kenarlı (yedigen)."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Köşegen uzunluğu 10√2 cm olan bir karenin alanı kaç cm²'dir?",
+      "s": [
+        "100",
+        "200",
+        "50",
+        "144"
+      ],
+      "a": 0,
+      "e": "Karenin köşegeni a√2 = 10√2 => a = 10 cm. Alan = a² = 100 cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 2,
+      "q": "Çevresi 44 cm ve uzun kenarı kısa kenarının 3 katından 2 cm fazla olan dikdörtgenin alanı kaç cm²'dir?",
+      "s": [
+        "85",
+        "90",
+        "75",
+        "80"
+      ],
+      "a": 0,
+      "e": "Kısa x, uzun 3x + 2. Çevre = 2(4x + 2) = 44 => 4x + 2 = 22 => x = 5. Uzun = 17. Alan = 5 × 17 = 85 cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Alt tabanı 16 cm, üst tabanı 10 cm ve yüksekliği 6 cm olan yamuğun alanı kaç cm²'dir?",
+      "s": [
+        "78",
+        "96",
+        "60",
+        "84"
+      ],
+      "a": 0,
+      "e": "Yamuğun alanı = ((16 + 10) / 2) × 6 = 13 × 6 = 78 cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Köşegen uzunlukları 12 cm ve 16 cm olan eşkenar dörtgenin çevresi kaç cm'dir?",
+      "s": [
+        "40",
+        "48",
+        "32",
+        "56"
+      ],
+      "a": 0,
+      "e": "Köşegenler dik kesişip birbirini ortalar: yarı köşegenler 6 ve 8 cm. Bir kenar √(6² + 8²) = 10 cm. Çevre = 4 × 10 = 40 cm."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Köşegen uzunlukları 10 cm ve 14 cm olan bir deltoidin alanı kaç cm²'dir?",
+      "s": [
+        "70",
+        "140",
+        "60",
+        "84"
+      ],
+      "a": 0,
+      "e": "Deltoidin köşegenleri dik kesiştiğinden alan = (e × f) / 2 = (10 × 14) / 2 = 70 cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 2,
+      "q": "Yarıçapı 7 cm olan dairenin alanı kaç π cm²'dir?",
+      "s": [
+        "49π",
+        "14π",
+        "28π",
+        "21π"
+      ],
+      "a": 0,
+      "e": "Dairenin alanı = πr² = π × 7² = 49π cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Yarıçapı 6 cm olan dairede merkez açısı 60° olan daire diliminin alanı kaç π cm²'dir?",
+      "s": [
+        "6π",
+        "12π",
+        "9π",
+        "3π"
+      ],
+      "a": 0,
+      "e": "Dilim alanı = πr² × (60/360) = 36π × (1/6) = 6π cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir çemberde 80°'lik yayı gören çevre açının ölçüsü kaç derecedir?",
+      "s": [
+        "40°",
+        "80°",
+        "160°",
+        "50°"
+      ],
+      "a": 0,
+      "e": "Çevre açı gördüğü yayın yarısına eşittir: 80° / 2 = 40°."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Yarıçapı 10 cm olan çemberde merkeze 6 cm uzaklıktaki bir kirişin uzunluğu kaç cm'dir?",
+      "s": [
+        "16",
+        "8",
+        "12",
+        "14"
+      ],
+      "a": 0,
+      "e": "Merkezden kirişe inen dik kirişi ortalar. Yarım kiriş = √(10² - 6²) = 8 cm. Kirişin tamamı = 2 × 8 = 16 cm."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir ayrıtı 5 cm olan küpün yüzey alanı kaç cm²'dir?",
+      "s": [
+        "150",
+        "125",
+        "100",
+        "175"
+      ],
+      "a": 0,
+      "e": "Küpün yüzey alanı = 6a² = 6 × 25 = 150 cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Ayrıtları 3 cm, 4 cm ve 12 cm olan dikdörtgenler prizmasının cisim köşegeni kaç cm'dir?",
+      "s": [
+        "13",
+        "15",
+        "14",
+        "19"
+      ],
+      "a": 0,
+      "e": "Cisim köşegeni = √(3² + 4² + 12²) = √(9 + 16 + 144) = √169 = 13 cm."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Taban yarıçapı 4 cm ve yüksekliği 10 cm olan dik dairesel silindirin hacmi kaç π cm³'tür?",
+      "s": [
+        "160π",
+        "80π",
+        "40π",
+        "120π"
+      ],
+      "a": 0,
+      "e": "Silindirin hacmi = πr²h = π × 16 × 10 = 160π cm³."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Taban yarıçapı 3 cm ve yüksekliği 8 cm olan dik koninin hacmi kaç π cm³'tür?",
+      "s": [
+        "24π",
+        "72π",
+        "36π",
+        "18π"
+      ],
+      "a": 0,
+      "e": "Koninin hacmi = (1/3)πr²h = (1/3) × π × 9 × 8 = 24π cm³."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Yarıçapı 3 cm olan kürenin hacmi kaç π cm³'tür?",
+      "s": [
+        "36π",
+        "27π",
+        "18π",
+        "48π"
+      ],
+      "a": 0,
+      "e": "Kürenin hacmi = (4/3)πr³ = (4/3) × π × 27 = 36π cm³."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 2,
+      "q": "Analitik düzlemde A(1, 2) ve B(4, 6) noktaları arasındaki uzaklık kaç birimdir?",
+      "s": [
+        "5",
+        "7",
+        "6",
+        "4"
+      ],
+      "a": 0,
+      "e": "|AB| = √((4 - 1)² + (6 - 2)²) = √(9 + 16) = √25 = 5 birim."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 2,
+      "q": "Analitik düzlemde A(-2, 5) ve B(6, 9) noktalarının orta noktası hangisidir?",
+      "s": [
+        "(2, 7)",
+        "(4, 7)",
+        "(2, 6)",
+        "(3, 7)"
+      ],
+      "a": 0,
+      "e": "Orta nokta = ((-2 + 6)/2, (5 + 9)/2) = (4/2, 14/2) = (2, 7)."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "A(2, 3) ve B(5, 12) noktalarından geçen doğrunun eğimi kaçtır?",
+      "s": [
+        "3",
+        "2",
+        "4",
+        "1/3"
+      ],
+      "a": 0,
+      "e": "Eğim m = (12 - 3) / (5 - 2) = 9 / 3 = 3."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "2x - 3y + 12 = 0 doğrusunun eğimi kaçtır?",
+      "s": [
+        "2/3",
+        "-2/3",
+        "3/2",
+        "-3/2"
+      ],
+      "a": 0,
+      "e": "3y = 2x + 12 => y = (2/3)x + 4 olduğundan eğim x'in katsayısı olan 2/3'tür."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "y = 4x - 5 doğrusuna dik olan bir doğrunun eğimi kaçtır?",
+      "s": [
+        "-1/4",
+        "1/4",
+        "-4",
+        "4"
+      ],
+      "a": 0,
+      "e": "Dik doğruların eğimleri çarpımı -1'dir: 4 × m = -1 => m = -1/4."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir dik üçgende hipotenüse ait kenarortay 7 cm ise hipotenüsün uzunluğu kaç cm'dir?",
+      "s": [
+        "14",
+        "7",
+        "21",
+        "10,5"
+      ],
+      "a": 0,
+      "e": "Muhteşem üçlü kuralına göre hipotenüse ait kenarortay hipotenüsün yarısıdır: 2 × 7 = 14 cm."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir ikizkenar üçgenin tepe açısı 50° ise taban açılarından biri kaç derecedir?",
+      "s": [
+        "65°",
+        "50°",
+        "70°",
+        "60°"
+      ],
+      "a": 0,
+      "e": "Taban açıları eşittir: (180° - 50°) / 2 = 130° / 2 = 65°."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Paralel iki doğruyu kesen bir doğrunun oluşturduğu iç ters açılardan biri 3x + 10°, diğeri 5x - 30° ise x kaç derecedir?",
+      "s": [
+        "20°",
+        "15°",
+        "25°",
+        "30°"
+      ],
+      "a": 0,
+      "e": "İç ters açılar eşittir: 3x + 10 = 5x - 30 => 2x = 40 => x = 20°."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir paralelkenarda ardışık iki açının oranı 2/3 ise büyük açı kaç derecedir?",
+      "s": [
+        "108°",
+        "72°",
+        "120°",
+        "110°"
+      ],
+      "a": 0,
+      "e": "Ardışık açılar bütünlerdir: 2k + 3k = 180° => 5k = 180° => k = 36°. Büyük açı 3k = 108°."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir ABC üçgeninde A açısının iç açıortayı BC'yi D noktasında kesiyor. |AB| = 6, |AC| = 9 ve |BD| = 4 ise |DC| kaç cm'dir?",
+      "s": [
+        "6",
+        "5",
+        "8",
+        "4,5"
+      ],
+      "a": 0,
+      "e": "İç açıortay teoremi: |AB|/|AC| = |BD|/|DC| => 6/9 = 4/|DC| => |DC| = 36 / 6 = 6 cm."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir üçgenin ağırlık merkezi G, kenarortay AD üzerinde ve |AG| = 10 cm ise |GD| kaç cm'dir?",
+      "s": [
+        "5",
+        "10",
+        "15",
+        "20"
+      ],
+      "a": 0,
+      "e": "Ağırlık merkezi kenarortayı köşeden kenara 2:1 oranında böler: |GD| = 10 / 2 = 5 cm."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir dik üçgende hipotenüse inilen yükseklik hipotenüsü 4 cm ve 9 cm'lik iki parçaya ayırıyorsa bu yüksekliğin uzunluğu kaç cm'dir?",
+      "s": [
+        "6",
+        "5",
+        "6,5",
+        "7"
+      ],
+      "a": 0,
+      "e": "Öklid bağıntısı h² = p · k => h² = 4 × 9 = 36 => h = 6 cm."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Çevresi 18π cm olan çemberin yarıçapı kaç cm'dir?",
+      "s": [
+        "9",
+        "18",
+        "6",
+        "12"
+      ],
+      "a": 0,
+      "e": "Çember çevresi 2πr = 18π => r = 9 cm."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir dış açısı 40° olan düzgün çokgenin kenar sayısı kaçtır?",
+      "s": [
+        "9",
+        "8",
+        "10",
+        "12"
+      ],
+      "a": 0,
+      "e": "Düzgün çokgende kenar sayısı n = 360° / 40° = 9'dur."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir beşgenin toplam kaç tane köşegeni vardır?",
+      "s": [
+        "5",
+        "4",
+        "6",
+        "10"
+      ],
+      "a": 0,
+      "e": "Köşegen sayısı n(n - 3) / 2 = 5 × 2 / 2 = 5 tanedir."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Taban kenarı 6 cm ve yüksekliği 10 cm olan kare dik prizmanın hacmi kaç cm³'tür?",
+      "s": [
+        "360",
+        "240",
+        "180",
+        "420"
+      ],
+      "a": 0,
+      "e": "Hacim = taban alanı × yükseklik = 6² × 10 = 36 × 10 = 360 cm³."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Taban kenarı 6 cm ve yüksekliği 8 cm olan kare dik piramidin hacmi kaç cm³'tür?",
+      "s": [
+        "96",
+        "144",
+        "288",
+        "72"
+      ],
+      "a": 0,
+      "e": "Piramit hacmi = (1/3) × taban alanı × yükseklik = (1/3) × 36 × 8 = 96 cm³."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "3x + 4y = 24 doğrusunun koordinat eksenleriyle oluşturduğu üçgenin alanı kaç birimkaredir?",
+      "s": [
+        "24",
+        "48",
+        "12",
+        "18"
+      ],
+      "a": 0,
+      "e": "x = 0 için y = 6; y = 0 için x = 8. Dik üçgenin alanı = (8 × 6) / 2 = 24 birimkare."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "A(3, -4) noktasının orijine (0, 0) olan uzaklığı kaç birimdir?",
+      "s": [
+        "5",
+        "7",
+        "4",
+        "6"
+      ],
+      "a": 0,
+      "e": "Uzaklık = √(3² + (-4)²) = √(9 + 16) = √25 = 5 birim."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir çemberde dışındaki P noktasından çizilen iki teğet parçası PA ve PB'dir. |PA| = 2x + 5 ve |PB| = 3x - 2 ise x kaçtır?",
+      "s": [
+        "7",
+        "5",
+        "6",
+        "8"
+      ],
+      "a": 0,
+      "e": "Bir noktadan çembere çizilen teğet parçaları eşittir: 2x + 5 = 3x - 2 => x = 7."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir çemberde çapı gören çevre açının ölçüsü kaç derecedir?",
+      "s": [
+        "90°",
+        "60°",
+        "120°",
+        "180°"
+      ],
+      "a": 0,
+      "e": "Çap 180°'lik yarım çember yayını ayırır; bu yayı gören çevre açı 180° / 2 = 90°'dir."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Yarıçapı 5 cm olan kürenin yüzey alanı kaç π cm²'dir?",
+      "s": [
+        "100π",
+        "50π",
+        "25π",
+        "75π"
+      ],
+      "a": 0,
+      "e": "Kürenin yüzey alanı = 4πr² = 4π × 25 = 100π cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir paralelkenarın bir kenarı 12 cm ve bu kenara ait yüksekliği 7 cm ise alanı kaç cm²'dir?",
+      "s": [
+        "84",
+        "42",
+        "38",
+        "96"
+      ],
+      "a": 0,
+      "e": "Paralelkenarın alanı = taban × yükseklik = 12 × 7 = 84 cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Köşeleri A(0, 0), B(6, 0) ve C(0, 8) olan üçgenin ağırlık merkezinin koordinatları nedir?",
+      "s": [
+        "(2, 8/3)",
+        "(3, 4)",
+        "(2, 4)",
+        "(3, 8/3)"
+      ],
+      "a": 0,
+      "e": "Ağırlık merkezi G = ((0+6+0)/3, (0+0+8)/3) = (2, 8/3)."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 4,
+      "q": "Bir yamuğun orta taban uzunluğu 11 cm ve yüksekliği 8 cm ise bu yamuğun alanı kaç cm²'dir?",
+      "s": [
+        "88",
+        "44",
+        "96",
+        "77"
+      ],
+      "a": 0,
+      "e": "Yamuğun alanı = orta taban × yükseklik = 11 × 8 = 88 cm²."
+    },
+    {
+      "o": "KPSS.GY.GEOMETRI",
+      "d": 3,
+      "q": "Bir üçgenin dış açılarından ikisi 115° ve 130° ise üçüncü dış açısı kaç derecedir?",
+      "s": [
+        "115°",
+        "125°",
+        "105°",
+        "120°"
+      ],
+      "a": 0,
+      "e": "Çokgenlerin dış açıları toplamı 360°'dir: 360° - (115° + 130°) = 360° - 245° = 115°."
     }
   ],
   "kpss-genel-yetenek-sozcuk-cumle-anlam": [
@@ -5213,6 +9763,656 @@
       ],
       "a": 0,
       "e": "Gelecekte yapılması planlanan bir eylemi bildiren \"yazmayı düşünüyorum\" ifadesi tasarı anlamı taşır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 2,
+      "q": "\"Soğuk\" sözcüğü aşağıdaki cümlelerin hangisinde mecaz anlamda kullanılmıştır?",
+      "s": [
+        "Bize karşı oldukça soğuk davrandı.",
+        "Soğuk su içince boğazı ağrıdı.",
+        "Kışın bu bölgede soğuk rüzgâr eser.",
+        "Yemekler masada soğuk kaldı."
+      ],
+      "a": 0,
+      "e": "'Soğuk davranmak' ifadesinde 'soğuk' gerçek ısı anlamından sıyrılıp ilgisiz, mesafeli anlamında mecazlaşmıştır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 2,
+      "q": "\"Perde\" sözcüğü aşağıdaki cümlelerin hangisinde terim anlamıyla kullanılmıştır?",
+      "s": [
+        "Tiyatro oyununun ikinci perdesi çok heyecanlıydı.",
+        "Odanın perdelerini sabah yıkadım.",
+        "Gözlerinin önündeki perde birden kalktı.",
+        "Penceredeki perde rüzgârla dalgalandı."
+      ],
+      "a": 0,
+      "e": "Tiyatro sanatına özgü bir bölüm adı olarak kullanılan 'perde' sözcüğü terim anlamlıdır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 2,
+      "q": "\"Kar yağışı yolları kapattığı için seferler iptal edildi.\" cümlesinde hangi anlam ilişkisi vardır?",
+      "s": [
+        "Neden-sonuç",
+        "Amaç-sonuç",
+        "Koşul-sonuç",
+        "Karşılaştırma"
+      ],
+      "a": 0,
+      "e": "Seferlerin iptal edilmesinin gerçekleşmiş gerekçesi kar yağışının yolları kapatmasıdır; bu nedenle neden-sonuç ilişkisi vardır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 2,
+      "q": "\"Müzeyi rahatça gezmek üzere sabah erkenden yola çıktık.\" cümlesinde hangi anlam ilişkisi vardır?",
+      "s": [
+        "Amaç-sonuç",
+        "Neden-sonuç",
+        "Koşul-sonuç",
+        "Varsayım"
+      ],
+      "a": 0,
+      "e": "Erken yola çıkma eylemi 'müzeyi rahatça gezmek' hedefine yönelik yapıldığından amaç-sonuç ilişkisi kurulmuştur."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisinde koşul-sonuç ilişkisi vardır?",
+      "s": [
+        "Kitabı zamanında geri getirirsen ödünç alabilirsin.",
+        "Hava karardığı için eve döndük.",
+        "Seni görmek üzere yola çıktım.",
+        "Bu film geçen yıl vizyona girdi."
+      ],
+      "a": 0,
+      "e": "Ödünç alabilme eylemi 'zamanında geri getirme' koşuluna bağlanmıştır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 2,
+      "q": "Aşağıdaki cümlelerin hangisi nesnel bir yargı içermektedir?",
+      "s": [
+        "Roman 1943 yılında yayımlanmış ve üç bölümden oluşmuştur.",
+        "Bu film yılın en etkileyici yapımıdır.",
+        "Yazarın dili son derece akıcı ve sürükleyicidir.",
+        "Şiirdeki imgeler okuru derinden sarsıyor."
+      ],
+      "a": 0,
+      "e": "Yayımlanma yılı ve bölüm sayısı kanıtlanabilir, kişisel görüş içermeyen nesnel bilgilerdir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Diyelim ki bu projeyi bir ayda bitirdiniz, sonraki adımınız ne olur?\" cümlesinde hangi anlam özelliği vardır?",
+      "s": [
+        "Varsayım",
+        "Pişmanlık",
+        "Hayıflanma",
+        "Sitem"
+      ],
+      "a": 0,
+      "e": "'Diyelim ki' ifadesiyle gerçekleşmemiş bir durumun geçici olarak gerçekleşmiş kabul edilmesi varsayım cümlesidir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Keşke o gün ona o kadar sert sözler söylemeseydim.\" cümlesinde hangi duygu dile getirilmektedir?",
+      "s": [
+        "Pişmanlık",
+        "Hayıflanma",
+        "Sitem",
+        "Ön yargı"
+      ],
+      "a": 0,
+      "e": "Kişinin kendi yaptığı bir davranıştan (sert sözler söylemekten) duyduğu üzüntü pişmanlıktır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Gençliğimde bir yabancı dil öğrenmediğime çok üzülüyorum.\" cümlesinde hangi anlam vardır?",
+      "s": [
+        "Hayıflanma",
+        "Pişmanlık",
+        "Yakınma",
+        "Küçümseme"
+      ],
+      "a": 0,
+      "e": "Kişinin yapmadığı, kaçırdığı bir fırsattan dolayı duyduğu üzüntü hayıflanma olarak adlandırılır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Bu mahalleye kadar gelip de bize uğramamana çok kırıldım.\" cümlesi aşağıdakilerden hangisine örnektir?",
+      "s": [
+        "Sitem",
+        "Yakınma",
+        "Öz eleştiri",
+        "Varsayım"
+      ],
+      "a": 0,
+      "e": "Kırgınlığın doğrudan muhatabın yüzüne söylenmesi sitemdir; başkasına anlatılsaydı yakınma olurdu."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Güneşin doğuşuyla birlikte bütün ev uyandı.\" cümlesinde hangi anlam olayı vardır?",
+      "s": [
+        "Ad aktarması (Mecaz-ı mürsel)",
+        "Benzetme",
+        "Kişileştirme",
+        "Kinaye"
+      ],
+      "a": 0,
+      "e": "'Ev' denilerek evin içindeki insanlar kastedildiği için yer-insan ilişkisine dayalı ad aktarması vardır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"File bekçisi son dakikada gole izin vermedi.\" cümlesinde 'file bekçisi' ifadesi hangi anlam olayına örnektir?",
+      "s": [
+        "Dolaylama",
+        "Güzel adlandırma",
+        "Somutlaştırma",
+        "Terim anlam"
+      ],
+      "a": 0,
+      "e": "Tek sözcükle ('kaleci') anlatılabilecek bir kavramın birden fazla sözcükle ('file bekçisi') anlatılması dolaylamadır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Ateş düştüğü yeri yakar.\" atasözü aşağıdakilerden hangisini anlatır?",
+      "s": [
+        "Bir acıyı en derinden yalnızca onu yaşayanlar hisseder.",
+        "Yangınlar küçük kıvılcımlarla başlar.",
+        "Komşular zor günde birbirine yardım eder.",
+        "Öfkeli insanlar kendilerine zarar verir."
+      ],
+      "a": 0,
+      "e": "Atasözü, büyük bir felaket veya acının ağırlığını başkalarının değil, doğrudan başına gelenlerin en derinden duyacağını anlatır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Ağzında bakla ıslanmamak\" deyiminin anlamı aşağıdakilerden hangisidir?",
+      "s": [
+        "Sır saklayamamak, duyduğunu hemen söylemek",
+        "Çok yavaş yemek yemek",
+        "Hiç konuşmadan susmak",
+        "Sürekli şikâyet etmek"
+      ],
+      "a": 0,
+      "e": "Bu deyim, kendisine emanet edilen sırrı tutamayıp başkalarına hemen anlatan kişiler için kullanılır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"İnce eleyip sık dokumak\" deyimi hangi anlama gelir?",
+      "s": [
+        "Bir işi çok titiz ve ayrıntılı biçimde incelemek",
+        "İşleri aceleyle yarım bırakmak",
+        "El sanatlarında ustalaşmak",
+        "Gereksiz harcamalardan kaçınmak"
+      ],
+      "a": 0,
+      "e": "İnce eleyip sık dokumak, bir konuda hiçbir ayrıntıyı atlamadan son derece titiz davranmak anlamındadır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Gözden düşmek\" deyimi aşağıdaki durumların hangisi için kullanılır?",
+      "s": [
+        "Önceki değerini ve itibarını yitirmek",
+        "Uzağı net görememek",
+        "Bir eşyayı kaybedip bulamamak",
+        "Uykusuzluktan yorgun düşmek"
+      ],
+      "a": 0,
+      "e": "Gözden düşmek, bir kimsenin başkalarının gözündeki eski sevgi, güven ve değerini kaybetmesi demektir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 2,
+      "q": "Aşağıdaki sözcük çiftlerinden hangisi eş anlamlı (anlamdaş) değildir?",
+      "s": [
+        "Acı - Tatlı",
+        "Öykü - Hikâye",
+        "Ulus - Millet",
+        "Yapıt - Eser"
+      ],
+      "a": 0,
+      "e": "'Acı' ve 'tatlı' eş anlamlı değil, zıt (karşıt) anlamlı sözcüklerdir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 2,
+      "q": "Aşağıdaki sözcüklerden hangisi eş sesli (sesteş) bir sözcüktür?",
+      "s": [
+        "Yüz",
+        "Masa",
+        "Defter",
+        "Kalem"
+      ],
+      "a": 0,
+      "e": "'Yüz' sözcüğü sayı (100), çehre/surat ve yüzmek fiili gibi farklı anlamlara gelen eş sesli bir sözcüktür."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Bu takımın bu yıl şampiyon olması imkânsız.\" cümlesi aşağıdakilerden hangisine örnektir?",
+      "s": [
+        "Ön yargı",
+        "Öz eleştiri",
+        "Yakınma",
+        "Kanıksama"
+      ],
+      "a": 0,
+      "e": "Henüz sonuçlanmamış bir süreç hakkında önceden kesin olumsuz hüküm verildiği için ön yargı cümlesidir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Zamanı doğru planlamadığım için projeyi yetiştiremedim.\" cümlesi hangi anlam özelliğini taşır?",
+      "s": [
+        "Öz eleştiri",
+        "Sitem",
+        "Küçümseme",
+        "Abartma"
+      ],
+      "a": 0,
+      "e": "Kişi başarısızlığın nedenini dış etkenlerde değil kendi planlama hatasında görerek öz eleştiri yapmaktadır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Gün geçtikçe şehirdeki trafik yoğunluğu artıyor.\" cümlesinde hangi anlam özelliği vardır?",
+      "s": [
+        "Aşamalı durum",
+        "Eşitlik",
+        "Varsayım",
+        "Olasılık"
+      ],
+      "a": 0,
+      "e": "'Gün geçtikçe artıyor' ifadesi bir olayın zaman içinde giderek değiştiğini gösterdiği için aşamalı durum bildirir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Yazar, yeni romanında Anadolu'nun unutulmuş köy yaşamını anlatıyor.\" cümlesi eserin hangi yönüne değinmektedir?",
+      "s": [
+        "İçerik (konu)",
+        "Üslup (biçem)",
+        "Anlatım bozukluğu",
+        "Dil bilgisi"
+      ],
+      "a": 0,
+      "e": "'Ne anlatıyor?' sorusuna yanıt verdiği için eserin konusunu, yani içeriğini belirtmektedir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Şair, uzun ve devrik cümlelerle okuru yormayan akıcı bir dil kurmuş.\" cümlesi neye değinmektedir?",
+      "s": [
+        "Üslup (biçem)",
+        "İçerik (konu)",
+        "Olay örgüsü",
+        "Tarihsel dönem"
+      ],
+      "a": 0,
+      "e": "Eserin 'nasıl anlatıldığı' (cümle yapısı, akıcı dil) üzerinde durulduğu için üslup cümlesidir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Mum dibine ışık vermez.\" atasözünün mecaz anlamı nedir?",
+      "s": [
+        "Etkili veya bilgili kişiler bazen en yakınlarına faydalı olamaz.",
+        "Aydınlatma araçları yüksek bir yere konulmalıdır.",
+        "İnsan yalnızca kendi çıkarını düşünmelidir.",
+        "Karanlıkta çalışmak verimi düşürür."
+      ],
+      "a": 0,
+      "e": "Atasözü, başkalarına yol gösteren veya yardım eden kimselerin kimi zaman kendi yakınlarına yararlı olamadığını anlatır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Damlaya damlaya göl olur.\" atasözü aşağıdakilerden hangisiyle aynı doğrultudadır?",
+      "s": [
+        "Küçük birikimler zamanla büyük sonuçlar doğurur.",
+        "Su kaynakları bilinçsizce tüketilmemelidir.",
+        "Büyük işler ancak büyük sermayeyle yapılır.",
+        "Acele eden kişi işinde hata yapar."
+      ],
+      "a": 0,
+      "e": "Atasözü, önemsiz görünen küçük çaba veya tasarrufların birikerek büyük değerlere ulaşacağını vurgular."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Gülme komşuna, gelir başına.\" atasözünün iletisi nedir?",
+      "s": [
+        "Başkalarının düştüğü zor durumla alay edilmemelidir.",
+        "Komşularla iyi ilişkiler kurmak gerekir.",
+        "İnsan her zaman neşeli olmalıdır.",
+        "Kötü olaylar yalnızca dikkatsizlerin başına gelir."
+      ],
+      "a": 0,
+      "e": "Başkasının başına gelen talihsizlikle alay edenin aynı durumla karşılaşabileceği uyarısını taşır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Bu gürültüye artık alıştık, eskisi gibi rahatsız etmiyor.\" cümlesinde hangi anlam vardır?",
+      "s": [
+        "Kanıksama",
+        "Şaşırma",
+        "Beğenme",
+        "Özlem"
+      ],
+      "a": 0,
+      "e": "Sürekli tekrarlanan olumsuz bir durumun zamanla yadırganmaz hâle gelmesi kanıksamadır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Sana göre bu küçük soruyu çözmek kolay ama o kadar da basit değil.\" cümlesindeki 'küçük' sözcüğü hangi anlamdadır?",
+      "s": [
+        "Önemsiz, basit",
+        "Boyutu dar",
+        "Yaşı az",
+        "Süresi kısa"
+      ],
+      "a": 0,
+      "e": "Burada 'küçük soru' ifadesi fiziksel boyut değil, önemsiz veya kolay/basit anlamında kullanılmıştır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Yıllardır görmediğim kasabamızın taş sokakları burnumda tütüyor.\" cümlesinde hangi duygu vardır?",
+      "s": [
+        "Özlem",
+        "Kaygı",
+        "Öfke",
+        "Kıskançlık"
+      ],
+      "a": 0,
+      "e": "'Burnunda tütmek' deyimi bir yeri veya kişiyi çok özlemek anlamına gelir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Acaba uçağa yetişebilecek miyiz?\" cümlesinde hangi anlam öne çıkmaktadır?",
+      "s": [
+        "Endişe (kaygı)",
+        "Pişmanlık",
+        "Sitem",
+        "Beğeni"
+      ],
+      "a": 0,
+      "e": "Yetişememe ihtimaline karşı duyulan tedirginlik endişe (kaygı) anlamı taşır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Ahmet de sınavdan yüksek puan aldı.\" cümlesinden kesin olarak çıkarılacak yargı nedir?",
+      "s": [
+        "Ahmet'ten başka yüksek puan alanlar da vardır.",
+        "Sınavın birincisi Ahmet'tir.",
+        "Ahmet yalnızca bu sınavda başarılı olmuştur.",
+        "Sınav çok kolay geçmiştir."
+      ],
+      "a": 0,
+      "e": "'de' bağlacı 'dahil olma' anlamı kattığından, Ahmet dışında yüksek puan alan en az bir kişi daha olduğu kesindir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Yazarın son kitabı da önceki eserleri gibi büyük ilgi gördü.\" cümlesinden hangisi kesinlikle çıkarılır?",
+      "s": [
+        "Yazarın birden fazla kitabı yayımlanmıştır.",
+        "Son kitabı en çok satan kitabıdır.",
+        "Yazar artık yeni kitap yazmayacaktır.",
+        "Kitap yalnızca gençler tarafından okunmuştur."
+      ],
+      "a": 0,
+      "e": "'Önceki eserleri' ifadesi yazarın son kitabından önce de kitaplar yazdığını kesin olarak kanıtlar."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Sözünü tartmadan konuşan kişi, sonradan özür dilemek zorunda kalır.\" cümlesiyle aynı anlamda olan yargı hangisidir?",
+      "s": [
+        "Düşünmeden konuşmak pişmanlığa yol açar.",
+        "Çok konuşan insanlar daha inandırıcıdır.",
+        "Özür dilemek erdemli bir davranıştır.",
+        "Sessiz kalmak her sorunu çözer."
+      ],
+      "a": 0,
+      "e": "'Sözünü tartmadan konuşmak' düşünmeden konuşmayı, 'sonradan özür dilemek' ise pişmanlık yaşamayı ifade eder."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 2,
+      "q": "Aşağıdaki sözcüklerden hangisi soyut anlamlıdır?",
+      "s": [
+        "Umut",
+        "Rüzgâr",
+        "Koku",
+        "Işık"
+      ],
+      "a": 0,
+      "e": "Rüzgâr (dokunma), koku (koklama) ve ışık (görme) beş duyuyla algılanan somut kavramlardır; 'umut' ise soyuttur."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Bu haberi duyunca etekleri zil çaldı.\" cümlesindeki deyimin anlamı nedir?",
+      "s": [
+        "Çok sevinmek",
+        "Çok korkmak",
+        "Aşırı öfkelenmek",
+        "Derin üzüntü duymak"
+      ],
+      "a": 0,
+      "e": "'Etekleri zil çalmak' deyimi büyük bir sevinç ve heyecan duymak anlamında kullanılır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Kılı kırk yarmak\" deyimi aşağıdaki niteliklerden hangisini karşılar?",
+      "s": [
+        "Aşırı titizlik ve özen",
+        "Büyük cesaret",
+        "Savurganlık",
+        "Dalgınlık"
+      ],
+      "a": 0,
+      "e": "'Kılı kırk yarmak' bir işi en ince ayrıntısına kadar aşırı titizlikle incelemek demektir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Taşıma su ile değirmen dönmez.\" atasözü neyi vurgular?",
+      "s": [
+        "Sürekli kaynak olmadan geçici çözümlerle iş yürütülmez.",
+        "Değirmenler mutlaka akarsu kenarına kurulmalıdır.",
+        "Su taşımak zahmetli bir iştir.",
+        "Yardımlaşma olmadan başarı kazanılmaz."
+      ],
+      "a": 0,
+      "e": "Atasözü, kalıcı ve güçlü bir öz kaynak yerine dışarıdan küçük ve geçici desteklerle büyük bir işin sürdürülemeyeceğini anlatır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Büyük lokma ye, büyük söz söyleme.\" atasözünün mesajı nedir?",
+      "s": [
+        "İnsan iddialı ve kibirli konuşmaktan kaçınmalıdır.",
+        "Yemek yerken konuşmak doğru değildir.",
+        "İnsan her zaman büyük hedefler koymalıdır.",
+        "Çok yemek sağlığa zararlıdır."
+      ],
+      "a": 0,
+      "e": "Gelecekte ne olacağı bilinmediği için 'ben asla yapmam' gibi büyük ve kibirli sözlerden kaçınılması öğütlenir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Sıcak bir gülümseme bütün buzları eritti.\" cümlesinde hangi anlam olayı vardır?",
+      "s": [
+        "Duyular arası aktarma ve mecaz",
+        "Terim anlam",
+        "Dolaylama",
+        "Yansıma"
+      ],
+      "a": 0,
+      "e": "Dokunma duyusuna ait 'sıcak' sözcüğü görme/duygu alanındaki 'gülümseme'ye aktarılmış, 'buzları eritmek' mecazlaşmıştır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"O kadar yorgundum ki başımı yastığa koyar koymaz uyudum.\" cümlesinde hangi anlam ilişkisi vardır?",
+      "s": [
+        "Neden-sonuç",
+        "Amaç-sonuç",
+        "Koşul-sonuç",
+        "Karşılaştırma"
+      ],
+      "a": 0,
+      "e": "Hemen uyumanın nedeni aşırı yorgun olmaktır; dolayısıyla neden-sonuç ilişkisi kurulmuştur."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Bu yılki hasat geçen yıla oranla daha bereketli oldu.\" cümlesinde hangi anlam özelliği vardır?",
+      "s": [
+        "Karşılaştırma",
+        "Tanımlama",
+        "Varsayım",
+        "Yakınma"
+      ],
+      "a": 0,
+      "e": "Bu yılki hasat ile geçen yılki hasat verimlilik yönünden kıyaslandığı için karşılaştırma yapılmıştır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Senin bu sınavı geçmen de mi başarı sayılıyor?\" cümlesinde hangi tutum vardır?",
+      "s": [
+        "Küçümseme",
+        "Beğenme",
+        "Şaşırma",
+        "Özlem"
+      ],
+      "a": 0,
+      "e": "Karşıdakinin elde ettiği sonucu önemsiz ve değersiz göstermek küçümseme tutumudur."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Bu kadar az parayla koca bir ay nasıl geçinilir?\" cümlesinde 'koca' sözcüğü hangi anlamda kullanılmıştır?",
+      "s": [
+        "Uzun, bütün bir",
+        "Yaşlı",
+        "Geniş",
+        "Değerli"
+      ],
+      "a": 0,
+      "e": "'Koca bir ay' ifadesinde 'koca' sözcüğü sürenin uzunluğunu ve bütünlüğünü vurgulamaktadır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Verilen görevi savsaklamadan yerine getirdi.\" cümlesindeki 'savsaklamak' sözcüğünün anlamı nedir?",
+      "s": [
+        "Bir işi önemsemeyip ertelemek, geciktirmek",
+        "Büyük bir özenle tamamlamak",
+        "Başkasına devretmek",
+        "Gizlice yapmak"
+      ],
+      "a": 0,
+      "e": "Savsaklamak, yapılması gereken bir işi ihmal etmek, sürüncemede bırakmak anlamına gelir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Ağırbaşlı\" sözcüğü aşağıdaki niteliklerden hangisini karşılar?",
+      "s": [
+        "Olgun, ciddi ve ölçülü davranan",
+        "Yavaş hareket eden",
+        "İnatçı ve sert mizaçlı",
+        "Aşırı çekingen ve korkak"
+      ],
+      "a": 0,
+      "e": "Ağırbaşlı, davranışlarında olgun, ciddi ve dengeli olan kişiler için kullanılan bir sıfattır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Kötü gün dostu\" sözüyle ne tür bir insan anlatılmaktadır?",
+      "s": [
+        "Sıkıntılı zamanlarda da insanı yalnız bırakmayan kişi",
+        "Yalnızca eğlenceli günlerde ortaya çıkan kişi",
+        "Sürekli karamsar konuşan kişi",
+        "Başkalarının başarısını kıskanan kişi"
+      ],
+      "a": 0,
+      "e": "Kötü gün dostu, zor ve dar zamanlarda destek olmayı sürdüren gerçek dost anlamına gelir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Saman altından su yürütmek\" deyiminin anlamı nedir?",
+      "s": [
+        "Belli etmeden gizlice iş çevirmek",
+        "Tarımda yeni yöntemler denemek",
+        "Açık ve dürüst davranmak",
+        "Boş yere emek harcamak"
+      ],
+      "a": 0,
+      "e": "Bu deyim, dışarıdan hiçbir şey belli etmeden gizlice plan veya entrika yürütmek anlamında kullanılır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Çevremizdeki insanlar hiç kitap okumuyor, hep telefona bakıyor.\" cümlesinde hangi duygu vardır?",
+      "s": [
+        "Yakınma",
+        "Pişmanlık",
+        "Varsayım",
+        "Beğeni"
+      ],
+      "a": 0,
+      "e": "Başkalarının olumsuz davranışlarından şikâyet edilmesi yakınma cümlesidir."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Hava bulutlandı, akşama doğru yağmur yağabilir.\" cümlesinde hangi anlam vardır?",
+      "s": [
+        "Olasılık (ihtimal)",
+        "Kesinlik",
+        "Koşul",
+        "Amaç"
+      ],
+      "a": 0,
+      "e": "'-ebilir' yeterlilik eki cümleye bir olayın gerçekleşme ihtimali (olasılık) anlamı katmıştır."
+    },
+    {
+      "o": "KPSS.GY.ANLAM",
+      "d": 3,
+      "q": "\"Ateş olmayan yerden duman çıkmaz.\" atasözü neyi ifade eder?",
+      "s": [
+        "Bir söylenti veya belirtinin ardında mutlaka bir gerçek payı vardır.",
+        "Yangınlar duman çıkmadan önce söndürülmelidir.",
+        "İnsanlar her duyduğuna hemen inanmalıdır.",
+        "Sebepsiz yere kimse öfkelenmez."
+      ],
+      "a": 0,
+      "e": "Atasözü, ortada bir belirti ya da söylenti varsa bunun tamamen asılsız olmadığını, bir kaynağa dayandığını anlatır."
     }
   ]
 }

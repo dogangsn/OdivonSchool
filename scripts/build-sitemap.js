@@ -20,6 +20,7 @@ const STATIC = [
   ['/yks', '0.9', 'monthly'],
   ['/kpss', '0.9', 'monthly'],
   ['/canlandirmalar', '0.8', 'monthly'],
+  ['/osmanli-tarihi', '0.8', 'monthly'],
   ['/canlandirma/gunes-sistemi', '0.6', 'monthly'],
   ['/canlandirma/mevsimler', '0.6', 'monthly'],
   ['/canlandirma/hucre', '0.6', 'monthly'],
@@ -79,6 +80,20 @@ for (const n of readJson('defter/index.json')) {
 }
 for (const b of readJson('kutuphane/kitaplar.json')) {
   urls.push({ loc: `${SITE}/kutuphane/${b.id}`, priority: '0.5', changefreq: 'yearly' });
+}
+
+// Osmanlı Tarihi — 36 padişah biyografi sayfası (/osmanli-tarihi/:slug)
+try {
+  const ottomanSrc = fs.readFileSync(
+    path.join(__dirname, '..', 'src', 'app', 'core', 'ottoman-history.ts'),
+    'utf8',
+  );
+  const slugMatches = [...ottomanSrc.matchAll(/slug:\s*'([a-z0-9-]+)'/g)];
+  for (const [, slug] of slugMatches) {
+    urls.push({ loc: `${SITE}/osmanli-tarihi/${slug}`, priority: '0.7', changefreq: 'monthly' });
+  }
+} catch {
+  console.warn('[sitemap] ottoman-history.ts okunamadı, padişah sayfaları atlandı');
 }
 
 const xml =

@@ -45,6 +45,7 @@ const ICONS = {
   arrow: ['M5 12h14M12 5l7 7-7 7'],
   search: ['M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16z', 'M21 21l-4.3-4.3'],
   close: ['M18 6L6 18M6 6l12 12'],
+  crown: ['M2 18h20L19 7l-4.5 5L12 5l-2.5 7L5 7z', 'M4 21h16'],
 } as const;
 
 export type NavIconName = keyof typeof ICONS;

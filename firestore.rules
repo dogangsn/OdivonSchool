@@ -103,6 +103,21 @@ service cloud.firestore {
         request.resource.data.keys().hasOnly(['turkce', 'sosyal', 'matematik', 'fen', 'edsos1', 'sos2', 'dil', 'gy', 'gk', 'updatedAt', 'updatedBy']);
     }
 
+    // Osmanlı Tarihi Bilgi Yarışması soru havuzu: herkese açık okunur, yalnızca yönetici yazar.
+    match /ottomanQuizQuestions/{id} {
+      allow read: if true;
+      allow write: if isAdmin() &&
+        request.resource.data.topic in ['padisahlar', 'savaslar', 'islahatlar', 'kultur'] &&
+        request.resource.data.prompt is string &&
+        request.resource.data.prompt.size() >= 10 && request.resource.data.prompt.size() <= 600 &&
+        request.resource.data.options is list && request.resource.data.options.size() == 4 &&
+        request.resource.data.correctIndex is int &&
+        request.resource.data.correctIndex >= 0 && request.resource.data.correctIndex <= 3 &&
+        request.resource.data.explanation is string &&
+        request.resource.data.explanation.size() >= 10 && request.resource.data.explanation.size() <= 800 &&
+        request.resource.data.active is bool;
+    }
+
     // Haftalık deneme: one shared exam per grade and ISO week, built by the
     // first student (question ids only, no answers). Never changed afterwards.
     match /mockExams/{examId} {

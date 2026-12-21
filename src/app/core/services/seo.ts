@@ -77,6 +77,10 @@ const PAGES: Record<string, PageSeo> = {
     title: '3B Canlandırmalar',
     description: 'Güneş Sistemi, mevsimler, hücre, geometrik cisimler ve atom modelini üç boyutlu, etkileşimli incele.',
   },
+  '/osmanli-tarihi': {
+    title: 'Osmanlı Tarihi ve Padişahları (1299–1922)',
+    description: 'Kuruluş’tan Dağılma’ya Osmanlı İmparatorluğu’nun 5 dönemi, 36 padişahın hayatı, önemli olayları, eserleri, sınav ipuçları ve bilgi yarışması.',
+  },
   '/lgs': {
     title: 'LGS Hazırlık ve Çıkmış Sorular',
     description: 'LGS sınav simülasyonu: gerçek süre ve oturumlarla kitapçıklı deneme, çıkmış sorular (2018-2026), optik form, net ve tahmini LGS puanı.',
@@ -177,6 +181,18 @@ export class SeoService {
       }
       m = path.match(/^\/okuma\/[^/]+$/);
       if (m) return { title: 'Sesli Okuma Metni', description: PAGES['/okuma'].description };
+      m = path.match(/^\/osmanli-tarihi\/([^/]+)$/);
+      if (m) {
+        const slug = decodeURIComponent(m[1]);
+        const { getSultanBySlug, getEraById } = await import('../ottoman-history');
+        const sultan = getSultanBySlug(slug);
+        if (!sultan) return null;
+        const era = getEraById(sultan.eraId);
+        return {
+          title: `${sultan.name} (${sultan.reignLabel}) — ${era.name} · Osmanlı Tarihi`,
+          description: clip(`${sultan.order}. Osmanlı padişahı ${sultan.name} (${sultan.epithet}) hayatı, önemli olayları, eserleri ve sınav ipuçları. ${sultan.summary}`),
+        };
+      }
     } catch {}
     return null;
   }

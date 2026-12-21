@@ -1,0 +1,562 @@
+[
+  {
+    "topic": "padisahlar",
+    "prompt": "Osmanlı tarihinde savaş meydanında şehit düşen tek padişah kimdir?",
+    "options": ["I. Murad", "Osman Gazi", "Yıldırım Bayezid", "Kanuni Sultan Süleyman"],
+    "correctIndex": 0,
+    "explanation": "I. Murad (Hüdâvendigâr), 1389 I. Kosova Savaşı’nı kazandıktan sonra savaş alanını gezerken şehit edilmiştir."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Fetret Devri’ni (1402–1413) sonlandırdığı için “Devletin İkinci Kurucusu” sayılan padişah kimdir?",
+    "options": ["II. Murad", "Çelebi Mehmed (I. Mehmed)", "Orhan Gazi", "II. Bayezid"],
+    "correctIndex": 1,
+    "explanation": "I. Mehmed, kardeşleriyle süren 11 yıllık taht kavgasını bitirerek Osmanlı birliğini yeniden kurmuştur."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Kendi isteğiyle tahttan çekilip yerine küçük yaştaki oğlunu geçiren ilk Osmanlı padişahı kimdir?",
+    "options": ["II. Bayezid", "I. Ahmed", "II. Murad", "III. Ahmed"],
+    "correctIndex": 2,
+    "explanation": "II. Murad 1444’te Edirne-Segedin Antlaşması sonrası tahtı 12 yaşındaki oğlu II. Mehmed’e bırakmıştır."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Osmanlı tarihinde en uzun süre tahtta kalan padişah kimdir?",
+    "options": ["IV. Mehmed (39 yıl)", "Orhan Gazi (36 yıl)", "II. Abdülhamid (33 yıl)", "Kanuni Sultan Süleyman (46 yıl)"],
+    "correctIndex": 3,
+    "explanation": "I. Süleyman 1520–1566 yılları arasında tam 46 yıl tahtta kalarak rekor kırmıştır."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Osmanlı tarihinde en kısa süre (93 gün) tahtta kalan padişah kimdir?",
+    "options": ["V. Murad", "IV. Mustafa", "I. Mustafa", "III. Osman"],
+    "correctIndex": 0,
+    "explanation": "V. Murad 1876 yılında yalnızca 93 gün saltanat sürmüştür."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Henüz 6 yaşında tahta çıkarak en genç Osmanlı padişahı olan hükümdar kimdir?",
+    "options": ["I. Ahmed", "IV. Mehmed (Avcı Mehmed)", "II. Osman", "IV. Murad"],
+    "correctIndex": 1,
+    "explanation": "IV. Mehmed 1648’de 6 yaşında tahta çıkmış ve 39 yıl hüküm sürmüştür."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Ordunun başında sefere çıkmayan ilk Osmanlı padişahı kimdir?",
+    "options": ["III. Murad", "I. Ahmed", "II. Selim", "II. Bayezid"],
+    "correctIndex": 2,
+    "explanation": "II. Selim (Sarı Selim) ordunun başında sefere çıkmayan ve İstanbul’da vefat eden ilk padişahtır."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Ordusunun başında bizzat sefere çıkan son Osmanlı padişahı kimdir?",
+    "options": ["IV. Murad", "III. Mehmed", "III. Selim", "II. Mustafa"],
+    "correctIndex": 3,
+    "explanation": "II. Mustafa Avusturya üzerine üç kez bizzat sefere çıkarak bu geleneğin son temsilcisi olmuştur."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Sancağa çıkma usulüyle yetişip tahta oturan son Osmanlı padişahı kimdir?",
+    "options": ["III. Mehmed", "III. Murad", "I. Ahmed", "II. Selim"],
+    "correctIndex": 0,
+    "explanation": "Manisa sancağında yetişen III. Mehmed’den sonra oğlu I. Ahmed sancak usulünü kaldırmıştır."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Barış amacıyla Avrupa’ya (Paris, Londra, Viyana) resmî seyahat yapan ilk ve tek Osmanlı padişahı kimdir?",
+    "options": ["Sultan Abdülmecid", "Sultan Abdülaziz", "II. Mahmud", "II. Abdülhamid"],
+    "correctIndex": 1,
+    "explanation": "Abdülaziz 1867’de Paris Uluslararası Sergisi vesilesiyle Avrupa başkentlerini ziyaret etmiştir."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Osmanlı Mebusan Meclisi kararıyla tahttan indirilen ilk padişah kimdir?",
+    "options": ["III. Selim", "Abdülaziz", "II. Abdülhamid", "VI. Mehmed"],
+    "correctIndex": 2,
+    "explanation": "31 Mart Vakası (1909) sonrasında II. Abdülhamid, Meclis-i Umumi kararıyla tahttan indirilmiştir."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Sekiz yıllık kısa saltanatına rağmen Osmanlı topraklarını yaklaşık 2,5 kat büyüten padişah kimdir?",
+    "options": ["Fatih Sultan Mehmed", "Yıldırım Bayezid", "IV. Murad", "Yavuz Sultan Selim"],
+    "correctIndex": 3,
+    "explanation": "Yavuz Sultan Selim (1512–1520) Çaldıran, Mercidabık ve Ridaniye zaferleriyle imparatorluğu hızla büyütmüştür."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "İstanbul’u kuşatan ilk Osmanlı padişahı kimdir?",
+    "options": ["Yıldırım Bayezid (I. Bayezid)", "Fatih Sultan Mehmed", "II. Murad", "I. Murad"],
+    "correctIndex": 0,
+    "explanation": "Yıldırım Bayezid İstanbul’u dört kez kuşatmış ve bu amaçla Anadolu Hisarı’nı yaptırmıştır."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Cem Sultan olayı nedeniyle Yükselme Dönemi içinde fetihlerin yavaşladığı padişah dönemi hangisidir?",
+    "options": ["II. Selim", "II. Bayezid", "III. Murad", "I. Selim"],
+    "correctIndex": 1,
+    "explanation": "Cem Sultan’ın Avrupa’ya sığınması dış politikada II. Bayezid’i uzun süre temkinli davranmaya zorlamıştır."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "“Muhibbî” mahlasıyla 2.700’ü aşkın gazel yazan şair padişah kimdir?",
+    "options": ["Fatih Sultan Mehmed", "Yavuz Sultan Selim", "Kanuni Sultan Süleyman", "III. Selim"],
+    "correctIndex": 2,
+    "explanation": "Kanuni Sultan Süleyman “Muhibbî”, Fatih “Avnî”, Yavuz “Selîmî”, III. Selim ise “İlhamî” mahlasını kullanmıştır."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "1 Kasım 1922’de saltanatın kaldırılmasıyla Osmanlı’nın 36. ve son padişahı olarak tarihe geçen kişi kimdir?",
+    "options": ["V. Mehmed (Reşad)", "Abdülmecid Efendi", "II. Abdülhamid", "VI. Mehmed (Vahdeddin)"],
+    "correctIndex": 3,
+    "explanation": "VI. Mehmed Vahdeddin son Osmanlı padişahıdır; Abdülmecid Efendi ise yalnızca son halifedir."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Şiirlerinde “Avnî” mahlasını kullanan ve çağ açıp çağ kapatan Osmanlı padişahı kimdir?",
+    "options": ["Fatih Sultan Mehmed (II. Mehmed)", "II. Murad", "Kanuni Sultan Süleyman", "I. Ahmed"],
+    "correctIndex": 0,
+    "explanation": "Fatih Sultan Mehmed “Avnî” mahlasıyla divan sahibi bir şairdir."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Ekber ve Erşed sistemi yürürlüğe girdikten sonra bu kural uyarınca tahta çıkan ilk padişah kimdir?",
+    "options": ["I. Ahmed", "I. Mustafa", "II. Osman", "IV. Murad"],
+    "correctIndex": 1,
+    "explanation": "Kuralı I. Ahmed getirmiş, vefatının ardından ilk kez kardeşi I. Mustafa bu sistemle tahta çıkmıştır."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "“Bağdat Fatihi” unvanıyla anılan ve Koçi Bey’e devletin sorunları hakkında risale hazırlatan padişah kimdir?",
+    "options": ["Kanuni Sultan Süleyman", "III. Murad", "IV. Murad", "II. Mustafa"],
+    "correctIndex": 2,
+    "explanation": "IV. Murad 1638’de Bağdat’ı Safevîlerden geri almış ve merkezi otoriteyi yeniden kurmuştur."
+  },
+  {
+    "topic": "padisahlar",
+    "prompt": "Bursa’yı fethedip başkent yapan ve Rumeli’ye ilk geçişi (Çimpe Kalesi) gerçekleştiren padişah kimdir?",
+    "options": ["Osman Gazi", "I. Murad", "Yıldırım Bayezid", "Orhan Gazi"],
+    "correctIndex": 3,
+    "explanation": "Orhan Gazi 1326’da Bursa’yı başkent yapmış, 1353’te Çimpe Kalesi’ni alarak Rumeli fetihlerini başlatmıştır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı Beyliği ile Bizans arasındaki ilk düzenli meydan savaşı hangisidir?",
+    "options": ["Koyunhisar (Bapheus) Savaşı (1302)", "Palekanon Savaşı (1329)", "Sazlıdere Savaşı (1363)", "Sırpsındığı Savaşı (1364)"],
+    "correctIndex": 0,
+    "explanation": "Osman Gazi’nin 1302’de kazandığı Koyunhisar Savaşı Bizans’la yapılan ilk büyük meydan muharebesidir."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı Devleti’nin Haçlı ittifakıyla yaptığı ve kazandığı ilk savaş hangisidir?",
+    "options": ["Niğbolu Savaşı (1396)", "Sırpsındığı Savaşı (1364)", "Varna Savaşı (1444)", "I. Kosova Savaşı (1389)"],
+    "correctIndex": 1,
+    "explanation": "I. Murad döneminde Hacı İlbeyi komutasındaki kuvvetler ilk Haçlı ordusunu Sırpsındığı’nda yenmiştir."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Balkanlar’ın kesin olarak Türk yurdu olmasını sağlayan savaş hangisidir?",
+    "options": ["I. Kosova Savaşı (1389)", "Varna Savaşı (1444)", "II. Kosova Savaşı (1448)", "Mohaç Savaşı (1526)"],
+    "correctIndex": 2,
+    "explanation": "II. Murad’ın 1448’de kazandığı II. Kosova Savaşı sonrası Avrupalılar Türkleri Balkanlar’dan atma ümidini kaybetti."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı tarihindeki ilk deniz savaşı hangi devletle ve hangi padişah döneminde yapılmıştır?",
+    "options": ["Ceneviz — Orhan Gazi", "İspanya — Kanuni", "Portekiz — Yavuz Sultan Selim", "Venedik — Çelebi Mehmed (1416)"],
+    "correctIndex": 3,
+    "explanation": "Çalı Bey komutasındaki Osmanlı donanması 1416’da Venedik ile ilk deniz savaşını yapmıştır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Karadeniz’in tamamen bir Türk gölü hâline gelmesini sağlayan fetih hangisidir?",
+    "options": ["Kırım’ın Fethi (1475)", "Trabzon’un Fethi (1461)", "Amasra’nın Fethi (1459)", "Azak’ın Alınması (1711)"],
+    "correctIndex": 0,
+    "explanation": "Fatih döneminde Gedik Ahmed Paşa’nın 1475’te Kırım’ı almasıyla Karadeniz Türk gölü oldu."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Anadolu Türk siyasi birliğini kesin olarak sağlayan savaş hangisidir?",
+    "options": ["Otlukbeli Savaşı (1473)", "Turnadağ Savaşı (1515)", "Çaldıran Savaşı (1514)", "Ankara Savaşı (1402)"],
+    "correctIndex": 1,
+    "explanation": "Yavuz Sultan Selim, 1515 Turnadağ Savaşı ile Dulkadiroğulları Beyliği’ne son vererek Anadolu birliğini tamamladı."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Halifeliğin Osmanlı Devleti’ne geçmesini sağlayan sefer ve savaş hangisidir?",
+    "options": ["Çaldıran Savaşı (1514)", "Mercidabık Savaşı (1516)", "Mısır Seferi — Ridaniye Savaşı (1517)", "Bağdat Seferi (1638)"],
+    "correctIndex": 2,
+    "explanation": "1517 Ridaniye Savaşı ile Memlûk Devleti yıkılmış, Halifelik ve Kutsal Emanetler İstanbul’a getirilmiştir."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Akdeniz’i bir Türk gölü hâline getiren 1538 tarihli büyük deniz zaferi hangisidir?",
+    "options": ["Cerbe Deniz Zaferi", "İnebahtı Deniz Savaşı", "Navarin Baskını", "Preveze Deniz Zaferi"],
+    "correctIndex": 3,
+    "explanation": "Barbaros Hayreddin Paşa, 27 Eylül 1538’de Preveze’de Haçlı donanmasını bozguna uğratmıştır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı ile İran (Safevîler) arasında imzalanan ilk resmî antlaşma hangisidir?",
+    "options": ["Amasya Antlaşması (1555)", "Ferhat Paşa Antlaşması (1590)", "Kasr-ı Şirin Antlaşması (1639)", "Kerden Antlaşması (1746)"],
+    "correctIndex": 0,
+    "explanation": "Kanuni döneminde 1555’te imzalanan Amasya Antlaşması, Osmanlı-İran tarihindeki ilk resmî barıştır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı Devleti Doğu’da en geniş sınırlarına hangi antlaşma ile ulaşmıştır?",
+    "options": ["Kasr-ı Şirin Antlaşması (1639)", "Ferhat Paşa Antlaşması (1590)", "Amasya Antlaşması (1555)", "Bucaş Antlaşması (1672)"],
+    "correctIndex": 1,
+    "explanation": "III. Murad dönemindeki 1590 Ferhat Paşa Antlaşması ile Osmanlı sınırları Hazar Denizi’ne kadar uzanmıştır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı Devleti Batı’da en geniş sınırlarına hangi antlaşma ile ulaşmıştır?",
+    "options": ["Zitvatorok Antlaşması (1606)", "Belgrad Antlaşması (1739)", "Bucaş Antlaşması (1672)", "Karlofça Antlaşması (1699)"],
+    "correctIndex": 2,
+    "explanation": "IV. Mehmed döneminde Lehistan’la imzalanan 1672 Bucaş Antlaşması Batı’daki en geniş sınırlardır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Bugünkü Türkiye–İran sınırını büyük ölçüde belirleyen 1639 tarihli antlaşma hangisidir?",
+    "options": ["Ferhat Paşa Antlaşması", "Nasuh Paşa Antlaşması", "Amasya Antlaşması", "Kasr-ı Şirin Antlaşması"],
+    "correctIndex": 3,
+    "explanation": "IV. Murad’ın Bağdat’ı fethi sonrası imzalanan Kasr-ı Şirin Antlaşması Zağros Dağları’nı sınır kabul etmiştir."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Avusturya arşidükünün protokolde Osmanlı padişahına denk sayıldığı antlaşma hangisidir?",
+    "options": ["Zitvatorok Antlaşması (1606)", "İstanbul Antlaşması (1533)", "Vasvar Antlaşması (1664)", "Pasarofça Antlaşması (1718)"],
+    "correctIndex": 0,
+    "explanation": "I. Ahmed dönemindeki Zitvatorok Antlaşması ile 1533’te kazanılan Orta Avrupa üstünlüğü sona erdi."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı’nın ilk kez büyük ölçekte toprak kaybettiği ve Duraklama Dönemi’ni bitiren antlaşma hangisidir?",
+    "options": ["Küçük Kaynarca Antlaşması (1774)", "Karlofça Antlaşması (1699)", "Pasarofça Antlaşması (1718)", "Yaş Antlaşması (1792)"],
+    "correctIndex": 1,
+    "explanation": "1699 Karlofça Antlaşması ile Duraklama Dönemi sona ermiş, Gerileme Dönemi başlamıştır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "18. yüzyılda Osmanlı’nın imzaladığı en kazançlı antlaşma olup Karadeniz’in son kez Türk gölü kalmasını sağlayan barış hangisidir?",
+    "options": ["Prut Antlaşması (1711)", "Pasarofça Antlaşması (1718)", "Belgrad Antlaşması (1739)", "Küçük Kaynarca Antlaşması (1774)"],
+    "correctIndex": 2,
+    "explanation": "I. Mahmud dönemindeki 1739 Belgrad Antlaşması ile Belgrad geri alınmış ve Karadeniz son kez Türk gölü sayılmıştır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Kırım’ın bağımsız olduğu, Osmanlı’nın ilk kez savaş tazminatı ödediği ve Halifeliğin ilk kez siyasi güç olarak kullanıldığı antlaşma hangisidir?",
+    "options": ["Yaş Antlaşması (1792)", "Karlofça Antlaşması (1699)", "Berlin Antlaşması (1878)", "Küçük Kaynarca Antlaşması (1774)"],
+    "correctIndex": 3,
+    "explanation": "I. Abdülhamid döneminde Rusya ile imzalanan 1774 Küçük Kaynarca Antlaşması 18. yüzyılın en ağır antlaşmasıdır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı’dan ayrılarak bağımsızlık kazanan ilk azınlık hangi antlaşma ile bağımsız oldu?",
+    "options": ["Yunanlılar — Edirne Antlaşması (1829)", "Sırplar — Bükreş Antlaşması (1812)", "Bulgarlar — Berlin Antlaşması (1878)", "Arnavutlar — Londra Antlaşması (1913)"],
+    "correctIndex": 0,
+    "explanation": "II. Mahmud dönemindeki 1829 Edirne Antlaşması ile Yunanistan bağımsızlığını kazanan ilk azınlık olmuştur."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı Devleti’nin ilk kez bir Avrupa devleti sayıldığı antlaşma hangisidir?",
+    "options": ["Londra Antlaşması (1840)", "Paris Antlaşması (1856)", "Berlin Antlaşması (1878)", "Ayastefanos Antlaşması (1878)"],
+    "correctIndex": 1,
+    "explanation": "Kırım Savaşı sonrası imzalanan 1856 Paris Antlaşması’nda Osmanlı’nın Avrupa hukukundan yararlanması kabul edildi."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı tarihinde 24 yıl sürerek en uzun kuşatma olarak kayda geçen fetih hangisidir?",
+    "options": ["Kıbrıs’ın Fethi", "Rodos’un Fethi", "Girit’in Fethi (1645–1669)", "Bağdat’ın Fethi"],
+    "correctIndex": 2,
+    "explanation": "Sultan İbrahim döneminde başlayan Girit kuşatması, IV. Mehmed döneminde Köprülü Fazıl Ahmed Paşa tarafından tamamlanmıştır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı ordusunun savaş meydanında ilk kez ateşli silah (top) kullandığı savaş hangisidir?",
+    "options": ["Sırpsındığı Savaşı", "Niğbolu Savaşı", "Varna Savaşı", "I. Kosova Savaşı (1389)"],
+    "correctIndex": 3,
+    "explanation": "I. Murad dönemindeki 1389 I. Kosova Savaşı’nda Osmanlı ordusu ilk kez ses ve korkutma amaçlı top kullanmıştır."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Kanuni Sultan Süleyman’ın Macar ordusunu 2 saat gibi rekor bir sürede yendiği savaş hangisidir?",
+    "options": ["Mohaç Meydan Savaşı (1526)", "Zigetvar Kuşatması (1566)", "Belgrad’ın Fethi (1521)", "I. Viyana Kuşatması (1529)"],
+    "correctIndex": 0,
+    "explanation": "1526 Mohaç Meydan Savaşı’yla Macar Krallığı yıkılmış ve Budin’e girilmiştir."
+  },
+  {
+    "topic": "savaslar",
+    "prompt": "Osmanlı’nın Kırım’ın Rusya’ya ait olduğunu resmen kabul ettiği ve Dağılma Dönemi’ni başlatan antlaşma hangisidir?",
+    "options": ["Küçük Kaynarca Antlaşması (1774)", "Yaş Antlaşması (1792)", "Aynalıkavak Tenkihnamesi (1779)", "Bükreş Antlaşması (1812)"],
+    "correctIndex": 1,
+    "explanation": "III. Selim dönemindeki 1792 Yaş Antlaşması ile Gerileme Dönemi bitip Dağılma Dönemi başlamıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Osmanlı’da Yeniçeri Ocağı’nı kaldırmayı düşünen ilk ıslahatçı padişah kimdir?",
+    "options": ["IV. Murad", "III. Selim", "Genç Osman (II. Osman)", "II. Mahmud"],
+    "correctIndex": 2,
+    "explanation": "Hotin Seferi’nde yeniçerilerin disiplinsizliğini gören II. Osman, ocağı kaldırmayı planlayan ilk padişahtır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Osmanlı tarihinde ilk kez modern anlamda denk bütçeyi hazırlayan devlet adamı kimdir?",
+    "options": ["Köprülü Mehmed Paşa", "Sokullu Mehmed Paşa", "Koca Ragıp Paşa", "Tarhuncu Ahmed Paşa"],
+    "correctIndex": 3,
+    "explanation": "IV. Mehmed döneminde (1653) Sadrazam Tarhuncu Ahmed Paşa ilk denk bütçeyi hazırlamıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Saraya şartlar öne sürerek sadrazam olan ve “Duraklama içinde Yükselme” devrini başlatan devlet adamı kimdir?",
+    "options": ["Köprülü Mehmed Paşa", "Nevşehirli Damat İbrahim Paşa", "Merzifonlu Kara Mustafa Paşa", "Alemdar Mustafa Paşa"],
+    "correctIndex": 0,
+    "explanation": "Köprülü Mehmed Paşa 1656’da sarayın devlet işlerine karışmaması şartıyla sadrazam olmuştur."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Aşağıdakilerden hangisi Lale Devri (1718–1730) yeniliklerinden biri DEĞİLDİR?",
+    "options": ["İlk Türk matbaasının kurulması", "Batı tarzı askerî okulların açılması", "Tulumbacılar Ocağı’nın kurulması", "Avrupa’ya geçici elçilikler gönderilmesi"],
+    "correctIndex": 1,
+    "explanation": "Lale Devri’nde askerî ıslahat yapılmamıştır; Batı tarzı ilk askerî ıslahatlar I. Mahmud döneminde başlamıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Osmanlı’da Batı tarzı ilk askerî ıslahatları (Hendesehane, Humbaracı Ocağı) başlatan padişah kimdir?",
+    "options": ["III. Ahmed", "III. Mustafa", "I. Mahmud", "III. Selim"],
+    "correctIndex": 2,
+    "explanation": "I. Mahmud döneminde Humbaracı Ahmed Paşa (Comte de Bonneval) öncülüğünde Hendesehane açılmıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Cülus bahşişini kaldıran ve ilk iç borçlanma (Esham) sistemini uygulayan padişah kimdir?",
+    "options": ["III. Mustafa", "III. Selim", "II. Mahmud", "I. Abdülhamid"],
+    "correctIndex": 3,
+    "explanation": "I. Abdülhamid hem cülus bahşişini kaldırmış hem de Esham senedi ile iç borçlanmayı başlatmıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "İlk kez Avrupa başkentlerinde daimî elçilikler (ilki Londra) açtıran ve Nizam-ı Cedid ordusunu kuran padişah kimdir?",
+    "options": ["III. Selim", "II. Mahmud", "I. Mahmud", "Abdülmecid"],
+    "correctIndex": 0,
+    "explanation": "III. Selim, 1793’te Yusuf Agâh Efendi’yi Londra’ya ilk daimî elçi olarak göndermiştir."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Osmanlı padişahının yetkilerinin ilk kez bir belgeyle sınırlandırıldığı 1808 tarihli sözleşme hangisidir?",
+    "options": ["Tanzimat Fermanı", "Sened-i İttifak", "Islahat Fermanı", "Kanun-ı Esasi"],
+    "correctIndex": 1,
+    "explanation": "II. Mahmud ile ayanlar arasında imzalanan Sened-i İttifak, İngiltere’deki Magna Carta’ya benzetilir."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "1826’da Yeniçeri Ocağı’nın kaldırılması Osmanlı tarihinde hangi adla anılır?",
+    "options": ["Vaka-i Vakvakiye", "Edirne Vakası", "Vaka-i Hayriye (Hayırlı Olay)", "31 Mart Vakası"],
+    "correctIndex": 2,
+    "explanation": "II. Mahmud 1826’da Yeniçeri Ocağı’nı kaldırıp Asakir-i Mansure-i Muhammediye ordusunu kurmuştur."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Divan-ı Hümayun’u kaldırıp modern bakanlıkları (nazırlıklar) kuran ve ilk resmî gazete Takvim-i Vekayi’yi çıkaran padişah kimdir?",
+    "options": ["III. Selim", "Abdülmecid", "Abdülaziz", "II. Mahmud"],
+    "correctIndex": 3,
+    "explanation": "II. Mahmud, köklü idari, askerî ve eğitim reformlarıyla modern devlet yapısının temelini atmıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Padişahın kendi gücünün üstünde kanun gücünü tanıdığı 1839 tarihli ferman hangisidir?",
+    "options": ["Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu)", "Islahat Fermanı", "Sened-i İttifak", "Muharrem Kararnamesi"],
+    "correctIndex": 0,
+    "explanation": "Sultan Abdülmecid döneminde ilan edilen Tanzimat Fermanı, hukuk devleti ve anayasacılığın ilk büyük adımıdır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Osmanlı Devleti ilk dış borcunu hangi savaş sırasında ve hangi devletten almıştır?",
+    "options": ["93 Harbi — Fransa", "Kırım Savaşı (1854) — İngiltere", "Balkan Savaşları — Almanya", "Yunan İsyanı — Rusya"],
+    "correctIndex": 1,
+    "explanation": "Abdülmecid döneminde 1854’te Kırım Savaşı masrafları için İngiltere’den ilk dış borç alınmıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Türk tarihinin ilk yazılı anayasası olan Kanun-ı Esasi hangi yıl ve hangi padişah döneminde ilan edilmiştir?",
+    "options": ["1839 — Abdülmecid", "1856 — Abdülaziz", "1876 — II. Abdülhamid", "1909 — V. Mehmed Reşad"],
+    "correctIndex": 2,
+    "explanation": "Mithat Paşa öncülüğünde hazırlanan Kanun-ı Esasi 23 Aralık 1876’da ilan edilerek I. Meşrutiyet başlatılmıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Osmanlı’nın dış borçlarını ödeyememesi üzerine 1881’de kurulan Genel Borçlar İdaresi’nin adı nedir?",
+    "options": ["İrad-ı Cedid", "Şura-yı Devlet", "Encümen-i Daniş", "Düyun-ı Umumiye"],
+    "correctIndex": 3,
+    "explanation": "Muharrem Kararnamesi ile kurulan Düyun-ı Umumiye, Lozan Antlaşması ile kaldırılmıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Bugünkü Ziraat Bankası’nın temeli olan “Memleket Sandıkları” kimin öncülüğünde ve hangi padişah döneminde kuruldu?",
+    "options": ["Mithat Paşa — Sultan Abdülaziz", "Mustafa Reşid Paşa — Abdülmecid", "Cevdet Paşa — II. Abdülhamid", "Alemdar Paşa — II. Mahmud"],
+    "correctIndex": 0,
+    "explanation": "1863’te Mithat Paşa’nın kurduğu Memleket Sandıkları, 1888’de Ziraat Bankası’na dönüştürülmüştür."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Ahmet Cevdet Paşa başkanlığında hazırlanan ilk Osmanlı medeni kanunu hangisidir?",
+    "options": ["Kanunname-i Âl-i Osman", "Mecelle (Mecelle-i Ahkâm-ı Adliyye)", "Arazi Kanunnamesi", "Kanun-ı Esasi"],
+    "correctIndex": 1,
+    "explanation": "Abdülaziz döneminde hazırlanmaya başlanan Mecelle, 1926’da Türk Medeni Kanunu kabul edilene kadar yürürlükte kalmıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "1838’de İngiltere ile imzalanan ve Osmanlı ekonomisini yarı sömürge durumuna düşüren ticaret antlaşması hangisidir?",
+    "options": ["Paris Antlaşması", "Londra Sözleşmesi", "Balta Limanı Ticaret Antlaşması", "Hünkâr İskelesi Antlaşması"],
+    "correctIndex": 2,
+    "explanation": "Balta Limanı Antlaşması ile gümrük vergileri düşürülmüş ve yerli lonca sanayisi ağır darbe almıştır."
+  },
+  {
+    "topic": "islahatlar",
+    "prompt": "Osmanlı’da ilk kez kâğıt para (Kaime) ve ilk demiryolu (İzmir–Aydın) hangi padişah döneminde hayata geçirildi?",
+    "options": ["II. Mahmud", "Abdülaziz", "II. Abdülhamid", "Sultan Abdülmecid"],
+    "correctIndex": 3,
+    "explanation": "Sultan Abdülmecid döneminde Kaime basılmış, İzmir–Aydın demiryolu ve ilk telgraf hattı kurulmuştur."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Mimar Sinan’ın sırasıyla çıraklık, kalfalık ve ustalık eserleri hangi seçenekte doğru verilmiştir?",
+    "options": ["Şehzade — Süleymaniye — Selimiye", "Süleymaniye — Şehzade — Sultanahmet", "Fatih — Süleymaniye — Selimiye", "Mihrimah — Şehzade — Süleymaniye"],
+    "correctIndex": 0,
+    "explanation": "Mimar Sinan çıraklık eseri olarak Şehzade’yi, kalfalık olarak Süleymaniye’yi, ustalık olarak Edirne Selimiye’yi göstermiştir."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "1513’te çizdiği dünya haritası ve “Kitâb-ı Bahriye” eseriyle tanınan büyük Osmanlı denizcisi ve haritacısı kimdir?",
+    "options": ["Seydi Ali Reis", "Pîrî Reis", "Barbaros Hayreddin Paşa", "Turgut Reis"],
+    "correctIndex": 1,
+    "explanation": "Pîrî Reis’in 1513 tarihli haritası Amerika kıtasının kıyılarını gösteren en eski haritalardandır."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Fatih Sultan Mehmed’in davetiyle İstanbul’a gelerek Ayasofya Medresesi’nde astronomi ve matematik dersleri veren ünlü bilgin kimdir?",
+    "options": ["Takiyüddin", "Kâtip Çelebi", "Ali Kuşçu", "Uluğ Bey"],
+    "correctIndex": 2,
+    "explanation": "Semerkant’tan İstanbul’a gelen Ali Kuşçu, Sahn-ı Seman müfredatının hazırlanmasında da etkili olmuştur."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "III. Murad döneminde (1577) Osmanlı’nın ilk gözlemevini (İstanbul Rasathanesi) kuran astronom kimdir?",
+    "options": ["Ali Kuşçu", "Matrakçı Nasuh", "Hezârfen Ahmed Çelebi", "Takiyüddin Efendi"],
+    "correctIndex": 3,
+    "explanation": "Takiyüddin’in Tophane sırtlarında kurduğu rasathane döneminin Avrupa gözlemevleriyle yarışır düzeydeydi."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "“Cihannüma” ve “Keşfü’z-Zünûn” eserleriyle Avrupa’da “Hacı Kalfa” olarak tanınan 17. yüzyıl Osmanlı bilgini kimdir?",
+    "options": ["Kâtip Çelebi", "Evliya Çelebi", "Naima Efendi", "Koçi Bey"],
+    "correctIndex": 0,
+    "explanation": "Kâtip Çelebi coğrafya, tarih ve bibliyografya alanlarında eşsiz eserler vermiştir."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "10 ciltlik “Seyahatname” eseriyle 17. yüzyıl Osmanlı coğrafyasını ve kültürünü günümüze taşıyan gezgin kimdir?",
+    "options": ["Kâtip Çelebi", "Evliya Çelebi", "Pîrî Reis", "Yirmisekiz Çelebi Mehmed"],
+    "correctIndex": 1,
+    "explanation": "Evliya Çelebi 50 yılı aşkın süre Osmanlı topraklarını ve komşu ülkeleri gezerek Seyahatname’yi kaleme almıştır."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Osmanlı’da devletin üst düzey yöneticilerini yetiştiren saray okulunun adı nedir?",
+    "options": ["Sahn-ı Seman", "Acemi Ocağı", "Enderun Mektebi", "Rüştiye"],
+    "correctIndex": 2,
+    "explanation": "Devşirme gençlerin en yeteneklileri Topkapı Sarayı’ndaki Enderun Mektebi’nde devlet adamı olarak yetiştirilirdi."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Osmanlı’da ilk özel Türk matbaasını 1727’de kuran ve ilk olarak “Vankulu Lügati”ni basan kişi kimdir?",
+    "options": ["Şinasi", "Ahmet Mithat Efendi", "Yirmisekiz Çelebi Mehmed", "İbrahim Müteferrika (ve Sait Efendi)"],
+    "correctIndex": 3,
+    "explanation": "Lale Devri’nde kurulan ilk Türk matbaasında dinî eserler dışında tarih, coğrafya ve sözlük kitapları basılmıştır."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Osmanlı’da Tımar (Dirlik) toprakları gelirine göre büyükten küçüğe hangi üç sınıfa ayrılırdı?",
+    "options": ["Has — Zeamet — Tımar", "Vakıf — Mülk — Mirî", "İltizam — Mukataa — Malikâne", "Öşür — Haraç — Cizye"],
+    "correctIndex": 0,
+    "explanation": "En yüksek gelirli dirlikler Has (padişah ve üst düzey yöneticiler), orta düzey Zeamet, küçük dirlikler Tımar’dı."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Osmanlı’da esnaf örgütü olan Lonca teşkilatında iş yeri açma iznine ne ad verilirdi?",
+    "options": ["Narh", "Gedik", "İhtisap", "Ulufe"],
+    "correctIndex": 1,
+    "explanation": "“Gedik” iş yeri açma ruhsatı, “Narh” ise devletin belirlediği tavan/taban fiyat uygulamasıdır."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "“Kaplumbağa Terbiyecisi” tablosunun ressamı olup Sanayi-i Nefise Mektebi’ni ve İstanbul Arkeoloji Müzesi’ni kuran sanatçı kimdir?",
+    "options": ["Şeker Ahmed Paşa", "Levni", "Osman Hamdi Bey", "Matrakçı Nasuh"],
+    "correctIndex": 2,
+    "explanation": "Osman Hamdi Bey 19. yüzyıl Osmanlı resim sanatı ve müzeciliğinin öncüsüdür."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Osmanlı’da ilk medrese hangi padişah döneminde ve hangi şehirde açılmıştır?",
+    "options": ["Osman Gazi — Söğüt", "I. Murad — Edirne", "Fatih Sultan Mehmed — İstanbul", "Orhan Gazi — İznik Medresesi"],
+    "correctIndex": 3,
+    "explanation": "1331’de açılan İznik Medresesi ilk Osmanlı medresesidir; ilk müderrisi ise Davud-ı Kayserî’dir."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Osmanlı’da barok mimari üslubun ilk büyük camisi olarak bilinen eser hangisidir?",
+    "options": ["Nuruosmaniye Camii", "Sultanahmet Camii", "Süleymaniye Camii", "Beyazıt Camii"],
+    "correctIndex": 0,
+    "explanation": "I. Mahmud döneminde temeli atılıp III. Osman döneminde (1755) tamamlanan Nuruosmaniye, Batı etkili barok üslubun ilk büyük cami örneğidir."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "İstanbul’daki altı minareli Sultanahmet Camii’nin mimarı kimdir?",
+    "options": ["Mimar Sinan", "Sedefkâr Mehmed Ağa", "Mimar Hayreddin", "Mimar Kemalettin"],
+    "correctIndex": 1,
+    "explanation": "Mimar Sinan’ın öğrencisi Sedefkâr Mehmed Ağa, I. Ahmed’in emriyle 1609–1616 yıllarında Sultanahmet Camii’ni inşa etmiştir."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Divan-ı Hümayun’da padişahın tuğrasını çeken ve örfî hukukla tapu-tahrir işlerinden sorumlu üye kimdir?",
+    "options": ["Defterdar", "Kazasker", "Nişancı", "Reisülküttab"],
+    "correctIndex": 2,
+    "explanation": "Nişancı, fermanlara padişahın tuğrasını çeker ve fethedilen toprakların tahrir defterlerini tutardı."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Divan-ı Hümayun’da eğitim, yargı ve kadı/müderris atamalarından sorumlu İlmiye sınıfı üyesi kimdir?",
+    "options": ["Veziriazam", "Nişancı", "Defterdar", "Kazasker"],
+    "correctIndex": 3,
+    "explanation": "Rumeli ve Anadolu Kazaskerleri, büyük davalara bakar ve kadı ile müderris atamalarını yapardı."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Lale Devri’nin ünlü minyatür ustası (nakkaş) kimdir?",
+    "options": ["Levni", "Matrakçı Nasuh", "Şeyh Hamdullah", "Nakkaş Sinan Bey"],
+    "correctIndex": 0,
+    "explanation": "Levni, 18. yüzyıl Lale Devri’nin en büyük minyatür sanatçısı olup Surname-i Vehbi’yi resimlemiştir."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "IV. Murad döneminde Galata Kulesi’nden kanat takarak Üsküdar’a uçtuğu rivayet edilen Osmanlı bilgini kimdir?",
+    "options": ["Lagâri Hasan Çelebi", "Hezârfen Ahmed Çelebi", "Takiyüddin Efendi", "Pîrî Reis"],
+    "correctIndex": 1,
+    "explanation": "Evliya Çelebi’nin Seyahatname’sinde Hezârfen Ahmed Çelebi’nin Galata’dan Üsküdar’a uçuşu, Lagâri’nin ise barutlu roket denemesi anlatılır."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Osmanlı’da 17. yüzyılda “Hattatların Kıblesi” olarak anılan büyük hat sanatı üstadı kimdir?",
+    "options": ["Ahmed Karahisari", "Hafız Osman", "Şeyh Hamdullah", "Mustafa Rakım"],
+    "correctIndex": 2,
+    "explanation": "II. Bayezid döneminde yetişen Şeyh Hamdullah, Osmanlı hat ekolünün kurucusu ve “Kıbletü’l-Küttâb” (Hattatların Kıblesi) sayılır."
+  },
+  {
+    "topic": "kultur",
+    "prompt": "Osmanlı’da cami merkezli olup çevresinde medrese, hamam, imarethane, kütüphane ve darüşşifa barındıran yapı topluluğuna ne ad verilir?",
+    "options": ["Bedesten", "Arasta", "Kervansaray", "Külliye"],
+    "correctIndex": 3,
+    "explanation": "Külliye, Osmanlı şehirleşmesinde dinî, sosyal, kültürel ve sağlık hizmetlerini tek merkezde toplayan yapı bütünüdür."
+  }
+]
