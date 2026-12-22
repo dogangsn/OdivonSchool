@@ -20,7 +20,7 @@ export const environment = {
    * Cloud Functions (Blaze + GEMINI_API_KEY secret) deploy edilince true yapın.
    * false iken Odi düğmeleri gizlenir, sayfalar "yakında" der.
    */
-  aiEnabled: false,
+  aiEnabled: true,
   /**
    * Akıllı Kütüphane: optional URL of the kitapPdf function
    * (functions/src/bookProxy.ts), used when MEB's server does not let the
