@@ -197,7 +197,7 @@
 .preview-overlay {
   position: fixed;
   inset: 0;
-  z-index: 300;
+  z-index: 1000;
   background: var(--bg-main);
   overflow-y: auto;
 

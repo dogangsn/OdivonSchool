@@ -1,30 +1,81 @@
 <div class="tool-page container wide animate-fade-in">
   <div class="tool-topbar">
-    <a routerLink="/araclar" class="tool-back">← Araçlar</a>
-    <h1>🎡 Şans Çarkı</h1>
-    <button type="button" class="btn sm outline" (click)="fullscreen()">⛶ Tam ekran</button>
+    <a routerLink="/araclar" class="tool-back-pill">← Araçlar</a>
+    <div class="tool-title-group">
+      <span class="tool-title-badge" aria-hidden="true">🎡</span>
+      <h1>Şans Çarkı</h1>
+      @if (names().length > 0) {
+        <span class="tool-status-pill">
+          {{ pool().length }} / {{ names().length }} kişi
+        </span>
+      }
+    </div>
+    <button type="button" class="btn sm outline tool-fs-btn" (click)="fullscreen()">
+      ⛶ Tam ekran
+    </button>
   </div>
 
   <div class="tool-layout">
     <div class="tool-stage wheel-stage" #stage>
       @if (pool().length === 0) {
-        <div class="tool-empty">
+        <div class="wheel-empty">
           @if (names().length === 0) {
-            <p>Çarkı çevirmek için sınıf listesini ekle.</p>
+            <div class="wheel-ghost" aria-hidden="true">
+              <svg viewBox="0 0 200 200">
+                <circle cx="100" cy="100" r="92" fill="#f8fafc" stroke="#e2e8f0" stroke-width="6" />
+                <path d="M100,100 L100,14 A86,86 0 0,1 174.48,57 Z" fill="#e0e7ff" />
+                <path d="M100,100 L174.48,57 A86,86 0 0,1 174.48,143 Z" fill="#fce7f3" />
+                <path d="M100,100 L174.48,143 A86,86 0 0,1 100,186 Z" fill="#fef3c7" />
+                <path d="M100,100 L100,186 A86,86 0 0,1 25.52,143 Z" fill="#d1fae5" />
+                <path d="M100,100 L25.52,143 A86,86 0 0,1 25.52,57 Z" fill="#e0f2fe" />
+                <path d="M100,100 L25.52,57 A86,86 0 0,1 100,14 Z" fill="#f3e8ff" />
+                <circle cx="100" cy="100" r="22" fill="#ffffff" stroke="#e2e8f0" stroke-width="3" />
+                <text x="100" y="106" text-anchor="middle" font-size="18">🎡</text>
+              </svg>
+            </div>
+            <h2>Şans Çarkı Hazır!</h2>
+            <p>Sağdaki panelden kişi ekleyerek hemen başlayın ya da tek tıkla örnek listeyi deneyin.</p>
+            <button type="button" class="btn primary" (click)="loadSample()">
+              ✨ Örnek liste ile dene
+            </button>
           } @else {
-            <p>Herkes seçildi! 🎉</p>
-            <button type="button" class="btn primary" (click)="resetRound()">Yeni tur başlat</button>
+            <div class="wheel-done-icon" aria-hidden="true">🎉</div>
+            <h2>Herkes Seçildi!</h2>
+            <p>Bu turdaki {{ names().length }} kişinin tamamı seçildi.</p>
+            <button type="button" class="btn primary lg" (click)="resetRound()">
+              ↺ Yeni tur başlat
+            </button>
           }
         </div>
       } @else {
         <div class="wheel-wrap">
-          <div class="wheel-pointer">▼</div>
+          <svg class="wheel-pointer-svg" viewBox="0 0 40 44" aria-hidden="true">
+            <path
+              d="M20 42 L4 10 C2 6 5 2 10 2 L30 2 C35 2 38 6 36 10 Z"
+              fill="#0f172a"
+              stroke="#ffffff"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <circle cx="20" cy="12" r="4" fill="#fbbf24" />
+          </svg>
+
           <svg
             class="wheel"
             viewBox="0 0 400 400"
             [style.transform]="'rotate(' + rotation() + 'deg)'"
             [class.spinning]="spinning()"
           >
+            <circle cx="200" cy="200" r="198" fill="#0f172a" />
+            <circle cx="200" cy="200" r="188" fill="#1e293b" />
+            @for (d of rimDots; track $index) {
+              <circle
+                [attr.cx]="d.x"
+                [attr.cy]="d.y"
+                r="2.6"
+                [attr.fill]="$index % 2 === 0 ? '#fde68a' : '#94a3b8'"
+              />
+            }
             @for (s of segments(); track s.name) {
               <path [attr.d]="s.path" [attr.fill]="s.color" stroke="#fff" stroke-width="2" />
               <text
@@ -38,32 +89,71 @@
                 dominant-baseline="middle"
               >{{ s.name.length > 12 ? s.name.slice(0, 11) + '…' : s.name }}</text>
             }
-            <circle cx="200" cy="200" r="26" fill="#fff" stroke="#e2e8f0" stroke-width="3" />
           </svg>
+
+          <button
+            type="button"
+            class="wheel-hub-btn"
+            [disabled]="spinning()"
+            (click)="spin()"
+            aria-label="Çarkı çevir"
+          >
+            {{ spinning() ? '•••' : 'ÇEVİR' }}
+          </button>
         </div>
+
         <button type="button" class="btn primary lg spin-btn" [disabled]="spinning()" (click)="spin()">
-          {{ spinning() ? 'Dönüyor…' : 'Çevir!' }}
+          {{ spinning() ? 'Çark dönüyor…' : '🎡 Çarkı Çevir!' }}
         </button>
       }
 
       @if (winner(); as w) {
-        <div class="wheel-winner animate-fade-in">
-          <span>Seçilen</span>
+        <div class="wheel-winner animate-fade-in" role="status" aria-live="polite">
+          <button type="button" class="wheel-winner-close" (click)="dismissWinner()" aria-label="Kapat">×</button>
+          <span class="wheel-winner-label">🎉 Seçilen Kişi</span>
           <strong>{{ w }}</strong>
+          <div class="wheel-winner-actions">
+            @if (pool().length > 0) {
+              <button type="button" class="wheel-winner-btn primary" (click)="spin()">Tekrar çevir</button>
+            }
+            <button type="button" class="wheel-winner-btn" (click)="dismissWinner()">Tamam</button>
+          </div>
         </div>
       }
     </div>
 
     <aside class="tool-side">
       <app-class-list-editor [(names)]="names" />
-      <div class="card tool-box">
-        <label class="tool-check">
-          <input type="checkbox" [checked]="removePicked()" (change)="removePicked.set($any($event.target).checked)" />
-          Seçileni çarktan çıkar
+
+      <div class="card tool-box wheel-settings">
+        <label class="tool-switch">
+          <div class="tool-switch-text">
+            <strong>Seçileni çarktan çıkar</strong>
+            <small>Aynı kişi tur bitene kadar tekrar gelmez</small>
+          </div>
+          <input
+            type="checkbox"
+            [checked]="removePicked()"
+            (change)="removePicked.set($any($event.target).checked)"
+          />
+          <span class="tool-switch-track" aria-hidden="true"></span>
         </label>
+
         @if (picked().length) {
-          <p class="tool-muted">Bu turda seçilenler: {{ picked().join(', ') }}</p>
-          <button type="button" class="btn sm outline" (click)="resetRound()">Turu sıfırla</button>
+          <div class="wheel-history">
+            <div class="wheel-history-head">
+              <strong>Bu turda seçilenler ({{ picked().length }})</strong>
+              <button type="button" class="cl-quick-btn" (click)="resetRound()">↺ Sıfırla</button>
+            </div>
+            <ol class="wheel-history-list">
+              @for (p of picked(); track $index; let i = $index) {
+                <li>
+                  <span class="wheel-history-num">{{ i + 1 }}</span>
+                  <span>{{ p }}</span>
+                </li>
+              }
+            </ol>
+          </div>
         }
       </div>
     </aside>

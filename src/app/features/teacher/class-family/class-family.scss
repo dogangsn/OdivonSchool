@@ -24,8 +24,8 @@
 .chip .x { border: 0; background: transparent; cursor: pointer; color: inherit; opacity: 0.6; padding: 0 2px; }
 .chat-btn { align-self: flex-start; position: relative; }
 .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #ef4444; margin-left: 4px; }
-.chat-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.35); z-index: 90; }
-.chat { position: fixed; right: 16px; bottom: 16px; top: 80px; width: min(420px, calc(100vw - 32px)); z-index: 91; display: flex; flex-direction: column; padding: 14px; gap: 10px; }
+.chat-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.35); z-index: 1000; }
+.chat { position: fixed; right: 16px; bottom: 16px; top: 80px; width: min(420px, calc(100vw - 32px)); z-index: 1001; display: flex; flex-direction: column; padding: 14px; gap: 10px; }
 .chat header { display: flex; justify-content: space-between; gap: 8px; }
 .chat h3 { margin: 0; }
 .msgs { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }

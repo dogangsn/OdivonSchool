@@ -43,8 +43,8 @@ td.cell-in.saved input { border-color: #22c55e; box-shadow: 0 0 0 2px rgba(34, 1
 }
 .cell-rb button { width: 100%; min-width: 48px; padding: 4px; border: 1px dashed var(--border); border-radius: 6px; background: transparent; color: inherit; font: inherit; font-weight: 700; cursor: pointer; }
 .cell-rb button:hover { border-color: var(--primary); }
-.rb-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.35); z-index: 90; }
-.rb-drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(560px, 100vw); z-index: 91; border-radius: 0; padding: 14px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; }
+.rb-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, 0.35); z-index: 1000; }
+.rb-drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(560px, 100vw); z-index: 1001; border-radius: 0; padding: 14px; display: flex; flex-direction: column; gap: 12px; overflow-y: auto; }
 .rb-head { display: flex; align-items: center; gap: 8px; }
 .rb-head small { display: block; }
 .spacer { flex: 1; }

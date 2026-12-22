@@ -1,11 +1,12 @@
 import { Component, ElementRef, computed, signal, viewChild } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { ClassListEditor } from '../class-list-editor/class-list-editor';
-import { loadClassList } from '../../../tools/class-list';
+import { loadClassList, saveClassList } from '../../../tools/class-list';
 import { toggleFullscreen } from '../tool-fullscreen';
 import { sfx } from '../../../games/sound';
 
 const COLORS = ['#6366f1', '#ec4899', '#f59e0b', '#10b981', '#0ea5e9', '#a855f7', '#ef4444', '#14b8a6'];
+const SAMPLE_NAMES = ['Ada', 'Ali', 'Asya', 'Berk', 'Defne', 'Efe', 'Elif', 'Emir', 'Mira', 'Kerem', 'Zeynep', 'Yusuf'];
 const SPIN_MS = 4200;
 
 interface Segment {
@@ -17,6 +18,19 @@ interface Segment {
   labelAngle: number;
 }
 
+interface RimDot {
+  x: number;
+  y: number;
+}
+
+const RIM_DOTS: RimDot[] = Array.from({ length: 16 }, (_, i) => {
+  const angle = (i * 2 * Math.PI) / 16;
+  return {
+    x: +(200 + 194 * Math.cos(angle)).toFixed(2),
+    y: +(200 + 194 * Math.sin(angle)).toFixed(2),
+  };
+});
+
 @Component({
   selector: 'app-lucky-wheel',
   imports: [RouterLink, ClassListEditor],
@@ -24,6 +38,7 @@ interface Segment {
 })
 export class LuckyWheel {
   stage = viewChild<ElementRef<HTMLElement>>('stage');
+  readonly rimDots = RIM_DOTS;
 
   names = signal<string[]>(loadClassList());
   /** Names already picked this round (hidden from the wheel when removePicked is on). */
@@ -42,7 +57,7 @@ export class LuckyWheel {
     const list = this.pool();
     const n = list.length;
     if (n === 0) return [];
-    const r = 190;
+    const r = 184;
     const step = (2 * Math.PI) / n;
     return list.map((name, i) => {
       const a0 = i * step - Math.PI / 2;
@@ -54,7 +69,7 @@ export class LuckyWheel {
       const large = step > Math.PI ? 1 : 0;
       const path =
         n === 1
-          ? `M200,10 A190,190 0 1,1 199.99,10 Z`
+          ? `M200,16 A184,184 0 1,1 199.99,16 Z`
           : `M200,200 L${x0.toFixed(2)},${y0.toFixed(2)} A${r},${r} 0 ${large},1 ${x1.toFixed(2)},${y1.toFixed(2)} Z`;
       const mid = a0 + step / 2;
       return {
@@ -91,6 +106,16 @@ export class LuckyWheel {
       this.picked.update((p) => [...p, list[index]]);
       sfx.finish();
     }, SPIN_MS);
+  }
+
+  dismissWinner() {
+    this.winner.set(null);
+  }
+
+  loadSample() {
+    this.names.set([...SAMPLE_NAMES]);
+    saveClassList(SAMPLE_NAMES);
+    this.resetRound();
   }
 
   resetRound() {
