@@ -33,6 +33,20 @@ interface EraGroup {
   sultans: OttomanSultan[];
 }
 
+interface ComparePreset {
+  label: string;
+  left: string;
+  right: string;
+}
+
+const COMPARE_PRESETS: readonly ComparePreset[] = [
+  { label: 'Fatih vs Kanuni', left: 'fatih-sultan-mehmed', right: 'kanuni-sultan-suleyman' },
+  { label: 'Osman Gazi vs Orhan Gazi', left: 'osman-gazi', right: 'orhan-gazi' },
+  { label: 'Yavuz vs IV. Murad', left: 'yavuz-sultan-selim', right: 'dorduncu-murad' },
+  { label: 'II. Mahmud vs II. Abdülhamid', left: 'ikinci-mahmud', right: 'ikinci-abdulhamid' },
+  { label: 'III. Selim vs Abdülmecid', left: 'ucuncu-selim', right: 'abdulmecid' },
+];
+
 @Component({
   selector: 'app-ottoman-history',
   imports: [FormsModule],
@@ -52,6 +66,7 @@ export class OttomanHistoryPage {
   readonly cultureCategories = CULTURE_CATEGORIES;
   readonly quizTopics = QUIZ_TOPICS;
   readonly quizLengths = QUIZ_LENGTHS;
+  readonly comparePresets = COMPARE_PRESETS;
   readonly maxReignYears = 46;
 
   readonly mode = signal<HistoryMode>('timeline');
@@ -59,11 +74,9 @@ export class OttomanHistoryPage {
   readonly search = signal('');
   readonly selectedSultan = signal<OttomanSultan | null>(null);
 
-  // Milestones & Culture filters
   readonly activeMilestoneCat = signal<MilestoneCategory | 'all'>('all');
   readonly activeCultureCat = signal<CultureCategory | 'all'>('all');
 
-  // Sultan comparison state (defaults: Fatih vs Kanuni)
   readonly compareLeftSlug = signal('fatih-sultan-mehmed');
   readonly compareRightSlug = signal('kanuni-sultan-suleyman');
 
@@ -88,9 +101,7 @@ export class OttomanHistoryPage {
     const groups: EraGroup[] = [];
     for (const era of this.eras) {
       const items = list.filter((s) => s.eraId === era.id);
-      if (items.length > 0) {
-        groups.push({ era, sultans: items });
-      }
+      if (items.length > 0) groups.push({ era, sultans: items });
     }
     return groups;
   });
@@ -121,6 +132,38 @@ export class OttomanHistoryPage {
   readonly compareRight = computed<OttomanSultan>(
     () => getSultanBySlug(this.compareRightSlug()) ?? this.allSultans[9],
   );
+
+  readonly compareInsights = computed(() => {
+    const a = this.compareLeft();
+    const b = this.compareRight();
+    const reignDiff = Math.abs(a.reignYears - b.reignYears);
+    const longer =
+      a.reignYears === b.reignYears
+        ? 'Eşit saltanat süresi'
+        : a.reignYears > b.reignYears
+          ? `${a.name} (+${reignDiff} yıl daha uzun)`
+          : `${b.name} (+${reignDiff} yıl daha uzun)`;
+
+    const orderDiff = Math.abs(a.order - b.order);
+    const yearGap = Math.abs(a.reignStart - b.reignStart);
+    const sameEra = a.eraId === b.eraId;
+
+    return {
+      longer,
+      sameEra,
+      eraNote: sameEra
+        ? `İkisi de ${getEraById(a.eraId).name} padişahıdır`
+        : `${getEraById(a.eraId).shortName} ↔ ${getEraById(b.eraId).shortName} dönemleri`,
+      gapNote:
+        orderDiff === 0
+          ? 'Aynı padişah seçili'
+          : `Aralarında ${orderDiff} sıra ve ${yearGap} yıl var`,
+      leftAccessionAge: this.accessionAge(a),
+      rightAccessionAge: this.accessionAge(b),
+      leftLifespan: this.lifespan(a),
+      rightLifespan: this.lifespan(b),
+    };
+  });
 
   readonly activeEraInfo = computed<OttomanEra | null>(() => {
     const id = this.activeEra();
@@ -158,13 +201,26 @@ export class OttomanHistoryPage {
   constructor() {
     this.route.paramMap.pipe(takeUntilDestroyed(this.destroyRef)).subscribe((params) => {
       const slug = params.get('slug');
-      if (slug) {
-        const found = getSultanBySlug(slug);
-        this.selectedSultan.set(found);
-      } else {
-        this.selectedSultan.set(null);
-      }
+      this.selectedSultan.set(slug ? getSultanBySlug(slug) : null);
     });
+  }
+
+  portraitUrl(slug: string): string {
+    return `osmanli/${slug}.jpg`;
+  }
+
+  accessionAge(s: OttomanSultan): string {
+    const birth = Number.parseInt(s.birthYear, 10);
+    if (Number.isNaN(birth)) return '—';
+    const firstYear = Number.parseInt(s.reignLabel.slice(0, 4), 10) || s.reignStart;
+    return `${Math.max(1, firstYear - birth)} yaş`;
+  }
+
+  lifespan(s: OttomanSultan): string {
+    const birth = Number.parseInt(s.birthYear, 10);
+    const death = Number.parseInt(s.deathYear, 10);
+    if (Number.isNaN(birth) || Number.isNaN(death)) return '—';
+    return `${death - birth} yıl`;
   }
 
   eraCount(id: OttomanEraId): number {
@@ -230,6 +286,11 @@ export class OttomanHistoryPage {
     if (next) this.openSultan(next);
   }
 
+  applyComparePreset(preset: ComparePreset): void {
+    this.compareLeftSlug.set(preset.left);
+    this.compareRightSlug.set(preset.right);
+  }
+
   swapComparedSultans(): void {
     const left = this.compareLeftSlug();
     this.compareLeftSlug.set(this.compareRightSlug());
@@ -239,18 +300,18 @@ export class OttomanHistoryPage {
   switchMode(next: HistoryMode): void {
     this.mode.set(next);
     if (next === 'quiz' && this.quizQuestions().length === 0) {
-      this.startQuiz();
+      void this.startQuiz();
     }
   }
 
   selectQuizTopic(topic: QuizTopicId): void {
     this.quizTopic.set(topic);
-    this.startQuiz();
+    void this.startQuiz();
   }
 
   selectQuizLength(len: number): void {
     this.quizLength.set(len);
-    this.startQuiz();
+    void this.startQuiz();
   }
 
   async startQuiz(forceRefresh = false): Promise<void> {

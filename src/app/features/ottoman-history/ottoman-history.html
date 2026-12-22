@@ -1,137 +1,75 @@
-<div class="ottoman-page">
-  <!-- Modern Imperial Hero Header -->
-  <header class="imperial-hero">
-    <div class="hero-ornament" aria-hidden="true"></div>
-    <div class="container wide hero-inner">
-      <div class="hero-top">
-        <div class="hero-copy">
-          <div class="imperial-badge">
-            <span class="badge-crescent" aria-hidden="true">☪</span>
-            <span>DEVLET-İ ALİYYE-İ OSMÂNİYYE · 1299 – 1922</span>
-          </div>
-          <h1>Osmanlı Tarihi ve Padişahları</h1>
-          <p class="hero-subtitle">
-            Kuruluş’tan Dağılma’ya 623 yıllık imparatorluk serüveni: beş tarihî dönem, otuz altı padişahın hayatı,
-            savaşlar, antlaşmalar, kültür-sanat mirası, karşılaştırma aracı ve bilgi yarışması.
-          </p>
-        </div>
-
-        <div class="imperial-stats" aria-label="Osmanlı Tarihi Özeti">
-          <div class="stat-medallion">
-            <strong>623</strong>
-            <span>Yıl</span>
-          </div>
-          <div class="stat-medallion">
-            <strong>5</strong>
-            <span>Dönem</span>
-          </div>
-          <div class="stat-medallion">
-            <strong>36</strong>
-            <span>Padişah</span>
-          </div>
-          <div class="stat-medallion">
-            <strong>3</strong>
-            <span>Kıta</span>
-          </div>
-        </div>
+<div class="container wide ottoman-page">
+  <!-- Contained Rounded Hero Card (aligned with OdivonSchool 3B & Defter Notları screens) -->
+  <header class="ot-hero">
+    <div class="hero-top">
+      <div class="hero-copy">
+        <span class="hero-badge">👑 Osmanlı Tarihi Atlası · 1299 – 1922</span>
+        <h1>Osmanlı Tarihi ve Padişahları</h1>
+        <p class="hero-subtitle">
+          Kuruluş’tan Dağılma’ya 623 yıllık imparatorluk serüveni: 5 tarihî dönem, 36 padişahın portreli hayatı,
+          savaşlar, antlaşmalar, kültür-teşkilat, detaylı karşılaştırma ve bilgi yarışması.
+        </p>
       </div>
 
-      <div class="hero-controls">
-        <div class="mode-tabs" role="tablist" aria-label="Osmanlı Tarihi bölümleri">
-          <button
-            type="button"
-            role="tab"
-            class="mode-tab"
-            [class.active]="mode() === 'timeline'"
-            [attr.aria-selected]="mode() === 'timeline'"
-            (click)="switchMode('timeline')"
-          >
-            <span aria-hidden="true">👑</span>
-            <span>Padişahlar</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            class="mode-tab"
-            [class.active]="mode() === 'milestones'"
-            [attr.aria-selected]="mode() === 'milestones'"
-            (click)="switchMode('milestones')"
-          >
-            <span aria-hidden="true">⚔️</span>
-            <span>Savaşlar &amp; Antlaşmalar</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            class="mode-tab"
-            [class.active]="mode() === 'culture'"
-            [attr.aria-selected]="mode() === 'culture'"
-            (click)="switchMode('culture')"
-          >
-            <span aria-hidden="true">🕌</span>
-            <span>Kültür &amp; Teşkilat</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            class="mode-tab"
-            [class.active]="mode() === 'compare'"
-            [attr.aria-selected]="mode() === 'compare'"
-            (click)="switchMode('compare')"
-          >
-            <span aria-hidden="true">⚖️</span>
-            <span>Karşılaştır</span>
-          </button>
-          <button
-            type="button"
-            role="tab"
-            class="mode-tab"
-            [class.active]="mode() === 'quiz'"
-            [attr.aria-selected]="mode() === 'quiz'"
-            (click)="switchMode('quiz')"
-          >
-            <span aria-hidden="true">🏛️</span>
-            <span>Bilgi Yarışması</span>
-          </button>
-        </div>
-
-        @if (mode() === 'timeline' || mode() === 'milestones') {
-          <div class="search-wrap">
-            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="8" />
-              <path d="m21 21-4.3-4.3" />
-            </svg>
-            <input
-              type="search"
-              class="search-input"
-              [placeholder]="mode() === 'timeline'
-                ? 'Padişah, olay, antlaşma veya mahlas ara (ör. Fatih, Mohaç, Muhibbî)...'
-                : 'Savaş, antlaşma veya ferman ara (ör. Preveze, Karlofça, Tanzimat)...'"
-              [ngModel]="search()"
-              (ngModelChange)="search.set($event)"
-              aria-label="Osmanlı tarihinde ara"
-            />
-            @if (search()) {
-              <button type="button" class="search-clear" (click)="clearSearch()" aria-label="Aramayı temizle">✕</button>
-            }
-          </div>
-        }
+      <div class="hero-stats" aria-label="Osmanlı Tarihi Özeti">
+        <div class="stat-box"><strong>623</strong><span>Yıl</span></div>
+        <div class="stat-box"><strong>5</strong><span>Dönem</span></div>
+        <div class="stat-box"><strong>36</strong><span>Padişah</span></div>
+        <div class="stat-box"><strong>3</strong><span>Kıta</span></div>
       </div>
     </div>
   </header>
 
-  <main class="container wide ottoman-main">
+  <!-- OdivonSchool-style White Toolbar Card -->
+  <section class="ot-toolbar" aria-label="Bölüm ve arama çubuğu">
+    <div class="mode-tabs" role="tablist" aria-label="Osmanlı Tarihi bölümleri">
+      <button type="button" role="tab" class="mode-tab" [class.active]="mode() === 'timeline'" [attr.aria-selected]="mode() === 'timeline'" (click)="switchMode('timeline')">
+        👑 Padişahlar
+      </button>
+      <button type="button" role="tab" class="mode-tab" [class.active]="mode() === 'milestones'" [attr.aria-selected]="mode() === 'milestones'" (click)="switchMode('milestones')">
+        ⚔️ Savaşlar &amp; Antlaşmalar
+      </button>
+      <button type="button" role="tab" class="mode-tab" [class.active]="mode() === 'culture'" [attr.aria-selected]="mode() === 'culture'" (click)="switchMode('culture')">
+        🕌 Kültür &amp; Teşkilat
+      </button>
+      <button type="button" role="tab" class="mode-tab" [class.active]="mode() === 'compare'" [attr.aria-selected]="mode() === 'compare'" (click)="switchMode('compare')">
+        ⚖️ Karşılaştır
+      </button>
+      <button type="button" role="tab" class="mode-tab" [class.active]="mode() === 'quiz'" [attr.aria-selected]="mode() === 'quiz'" (click)="switchMode('quiz')">
+        🏛️ Bilgi Yarışması
+      </button>
+    </div>
+
+    @if (mode() === 'timeline' || mode() === 'milestones') {
+      <div class="search-wrap">
+        <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <path d="m21 21-4.3-4.3" />
+        </svg>
+        <input
+          type="search"
+          class="search-input"
+          [placeholder]="mode() === 'timeline'
+            ? 'Padişah, olay, antlaşma veya mahlas ara (ör. Fatih, Mohaç, Muhibbî)...'
+            : 'Savaş, antlaşma veya ferman ara (ör. Preveze, Karlofça, Tanzimat)...'"
+          [ngModel]="search()"
+          (ngModelChange)="search.set($event)"
+          aria-label="Osmanlı tarihinde ara"
+        />
+        @if (search()) {
+          <button type="button" class="search-clear" (click)="clearSearch()" aria-label="Aramayı temizle">✕</button>
+        }
+      </div>
+    }
+  </section>
+
+  <main class="ot-main">
     @switch (mode()) {
       <!-- ==================== TAB 1: DÖNEMLER & PADİŞAHLAR ==================== -->
       @case ('timeline') {
         <section class="era-ribbon-section" aria-label="Osmanlı Dönemleri">
           <div class="era-ribbon">
-            <button
-              type="button"
-              class="era-pill all-pill"
-              [class.active]="activeEra() === 'all'"
-              (click)="selectEra('all')"
-            >
+            <button type="button" class="era-pill all-pill" [class.active]="activeEra() === 'all'" (click)="selectEra('all')">
               <span class="era-pill-title">Tüm Dönemler</span>
               <span class="era-pill-years">1299 – 1922</span>
               <span class="era-pill-count">36 Padişah</span>
@@ -155,12 +93,10 @@
           </div>
 
           @if (activeEraInfo(); as era) {
-            <article class="era-overview" [style.--era-accent]="era.accent" [style.--era-soft]="era.accentSoft">
+            <article class="era-overview" [style.--era-accent]="era.accent">
               <div class="era-overview-head">
                 <div>
-                  <span class="era-tag" [style.background]="era.badgeBg" [style.color]="era.accent">
-                    {{ era.years }}
-                  </span>
+                  <span class="era-chip" [style.background]="era.badgeBg" [style.color]="era.accent">{{ era.years }}</span>
                   <h2>{{ era.name }}</h2>
                 </div>
                 <div class="era-capital">
@@ -181,12 +117,10 @@
         @if (groupedSultans().length > 0) {
           <div class="era-sections">
             @for (group of groupedSultans(); track group.era.id) {
-              <section class="era-group" [style.--era-accent]="group.era.accent" [style.--era-soft]="group.era.accentSoft">
+              <section class="era-group" [style.--era-accent]="group.era.accent">
                 <div class="era-divider">
                   <div class="era-divider-left">
-                    <span class="era-chip" [style.background]="group.era.badgeBg" [style.color]="group.era.accent">
-                      {{ group.era.years }}
-                    </span>
+                    <span class="era-chip" [style.background]="group.era.badgeBg" [style.color]="group.era.accent">{{ group.era.years }}</span>
                     <h2>{{ group.era.name }}</h2>
                   </div>
                   <div class="era-divider-line" aria-hidden="true"></div>
@@ -207,8 +141,16 @@
                       <div class="card-accent-bar" [style.background]="group.era.accent"></div>
 
                       <div class="card-head">
-                        <div class="order-medallion" [style.borderColor]="group.era.accent" [style.color]="group.era.accent">
-                          <span>{{ sultan.order }}</span>
+                        <div class="portrait-wrap" [style.borderColor]="group.era.accent">
+                          <img
+                            [src]="portraitUrl(sultan.slug)"
+                            [alt]="sultan.name + ' portresi'"
+                            class="portrait-img"
+                            width="60"
+                            height="60"
+                            loading="lazy"
+                          />
+                          <span class="order-tag" [style.background]="group.era.accent">{{ sultan.order }}</span>
                         </div>
                         <div class="card-titles">
                           <h3>{{ sultan.name }}</h3>
@@ -219,16 +161,10 @@
                       <div class="reign-box">
                         <div class="reign-row">
                           <span class="reign-dates">{{ sultan.reignLabel }}</span>
-                          <span class="reign-duration">
-                            {{ sultan.reignYears > 0 ? sultan.reignYears + ' yıl' : '93 gün' }}
-                          </span>
+                          <span class="reign-duration">{{ sultan.reignYears > 0 ? sultan.reignYears + ' yıl' : '93 gün' }}</span>
                         </div>
                         <div class="reign-bar" aria-hidden="true">
-                          <div
-                            class="reign-bar-fill"
-                            [style.width.%]="reignPercent(sultan)"
-                            [style.background]="group.era.accent"
-                          ></div>
+                          <div class="reign-bar-fill" [style.width.%]="reignPercent(sultan)" [style.background]="group.era.accent"></div>
                         </div>
                       </div>
 
@@ -256,9 +192,7 @@
             <div class="empty-icon" aria-hidden="true">📜</div>
             <h3>Aramanızla eşleşen padişah bulunamadı</h3>
             <p>“{{ search() }}” için sonuç yok. Farklı bir padişah adı, savaş veya antlaşma deneyebilirsiniz.</p>
-            <button type="button" class="btn-imperial" (click)="clearSearch(); selectEra('all')">
-              Tüm Padişahları Göster
-            </button>
+            <button type="button" class="btn primary" (click)="clearSearch(); selectEra('all')">Tüm Padişahları Göster</button>
           </div>
         }
       }
@@ -273,12 +207,7 @@
             </div>
             <div class="filter-pills">
               @for (cat of milestoneCategories; track cat.id) {
-                <button
-                  type="button"
-                  class="filter-pill"
-                  [class.active]="activeMilestoneCat() === cat.id"
-                  (click)="activeMilestoneCat.set(cat.id)"
-                >
+                <button type="button" class="filter-pill" [class.active]="activeMilestoneCat() === cat.id" (click)="activeMilestoneCat.set(cat.id)">
                   {{ cat.label }}
                 </button>
               }
@@ -294,14 +223,10 @@
                 </div>
                 <h3>{{ item.title }}</h3>
                 <p class="milestone-summary">{{ item.summary }}</p>
-                <div class="milestone-significance">
-                  <strong>Tarihî Önemi:</strong> {{ item.significance }}
-                </div>
+                <div class="milestone-significance"><strong>Tarihî Önemi:</strong> {{ item.significance }}</div>
                 <div class="milestone-foot">
                   <span class="milestone-era">{{ eraById(item.eraId).shortName }} Dönemi</span>
-                  <button type="button" class="sultan-link-btn" (click)="openSultanBySlug(item.sultanSlug)">
-                    👑 {{ item.sultanName }} →
-                  </button>
+                  <button type="button" class="sultan-link-btn" (click)="openSultanBySlug(item.sultanSlug)">👑 {{ item.sultanName }} →</button>
                 </div>
               </article>
             }
@@ -319,12 +244,7 @@
             </div>
             <div class="filter-pills">
               @for (cat of cultureCategories; track cat.id) {
-                <button
-                  type="button"
-                  class="filter-pill"
-                  [class.active]="activeCultureCat() === cat.id"
-                  (click)="activeCultureCat.set(cat.id)"
-                >
+                <button type="button" class="filter-pill" [class.active]="activeCultureCat() === cat.id" (click)="activeCultureCat.set(cat.id)">
                   {{ cat.label }}
                 </button>
               }
@@ -354,16 +274,29 @@
         </section>
       }
 
-      <!-- ==================== TAB 4: PADİŞAH KARŞILAŞTIR ==================== -->
+      <!-- ==================== TAB 4: DETAYLI PADİŞAH KARŞILAŞTIRMA ==================== -->
       @case ('compare') {
         <section class="subtab-section">
           <div class="subtab-head">
             <div>
-              <h2>Padişah Karşılaştırma Aracı</h2>
-              <p>İki Osmanlı padişahını dönem, saltanat süresi, öne çıkan olaylar ve sınav ipuçlarıyla yan yana inceleyin.</p>
+              <h2>Detaylı Padişah Karşılaştırma</h2>
+              <p>İki Osmanlı padişahını portreleri, saltanat süreleri, tahta çıkış yaşları, olayları, eserleri ve sınav ipuçlarıyla yan yana kıyaslayın.</p>
+            </div>
+            <div class="filter-pills" aria-label="Hazır karşılaştırmalar">
+              @for (p of comparePresets; track p.label) {
+                <button
+                  type="button"
+                  class="filter-pill"
+                  [class.active]="compareLeftSlug() === p.left && compareRightSlug() === p.right"
+                  (click)="applyComparePreset(p)"
+                >
+                  {{ p.label }}
+                </button>
+              }
             </div>
           </div>
 
+          <!-- Selectors -->
           <div class="compare-selectors">
             <label class="compare-select-box">
               <span>1. Padişah</span>
@@ -374,9 +307,7 @@
               </select>
             </label>
 
-            <button type="button" class="swap-btn" (click)="swapComparedSultans()" aria-label="Padişahların yerini değiştir">
-              ⇄
-            </button>
+            <button type="button" class="swap-btn" (click)="swapComparedSultans()" aria-label="Padişahların yerini değiştir">⇄</button>
 
             <label class="compare-select-box">
               <span>2. Padişah</span>
@@ -388,43 +319,94 @@
             </label>
           </div>
 
+          <!-- Executive Insights Summary Bar -->
+          <div class="compare-insights">
+            <div class="insight-item">
+              <span>Saltanat Süresi</span>
+              <strong>{{ compareInsights().longer }}</strong>
+            </div>
+            <div class="insight-item">
+              <span>Dönem İlişkisi</span>
+              <strong>{{ compareInsights().eraNote }}</strong>
+            </div>
+            <div class="insight-item">
+              <span>Tarihsel Aralık</span>
+              <strong>{{ compareInsights().gapNote }}</strong>
+            </div>
+          </div>
+
+          <!-- Visual Side-by-Side Reign Bar -->
+          <div class="reign-compare-card">
+            <h3>⏳ Saltanat Süresi Karşılaştırması</h3>
+            <div class="reign-compare-rows">
+              @for (s of [compareLeft(), compareRight()]; track s.slug) {
+                <div class="rc-row">
+                  <span class="rc-name">{{ s.name }}</span>
+                  <div class="reign-bar">
+                    <div class="reign-bar-fill" [style.width.%]="reignPercent(s)" [style.background]="eraOf(s).accent"></div>
+                  </div>
+                  <strong class="rc-val">{{ s.reignYears > 0 ? s.reignYears + ' yıl' : '93 gün' }}</strong>
+                </div>
+              }
+            </div>
+          </div>
+
+          <!-- Detailed Side-by-Side Portrait Cards -->
           <div class="compare-grid">
-            @for (s of [compareLeft(), compareRight()]; track s.slug) {
+            @for (s of [compareLeft(), compareRight()]; track s.slug; let idx = $index) {
               <article class="compare-card" [style.--era-accent]="eraOf(s).accent">
                 <div class="compare-card-head">
-                  <div>
-                    <span class="era-chip" [style.background]="eraOf(s).badgeBg" [style.color]="eraOf(s).accent">
-                      {{ s.order }}. Padişah · {{ eraOf(s).shortName }}
-                    </span>
-                    <h3>{{ s.name }}</h3>
-                    <p class="card-epithet">{{ s.epithet }}</p>
+                  <div class="compare-identity">
+                    <img
+                      [src]="portraitUrl(s.slug)"
+                      [alt]="s.name + ' portresi'"
+                      class="compare-portrait"
+                      width="76"
+                      height="92"
+                    />
+                    <div>
+                      <span class="era-chip" [style.background]="eraOf(s).badgeBg" [style.color]="eraOf(s).accent">
+                        {{ s.order }}. Padişah · {{ eraOf(s).shortName }}
+                      </span>
+                      <h3>{{ s.name }}</h3>
+                      <p class="card-epithet">{{ s.epithet }}</p>
+                    </div>
                   </div>
-                  <button type="button" class="sultan-link-btn" (click)="openSultan(s)">
-                    Tam Biyografi →
-                  </button>
+                  <button type="button" class="sultan-link-btn" (click)="openSultan(s)">Tam Biyografi →</button>
                 </div>
 
                 <div class="compare-metrics">
                   <div><span>Saltanat</span><strong>{{ s.reignLabel }}</strong></div>
-                  <div><span>Süre</span><strong>{{ s.reignYears > 0 ? s.reignYears + ' yıl' : '93 gün' }}</strong></div>
+                  <div><span>Tahta Çıkış Yaşı</span><strong>{{ idx === 0 ? compareInsights().leftAccessionAge : compareInsights().rightAccessionAge }}</strong></div>
                   <div><span>Doğum – Vefat</span><strong>{{ s.birthYear }} – {{ s.deathYear }}</strong></div>
+                  <div><span>Ömür</span><strong>{{ idx === 0 ? compareInsights().leftLifespan : compareInsights().rightLifespan }}</strong></div>
+                  <div><span>Doğum Yeri</span><strong>{{ s.birthPlace }}</strong></div>
                   <div><span>Başkent</span><strong>{{ s.capital }}</strong></div>
-                  <div><span>Mahlas</span><strong>{{ s.mahlas || '—' }}</strong></div>
                   <div><span>Babası</span><strong>{{ s.father }}</strong></div>
+                  <div><span>Annesi</span><strong>{{ s.mother }}</strong></div>
+                  <div><span>Şairlik Mahlası</span><strong>{{ s.mahlas || 'Yok' }}</strong></div>
+                  <div><span>Önemli Olay</span><strong>{{ s.keyEvents.length }} dönüm noktası</strong></div>
                 </div>
 
                 <div class="compare-events">
-                  <h4>Önemli Olaylar</h4>
+                  <h4>⚔️ Döneminin Önemli Olayları</h4>
                   <ul>
                     @for (ev of s.keyEvents; track ev.title) {
-                      <li><strong>{{ ev.year }}:</strong> {{ ev.title }}</li>
+                      <li><strong>{{ ev.year }} — {{ ev.title }}:</strong> {{ ev.detail }}</li>
                     }
                   </ul>
                 </div>
 
-                <div class="compare-tip">
-                  <strong>🎓 Sınav İpucu:</strong> {{ s.examTip }}
+                <div class="compare-legacy">
+                  <h4>🕌 Eserleri ve Kültürel Mirası</h4>
+                  <p>{{ s.legacy }}</p>
                 </div>
+
+                @if (s.quote) {
+                  <blockquote class="compare-quote">“{{ s.quote }}”</blockquote>
+                }
+
+                <div class="compare-tip"><strong>🎓 Sınav İpucu:</strong> {{ s.examTip }}</div>
               </article>
             }
           </div>
@@ -451,12 +433,7 @@
               </div>
               <div class="quiz-length-pills" role="group" aria-label="Soru sayısı">
                 @for (len of quizLengths; track len) {
-                  <button
-                    type="button"
-                    class="len-pill"
-                    [class.active]="quizLength() === len"
-                    (click)="selectQuizLength(len)"
-                  >
+                  <button type="button" class="len-pill" [class.active]="quizLength() === len" (click)="selectQuizLength(len)">
                     {{ len }} Soru
                   </button>
                 }
@@ -465,13 +442,8 @@
 
             <div class="filter-pills" role="group" aria-label="Yarışma konusu">
               @for (topic of quizTopics; track topic.id) {
-                <button
-                  type="button"
-                  class="filter-pill"
-                  [class.active]="quizTopic() === topic.id"
-                  (click)="selectQuizTopic(topic.id)"
-                >
-                  <span aria-hidden="true">{{ topic.icon }}</span> {{ topic.label }}
+                <button type="button" class="filter-pill" [class.active]="quizTopic() === topic.id" (click)="selectQuizTopic(topic.id)">
+                  {{ topic.icon }} {{ topic.label }}
                 </button>
               }
             </div>
@@ -497,10 +469,7 @@
                   </div>
                 </div>
                 <div class="quiz-progress-bar">
-                  <div
-                    class="quiz-progress-fill"
-                    [style.width.%]="((quizIndex() + (quizChosen() !== null ? 1 : 0)) / quizQuestions().length) * 100"
-                  ></div>
+                  <div class="quiz-progress-fill" [style.width.%]="((quizIndex() + (quizChosen() !== null ? 1 : 0)) / quizQuestions().length) * 100"></div>
                 </div>
               </div>
 
@@ -519,9 +488,9 @@
                     <span class="opt-letter">{{ ['A', 'B', 'C', 'D'][i] }}</span>
                     <span class="opt-label">{{ opt }}</span>
                     @if (quizChosen() !== null && i === q.correctIndex) {
-                      <span class="opt-status ok">✔</span>
+                      <span class="opt-status">✔</span>
                     } @else if (quizChosen() === i && i !== q.correctIndex) {
-                      <span class="opt-status bad">✕</span>
+                      <span class="opt-status">✕</span>
                     }
                   </button>
                 }
@@ -530,7 +499,7 @@
               @if (quizChosen() !== null) {
                 <div class="quiz-feedback">
                   <p>{{ q.explanation }}</p>
-                  <button type="button" class="btn-imperial" (click)="nextQuizQuestion()">
+                  <button type="button" class="btn primary" (click)="nextQuizQuestion()">
                     {{ quizIndex() + 1 < quizQuestions().length ? 'Sonraki Soru →' : 'Sonucu Gör' }}
                   </button>
                 </div>
@@ -544,19 +513,13 @@
               <p class="result-note">{{ quizRank().note }}</p>
 
               <div class="result-metrics">
-                <div>
-                  <strong>{{ quizScore() }} / {{ quizQuestions().length }}</strong>
-                  <span>Doğru Cevap</span>
-                </div>
-                <div>
-                  <strong>{{ quizBestStreak() }}</strong>
-                  <span>En İyi Seri</span>
-                </div>
+                <div><strong>{{ quizScore() }} / {{ quizQuestions().length }}</strong><span>Doğru Cevap</span></div>
+                <div><strong>{{ quizBestStreak() }}</strong><span>En İyi Seri</span></div>
               </div>
 
               <div class="result-actions">
-                <button type="button" class="btn-imperial" (click)="startQuiz()">Yeni Yarışma Başlat</button>
-                <button type="button" class="btn-ghost" (click)="switchMode('timeline')">Zaman Çizelgesine Dön</button>
+                <button type="button" class="btn primary" (click)="startQuiz()">Yeni Yarışma Başlat</button>
+                <button type="button" class="btn outline" (click)="switchMode('timeline')">Zaman Çizelgesine Dön</button>
               </div>
             </div>
           }
@@ -565,7 +528,7 @@
     }
   </main>
 
-  <!-- Sultan Biography Detail Modal (URL-synced: /osmanli-tarihi/:slug) -->
+  <!-- Sultan Biography Detail Modal (with Portrait & URL Sync) -->
   @if (selectedSultan(); as sultan) {
     <div class="modal-backdrop" (click)="closeSultan()" role="presentation">
       <div
@@ -577,46 +540,35 @@
         (click)="$event.stopPropagation()"
       >
         <div class="modal-header">
-          <div class="modal-header-main">
-            <div class="modal-order-badge">{{ sultan.order }}. Padişah</div>
-            <span class="modal-era-label">{{ eraOf(sultan).name }} ({{ eraOf(sultan).years }})</span>
-            <h2>{{ sultan.name }}</h2>
-            <p class="modal-epithet">{{ sultan.epithet }}</p>
+          <div class="modal-header-identity">
+            <img
+              [src]="portraitUrl(sultan.slug)"
+              [alt]="sultan.name + ' portresi'"
+              class="modal-portrait"
+              width="86"
+              height="108"
+            />
+            <div>
+              <span class="modal-order-badge">{{ sultan.order }}. Padişah</span>
+              <span class="modal-era-label">{{ eraOf(sultan).name }} ({{ eraOf(sultan).years }})</span>
+              <h2>{{ sultan.name }}</h2>
+              <p class="modal-epithet">{{ sultan.epithet }}</p>
+            </div>
           </div>
           <button type="button" class="modal-close" (click)="closeSultan()" aria-label="Pencereyi kapat">✕</button>
         </div>
 
         <div class="modal-body">
           <div class="facts-grid">
-            <div class="fact-item">
-              <span>Saltanat</span>
-              <strong>{{ sultan.reignLabel }}</strong>
-            </div>
-            <div class="fact-item">
-              <span>Doğum – Vefat</span>
-              <strong>{{ sultan.birthYear }} – {{ sultan.deathYear }}</strong>
-            </div>
-            <div class="fact-item">
-              <span>Doğum Yeri</span>
-              <strong>{{ sultan.birthPlace }}</strong>
-            </div>
-            <div class="fact-item">
-              <span>Başkent</span>
-              <strong>{{ sultan.capital }}</strong>
-            </div>
-            <div class="fact-item">
-              <span>Babası</span>
-              <strong>{{ sultan.father }}</strong>
-            </div>
-            <div class="fact-item">
-              <span>Annesi</span>
-              <strong>{{ sultan.mother }}</strong>
-            </div>
+            <div class="fact-item"><span>Saltanat</span><strong>{{ sultan.reignLabel }}</strong></div>
+            <div class="fact-item"><span>Tahta Çıkış Yaşı</span><strong>{{ accessionAge(sultan) }}</strong></div>
+            <div class="fact-item"><span>Doğum – Vefat</span><strong>{{ sultan.birthYear }} – {{ sultan.deathYear }}</strong></div>
+            <div class="fact-item"><span>Doğum Yeri</span><strong>{{ sultan.birthPlace }}</strong></div>
+            <div class="fact-item"><span>Başkent</span><strong>{{ sultan.capital }}</strong></div>
+            <div class="fact-item"><span>Babası</span><strong>{{ sultan.father }}</strong></div>
+            <div class="fact-item"><span>Annesi</span><strong>{{ sultan.mother }}</strong></div>
             @if (sultan.mahlas) {
-              <div class="fact-item mahlas-fact">
-                <span>Şairlik Mahlası</span>
-                <strong>{{ sultan.mahlas }}</strong>
-              </div>
+              <div class="fact-item mahlas-fact"><span>Şairlik Mahlası</span><strong>{{ sultan.mahlas }}</strong></div>
             }
           </div>
 
@@ -654,10 +606,7 @@
           }
 
           <aside class="exam-tip-box">
-            <div class="exam-tip-head">
-              <span aria-hidden="true">🎓</span>
-              <strong>Sınav İpucu (MEB · YKS · KPSS)</strong>
-            </div>
+            <div class="exam-tip-head"><strong>🎓 Sınav İpucu (MEB · YKS · KPSS)</strong></div>
             <p>{{ sultan.examTip }}</p>
           </aside>
         </div>
