@@ -9,7 +9,10 @@ import type { Player, RoomState } from './logic';
 import { ranking } from './logic';
 import { effectivePlan } from '../../../src/app/models/subscription';
 import {
+  DEFAULT_DUEL_ELO,
   DUEL_BADGES,
+  DUEL_XP,
+  computeEloDelta,
   istanbulDay,
   istanbulWeek,
   type DuelAvatar,
@@ -113,11 +116,21 @@ export function earnedBadges(before: Partial<DuelStats>, after: DuelStats, p: Pl
   return got.filter((b) => !owned.includes(b));
 }
 
-export function nextStats(prev: Partial<DuelStats>, p: Player, o: Outcome, points: number, now: number): DuelStats {
+export function nextStats(
+  prev: Partial<DuelStats>,
+  p: Player,
+  o: Outcome,
+  points: number,
+  now: number,
+  oppAvgElo = DEFAULT_DUEL_ELO,
+): DuelStats {
   const week = istanbulWeek(now);
   const day = istanbulDay(now);
   const sameWeek = prev.week === week;
   const streak = o === 'win' ? (prev.streak ?? 0) + 1 : o === 'draw' ? (prev.streak ?? 0) : 0;
+  const prevElo = typeof prev.elo === 'number' && Number.isFinite(prev.elo) ? prev.elo : DEFAULT_DUEL_ELO;
+  const elo = Math.max(600, prevElo + computeEloDelta(prevElo, oppAvgElo, o));
+  const bestElo = Math.max(prev.bestElo ?? DEFAULT_DUEL_ELO, elo);
   return {
     uid: p.uid,
     name: p.name,
@@ -135,6 +148,8 @@ export function nextStats(prev: Partial<DuelStats>, p: Player, o: Outcome, point
     week,
     weekWins: (sameWeek ? (prev.weekWins ?? 0) : 0) + (o === 'win' ? 1 : 0),
     weekPoints: (sameWeek ? (prev.weekPoints ?? 0) : 0) + points,
+    elo,
+    bestElo,
     updatedAt: now,
   };
 }
@@ -154,12 +169,19 @@ export async function saveResults(
   const players = s.players;
   const prevStats = await Promise.all(players.map((p) => db.get(`duelStats/${p.uid}`).catch(() => null)));
 
+  const prevElos = players.map((_, i) => {
+    const raw = prevStats[i]?.exists ? prevStats[i]!.data.elo : undefined;
+    return typeof raw === 'number' && Number.isFinite(raw) ? raw : DEFAULT_DUEL_ELO;
+  });
+
   const writes: Write[] = [];
   players.forEach((p, i) => {
     const me = r.find((x) => x.uid === p.uid)!;
     const o = outs.get(p.uid) ?? 'loss';
     const prev = (prevStats[i]?.exists ? prevStats[i]!.data : {}) as Partial<DuelStats>;
-    const next = nextStats(prev, p, o, p.score, now);
+    const oppElos = prevElos.filter((_, idx) => idx !== i);
+    const oppAvgElo = oppElos.length ? oppElos.reduce((a, b) => a + b, 0) / oppElos.length : DEFAULT_DUEL_ELO;
+    const next = nextStats(prev, p, o, p.score, now, oppAvgElo);
     const hist: DuelHistoryEntry = {
       matchId: s.matchId,
       code: s.code,
@@ -180,7 +202,15 @@ export async function saveResults(
     const owned = profiles.get(p.uid)?.badges ?? [];
     const got = earnedBadges(prev, next, p, s.config.mode, owned);
     badges[p.uid] = got;
-    if (got.length) writes.push({ merge: `users/${p.uid}`, data: {}, mustExist: true, transforms: [{ field: 'badges', arrayUnion: got }] });
+    const userTransforms: { field: string; increment?: number; arrayUnion?: unknown[] }[] = [];
+    if (got.length) userTransforms.push({ field: 'badges', arrayUnion: got });
+    userTransforms.push({ field: 'xp', increment: DUEL_XP[o] });
+    writes.push({
+      merge: `users/${p.uid}`,
+      data: {},
+      mustExist: true,
+      transforms: userTransforms as any,
+    });
   });
   await db.commit(writes);
 

@@ -4,6 +4,7 @@ import { DatePipe } from '@angular/common';
 import { StudentClasses } from '../student-classes/student-classes';
 import { MyBehavior } from '../my-behavior/my-behavior';
 import { DailyProgress } from '../../shared/daily-progress/daily-progress';
+import { DailyQuests } from '../../shared/daily-quests/daily-quests';
 import { StudyPlanPage } from '../../study-plan/study-plan-page';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { switchMap, of } from 'rxjs';
@@ -18,7 +19,7 @@ import { environment } from '../../../../environments/environment';
 
 @Component({
   selector: 'app-dashboard',
-  imports: [RouterLink, DatePipe, StudentClasses, MyBehavior, DailyProgress, StudyPlanPage],
+  imports: [RouterLink, DatePipe, StudentClasses, MyBehavior, DailyProgress, DailyQuests, StudyPlanPage],
   templateUrl: './dashboard.html',
   styleUrl: './dashboard.scss',
 })

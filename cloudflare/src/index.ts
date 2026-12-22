@@ -19,6 +19,7 @@ export { GuestQuota } from './guestQuota';
 import { misafirHak } from './guestQuota';
 import { davetKodum, davetKullan } from './referral';
 import { mobilOturum } from './mobileSession';
+import { askOdi, solvePhoto, summarizeBookPage, teacherAiQuestions, teacherAssistant } from './ai';
 
 /** Callable endpoints: the client calls them with httpsCallableFromURL(`/api/<name>`). */
 const CALLABLES: Record<string, CallableHandler> = {
@@ -39,6 +40,11 @@ const CALLABLES: Record<string, CallableHandler> = {
   davetKullan,
   mobilOturum,
   misafirHak,
+  askOdi,
+  solvePhoto,
+  teacherAiQuestions,
+  summarizeBookPage,
+  teacherAssistant,
 };
 
 export default {

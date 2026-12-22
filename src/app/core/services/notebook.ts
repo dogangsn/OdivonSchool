@@ -1,5 +1,6 @@
-import { Injectable } from '@angular/core';
+import { Injectable, inject } from '@angular/core';
 import { EducationLevel } from '../../models/test-category';
+import { OfflineCacheService } from './offline-cache';
 
 /** One row of /defter/index.json (built by scripts/build-defter.js). */
 export interface NoteSummary {
@@ -50,6 +51,7 @@ export interface NoteDetail {
  */
 @Injectable({ providedIn: 'root' })
 export class NotebookService {
+  private offline = inject(OfflineCacheService);
   private indexPromise: Promise<NoteSummary[]> | null = null;
   private files = new Map<string, Promise<Record<string, NoteDetail>>>();
 
@@ -80,9 +82,7 @@ export class NotebookService {
     return (await file)[slug] ?? null;
   }
 
-  private async getJson<T>(url: string): Promise<T> {
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`${url}: ${res.status}`);
-    return (await res.json()) as T;
+  private getJson<T>(url: string): Promise<T> {
+    return this.offline.fetchJson<T>(url);
   }
 }

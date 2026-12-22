@@ -35,4 +35,10 @@ export interface Env {
   TEACHER_LIMITER?: RateLimit;
   /** /api/bildirimTetikle: dakikada 10 (herkese açık uç; yalnız bekleyenleri işler). */
   PUSH_LIMITER?: RateLimit;
+  /** Yapay zekâ uçları (/api/askOdi, solvePhoto, vb.): kullanıcı başına dakikada 20. */
+  AI_LIMITER?: RateLimit;
+  /** Google Gemini API anahtarı (wrangler secret put GEMINI_API_KEY). */
+  GEMINI_API_KEY?: string;
+  /** İsteğe bağlı Gemini model adı; varsayılan gemini-2.5-flash. */
+  GEMINI_MODEL?: string;
 }

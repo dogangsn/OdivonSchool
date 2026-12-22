@@ -48,6 +48,7 @@
 
   @if (isStudent()) {
     <app-daily-progress [user]="appUser()" [editable]="true" />
+    <app-daily-quests [user]="appUser()" [attempts]="attempts()" [dueReviews]="dueReviews()" />
     @if (appUser()?.grade) {
       <app-study-plan [compact]="true" />
     }

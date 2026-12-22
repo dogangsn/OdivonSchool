@@ -10,6 +10,7 @@
   "assets": {
     "directory": "../dist/odivon-school/browser",
     "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
     "not_found_handling": "single-page-application",
     // Only /api/* runs Worker code; every other request is a free static asset hit.
     "run_worker_first": ["/api/*"]
@@ -32,7 +33,9 @@
     { "name": "EMAIL_LIMITER", "namespace_id": "1702", "simple": { "limit": 3, "period": 60 } },
     { "name": "TEACHER_LIMITER", "namespace_id": "1703", "simple": { "limit": 30, "period": 60 } },
     // Bildirim tetikleme (cloudflare/src/push.ts): dakikada 10.
-    { "name": "PUSH_LIMITER", "namespace_id": "1704", "simple": { "limit": 10, "period": 60 } }
+    { "name": "PUSH_LIMITER", "namespace_id": "1704", "simple": { "limit": 10, "period": 60 } },
+    // Yapay zekâ uçları (cloudflare/src/ai.ts): kullanıcı başına dakikada 20.
+    { "name": "AI_LIMITER", "namespace_id": "1705", "simple": { "limit": 20, "period": 60 } }
   ],
   // Bekleyen bildirimleri 15 dakikada bir toplar (panel ayrıca anında tetikler).
   "triggers": { "crons": ["*/15 * * * *"] },

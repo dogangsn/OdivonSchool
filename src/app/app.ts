@@ -14,6 +14,7 @@ import { SupportChat } from './features/shared/support-chat/support-chat';
 import { DuelInviteToast } from './features/duel-live/duel-invite-toast/duel-invite-toast';
 import { SiteHeader } from './features/shared/site-header/site-header';
 import { AppVersionService } from './core/services/app-version';
+import { OfflineCacheService } from './core/services/offline-cache';
 import { ReferralService } from './core/services/referral';
 import { captureInviteFromUrl } from './core/referral';
 import { ReferralRewardModal } from './features/referral/referral-reward-modal';
@@ -28,6 +29,7 @@ export class App {
   private auth = inject(AuthService);
   private router = inject(Router);
   guestQuota = inject(GuestQuotaService);
+  offline = inject(OfflineCacheService);
   appVersion = inject(AppVersionService).version;
 
   appUser = toSignal(this.auth.appUser$, { initialValue: null });

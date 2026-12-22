@@ -61,10 +61,85 @@ const PAGES: Record<string, PageSeo> = {
   '/araclar/ders-akisi': { title: 'Ders Akışı', description: 'Dersin adımlarını tahtada göster, süreleriyle adım adım ilerle.' },
   '/araclar/nefes-molasi': { title: 'Nefes Molası', description: 'Öğrenciler için kutu nefesi ve 4-7-8 nefes egzersizi; sınav öncesi sakinleşme.' },
   '/araclar/grafik-hesap-makinesi': {
-    title: 'Grafik Hesap Makinesi',
+    title: 'Grafik Hesap Makinesi — Online Fonksiyon Grafiği Çizici',
     description: 'Ücretsiz online grafik hesap makinesi: fonksiyon grafiği çiz, kaydırıcılarla parametre değiştir, kök, tepe ve kesişim noktalarını bul.',
   },
-  '/araclar/islem-kagidi': { title: 'İşlem Kağıdı Hazırla', description: 'Toplama, çıkarma, çarpma ve bölme alıştırma kağıdı üret, cevap anahtarıyla yazdır.' },
+  '/araclar/islem-kagidi': {
+    title: 'Dört İşlem Çalışma Kağıdı Hazırla (Yazdırılabilir PDF)',
+    description: 'Toplama, çıkarma, çarpma ve bölme alıştırma kağıdı üret, cevap anahtarıyla ücretsiz PDF olarak yazdır.',
+  },
+  '/araclar/takdir-tesekkur': {
+    title: 'Takdir Teşekkür ve Yıl Sonu Ortalama Hesaplama 2026',
+    description: 'İlkokul, ortaokul ve lise ders notlarını gir; ağırlıklı yıl sonu ortalamanı, Takdir ve Teşekkür belgesi durumunu MEB kurallarına göre anında hesapla.',
+  },
+  '/araclar/periyodik-tablo': {
+    title: 'İnteraktif Periyodik Tablo — Elementler ve Özellikleri',
+    description: '118 elementin atom numarası, sembolü, atom kütlesi, grubu ve özelliklerini incele; kimya ve fen bilimleri için ücretsiz interaktif periyodik tablo.',
+  },
+  '/araclar/pomodoro': {
+    title: 'Pomodoro ve Ders Çalışma Odaklanma Sayacı',
+    description: 'LGS, YKS ve KPSS çalışırken dikkatini topla: 25 dakikalık ücretsiz online Pomodoro zamanlayıcısı ve mola sayacı.',
+  },
+  '/araclar/birim-cevirici': {
+    title: 'Online Birim Çevirici — Uzunluk, Kütle, Alan, Hacim, Sıcaklık',
+    description: 'Matematik ve fen dersleri için ücretsiz birim dönüştürücü: uzunluk, ağırlık, alan, hacim, zaman ve sıcaklık birimlerini anında çevir.',
+  },
+  '/araclar/kelime-bulutu': {
+    title: 'Kelime Bulutu ve Çıkış Bileti Oluşturucu',
+    description: 'Sınıf içi beyin fırtınası ve ders sonu değerlendirmesi için ücretsiz online kelime bulutu ve çıkış bileti aracı.',
+  },
+  '/puan-hesaplama': {
+    title: 'LGS, YKS (TYT–AYT) ve KPSS Puan Hesaplama 2026',
+    description: 'LGS, YKS (TYT, AYT, OBP) ve KPSS (P3, P93, P94) doğru-yanlış sayılarını gir; netini, tahmini puanını ve yüzdelik dilimini anında hesapla.',
+  },
+  '/simulasyonlar': {
+    title: 'İnteraktif Fen ve Matematik Simülasyonları',
+    description: 'Açılar, üçgenler, alan-çevre, Ay’ın evreleri, elektrik devresi ve yoğunluk konularını deneyerek öğren.',
+  },
+  '/simulasyon/acilar': {
+    title: 'Açılar İnteraktif Simülasyonu — Dar, Dik, Geniş ve Doğru Açı',
+    description: 'Açı kollarını sürükleyerek dar, dik, geniş ve doğru açıları ölç; bütünler ve tümler açıları görerek öğren.',
+  },
+  '/simulasyon/ucgen': {
+    title: 'Üçgenler İnteraktif Simülasyonu — İç Açılar ve Kenar İlişkisi',
+    description: 'Üçgenin köşelerini sürükleyerek eşkenar, ikizkenar, çeşitkenar üçgenleri ve üçgen eşitsizliğini keşfet.',
+  },
+  '/simulasyon/alan-cevre': {
+    title: 'Alan ve Çevre İnteraktif Simülasyonu',
+    description: 'Kare, dikdörtgen ve çokgenlerin alan ve çevre hesabını birim kareler üzerinde canlı olarak deneyerek öğren.',
+  },
+  '/simulasyon/ayin-evreleri': {
+    title: 'Ay’ın Evreleri İnteraktif Simülasyonu',
+    description: 'Yeni ay, ilk dördün, dolunay ve son dördün evrelerinin Güneş-Dünya-Ay konumuna göre nasıl oluştuğunu canlı izle.',
+  },
+  '/simulasyon/elektrik-devresi': {
+    title: 'Basit Elektrik Devresi Simülasyonu — Pil, Ampul ve Anahtar',
+    description: 'Seri ve paralel bağlı ampullerle devre kur, pil sayısının ampul parlaklığına etkisini güvenle deneyle.',
+  },
+  '/simulasyon/yogunluk': {
+    title: 'Yoğunluk (Özkütle) ve Batma-Yüzme Simülasyonu',
+    description: 'Kütle ve hacim değiştirerek maddelerin yoğunluğunu hesapla, suda yüzme ve batma koşullarını gözlemle.',
+  },
+  '/canlandirma/gunes-sistemi': {
+    title: 'Güneş Sistemi 3B Canlandırması — Gezegenler ve Yörüngeler',
+    description: 'Sekiz gezegenin Güneş etrafındaki dolanma hareketini, boyutlarını ve özelliklerini 3 boyutlu incele.',
+  },
+  '/canlandirma/mevsimler': {
+    title: 'Mevsimlerin Oluşumu 3B Canlandırması — Eksen Eğikliği',
+    description: 'Dünya’nın eksen eğikliği ve Güneş etrafındaki dolanmasının mevsimleri nasıl oluşturduğunu 3B modelde gör.',
+  },
+  '/canlandirma/hucre': {
+    title: 'Bitki ve Hayvan Hücresi 3B Modeli — Organeller',
+    description: 'Hücre zarı, çekirdek, mitokondri, kloroplast ve diğer organelleri 3 boyutlu hücre modeli üzerinde keşfet.',
+  },
+  '/canlandirma/geometrik-cisimler': {
+    title: 'Geometrik Cisimler 3B Canlandırması — Açınım, Yüz, Ayrıt',
+    description: 'Küp, prizma, piramit, silindir, koni ve küreyi 3B döndürerek yüz, ayrıt ve köşe sayılarını incele.',
+  },
+  '/canlandirma/atom-modeli': {
+    title: 'Atom Modeli 3B Canlandırması — Proton, Nötron ve Elektron',
+    description: 'Atomun çekirdeğini, katmanlarını ve elektron dağılımını 3 boyutlu etkileşimli modelle öğren.',
+  },
   '/okuma-kurdu': { title: 'Okuma Kurdu', description: 'Okunan kitapları kaydet, okuma alışkanlığı kazan, rozetler topla.' },
   '/evraklar': { title: 'Öğretmen Evrakları', description: 'Yıllık planlar ve öğretmenlerin ihtiyaç duyduğu evraklar tek yerde.' },
   '/okuma': { title: 'Sesli Okuma', description: 'Sınıf düzeyine uygun metinlerle sesli okuma, okuma hızı ve anlama çalışması.' },
@@ -169,8 +244,32 @@ export class SeoService {
         const n = (await this.notebook.index()).find((x) => x.slug === slug);
         if (!n) return null;
         return {
-          title: `${n.title} — ${n.grade}. Sınıf ${n.subject} Defter Notu`,
-          description: clip(n.intro || `${n.grade}. sınıf ${n.subject} "${n.title}" teması özet defter notu.`),
+          title: `${n.grade}. Sınıf ${n.subject} ${n.title} Konu Anlatımı ve Defter Notu`,
+          description: clip(
+            n.intro ||
+              `${n.grade}. sınıf ${n.subject} "${n.title}" MEB Maarif Modeli konu anlatımı, özet defter notu, kavramlar ve çözümlü örnekler.`,
+          ),
+        };
+      }
+      m = path.match(/^\/ders\/([^/]+)$/);
+      if (m) {
+        const slug = decodeURIComponent(m[1]);
+        const n = (await this.notebook.index()).find((x) => x.slug === slug);
+        if (!n) return null;
+        return {
+          title: `${n.grade}. Sınıf ${n.subject}: ${n.title} — İnteraktif Mini Ders`,
+          description: clip(`${n.grade}. sınıf ${n.subject} "${n.title}" konusunu adım adım etkileşimli kartlar ve hızlı sorularla öğren.`),
+        };
+      }
+      m = path.match(/^\/konu\/([^/]+)$/);
+      if (m) {
+        const slug = decodeURIComponent(m[1]);
+        const { heroLessonBySlug } = await import('../hero-lessons');
+        const lesson = heroLessonBySlug(slug);
+        if (!lesson) return null;
+        return {
+          title: `${lesson.title} — ${lesson.subject} İnteraktif Konu Anlatımı`,
+          description: clip(lesson.summary || `${lesson.title} konusunu 3B sahne ve etkileşimli adımlarla keşfet.`),
         };
       }
       m = path.match(/^\/kutuphane\/(\d+)$/);

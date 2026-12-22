@@ -2,6 +2,7 @@
  * Tiny sound + speech helpers for the games. Everything is optional: a
  * browser without Web Audio / speech synthesis just stays silent.
  */
+import { hapticError, hapticSuccess } from '../core/haptics';
 const SOUND_KEY = 'odivon_game_sound';
 
 let ctx: AudioContext | null = null;
@@ -46,9 +47,11 @@ export const sfx = {
   correct() {
     tone(660, 0, 0.12);
     tone(880, 0.09, 0.16);
+    hapticSuccess();
   },
   wrong() {
     tone(220, 0, 0.25, 'triangle');
+    hapticError();
   },
   combo() {
     tone(784, 0, 0.1);

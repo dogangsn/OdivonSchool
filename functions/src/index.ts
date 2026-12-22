@@ -6,6 +6,6 @@ export { generateQuestions } from './generateQuestions';
 export { reviewQuestion, setUserRole } from './reviewQuestions';
 export { dailyDigest } from './digest';
 export { teacherWeeklyEmail } from './teacherWeekly';
-export { kitapPdf } from './bookProxy';
-export { paytrStart, paytrCallback } from './paytr';
-export { teacherAiQuestions, askOdi, solvePhoto, summarizeBookPage, teacherAssistant } from './aiTools';
+// Not: kitapPdf, paytrStart/paytrResult ve 5 AI callable (askOdi, solvePhoto,
+// teacherAiQuestions, summarizeBookPage, teacherAssistant) artık Cloudflare Worker'da
+// (cloudflare/src/index.ts) çalışır; çift dağıtımı önlemek için buradan kaldırıldı.

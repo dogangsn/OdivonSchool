@@ -2,13 +2,14 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { Functions, httpsCallable } from '@angular/fire/functions';
+import { Functions, httpsCallableFromURL } from '@angular/fire/functions';
 import { FirestoreService } from '../../../../core/services/firestore';
 import { QuestionBankService } from '../../../../core/services/question-bank';
 import { TestCategory, levelForGrade } from '../../../../models/test-category';
 import { OPTION_LETTERS } from '../../../../models/teacher-question';
 import { categoriesForGrade, subjectsOf } from '../../../../core/question-criteria';
 import { aiErrorMessage } from '../../../../core/ai-errors';
+import { apiUrl } from '../../../../core/utils/api-url';
 import { environment } from '../../../../../environments/environment';
 
 interface AiQuestion {
@@ -93,10 +94,10 @@ export class AiQuestionGenerator {
     this.error.set(null);
     this.savedCount.set(0);
     try {
-      const call = httpsCallable<
+      const call = httpsCallableFromURL<
         Record<string, unknown>,
         { questions: AiQuestion[]; used: number; limit: number }
-      >(this.functions, 'teacherAiQuestions', { timeout: 120_000 });
+      >(this.functions, apiUrl('teacherAiQuestions'), { timeout: 120_000 });
       const res = await call({
         categoryId: this.categoryId(),
         grade: this.grade(),

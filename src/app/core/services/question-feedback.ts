@@ -64,21 +64,31 @@ export class QuestionFeedbackService {
     await deleteDoc(doc(this.firestore, `users/${uid}/bookmarks/${questionId}`));
   }
 
+  private reportedThisSession = new Set<string>();
+
+  hasReported(questionId: string): boolean {
+    return this.reportedThisSession.has(questionId);
+  }
+
   async reportQuestion(
     uid: string,
     question: Question,
     reason: QuestionReportReason,
     note: string
   ): Promise<void> {
+    if (this.reportedThisSession.has(question.id)) return;
     await addDoc(collection(this.firestore, 'questionReports'), {
       uid,
       questionId: question.id,
       categoryId: question.categoryId,
+      subject: question.subject ?? '',
+      outcomeCode: question.outcomeCode ?? null,
       prompt: question.prompt.slice(0, 300),
       reason,
       note: note.trim().slice(0, 400),
       status: 'open',
       createdAt: Date.now(),
     });
+    this.reportedThisSession.add(question.id);
   }
 }

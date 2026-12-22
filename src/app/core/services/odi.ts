@@ -1,6 +1,7 @@
 import { Injectable, inject, signal } from '@angular/core';
-import { Functions, httpsCallable } from '@angular/fire/functions';
+import { Functions, httpsCallableFromURL } from '@angular/fire/functions';
 import { aiErrorMessage } from '../ai-errors';
+import { apiUrl } from '../utils/api-url';
 import { environment } from '../../../environments/environment';
 
 export interface OdiQuestionContext {
@@ -73,9 +74,11 @@ export class OdiService {
     this.busy.set(true);
     try {
       const { starter, ...context } = this.context() ?? {};
-      const call = httpsCallable<unknown, { reply: string; used: number; limit: number }>(this.functions, 'askOdi', {
-        timeout: 60_000,
-      });
+      const call = httpsCallableFromURL<unknown, { reply: string; used: number; limit: number }>(
+        this.functions,
+        apiUrl('askOdi'),
+        { timeout: 60_000 },
+      );
       const res = await call({ context, history, message });
       this.messages.update((m) => [...m, { role: 'odi', text: res.data.reply }]);
       this.usage.set({ used: res.data.used, limit: res.data.limit });

@@ -45,6 +45,7 @@ const OPS: { op: Op; label: string }[] = [
               }
             }
           </div>
+          <footer class="wk-print-foot">OdivonSchool Ücretsiz İşlem Kağıdı · school.odivon.com/araclar/islem-kagidi</footer>
         </div>
 
         <aside class="tool-side no-print">
@@ -93,6 +94,7 @@ const OPS: { op: Op; label: string }[] = [
     .wk-ops { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
     .wk-form label { display: flex; flex-direction: column; gap: 4px; font-weight: 600; font-size: 0.9rem; }
     .wk-form label.tool-check { flex-direction: row; }
+    .wk-print-foot { margin-top: 20px; padding-top: 8px; border-top: 1px dashed #cbd5e1; text-align: center; font-size: 0.78rem; color: #64748b; }
     @media (max-width: 700px) { .wk-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media print {
       .wk-grid { gap: 22px 28px; }

@@ -2,6 +2,11 @@
   <!-- Top Navigation Header -->
   <a class="skip-link" href="#main">İçeriğe geç</a>
   <app-site-header [user]="appUser()" [guestRemaining]="guestQuota.remainingCount()" (logout)="logout()" />
+  @if (!offline.online()) {
+    <div class="offline-banner" role="status" aria-live="polite" style="background:#f59e0b;color:#1e293b;text-align:center;padding:6px 12px;font-size:0.86rem;font-weight:600;">
+      📡 İnternet bağlantısı yok — önceden açtığın Defter Notları çevrimdışı kullanılabilir.
+    </div>
+  }
   @if (appUser()) { <app-duel-invite-toast /> }
 
   <!-- Main Content Route -->

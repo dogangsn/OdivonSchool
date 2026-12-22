@@ -44,7 +44,7 @@ export class NotebookNote {
         const i = siblings.findIndex((n) => n.slug === slug);
         this.prev.set(siblings[i - 1] ?? null);
         this.next.set(siblings[i + 1] ?? null);
-        document.title = `${note.grade}. Sınıf ${note.subject}: ${note.title} Defter Notu | OdivonSchool`;
+        document.title = `${note.grade}. Sınıf ${note.subject} ${note.title} Konu Anlatımı ve Defter Notu | OdivonSchool`;
       }
     } catch {
       this.notFound.set(true);

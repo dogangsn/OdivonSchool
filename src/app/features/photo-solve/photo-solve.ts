@@ -1,8 +1,9 @@
 import { Component, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { Functions, httpsCallable } from '@angular/fire/functions';
+import { Functions, httpsCallableFromURL } from '@angular/fire/functions';
 import { resizeImage } from '../../core/image-resize';
 import { aiErrorMessage } from '../../core/ai-errors';
+import { apiUrl } from '../../core/utils/api-url';
 import { OdiService } from '../../core/services/odi';
 import { environment } from '../../../environments/environment';
 
@@ -61,9 +62,11 @@ export class PhotoSolve {
     this.busy.set(true);
     this.error.set(null);
     try {
-      const call = httpsCallable<unknown, { solution: PhotoSolution; used: number; limit: number }>(this.functions, 'solvePhoto', {
-        timeout: 90_000,
-      });
+      const call = httpsCallableFromURL<unknown, { solution: PhotoSolution; used: number; limit: number }>(
+        this.functions,
+        apiUrl('solvePhoto'),
+        { timeout: 90_000 },
+      );
       const res = await call({ image: this.image.base64, mimeType: this.image.mimeType, hintOnly: true });
       this.solution.set(res.data.solution);
       this.usage.set({ used: res.data.used, limit: res.data.limit });

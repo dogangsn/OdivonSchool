@@ -282,6 +282,21 @@ async function main() {
     console.error(`${errors.length} hata.`);
     process.exit(1);
   }
+  if (has('--gaps')) {
+    const lowThemes = Object.entries(perCategory)
+      .filter(([, n]) => n < 15)
+      .sort((a, b) => a[1] - b[1]);
+    const diffDist = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
+    let duelFriendly = 0;
+    for (const item of questions) {
+      diffDist[item.q.d] = (diffDist[item.q.d] || 0) + 1;
+      if (item.q.q.length <= 220) duelFriendly++;
+    }
+    console.log(`Zorluk dağılımı (1..5): ${Object.values(diffDist).join(' / ')}`);
+    console.log(`Düello dostu kısa soru (<=220 krk): ${duelFriendly}/${questions.length} (%${Math.round((duelFriendly / questions.length) * 100)})`);
+    console.log(`15 sorunun altındaki tema sayısı: ${lowThemes.length}`);
+    lowThemes.slice(0, 15).forEach(([id, n]) => console.log(`  - ${id}: ${n} soru`));
+  }
   if (has('--seed')) await seed(questions);
 }
 

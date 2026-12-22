@@ -212,6 +212,28 @@ type ExamTab = 'lgs' | 'yks' | 'kpss';
           </aside>
         </section>
       }
+
+      <section class="seo-faq card">
+        <h2>LGS, YKS ve KPSS Puan Hesaplama Rehberi</h2>
+        <p>
+          Bu araçla LGS (8. sınıf), YKS (TYT–AYT ve OBP) ile KPSS (P3, P93, P94) netlerinizi ve tahmini
+          puanlarınızı güncel sınav katsayılarına göre ücretsiz hesaplayabilirsiniz.
+        </p>
+        <div class="faq-list">
+          <details open>
+            <summary>LGS puanı nasıl hesaplanır? Kaç yanlış bir doğruyu götürür?</summary>
+            <p>LGS’de 3 yanlış 1 doğruyu götürür. Türkçe, Matematik ve Fen Bilimleri katsayısı 4; T.C. İnkılap Tarihi, Din Kültürü ve Yabancı Dil katsayısı 1’dir. Toplam 90 soru üzerinden 100 ile 500 arasında puan hesaplanır.</p>
+          </details>
+          <details>
+            <summary>YKS (TYT–AYT) puanında OBP nasıl eklenir?</summary>
+            <p>Lise diploma notu 5 ile çarpılarak OBP (250–500) bulunur ve 0,12 katsayısıyla çarpılıp ham puana (en fazla +60 puan) eklenir. Önceki yıl bir programa yerleşen adaylarda kırık OBP nedeniyle katsayı 0,06 olarak uygulanır.</p>
+          </details>
+          <details>
+            <summary>KPSS P3, P93 ve P94 puan türleri kimler içindir?</summary>
+            <p>KPSS P3 lisans (4 yıllık üniversite), KPSS P93 ön lisans (2 yıllık MYO) ve KPSS P94 ortaöğretim (lise) mezunları için Genel Yetenek ve Genel Kültür testlerinden hesaplanan puan türleridir.</p>
+          </details>
+        </div>
+      </section>
     </div>
   `,
   styles: [`
@@ -264,6 +286,13 @@ type ExamTab = 'lgs' | 'yks' | 'kpss';
     .coach-box small { font-size: 12px; color: #475569; }
     .coach-ok { color: #059669 !important; font-weight: 700; }
     .disclaimer { font-size: 12px; color: #64748b; margin: 10px 0 0; line-height: 1.45; }
+    .seo-faq { margin-top: 28px; }
+    .seo-faq h2 { margin: 0 0 10px; font-size: 18px; color: #0f172a; }
+    .seo-faq > p { margin: 0 0 14px; font-size: 14px; color: #475569; line-height: 1.6; }
+    .faq-list { display: flex; flex-direction: column; gap: 8px; }
+    .faq-list details { border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px 14px; background: #f8fafc; }
+    .faq-list summary { font-weight: 600; font-size: 14px; color: #1e293b; cursor: pointer; }
+    .faq-list details p { margin: 8px 0 0; font-size: 13.5px; color: #475569; line-height: 1.55; }
   `],
 })
 export class ScoreCalculatorPage {

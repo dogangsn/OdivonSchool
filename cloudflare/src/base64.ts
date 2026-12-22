@@ -17,6 +17,16 @@ export function strToB64url(s: string): string {
   return bytesToB64url(new TextEncoder().encode(s));
 }
 
+export function bytesToBase64(bytes: ArrayBuffer | Uint8Array): string {
+  const u = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes);
+  let bin = '';
+  const chunk = 0x8000;
+  for (let i = 0; i < u.length; i += chunk) {
+    bin += String.fromCharCode(...u.subarray(i, i + chunk));
+  }
+  return btoa(bin);
+}
+
 export function decodeJsonPart<T>(part: string): T {
   return JSON.parse(new TextDecoder().decode(b64urlToBytes(part))) as T;
 }

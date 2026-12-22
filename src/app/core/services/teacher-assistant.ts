@@ -1,5 +1,6 @@
 import { Injectable, inject } from '@angular/core';
-import { Functions, httpsCallable } from '@angular/fire/functions';
+import { Functions, httpsCallableFromURL } from '@angular/fire/functions';
+import { apiUrl } from '../utils/api-url';
 import { environment } from '../../../environments/environment';
 import { Slide } from '../../models/presentation';
 
@@ -32,7 +33,9 @@ export class TeacherAssistantService {
   readonly enabled = environment.aiEnabled;
 
   async ask(req: AssistantRequest): Promise<AssistantReply> {
-    const call = httpsCallable<AssistantRequest, AssistantReply>(this.functions, 'teacherAssistant', { timeout: 90_000 });
+    const call = httpsCallableFromURL<AssistantRequest, AssistantReply>(this.functions, apiUrl('teacherAssistant'), {
+      timeout: 90_000,
+    });
     return (await call(req)).data;
   }
 }

@@ -12,13 +12,13 @@ Angular 20 + Firebase + Cloudflare Workers tabanlı; Okul Öncesi, İlkokul, Ort
 - **Frontend (`src/`):** Angular 20 standalone bileşenler, lazy-loaded rotalar (`src/app/app.routes.ts`), Signals, Three.js (3D oyun ve canlandırmalar), `pdfjs-dist` (Akıllı Kütüphane).
 - **Cloudflare Worker (`cloudflare/`):**
   - Angular üretim çıktısını (`dist/odivon-school/browser`) SPA fallback ile sunar (`school.odivon.com`).
-  - `/api/*` uç noktalarını çalıştırır: `paytrStart`, `paytrCallback`, `kitapPdf` (MEB CORS proxy), `destekMesaj` (canlı destek), `dogrulamaMaili` (Hostinger Mail API ile Odivon markalı doğrulama e-postası) ve `health`.
+  - `/api/*` uç noktalarını çalıştırır: `paytrStart`/`paytrResult`, `kitapPdf` (MEB CORS proxy), `destekMesaj` (canlı destek), `dogrulamaMaili` (Hostinger Mail API), `duelCreate`/`duel/ws` (Düello 2.0 Durable Object + ELO), `misafirHak` (GuestQuota Durable Object), `mobilOturum`, `bildirimTetikle`, yapay zekâ uçları (`askOdi`, `solvePhoto`, `teacherAiQuestions`, `summarizeBookPage`, `teacherAssistant`) ve `health`.
 - **Firebase (`firestore.rules`, `firestore.indexes.json`, `functions/`):**
-  - Authentication (E-posta/Şifre) ve Firestore veritabanı (1.398 satırlık rol ve alan bazlı güvenlik kuralları).
-  - `functions/`: Yapay zekâ (Odi, fotoğraf soru çözümü, öğretmen asistanı, AI soru üretimi) ve zamanlanmış e-posta/özet görevleri. Firebase Blaze + `DEPLOY_FUNCTIONS=true` etkinleştirildiğinde CI tarafından yayınlanır.
-- **Mobil Kabuk (`mobile/`):** Capacitor 8 (`com.odivon.school`) Android ve iOS mağaza kabuğu; uygulama içi ödeme kurallarına uyum için `OdivonApp` user-agent'ı ile web ödeme akışını gizler (`src/app/core/native-shell.ts`).
+  - Authentication (E-posta/Şifre + Custom Claims destekli rol kontrolü) ve Firestore veritabanı.
+  - `functions/`: Zamanlanmış e-posta özetleri ve admin/rol yardımcı görevleri.
+- **Mobil Kabuk (`mobile/`):** Capacitor 8 (`com.odivon.school`) Android ve iOS mağaza kabuğu; `native-shell` tespiti, dokunsal geri bildirim (`haptics.ts`) ve çevrimdışı Defter Notları önbelleği (`OfflineCacheService`).
 - **Soru Bankası ve İçerik Pipeline (`scripts/`):**
-  - `scripts/soru-bankasi/`: 42 dosya, 343 tema, 3.554 çözümlü soru (`node scripts/soru-bankasi.js --check`).
+  - `scripts/soru-bankasi/`: 50 dosya, 443 tema, **13.809 çözümlü soru** (`node scripts/soru-bankasi.js --check --gaps`).
   - `scripts/build-defter.js`, `scripts/build-sitemap.js`, `scripts/write-version.js`: Build öncesi otomatik çalışır.
 
 ## Başlıca Modüller

@@ -11,12 +11,14 @@ service cloud.firestore {
       return isSignedIn() && request.auth.uid == userId;
     }
 
-    // Prefer a custom auth claim (request.auth.token.admin == true) set by a
-    // trusted Cloud Function once you wire that up - this Firestore-doc check
-    // is a reasonable starting point but an extra round-trip per rule eval.
+    // Fast-path via Firebase Auth Custom Claims (0 Firestore reads), falling back
+    // to users/{uid}.role for accounts whose claims haven't been synced yet.
     function isAdmin() {
-      return isSignedIn() &&
-        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+      return isSignedIn() && (
+        request.auth.token.admin == true ||
+        request.auth.token.role == 'admin' ||
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin'
+      );
     }
 
     // Basic sanity checks so a client cannot store impossible scores.
@@ -625,8 +627,11 @@ service cloud.firestore {
     // Öğretmen sınıfları
     // ---------------------------------------------------------------------
     function isTeacherOrAdmin() {
-      return isSignedIn() &&
-        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role in ['teacher', 'admin'];
+      return isSignedIn() && (
+        request.auth.token.admin == true ||
+        request.auth.token.role in ['teacher', 'admin'] ||
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role in ['teacher', 'admin']
+      );
     }
 
     function isClassTeacher(classId) {

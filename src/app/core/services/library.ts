@@ -10,8 +10,9 @@ import {
   query,
   setDoc,
 } from '@angular/fire/firestore';
-import { Functions, httpsCallable } from '@angular/fire/functions';
+import { Functions, httpsCallableFromURL } from '@angular/fire/functions';
 import { EducationLevel } from '../../models/test-category';
+import { apiUrl } from '../utils/api-url';
 import { environment } from '../../../environments/environment';
 
 /** One MEB ders kitabı from /kutuphane/kitaplar.json. */
@@ -293,9 +294,11 @@ export class LibraryService {
     page: number,
     text: string | null,
   ): Promise<{ summary: string | null; used: number; limit: number }> {
-    const call = httpsCallable<unknown, { summary: string | null; used: number; limit: number }>(this.functions, 'summarizeBookPage', {
-      timeout: 90_000,
-    });
+    const call = httpsCallableFromURL<unknown, { summary: string | null; used: number; limit: number }>(
+      this.functions,
+      apiUrl('summarizeBookPage'),
+      { timeout: 90_000 },
+    );
     const res = await call({
       bookId: book.id,
       page,

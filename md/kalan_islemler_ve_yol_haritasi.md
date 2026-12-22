@@ -1,6 +1,6 @@
 # OdivonSchool — Mevcut Durum & Kalan İşlemler Yol Haritası
 
-Bu belge; OdivonSchool projesinin güncel mimarisini, tamamlanan ana bileşenleri ve yayın öncesi / sonraki geliştirme adımlarını özetler.
+Bu belge; OdivonSchool projesinin güncel mimarisini, tamamlanan ana bileşenleri ve yayın öncesi / sonraki operasyonel adımları özetler.
 
 ---
 
@@ -8,38 +8,36 @@ Bu belge; OdivonSchool projesinin güncel mimarisini, tamamlanan ana bileşenler
 
 - **Canlı Site:** https://school.odivon.com (Cloudflare Workers static assets + `/api/*` Worker)
 - **Yönetim Paneli:** https://adminschool.odivon.com (ayrı repo: `OdivonSchoolAdmin`, aynı Firebase projesi)
-- **Firebase Projesi:** `odivonschool` (Authentication, Firestore, `firestore.rules` 1.398 satır)
-- **Soru Bankası:** 42 JSON dosyası, 343 tema, **3.554 çözümlü soru** (`node scripts/soru-bankasi.js --check` ile derleme öncesi doğrulanır)
+- **Firebase Projesi:** `odivonschool` (Authentication + Custom Claims destekli `firestore.rules`)
+- **Soru Bankası:** 50 JSON dosyası, 443 tema, **13.809 çözümlü soru** (`node scripts/soru-bankasi.js --check --gaps`)
 - **Tamamlanan Ana Alanlar:**
-  - Öğrenci paneli, test motoru, Yanlış Tespit Radarı (`/radar`), Akıllı Tekrar (`/tekrar`), Deneme Merkezi (`/deneme`), Okul Yazılısı (`/yazili`), LGS/YKS/KPSS sınavları, Düello.
-  - 3D oyunlar & canlandırmalar (Three.js), Minik (okul öncesi), Sesli Okuma Koçu, Defter Notları, Akıllı Kütüphane (MEB PDF proxy + WebP sayfa sunumu).
-  - 17 Akıllı Tahta sınıf aracı (`/araclar`), kapsamlı Öğretmen & Okul paneli (`/ogretmen`, `/okul`), Veli paneli (`/veli`).
-  - PayTR iFrame ödeme akışı (`cloudflare/src/paytr.ts`), canlı destek (`cloudflare/src/support.ts`), Hostinger Mail API ile Odivon markalı doğrulama e-postası (`cloudflare/src/verifyEmail.ts`).
-  - Capacitor 8 mobil kabuk (`mobile/`), mağaza kurallarına uygun `native-shell` tespiti.
+  - Öğrenci paneli, Günlük Hedef & **Günlük Görevler** (`DailyQuests`), test motoru, Yanlış Tespit Radarı (`/radar`), Akıllı Tekrar (`/tekrar`), Deneme Merkezi (`/deneme`), Okul Yazılısı (`/yazili`), LGS/YKS/KPSS sınavları.
+  - **Düello 2.0** (Cloudflare Durable Objects + WebSocket Hibernation, **ELO puanı/rütbe** ve otomatik lig XP entegrasyonu), Misafir Kota Durable Object (`GuestQuota`).
+  - **Yapay Zekâ Uçları (Cloudflare Worker, Blaze gerektirmez):** `/api/askOdi`, `/api/solvePhoto`, `/api/teacherAiQuestions`, `/api/summarizeBookPage`, `/api/teacherAssistant` (`cloudflare/src/ai.ts`).
+  - 3D oyunlar & canlandırmalar (Three.js), Minik (okul öncesi), Sesli Okuma Koçu, **Çevrimdışı Önbellekli Defter Notları** (`OfflineCacheService`), Akıllı Kütüphane, dokunsal geri bildirim (`haptics.ts`).
+  - 17 Akıllı Tahta sınıf aracı (`/araclar`), Öğretmen & Okul paneli (`/ogretmen`, `/okul`), Veli paneli (`/veli`).
+  - PayTR ödeme akışı (`OdivonMainApi` üzerinden), canlı destek, Hostinger Mail API doğrulama e-postası, Android/Web bildirimleri, Capacitor 8 mobil kabuk (`mobile/`).
 
 ---
 
-## Yayın Öncesi & Öncelikli Kalan İşlemler
+## Yayın & Operasyon İçin Kalan Konfigürasyon Adımları
 
-### 1. PayTR Canlı Moda Geçiş
-- **Mevcut Durum:** `cloudflare/wrangler.jsonc` içinde `"PAYTR_TEST_MODE": "1"` ayarlı.
-- **Yapılacak:** PayTR mağaza onayı ve test ödemeleri tamamlandığında `"PAYTR_TEST_MODE": "0"` yapılıp deploy edilmeli.
+### 1. Yapay Zekâyı Canlıya Açma (Blaze Gerekmez)
+- **Yapılacak:**
+  1. `cd cloudflare && npx wrangler secret put GEMINI_API_KEY` ile Gemini API anahtarını ekleyin.
+  2. [src/environments/environment.production.ts](file:///c:/Users/dogan/Documents/Private/Project/OdivonSchool/src/environments/environment.production.ts) içinde `aiEnabled: true` yapıp deploy edin.
 
 ### 2. Canlı Destek Turnstile & Web Push (VAPID) Anahtarları
 - **Mevcut Durum:** `src/environments/environment.production.ts` içinde `turnstileSiteKey` ve `vapidKey` boş.
-- **Yapılacak:**
-  - Misafir destek spam koruması için Cloudflare Turnstile site anahtarı (`environment.production.ts`) ve `TURNSTILE_SECRET` (Worker secret) tanımlanmalı.
-  - Tarayıcı bildirimleri için Firebase Cloud Messaging VAPID anahtarı girilmeli.
+- **Yapılacak:** Cloudflare Turnstile site/secret anahtarları ile Firebase Cloud Messaging VAPID anahtarı tanımlanmalı.
 
-### 3. Yapay Zekâ Özelliklerini Etkinleştirme (Blaze + Gemini)
-- **Mevcut Durum:** `functions/src/aiTools.ts` hazır (`askOdi`, `solvePhoto`, `teacherAiQuestions`, `summarizeBookPage`, `teacherAssistant`), ancak `aiEnabled: false` ve `DEPLOY_FUNCTIONS` kapalı.
-- **Yapılacak:** Firebase Blaze planı aktif edildiğinde `GEMINI_API_KEY` secret tanımlanmalı, GitHub repo variable `DEPLOY_FUNCTIONS=true` yapılmalı ve `environment.production.ts` içinde `aiEnabled: true` açılmalı.
+### 3. PayTR Canlı Moda Geçiş
+- **Mevcut Durum:** PayTR modu `OdivonMainApi` tarafında `SCHOOL_PAYTR_MODE` değişkeni ile yönetilir.
+- **Yapılacak:** Mağaza onayı tamamlandığında `OdivonMainApi`'de canlı moda geçilmeli.
 
 ### 4. Mobil Mağaza Yayın Hazırlığı (App Store / Google Play)
-- **Mevcut Durum:** Capacitor 8 projesi (`mobile/`) hazır; uygulama içinde PayTR web ödemesi gizleniyor.
-- **Yapılacak:** Mağaza içi abonelik satışı isteniyorsa Apple In-App Purchase / Google Play Billing entegrasyonu eklenmeli; uygulama ikonları, splash ekranları ve mağaza gizlilik formları tamamlanmalı.
+- **Yapılacak:** Mağaza içi abonelik satışı için Google Play Billing / Apple IAP (ör. RevenueCat) eklenmeli; mağaza ekran görüntüleri ve gizlilik formları tamamlanmalı.
 
-### 5. Mimari & Performans İyileştirmeleri (Orta Vade)
-- **Admin Custom Claims:** `firestore.rules` içindeki `isAdmin()` / `isTeacherOrAdmin()` kontrollerini `users/{uid}` okumasından çıkarıp Firebase Auth Custom Claims (`request.auth.token.admin`) yapısına taşımak (Firestore okuma maliyetini azaltır).
-- **Büyük Dosyaların Modülerleştirilmesi:** `worlds3d.ts` (~2.085 satır), `graphing-calc.ts` (~1.289 satır) ve `lesson-world3d.ts` (~1.198 satır) dosyalarını alt modüllere ayırmak.
-- **Çift Backend Temizliği:** Cloudflare Worker'a taşınan `paytr` ve `bookProxy` uçlarının `functions/src/index.ts` içindeki eski kopyalarını Blaze açılmadan önce kaldırmak veya tek kaynakta toplamak.
+### 5. İleri Aşama İyileştirmeler
+- İlkokul 1–4 ve Ortaokul 5–7'de 15 sorunun altındaki temaların (`node scripts/soru-bankasi.js --gaps`) genişletilmesi.
+- `worlds3d.ts`, `graphing-calc.ts` ve `lesson-world3d.ts` gibi büyük bileşenlerin alt modüllere bölünmesi.
