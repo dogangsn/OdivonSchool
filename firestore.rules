@@ -51,6 +51,16 @@ service cloud.firestore {
         after.get('goalDay', '') is string && after.get('goalDay', '').size() <= 10;
     }
 
+    // users/{uid}.mobile: mobil uygulamanın son açılışı (yönetim paneli > Mobil Uygulama).
+    function validMobile(m) {
+      return m is map &&
+        m.keys().hasOnly(['platform', 'version', 'build', 'firstAt', 'lastAt', 'push']) &&
+        m.keys().hasAll(['platform', 'version', 'build', 'firstAt', 'lastAt', 'push']) &&
+        m.platform in ['android', 'ios'] &&
+        m.version is string && m.version.size() <= 20 &&
+        m.build is int && m.firstAt is int && m.lastAt is int && m.push is bool;
+    }
+
     // Veli: a parent linked to this student through a one-time code
     // (users/{student}/parents/{parent}). Read-only access to progress.
     function isParentOf(userId) {
@@ -233,7 +243,8 @@ service cloud.firestore {
                       'lastNotifSeenAt', 'xp', 'streakDays', 'lastPlayedDate', 'badges',
                       'classIds', 'notifyPush', 'notifyEmail', 'lastSeenAt',
                       'dailyGoal', 'goalDay', 'goalDone', 'streakFreezes', 'avatar', 'schoolId', 'emailVerified',
-                      'homeItems', 'city', 'district', 'pendingInvite']) &&
+                      'homeItems', 'city', 'district', 'pendingInvite', 'mobile']) &&
+          (!('mobile' in request.resource.data) || validMobile(request.resource.data.mobile)) &&
           (!('pendingInvite' in request.resource.data) || request.resource.data.pendingInvite == null ||
             (request.resource.data.pendingInvite is string && request.resource.data.pendingInvite.size() <= 12)) &&
           (!('city' in request.resource.data) || request.resource.data.city == null ||
