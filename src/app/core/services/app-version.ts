@@ -1,6 +1,7 @@
 import { Injectable, inject, signal } from '@angular/core';
 import { Auth, signOut } from '@angular/fire/auth';
 import { APP_VERSION, BUILD_ID } from '../../../environments/build-version';
+import { READ_CACHE_PREFIX } from './read-cache';
 
 /** Tarayıcıda en son çalışan build kimliğinin tutulduğu anahtar. */
 export const APP_VERSION_STORAGE_KEY = 'odivon_app_version';
@@ -111,7 +112,16 @@ export class AppVersionService {
       }
     } catch {}
 
-    const preserved = PRESERVED_KEYS.map((k) => [k, readStorage(localStorage, k)] as const);
+    // Firestore okuma önbelleği (read-cache.ts) kullanıcıya bağlı değil; sürümle silinirse
+    // her yayından sonra tüm ziyaretçiler kataloğu ve soruları baştan okur.
+    const cacheKeys: string[] = [];
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k?.startsWith(READ_CACHE_PREFIX)) cacheKeys.push(k);
+      }
+    } catch {}
+    const preserved = [...PRESERVED_KEYS, ...cacheKeys].map((k) => [k, readStorage(localStorage, k)] as const);
     try {
       localStorage.clear();
     } catch {}

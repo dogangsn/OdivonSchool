@@ -540,6 +540,13 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
+    // Kategori kataloğunun tek belgelik özeti (scripts/soru-bankasi.js --seed yazar):
+    // ziyaretçi başına ~450 yerine 1 okuma. _meta/* hiçbir kurala uymaz, yalnızca betik okur.
+    match /catalog/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
     // A teacher's question offered to the shared pool: always a draft with
     // id t_<teacherQuestionId>, and only an admin can approve it.
     function isValidTeacherPoolQuestion(questionId, d) {

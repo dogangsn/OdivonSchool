@@ -13,6 +13,12 @@
  *   node scripts/soru-bankasi.js --seed --dry-run Ne yazılacağını göster, yazma.
  *   node scripts/soru-bankasi.js --seed --draft   Yeni soruları onaylı değil taslak olarak yaz (yönetim panelinden onaylanır).
  *   node scripts/soru-bankasi.js --seed --no-notify  Öğrencilere "yeni soru" bildirimi gönderme.
+ *   node scripts/soru-bankasi.js --seed --full    Eşitleme kaydını yok say, tüm bankayı listele (~1 okuma/soru).
+ *                                                 Panelden banka sorusu silindiyse geri getirmek için kullanılır.
+ *
+ * Okuma kotası: her başarılı seed `_meta/soruBankasi` belgesine kategori başına bir parmak izi yazar.
+ * Sonraki çalıştırmalar yalnızca dosyası değişen kategorileri listeler (dry-run dahil), kategori
+ * kataloğu değişmediyse kategorileri yeniden yazmaz.
  *
  * Belge kimliği soru kökünün özetinden türetilir (`<categoryId>_ob_<hash>`), bu yüzden betik
  * tekrar tekrar güvenle çalıştırılabilir. Yalnızca `bank == "odivon"` olan belgelere dokunur;
@@ -155,36 +161,80 @@ function toDoc({ id, categoryId, cat, q }, now) {
   };
 }
 
-async function listBankDocs(rest, token) {
+/**
+ * Lists bank question ids. Every returned document is one billed read, so the full
+ * listing (~5k reads) runs only on the first seed or with --full; later seeds list
+ * only the categories whose fingerprint changed (see readSyncState).
+ */
+async function listBankDocs(rest, token, categoryId = null) {
   const ids = [];
   let cursor = null;
+  const filter = categoryId
+    ? { field: { fieldPath: 'categoryId' }, op: 'EQUAL', value: { stringValue: categoryId } }
+    : { field: { fieldPath: 'bank' }, op: 'EQUAL', value: { stringValue: BANK } };
   for (;;) {
     const structuredQuery = {
       from: [{ collectionId: 'questions' }],
-      where: {
-        fieldFilter: { field: { fieldPath: 'bank' }, op: 'EQUAL', value: { stringValue: BANK } },
-      },
+      where: { fieldFilter: filter },
       orderBy: [{ field: { fieldPath: '__name__' } }],
-      select: { fields: [{ fieldPath: 'categoryId' }] },
+      select: { fields: [{ fieldPath: 'bank' }] },
       limit: 500,
     };
     if (cursor) structuredQuery.startAt = { values: [{ referenceValue: cursor }], before: false };
     const res = await rest.firestoreRequest(token, 'POST', ':runQuery', { structuredQuery });
-    const docs = (res || []).filter((r) => r.document).map((r) => r.document.name);
-    ids.push(...docs.map((n) => n.split('/').pop()));
+    const docs = (res || []).filter((r) => r.document);
+    for (const d of docs) {
+      if (d.document.fields?.bank?.stringValue === BANK) ids.push(d.document.name.split('/').pop());
+    }
     if (docs.length < 500) return ids;
-    cursor = docs[docs.length - 1];
+    cursor = docs[docs.length - 1].document.name;
   }
 }
 
+/** Short, order-independent fingerprint of a list of strings. */
+function fingerprint(values) {
+  return crypto.createHash('sha1').update(values.slice().sort().join('\n')).digest('hex').slice(0, 16);
+}
+
+/**
+ * Sync state written after every successful seed: one fingerprint per category's bank ids
+ * plus one for the category catalog. Lives in `_meta/soruBankasi`, which no client rule
+ * matches (only this privileged REST script reads it). Costs one read instead of ~5k.
+ */
+const STATE_PATH = '/_meta/soruBankasi';
+
+async function readSyncState(rest, token) {
+  try {
+    const d = await rest.firestoreRequest(token, 'GET', STATE_PATH);
+    const f = d.fields || {};
+    const bank = {};
+    for (const [k, v] of Object.entries(f.bank?.mapValue?.fields || {})) bank[k] = v.stringValue;
+    return { catalog: f.catalog?.stringValue || null, snapshot: f.snapshot?.stringValue || null, bank };
+  } catch (e) {
+    if (String(e.message).includes('HTTP 404')) return null;
+    throw e;
+  }
+}
+
+async function writeSyncState(rest, token, state) {
+  await rest.firestoreRequest(token, 'PATCH', STATE_PATH, {
+    fields: rest.firestoreValue({ ...state, updatedAt: Date.now() }).mapValue.fields,
+  });
+}
+
 /** Writes every MEB theme and KPSS category (names/descriptions/order change with the files) and deletes retired ones. */
-async function syncCategories(rest, token, dryRun) {
+async function syncCategories(rest, token, dryRun, state) {
   const kpss = LEGACY_CATEGORIES.filter((c) => c.level === 'kpss');
   const categories = [...loadMebCategories(), ...kpss];
+  const catalog = fingerprint([...categories.map((c) => JSON.stringify(c)), ...RETIRED_CATEGORY_IDS.map((id) => `-${id}`)]);
+  if (state?.catalog === catalog && !has('--full')) {
+    console.log('Kategoriler değişmemiş, yazılmadı.');
+    return catalog;
+  }
   console.log(
     `Kategoriler: ${categories.length - kpss.length} MEB teması + ${kpss.length} KPSS konusu yazılacak, ${RETIRED_CATEGORY_IDS.length} emekli kategori silinecek.`,
   );
-  if (dryRun) return;
+  if (dryRun) return catalog;
   const base = `projects/${rest.PROJECT_ID}/databases/(default)/documents/categories/`;
   const writes = [
     ...categories.map((c) => ({
@@ -196,19 +246,85 @@ async function syncCategories(rest, token, dryRun) {
     await rest.firestoreRequest(token, 'POST', ':commit', { writes: writes.slice(i, i + 400) });
   }
   console.log('Kategoriler güncellendi.');
+  return catalog;
+}
+
+/**
+ * The app reads the whole catalog as one document (`catalog/categories`, a JSON string):
+ * 1 read per visitor instead of one per konu. Built from the live collection so legacy
+ * stubs and anything not in the repo stay in step. ~1 read per category, only when the
+ * catalog changed.
+ */
+async function writeCatalogSnapshot(rest, token) {
+  const list = [];
+  let pageToken = '';
+  do {
+    const res = await rest.firestoreRequest(token, 'GET', `/categories?pageSize=300${pageToken ? `&pageToken=${pageToken}` : ''}`);
+    for (const d of res.documents || []) list.push({ ...fromFirestore({ mapValue: { fields: d.fields || {} } }), id: d.name.split('/').pop() });
+    pageToken = res.nextPageToken ? encodeURIComponent(res.nextPageToken) : '';
+  } while (pageToken);
+  const json = JSON.stringify(list);
+  await rest.firestoreRequest(token, 'PATCH', '/catalog/categories', {
+    fields: rest.firestoreValue({ json, count: list.length, updatedAt: Date.now() }).mapValue.fields,
+  });
+  console.log(`Kategori özeti yazıldı (catalog/categories): ${list.length} konu, ${Math.round(json.length / 1024)} KB.`);
+}
+
+/** Firestore REST value → plain JS. */
+function fromFirestore(v) {
+  if ('stringValue' in v) return v.stringValue;
+  if ('integerValue' in v) return Number(v.integerValue);
+  if ('doubleValue' in v) return v.doubleValue;
+  if ('booleanValue' in v) return v.booleanValue;
+  if ('nullValue' in v) return null;
+  if ('timestampValue' in v) return v.timestampValue;
+  if ('arrayValue' in v) return (v.arrayValue.values || []).map(fromFirestore);
+  if ('mapValue' in v) {
+    const out = {};
+    for (const [k, x] of Object.entries(v.mapValue.fields || {})) out[k] = fromFirestore(x);
+    return out;
+  }
+  return null;
 }
 
 async function seed(questions) {
   const rest = require('./firebase-rest');
   const dryRun = has('--dry-run');
   const token = rest.readFirebaseToken();
-  await syncCategories(rest, token, dryRun);
-  const existing = new Set(await listBankDocs(rest, token));
-  const wanted = new Set(questions.map((q) => q.id));
-  const toWrite = questions.filter((q) => !existing.has(q.id));
+  const state = has('--full') ? null : await readSyncState(rest, token);
+  const catalog = await syncCategories(rest, token, dryRun, state);
+  const snapshot = state?.snapshot === catalog ? catalog : null;
+  if (!dryRun && !snapshot) await writeCatalogSnapshot(rest, token);
+
+  const localByCat = new Map();
+  for (const q of questions) {
+    if (!localByCat.has(q.categoryId)) localByCat.set(q.categoryId, []);
+    localByCat.get(q.categoryId).push(q.id);
+  }
+  const localPrints = {};
+  for (const [cat, ids] of localByCat) localPrints[cat] = fingerprint(ids);
+
+  let existing;
+  let scope; // categories whose live ids were listed; null = all
+  if (!state) {
+    console.log('Eşitleme kaydı yok (ya da --full): tüm banka listeleniyor (~1 okuma/soru).');
+    existing = new Set(await listBankDocs(rest, token));
+    scope = null;
+  } else {
+    const changed = [...new Set([...Object.keys(localPrints), ...Object.keys(state.bank)])].filter(
+      (cat) => localPrints[cat] !== state.bank[cat],
+    );
+    console.log(`Değişen kategori: ${changed.length} (diğerleri son eşitlemeyle aynı, okunmadı).`);
+    existing = new Set();
+    for (const cat of changed) for (const id of await listBankDocs(rest, token, cat)) existing.add(id);
+    scope = new Set(changed);
+  }
+  const inScope = (q) => !scope || scope.has(q.categoryId);
+  const wanted = new Set(questions.filter(inScope).map((q) => q.id));
+  const toWrite = questions.filter((q) => inScope(q) && !existing.has(q.id));
   const toDelete = [...existing].filter((id) => !wanted.has(id));
   console.log(
-    `Firestore'da ${existing.size} banka sorusu var. Yeni: ${toWrite.length}, kaldırılacak: ${toDelete.length}.`,
+    `Firestore'da incelenen ${existing.size} banka sorusu var. Yeni: ${toWrite.length}, kaldırılacak: ${toDelete.length}.`,
   );
   if (dryRun) return;
   const now = Date.now();
@@ -225,6 +341,13 @@ async function seed(questions) {
     console.log(`  ${Math.min(i + 400, writes.length)}/${writes.length} işlem tamam`);
   }
   console.log(`Bitti: ${toWrite.length} soru yazıldı, ${toDelete.length} soru kaldırıldı.`);
+  const same =
+    state &&
+    state.catalog === catalog &&
+    state.snapshot === catalog &&
+    Object.keys(state.bank).length === Object.keys(localPrints).length &&
+    Object.entries(localPrints).every(([cat, fp]) => state.bank[cat] === fp);
+  if (!same) await writeSyncState(rest, token, { catalog, snapshot: catalog, bank: localPrints });
   if (!has('--draft') && !has('--no-notify')) await announceNewQuestions(rest, token, toWrite, now);
 }
 
@@ -307,4 +430,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { loadBank, docId, toDoc };
+module.exports = { loadBank, docId, toDoc, seed };

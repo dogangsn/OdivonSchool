@@ -51,6 +51,27 @@ export function denemeCategories(all: TestCategory[], grade: number): TestCatego
 }
 
 /** Kişisel deneme sınavları: havuzdan kurma, kaydetme, geçmiş. */
+/** En az bu kadar soru okunur; rotasyon görülmemiş soruyu bu pencereden seçer. */
+const SAMPLE_MIN = 6;
+
+/**
+ * How many questions each konu may have to supply: its share of every part it belongs to,
+ * times 3 so the rotation can still prefer unseen questions and shortages can be borrowed.
+ */
+export function sampleDemand(sessions: SessionSpec[], cats: { id: string; subject: string }[]): Map<string, number> {
+  const out = new Map<string, number>();
+  for (const s of sessions)
+    for (const x of s.sections)
+      for (const p of x.parts) {
+        const inPart = cats.filter((c) => (p.categoryIds ? p.categoryIds.includes(c.id) : matchesSubjects(c.subject, p.subjects)));
+        if (!inPart.length) continue;
+        const share = Math.ceil(p.count / inPart.length);
+        for (const c of inPart) out.set(c.id, (out.get(c.id) ?? 0) + share);
+      }
+  for (const [id, n] of out) out.set(id, Math.max(SAMPLE_MIN, n * 3));
+  return out;
+}
+
 @Injectable({ providedIn: 'root' })
 export class DenemeService {
   private firestore = inject(Firestore);
@@ -66,10 +87,12 @@ export class DenemeService {
     const ids = new Set(sessions.flatMap((s) => s.sections.flatMap((x) => x.parts.flatMap((p) => p.categoryIds ?? []))));
     const cats = denemeCategories(all, grade).filter((c) => ids.has(c.id) || matchesSubjects(c.subject, subjects));
     const questions = new Map<string, Question>();
+    const demand = sampleDemand(sessions, cats);
     const pool = await Promise.all(
       cats.map(async (c): Promise<PoolCategory> => {
         const [qs, seen] = await Promise.all([
-          firstValueFrom(this.firestoreSvc.questionsForCategory(c.id, Number.MAX_SAFE_INTEGER)).catch(() => [] as Question[]),
+          // Konu başına gerekenin birkaç katı okunur (tam havuz değil): TYT denemesi ~115 konu.
+          this.firestoreSvc.sampleQuestions(c.id, demand.get(c.id) ?? SAMPLE_MIN).catch(() => [] as Question[]),
           uid ? this.seenSvc.load(uid, c.id) : Promise.resolve({}),
         ]);
         for (const q of qs) questions.set(q.id, q);

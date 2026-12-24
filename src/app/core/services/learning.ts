@@ -6,8 +6,11 @@ import {
   doc,
   docData,
   getDoc,
+  documentId,
   getDocs,
   increment,
+  query,
+  where,
   setDoc,
   writeBatch,
 } from '@angular/fire/firestore';
@@ -69,8 +72,14 @@ export class LearningService {
     void this.seen.record(user.uid, answers.filter((a) => !a.noCard));
     try {
       const now = Date.now();
-      const deck = await getDocs(collection(this.firestore, `users/${user.uid}/reviewCards`));
-      const byId = new Map(deck.docs.map((d) => [d.id, d.data() as ReviewCard]));
+      // Yalnızca cevaplanan soruların kartları okunur (tüm deste değil: her test için yüzlerce okuma).
+      const ids = [...new Set(answers.filter((a) => !a.noCard).map((a) => a.questionId))];
+      const byId = new Map<string, ReviewCard>();
+      for (let i = 0; i < ids.length; i += 30) {
+        const part = ids.slice(i, i + 30);
+        const snap = await getDocs(query(collection(this.firestore, `users/${user.uid}/reviewCards`), where(documentId(), 'in', part)));
+        for (const d of snap.docs) byId.set(d.id, d.data() as ReviewCard);
+      }
       const batch = writeBatch(this.firestore);
       let writes = 0;
       for (const a of answers) {

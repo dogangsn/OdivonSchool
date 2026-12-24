@@ -3,9 +3,9 @@ import { registerLocaleData } from '@angular/common';
 import localeTr from '@angular/common/locales/tr';
 import { provideRouter } from '@angular/router';
 import { InstallService } from './core/services/install';
-import { initializeApp, provideFirebaseApp } from '@angular/fire/app';
+import { getApp, initializeApp, provideFirebaseApp } from '@angular/fire/app';
 import { getAuth, provideAuth } from '@angular/fire/auth';
-import { getFirestore, provideFirestore } from '@angular/fire/firestore';
+import { initializeFirestore, persistentLocalCache, persistentMultipleTabManager, provideFirestore } from '@angular/fire/firestore';
 import { getFunctions, provideFunctions } from '@angular/fire/functions';
 
 import { routes } from './app.routes';
@@ -24,7 +24,11 @@ export const appConfig: ApplicationConfig = {
     provideRouter(routes),
     provideFirebaseApp(() => initializeApp(environment.firebase)),
     provideAuth(() => getAuth()),
-    provideFirestore(() => getFirestore()),
+    // IndexedDB önbelleği: read-cache.ts sık okunan sorguları buradan ücretsiz okur
+    // (Spark planında günlük okuma kotası var). Tarayıcı desteklemezse bellek önbelleğine düşer.
+    provideFirestore(() =>
+      initializeFirestore(getApp(), { localCache: persistentLocalCache({ tabManager: persistentMultipleTabManager() }) })
+    ),
     provideFunctions(() => getFunctions()),
     // Yeni sürüm yayınlandıysa depolamayı temizle ve oturumu kapat.
     provideAppInitializer(() => inject(AppVersionService).init()),
