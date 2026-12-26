@@ -220,7 +220,9 @@ export class SeoService {
 
     const title = notFound ? `Sayfa bulunamadı | ${SITE_NAME}` : !page ? DEFAULT_TITLE : page.title === DEFAULT_TITLE ? DEFAULT_TITLE : `${page.title} | ${SITE_NAME}`;
     const description = page?.description ?? DEFAULT_DESCRIPTION;
-    const canonical = SITE_URL + (path === '/' ? '/' : path);
+    // /ders/:slug, aynı konunun defter notuna bağlanır (içerik o sayfada; kopya sayılmasın).
+    const ders = path.match(/^\/ders\/([^/]+)$/);
+    const canonical = SITE_URL + (path === '/' ? '/' : ders ? `/defter-notlari/${ders[1]}` : path);
 
     this.title.setTitle(title);
     this.meta.updateTag({ name: 'description', content: description });

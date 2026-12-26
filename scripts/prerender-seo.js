@@ -153,6 +153,28 @@ function loadAllNotebookNotes() {
   return all;
 }
 
+/** src/app/core/minik.ts içinden okul öncesi etkinliklerini çıkarır (/minik sayfası gövdesi için). */
+function loadMinikActivities() {
+  try {
+    const src = fs.readFileSync(path.join(ROOT, 'src', 'app', 'core', 'minik.ts'), 'utf8');
+    const start = src.indexOf('export const MINIK_ACTIVITIES');
+    const end = src.indexOf('];', start);
+    if (start === -1 || end === -1) return [];
+    const block = src.slice(start, end);
+    const pick = (line, key) => {
+      const m = line.match(new RegExp(`${key}:\\s*'((?:\\\\'|[^'])*)'`));
+      return m ? m[1].replace(/\\'/g, "'") : '';
+    };
+    return block
+      .split('\n')
+      .filter((l) => l.includes("id: '"))
+      .map((l) => ({ id: pick(l, 'id'), title: pick(l, 'title'), area: pick(l, 'area'), goal: pick(l, 'goal'), home: pick(l, 'home') }))
+      .filter((a) => a.id && a.title);
+  } catch {
+    return [];
+  }
+}
+
 function breadcrumbLd(items) {
   return {
     '@type': 'BreadcrumbList',
@@ -166,9 +188,9 @@ function breadcrumbLd(items) {
 }
 
 /** Şablon HTML'i ilgili sayfanın meta, JSON-LD ve semantik gövdesiyle doldurur. */
-function renderPage({ route, title, description, ldGraph, bodyHtml }) {
+function renderPage({ route, title, description, ldGraph, bodyHtml, canonicalRoute }) {
   const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
-  const canonical = SITE + route;
+  const canonical = SITE + (canonicalRoute || route);
   const desc = clip(description, 160);
 
   let html = template;
@@ -316,8 +338,27 @@ for (const [route, meta] of Object.entries(staticPages)) {
       '</section>';
   }
 
+  let extraHtml = '';
+  if (route === '/minik') {
+    const acts = loadMinikActivities();
+    if (acts.length) {
+      extraHtml =
+        '<section><h2>Oyunlar ve Kazanımlar</h2>' +
+        acts
+          .map(
+            (a) =>
+              `<h3><a href="/minik/${escHtml(a.id)}">${escHtml(a.title)}</a> (${escHtml(a.area)})</h3>` +
+              `<p>${escHtml(a.goal)}</p><p><strong>Evde birlikte yapın:</strong> ${escHtml(a.home)}</p>`,
+          )
+          .join('') +
+        '</section>' +
+        '<section><h2>Veliler İçin</h2><p>Minik, 4-6 yaş arası çocuklar için reklamsız ve sesli yönergeli bir okul öncesi alanıdır. ' +
+        'Veli köşesinden günlük oyun süresini ve yaş grubunu ayarlayabilir, her oyunun yanındaki “evde birlikte yapın” önerileriyle öğrenmeyi günlük hayata taşıyabilirsiniz.</p></section>';
+    }
+  }
+
   const bodyHtml =
-    `<main><h1>${escHtml(meta.title)}</h1><p>${escHtml(meta.description)}</p>${faqHtml}` +
+    `<main><h1>${escHtml(meta.title)}</h1><p>${escHtml(meta.description)}</p>${extraHtml}${faqHtml}` +
     `<nav><a href="/">Ana Sayfa</a> · <a href="/defter-notlari">Defter Notları</a> · <a href="/araclar">Sınıf Araçları</a> · <a href="/kategoriler">Testler</a></nav></main>`;
 
   writeRoute(route, renderPage({ route, title: meta.title, description: meta.description, ldGraph, bodyHtml }));
@@ -501,8 +542,53 @@ for (const b of books) {
       inLanguage: 'tr-TR',
     },
   ];
-  const bodyHtml = `<main><h1>${escHtml(b.title)}</h1><p>${escHtml(description)}</p><nav><a href="/kutuphane">Tüm MEB Ders Kitapları</a></nav></main>`;
+  const levelName = { ilkokul: 'İlkokul', ortaokul: 'Ortaokul', lise: 'Lise' }[b.level] || '';
+  const sameGrade = books.filter((x) => x.id !== b.id && x.grade === b.grade);
+  const notes = indexList.filter((n) => n.hasNote !== false && n.grade === b.grade && n.subject === b.subject);
+  const bodyHtml =
+    `<main><h1>${escHtml(b.title)}</h1>` +
+    `<p>${escHtml(b.grade)}. Sınıf ${escHtml(b.subject)} dersi için Millî Eğitim Bakanlığı'nın (MEB) Türkiye Yüzyılı Maarif Modeli ders kitabı` +
+    `${b.volume ? `, ${escHtml(b.volume)}. kitap` : ''}. ${levelName ? `${levelName} ` : ''}öğrencileri bu kitabı indirmeden, sayfa çevirerek tarayıcıda okuyabilir; ` +
+    `kaldığı sayfayı kaydedebilir, sayfalara not ekleyebilir ve kalemle çizebilir.</p>` +
+    `<ul><li>Sınıf: ${escHtml(b.grade)}. Sınıf</li><li>Ders: ${escHtml(b.subject)}</li>` +
+    `${b.volume ? `<li>Cilt: ${escHtml(b.volume)}. Kitap</li>` : ''}<li>Yayıncı: MEB</li></ul>` +
+    (notes.length
+      ? `<section><h2>${escHtml(b.grade)}. Sınıf ${escHtml(b.subject)} Konu Anlatımları</h2><ul>` +
+        notes.map((n) => `<li><a href="/defter-notlari/${encodeURIComponent(n.slug)}">${escHtml(n.title)}</a></li>`).join('') +
+        '</ul></section>'
+      : '') +
+    (sameGrade.length
+      ? `<section><h2>${escHtml(b.grade)}. Sınıf Diğer Ders Kitapları</h2><ul>` +
+        sameGrade.map((x) => `<li><a href="/kutuphane/${x.id}">${escHtml(x.title)}</a></li>`).join('') +
+        '</ul></section>'
+      : '') +
+    `<nav><a href="/kutuphane">Tüm MEB Ders Kitapları</a></nav></main>`;
   writeRoute(route, renderPage({ route, title, description, ldGraph, bodyHtml }));
+  written++;
+}
+
+// 6. İnteraktif Mini Ders (/ders/:slug) — içerik defter notuyla aynı konu; canonical defter notunu gösterir
+// (aksi halde ham HTML'de ana sayfa canonical'ı kalıyor, Google bu sayfaları ana sayfanın kopyası sanıyordu).
+for (const item of indexList) {
+  if (item.hasNote === false) continue;
+  const route = `/ders/${encodeURIComponent(item.slug)}`;
+  const noteRoute = `/defter-notlari/${encodeURIComponent(item.slug)}`;
+  const full = allNotes.get(item.slug);
+  const title = `${item.grade}. Sınıf ${item.subject}: ${item.title} — İnteraktif Mini Ders`;
+  const description = `${item.grade}. sınıf ${item.subject} "${item.title}" konusunu adım adım etkileşimli kartlar ve hızlı sorularla öğren.`;
+  const ldGraph = [
+    breadcrumbLd([
+      ['Ana Sayfa', '/'],
+      ['Defter Notları', '/defter-notlari'],
+      [`${item.grade}. Sınıf ${item.subject}: ${item.title}`, noteRoute],
+    ]),
+  ];
+  const intro = full?.note?.intro || item.intro || '';
+  const bodyHtml =
+    `<main><h1>${escHtml(title)}</h1><p>${escHtml(description)}</p>` +
+    (intro ? `<p>${escHtml(intro)}</p>` : '') +
+    `<p><a href="${noteRoute}">${escHtml(item.title)} konu anlatımı ve defter notu</a></p></main>`;
+  writeRoute(route, renderPage({ route, title, description, ldGraph, bodyHtml, canonicalRoute: noteRoute }));
   written++;
 }
 
