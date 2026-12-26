@@ -1,0 +1,70 @@
+<section class="dp" [class.compact]="compact()" aria-labelledby="dp-title">
+  <div class="dp-bg" aria-hidden="true">
+    <span class="dp-spark s1"></span><span class="dp-spark s2"></span><span class="dp-spark s3"></span>
+  </div>
+
+  <div class="dp-copy">
+    <div class="dp-badge"><span class="dp-live"></span> CANLI · Gerçek zamanlı yarış</div>
+    <h2 id="dp-title" class="dp-title">
+      Arkadaşına meydan oku, <span>ilk doğru bilen kazansın!</span> ⚔️
+    </h2>
+    @if (!compact()) {
+      <p class="dp-sub">
+        Aynı soru aynı anda iki ekranda açılır. Hızlı ve doğru olan puanı kapar. Sınıfının konularıyla oyna, arkadaş liginde zirveye çık.
+      </p>
+      <ol class="dp-steps">
+        <li><b>1</b> Dersini ve konunu seç</li>
+        <li><b>2</b> Oda kodunu arkadaşına gönder</li>
+        <li><b>3</b> Aynı anda çöz, kazananı gör</li>
+      </ol>
+    }
+
+    <div class="dp-actions">
+      <a routerLink="/duello" class="dp-cta">
+        <span class="dp-cta-ico">⚔️</span>
+        <span>{{ signedIn() ? 'Hemen Düello Başlat' : 'Ücretsiz Düelloya Başla' }}</span>
+        <span class="dp-cta-arrow">→</span>
+      </a>
+      <form class="dp-join" (submit)="join($event)">
+        <input
+          [value]="code()"
+          (input)="onCode($any($event.target).value)"
+          maxlength="8"
+          autocomplete="off"
+          autocapitalize="characters"
+          placeholder="Oda kodu"
+          aria-label="Oda kodu ile katıl"
+          [class.err]="codeError()"
+        />
+        <button type="submit">Katıl</button>
+      </form>
+    </div>
+    @if (codeError()) {
+      <p class="dp-err">Kod 6 karakter olmalı, ör. K7M4PX.</p>
+    } @else if (!signedIn()) {
+      <p class="dp-note">Ücretsiz üyelikle her gün 5 düello hakkı. Pro üyelikte sınırsız.</p>
+    }
+  </div>
+
+  <div class="dp-arena" aria-hidden="true">
+    <div class="dp-player me">
+      <div class="dp-ava">🦊</div>
+      <span class="dp-name">Sen</span>
+      <span class="dp-score">3</span>
+    </div>
+    <div class="dp-vs"><span>VS</span></div>
+    <div class="dp-player rival">
+      <div class="dp-ava">🐼</div>
+      <span class="dp-name">Arkadaşın</span>
+      <span class="dp-score">2</span>
+    </div>
+    <div class="dp-q">
+      <div class="dp-q-top"><span>Soru 6/10</span><span class="dp-timer"><i></i></span></div>
+      <p>8 × 7 kaçtır?</p>
+      <div class="dp-opts">
+        <span>54</span><span class="ok">56 ✔</span><span>58</span><span>64</span>
+      </div>
+      <div class="dp-first">⚡ İlk doğru: <b>Sen</b> · +1</div>
+    </div>
+  </div>
+</section>

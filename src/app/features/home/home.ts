@@ -2,10 +2,11 @@ import { Component, inject, signal } from '@angular/core';
 import { RouterLink } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { AuthService } from '../../core/services/auth';
+import { DuelPromo } from '../duel-live/duel-promo/duel-promo';
 
 @Component({
   selector: 'app-home',
-  imports: [RouterLink],
+  imports: [RouterLink, DuelPromo],
   templateUrl: './home.html',
   styleUrl: './home.scss',
 })
