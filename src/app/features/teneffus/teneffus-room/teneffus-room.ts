@@ -14,6 +14,20 @@ import { WordChainBoard } from '../games/word-chain-board';
 import { RpsBoard } from '../games/rps-board';
 import { MemoryVsBoard } from '../games/memory-vs-board';
 import { DrawGuessBoard } from '../games/draw-guess-board';
+import { MangalaBoard } from '../games/mangala-board';
+import { DotsBoxesBoard } from '../games/dots-boxes-board';
+import { MastermindBoard } from '../games/mastermind-board';
+import { ReversiBoard } from '../games/reversi-board';
+import { WordleVsBoard } from '../games/wordle-vs-board';
+import { BoggleBoard } from '../games/boggle-board';
+import { AnagramBoard } from '../games/anagram-board';
+import { CodenamesBoard } from '../games/codenames-board';
+import { SpyfallBoard } from '../games/spyfall-board';
+import { TurkeyMapBoard } from '../games/turkey-map-board';
+import { TriviaTfBoard } from '../games/trivia-tf-board';
+import { ReactionBoard } from '../games/reaction-board';
+import { StroopBoard } from '../games/stroop-board';
+import { TargetNumBoard } from '../games/target-num-board';
 
 @Component({
   selector: 'app-teneffus-room',
@@ -30,6 +44,20 @@ import { DrawGuessBoard } from '../games/draw-guess-board';
     RpsBoard,
     MemoryVsBoard,
     DrawGuessBoard,
+    MangalaBoard,
+    DotsBoxesBoard,
+    MastermindBoard,
+    ReversiBoard,
+    WordleVsBoard,
+    BoggleBoard,
+    AnagramBoard,
+    CodenamesBoard,
+    SpyfallBoard,
+    TurkeyMapBoard,
+    TriviaTfBoard,
+    ReactionBoard,
+    StroopBoard,
+    TargetNumBoard,
   ],
   templateUrl: './teneffus-room.html',
   styleUrl: './teneffus-room.scss',

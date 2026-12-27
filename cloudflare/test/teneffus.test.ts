@@ -13,8 +13,8 @@ const ctx: EngineContext = { gradeBand: 'ortaokul', classroomMode: false, hostUi
 async function run() {
   const now = 1_700_000_000_000;
 
-  // 1. Katalogdaki 11 oyunun hepsi registry'de kayıtlı olmalı
-  assert.equal(TENEFFUS_GAMES.length, 11);
+  // 1. Katalogdaki 25 oyunun hepsi registry'de kayıtlı olmalı
+  assert.equal(TENEFFUS_GAMES.length, 25);
   for (const g of TENEFFUS_GAMES) {
     assert.ok(getEngine(g.id), `Engine missing for ${g.id}`);
   }
@@ -136,7 +136,76 @@ async function run() {
     assert.equal(dv2.word, null, 'Tahminci kelimeyi görmemeli');
   }
 
-  console.log('✓ teneffus.test.ts: 11 oyun motoru + gizli bilgi + hibrit kimlik testleri geçti');
+  // 9. Yeni 14 oyun: Mangala, Dots&Boxes, Mastermind, Reversi, Wordle, Boggle, Anagram, Codenames, Spyfall, TurkeyMap, Trivia, Reaction, Stroop, TargetNum
+  {
+    const p3: EnginePlayer = { uid: 'u3', name: 'Mehmet', isBot: false, team: 'A' };
+
+    const mg = getEngine('mangala');
+    const mst = mg.createInitialState([p1, p2], mg.defaultConfig(), now, ctx);
+    assert.equal(mg.applyAction(mst, 'u1', { kind: 'sow', pit: 2 }, now, ctx).ok, true);
+
+    const db = getEngine('dots_boxes');
+    const dbst = db.createInitialState([p1, p2], db.defaultConfig(), now, ctx);
+    assert.equal(db.applyAction(dbst, 'u1', { kind: 'edge', orient: 'h', index: 0 }, now, ctx).ok, true);
+
+    const mm = getEngine('mastermind');
+    const mmst = mm.createInitialState([p1, p2], mm.defaultConfig(), now, ctx);
+    assert.equal(mm.applyAction(mmst, 'u1', { kind: 'guess', code: '1234' }, now, ctx).ok, true);
+
+    const rv = getEngine('reversi');
+    const rvst = rv.createInitialState([p1, p2], rv.defaultConfig(), now, ctx);
+    const rvView = rv.projectState(rvst, 'u1', 'player') as { validMoves: number[] };
+    assert.ok(rvView.validMoves.length > 0);
+    assert.equal(rv.applyAction(rvst, 'u1', { kind: 'place', cell: rvView.validMoves[0] }, now, ctx).ok, true);
+
+    const wl = getEngine('wordle_vs');
+    const wlst = wl.createInitialState([p1, p2], wl.defaultConfig(), now, ctx);
+    assert.equal(wl.applyAction(wlst, 'u1', { kind: 'guess', word: 'KALEM' }, now, ctx).ok, true);
+
+    const bg = getEngine('boggle');
+    const bgst = bg.createInitialState([p1, p2], bg.defaultConfig(), now, ctx);
+    assert.ok(bg.projectState(bgst, 'u1', 'player'));
+
+    const an = getEngine('anagram');
+    const anst = an.createInitialState([p1, p2], an.defaultConfig(), now, ctx);
+    assert.ok(an.projectState(anst, 'u1', 'player'));
+
+    const cn = getEngine('codenames');
+    const cnst = cn.createInitialState([p1, p2, p3], cn.defaultConfig(), now, ctx);
+    const cnSpy = cn.projectState(cnst, 'u1', 'player') as { cards: { color: string | null }[] };
+    const cnOp = cn.projectState(cnst, 'u3', 'player') as { cards: { color: string | null }[] };
+    assert.ok(cnSpy.cards.every((c) => c.color !== null), 'Kaptan renkleri görmeli');
+    assert.ok(cnOp.cards.every((c) => c.color === null), 'Tahminci kapalı kart renklerini görmemeli');
+
+    const sf = getEngine('spyfall');
+    const sfst = sf.createInitialState([p1, p2, p3], sf.defaultConfig(), now, ctx);
+    const sfViews = [p1, p2, p3].map((p) => sf.projectState(sfst, p.uid, 'player') as { isSpy: boolean; myLocation: string | null });
+    assert.equal(sfViews.filter((v) => v.isSpy).length, 1, 'Tam 1 casus olmalı');
+    assert.equal(sfViews.find((v) => v.isSpy)?.myLocation, null, 'Casus mekânı görmemeli');
+
+    const tm = getEngine('turkey_map');
+    const tmst = tm.createInitialState([p1, p2], tm.defaultConfig(), now, ctx);
+    assert.equal(tm.applyAction(tmst, 'u1', { kind: 'pin', x: 0.39, y: 0.38 }, now, ctx).ok, true);
+
+    const tr = getEngine('trivia_tf');
+    const trst = tr.createInitialState([p1, p2], tr.defaultConfig(), now, ctx);
+    assert.equal(tr.applyAction(trst, 'u1', { kind: 'answer', value: true }, now, ctx).ok, true);
+
+    const rx = getEngine('reaction');
+    const rxst = rx.createInitialState([p1, p2], rx.defaultConfig(), now, ctx);
+    assert.equal(rx.applyAction(rxst, 'u1', { kind: 'tap' }, now, ctx).ok, true);
+
+    const st = getEngine('stroop');
+    const stst = st.createInitialState([p1, p2], st.defaultConfig(), now, ctx);
+    assert.equal(st.applyAction(stst, 'u1', { kind: 'pick', colorId: 'red' }, now, ctx).ok, true);
+
+    const tn = getEngine('target_num');
+    const tnst = tn.createInitialState([p1, p2], tn.defaultConfig(), now, ctx);
+    const tnView = tn.projectState(tnst, 'u1', 'player') as { numbers: number[] };
+    assert.equal(tn.applyAction(tnst, 'u1', { kind: 'submit', expr: `${tnView.numbers[0]} + ${tnView.numbers[1]}` }, now, ctx).ok, true);
+  }
+
+  console.log('✓ teneffus.test.ts: 25 oyun motoru + gizli bilgi + hibrit kimlik testleri geçti');
 }
 
 run().catch((err) => {

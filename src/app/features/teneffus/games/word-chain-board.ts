@@ -52,22 +52,23 @@ import type { TeneffusPlayerView } from '../../../models/teneffus/protocol';
     </div>
   `,
   styles: `
-    .wc-wrap { display: flex; flex-direction: column; align-items: center; gap: 1rem; width: 100%; }
-    .wc-hero { display: flex; align-items: center; gap: 1rem; background: #f0fdfa; border: 2px solid #5eead4; border-radius: 16px; padding: 1rem 1.3rem; width: min(560px, 100%); }
-    .req-letter { width: 64px; height: 64px; border-radius: 16px; background: #0d9488; color: #fff; font-size: 2.2rem; font-weight: 900; display: grid; place-items: center; flex-shrink: 0; }
+    .wc-wrap { display: flex; flex-direction: column; align-items: center; gap: 1.1rem; width: 100%; }
+    .wc-hero { display: flex; align-items: center; gap: 1.1rem; background: linear-gradient(135deg, #042f2e, #115e59); color: #fff; border-radius: 20px; padding: 1.1rem 1.45rem; width: min(580px, 100%); box-shadow: 0 16px 36px rgba(17, 94, 89, 0.3); }
+    .req-letter { width: 68px; height: 68px; border-radius: 18px; background: linear-gradient(135deg, #2dd4bf, #0d9488); color: #042f2e; font-size: 2.4rem; font-weight: 900; display: grid; place-items: center; flex-shrink: 0; box-shadow: 0 0 24px rgba(45, 212, 191, 0.55); animation: wc-pop 0.32s cubic-bezier(0.34, 1.56, 0.64, 1); }
+    @keyframes wc-pop { from { transform: scale(0.5); } to { transform: scale(1); } }
     .wc-hero h3 { margin: 0 0 0.2rem; }
-    .wc-hero p { margin: 0; color: #115e59; font-weight: 700; }
-    .chain-list { display: flex; flex-wrap: wrap; gap: 0.45rem; justify-content: center; max-width: 680px; }
-    .chain-chip { background: #fff; border: 1px solid #cbd5e1; border-radius: 12px; padding: 0.35rem 0.7rem; display: flex; flex-direction: column; align-items: center; }
-    .chain-chip small { font-size: 0.68rem; color: #64748b; }
-    .chain-chip strong { font-size: 0.98rem; color: #0f172a; }
-    .wc-input { display: flex; gap: 0.5rem; width: min(440px, 100%); }
-    .wc-input input { flex: 1; padding: 0.7rem 0.9rem; border-radius: 12px; border: 2px solid #0d9488; font-size: 1.05rem; font-weight: 700; }
-    .wc-input button { padding: 0.7rem 1.1rem; border-radius: 12px; border: none; background: #0d9488; color: #fff; font-weight: 800; cursor: pointer; }
-    .wc-players { display: flex; flex-wrap: wrap; gap: 0.45rem; justify-content: center; }
-    .p-tag { padding: 0.35rem 0.75rem; border-radius: 999px; background: #f1f5f9; font-weight: 700; font-size: 0.84rem; }
-    .p-tag.turn { background: #ccfbf1; border: 2px solid #0d9488; }
-    .p-tag.out { background: #fee2e2; color: #991b1b; text-decoration: line-through; }
+    .wc-hero p { margin: 0; color: #99f6e4; font-weight: 700; }
+    .chain-list { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; max-width: 700px; }
+    .chain-chip { background: #fff; border: 2px solid #99f6e4; border-radius: 14px; padding: 0.4rem 0.85rem; display: flex; flex-direction: column; align-items: center; box-shadow: 0 4px 10px rgba(13, 148, 136, 0.1); animation: wc-pop 0.25s ease; }
+    .chain-chip small { font-size: 0.68rem; color: #64748b; font-weight: 700; }
+    .chain-chip strong { font-size: 1.02rem; color: #0f172a; }
+    .wc-input { display: flex; gap: 0.55rem; width: min(460px, 100%); }
+    .wc-input input { flex: 1; padding: 0.75rem 1rem; border-radius: 13px; border: 2.5px solid #0d9488; font-size: 1.08rem; font-weight: 800; }
+    .wc-input button { padding: 0.75rem 1.25rem; border-radius: 13px; border: none; background: #0d9488; color: #fff; font-weight: 900; cursor: pointer; box-shadow: 0 4px 0 #115e59; }
+    .wc-players { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+    .p-tag { padding: 0.4rem 0.85rem; border-radius: 999px; background: #f1f5f9; font-weight: 800; font-size: 0.86rem; }
+    .p-tag.turn { background: #ccfbf1; border: 2px solid #0d9488; color: #115e59; transform: scale(1.06); }
+    .p-tag.out { background: #fee2e2; color: #991b1b; text-decoration: line-through; opacity: 0.75; }
   `,
 })
 export class WordChainBoard {

@@ -257,7 +257,7 @@ export class TeneffusRoom extends DurableObject<Env> {
       ready: true,
       left: false,
       score: 0,
-      team: body.config.gameId === 'tabu' ? (idx % 2 === 0 ? 'A' : 'B') : null,
+      team: body.config.gameId === 'tabu' || body.config.gameId === 'codenames' ? (idx % 2 === 0 ? 'A' : 'B') : null,
       activeSeat: true,
       disconnectedAt: null,
     }));
@@ -376,7 +376,7 @@ export class TeneffusRoom extends DurableObject<Env> {
       uid: p.uid,
       name: p.name,
       isBot: p.isBot,
-      team: s.config.gameId === 'tabu' ? (p.team ?? (idx % 2 === 0 ? 'A' : 'B')) : p.team,
+      team: s.config.gameId === 'tabu' || s.config.gameId === 'codenames' ? (p.team ?? (idx % 2 === 0 ? 'A' : 'B')) : p.team,
     }));
     // Takım atamalarını sakla
     for (const ep of enginePlayers) {
@@ -456,7 +456,7 @@ export class TeneffusRoom extends DurableObject<Env> {
             ready: s.config.vsBot || s.config.classroomMode,
             left: false,
             score: 0,
-            team: s.config.gameId === 'tabu' ? (activeCount % 2 === 0 ? 'A' : 'B') : null,
+            team: s.config.gameId === 'tabu' || s.config.gameId === 'codenames' ? (activeCount % 2 === 0 ? 'A' : 'B') : null,
             activeSeat: s.phase === 'lobby',
             disconnectedAt: null,
           };

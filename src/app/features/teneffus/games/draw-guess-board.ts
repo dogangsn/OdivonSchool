@@ -91,30 +91,30 @@ const COLORS = ['#0f172a', '#ef4444', '#2563eb', '#16a34a', '#eab308', '#9333ea'
     </div>
   `,
   styles: `
-    .dg-wrap { display: flex; flex-direction: column; gap: 0.9rem; width: 100%; }
-    .dg-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; background: #eef2ff; padding: 0.7rem 1rem; border-radius: 12px; }
-    .hint-word { font-family: monospace; font-size: 1.2rem; font-weight: 900; letter-spacing: 0.14em; color: #312e81; }
-    .pick-box { text-align: center; padding: 2rem; background: #f8fafc; border-radius: 16px; }
-    .pick-btns { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; }
-    .pick-btns button { padding: 0.8rem 1.4rem; border-radius: 12px; border: none; background: #4f46e5; color: #fff; font-weight: 800; font-size: 1.05rem; cursor: pointer; }
-    .dg-main { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1rem; }
+    .dg-wrap { display: flex; flex-direction: column; gap: 1rem; width: 100%; }
+    .dg-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; background: linear-gradient(135deg, #1e1b4b, #312e81); color: #fff; padding: 0.8rem 1.2rem; border-radius: 16px; }
+    .hint-word { font-family: monospace; font-size: 1.35rem; font-weight: 900; letter-spacing: 0.16em; color: #fde047; }
+    .pick-box { text-align: center; padding: 2.2rem; background: linear-gradient(135deg, #eef2ff, #e0e7ff); border-radius: 20px; }
+    .pick-btns { display: flex; gap: 0.85rem; justify-content: center; flex-wrap: wrap; }
+    .pick-btns button { padding: 0.9rem 1.6rem; border-radius: 14px; border: none; background: linear-gradient(135deg, #4f46e5, #7c3aed); color: #fff; font-weight: 900; font-size: 1.1rem; cursor: pointer; box-shadow: 0 5px 0 #3730a3; }
+    .dg-main { display: grid; grid-template-columns: 1.55fr 1fr; gap: 1.1rem; }
     @media (max-width: 820px) { .dg-main { grid-template-columns: 1fr; } }
-    .dg-canvas { width: 100%; height: auto; background: #fff; border: 2px solid #cbd5e1; border-radius: 14px; touch-action: none; display: block; }
-    .dg-canvas.drawable { cursor: crosshair; border-color: #4f46e5; }
-    .tools-row { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.5rem; }
-    .colors { display: flex; gap: 0.3rem; }
-    .swatch { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #cbd5e1; cursor: pointer; }
-    .swatch.sel { border-color: #0f172a; transform: scale(1.18); }
-    .btn-clear { padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid #cbd5e1; background: #fff; font-weight: 700; cursor: pointer; }
-    .guess-col { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 0.85rem; display: flex; flex-direction: column; gap: 0.5rem; }
-    .guess-col h4 { margin: 0; }
-    .msg-list { flex: 1; min-height: 180px; max-height: 280px; overflow-y: auto; display: flex; flex-direction: column; gap: 0.35rem; }
-    .msg { padding: 0.35rem 0.6rem; border-radius: 8px; background: #f8fafc; font-size: 0.88rem; }
-    .msg.ok { background: #dcfce7; color: #166534; font-weight: 700; }
-    .empty { color: #94a3b8; font-size: 0.85rem; }
-    .guess-row { display: flex; gap: 0.4rem; }
-    .guess-row input { flex: 1; padding: 0.55rem 0.7rem; border-radius: 10px; border: 2px solid #cbd5e1; }
-    .guess-row button { padding: 0.55rem 0.9rem; border-radius: 10px; border: none; background: #4f46e5; color: #fff; font-weight: 700; cursor: pointer; }
+    .dg-canvas { width: 100%; height: auto; background: #fff; border: 3px solid #cbd5e1; border-radius: 18px; touch-action: none; display: block; box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1); }
+    .dg-canvas.drawable { cursor: crosshair; border-color: #6366f1; box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25); }
+    .tools-row { display: flex; align-items: center; justify-content: space-between; gap: 0.55rem; flex-wrap: wrap; margin-top: 0.65rem; background: #f8fafc; padding: 0.55rem 0.8rem; border-radius: 14px; border: 1px solid #e2e8f0; }
+    .colors { display: flex; gap: 0.35rem; }
+    .swatch { width: 28px; height: 28px; border-radius: 50%; border: 2px solid #cbd5e1; cursor: pointer; transition: transform 0.12s; }
+    .swatch.sel { border-color: #0f172a; transform: scale(1.22); }
+    .btn-clear { padding: 0.4rem 0.85rem; border-radius: 10px; border: 1.5px solid #cbd5e1; background: #fff; font-weight: 800; cursor: pointer; }
+    .guess-col { background: #fff; border: 1.5px solid #e2e8f0; border-radius: 18px; padding: 1rem; display: flex; flex-direction: column; gap: 0.6rem; }
+    .guess-col h4 { margin: 0; font-weight: 900; }
+    .msg-list { flex: 1; min-height: 180px; max-height: 290px; overflow-y: auto; display: flex; flex-direction: column; gap: 0.4rem; }
+    .msg { padding: 0.45rem 0.7rem; border-radius: 10px; background: #f8fafc; font-size: 0.9rem; }
+    .msg.ok { background: #dcfce7; color: #166534; font-weight: 800; }
+    .empty { color: #94a3b8; font-size: 0.86rem; }
+    .guess-row { display: flex; gap: 0.45rem; }
+    .guess-row input { flex: 1; padding: 0.6rem 0.8rem; border-radius: 11px; border: 2px solid #cbd5e1; font-weight: 700; }
+    .guess-row button { padding: 0.6rem 1rem; border-radius: 11px; border: none; background: #4f46e5; color: #fff; font-weight: 800; cursor: pointer; }
   `,
 })
 export class DrawGuessBoard implements AfterViewInit {

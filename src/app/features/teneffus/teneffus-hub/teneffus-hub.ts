@@ -37,11 +37,14 @@ export class TeneffusHub implements OnInit, OnDestroy {
   readonly busy = signal(false);
   readonly error = signal<string | null>(null);
 
-  // Hızlı Eşleşme modal durumu
+  // Hızlı Eşleşme modal durumu (reaktif signal ile effect her zaman dinler!)
+  readonly lobby = signal<TeneffusLobbyConnection | null>(null);
   readonly matchingGame = signal<TeneffusGameMeta | null>(null);
   readonly matchElapsedSec = signal(0);
-  private lobby: TeneffusLobbyConnection | null = null;
   private elapsedTimer: ReturnType<typeof setInterval> | null = null;
+
+  readonly lobbyError = computed(() => this.lobby()?.error() ?? null);
+  readonly lobbyWaiting = computed(() => this.lobby()?.waitingCount() ?? 1);
 
   readonly filteredGames = computed(() => {
     const f = this.filter();
@@ -51,11 +54,15 @@ export class TeneffusHub implements OnInit, OnDestroy {
   });
 
   readonly isGuest = computed(() => !this.appUser());
-  readonly displayName = computed(() => this.appUser()?.displayName || this.guestName() || this.teneffus.guestProfile()?.name || 'Misafir Oyuncu');
+  readonly displayName = computed(
+    () => this.appUser()?.displayName || this.guestName() || this.teneffus.guestProfile()?.name || 'Misafir Oyuncu',
+  );
 
   constructor() {
     effect(() => {
-      const m = this.lobby?.matchFound();
+      const conn = this.lobby();
+      if (!conn) return;
+      const m = conn.matchFound();
       if (m) {
         this.stopMatchTimer();
         this.matchingGame.set(null);
@@ -63,7 +70,8 @@ export class TeneffusHub implements OnInit, OnDestroy {
       }
     });
     effect(() => {
-      const s = this.lobby?.stats();
+      const conn = this.lobby();
+      const s = conn?.stats();
       if (s) this.stats.set(s);
     });
   }
@@ -79,7 +87,7 @@ export class TeneffusHub implements OnInit, OnDestroy {
 
   ngOnDestroy(): void {
     this.stopMatchTimer();
-    this.lobby?.close();
+    this.lobby()?.close();
   }
 
   waitingFor(id: TeneffusGameId): number {
@@ -110,27 +118,21 @@ export class TeneffusHub implements OnInit, OnDestroy {
   async quickMatch(game: TeneffusGameMeta): Promise<void> {
     this.error.set(null);
     try {
-      if (this.isGuest() && this.guestName().trim()) {
-        await this.teneffus.ensureGuest(this.guestName().trim());
+      if (this.isGuest()) {
+        const g = await this.teneffus.ensureGuest(this.guestName().trim() || undefined);
+        this.guestName.set(g.name);
       }
-      if (!this.lobby || this.lobby.status() === 'closed') {
-        this.lobby = this.teneffus.connectLobby();
+      let conn = this.lobby();
+      if (!conn || conn.status() === 'closed') {
+        conn = this.teneffus.connectLobby();
+        this.lobby.set(conn);
       }
       this.matchingGame.set(game);
       this.matchElapsedSec.set(0);
       this.stopMatchTimer();
       this.elapsedTimer = setInterval(() => this.matchElapsedSec.update((v) => v + 1), 1000);
-
-      // Lobi açılmasını bekle ve kuyruğa gir
-      const waitOpen = () => {
-        if (!this.matchingGame()) return;
-        if (this.lobby?.status() === 'open') {
-          this.lobby.joinQueue(game.id, this.gradeBand());
-        } else if (this.lobby?.status() !== 'closed') {
-          setTimeout(waitOpen, 150);
-        }
-      };
-      waitOpen();
+      // joinQueue, welcome gelene kadar otomatik bekletir ve kimlik doğrulanır doğrulanmaz kuyruğa girer!
+      conn.joinQueue(game.id, this.gradeBand());
     } catch (e: any) {
       this.matchingGame.set(null);
       this.error.set(e?.message || 'Eşleşme başlatılamadı.');
@@ -138,7 +140,7 @@ export class TeneffusHub implements OnInit, OnDestroy {
   }
 
   cancelMatch(): void {
-    this.lobby?.leaveQueue();
+    this.lobby()?.leaveQueue();
     this.matchingGame.set(null);
     this.stopMatchTimer();
   }
@@ -163,8 +165,9 @@ export class TeneffusHub implements OnInit, OnDestroy {
     this.busy.set(true);
     this.error.set(null);
     try {
-      if (this.isGuest() && this.guestName().trim()) {
-        await this.teneffus.ensureGuest(this.guestName().trim());
+      if (this.isGuest()) {
+        const g = await this.teneffus.ensureGuest(this.guestName().trim() || undefined);
+        this.guestName.set(g.name);
       }
       const { code } = await this.teneffus.createRoom({
         gameId: game.id,

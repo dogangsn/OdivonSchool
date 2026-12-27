@@ -101,17 +101,22 @@ export class TeneffusLobby extends DurableObject<Env> {
     const now = Date.now();
     // Önce aynı yaş bandından eşleştirmeye çalış; 10 sn geçenler herkesle eşleşebilir.
     const first = waiters[0];
-    const partner = waiters.slice(1).find(
-      (w) =>
-        w.att.uid !== first.att.uid &&
-        (w.att.gradeBand === first.att.gradeBand ||
-          w.att.gradeBand === 'genel' ||
-          first.att.gradeBand === 'genel' ||
-          now - (first.att.queuedAt ?? now) > 10_000),
-    );
-    if (!partner) return;
-
-    const matched = [first, partner];
+    const seen = new Set<string>([first.att.uid!]);
+    const matched = [first];
+    for (const w of waiters.slice(1)) {
+      if (matched.length >= meta.minPlayers) break;
+      if (!w.att.uid || seen.has(w.att.uid)) continue;
+      const bandOk =
+        w.att.gradeBand === first.att.gradeBand ||
+        w.att.gradeBand === 'genel' ||
+        first.att.gradeBand === 'genel' ||
+        now - (first.att.queuedAt ?? now) > 10_000;
+      if (bandOk) {
+        seen.add(w.att.uid);
+        matched.push(w);
+      }
+    }
+    if (matched.length < meta.minPlayers) return;
     // Kuyruktan düşür
     for (const m of matched) {
       m.ws.serializeAttachment({ ...m.att, gameId: null, queuedAt: null });

@@ -74,7 +74,7 @@
         <div class="players-card">
           <div class="players-head">
             <h3>Oyuncular ({{ activePlayers().length }} / {{ r.config.maxPlayers }})</h3>
-            @if (isHost() && r.gameId === 'tabu') {
+            @if (isHost() && (r.gameId === 'tabu' || r.gameId === 'codenames')) {
               <button type="button" class="mini-act" (click)="autoTeams()">🔀 Takımları Dengele</button>
             }
           </div>
@@ -90,7 +90,7 @@
                   @if (p.uid === r.hostUid) { <span class="tag host">Kurucu</span> }
                 </div>
                 <div class="p-right">
-                  @if (r.gameId === 'tabu') {
+                  @if (r.gameId === 'tabu' || r.gameId === 'codenames') {
                     <button type="button" class="team-btn" [class.a]="p.team === 'A'" (click)="setTeam(p.uid, p.team === 'A' ? 'B' : 'A')">
                       Takım {{ p.team || 'A' }}
                     </button>
@@ -161,6 +161,48 @@
             }
             @case ('draw_guess') {
               <app-draw-guess-board [view]="asAny(r.gameView)" [myUid]="myUid()" [isBoard]="isBoard()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('mangala') {
+              <app-mangala-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('dots_boxes') {
+              <app-dots-boxes-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('mastermind') {
+              <app-mastermind-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('reversi') {
+              <app-reversi-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('wordle_vs') {
+              <app-wordle-vs-board [view]="asAny(r.gameView)" [isBoard]="isBoard()" (act)="onGameAction($event)" />
+            }
+            @case ('boggle') {
+              <app-boggle-board [view]="asAny(r.gameView)" [isBoard]="isBoard()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('anagram') {
+              <app-anagram-board [view]="asAny(r.gameView)" [isBoard]="isBoard()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('codenames') {
+              <app-codenames-board [view]="asAny(r.gameView)" [myUid]="myUid()" (act)="onGameAction($event)" />
+            }
+            @case ('spyfall') {
+              <app-spyfall-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('turkey_map') {
+              <app-turkey-map-board [view]="asAny(r.gameView)" [isBoard]="isBoard()" (act)="onGameAction($event)" />
+            }
+            @case ('trivia_tf') {
+              <app-trivia-tf-board [view]="asAny(r.gameView)" [isBoard]="isBoard()" (act)="onGameAction($event)" />
+            }
+            @case ('reaction') {
+              <app-reaction-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('stroop') {
+              <app-stroop-board [view]="asAny(r.gameView)" [isBoard]="isBoard()" (act)="onGameAction($event)" />
+            }
+            @case ('target_num') {
+              <app-target-num-board [view]="asAny(r.gameView)" [isBoard]="isBoard()" (act)="onGameAction($event)" />
             }
           }
         }

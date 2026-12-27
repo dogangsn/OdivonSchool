@@ -11,6 +11,20 @@ import { wordChainEngine } from './engines/wordChain';
 import { rpsEngine } from './engines/rps';
 import { memoryVsEngine } from './engines/memoryVs';
 import { drawGuessEngine } from './engines/drawGuess';
+import { mangalaEngine } from './engines/mangala';
+import { dotsBoxesEngine } from './engines/dotsBoxes';
+import { mastermindEngine } from './engines/mastermind';
+import { reversiEngine } from './engines/reversi';
+import { wordleVsEngine } from './engines/wordleVs';
+import { boggleEngine } from './engines/boggle';
+import { anagramEngine } from './engines/anagram';
+import { codenamesEngine } from './engines/codenames';
+import { spyfallEngine } from './engines/spyfall';
+import { turkeyMapEngine } from './engines/turkeyMap';
+import { triviaTfEngine } from './engines/triviaTf';
+import { reactionEngine } from './engines/reaction';
+import { stroopEngine } from './engines/stroop';
+import { targetNumEngine } from './engines/targetNum';
 
 export const TENEFFUS_ENGINES: Record<TeneffusGameId, TeneffusGameEngine<any, any, any>> = {
   xox: xoxEngine,
@@ -24,6 +38,20 @@ export const TENEFFUS_ENGINES: Record<TeneffusGameId, TeneffusGameEngine<any, an
   rps: rpsEngine,
   memory_vs: memoryVsEngine,
   draw_guess: drawGuessEngine,
+  mangala: mangalaEngine,
+  dots_boxes: dotsBoxesEngine,
+  mastermind: mastermindEngine,
+  reversi: reversiEngine,
+  wordle_vs: wordleVsEngine,
+  boggle: boggleEngine,
+  anagram: anagramEngine,
+  codenames: codenamesEngine,
+  spyfall: spyfallEngine,
+  turkey_map: turkeyMapEngine,
+  trivia_tf: triviaTfEngine,
+  reaction: reactionEngine,
+  stroop: stroopEngine,
+  target_num: targetNumEngine,
 };
 
 export function getEngine(gameId: TeneffusGameId): TeneffusGameEngine<any, any, any> {

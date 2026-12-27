@@ -12,7 +12,8 @@ import type {
   TeneffusServerMsg,
 } from '../../models/teneffus/protocol';
 
-const GUEST_STORAGE_KEY = 'odivon_teneffus_guest_v1';
+const GUEST_STORAGE_KEY = 'odivon_teneffus_guest_tab_v2';
+const GUEST_NICK_KEY = 'odivon_teneffus_nick_v1';
 
 interface StoredGuest {
   guestToken: string;
@@ -45,6 +46,8 @@ export class TeneffusLobbyConnection {
 
   private ws: WebSocket | null = null;
   private closedByUs = false;
+  private authenticated = false;
+  private pendingQueue: { gameId: TeneffusGameId; gradeBand: GradeBand } | null = null;
   private pingTimer: ReturnType<typeof setInterval> | null = null;
 
   constructor(
@@ -57,14 +60,30 @@ export class TeneffusLobbyConnection {
   private connect(): void {
     if (this.closedByUs) return;
     const url = apiUrl('teneffus/lobby').replace(/^http/, 'ws');
-    const ws = new WebSocket(url);
+    let ws: WebSocket;
+    try {
+      ws = new WebSocket(url);
+    } catch {
+      this.zone.run(() => {
+        this.status.set('closed');
+        this.error.set('Eşleşme sunucusuna bağlanılamadı.');
+      });
+      return;
+    }
     this.ws = ws;
 
     ws.onopen = async () => {
-      const creds = await this.getCreds();
-      this.send({ type: 'auth', ...creds });
-      this.zone.run(() => this.status.set('open'));
-      this.pingTimer = setInterval(() => this.send({ type: 'ping', t: Date.now() }), 25_000);
+      try {
+        const creds = await this.getCreds();
+        this.send({ type: 'auth', ...creds });
+        this.zone.run(() => this.status.set('open'));
+        this.pingTimer = setInterval(() => this.send({ type: 'ping', t: Date.now() }), 25_000);
+      } catch (e: any) {
+        this.zone.run(() => {
+          this.error.set(e?.message || 'Oturum başlatılamadı.');
+          this.status.set('closed');
+        });
+      }
     };
 
     ws.onmessage = (ev) => {
@@ -75,13 +94,23 @@ export class TeneffusLobbyConnection {
         return;
       }
       this.zone.run(() => {
-        if (msg.type === 'welcome' || msg.type === 'stats') this.stats.set(msg.stats);
-        else if (msg.type === 'queue_status') {
+        if (msg.type === 'welcome') {
+          this.authenticated = true;
+          this.stats.set(msg.stats);
+          if (this.pendingQueue) {
+            const q = this.pendingQueue;
+            this.pendingQueue = null;
+            this.send({ type: 'queue_join', gameId: q.gameId, gradeBand: q.gradeBand });
+          }
+        } else if (msg.type === 'stats') {
+          this.stats.set(msg.stats);
+        } else if (msg.type === 'queue_status') {
           this.queuedGame.set(msg.gameId);
           this.waitingCount.set(msg.waiting);
           this.queuedSince.set(msg.since);
         } else if (msg.type === 'match_found') {
           this.queuedGame.set(null);
+          this.pendingQueue = null;
           this.matchFound.set({ code: msg.code, gameId: msg.gameId });
         } else if (msg.type === 'error') {
           this.error.set(msg.message);
@@ -89,7 +118,14 @@ export class TeneffusLobbyConnection {
       });
     };
 
+    ws.onerror = () => {
+      this.zone.run(() => {
+        if (!this.authenticated) this.error.set('Canlı eşleşme soketine bağlanılamadı. Sunucu çalışıyor mu?');
+      });
+    };
+
     ws.onclose = () => {
+      this.authenticated = false;
       if (this.pingTimer) clearInterval(this.pingTimer);
       this.pingTimer = null;
       this.zone.run(() => this.status.set('closed'));
@@ -107,13 +143,18 @@ export class TeneffusLobbyConnection {
     this.matchFound.set(null);
     this.queuedGame.set(gameId);
     this.queuedSince.set(Date.now());
-    this.send({ type: 'queue_join', gameId, gradeBand });
+    if (this.authenticated) {
+      this.send({ type: 'queue_join', gameId, gradeBand });
+    } else {
+      this.pendingQueue = { gameId, gradeBand };
+    }
   }
 
   leaveQueue(): void {
+    this.pendingQueue = null;
     this.queuedGame.set(null);
     this.queuedSince.set(null);
-    this.send({ type: 'queue_leave' });
+    if (this.authenticated) this.send({ type: 'queue_leave' });
   }
 
   close(): void {
@@ -267,7 +308,7 @@ export class TeneffusSocketService {
 
   private readStoredGuest(): StoredGuest | null {
     try {
-      const raw = localStorage.getItem(GUEST_STORAGE_KEY);
+      const raw = sessionStorage.getItem(GUEST_STORAGE_KEY);
       if (!raw) return null;
       const parsed = JSON.parse(raw) as StoredGuest;
       // 11 saatten eskiyse yenile
@@ -281,10 +322,17 @@ export class TeneffusSocketService {
   async ensureGuest(preferredName?: string): Promise<StoredGuest> {
     const existing = this.guestProfile();
     if (existing && (!preferredName || existing.name === preferredName)) return existing;
+    const savedNick = (() => {
+      try {
+        return localStorage.getItem(GUEST_NICK_KEY) || '';
+      } catch {
+        return '';
+      }
+    })();
     const res = await fetch(apiUrl('teneffus/guest'), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ name: preferredName || existing?.name || '' }),
+      body: JSON.stringify({ name: preferredName || existing?.name || savedNick }),
     });
     if (!res.ok) {
       const err = (await res.json().catch(() => ({}))) as { message?: string };
@@ -293,7 +341,8 @@ export class TeneffusSocketService {
     const data = (await res.json()) as { guestToken: string; uid: string; name: string };
     const stored: StoredGuest = { ...data, savedAt: Date.now() };
     try {
-      localStorage.setItem(GUEST_STORAGE_KEY, JSON.stringify(stored));
+      sessionStorage.setItem(GUEST_STORAGE_KEY, JSON.stringify(stored));
+      localStorage.setItem(GUEST_NICK_KEY, data.name);
     } catch {}
     this.guestProfile.set(stored);
     return stored;

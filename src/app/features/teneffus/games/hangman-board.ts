@@ -76,23 +76,25 @@ const TR_KEYS = 'ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ'.split('');
     </div>
   `,
   styles: `
-    .hm-wrap { display: flex; flex-direction: column; align-items: center; gap: 1rem; width: 100%; }
-    .hm-top { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; font-weight: 700; }
-    .cat { background: #fff7ed; color: #c2410c; padding: 0.3rem 0.75rem; border-radius: 999px; }
-    .err { color: #dc2626; }
-    .hm-stage { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; }
-    .gallows { width: 140px; height: 150px; }
-    .word-slots { display: flex; flex-wrap: wrap; gap: 0.45rem; justify-content: center; }
-    .slot { width: 38px; height: 46px; border-bottom: 4px solid #0f172a; display: grid; place-items: center; font-size: 1.65rem; font-weight: 900; color: #0f172a; }
-    .res-banner { background: #dcfce7; color: #166534; padding: 0.65rem 1.2rem; border-radius: 12px; font-weight: 700; }
-    .turn { margin: 0; font-weight: 700; color: #334155; }
-    .kbd { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.35rem; max-width: 560px; }
-    .kbd button { width: 40px; height: 40px; border-radius: 10px; border: 1px solid #cbd5e1; background: #fff; font-weight: 800; cursor: pointer; }
-    .kbd button.ok { background: #dcfce7; border-color: #16a34a; color: #166534; }
-    .kbd button.bad { background: #fee2e2; border-color: #ef4444; color: #991b1b; }
-    .solve-row { display: flex; gap: 0.5rem; width: min(420px, 100%); }
-    .solve-row input { flex: 1; padding: 0.6rem 0.8rem; border-radius: 10px; border: 2px solid #cbd5e1; }
-    .solve-row button { padding: 0.6rem 1rem; border-radius: 10px; border: none; background: #ea580c; color: #fff; font-weight: 700; cursor: pointer; }
+    .hm-wrap { display: flex; flex-direction: column; align-items: center; gap: 1.1rem; width: 100%; }
+    .hm-top { display: flex; gap: 0.9rem; flex-wrap: wrap; justify-content: center; font-weight: 800; align-items: center; }
+    .cat { background: linear-gradient(135deg, #f97316, #ea580c); color: #fff; padding: 0.35rem 0.9rem; border-radius: 999px; }
+    .err { background: #fee2e2; color: #dc2626; padding: 0.35rem 0.8rem; border-radius: 999px; }
+    .hm-stage { display: flex; flex-direction: column; align-items: center; gap: 0.9rem; background: linear-gradient(145deg, #0f172a, #1e293b); padding: 1.25rem 2rem; border-radius: 22px; color: #fff; box-shadow: 0 18px 40px rgba(15, 23, 42, 0.3); }
+    .gallows { width: 145px; height: 155px; filter: drop-shadow(0 0 8px rgba(249, 115, 22, 0.35)); }
+    .gallows line:nth-child(-n+4) { stroke: #94a3b8; }
+    .word-slots { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+    .slot { width: 42px; height: 50px; border-bottom: 4px solid #fb923c; display: grid; place-items: center; font-size: 1.8rem; font-weight: 900; color: #fff; }
+    .res-banner { background: #dcfce7; color: #166534; padding: 0.7rem 1.3rem; border-radius: 14px; font-weight: 800; }
+    .turn { margin: 0; font-weight: 800; color: #334155; padding: 0.4rem 1rem; border-radius: 999px; background: #f1f5f9; }
+    .kbd { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; max-width: 580px; }
+    .kbd button { width: 42px; height: 42px; border-radius: 11px; border: 1.5px solid #cbd5e1; background: #fff; font-weight: 900; cursor: pointer; box-shadow: 0 3px 0 #cbd5e1; transition: transform 0.12s; }
+    .kbd button:hover:not(:disabled) { transform: translateY(-2px); border-color: #ea580c; }
+    .kbd button.ok { background: #22c55e; border-color: #16a34a; color: #fff; box-shadow: none; }
+    .kbd button.bad { background: #ef4444; border-color: #dc2626; color: #fff; opacity: 0.65; box-shadow: none; }
+    .solve-row { display: flex; gap: 0.5rem; width: min(440px, 100%); }
+    .solve-row input { flex: 1; padding: 0.65rem 0.9rem; border-radius: 12px; border: 2px solid #cbd5e1; font-weight: 800; }
+    .solve-row button { padding: 0.65rem 1.15rem; border-radius: 12px; border: none; background: #ea580c; color: #fff; font-weight: 900; cursor: pointer; box-shadow: 0 4px 0 #9a3412; }
   `,
 })
 export class HangmanBoard {

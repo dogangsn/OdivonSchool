@@ -1,17 +1,18 @@
 <div class="tf-page">
   <header class="tf-hero">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
     <div class="tf-hero-text">
-      <span class="tf-badge">🎮 CANLI SOKET ALTYAPISI · 11 OYUN</span>
+      <span class="tf-badge">🎮 CANLI ARENA · {{ allGames.length }} ÇOK OYUNCULU OYUN</span>
       <h1>Teneffüs Oyunları</h1>
       <p>
-        Arkadaşınla anında eşleş, oda koduyla grubunu topla ya da akıllı tahtadan tüm sınıfla oyna.
-        Derslerden bağımsız, hızlı ve güvenli teneffüs molası!
+        Saniyeler içinde canlı rakiple eşleş, oda koduyla arkadaşlarını davet et ya da akıllı tahtadan tüm sınıfla yarış!
       </p>
     </div>
 
     <div class="tf-hero-actions">
       <div class="tf-join-box">
-        <label for="tf-code">Oda Koduyla Katıl</label>
+        <label for="tf-code">🔑 Oda Koduyla Katıl</label>
         <div class="tf-join-row">
           <input
             id="tf-code"
@@ -22,13 +23,13 @@
             (ngModelChange)="joinCode.set($event.toUpperCase())"
             (keyup.enter)="joinByCode()"
           />
-          <button type="button" class="btn-primary" (click)="joinByCode()">Katıl</button>
+          <button type="button" class="btn-primary" (click)="joinByCode()">Katıl →</button>
         </div>
       </div>
 
       @if (isGuest()) {
         <div class="tf-guest-box">
-          <label for="tf-nick">Misafir Takma Adın</label>
+          <label for="tf-nick">✨ Misafir Takma Adın</label>
           <div class="tf-join-row">
             <input
               id="tf-nick"
@@ -39,13 +40,13 @@
               (ngModelChange)="guestName.set($event)"
               (blur)="saveGuestName()"
             />
-            <span class="tf-pill-online">🟢 {{ stats().totalOnline }} çevrimiçi</span>
+            <span class="tf-pill-online"><span class="live-dot"></span> {{ stats().totalOnline }} çevrimiçi</span>
           </div>
         </div>
       } @else {
         <div class="tf-user-strip">
           <span>👤 {{ displayName() }}</span>
-          <span class="tf-pill-online">🟢 {{ stats().totalOnline }} çevrimiçi</span>
+          <span class="tf-pill-online"><span class="live-dot"></span> {{ stats().totalOnline }} çevrimiçi</span>
         </div>
       }
     </div>
@@ -60,16 +61,16 @@
 
   <section class="tf-toolbar">
     <div class="tf-tabs" role="tablist">
-      <button type="button" [class.active]="filter() === 'all'" (click)="filter.set('all')">Tümü (11)</button>
+      <button type="button" [class.active]="filter() === 'all'" (click)="filter.set('all')">🌟 Tümü ({{ allGames.length }})</button>
       <button type="button" [class.active]="filter() === 'strateji'" (click)="filter.set('strateji')">♟️ Strateji</button>
       <button type="button" [class.active]="filter() === 'kelime'" (click)="filter.set('kelime')">📝 Kelime</button>
-      <button type="button" [class.active]="filter() === 'parti'" (click)="filter.set('parti')">🎉 Parti &amp; Çizim</button>
-      <button type="button" [class.active]="filter() === 'hiz'" (click)="filter.set('hiz')">⚡ Hızlı</button>
-      <button type="button" [class.active]="filter() === 'classroom'" (click)="filter.set('classroom')">🏫 Sınıfça Oynanır</button>
+      <button type="button" [class.active]="filter() === 'parti'" (click)="filter.set('parti')">🎉 Parti &amp; Harita</button>
+      <button type="button" [class.active]="filter() === 'hiz'" (click)="filter.set('hiz')">⚡ Hız &amp; Refleks</button>
+      <button type="button" [class.active]="filter() === 'classroom'" (click)="filter.set('classroom')">🏫 Sınıfça</button>
     </div>
 
     <div class="tf-band">
-      <label for="tf-band-sel">Kelime / Eşleşme Düzeyi:</label>
+      <label for="tf-band-sel">Düzey:</label>
       <select id="tf-band-sel" [ngModel]="gradeBand()" (ngModelChange)="gradeBand.set($event)">
         <option value="genel">Genel (Karışık)</option>
         <option value="ilkokul">İlkokul (1–4)</option>
@@ -82,13 +83,14 @@
   <section class="tf-grid">
     @for (game of filteredGames(); track game.id) {
       <article class="tf-card" [style.--accent]="game.accent" [style.--tint]="game.bgTint">
+        <div class="tf-card-glow"></div>
         <div class="tf-card-head">
           <div class="tf-emoji">{{ game.emoji }}</div>
           <div class="tf-card-meta">
             <span class="tf-chip">{{ game.minPlayers === game.maxPlayers ? game.maxPlayers + ' Kişi' : game.minPlayers + '–' + game.maxPlayers + ' Kişi' }}</span>
-            <span class="tf-chip">⏱ ~{{ game.avgDurationMin }} dk</span>
+            <span class="tf-chip">⏱ {{ game.avgDurationMin }} dk</span>
             @if (waitingFor(game.id) > 0) {
-              <span class="tf-chip live">🟢 {{ waitingFor(game.id) }} bekliyor</span>
+              <span class="tf-chip live"><span class="live-dot"></span> {{ waitingFor(game.id) }} kuyrukta</span>
             }
           </div>
         </div>
@@ -119,18 +121,30 @@
 
   @if (matchingGame(); as mg) {
     <div class="tf-modal-backdrop">
-      <div class="tf-modal">
-        <div class="tf-modal-emoji">{{ mg.emoji }}</div>
-        <h3>{{ mg.title }} — Rakip Aranıyor...</h3>
-        <p class="tf-modal-sub">
-          Soket kuyruğundasın ({{ matchElapsedSec() }} sn). Uygun bir oyuncu bağlandığında otomatik odaya alınacaksın.
-        </p>
-        <div class="tf-spinner"></div>
+      <div class="tf-modal" [style.--accent]="mg.accent">
+        <div class="radar-wrap">
+          <div class="radar-ring r1"></div>
+          <div class="radar-ring r2"></div>
+          <div class="tf-modal-emoji">{{ mg.emoji }}</div>
+        </div>
+
+        <h3>{{ mg.title }}</h3>
+        @if (lobbyError()) {
+          <div class="modal-err">⚠️ {{ lobbyError() }}</div>
+        } @else {
+          <p class="tf-modal-sub">
+            Canlı soket kuyruğundasın · <strong>{{ matchElapsedSec() }} sn</strong>
+            <br />
+            <small>Kuyrukta {{ lobbyWaiting() }} oyuncu var. {{ mg.minPlayers }} kişi olduğunda otomatik eşleşeceksiniz!</small>
+          </p>
+        }
+
         <div class="tf-modal-btns">
           @if (mg.supportsBot) {
-            <button type="button" class="btn-primary" (click)="playVsBot(mg)">🤖 Bekleme, Bot ile Oyna</button>
+            <button type="button" class="btn-bot" (click)="playVsBot(mg)">🤖 Bekleme, Bot ile Hemen Oyna</button>
           }
-          <button type="button" class="btn-outline" (click)="cancelMatch()">İptal Et</button>
+          <button type="button" class="btn-sec-dark" (click)="createPrivate(mg)">🔑 Arkadaşa Oda Kodu Aç</button>
+          <button type="button" class="btn-cancel" (click)="cancelMatch()">İptal Et</button>
         </div>
       </div>
     </div>
