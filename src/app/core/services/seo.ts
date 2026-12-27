@@ -156,6 +156,10 @@ const PAGES: Record<string, PageSeo> = {
     title: 'Osmanlı Tarihi ve Padişahları (1299–1922)',
     description: 'Kuruluş’tan Dağılma’ya Osmanlı İmparatorluğu’nun 5 dönemi, 36 padişahın hayatı, önemli olayları, eserleri, sınav ipuçları ve bilgi yarışması.',
   },
+  '/bilim-insanlari': {
+    title: 'Bilim İnsanları — Biyografi, Eserler, Buluşlar ve Kronolojik Yol Haritası',
+    description: 'Antik Çağ’dan 21. yüzyıla tüm önemli bilim insanlarının biyografisi, eser ve buluşları, animasyonlu kronolojik bilim tarihi yol haritası ve yan yana karşılaştırma.',
+  },
   '/lgs': {
     title: 'LGS Hazırlık ve Çıkmış Sorular',
     description: 'LGS sınav simülasyonu: gerçek süre ve oturumlarla kitapçıklı deneme, çıkmış sorular (2018-2026), optik form, net ve tahmini LGS puanı.',
@@ -292,6 +296,18 @@ export class SeoService {
         return {
           title: `${sultan.name} (${sultan.reignLabel}) — ${era.name} · Osmanlı Tarihi`,
           description: clip(`${sultan.order}. Osmanlı padişahı ${sultan.name} (${sultan.epithet}) hayatı, önemli olayları, eserleri ve sınav ipuçları. ${sultan.summary}`),
+        };
+      }
+      m = path.match(/^\/bilim-insanlari\/([^/]+)$/);
+      if (m) {
+        const slug = decodeURIComponent(m[1]);
+        const { getScientistBySlug, getEraById } = await import('../scientists');
+        const scientist = getScientistBySlug(slug);
+        if (!scientist) return null;
+        const era = getEraById(scientist.eraId);
+        return {
+          title: `${scientist.name} (${scientist.lifespanLabel}) — Biyografi, Eserleri ve Buluşları`,
+          description: clip(`${scientist.name} (${scientist.title}) — ${era.name}. ${scientist.summary}`),
         };
       }
     } catch {}

@@ -109,6 +109,45 @@ function loadOttomanSultans() {
   return list;
 }
 
+/** src/app/core/scientists-data-*.ts içinden bilim insanlarını çıkarır. */
+function loadScientists() {
+  const files = [
+    'scientists-data-ancient.ts',
+    'scientists-data-modern.ts',
+    'scientists-data-contemporary.ts',
+    'scientists-data-expanded.ts',
+  ];
+  const list = [];
+  const pick = (chunk, key) => {
+    const r = new RegExp(`${key}:\\s*(?:\\n\\s*)?'((?:\\\\'|[^'])*)'`);
+    const m = chunk.match(r);
+    return m ? m[1].replace(/\\'/g, "'") : '';
+  };
+  for (const file of files) {
+    const full = path.join(ROOT, 'src', 'app', 'core', file);
+    if (!fs.existsSync(full)) continue;
+    const src = fs.readFileSync(full, 'utf8');
+    const chunks = src.split(/\n  \{\n    order:/).slice(1);
+    for (const raw of chunks) {
+      const chunk = 'order:' + raw;
+      const slug = pick(chunk, 'slug');
+      const name = pick(chunk, 'name');
+      if (!slug || !name) continue;
+      list.push({
+        slug,
+        name,
+        title: pick(chunk, 'title'),
+        lifespanLabel: pick(chunk, 'lifespanLabel'),
+        summary: pick(chunk, 'summary'),
+        biography: pick(chunk, 'biography'),
+        impact: pick(chunk, 'impact'),
+        examTip: pick(chunk, 'examTip'),
+      });
+    }
+  }
+  return list;
+}
+
 /** src/app/core/hero-lessons.ts içinden /konu/:slug derslerini çıkarır. */
 function loadHeroLessons() {
   const src = fs.readFileSync(path.join(ROOT, 'src', 'app', 'core', 'hero-lessons.ts'), 'utf8');
@@ -493,6 +532,39 @@ for (const s of loadOttomanSultans()) {
     (s.legacy ? `<h2>Tarihî Mirası ve Eserleri</h2><p>${escHtml(s.legacy)}</p>` : '') +
     (s.examTip ? `<h2>Sınav İpucu (LGS / YKS / KPSS)</h2><p>${escHtml(s.examTip)}</p>` : '') +
     `<nav><a href="/osmanli-tarihi">Tüm Osmanlı Padişahları</a></nav></article>`;
+
+  writeRoute(route, renderPage({ route, title, description, ldGraph, bodyHtml }));
+  written++;
+}
+
+// 3b. Bilim İnsanları (/bilim-insanlari/:slug)
+for (const s of loadScientists()) {
+  const route = `/bilim-insanlari/${s.slug}`;
+  const title = `${s.name} (${s.lifespanLabel}) Biyografisi, Eserleri ve Buluşları`;
+  const description = `${s.name} (${s.title}) biyografisi, eserleri, buluşları ve bilime katkısı. ${s.summary}`;
+  const ldGraph = [
+    breadcrumbLd([
+      ['Ana Sayfa', '/'],
+      ['Bilim İnsanları', '/bilim-insanlari'],
+      [s.name, route],
+    ]),
+    {
+      '@type': 'Article',
+      headline: title,
+      description: clip(description, 160),
+      url: SITE + route,
+      inLanguage: 'tr-TR',
+      publisher: { '@id': `${SITE}/#org` },
+    },
+  ];
+  const bodyHtml =
+    `<article><h1>${escHtml(s.name)} (${escHtml(s.lifespanLabel)})</h1>` +
+    `<p><strong>${escHtml(s.title)}</strong></p>` +
+    `<p>${escHtml(s.summary)}</p>` +
+    (s.biography ? `<h2>Biyografi</h2><p>${escHtml(s.biography)}</p>` : '') +
+    (s.impact ? `<h2>Bilime Katkısı</h2><p>${escHtml(s.impact)}</p>` : '') +
+    (s.examTip ? `<h2>Sınav İpucu (LGS / YKS / KPSS)</h2><p>${escHtml(s.examTip)}</p>` : '') +
+    `<nav><a href="/bilim-insanlari">Tüm Bilim İnsanları</a></nav></article>`;
 
   writeRoute(route, renderPage({ route, title, description, ldGraph, bodyHtml }));
   written++;

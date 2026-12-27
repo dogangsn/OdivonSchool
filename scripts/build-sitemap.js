@@ -22,6 +22,7 @@ const STATIC = [
   ['/puan-hesaplama', '0.9', 'monthly'],
   ['/canlandirmalar', '0.8', 'monthly'],
   ['/osmanli-tarihi', '0.8', 'monthly'],
+  ['/bilim-insanlari', '0.8', 'monthly'],
   ['/canlandirma/gunes-sistemi', '0.7', 'monthly'],
   ['/canlandirma/mevsimler', '0.7', 'monthly'],
   ['/canlandirma/hucre', '0.7', 'monthly'],
@@ -127,6 +128,30 @@ try {
   }
 } catch {
   console.warn('[sitemap] ottoman-history.ts okunamadı, padişah sayfaları atlandı');
+}
+
+// Bilim İnsanları — tüm biyografi sayfaları (/bilim-insanlari/:slug)
+try {
+  const scientistFiles = [
+    path.join(__dirname, '..', 'src', 'app', 'core', 'scientists-data-ancient.ts'),
+    path.join(__dirname, '..', 'src', 'app', 'core', 'scientists-data-modern.ts'),
+    path.join(__dirname, '..', 'src', 'app', 'core', 'scientists-data-contemporary.ts'),
+    path.join(__dirname, '..', 'src', 'app', 'core', 'scientists-data-expanded.ts'),
+  ];
+  for (const filePath of scientistFiles) {
+    const src = fs.readFileSync(filePath, 'utf8');
+    const modDate = fileDate(filePath);
+    for (const [, slug] of src.matchAll(/slug:\s*'([a-z0-9-]+)'/g)) {
+      urls.push({
+        loc: `${SITE}/bilim-insanlari/${slug}`,
+        priority: '0.7',
+        changefreq: 'monthly',
+        lastmod: modDate,
+      });
+    }
+  }
+} catch {
+  console.warn('[sitemap] scientists data okunamadı, bilim insanı sayfaları atlandı');
 }
 
 // Kahramanla Ders — etkileşimli 3B konu anlatımları (/konu/:slug)

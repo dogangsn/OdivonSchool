@@ -1242,6 +1242,71 @@
       ],
       "a": 0,
       "e": "90° tam açının 1/4'üdür; yay uzunluğu 36 ÷ 4 = 9 cm."
+    },
+    {
+      "o": "MAT.6.4.1",
+      "d": 2,
+      "q": "50 000 cm² kaç m² eder?",
+      "s": [
+        "5",
+        "50",
+        "500",
+        "0,5"
+      ],
+      "a": 0,
+      "e": "1 m² = 10 000 cm² olduğundan 50 000 ÷ 10 000 = 5 m² bulunur."
+    },
+    {
+      "o": "MAT.6.4.2",
+      "d": 2,
+      "q": "Taban uzunluğu 16 cm, yüksekliği 9 cm olan üçgenin alanı kaç cm²'dir?",
+      "s": [
+        "72",
+        "144",
+        "25",
+        "64"
+      ],
+      "a": 0,
+      "e": "Üçgenin alanı (taban × yükseklik) ÷ 2 = (16 × 9) ÷ 2 = 72 cm²'dir."
+    },
+    {
+      "o": "MAT.6.4.3",
+      "d": 3,
+      "q": "Alanı 56 cm² olan bir üçgenin tabanı 14 cm ise bu tabana ait yüksekliği kaç cm'dir?",
+      "s": [
+        "8",
+        "4",
+        "7",
+        "12"
+      ],
+      "a": 0,
+      "e": "Alan = (14 × h) ÷ 2 = 56 ise 7 × h = 56 ve h = 8 cm bulunur."
+    },
+    {
+      "o": "MAT.6.4.5",
+      "d": 2,
+      "q": "Yarıçapı 8 cm olan bir çemberin uzunluğu kaç cm'dir? (π = 3 alınız.)",
+      "s": [
+        "48",
+        "24",
+        "16",
+        "64"
+      ],
+      "a": 0,
+      "e": "Çemberin uzunluğu 2 × π × r = 2 × 3 × 8 = 48 cm olur."
+    },
+    {
+      "o": "MAT.6.4.6",
+      "d": 3,
+      "q": "Uzunluğu 60 cm olan bir çemberde 60°'lik merkez açının gördüğü yay uzunluğu kaç cm'dir?",
+      "s": [
+        "10",
+        "15",
+        "12",
+        "20"
+      ],
+      "a": 0,
+      "e": "60° tam açının (360°) 1/6'sıdır; yay uzunluğu 60 ÷ 6 = 10 cm bulunur."
     }
   ],
   "ortaokul-6-matematik-t6": [
@@ -1439,6 +1504,71 @@
       ],
       "a": 0,
       "e": "Dört sayının toplamı 4 · 15 = 60. 60 − 12 = 48."
+    },
+    {
+      "o": "MAT.6.5.1",
+      "d": 2,
+      "q": "10, 14, 18, 22 veri grubunun aritmetik ortalaması kaçtır?",
+      "s": [
+        "16",
+        "15",
+        "17",
+        "18"
+      ],
+      "a": 0,
+      "e": "Verilerin toplamı 10 + 14 + 18 + 22 = 64'tür; 64 ÷ 4 = 16 bulunur."
+    },
+    {
+      "o": "MAT.6.5.1",
+      "d": 2,
+      "q": "12, 5, 19, 27, 9 veri grubunun açıklığı kaçtır?",
+      "s": [
+        "22",
+        "15",
+        "18",
+        "20"
+      ],
+      "a": 0,
+      "e": "Açıklık en büyük değer ile en küçük değerin farkıdır: 27 − 5 = 22."
+    },
+    {
+      "o": "MAT.6.5.1",
+      "d": 3,
+      "q": "Üç sınavın ortalaması 80 olan Elif, dördüncü sınavdan 100 alırsa yeni ortalaması kaç olur?",
+      "s": [
+        "85",
+        "90",
+        "84",
+        "88"
+      ],
+      "a": 0,
+      "e": "İlk üç sınav toplamı 3 × 80 = 240'tır. Yeni toplam 340, ortalama 340 ÷ 4 = 85 olur."
+    },
+    {
+      "o": "MAT.6.5.2",
+      "d": 3,
+      "q": "Açıklığı küçük olan bir veri grubu için aşağıdaki yorumlardan hangisi doğrudur?",
+      "s": [
+        "Veriler birbirine daha yakın ve tutarlıdır.",
+        "Verilerin ortalaması kesinlikle büyüktür.",
+        "Veri sayısı çok fazladır.",
+        "En küçük veri 0'dır."
+      ],
+      "a": 0,
+      "e": "Açıklık küçüldükçe verilerin dağılımı daralır ve değerler birbirine daha yakın olur."
+    },
+    {
+      "o": "MAT.6.5.2",
+      "d": 3,
+      "q": "Bir mağazada 5 gün boyunca satılan kitap sayıları 14, 16, 15, 17, 13'tür. Günlük ortalama satış kaçtır?",
+      "s": [
+        "15",
+        "14",
+        "16",
+        "17"
+      ],
+      "a": 0,
+      "e": "Toplam 14 + 16 + 15 + 17 + 13 = 75; 75 ÷ 5 = 15 kitap."
     }
   ],
   "ortaokul-6-matematik-t7": [
@@ -1636,6 +1766,71 @@
       ],
       "a": 0,
       "e": "30 · 3/5 = 18 basket beklenir."
+    },
+    {
+      "o": "MAT.6.6.1",
+      "d": 2,
+      "q": "Bir zar 100 kez atılmış ve 18 kez 6 gelmiştir. Bu deneye göre 6 gelme olasılığının deneysel tahmini yüzde kaçtır?",
+      "s": [
+        "%18",
+        "%6",
+        "%82",
+        "%20"
+      ],
+      "a": 0,
+      "e": "100 denemede 18 kez gerçekleştiği için deneysel olasılık 18/100 = %18'dir."
+    },
+    {
+      "o": "MAT.6.6.1",
+      "d": 2,
+      "q": "Bir okçu 20 atışın 16'sında hedefi vurmuştur. Bir sonraki atışta hedefi vurma olasılığının deneysel tahmini kaçtır?",
+      "s": [
+        "4/5",
+        "1/5",
+        "3/4",
+        "2/5"
+      ],
+      "a": 0,
+      "e": "16/20 kesri 4 ile sadeleştirildiğinde deneysel olasılık 4/5 olarak bulunur."
+    },
+    {
+      "o": "MAT.6.6.1",
+      "d": 3,
+      "q": "Bir torbadan geri atılarak yapılan 50 çekilişin 35'inde yeşil bilye gelmiştir. Yeşil gelmeme olasılığının tahmini yüzde kaçtır?",
+      "s": [
+        "%30",
+        "%70",
+        "%35",
+        "%15"
+      ],
+      "a": 0,
+      "e": "50 çekilişin 50 − 35 = 15'inde yeşil gelmemiştir; 15/50 = 30/100 = %30."
+    },
+    {
+      "o": "MAT.6.6.1",
+      "d": 3,
+      "q": "Bir fabrikada incelenen 80 üründen 4'ü hatalı çıkmıştır. 200 üründe yaklaşık kaç hatalı ürün beklenir?",
+      "s": [
+        "10",
+        "8",
+        "16",
+        "20"
+      ],
+      "a": 0,
+      "e": "Hatalı oranı 4/80 = 1/20'dir. 200 ürünün 1/20'si 200 ÷ 20 = 10 üründür."
+    },
+    {
+      "o": "MAT.6.6.1",
+      "d": 3,
+      "q": "Bir madenî para 1000 kez atıldığında yazı gelme oranının hangi değere yaklaşması beklenir?",
+      "s": [
+        "1/2 (%50)",
+        "1 (%100)",
+        "0 (%0)",
+        "1/6"
+      ],
+      "a": 0,
+      "e": "Deneme sayısı büyüdükçe deneysel olasılık teorik olasılık olan 1/2 (%50) değerine yaklaşır."
     }
   ]
 }

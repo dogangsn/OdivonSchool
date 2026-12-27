@@ -227,6 +227,8 @@ export const routes: Routes = [
   { path: 'canlandirma/:slug', loadComponent: () => import('./features/animations3d/anim-page').then(m => m.AnimPage) },
   { path: 'osmanli-tarihi', title: 'Osmanlı Tarihi ve Padişahları', loadComponent: () => import('./features/ottoman-history/ottoman-history').then(m => m.OttomanHistoryPage) },
   { path: 'osmanli-tarihi/:slug', loadComponent: () => import('./features/ottoman-history/ottoman-history').then(m => m.OttomanHistoryPage) },
+  { path: 'bilim-insanlari', title: 'Bilim İnsanları, Biyografi ve Buluşları', loadComponent: () => import('./features/scientists/scientists').then(m => m.ScientistsPage) },
+  { path: 'bilim-insanlari/:slug', loadComponent: () => import('./features/scientists/scientists').then(m => m.ScientistsPage) },
   { path: 'lgs', loadComponent: () => import('./features/lgs/lgs-page').then(m => m.LgsPage) },
   { path: 'lgs/:year', redirectTo: 'sinav/lgs/:year' },
   { path: 'yks', loadComponent: () => import('./features/exam-sim/yks-page').then(m => m.YksPage) },

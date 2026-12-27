@@ -194,6 +194,71 @@
       ],
       "a": 0,
       "e": "Metinde Leo’nun İspanyolca ve İngilizce konuştuğu (\"I speak Spanish and English\") açıkça belirtilmektedir."
+    },
+    {
+      "o": "ENG.5.1.V1",
+      "d": 1,
+      "q": "A person from France is ________.",
+      "s": [
+        "French",
+        "Germany",
+        "Italian",
+        "Spain"
+      ],
+      "a": 0,
+      "e": "Fransa'dan (France) olan kişinin milliyeti Fransız'dır (French)."
+    },
+    {
+      "o": "ENG.5.1.G1",
+      "d": 2,
+      "q": "A: ________ you like science club?\nB: Yes, I do.",
+      "s": [
+        "Do",
+        "Are",
+        "Is",
+        "Am"
+      ],
+      "a": 0,
+      "e": "Geniş zamanda \"you\" öznesi ve fiil (like) ile soru \"Do you ...?\" şeklinde kurulur."
+    },
+    {
+      "o": "ENG.5.1.V1",
+      "d": 2,
+      "q": "We celebrate Youth and Sports Day on ________ in Türkiye.",
+      "s": [
+        "19th May",
+        "23rd April",
+        "29th October",
+        "30th August"
+      ],
+      "a": 0,
+      "e": "Atatürk'ü Anma, Gençlik ve Spor Bayramı (Youth and Sports Day) 19 Mayıs'ta kutlanır."
+    },
+    {
+      "o": "ENG.5.1.S4",
+      "d": 2,
+      "q": "A: Which club are you in?\nB: ________",
+      "s": [
+        "I am in the robotics club.",
+        "I am from Türkiye.",
+        "It is half past eight.",
+        "She has got blue eyes."
+      ],
+      "a": 0,
+      "e": "Hangi kulüpte olduğumuz sorulduğunda \"I am in the ... club.\" kalıbıyla cevap verilir."
+    },
+    {
+      "o": "ENG.5.1.R3",
+      "d": 3,
+      "q": "\"Mina is from South Korea. She speaks Korean and English. She loves playing the violin.\"\nWhich club is best for Mina?",
+      "s": [
+        "Music club",
+        "Football club",
+        "Swimming club",
+        "Cooking club"
+      ],
+      "a": 0,
+      "e": "Mina keman çalmayı sevdiği için (playing the violin) ona en uygun kulüp müzik kulübüdür."
     }
   ],
   "ortaokul-5-ingilizce-t2": [
@@ -391,6 +456,71 @@
       ],
       "a": 0,
       "e": "Beden eğitimi (P.E.) dersi olduğu ve koşmayı sevdiği için spor ayakkabı (trainers) giymektedir."
+    },
+    {
+      "o": "ENG.5.2.V1",
+      "d": 1,
+      "q": "We do experiments in ________ class.",
+      "s": [
+        "Science",
+        "Music",
+        "Art",
+        "History"
+      ],
+      "a": 0,
+      "e": "Deneyler (experiments) Fen Bilimleri (Science) dersinde yapılır."
+    },
+    {
+      "o": "ENG.5.2.V1",
+      "d": 1,
+      "q": "Which days are the weekend?",
+      "s": [
+        "Saturday and Sunday",
+        "Monday and Tuesday",
+        "Wednesday and Thursday",
+        "Thursday and Friday"
+      ],
+      "a": 0,
+      "e": "Hafta sonu (weekend) Cumartesi ve Pazar (Saturday and Sunday) günleridir."
+    },
+    {
+      "o": "ENG.5.2.G1",
+      "d": 2,
+      "q": "The clock shows 09:45. How do we say this time?",
+      "s": [
+        "It is quarter to ten.",
+        "It is quarter past ten.",
+        "It is half past nine.",
+        "It is nine o'clock."
+      ],
+      "a": 0,
+      "e": "09:45 \"ona çeyrek var\" anlamına gelir ve \"quarter to ten\" şeklinde söylenir."
+    },
+    {
+      "o": "ENG.5.2.S4",
+      "d": 2,
+      "q": "Student: \"Sorry, I don't understand. ________\"\nTeacher: \"Of course, listen again.\"",
+      "s": [
+        "Can you repeat that, please?",
+        "What is your name?",
+        "Where is the canteen?",
+        "See you tomorrow!"
+      ],
+      "a": 0,
+      "e": "Anlamadığımız bir şeyi tekrar ettirmek için \"Can you repeat that, please?\" kalıbını kullanırız."
+    },
+    {
+      "o": "ENG.5.2.R2",
+      "d": 2,
+      "q": "\"We have Turkish on Monday and Wednesday. We have Art only on Friday.\"\nHow many days a week do they have Turkish?",
+      "s": [
+        "Two days",
+        "One day",
+        "Three days",
+        "Five days"
+      ],
+      "a": 0,
+      "e": "Pazartesi ve Çarşamba olmak üzere haftada iki gün (two days) Türkçe dersi vardır."
     }
   ],
   "ortaokul-5-ingilizce-t3": [
@@ -588,6 +718,71 @@
       ],
       "a": 0,
       "e": "Metne göre Merve uyandıktan hemen sonra yüzünü yıkar (\"washes her face\")."
+    },
+    {
+      "o": "ENG.5.3.V1",
+      "d": 1,
+      "q": "We wear ________ on our hands in winter.",
+      "s": [
+        "gloves",
+        "socks",
+        "trainers",
+        "shorts"
+      ],
+      "a": 0,
+      "e": "Kışın ellerimizi sıcak tutmak için eldiven (gloves) giyeriz."
+    },
+    {
+      "o": "ENG.5.3.V1",
+      "d": 1,
+      "q": "Which word is the opposite of \"tall\"?",
+      "s": [
+        "short",
+        "curly",
+        "blonde",
+        "slim"
+      ],
+      "a": 0,
+      "e": "\"tall\" (uzun) sıfatının zıt anlamlısı \"short\" (kısa) sözcüğüdür."
+    },
+    {
+      "o": "ENG.5.3.G1",
+      "d": 2,
+      "q": "Ali ________ to school by bus every morning.",
+      "s": [
+        "goes",
+        "go",
+        "going",
+        "is go"
+      ],
+      "a": 0,
+      "e": "Günlük rutinler geniş zamanla anlatılır; \"Ali\" (he) öznesiyle \"go\" fiili \"goes\" olur."
+    },
+    {
+      "o": "ENG.5.3.S4",
+      "d": 2,
+      "q": "A: Do you do your homework in the evening?\nB: ________",
+      "s": [
+        "Yes, I do.",
+        "Yes, I am.",
+        "No, she doesn't.",
+        "It is blue."
+      ],
+      "a": 0,
+      "e": "\"Do you ...?\" sorusuna kısa olumlu cevap \"Yes, I do.\" şeklinde verilir."
+    },
+    {
+      "o": "ENG.5.3.R3",
+      "d": 3,
+      "q": "\"After school, Kerem comes home at 3:30, eats a snack, and plays football with his friends.\"\nWhen does Kerem come home?",
+      "s": [
+        "At half past three",
+        "At seven o'clock",
+        "At noon",
+        "At nine o'clock"
+      ],
+      "a": 0,
+      "e": "Metinde Kerem'in saat 3:30'da yani \"half past three\"de eve geldiği yazmaktadır."
     }
   ],
   "ortaokul-5-ingilizce-t4": [
@@ -785,6 +980,71 @@
       ],
       "a": 0,
       "e": "Metinde halanın/teyzenin pazar günleri pasta yapmaktan hoşlandığı (\"enjoys baking cakes\") yazmaktadır."
+    },
+    {
+      "o": "ENG.5.4.V1",
+      "d": 1,
+      "q": "My mother's father is my ________.",
+      "s": [
+        "grandfather",
+        "uncle",
+        "brother",
+        "cousin"
+      ],
+      "a": 0,
+      "e": "Annemizin babası dedemizdir; İngilizcede \"grandfather\" denir."
+    },
+    {
+      "o": "ENG.5.4.G1",
+      "d": 2,
+      "q": "My sister ________ watch horror films because she is scared.",
+      "s": [
+        "doesn't",
+        "don't",
+        "isn't",
+        "aren't"
+      ],
+      "a": 0,
+      "e": "Geniş zamanda tekil özne (My sister = she) ile olumsuz cümlede \"doesn't\" kullanılır."
+    },
+    {
+      "o": "ENG.5.4.V1",
+      "d": 2,
+      "q": "Which activity do people usually do in a pool or the sea?",
+      "s": [
+        "Swimming",
+        "Drawing",
+        "Gardening",
+        "Cooking"
+      ],
+      "a": 0,
+      "e": "Yüzme (swimming) havuzda veya denizde yapılan bir etkinliktir."
+    },
+    {
+      "o": "ENG.5.4.S4",
+      "d": 2,
+      "q": "A: How many brothers have you got?\nB: ________",
+      "s": [
+        "I have got two brothers.",
+        "My brother is tall.",
+        "He plays chess.",
+        "They are in the park."
+      ],
+      "a": 0,
+      "e": "\"How many ...?\" sayı sorar; iki erkek kardeşim var anlamında \"I have got two brothers.\" doğru cevaptır."
+    },
+    {
+      "o": "ENG.5.4.R3",
+      "d": 3,
+      "q": "\"In the evening, my mum helps me with my homework while my dad prepares dinner in the kitchen.\"\nWho cooks dinner?",
+      "s": [
+        "The dad",
+        "The mum",
+        "The grandmother",
+        "The cousin"
+      ],
+      "a": 0,
+      "e": "Metinde babanın mutfakta akşam yemeğini hazırladığı (\"my dad prepares dinner\") belirtilmiştir."
     }
   ],
   "ortaokul-5-ingilizce-t5": [
@@ -982,6 +1242,71 @@
       ],
       "a": 0,
       "e": "Metinde parkın dairelerinin arkasında olduğu (\"behind our flat\") belirtilmektedir."
+    },
+    {
+      "o": "ENG.5.5.V1",
+      "d": 1,
+      "q": "You can send letters and parcels at the ________.",
+      "s": [
+        "post office",
+        "cinema",
+        "hospital",
+        "zoo"
+      ],
+      "a": 0,
+      "e": "Mektup ve kargolar postaneden (post office) gönderilir."
+    },
+    {
+      "o": "ENG.5.5.V1",
+      "d": 1,
+      "q": "You can see old objects and art works at a ________.",
+      "s": [
+        "museum",
+        "bakery",
+        "pharmacy",
+        "bus stop"
+      ],
+      "a": 0,
+      "e": "Tarihî eserler ve sanat yapıtları müzede (museum) sergilenir."
+    },
+    {
+      "o": "ENG.5.5.G1",
+      "d": 2,
+      "q": "There ________ any cinemas in this small village.",
+      "s": [
+        "aren't",
+        "isn't",
+        "is",
+        "am not"
+      ],
+      "a": 0,
+      "e": "Çoğul isim (cinemas) ve \"any\" ile olumsuz cümlede \"There aren't\" kullanılır."
+    },
+    {
+      "o": "ENG.5.5.S4",
+      "d": 2,
+      "q": "A: Is the library far from here?\nB: ________ You can walk there in five minutes.",
+      "s": [
+        "No, it is very near.",
+        "Yes, take an airplane.",
+        "It is ten o'clock.",
+        "Yes, I have got a book."
+      ],
+      "a": 0,
+      "e": "Beş dakikada yürüyerek gidilebildiğine göre uzak değil, çok yakındır (\"No, it is very near.\")."
+    },
+    {
+      "o": "ENG.5.5.R2",
+      "d": 3,
+      "q": "\"To reach the toy shop, go straight ahead, pass the bank, and turn right. It is on your left.\"\nWhat do you pass before turning right?",
+      "s": [
+        "The bank",
+        "The hospital",
+        "The airport",
+        "The school"
+      ],
+      "a": 0,
+      "e": "Yol tarifinde sağa dönmeden önce bankayı geçmemiz (\"pass the bank\") söylenmektedir."
     }
   ],
   "ortaokul-5-ingilizce-t6": [
@@ -1179,6 +1504,71 @@
       ],
       "a": 0,
       "e": "Metne göre Kerem kahvaltıda çay değil, süt (\"milk\") içmektedir."
+    },
+    {
+      "o": "ENG.5.6.V1",
+      "d": 1,
+      "q": "Which one is a hot drink?",
+      "s": [
+        "Tea",
+        "Ice cream",
+        "Lemonade",
+        "Watermelon"
+      ],
+      "a": 0,
+      "e": "Çay (tea) sıcak bir içecektir; diğerleri soğuk yiyecek ve içeceklerdir."
+    },
+    {
+      "o": "ENG.5.6.G1",
+      "d": 2,
+      "q": "How much ________ two pizzas?",
+      "s": [
+        "are",
+        "is",
+        "am",
+        "does"
+      ],
+      "a": 0,
+      "e": "\"two pizzas\" çoğul olduğu için fiyat sorarken \"How much are ...?\" kullanılır."
+    },
+    {
+      "o": "ENG.5.6.S4",
+      "d": 2,
+      "q": "Waiter: Would you like some dessert?\nCustomer: ________ I am full.",
+      "s": [
+        "No, thank you.",
+        "Yes, two cakes please.",
+        "I am eleven years old.",
+        "It is next to the bank."
+      ],
+      "a": 0,
+      "e": "\"I am full\" (Tokum) dediğine göre tatlı teklifini kibarca \"No, thank you.\" diyerek reddeder."
+    },
+    {
+      "o": "ENG.5.6.V1",
+      "d": 2,
+      "q": "You use a ________ to eat pasta or salad.",
+      "s": [
+        "fork",
+        "cup",
+        "glass",
+        "kettle"
+      ],
+      "a": 0,
+      "e": "Makarna ve salata çatal (fork) ile yenir."
+    },
+    {
+      "o": "ENG.5.6.R3",
+      "d": 3,
+      "q": "Menu: Chicken 120 TL, Fish 140 TL, Salad 60 TL, Ayran 30 TL.\nAli buys Fish and Ayran. How much does he pay?",
+      "s": [
+        "170 TL",
+        "150 TL",
+        "90 TL",
+        "200 TL"
+      ],
+      "a": 0,
+      "e": "Balık 140 TL, ayran 30 TL olduğundan toplam 140 + 30 = 170 TL öder."
     }
   ],
   "ortaokul-5-ingilizce-t7": [
@@ -1376,6 +1766,71 @@
       ],
       "a": 0,
       "e": "Metinde baykuşların gündüz uyuyup gece avlandıkları (\"hunt at night\") belirtilmiştir."
+    },
+    {
+      "o": "ENG.5.7.V1",
+      "d": 1,
+      "q": "Which animal has a very long neck?",
+      "s": [
+        "Giraffe",
+        "Frog",
+        "Turtle",
+        "Penguin"
+      ],
+      "a": 0,
+      "e": "Çok uzun boynu (long neck) olan hayvan zürafadır (giraffe)."
+    },
+    {
+      "o": "ENG.5.7.V1",
+      "d": 1,
+      "q": "A large area of water surrounded by land is a ________.",
+      "s": [
+        "lake",
+        "desert",
+        "forest",
+        "mountain"
+      ],
+      "a": 0,
+      "e": "Kara ile çevrili büyük su kütlesine göl (lake) denir."
+    },
+    {
+      "o": "ENG.5.7.G1",
+      "d": 2,
+      "q": "A frog ________ jump very high, and it can swim too.",
+      "s": [
+        "can",
+        "can't",
+        "is",
+        "has"
+      ],
+      "a": 0,
+      "e": "Kurbağalar yükseğe zıplayabildiği için olumlu yetenek \"can\" kullanılır."
+    },
+    {
+      "o": "ENG.5.7.S4",
+      "d": 2,
+      "q": "A: Can snakes walk?\nB: ________ They don't have legs.",
+      "s": [
+        "No, they can't.",
+        "Yes, they can.",
+        "Yes, it is.",
+        "No, I don't."
+      ],
+      "a": 0,
+      "e": "Yılanların bacakları olmadığı için yürüyemezler; çoğul özne ile kısa cevap \"No, they can't.\" olur."
+    },
+    {
+      "o": "ENG.5.7.R2",
+      "d": 3,
+      "q": "\"Kangaroos live in Australia. They carry their babies in a pouch and can jump very far.\"\nWhere do kangaroos live?",
+      "s": [
+        "In Australia",
+        "In Antarctica",
+        "In Europe",
+        "Under the ocean"
+      ],
+      "a": 0,
+      "e": "Metinde kanguruların Avustralya'da (\"in Australia\") yaşadığı açıkça yazmaktadır."
     }
   ],
   "ortaokul-5-ingilizce-t8": [
@@ -1573,6 +2028,71 @@
       ],
       "a": 0,
       "e": "Metinde Emre’nin gezegenler hakkında bir belgesel (\"a documentary about planets\") izleyeceği yazmaktadır."
+    },
+    {
+      "o": "ENG.5.8.V1",
+      "d": 1,
+      "q": "Flowers bloom and the weather gets warmer in ________.",
+      "s": [
+        "spring",
+        "winter",
+        "autumn",
+        "night"
+      ],
+      "a": 0,
+      "e": "Çiçeklerin açtığı ve havaların ısındığı mevsim ilkbahardır (spring)."
+    },
+    {
+      "o": "ENG.5.8.V1",
+      "d": 2,
+      "q": "The ________ gives light and heat to Earth.",
+      "s": [
+        "Sun",
+        "Moon",
+        "Cloud",
+        "Ocean"
+      ],
+      "a": 0,
+      "e": "Dünya'ya ışık ve ısı veren yıldız Güneş'tir (Sun)."
+    },
+    {
+      "o": "ENG.5.8.G1",
+      "d": 2,
+      "q": "They ________ going to stay in a tent in the forest next week.",
+      "s": [
+        "are",
+        "is",
+        "am",
+        "do"
+      ],
+      "a": 0,
+      "e": "\"They\" öznesiyle \"be going to\" yapısı \"They are going to...\" şeklinde kurulur."
+    },
+    {
+      "o": "ENG.5.8.S4",
+      "d": 2,
+      "q": "A: What is the weather like in Antalya in July?\nB: ________",
+      "s": [
+        "It is hot and sunny.",
+        "It is snowy and freezing.",
+        "It is Monday.",
+        "I am going to swim."
+      ],
+      "a": 0,
+      "e": "Temmuz ayında Antalya'da hava sıcak ve güneşli (hot and sunny) olur."
+    },
+    {
+      "o": "ENG.5.8.R3",
+      "d": 3,
+      "q": "\"Next holiday, Ece isn't going to go to the beach. She is going to hike in the mountains with her family.\"\nWhat is Ece going to do?",
+      "s": [
+        "Hike in the mountains",
+        "Swim at the beach",
+        "Stay at school",
+        "Go ice-skating"
+      ],
+      "a": 0,
+      "e": "Metne göre Ece plaja gitmeyecek, ailesiyle dağlarda yürüyüş (hike in the mountains) yapacaktır."
     }
   ]
 }

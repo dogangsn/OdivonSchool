@@ -1,0 +1,836 @@
+<div class="container wide scientists-page">
+  <!-- Hero Header -->
+  <header class="sc-hero">
+    <div class="hero-top">
+      <div class="hero-copy">
+        <span class="hero-badge">🔬 Bilim Tarihi Atlası · MÖ 624 – Günümüz</span>
+        <h1>Bilim İnsanları, Eserleri ve Buluşları</h1>
+        <p class="hero-subtitle">
+          Antik Çağ’dan 21. yüzyıla insanlık tarihine yön veren {{ allScientists.length }} bilim insanının eksiksiz biyografisi,
+          eser ve buluşları, animasyonlu kronolojik yol haritası ve yan yana karşılaştırma ekranı.
+        </p>
+      </div>
+
+      <div class="hero-stats" aria-label="Bilim İnsanları Özeti">
+        <div class="stat-box"><strong>{{ allScientists.length }}</strong><span>Bilim İnsanı</span></div>
+        <div class="stat-box"><strong>{{ eras.length }}</strong><span>Bilim Çağı</span></div>
+        <div class="stat-box"><strong>{{ totalWorksCount }}</strong><span>Eser &amp; Buluş</span></div>
+        <div class="stat-box"><strong>{{ turkishCount }}</strong><span>Türk-İslam</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Toolbar: Tabs + Search + Discipline Filters -->
+  <section class="sc-toolbar" aria-label="Bölüm, arama ve filtre çubuğu">
+    <div class="toolbar-row">
+      <div class="mode-tabs" role="tablist" aria-label="Bilim İnsanları bölümleri">
+        <button
+          type="button"
+          role="tab"
+          class="mode-tab"
+          [class.active]="mode() === 'catalog'"
+          [attr.aria-selected]="mode() === 'catalog'"
+          (click)="switchMode('catalog')"
+        >
+          👨‍🔬 Bilim İnsanları
+        </button>
+        <button
+          type="button"
+          role="tab"
+          class="mode-tab"
+          [class.active]="mode() === 'roadmap'"
+          [attr.aria-selected]="mode() === 'roadmap'"
+          (click)="switchMode('roadmap')"
+        >
+          🗺️ Kronolojik Yol Haritası
+        </button>
+        <button
+          type="button"
+          role="tab"
+          class="mode-tab"
+          [class.active]="mode() === 'works'"
+          [attr.aria-selected]="mode() === 'works'"
+          (click)="switchMode('works')"
+        >
+          💡 Eserler &amp; Buluşlar
+        </button>
+        <button
+          type="button"
+          role="tab"
+          class="mode-tab"
+          [class.active]="mode() === 'compare'"
+          [attr.aria-selected]="mode() === 'compare'"
+          (click)="switchMode('compare')"
+        >
+          ⚖️ Karşılaştır
+        </button>
+      </div>
+
+      @if (mode() !== 'compare') {
+        <div class="search-wrap">
+          <svg
+            class="search-icon"
+            width="17"
+            height="17"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+          </svg>
+          <input
+            type="search"
+            class="search-input"
+            [placeholder]="
+              mode() === 'works'
+                ? 'Buluş, eser, teori veya bilim insanı ara (ör. Penisilin, Cebir, DNA, Teleskop)...'
+                : 'Bilim insanı, buluş, eser, alan veya Nobel ara (ör. İbn-i Sina, Einstein, Aziz Sancar)...'
+            "
+            [ngModel]="search()"
+            (ngModelChange)="search.set($event)"
+            aria-label="Bilim insanları ve buluşlarda ara"
+          />
+          @if (search()) {
+            <button type="button" class="search-clear" (click)="clearSearch()" aria-label="Aramayı temizle">✕</button>
+          }
+        </div>
+      }
+    </div>
+
+    @if (mode() !== 'compare') {
+      <div class="field-filter-row" role="group" aria-label="Bilim dalı filtreleri">
+        <button
+          type="button"
+          class="field-pill"
+          [class.active]="activeField() === 'all'"
+          (click)="selectField('all')"
+        >
+          🌐 Tüm Alanlar
+        </button>
+        @for (f of fields; track f.id) {
+          <button
+            type="button"
+            class="field-pill"
+            [class.active]="activeField() === f.id"
+            [style.--field-color]="f.color"
+            [style.--field-bg]="f.softBg"
+            (click)="selectField(f.id)"
+          >
+            {{ f.icon }} {{ f.label }}
+          </button>
+        }
+        <button
+          type="button"
+          class="field-pill turkish-pill"
+          [class.active]="onlyTurkish()"
+          (click)="toggleTurkish()"
+        >
+          🇹🇷 Türk &amp; Türk-İslam ({{ turkishCount }})
+        </button>
+      </div>
+    }
+  </section>
+
+  <main class="sc-main">
+    @switch (mode()) {
+      <!-- ==================== TAB 1: BİLİM İNSANLARI KATALOĞU ==================== -->
+      @case ('catalog') {
+        <section class="era-ribbon-section" aria-label="Bilim Çağları">
+          <div class="era-ribbon">
+            <button
+              type="button"
+              class="era-pill all-pill"
+              [class.active]="activeEra() === 'all'"
+              (click)="selectEra('all')"
+            >
+              <span class="era-pill-title">🌍 Tüm Çağlar</span>
+              <span class="era-pill-years">MÖ 624 – Günümüz</span>
+              <span class="era-pill-count">{{ allScientists.length }} Bilim İnsanı</span>
+            </button>
+
+            @for (era of eras; track era.id) {
+              <button
+                type="button"
+                class="era-pill"
+                [class.active]="activeEra() === era.id"
+                [style.--era-accent]="era.accent"
+                [style.--era-soft]="era.accentSoft"
+                (click)="selectEra(era.id)"
+              >
+                <span class="era-dot" [style.background]="era.accent"></span>
+                <span class="era-pill-title">{{ era.icon }} {{ era.shortName }}</span>
+                <span class="era-pill-years">{{ era.years }}</span>
+                <span class="era-pill-count">{{ eraCount(era.id) }} Bilim İnsanı</span>
+              </button>
+            }
+          </div>
+
+          @if (activeEraInfo(); as era) {
+            <article class="era-overview" [style.--era-accent]="era.accent">
+              <div class="era-overview-head">
+                <div>
+                  <span class="era-chip" [style.background]="era.badgeBg" [style.color]="era.accent">
+                    {{ era.icon }} {{ era.years }}
+                  </span>
+                  <h2>{{ era.name }}</h2>
+                </div>
+              </div>
+              <p class="era-overview-summary">{{ era.summary }}</p>
+              <ul class="era-highlights">
+                @for (item of era.highlights; track item) {
+                  <li>{{ item }}</li>
+                }
+              </ul>
+            </article>
+          }
+        </section>
+
+        @if (groupedScientists().length > 0) {
+          <div class="era-sections">
+            @for (group of groupedScientists(); track group.era.id) {
+              <section class="era-group" [style.--era-accent]="group.era.accent">
+                <div class="era-divider">
+                  <div class="era-divider-left">
+                    <span class="era-chip" [style.background]="group.era.badgeBg" [style.color]="group.era.accent">
+                      {{ group.era.icon }} {{ group.era.years }}
+                    </span>
+                    <h2>{{ group.era.name }}</h2>
+                  </div>
+                  <div class="era-divider-line" aria-hidden="true"></div>
+                  <span class="era-divider-meta">{{ group.scientists.length }} Bilim İnsanı</span>
+                </div>
+
+                <div class="scientists-grid">
+                  @for (s of group.scientists; track s.slug) {
+                    <article
+                      class="scientist-card"
+                      tabindex="0"
+                      role="button"
+                      [attr.aria-label]="s.name + ' biyografi ve buluşlarını incele'"
+                      (click)="openScientist(s)"
+                      (keydown.enter)="openScientist(s)"
+                      (keydown.space)="$event.preventDefault(); openScientist(s)"
+                    >
+                      <div class="card-accent-bar" [style.background]="group.era.accent"></div>
+
+                      <div class="card-head">
+                        <div class="emblem-wrap" [style.borderColor]="group.era.accent" [style.background]="group.era.badgeBg">
+                          <span class="emblem-initials" [style.color]="group.era.accent">{{ initials(s.name) }}</span>
+                          <span class="order-tag" [style.background]="group.era.accent">{{ s.order }}</span>
+                        </div>
+                        <div class="card-titles">
+                          <div class="card-name-row">
+                            <h3>{{ s.name }}</h3>
+                            @if (s.isTurkishIslamic) {
+                              <span class="tr-badge" title="Türk / Türk-İslam Bilim İnsanı">🇹🇷</span>
+                            }
+                          </div>
+                          <p class="card-epithet">{{ s.title }}</p>
+                        </div>
+                      </div>
+
+                      <div class="card-meta-row">
+                        <span class="meta-chip">📅 {{ s.lifespanLabel }}</span>
+                        <span
+                          class="meta-chip field-chip"
+                          [style.background]="fieldOf(s.field).softBg"
+                          [style.color]="fieldOf(s.field).color"
+                        >
+                          {{ fieldOf(s.field).icon }} {{ fieldOf(s.field).label }}
+                        </span>
+                        @if (s.nobelYear) {
+                          <span class="meta-chip nobel-chip">🏅 Nobel {{ s.nobelYear }}</span>
+                        }
+                      </div>
+
+                      <p class="card-summary">{{ s.summary }}</p>
+
+                      <!-- Eser / Buluş Önizleme -->
+                      <div class="card-works-preview">
+                        @for (w of s.works.slice(0, 2); track w.title) {
+                          <div class="work-mini">
+                            <span class="work-mini-icon">{{ workTypeLabels[w.type].icon }}</span>
+                            <span class="work-mini-title">{{ w.title }}</span>
+                          </div>
+                        }
+                      </div>
+
+                      <div class="card-foot">
+                        <button
+                          type="button"
+                          class="compare-mini-btn"
+                          (click)="sendToCompare(s, $event)"
+                          title="Bu bilim insanını başkasıyla karşılaştır"
+                        >
+                          ⚖️ Karşılaştır
+                        </button>
+                        <span class="read-more" [style.color]="group.era.accent">Biyografi &amp; Eserler →</span>
+                      </div>
+                    </article>
+                  }
+                </div>
+              </section>
+            }
+          </div>
+        } @else {
+          <div class="empty-state">
+            <div class="empty-icon" aria-hidden="true">🔭</div>
+            <h3>Aramanızla eşleşen bilim insanı bulunamadı</h3>
+            <p>“{{ search() }}” için sonuç yok. Farklı bir isim, buluş veya bilim dalı deneyebilirsiniz.</p>
+            <button type="button" class="btn primary" (click)="resetAllFilters()">Tüm Bilim İnsanlarını Göster</button>
+          </div>
+        }
+      }
+
+      <!-- ==================== TAB 2: ANİMASYONLU KRONOLOJİK YOL HARİTASI ==================== -->
+      @case ('roadmap') {
+        <section class="roadmap-section">
+          <!-- Interactive Animated Tour Controls -->
+          <div class="roadmap-controls">
+            <div class="roadmap-controls-left">
+              <button type="button" class="tour-btn primary" (click)="toggleTour()">
+                {{ tourPlaying() ? '⏸ Turu Duraklat' : '▶ Kronolojik Turu Başlat' }}
+              </button>
+              <button
+                type="button"
+                class="tour-btn"
+                (click)="stepTour(-1)"
+                [disabled]="tourIndex() <= 0"
+                aria-label="Önceki durak"
+              >
+                ← Önceki
+              </button>
+              <button
+                type="button"
+                class="tour-btn"
+                (click)="stepTour(1)"
+                [disabled]="tourIndex() >= roadmapScientists().length - 1"
+                aria-label="Sonraki durak"
+              >
+                Sonraki →
+              </button>
+              <button type="button" class="tour-btn ghost" (click)="restartTour()" aria-label="Başa dön">
+                ↺ Başa Al
+              </button>
+            </div>
+
+            <div class="roadmap-controls-right">
+              <div class="speed-pills" role="group" aria-label="Animasyon hızı">
+                <button type="button" class="speed-pill" [class.active]="tourSpeed() === 'slow'" (click)="setTourSpeed('slow')">Yavaş</button>
+                <button type="button" class="speed-pill" [class.active]="tourSpeed() === 'normal'" (click)="setTourSpeed('normal')">Normal</button>
+                <button type="button" class="speed-pill" [class.active]="tourSpeed() === 'fast'" (click)="setTourSpeed('fast')">Hızlı</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Animated Progress Banner -->
+          @if (activeTourScientist(); as activeS) {
+            <div class="tour-progress-card" [style.--era-accent]="eraOf(activeS).accent">
+              <div class="tour-progress-top">
+                <div class="tour-active-info">
+                  <span class="tour-pulse-dot" [class.playing]="tourPlaying()"></span>
+                  <span class="tour-step-badge">Durak {{ tourIndex() + 1 }} / {{ roadmapScientists().length }}</span>
+                  <strong>{{ activeS.name }}</strong>
+                  <span class="tour-year-chip">{{ activeS.lifespanLabel }}</span>
+                </div>
+                <button type="button" class="sultan-link-btn" (click)="openScientist(activeS)">
+                  Biyografiyi Aç →
+                </button>
+              </div>
+              <div class="tour-progress-bar" aria-hidden="true">
+                <div class="tour-progress-fill" [style.width.%]="tourProgressPercent()"></div>
+              </div>
+              <div class="era-jump-row" aria-label="Çağa atla">
+                @for (era of eras; track era.id) {
+                  <button
+                    type="button"
+                    class="era-jump-pill"
+                    [class.active]="activeS.eraId === era.id"
+                    [style.--era-accent]="era.accent"
+                    (click)="jumpToRoadmapEra(era.id)"
+                  >
+                    {{ era.icon }} {{ era.shortName }}
+                  </button>
+                }
+              </div>
+            </div>
+          }
+
+          @if (roadmapScientists().length > 0) {
+            <div class="roadmap-track" [class.tour-active]="tourPlaying()">
+              <div class="roadmap-spine" aria-hidden="true">
+                <div class="roadmap-spine-glow" [style.height.%]="tourProgressPercent()"></div>
+              </div>
+
+              @for (s of roadmapScientists(); track s.slug; let i = $index) {
+                @if (isFirstOfEraInRoadmap(i)) {
+                  <div class="roadmap-era-marker" [style.--era-accent]="eraOf(s).accent">
+                    <span class="era-marker-pill" [style.background]="eraOf(s).accent">
+                      {{ eraOf(s).icon }} {{ eraOf(s).name }} · {{ eraOf(s).years }}
+                    </span>
+                  </div>
+                }
+
+                <div
+                  class="roadmap-item"
+                  [class.left]="i % 2 === 0"
+                  [class.right]="i % 2 === 1"
+                  [class.is-active]="tourIndex() === i"
+                  [class.is-passed]="i < tourIndex()"
+                  [attr.data-roadmap-slug]="s.slug"
+                  [style.--era-accent]="eraOf(s).accent"
+                  [style.--stagger]="(i % 8) * 60 + 'ms'"
+                  (click)="focusRoadmapIndex(i)"
+                >
+                  <!-- Center Node on Timeline Spine -->
+                  <div class="roadmap-node" aria-hidden="true">
+                    <span class="node-ring"></span>
+                    <span class="node-core">{{ s.order }}</span>
+                  </div>
+
+                  <!-- Roadmap Card -->
+                  <article class="roadmap-card">
+                    <div class="roadmap-card-top">
+                      <span class="roadmap-year" [style.background]="eraOf(s).badgeBg" [style.color]="eraOf(s).accent">
+                        {{ s.lifespanLabel }}
+                      </span>
+                      <div class="roadmap-badges">
+                        <span
+                          class="meta-chip field-chip"
+                          [style.background]="fieldOf(s.field).softBg"
+                          [style.color]="fieldOf(s.field).color"
+                        >
+                          {{ fieldOf(s.field).icon }} {{ fieldOf(s.field).label }}
+                        </span>
+                        @if (s.nobelYear) {
+                          <span class="meta-chip nobel-chip">🏅 {{ s.nobelYear }}</span>
+                        }
+                      </div>
+                    </div>
+
+                    <h3 class="roadmap-name">
+                      {{ s.name }}
+                      @if (s.isTurkishIslamic) {
+                        <span class="tr-badge" title="Türk / Türk-İslam Bilim İnsanı">🇹🇷</span>
+                      }
+                    </h3>
+                    <p class="roadmap-title">{{ s.title }}</p>
+
+                    <ul class="roadmap-works">
+                      @for (w of s.works; track w.title) {
+                        <li>
+                          <span class="rw-type">{{ workTypeLabels[w.type].icon }}</span>
+                          <div>
+                            <strong>{{ w.title }}</strong>
+                            <span class="rw-year">({{ w.year }})</span>
+                          </div>
+                        </li>
+                      }
+                    </ul>
+
+                    <div class="roadmap-card-foot">
+                      <button type="button" class="compare-mini-btn" (click)="sendToCompare(s, $event)">
+                        ⚖️ Karşılaştır
+                      </button>
+                      <button type="button" class="sultan-link-btn" (click)="openScientist(s)">
+                        Biyografi &amp; Detay →
+                      </button>
+                    </div>
+                  </article>
+                </div>
+              }
+            </div>
+          } @else {
+            <div class="empty-state">
+              <div class="empty-icon" aria-hidden="true">🗺️</div>
+              <h3>Yol haritasında eşleşen kayıt yok</h3>
+              <p>Filtreleri sıfırlayarak 2.650 yıllık bilim yolculuğunun tamamını görebilirsiniz.</p>
+              <button type="button" class="btn primary" (click)="resetAllFilters()">Filtreleri Temizle</button>
+            </div>
+          }
+        </section>
+      }
+
+      <!-- ==================== TAB 3: ESERLER & BULUŞLAR ==================== -->
+      @case ('works') {
+        <section class="subtab-section">
+          <div class="subtab-head">
+            <div>
+              <h2>Eserler, Buluşlar, Keşifler ve Teoriler</h2>
+              <p>Bilim tarihini değiştiren {{ filteredWorks().length }} temel buluş, kitap, teori ve keşif.</p>
+            </div>
+            <div class="filter-pills" role="group" aria-label="Eser türü filtresi">
+              @for (wt of workTypeList; track wt.id) {
+                <button
+                  type="button"
+                  class="filter-pill"
+                  [class.active]="activeWorkType() === wt.id"
+                  (click)="activeWorkType.set(wt.id)"
+                >
+                  {{ wt.label }}
+                </button>
+              }
+            </div>
+          </div>
+
+          @if (filteredWorks().length > 0) {
+            <div class="works-grid">
+              @for (item of filteredWorks(); track item.id) {
+                <article class="work-card" [style.--era-accent]="eraById(item.eraId).accent">
+                  <div class="work-top">
+                    <span class="work-year">{{ item.year }}</span>
+                    <span class="work-type-badge" [class]="item.type">
+                      {{ workTypeLabels[item.type].icon }} {{ workTypeLabels[item.type].label }}
+                    </span>
+                  </div>
+                  <h3>{{ item.title }}</h3>
+                  <p class="work-detail">{{ item.detail }}</p>
+                  <div class="work-foot">
+                    <span
+                      class="meta-chip field-chip"
+                      [style.background]="fieldOf(item.field).softBg"
+                      [style.color]="fieldOf(item.field).color"
+                    >
+                      {{ fieldOf(item.field).icon }} {{ fieldOf(item.field).label }}
+                    </span>
+                    <button type="button" class="sultan-link-btn" (click)="openScientistBySlug(item.scientistSlug)">
+                      👨‍🔬 {{ item.scientistName }} →
+                    </button>
+                  </div>
+                </article>
+              }
+            </div>
+          } @else {
+            <div class="empty-state">
+              <div class="empty-icon" aria-hidden="true">💡</div>
+              <h3>Eşleşen eser veya buluş bulunamadı</h3>
+              <button type="button" class="btn primary" (click)="resetAllFilters()">Tüm Eser &amp; Buluşları Göster</button>
+            </div>
+          }
+        </section>
+      }
+
+      <!-- ==================== TAB 4: DETAYLI BİLİM İNSANI KARŞILAŞTIRMA ==================== -->
+      @case ('compare') {
+        <section class="subtab-section">
+          <div class="subtab-head">
+            <div>
+              <h2>Detaylı Bilim İnsanı Karşılaştırma</h2>
+              <p>İki bilim insanını yaşadıkları çağlar, bilim dalları, eser/buluşları, ömürleri ve bilime katkılarıyla yan yana kıyaslayın.</p>
+            </div>
+            <div class="filter-pills" aria-label="Hazır karşılaştırmalar">
+              @for (p of comparePresets; track p.label) {
+                <button
+                  type="button"
+                  class="filter-pill"
+                  [class.active]="compareLeftSlug() === p.left && compareRightSlug() === p.right"
+                  (click)="applyComparePreset(p)"
+                >
+                  {{ p.label }}
+                </button>
+              }
+            </div>
+          </div>
+
+          <!-- Selectors -->
+          <div class="compare-selectors">
+            <label class="compare-select-box">
+              <span>1. Bilim İnsanı</span>
+              <select [ngModel]="compareLeftSlug()" (ngModelChange)="compareLeftSlug.set($event)">
+                @for (s of allScientists; track s.slug) {
+                  <option [value]="s.slug">{{ s.order }}. {{ s.name }} ({{ s.lifespanLabel }})</option>
+                }
+              </select>
+            </label>
+
+            <button type="button" class="swap-btn" (click)="swapCompared()" aria-label="Bilim insanlarının yerini değiştir">⇄</button>
+
+            <label class="compare-select-box">
+              <span>2. Bilim İnsanı</span>
+              <select [ngModel]="compareRightSlug()" (ngModelChange)="compareRightSlug.set($event)">
+                @for (s of allScientists; track s.slug) {
+                  <option [value]="s.slug">{{ s.order }}. {{ s.name }} ({{ s.lifespanLabel }})</option>
+                }
+              </select>
+            </label>
+          </div>
+
+          <!-- Executive Insights Summary Bar -->
+          <div class="compare-insights">
+            <div class="insight-item">
+              <span>Zaman İlişkisi</span>
+              <strong>{{ compareInsights().timeNote }}</strong>
+            </div>
+            <div class="insight-item">
+              <span>Bilim Çağı</span>
+              <strong>{{ compareInsights().eraNote }}</strong>
+            </div>
+            <div class="insight-item">
+              <span>Bilim Dalları</span>
+              <strong>{{ compareInsights().fieldsNote }}</strong>
+            </div>
+            <div class="insight-item">
+              <span>Yaşam Süresi</span>
+              <strong>{{ compareInsights().lifespanNote }}</strong>
+            </div>
+          </div>
+
+          <!-- Visual Timeline Position & Lifespan Comparison -->
+          <div class="timeline-compare-card">
+            <h3>⏳ Tarih Şeridinde Konum ve Yaşam Süresi</h3>
+            <div class="mini-history-axis">
+              <div class="axis-line">
+                <div
+                  class="axis-pin left-pin"
+                  [style.left.%]="compareInsights().leftTimelinePct"
+                  [style.background]="eraOf(compareLeft()).accent"
+                  [title]="compareLeft().name + ' (' + compareLeft().lifespanLabel + ')'"
+                >
+                  <span>1</span>
+                </div>
+                <div
+                  class="axis-pin right-pin"
+                  [style.left.%]="compareInsights().rightTimelinePct"
+                  [style.background]="eraOf(compareRight()).accent"
+                  [title]="compareRight().name + ' (' + compareRight().lifespanLabel + ')'"
+                >
+                  <span>2</span>
+                </div>
+              </div>
+              <div class="axis-labels">
+                <span>MÖ 624</span>
+                <span>MS 500</span>
+                <span>1000</span>
+                <span>1500</span>
+                <span>1800</span>
+                <span>2026</span>
+              </div>
+            </div>
+
+            <div class="life-compare-rows">
+              @for (s of [compareLeft(), compareRight()]; track s.slug) {
+                <div class="lc-row">
+                  <span class="lc-name">{{ s.name }}</span>
+                  <div class="life-bar">
+                    <div class="life-bar-fill" [style.width.%]="lifespanPercent(s)" [style.background]="eraOf(s).accent"></div>
+                  </div>
+                  <strong class="lc-val">{{ lifespanYears(s) }} yıl</strong>
+                </div>
+              }
+            </div>
+          </div>
+
+          <!-- Detailed Side-by-Side Cards -->
+          <div class="compare-grid">
+            @for (s of [compareLeft(), compareRight()]; track s.slug; let idx = $index) {
+              <article class="compare-card" [style.--era-accent]="eraOf(s).accent">
+                <div class="compare-card-head">
+                  <div class="compare-identity">
+                    <div class="compare-emblem" [style.borderColor]="eraOf(s).accent" [style.background]="eraOf(s).badgeBg" [style.color]="eraOf(s).accent">
+                      {{ initials(s.name) }}
+                    </div>
+                    <div>
+                      <span class="era-chip" [style.background]="eraOf(s).badgeBg" [style.color]="eraOf(s).accent">
+                        #{{ s.order }} · {{ eraOf(s).shortName }}
+                      </span>
+                      <h3>{{ s.name }}</h3>
+                      <p class="card-epithet">{{ s.title }}</p>
+                    </div>
+                  </div>
+                  <button type="button" class="sultan-link-btn" (click)="openScientist(s)">Tam Biyografi →</button>
+                </div>
+
+                <div class="compare-metrics">
+                  <div><span>Yaşam Yılları</span><strong>{{ s.lifespanLabel }}</strong></div>
+                  <div><span>Ömür</span><strong>{{ lifespanYears(s) }} yıl</strong></div>
+                  <div><span>Doğum Yeri</span><strong>{{ s.birthPlace }}</strong></div>
+                  <div><span>Köken / Uyruk</span><strong>{{ s.nationality }}</strong></div>
+                  <div>
+                    <span>Bilim Dalları</span>
+                    <strong>
+                      @for (fid of s.fields; track fid; let last = $last) {
+                        {{ fieldOf(fid).label }}{{ last ? '' : ', ' }}
+                      }
+                    </strong>
+                  </div>
+                  <div><span>Nobel Ödülü</span><strong>{{ s.nobelYear || 'Yok / Dönem Öncesi' }}</strong></div>
+                </div>
+
+                <div class="compare-works">
+                  <h4>💡 Eserleri ve Buluşları ({{ s.works.length }})</h4>
+                  <ul>
+                    @for (w of s.works; track w.title) {
+                      <li>
+                        <span class="cw-badge">{{ workTypeLabels[w.type].icon }} {{ w.year }}</span>
+                        <div>
+                          <strong>{{ w.title }}:</strong> {{ w.detail }}
+                        </div>
+                      </li>
+                    }
+                  </ul>
+                </div>
+
+                <div class="compare-impact">
+                  <h4>🌍 Bilime Katkısı ve Mirası</h4>
+                  <p>{{ s.impact }}</p>
+                </div>
+
+                @if (s.quote) {
+                  <blockquote class="compare-quote">“{{ s.quote }}”</blockquote>
+                }
+
+                <div class="compare-tip"><strong>🎓 Sınav İpucu:</strong> {{ s.examTip }}</div>
+              </article>
+            }
+          </div>
+        </section>
+      }
+    }
+  </main>
+
+  <!-- Scientist Biography & Works Detail Modal (Synced with /bilim-insanlari/:slug) -->
+  @if (selectedScientist(); as s) {
+    <div class="modal-backdrop" (click)="closeScientist()" role="presentation">
+      <div
+        class="scientist-modal"
+        role="dialog"
+        aria-modal="true"
+        [attr.aria-label]="s.name + ' biyografi ve buluşları'"
+        [style.--era-accent]="eraOf(s).accent"
+        (click)="$event.stopPropagation()"
+      >
+        <div class="modal-header">
+          <div class="modal-header-identity">
+            <div class="modal-emblem" [style.background]="eraOf(s).badgeBg" [style.color]="eraOf(s).accent">
+              {{ initials(s.name) }}
+            </div>
+            <div>
+              <div class="modal-badges-top">
+                <span class="modal-order-badge">#{{ s.order }}</span>
+                <span class="modal-era-label">{{ eraOf(s).icon }} {{ eraOf(s).name }} ({{ eraOf(s).years }})</span>
+                @if (s.nobelYear) {
+                  <span class="modal-nobel-badge">🏅 Nobel {{ s.nobelYear }}</span>
+                }
+              </div>
+              <h2>{{ s.name }}</h2>
+              <p class="modal-epithet">{{ s.title }}</p>
+            </div>
+          </div>
+          <button type="button" class="modal-close" (click)="closeScientist()" aria-label="Pencereyi kapat">✕</button>
+        </div>
+
+        <div class="modal-body">
+          <div class="facts-grid">
+            <div class="fact-item"><span>Yaşam</span><strong>{{ s.lifespanLabel }}</strong></div>
+            <div class="fact-item"><span>Ömür</span><strong>{{ lifespanYears(s) }} yıl</strong></div>
+            <div class="fact-item"><span>Doğum Yeri</span><strong>{{ s.birthPlace }}</strong></div>
+            <div class="fact-item"><span>Köken</span><strong>{{ s.nationality }}</strong></div>
+            <div class="fact-item">
+              <span>Bilim Dalları</span>
+              <strong>
+                @for (fid of s.fields; track fid; let last = $last) {
+                  {{ fieldOf(fid).icon }} {{ fieldOf(fid).label }}{{ last ? '' : ', ' }}
+                }
+              </strong>
+            </div>
+            <div class="fact-item action-fact">
+              <button type="button" class="compare-modal-btn" (click)="sendToCompare(s)">
+                ⚖️ Başkasıyla Karşılaştır
+              </button>
+            </div>
+          </div>
+
+          <section class="modal-section">
+            <h3>📜 Biyografi</h3>
+            <p class="bio-lead">{{ s.summary }}</p>
+            <p class="bio-text">{{ s.biography }}</p>
+          </section>
+
+          <section class="modal-section">
+            <h3>💡 Eserleri, Buluşları ve Keşifleri</h3>
+            <ol class="works-timeline">
+              @for (w of s.works; track w.title) {
+                <li class="work-item">
+                  <span class="work-item-year">{{ w.year }}</span>
+                  <div class="work-item-content">
+                    <div class="work-item-head">
+                      <strong>{{ w.title }}</strong>
+                      <span class="work-type-badge" [class]="w.type">
+                        {{ workTypeLabels[w.type].icon }} {{ workTypeLabels[w.type].label }}
+                      </span>
+                    </div>
+                    <p>{{ w.detail }}</p>
+                  </div>
+                </li>
+              }
+            </ol>
+          </section>
+
+          <section class="modal-section">
+            <h3>🌍 Bilime Katkısı ve Mirası</h3>
+            <p class="bio-text">{{ s.impact }}</p>
+          </section>
+
+          @if (s.quote) {
+            <blockquote class="scientist-quote">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <p>{{ s.quote }}</p>
+            </blockquote>
+          }
+
+          <aside class="exam-tip-box">
+            <div class="exam-tip-head"><strong>🎓 Sınav İpucu (MEB · LGS · YKS · KPSS)</strong></div>
+            <p>{{ s.examTip }}</p>
+          </aside>
+
+          @if (selectedContemporaries().length > 0) {
+            <section class="modal-section">
+              <h3>🤝 Aynı Çağda Yaşayan Çağdaşları</h3>
+              <div class="contemp-grid">
+                @for (c of selectedContemporaries(); track c.slug) {
+                  <div class="contemp-chip">
+                    <button type="button" class="contemp-open" (click)="openScientist(c)">
+                      <strong>{{ c.name }}</strong>
+                      <span>{{ c.lifespanLabel }} · {{ fieldOf(c.field).label }}</span>
+                    </button>
+                    <button
+                      type="button"
+                      class="contemp-cmp"
+                      title="Yan yana karşılaştır"
+                      (click)="comparePair(s, c, $event)"
+                    >
+                      ⚖️
+                    </button>
+                  </div>
+                }
+              </div>
+            </section>
+          }
+        </div>
+
+        <footer class="modal-footer">
+          @if (prevScientist(); as prev) {
+            <button type="button" class="nav-scientist-btn prev" (click)="goPrevScientist()">
+              <span class="nav-dir">← Önceki Bilim İnsanı</span>
+              <strong>{{ prev.order }}. {{ prev.name }}</strong>
+            </button>
+          } @else {
+            <div></div>
+          }
+
+          @if (nextScientist(); as next) {
+            <button type="button" class="nav-scientist-btn next" (click)="goNextScientist()">
+              <span class="nav-dir">Sonraki Bilim İnsanı →</span>
+              <strong>{{ next.order }}. {{ next.name }}</strong>
+            </button>
+          }
+        </footer>
+      </div>
+    </div>
+  }
+</div>

@@ -194,6 +194,71 @@
       ],
       "a": 0,
       "e": "Ay’ın atmosferi yok denecek kadar ince olduğundan gök taşları krater oluşturur."
+    },
+    {
+      "o": "FB.5.1.1",
+      "d": 2,
+      "q": "Güneş'e doğrudan çıplak gözle veya dürbünle bakmak neden sakıncalıdır?",
+      "s": [
+        "Göz sağlığına kalıcı zarar verebilir.",
+        "Güneş'in rengini değiştirir.",
+        "Hava sıcaklığını düşürür.",
+        "Ay'ın görünmesini engeller."
+      ],
+      "a": 0,
+      "e": "Güneş çok güçlü ışınlar yayar; özel güneş filtresi olmadan doğrudan bakmak göz retinasına zarar verir."
+    },
+    {
+      "o": "FB.5.1.2",
+      "d": 2,
+      "q": "Ay'da rüzgâr, yağmur gibi hava olaylarının görülmemesinin temel nedeni nedir?",
+      "s": [
+        "Atmosferinin yok denecek kadar ince olması",
+        "Güneş'e çok uzak olması",
+        "Kendi ışığını üretmesi",
+        "Tamamen sudan oluşması"
+      ],
+      "a": 0,
+      "e": "Hava olayları atmosferde gerçekleşir; Ay'da kayda değer bir atmosfer olmadığı için hava olayları oluşmaz."
+    },
+    {
+      "o": "FB.5.1.3",
+      "d": 2,
+      "q": "Ay'ın iki ana evresi arasında yaklaşık kaç gün geçer?",
+      "s": [
+        "Yaklaşık 7 gün (1 hafta)",
+        "1 gün",
+        "30 gün",
+        "365 gün"
+      ],
+      "a": 0,
+      "e": "Ay'ın dört ana evresi toplam yaklaşık 29,5 günde tamamlanır; her iki ana evre arası yaklaşık 1 haftadır."
+    },
+    {
+      "o": "FB.5.1.3",
+      "d": 2,
+      "q": "Ay'ın Dünya'dan bakıldığında sağ yarısının aydınlık (D harfi gibi) göründüğü ana evre hangisidir?",
+      "s": [
+        "İlk dördün",
+        "Son dördün",
+        "Yeni ay",
+        "Dolunay"
+      ],
+      "a": 0,
+      "e": "İlk dördün evresinde Ay'ın sağ yarısı aydınlık görünerek D harfini andırır."
+    },
+    {
+      "o": "FB.5.1.4",
+      "d": 3,
+      "q": "Güneş, Dünya ve Ay modelinde Güneş basketbol topu ile temsil edilirse Ay en uygun hangisiyle temsil edilir?",
+      "s": [
+        "Toplu iğne başı veya mercimek tanesi",
+        "Futbol topu",
+        "Karpuz",
+        "Voleybol topu"
+      ],
+      "a": 0,
+      "e": "Güneş çapı Ay'ın çapının yaklaşık 400 katıdır; bu nedenle Ay modelde çok küçük bir cisimle gösterilmelidir."
     }
   ],
   "ortaokul-5-fen-bilimleri-t2": [
@@ -391,6 +456,71 @@
       ],
       "a": 0,
       "e": "Esnek yaylar uygulanan kuvvet arttıkça orantılı olarak uzar."
+    },
+    {
+      "o": "FB.5.2.1",
+      "d": 2,
+      "q": "Bir dinamometre en fazla 50 N ölçebiliyorsa bu dinamometreye 70 N'luk bir cisim asıldığında ne olur?",
+      "s": [
+        "Yayın esnekliği bozulur ve doğru ölçüm yapılamaz.",
+        "Dinamometre 70 N değerini hassas biçimde gösterir.",
+        "Yay hiç uzamaz.",
+        "Cismin ağırlığı 50 N'a düşer."
+      ],
+      "a": 0,
+      "e": "Her dinamometrenin bir ölçüm sınırı vardır; sınırı aşan kuvvet yayı kalıcı olarak bozar."
+    },
+    {
+      "o": "FB.5.2.2",
+      "d": 2,
+      "q": "Küçük kuvvetleri daha hassas ölçmek için dinamometrede nasıl bir yay kullanılmalıdır?",
+      "s": [
+        "İnce ve kolay uzayan bir yay",
+        "Çok kalın ve sert bir yay",
+        "Esnek olmayan demir çubuk",
+        "Tahta çubuk"
+      ],
+      "a": 0,
+      "e": "İnce yaylar küçük kuvvetlerde bile belirgin uzama gösterdiğinden hassas ölçüm sağlar."
+    },
+    {
+      "o": "FB.5.2.3",
+      "d": 2,
+      "q": "Eşit kollu terazi ile ölçülen büyüklük ve birimi hangi seçenekte doğru verilmiştir?",
+      "s": [
+        "Kütle – Kilogram (kg)",
+        "Ağırlık – Newton (N)",
+        "Kuvvet – Metre (m)",
+        "Hacim – Saniye (s)"
+      ],
+      "a": 0,
+      "e": "Eşit kollu terazi cismin kütlesini ölçer ve birimi kilogram (kg) veya gramdır (g)."
+    },
+    {
+      "o": "FB.5.2.4",
+      "d": 2,
+      "q": "Hava direncinden yararlanarak gökyüzünden yere güvenle inmeyi sağlayan araç hangisidir?",
+      "s": [
+        "Paraşüt",
+        "Roket",
+        "Hızlı tren",
+        "Denizaltı"
+      ],
+      "a": 0,
+      "e": "Paraşütün geniş yüzeyi hava direncini artırarak iniş hızını güvenli seviyeye düşürür."
+    },
+    {
+      "o": "FB.5.2.4",
+      "d": 3,
+      "q": "Gemi ve balıkların ön kısımlarının sivri (V şeklinde) olmasının temel nedeni nedir?",
+      "s": [
+        "Su direncini azaltarak daha kolay hareket etmek",
+        "Su direncini artırmak",
+        "Daha ağır olmak",
+        "Suyun rengini değiştirmek"
+      ],
+      "a": 0,
+      "e": "Sivri burun tasarımı suyun oluşturduğu sürtünme kuvvetini (su direncini) azaltır."
     }
   ],
   "ortaokul-5-fen-bilimleri-t3": [
@@ -588,6 +718,71 @@
       ],
       "a": 0,
       "e": "Çekirdek DNA'yı barındırır ve tüm yaşamsal faaliyetleri yönetir."
+    },
+    {
+      "o": "FB.5.3.1",
+      "d": 2,
+      "q": "Hücre zarı ile çekirdek arasını dolduran, organellerin içinde bulunduğu yarı akışkan sıvı hangisidir?",
+      "s": [
+        "Sitoplazma",
+        "Hücre duvarı",
+        "Kloroplast",
+        "Koful"
+      ],
+      "a": 0,
+      "e": "Sitoplazma hücre içini dolduran, yumurta akı kıvamında canlı bir sıvıdır ve organelleri taşır."
+    },
+    {
+      "o": "FB.5.3.1",
+      "d": 2,
+      "q": "Bitki hücresinin şekli genellikle nasıldır?",
+      "s": [
+        "Köşeli",
+        "Tamamen yuvarlak",
+        "Sıvı gibi şekilsiz",
+        "İğne şeklinde"
+      ],
+      "a": 0,
+      "e": "Bitki hücresi sert hücre duvarına sahip olduğu için genellikle köşeli bir yapıdadır."
+    },
+    {
+      "o": "FB.5.3.3",
+      "d": 2,
+      "q": "Kol ve bacak kemiklerimizin rahatça hareket etmesini sağlayan eklem türü hangisidir?",
+      "s": [
+        "Oynar eklem",
+        "Oynamaz eklem",
+        "Yarı oynar eklem",
+        "Sabit eklem"
+      ],
+      "a": 0,
+      "e": "Kol, bacak, diz ve dirsek gibi bölgelerde hareket yeteneği en geniş olan oynar eklemler bulunur."
+    },
+    {
+      "o": "FB.5.3.3",
+      "d": 2,
+      "q": "İsteğimizle çalışan, hızlı kasılıp çabuk yorulan kas türü hangisidir?",
+      "s": [
+        "Çizgili kas (iskelet kası)",
+        "Düz kas",
+        "Kalp kası",
+        "İç organ kası"
+      ],
+      "a": 0,
+      "e": "Kol ve bacaklardaki çizgili kaslar isteğimizle çalışır, güçlü ve hızlı kasılır ama çabuk yorulur."
+    },
+    {
+      "o": "FB.5.3.4",
+      "d": 2,
+      "q": "Omurga sağlığımızı korumak için ağır bir eşyayı yerden nasıl kaldırmalıyız?",
+      "s": [
+        "Dizlerimizi büküp sırtımızı dik tutarak",
+        "Belimizden öne doğru bükülerek",
+        "Tek elle hızla çekerek",
+        "Bacaklarımızı hiç bükmeden"
+      ],
+      "a": 0,
+      "e": "Dizleri bükerek ve sırtı dik tutarak yük kaldırmak omurgaya binen zararı önler."
     }
   ],
   "ortaokul-5-fen-bilimleri-t4": [
@@ -785,6 +980,71 @@
       ],
       "a": 0,
       "e": "Işık doğrular boyunca yayıldığı için opak engelin arkasına geçemez ve gölge oluşur."
+    },
+    {
+      "o": "FB.5.4.1",
+      "d": 1,
+      "q": "Işığın izlediği yolu göstermek için çizilen ok yönlü düz çizgilere ne ad verilir?",
+      "s": [
+        "Işık ışını",
+        "Gölge",
+        "Mercek",
+        "Prizma"
+      ],
+      "a": 0,
+      "e": "Işığın yayılma doğrultusunu gösteren düz çizgilere ışık ışını denir."
+    },
+    {
+      "o": "FB.5.4.2",
+      "d": 2,
+      "q": "Saydam bir maddenin kalınlığı çok artırılırsa ışık geçirgenliği nasıl değişir?",
+      "s": [
+        "Azalır; yarı saydam veya opak hâle gelebilir.",
+        "Daha da artar.",
+        "Hiç değişmez.",
+        "Işık kaynağına dönüşür."
+      ],
+      "a": 0,
+      "e": "Örneğin ince bir cam saydamken çok kalın cam tabakaları ışığı daha az geçirir."
+    },
+    {
+      "o": "FB.5.4.2",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi yarı saydam maddeye örnektir?",
+      "s": [
+        "Yağlı kâğıt",
+        "Demir levha",
+        "Temiz hava",
+        "Taş"
+      ],
+      "a": 0,
+      "e": "Yağlı kâğıt ışığın bir kısmını geçirir ve arkasındaki nesneleri bulanık gösterir."
+    },
+    {
+      "o": "FB.5.4.3",
+      "d": 2,
+      "q": "Opak bir cisim ekrana (perdeye) yaklaştırılırsa ekrandaki gölgesinin boyu nasıl değişir?",
+      "s": [
+        "Küçülür",
+        "Büyür",
+        "Değişmez",
+        "Işık yayar"
+      ],
+      "a": 0,
+      "e": "Cisim ekrana yaklaştıkça yani ışık kaynağından uzaklaştıkça gölgenin boyu küçülür."
+    },
+    {
+      "o": "FB.5.4.3",
+      "d": 3,
+      "q": "Geleneksel Karagöz-Hacivat gölge oyununda perdedeki figürlerin oluşması hangi ilkeye dayanır?",
+      "s": [
+        "Işığın doğrusal yayılması ve tam gölge oluşumuna",
+        "Sesin yansımasına",
+        "Elektrik iletimine",
+        "Maddenin genleşmesine"
+      ],
+      "a": 0,
+      "e": "Işık kaynağının önüne konulan figürler ışığı engelleyerek perdede gölge görüntüsü oluşturur."
     }
   ],
   "ortaokul-5-fen-bilimleri-t5": [
@@ -982,6 +1242,71 @@
       ],
       "a": 0,
       "e": "Gaz tanecikleri arasında büyük boşluklar olduğundan kolayca sıkıştırılabilirler."
+    },
+    {
+      "o": "FB.5.5.4",
+      "d": 2,
+      "q": "Kışın soğuk cama nefes verdiğimizde camda su damlacıkları oluşması hangi hâl değişimidir?",
+      "s": [
+        "Yoğuşma",
+        "Erime",
+        "Buharlaşma",
+        "Donma"
+      ],
+      "a": 0,
+      "e": "Gaz hâlindeki su buharının ısı vererek sıvı suya dönüşmesine yoğuşma denir."
+    },
+    {
+      "o": "FB.5.5.4",
+      "d": 2,
+      "q": "Islak çamaşırların rüzgârlı ve güneşli havada kuruması hangi hâl değişimiyle gerçekleşir?",
+      "s": [
+        "Buharlaşma",
+        "Donma",
+        "Yoğuşma",
+        "Kırağılaşma"
+      ],
+      "a": 0,
+      "e": "Çamaşırlardaki sıvı su çevreden ısı alarak gaz hâline geçer; bu olaya buharlaşma denir."
+    },
+    {
+      "o": "FB.5.5.5",
+      "d": 2,
+      "q": "Yemek tencerelerinin gövdesinin metalden, saplarının ise plastik veya tahtadan yapılmasının nedeni nedir?",
+      "s": [
+        "Metalin ısı iletkeni, plastik ve tahtanın ısı yalıtkanı olması",
+        "Plastiğin ısıyı çok hızlı iletmesi",
+        "Metalin ısıyı hiç iletmemesi",
+        "Sadece renk uyumu sağlaması"
+      ],
+      "a": 0,
+      "e": "Metal gövde yemeğe ısıyı hızlıca iletir; plastik veya tahta sap ise ısı yalıtkanı olduğu için elimizin yanmasını önler."
+    },
+    {
+      "o": "FB.5.5.6",
+      "d": 2,
+      "q": "Çift camlı pencerelerde iki cam arasında hava boşluğu bırakılmasının amacı nedir?",
+      "s": [
+        "Isı yalıtımı sağlayarak enerji kaybını azaltmak",
+        "Camı daha ağır yapmak",
+        "Işığın geçmesini engellemek",
+        "Odanın daha hızlı soğumasını sağlamak"
+      ],
+      "a": 0,
+      "e": "Hava iyi bir ısı yalıtkanıdır; çift cam arasındaki boşluk ısının dışarı kaçmasını azaltır."
+    },
+    {
+      "o": "FB.5.5.4",
+      "d": 3,
+      "q": "Aşağıdaki hâl değişimlerinden hangisi maddenin çevresinden ISI ALMASI ile gerçekleşir?",
+      "s": [
+        "Erime ve buharlaşma",
+        "Donma ve yoğuşma",
+        "Yoğuşma ve kırağılaşma",
+        "Donma ve kırağılaşma"
+      ],
+      "a": 0,
+      "e": "Katının erimesi ve sıvının buharlaşması için maddenin ısı alması gerekir; donma ve yoğuşmada ısı verilir."
     }
   ],
   "ortaokul-5-fen-bilimleri-t6": [
@@ -1179,6 +1504,71 @@
       ],
       "a": 0,
       "e": "Kontrollü deneyde yalnızca araştırılan (pil sayısı) değiştirilir, ampul sayısı sabit kalır."
+    },
+    {
+      "o": "FB.5.6.1",
+      "d": 2,
+      "q": "Bir elektrik devresinde pilin + ve − kutuplarını göstermek için şemada nasıl bir sembol kullanılır?",
+      "s": [
+        "Biri uzun (+), biri kısa ve kalın (−) iki paralel çizgi",
+        "İçinde çarpı olan daire",
+        "Tek bir düz çizgi",
+        "Üçgen şekli"
+      ],
+      "a": 0,
+      "e": "Pil sembolünde uzun ince çizgi artı (+) kutbu, kısa kalın çizgi eksi (−) kutbu gösterir."
+    },
+    {
+      "o": "FB.5.6.2",
+      "d": 2,
+      "q": "Anahtarı kapalı olan bir devrede ampul yanmıyorsa aşağıdakilerden hangisi bunun nedeni OLAMAZ?",
+      "s": [
+        "Anahtarın kapalı olması",
+        "Pilin bitmiş olması",
+        "Ampulün patlak olması",
+        "Bağlantı kablosunun kopuk olması"
+      ],
+      "a": 0,
+      "e": "Anahtarın kapalı olması devreyi tamamlar ve ampulün yanmasını sağlar; diğer üçü arıza nedenidir."
+    },
+    {
+      "o": "FB.5.6.2",
+      "d": 2,
+      "q": "Bir elektrik devresinde iki pil artı-artı kutupları birbirine değecek şekilde ters bağlanırsa ne olur?",
+      "s": [
+        "Ampul yanmaz.",
+        "Ampul iki kat parlak yanar.",
+        "Piller kendiliğinden dolar.",
+        "Anahtar erir."
+      ],
+      "a": 0,
+      "e": "Pillerin seri devrede akım üretmesi için birinin (+) kutbu diğerinin (−) kutbuna bağlanmalıdır."
+    },
+    {
+      "o": "FB.5.6.3",
+      "d": 3,
+      "q": "Özdeş pil ve ampullerle kurulan devrelerden hangisinde ampul EN PARLAK yanar?",
+      "s": [
+        "3 pil, 1 ampul",
+        "1 pil, 3 ampul",
+        "1 pil, 1 ampul",
+        "2 pil, 2 ampul"
+      ],
+      "a": 0,
+      "e": "Ampul başına düşen pil sayısı en fazla olan 3 pil – 1 ampul devresinde parlaklık en yüksektir."
+    },
+    {
+      "o": "FB.5.6.3",
+      "d": 3,
+      "q": "Ampul sayısının parlaklığa etkisini araştıran bir deneyde bağımsız değişken (değiştirdiğimiz) hangisidir?",
+      "s": [
+        "Ampul sayısı",
+        "Pil sayısı",
+        "Bağlantı kablosunun cinsi",
+        "Oda sıcaklığı"
+      ],
+      "a": 0,
+      "e": "Araştırılan ve deneyde bilinçli olarak değiştirilen değişken (bağımsız değişken) ampul sayısıdır."
     }
   ],
   "ortaokul-5-fen-bilimleri-t7": [
@@ -1376,6 +1766,71 @@
       ],
       "a": 0,
       "e": "En iyi atık hiç oluşmayan atıktır; önce tüketimi azaltırız."
+    },
+    {
+      "o": "FB.5.7.1",
+      "d": 2,
+      "q": "Sarı renkli geri dönüşüm kutularına hangi tür atıklar atılır?",
+      "s": [
+        "Plastik atıklar",
+        "Cam şişeler",
+        "Atık piller",
+        "Yemek artıkları"
+      ],
+      "a": 0,
+      "e": "Geri dönüşüm sisteminde mavi kâğıt, sarı plastik, yeşil cam, gri ise metal atıklar içindir."
+    },
+    {
+      "o": "FB.5.7.1",
+      "d": 2,
+      "q": "Eski kıyafetleri ihtiyaç sahiplerine vermek veya bez çantaya dönüştürmek hangi kavrama örnektir?",
+      "s": [
+        "Yeniden kullanım (ileri dönüşüm)",
+        "Çöpe atma",
+        "Su israfı",
+        "Hava kirliliği"
+      ],
+      "a": 0,
+      "e": "Kullanılabilir ürünleri atmadan tekrar değerlendirmek kaynak tasarrufu sağlar."
+    },
+    {
+      "o": "FB.5.7.2",
+      "d": 2,
+      "q": "Metal atıkların geri dönüştürülmesi ülke ekonomisine nasıl katkı sağlar?",
+      "s": [
+        "Maden çıkarımı ve üretim maliyetini düşürür.",
+        "Enerji harcamasını artırır.",
+        "Doğal kaynakları daha hızlı tüketir.",
+        "Çöp depolama alanlarını doldurur."
+      ],
+      "a": 0,
+      "e": "Geri dönüştürülen metaller sıfırdan maden işlemeye göre çok daha az enerjiyle üretime kazandırılır."
+    },
+    {
+      "o": "FB.5.7.3",
+      "d": 2,
+      "q": "Evde su tasarrufu sağlamak için hangisi yapılmalıdır?",
+      "s": [
+        "Damlatan muslukları tamir ettirmek",
+        "Bulaşıkları akan musluk altında tek tek yıkamak",
+        "Bahçeyi öğle sıcağında sulamak",
+        "Duş süresini çok uzatmak"
+      ],
+      "a": 0,
+      "e": "Damlatan bir musluk yılda tonlarca temiz suyun boşa gitmesine neden olur; tamir edilmesi önemlidir."
+    },
+    {
+      "o": "FB.5.7.3",
+      "d": 3,
+      "q": "Sürdürülebilir yaşamın temel amacı nedir?",
+      "s": [
+        "Doğal kaynakları gelecek nesillerin ihtiyacını tehlikeye atmadan kullanmak",
+        "Tüm kaynakları en hızlı biçimde tüketmek",
+        "Teknolojiyi tamamen bırakmak",
+        "Geri dönüşümü durdurmak"
+      ],
+      "a": 0,
+      "e": "Sürdürülebilir yaşam, doğayla uyumlu tüketim yaparak kaynakları gelecek kuşaklara aktarmayı hedefler."
     }
   ]
 }

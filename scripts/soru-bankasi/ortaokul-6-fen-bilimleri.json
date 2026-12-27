@@ -194,6 +194,71 @@
       ],
       "a": 0,
       "e": "Asteroit kuşağı iç (karasal) gezegenler ile dış (gazsal) gezegenleri ayırır."
+    },
+    {
+      "o": "FB.6.1.1",
+      "d": 2,
+      "q": "Güneş Sistemi'ndeki iç (karasal) gezegenler hangi seçenekte doğru verilmiştir?",
+      "s": [
+        "Merkür, Venüs, Dünya, Mars",
+        "Jüpiter, Satürn, Uranüs, Neptün",
+        "Merkür, Dünya, Jüpiter, Satürn",
+        "Venüs, Mars, Uranüs, Neptün"
+      ],
+      "a": 0,
+      "e": "Güneş'e en yakın ilk dört gezegen (Merkür, Venüs, Dünya, Mars) kayalık yapılı iç gezegenlerdir."
+    },
+    {
+      "o": "FB.6.1.1",
+      "d": 2,
+      "q": "Dünya atmosferine girerek sürtünmeyle yanan ve gökyüzünde ışık izi bırakan gök taşlarına ne ad verilir?",
+      "s": [
+        "Meteor",
+        "Asteroit",
+        "Uydu",
+        "Kuyruklu yıldız"
+      ],
+      "a": 0,
+      "e": "Atmosferde yanarak ışık izi bırakan (yıldız kayması olarak bilinen) gök taşları meteordur."
+    },
+    {
+      "o": "FB.6.1.2",
+      "d": 2,
+      "q": "Kendi ekseni etrafında diğer gezegenlerin çoğuna göre ters yönde (doğudan batıya) dönen gezegen hangisidir?",
+      "s": [
+        "Venüs",
+        "Mars",
+        "Jüpiter",
+        "Neptün"
+      ],
+      "a": 0,
+      "e": "Venüs, kendi ekseni etrafında saat yönünde (doğudan batıya) dönmesiyle diğer birçok gezegenden ayrılır."
+    },
+    {
+      "o": "FB.6.1.3",
+      "d": 2,
+      "q": "Güneş tutulması sırasında Ay'ın gölgesi hangi gök cisminin üzerine düşer?",
+      "s": [
+        "Dünya'nın üzerine",
+        "Güneş'in üzerine",
+        "Mars'ın üzerine",
+        "Jüpiter'in üzerine"
+      ],
+      "a": 0,
+      "e": "Güneş tutulmasında Ay, Güneş ile Dünya arasına girer ve gölgesi Dünya'nın bir bölümüne düşer."
+    },
+    {
+      "o": "FB.6.1.4",
+      "d": 3,
+      "q": "Ay tutulması ile Güneş tutulması karşılaştırıldığında hangisi doğrudur?",
+      "s": [
+        "Ay tutulması gece ve daha geniş bir bölgeden uzun süre izlenebilir.",
+        "Güneş tutulması gece gerçekleşir.",
+        "Ay tutulması çıplak gözle izlenemez.",
+        "İkisi de yalnızca yeni ay evresinde olur."
+      ],
+      "a": 0,
+      "e": "Ay tutulması dolunayda gece gerçekleşir, çıplak gözle güvenle ve geniş bir alandan daha uzun süre izlenir."
     }
   ],
   "ortaokul-6-fen-bilimleri-t2": [
@@ -391,6 +456,71 @@
       ],
       "a": 0,
       "e": "Bileşke doğuya 5 N'dur; dengeleyici kuvvet ona zıt yönde (batıya) ve eşit (5 N) olmalıdır."
+    },
+    {
+      "o": "FB.6.2.1",
+      "d": 2,
+      "q": "Bir cisme doğu yönünde 25 N ve batı yönünde 10 N kuvvet uygulanıyor. Bileşke kuvvetin büyüklüğü ve yönü nedir?",
+      "s": [
+        "15 N, doğu",
+        "35 N, doğu",
+        "15 N, batı",
+        "35 N, batı"
+      ],
+      "a": 0,
+      "e": "Zıt yönlü kuvvetlerde büyükten küçük çıkarılır (25 − 10 = 15 N) ve yön büyük kuvvetin yönüdür (doğu)."
+    },
+    {
+      "o": "FB.6.2.2",
+      "d": 2,
+      "q": "Sabit süratle düz bir yolda ilerleyen bir otomobil üzerindeki kuvvetler için ne söylenebilir?",
+      "s": [
+        "Dengelenmiş kuvvetlerin etkisindedir.",
+        "Bileşke kuvvet sıfırdan büyüktür.",
+        "Hiç kuvvet etki etmez.",
+        "Araç kesinlikle hızlanmaktadır."
+      ],
+      "a": 0,
+      "e": "Sabit süratle doğrusal hareket eden cisimler dengelenmiş kuvvetlerin etkisindedir (bileşke kuvvet = 0)."
+    },
+    {
+      "o": "FB.6.2.2",
+      "d": 2,
+      "q": "Aşağıdaki durumlardan hangisi dengelenmemiş kuvvetlerin etkisine örnektir?",
+      "s": [
+        "Daldan kopup yere hızlanarak düşen elma",
+        "Masada hareketsiz duran kitap",
+        "Sabit süratle uçan uçak",
+        "Duvarda asılı duran tablo"
+      ],
+      "a": 0,
+      "e": "Hızlanan, yavaşlayan veya yön değiştiren cisimler dengelenmemiş kuvvetlerin etkisindedir."
+    },
+    {
+      "o": "FB.6.2.3",
+      "d": 2,
+      "q": "Sabit süratle 3 saatte 270 km yol alan bir trenin sürati kaç km/sa'dir?",
+      "s": [
+        "90 km/sa",
+        "80 km/sa",
+        "273 km/sa",
+        "810 km/sa"
+      ],
+      "a": 0,
+      "e": "Sürat = Yol ÷ Zaman = 270 ÷ 3 = 90 km/sa olarak bulunur."
+    },
+    {
+      "o": "FB.6.2.3",
+      "d": 3,
+      "q": "Sürati 20 m/s olan bir koşucu 100 metrelik parkuru kaç saniyede tamamlar?",
+      "s": [
+        "5 saniye",
+        "20 saniye",
+        "80 saniye",
+        "2000 saniye"
+      ],
+      "a": 0,
+      "e": "Zaman = Yol ÷ Sürat = 100 ÷ 20 = 5 saniye."
     }
   ],
   "ortaokul-6-fen-bilimleri-t3": [
@@ -588,6 +718,71 @@
       ],
       "a": 0,
       "e": "Alyuvarlar hemoglobin ile oksijen taşır; akyuvarlar mikroplarla savaşır."
+    },
+    {
+      "o": "FB.6.3.1",
+      "d": 2,
+      "q": "Bitkilerde eşeysiz üreme türlerinden biri olan ve gül dalının toprağa dikilmesiyle yeni bitki oluşmasına ne ad verilir?",
+      "s": [
+        "Vejetatif üreme",
+        "Tomurcuklanma",
+        "Bölünerek üreme",
+        "Tozlaşma"
+      ],
+      "a": 0,
+      "e": "Bitkinin dal, yaprak veya gövde gibi parçalarından yeni bitki oluşmasına vejetatif üreme denir."
+    },
+    {
+      "o": "FB.6.3.4",
+      "d": 2,
+      "q": "Aşağıdaki canlılardan hangisi yumurta ile çoğalır ve yavru bakımı görülür?",
+      "s": [
+        "Kuşlar",
+        "Kurbağalar",
+        "Balıklar",
+        "Böcekler"
+      ],
+      "a": 0,
+      "e": "Kuşlar yumurtayla çoğalır, kuluçkaya yatar ve yavrularını besleyip koruyarak yavru bakımı gösterir."
+    },
+    {
+      "o": "FB.6.3.6",
+      "d": 2,
+      "q": "Vücudun dengesini ve kas hareketlerinin uyumunu sağlayan merkezî sinir sistemi organı hangisidir?",
+      "s": [
+        "Beyincik",
+        "Omurilik",
+        "Yutak",
+        "Mide"
+      ],
+      "a": 0,
+      "e": "Beyincik vücut dengesini ve kol-bacak kaslarının uyumlu çalışmasını düzenler."
+    },
+    {
+      "o": "FB.6.3.7",
+      "d": 2,
+      "q": "Korku, heyecan ve tehlike anında kalp atışını hızlandıran adrenalin hormonunu hangi bez salgılar?",
+      "s": [
+        "Böbrek üstü bezleri",
+        "Tiroit bezi",
+        "Hipofiz bezi",
+        "Tükürük bezi"
+      ],
+      "a": 0,
+      "e": "Böbrek üstü bezleri korku ve heyecan anında adrenalin salgılayarak vücudu hazırlar."
+    },
+    {
+      "o": "FB.6.3.9",
+      "d": 2,
+      "q": "Duyu organlarımızdan gözde görüntünün net olarak oluştuğu ışığa duyarlı tabaka hangisidir?",
+      "s": [
+        "Ağ tabaka (retina)",
+        "Sert tabaka",
+        "Kornea",
+        "Göz kapağı"
+      ],
+      "a": 0,
+      "e": "Göz merceğinden kırılan ışınlar ağ tabakadaki (retina) sarı lekede odaklanarak görüntüyü oluşturur."
     }
   ],
   "ortaokul-6-fen-bilimleri-t4": [
@@ -785,6 +980,71 @@
       ],
       "a": 0,
       "e": "Tümsek aynalar küçük ve düz görüntü oluşturarak geniş bir alanı gösterir."
+    },
+    {
+      "o": "FB.6.4.2",
+      "d": 2,
+      "q": "Bir düz aynaya yüzeyle 35° açı yapacak şekilde gelen ışık ışınının gelme açısı kaç derecedir?",
+      "s": [
+        "55°",
+        "35°",
+        "70°",
+        "90°"
+      ],
+      "a": 0,
+      "e": "Normal yüzeye diktir (90°). Gelme açısı gelen ışınla normal arasındaki açıdır: 90° − 35° = 55°."
+    },
+    {
+      "o": "FB.6.4.3",
+      "d": 2,
+      "q": "Makyaj aynası ve araba farlarının iç yüzeyinde hangi ayna türü kullanılır?",
+      "s": [
+        "Çukur ayna",
+        "Tümsek ayna",
+        "Düz ayna",
+        "Opak levha"
+      ],
+      "a": 0,
+      "e": "Çukur ayna ışığı toplar ve yakındaki cisimleri büyütülmüş gösterdiği için makyaj aynası ve farlarda kullanılır."
+    },
+    {
+      "o": "FB.6.4.3",
+      "d": 2,
+      "q": "Düz aynada oluşan görüntü ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "s": [
+        "Cisimle aynı boyda, düz ve simetriktir.",
+        "Cisimden her zaman küçüktür.",
+        "Cisimden her zaman büyüktür.",
+        "Her zaman terstir."
+      ],
+      "a": 0,
+      "e": "Düz aynada cismin görüntüsü düz, cisimle eşit boyda ve aynaya eşit uzaklıktadır."
+    },
+    {
+      "o": "FB.6.4.5",
+      "d": 2,
+      "q": "Beyaz ışık cam prizmadan geçirildiğinde oluşan renk spektrumunun en üstünde ve en altında hangi renkler yer alır?",
+      "s": [
+        "Kırmızı ve mor",
+        "Sarı ve yeşil",
+        "Mavi ve turuncu",
+        "Siyah ve beyaz"
+      ],
+      "a": 0,
+      "e": "Beyaz ışık prizmada kırmızı, turuncu, sarı, yeşil, mavi ve mor renklerine ayrılır."
+    },
+    {
+      "o": "FB.6.4.6",
+      "d": 3,
+      "q": "Beyaz ışık altında tüm renkleri soğuran bir cisim hangi renkte görünür?",
+      "s": [
+        "Siyah",
+        "Beyaz",
+        "Sarı",
+        "Mavi"
+      ],
+      "a": 0,
+      "e": "Üzerine düşen tüm ışık renklerini soğurup yansıtmayan cisimler siyah görünür."
     }
   ],
   "ortaokul-6-fen-bilimleri-t5": [
@@ -982,6 +1242,71 @@
       ],
       "a": 0,
       "e": "Kütle ve hacim ortak özelliklerdir; yoğunluk, erime ve kaynama noktası ayırt edicidir."
+    },
+    {
+      "o": "FB.6.5.1",
+      "d": 2,
+      "q": "Sıcak su dolu bardağa konulan metal kaşığın biraz uzaması hangi olaya örnektir?",
+      "s": [
+        "Genleşme",
+        "Büzülme",
+        "Yoğuşma",
+        "Donma"
+      ],
+      "a": 0,
+      "e": "Isı alan maddelerin hacminin veya boyunun artmasına genleşme denir."
+    },
+    {
+      "o": "FB.6.5.2",
+      "d": 2,
+      "q": "Saf bir maddenin hâl değiştirirken (örneğin buz erirken) sıcaklığı nasıl değişir?",
+      "s": [
+        "Sabit kalır.",
+        "Sürekli artar.",
+        "Sürekli azalır.",
+        "Önce artar sonra sıfırlanır."
+      ],
+      "a": 0,
+      "e": "Saf maddeler erime ve kaynama gibi hâl değişimleri sırasında sıcaklıklarını sabit tutar."
+    },
+    {
+      "o": "FB.6.5.3",
+      "d": 2,
+      "q": "Kütlesi 75 g ve hacmi 25 cm³ olan bir taşın yoğunluğu kaç g/cm³'tür?",
+      "s": [
+        "3",
+        "50",
+        "100",
+        "2"
+      ],
+      "a": 0,
+      "e": "Yoğunluk = Kütle ÷ Hacim = 75 ÷ 25 = 3 g/cm³."
+    },
+    {
+      "o": "FB.6.5.4",
+      "d": 2,
+      "q": "Yoğunluğu 2,5 g/cm³ olan bir metal parça yoğunluğu 1 g/cm³ olan suya bırakılırsa ne olur?",
+      "s": [
+        "Suyun dibine batar.",
+        "Su yüzeyinde yüzer.",
+        "Suyun içinde erir.",
+        "Suyun yarısında askıda kalır."
+      ],
+      "a": 0,
+      "e": "Yoğunluğu sıvının yoğunluğundan büyük olan katı cisimler o sıvıda batar."
+    },
+    {
+      "o": "FB.6.5.5",
+      "d": 3,
+      "q": "Buzun yoğunluğunun sıvı suyun yoğunluğundan küçük olmasının sonucu nedir?",
+      "s": [
+        "Buz su yüzeyinde yüzer.",
+        "Buz suyun dibine batar.",
+        "Su 0 °C'de buharlaşır.",
+        "Buzun kütlesi sıfır olur."
+      ],
+      "a": 0,
+      "e": "Buzun yoğunluğu (≈0,9 g/cm³) sudan (1 g/cm³) küçük olduğu için buz su üzerinde yüzer."
     }
   ],
   "ortaokul-6-fen-bilimleri-t6": [
@@ -1179,6 +1504,71 @@
       ],
       "a": 0,
       "e": "Tuzlu suda iyonlar bulunduğu için elektriği iletir; saf su ve şekerli su iletmez."
+    },
+    {
+      "o": "FB.6.6.1",
+      "d": 2,
+      "q": "Aşağıdaki maddelerden hangisi elektrik enerjisini iletmez (yalıtkandır)?",
+      "s": [
+        "Cam çubuk",
+        "Bakır tel",
+        "Alüminyum folyo",
+        "Tuzlu su"
+      ],
+      "a": 0,
+      "e": "Cam, plastik, porselen ve kuru tahta elektriği iletmeyen yalıtkan maddelerdir."
+    },
+    {
+      "o": "FB.6.6.1",
+      "d": 2,
+      "q": "Saf su elektriği iletmezken içine yemek tuzu karıştırıldığında ne olur?",
+      "s": [
+        "İletken hâle geçer ve ampul yanar.",
+        "Yalıtkan kalmaya devam eder.",
+        "Su donar.",
+        "Pil hemen patlar."
+      ],
+      "a": 0,
+      "e": "Tuzlu su iyon içerdiği için elektrik akımını ileten bir sıvıdır."
+    },
+    {
+      "o": "FB.6.6.2",
+      "d": 2,
+      "q": "Bir iletken telin direnci aşağıdakilerden hangisine bağlı DEĞİLDİR?",
+      "s": [
+        "Telin rengine",
+        "Telin uzunluğuna",
+        "Telin dik kesit alanına (kalınlığına)",
+        "Telin yapıldığı maddenin cinsine"
+      ],
+      "a": 0,
+      "e": "Elektriksel direnç telin cinsine, boyuna ve kalınlığına bağlıdır; rengine bağlı değildir."
+    },
+    {
+      "o": "FB.6.6.2",
+      "d": 3,
+      "q": "Aynı uzunluk ve kalınlıktaki bakır ve nikel-krom tellerden hangisinin direnci daha küçüktür?",
+      "s": [
+        "Bakır telin",
+        "Nikel-krom telin",
+        "İkisinin direnci eşittir.",
+        "İkisi de yalıtkandır."
+      ],
+      "a": 0,
+      "e": "Bakır çok iyi bir iletkendir; direnci nikel-krom telden çok daha küçüktür."
+    },
+    {
+      "o": "FB.6.6.3",
+      "d": 2,
+      "q": "Elektrikli sobalarda ve ütülerde yüksek dirençli tellerin kullanılmasının nedeni nedir?",
+      "s": [
+        "Elektrik enerjisini ısı enerjisine dönüştürmek",
+        "Elektriği tamamen kesmek",
+        "Aleti soğutmak",
+        "Işığı yansıtmak"
+      ],
+      "a": 0,
+      "e": "Yüksek dirençli tellerden akım geçerken tel ısınır ve elektrik enerjisi ısıya dönüşür."
     }
   ],
   "ortaokul-6-fen-bilimleri-t7": [
@@ -1376,6 +1766,71 @@
       ],
       "a": 0,
       "e": "Canlı türlerinin devamı için doğal habitatların korunması şarttır."
+    },
+    {
+      "o": "FB.6.7.1",
+      "d": 2,
+      "q": "Ülkemizde nesli tükenme tehlikesi altında olan ve koruma altına alınan canlılardan biri hangisidir?",
+      "s": [
+        "Kelaynak kuşu",
+        "Ev kedisi",
+        "Serçe",
+        "Güvercin"
+      ],
+      "a": 0,
+      "e": "Kelaynak, Akdeniz foku ve caretta caretta ülkemizde koruma altında olan türlerdendir."
+    },
+    {
+      "o": "FB.6.7.2",
+      "d": 2,
+      "q": "Ormanların bilinçsizce kesilmesi biyoçeşitliliği nasıl etkiler?",
+      "s": [
+        "Birçok canlının yaşam alanı yok olur ve biyoçeşitlilik azalır.",
+        "Canlı tür sayısı hızla artar.",
+        "Toprak erozyonu tamamen durur.",
+        "Biyoçeşitlilik etkilenmez."
+      ],
+      "a": 0,
+      "e": "Habitat kaybı canlıların barınma ve beslenme olanaklarını ortadan kaldırarak biyoçeşitliliği azaltır."
+    },
+    {
+      "o": "FB.6.7.3",
+      "d": 2,
+      "q": "Aşağıdakilerden hangisi yenilenemez (fosil) enerji kaynağıdır?",
+      "s": [
+        "Doğal gaz",
+        "Rüzgâr enerjisi",
+        "Güneş enerjisi",
+        "Jeotermal enerji"
+      ],
+      "a": 0,
+      "e": "Kömür, petrol ve doğal gaz milyonlarca yılda oluşan, tükendiğinde yenilenemeyen fosil yakıtlardır."
+    },
+    {
+      "o": "FB.6.7.3",
+      "d": 2,
+      "q": "Kömür sobası kullanılan odalarda zehirlenmeye yol açan renksiz ve kokusuz gaz hangisidir?",
+      "s": [
+        "Karbonmonoksit",
+        "Oksijen",
+        "Azot",
+        "Su buharı"
+      ],
+      "a": 0,
+      "e": "Yakıtların tam yanmaması sonucu oluşan karbonmonoksit gazı renksiz ve kokusuz olup zehirlenmeye yol açar."
+    },
+    {
+      "o": "FB.6.7.4",
+      "d": 3,
+      "q": "Yakın çevredeki gürültü ve hava kirliliğini azaltmak için belediyeye sunulabilecek en uygun öneri hangisidir?",
+      "s": [
+        "Bisiklet yolları ve toplu taşıma kullanımını yaygınlaştırmak",
+        "Yeşil alanları otoparka çevirmek",
+        "Fabrikaları okul yanına taşımak",
+        "Bireysel araç kullanımını zorunlu yapmak"
+      ],
+      "a": 0,
+      "e": "Toplu taşıma ve bisiklet kullanımı egzoz gazlarını ve trafik gürültüsünü belirgin şekilde azaltır."
     }
   ]
 }
