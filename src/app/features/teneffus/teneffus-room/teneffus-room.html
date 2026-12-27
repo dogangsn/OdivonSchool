@@ -1,0 +1,206 @@
+<div class="room-page">
+  <header class="room-bar">
+    <div class="bar-left">
+      <a routerLink="/teneffus" class="back-link">← Teneffüs</a>
+      @if (gameMeta(); as meta) {
+        <span class="game-title">{{ meta.emoji }} {{ meta.title }}</span>
+      }
+      @if (room()?.config?.classroomMode) {
+        <span class="class-badge">🏫 Sınıf Modu</span>
+      }
+      @if (isBoard()) {
+        <span class="board-badge">🖥️ Akıllı Tahta</span>
+      }
+    </div>
+
+    <div class="bar-right">
+      @if (secondsLeft() !== null) {
+        <span class="timer-pill" [class.urgent]="(secondsLeft() ?? 99) <= 5">⏱ {{ secondsLeft() }} sn</span>
+      }
+      <button type="button" class="code-pill" (click)="copyLink()" title="Katılım bağlantısını kopyala">
+        🔑 {{ code() }} {{ copied() ? '✅' : '📋' }}
+      </button>
+      <span class="link-dot" [class.open]="linkStatus() === 'open'">
+        {{ linkStatus() === 'open' ? '🟢 Bağlı' : linkStatus() === 'reconnecting' ? '🟡 Bağlanıyor...' : '🔴 Kapalı' }}
+      </span>
+    </div>
+  </header>
+
+  @if (error()) {
+    <div class="room-error" role="alert">⚠️ {{ error() }}</div>
+  }
+
+  @if (lastEvent(); as ev) {
+    <div class="event-toast" [class]="'ev-' + ev.kind">{{ ev.text }}</div>
+  }
+
+  @if (floatingReactions().length) {
+    <div class="react-float">
+      @for (r of floatingReactions(); track r.id) {
+        <span class="react-chip">{{ reactionsList[r.idx]?.emoji }} {{ playerName(r.uid) }}</span>
+      }
+    </div>
+  }
+
+  @if (!room()) {
+    <div class="loading-box">Odaya bağlanılıyor ({{ code() }})...</div>
+  } @else if (room(); as r) {
+    <!-- ÖĞRETMEN / HOST YÖNETİM ÇUBUĞU -->
+    @if (isHost() && (r.phase === 'playing' || r.phase === 'paused')) {
+      <div class="host-bar">
+        <span>🎓 Oda Yönetimi:</span>
+        <button type="button" (click)="togglePause()">{{ r.phase === 'paused' ? '▶️ Devam Et' : '⏸️ Duraklat' }}</button>
+        <button type="button" (click)="hostSkip()">⏭️ Turu / Sırayı Geç</button>
+      </div>
+    }
+
+    <!-- 1. LOBİ FAZI -->
+    @if (r.phase === 'lobby') {
+      <section class="lobby-grid">
+        <div class="share-card">
+          <h3>Oda Kodu</h3>
+          <div class="big-code">{{ r.code }}</div>
+          @if (qrUrl()) {
+            <img [src]="qrUrl()" alt="Oda QR Kodu" class="qr-img" width="160" height="160" />
+          }
+          <button type="button" class="btn-copy" (click)="copyLink()">
+            {{ copied() ? '✅ Bağlantı Kopyalandı!' : '🔗 Katılım Bağlantısını Kopyala' }}
+          </button>
+          <p class="share-hint">
+            Öğrenciler <strong>/teneffus</strong> sayfasından bu kodu girerek veya QR okutarak katılabilir.
+          </p>
+        </div>
+
+        <div class="players-card">
+          <div class="players-head">
+            <h3>Oyuncular ({{ activePlayers().length }} / {{ r.config.maxPlayers }})</h3>
+            @if (isHost() && r.gameId === 'tabu') {
+              <button type="button" class="mini-act" (click)="autoTeams()">🔀 Takımları Dengele</button>
+            }
+          </div>
+
+          <ul class="player-list">
+            @for (p of activePlayers(); track p.uid) {
+              <li>
+                <div class="p-info">
+                  <span class="dot" [class.on]="p.connected"></span>
+                  <strong>{{ p.name }}</strong>
+                  @if (p.isGuest) { <span class="tag">Misafir</span> }
+                  @if (p.isBot) { <span class="tag bot">Bot</span> }
+                  @if (p.uid === r.hostUid) { <span class="tag host">Kurucu</span> }
+                </div>
+                <div class="p-right">
+                  @if (r.gameId === 'tabu') {
+                    <button type="button" class="team-btn" [class.a]="p.team === 'A'" (click)="setTeam(p.uid, p.team === 'A' ? 'B' : 'A')">
+                      Takım {{ p.team || 'A' }}
+                    </button>
+                  }
+                  <span class="ready-state">{{ p.ready ? '✅ Hazır' : '⏳ Bekliyor' }}</span>
+                  @if (isHost() && p.uid !== r.hostUid && !p.isBot) {
+                    <button type="button" class="kick-btn" (click)="hostKick(p.uid)" title="Odadan çıkar">✕</button>
+                  }
+                </div>
+              </li>
+            } @empty {
+              <li class="empty-li">Henüz oyuncu katılmadı. Kodu paylaşın!</li>
+            }
+          </ul>
+
+          <div class="lobby-btns">
+            @if (!isBoard() && myPlayer()) {
+              <button type="button" class="btn-sec" (click)="toggleReady()">
+                {{ myPlayer()?.ready ? 'Hazır Değilim' : '✅ Hazırım' }}
+              </button>
+            }
+            @if (isHost()) {
+              <button type="button" class="btn-start" (click)="startGame()">🚀 Oyunu Başlat</button>
+            }
+          </div>
+        </div>
+      </section>
+    }
+
+    <!-- 2. OYUN / DURAKLATMA FAZI -->
+    @if (r.phase === 'playing' || r.phase === 'paused') {
+      <section class="stage-card" [class.paused]="r.phase === 'paused'">
+        @if (r.phase === 'paused') {
+          <div class="pause-overlay">⏸️ Oyun oda yöneticisi tarafından duraklatıldı.</div>
+        }
+
+        @if (r.gameView) {
+          @switch (r.gameId) {
+            @case ('xox') {
+              <app-xox-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('sos') {
+              <app-sos-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('battleship') {
+              <app-battleship-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('isim_sehir') {
+              <app-isim-sehir-board [view]="asAny(r.gameView)" [myUid]="myUid()" [isHost]="isHost()" [isBoard]="isBoard()" (act)="onGameAction($event)" />
+            }
+            @case ('tabu') {
+              <app-tabu-board [view]="asAny(r.gameView)" [players]="r.players" [isHost]="isHost()" (act)="onGameAction($event)" />
+            }
+            @case ('connect4') {
+              <app-connect4-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('hangman') {
+              <app-hangman-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('word_chain') {
+              <app-word-chain-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('rps') {
+              <app-rps-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('memory_vs') {
+              <app-memory-vs-board [view]="asAny(r.gameView)" [myUid]="myUid()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+            @case ('draw_guess') {
+              <app-draw-guess-board [view]="asAny(r.gameView)" [myUid]="myUid()" [isBoard]="isBoard()" [players]="r.players" (act)="onGameAction($event)" />
+            }
+          }
+        }
+      </section>
+
+      <!-- Güvenli Hazır Tepki Çubuğu -->
+      <div class="react-bar">
+        @for (re of reactionsList; track $index) {
+          <button type="button" (click)="sendReact($index)" [title]="re.label">{{ re.emoji }}</button>
+        }
+      </div>
+    }
+
+    <!-- 3. BİTİŞ / SONUÇ FAZI -->
+    @if (r.phase === 'finished' && r.result; as res) {
+      <section class="result-card">
+        <div class="trophy">🏆</div>
+        <h2>{{ res.summary }}</h2>
+
+        <ol class="rank-list">
+          @for (rk of res.rankings; track rk.uid) {
+            <li>
+              <span class="place">#{{ rk.place }}</span>
+              <span class="rname">{{ rk.name }}</span>
+              @if (rk.team) { <span class="tag">Takım {{ rk.team }}</span> }
+              <strong class="rscore">{{ rk.score }} puan</strong>
+            </li>
+          }
+        </ol>
+
+        <div class="res-btns">
+          <button type="button" class="btn-start" (click)="voteRematch()">
+            🔄 Rövanş ({{ r.rematchVotes.length }} oy)
+          </button>
+          @if (isHost() && r.config.classroomMode && gameMeta()?.classroomMode === 'king_of_hill') {
+            <button type="button" class="btn-sec" (click)="hostNextChallenger()">⚔️ Sıradaki Meydan Okuyan</button>
+          }
+          <a routerLink="/teneffus" class="btn-link">🎮 Başka Oyun Seç</a>
+        </div>
+      </section>
+    }
+  }
+</div>

@@ -4,6 +4,13 @@ export interface Env {
   DUEL_ROOM: DurableObjectNamespace;
   /** Misafir test hakkı: IP (önek) başına bir sayaç (src/guestQuota.ts). */
   GUEST_QUOTA: DurableObjectNamespace;
+  /** Teneffüs Oyunları: genel eşleştirme lobisi ve oda motoru. */
+  TENEFFUS_LOBBY: DurableObjectNamespace;
+  TENEFFUS_ROOM: DurableObjectNamespace;
+  /** "true" yapıldığında misafir girişi kapanır, yalnızca Firebase üyeleri oynayabilir. */
+  TENEFFUS_REQUIRE_AUTH?: string;
+  /** Teneffüs Oyunları hız sınırı. */
+  TENEFFUS_LIMITER?: RateLimit;
   FIREBASE_PROJECT_ID: string;
   APP_URL: string;
   /** OdivonMainApi (PayTR mağazası orada); varsayılan https://mainapi.odivon.com. */

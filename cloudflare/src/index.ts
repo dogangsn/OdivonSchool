@@ -16,6 +16,9 @@ import { arkadasEkle, arkadasKodum, arkadasSil, arkadasYanit, engelKaldir, sinif
 
 export { DuelRoom } from './duel/room';
 export { GuestQuota } from './guestQuota';
+export { TeneffusLobby } from './teneffus/lobby';
+export { TeneffusRoom } from './teneffus/room';
+import { handleTeneffusRequest } from './teneffus/api';
 import { misafirHak } from './guestQuota';
 import { davetKodum, davetKullan } from './referral';
 import { mobilOturum } from './mobileSession';
@@ -58,6 +61,7 @@ export default {
     if (name === 'kitapPdf') return kitapPdf(request);
     if (name === 'bildirimTetikle') return bildirimTetikle(request, env, ctx);
     if (name === 'duel/ws') return duelSocket(request, env);
+    if (name.startsWith('teneffus/')) return handleTeneffusRequest(name.slice('teneffus/'.length), request, env);
 
     const handler = CALLABLES[name];
     if (handler) return runCallable(handler, request, env, ctx);

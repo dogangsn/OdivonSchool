@@ -24,7 +24,9 @@
     "MAINAPI_URL": "https://mainapi.odivon.com",
     "ADMIN_URL": "https://adminschool.odivon.com",
     // Doğrulama e-postasında görünen gönderen adı (adres: info@odivon.com, Hostinger Mail API).
-    "MAIL_FROM_NAME": "Odivon"
+    "MAIL_FROM_NAME": "Odivon",
+    // Teneffüs Oyunları: şimdilik misafirlere açık ("true" yapıldığında üyelik zorunlu olur).
+    "TENEFFUS_REQUIRE_AUTH": "false"
   },
   // Canlı destek hız sınırı: IP başına dakikada 6 mesaj (cloudflare/src/support.ts).
   // Doğrulama e-postası: kullanıcı başına dakikada 3 (cloudflare/src/verifyEmail.ts).
@@ -35,7 +37,9 @@
     // Bildirim tetikleme (cloudflare/src/push.ts): dakikada 10.
     { "name": "PUSH_LIMITER", "namespace_id": "1704", "simple": { "limit": 10, "period": 60 } },
     // Yapay zekâ uçları (cloudflare/src/ai.ts): kullanıcı başına dakikada 20.
-    { "name": "AI_LIMITER", "namespace_id": "1705", "simple": { "limit": 20, "period": 60 } }
+    { "name": "AI_LIMITER", "namespace_id": "1705", "simple": { "limit": 20, "period": 60 } },
+    // Teneffüs Oyunları (/api/teneffus/*): IP başına dakikada 30.
+    { "name": "TENEFFUS_LIMITER", "namespace_id": "1706", "simple": { "limit": 30, "period": 60 } }
   ],
   // Bekleyen bildirimleri 15 dakikada bir toplar (panel ayrıca anında tetikler).
   "triggers": { "crons": ["*/15 * * * *"] },
@@ -47,12 +51,15 @@
   "durable_objects": {
     "bindings": [
       { "name": "DUEL_ROOM", "class_name": "DuelRoom" },
-      { "name": "GUEST_QUOTA", "class_name": "GuestQuota" }
+      { "name": "GUEST_QUOTA", "class_name": "GuestQuota" },
+      { "name": "TENEFFUS_LOBBY", "class_name": "TeneffusLobby" },
+      { "name": "TENEFFUS_ROOM", "class_name": "TeneffusRoom" }
     ]
   },
   "migrations": [
     { "tag": "v1-duel-room", "new_sqlite_classes": ["DuelRoom"] },
-    { "tag": "v2-guest-quota", "new_sqlite_classes": ["GuestQuota"] }
+    { "tag": "v2-guest-quota", "new_sqlite_classes": ["GuestQuota"] },
+    { "tag": "v3-teneffus", "new_sqlite_classes": ["TeneffusLobby", "TeneffusRoom"] }
   ],
   "observability": { "enabled": true }
 }

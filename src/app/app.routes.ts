@@ -49,6 +49,17 @@ export const routes: Routes = [
     path: 'oyunlar',
     loadComponent: () => import('./features/games/hub/games-hub').then(m => m.GamesHub),
   },
+  // Teneffüs Oyunları (harici çok oyunculu soket oyunları + sınıf/akıllı tahta modu)
+  {
+    path: 'teneffus',
+    title: 'Teneffüs Oyunları — Canlı Çok Oyunculu Mola Oyunları',
+    loadComponent: () => import('./features/teneffus/teneffus-hub/teneffus-hub').then(m => m.TeneffusHub),
+  },
+  {
+    path: 'teneffus/oda/:code',
+    title: 'Teneffüs Odası',
+    loadComponent: () => import('./features/teneffus/teneffus-room/teneffus-room').then(m => m.TeneffusRoomPage),
+  },
   {
     path: 'oyun/hiz/:presetId',
     loadComponent: () => import('./features/games/speed-round/speed-round').then(m => m.SpeedRound),
