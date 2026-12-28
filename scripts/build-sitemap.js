@@ -12,6 +12,7 @@ const STATIC = [
   ['/kategoriler', '0.9', 'weekly'],
   ['/defter-notlari', '0.9', 'weekly'],
   ['/oyunlar', '0.8', 'weekly'],
+  ['/teneffus', '0.8', 'monthly'],
   ['/kutuphane', '0.8', 'monthly'],
   ['/araclar', '0.8', 'monthly'],
   ['/simulasyonlar', '0.8', 'monthly'],
