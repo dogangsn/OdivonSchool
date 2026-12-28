@@ -1,7 +1,7 @@
 import { DOCUMENT } from '@angular/common';
 import { Injectable, inject } from '@angular/core';
 import { Meta, Title } from '@angular/platform-browser';
-import { NavigationEnd, Router } from '@angular/router';
+import { ActivatedRouteSnapshot, NavigationEnd, Router } from '@angular/router';
 import { filter } from 'rxjs';
 import { AnalyticsService } from './analytics';
 import { NotebookService } from './notebook';
@@ -177,6 +177,10 @@ const PAGES: Record<string, PageSeo> = {
   '/cerez-politikasi': { title: 'Çerez Politikası', description: 'OdivonSchool’da kullanılan çerezler ve analitik çerez tercihinizi değiştirme.' },
   '/hesap-silme': { title: 'Hesap ve Veri Silme', description: 'OdivonSchool hesabınızı ve kişisel verilerinizi silme talebi nasıl yapılır.' },
   '/giris': { title: 'Giriş Yap', description: 'OdivonSchool hesabına giriş yap.' },
+  '/teneffus': {
+    title: 'Teneffüs Oyunları — Canlı Çok Oyunculu Mola Oyunları',
+    description: 'Sınıf arkadaşlarınla canlı oynanan teneffüs oyunları: XOX, SOS, Amiral Battı, Tabu, Dörtlü Bağla, Çiz ve Bil ve daha fazlası.',
+  },
   '/kayit': { title: 'Ücretsiz Kayıt Ol', description: 'OdivonSchool’a ücretsiz kayıt ol: öğrenci, veli ve öğretmen hesapları.' },
 };
 
@@ -184,6 +188,7 @@ const PAGES: Record<string, PageSeo> = {
 const NOINDEX_PREFIXES = [
   '/panel', '/sinav/', '/ogretmen', '/okul', '/veli', '/deneme', '/program', '/soru-coz', '/test/', '/oyun/', '/canli/', '/duello', '/odev/',
   '/odeme', '/tekrar', '/radar', '/eposta-dogrula', '/hesap-islem', '/defter-notlari/notlarim',
+  '/teneffus/oda/', '/lig', '/arkadaslar', '/davet', '/yazili', '/mobil-giris',
 ];
 
 /**
@@ -219,7 +224,15 @@ export class SeoService {
     if (!page && !noindex) {
       page = await this.dynamicPage(path);
       if (run !== this.seq) return; // a newer navigation won
-      notFound = !page;
+      if (!page) {
+        // Yalnızca gerçekten eşleşmeyen adres (** rotası) ya da kaydı bulunamayan
+        // parametreli sayfa "bulunamadı" sayılır. PAGES'te olmayan normal bir rota
+        // kendi route title'ını (yoksa varsayılan başlığı) kullanır.
+        const leaf = this.leafRoute();
+        const routePath = leaf?.routeConfig?.path ?? '**';
+        if (routePath === '**' || routePath.includes(':')) notFound = true;
+        else if (leaf?.title) page = { title: leaf.title };
+      }
     }
 
     const title = notFound ? `Sayfa bulunamadı | ${SITE_NAME}` : !page ? DEFAULT_TITLE : page.title === DEFAULT_TITLE ? DEFAULT_TITLE : `${page.title} | ${SITE_NAME}`;
@@ -239,6 +252,12 @@ export class SeoService {
     this.setCanonical(canonical);
 
     this.analytics.pageView(title);
+  }
+
+  private leafRoute(): ActivatedRouteSnapshot | null {
+    let r: ActivatedRouteSnapshot | null = this.router.routerState.snapshot.root;
+    while (r?.firstChild) r = r.firstChild;
+    return r;
   }
 
   /** Defter notu / kütüphane kitabı pages take their title from the static JSON. */
