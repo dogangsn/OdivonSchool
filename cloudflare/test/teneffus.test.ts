@@ -4,6 +4,8 @@ import type { EngineContext, EnginePlayer } from '../../src/app/models/teneffus/
 import type { BattleshipView, DrawGuessView, IsimSehirView, MemoryVsView, RpsView, TabuView } from '../../src/app/models/teneffus/games';
 import { getEngine } from '../src/teneffus/registry';
 import { issueGuestToken, verifyGuestToken } from '../src/teneffus/auth';
+import { hasProfanity } from '../src/teneffus/wordFilter';
+import { checkTdkWord, clearTdkMemoryCache, validateTeneffusActionWords } from '../src/teneffus/tdkValidator';
 import type { Env } from '../src/env';
 
 const p1: EnginePlayer = { uid: 'u1', name: 'Ali', isBot: false, team: 'A' };
@@ -205,7 +207,67 @@ async function run() {
     assert.equal(tn.applyAction(tnst, 'u1', { kind: 'submit', expr: `${tnView.numbers[0]} + ${tnView.numbers[1]}` }, now, ctx).ok, true);
   }
 
-  console.log('✓ teneffus.test.ts: 25 oyun motoru + gizli bilgi + hibrit kimlik testleri geçti');
+  // 10. Gelişmiş argo/küfür gizleme filtresi + 3 katmanlı TDK doğrulama & argo etiketi engeli
+  {
+    assert.equal(hasProfanity('a.m.k'), true, 'Noktalama ile gizlenmiş küfür engellenmeli');
+    assert.equal(hasProfanity('s1kt1r'), true, 'Rakamla gizlenmiş küfür engellenmeli');
+    assert.equal(hasProfanity('saaalaaak'), true, 'Harf tekrarlı hakaret engellenmeli');
+    assert.equal(hasProfanity('Malatya'), false, 'Malatya yanlış pozitif olmamalı');
+    assert.equal(hasProfanity('kalem'), false, 'Normal kelime geçmeli');
+
+    clearTdkMemoryCache();
+    let fetchCalls = 0;
+    const mockFetch: typeof fetch = (async (input: RequestInfo | URL) => {
+      fetchCalls += 1;
+      const u = String(input);
+      if (u.includes('papatyalar')) {
+        return new Response(JSON.stringify([{ anlamlarListe: [{ anlam: 'Bir çiçek türü', ozelliklerListe: [{ tam_adi: 'isim' }] }] }]), { status: 200 });
+      }
+      if (u.includes('argotesti')) {
+        return new Response(JSON.stringify([{ anlamlarListe: [{ anlam: 'Argo söz', ozelliklerListe: [{ tam_adi: 'argo' }] }] }]), { status: 200 });
+      }
+      if (u.includes('zamanasimi')) {
+        throw new Error('AbortError');
+      }
+      return new Response(JSON.stringify({ error: 'Sonuç bulunamadı' }), { status: 200 });
+    }) as typeof fetch;
+
+    // Yerel çekirdek sözlük: 0 ağ çağrısı
+    const rLocal = await checkTdkWord('kalem', mockFetch);
+    assert.equal(rLocal.valid, true);
+    assert.equal(rLocal.source, 'local');
+    assert.equal(fetchCalls, 0);
+
+    // Canlı TDK geçerli kelime + L1 bellek önbelleği (2. çağrıda fetch artmaz)
+    const rTdk1 = await checkTdkWord('papatyalar', mockFetch);
+    assert.equal(rTdk1.valid, true);
+    assert.equal(rTdk1.source, 'tdk');
+    const rTdk2 = await checkTdkWord('papatyalar', mockFetch);
+    assert.equal(rTdk2.valid, true);
+    assert.equal(rTdk2.source, 'memory');
+    assert.equal(fetchCalls, 1);
+
+    // TDK'da 'argo' etiketli kelime engellenir
+    const rArgo = await checkTdkWord('argotesti', mockFetch);
+    assert.equal(rArgo.valid, false);
+    assert.equal(rArgo.reason, 'tdk_argo');
+
+    // TDK'da olmayan uydurma kelime engellenir
+    const rFake = await checkTdkWord('akxzm', mockFetch);
+    assert.equal(rFake.valid, false);
+    assert.equal(rFake.reason, 'not_in_tdk');
+
+    // TDK zaman aşımı olursa senkronu kilitlemeden güvenli fallback döner
+    const rFallback = await checkTdkWord('zamanasimi', mockFetch);
+    assert.equal(rFallback.valid, true);
+    assert.equal(rFallback.reason, 'tdk_unavailable');
+
+    // Oyun aksiyonu entegrasyonu (Kelime Zinciri uydurma kelime reddi)
+    const errMsg = await validateTeneffusActionWords('word_chain', { kind: 'word', text: 'akxzm' }, mockFetch);
+    assert.ok(errMsg && errMsg.includes('TDK'), 'Kelime Zinciri uydurma kelimeyi TDK ile reddetmeli');
+  }
+
+  console.log('✓ teneffus.test.ts: 25 oyun motoru + TDK/argo doğrulama + gizli bilgi + hibrit kimlik testleri geçti');
 }
 
 run().catch((err) => {

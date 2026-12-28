@@ -21,6 +21,7 @@ import {
 } from '../../../src/app/models/teneffus/protocol';
 import { isAuthRequired, resolveTeneffusIdentity } from './auth';
 import { getEngine } from './registry';
+import { validateTeneffusActionWords } from './tdkValidator';
 
 interface SocketAttachment {
   uid: string | null;
@@ -561,6 +562,13 @@ export class TeneffusRoom extends DurableObject<Env> {
         this.sendError(ws, 'invalid_action', 'Oyun şu an aktif değil.');
         return;
       }
+      // Senkron korumalı 3 katmanlı TDK + Argo doğrulaması (hamle zamanı 'now' korunur)
+      const wordErr = await validateTeneffusActionWords(s.config.gameId, msg.payload);
+      if (wordErr) {
+        this.sendError(ws, 'invalid_action', wordErr);
+        return;
+      }
+      if (s.phase !== 'playing' || !s.gameState) return;
       const engine = getEngine(s.config.gameId);
       const res = engine.applyAction(s.gameState, uid, msg.payload, now, this.engineCtx(s));
       if (!res.ok) {
